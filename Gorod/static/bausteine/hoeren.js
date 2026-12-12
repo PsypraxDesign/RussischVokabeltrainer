@@ -28,6 +28,7 @@
                   </div>
                   <div class="hilfe-zeile">
                     <button class="hilfe-knopf" id="uebersetzen" title="Frage auf Deutsch anzeigen (zählt als Hilfe)"><span class="flagge" aria-hidden="true"></span>Übersetzung</button>
+                    <button class="hilfe-knopf" id="hinfuehren" title="Hingehen und zeigen, wo es ist (zählt als Hilfe)">🧭 Hinführen</button>
                     <span class="uebersetzung" id="uebersetzung"></span>
                   </div>
                   <div class="balken"><div id="balken-fuellung"></div></div>
@@ -35,6 +36,17 @@
                   <div id="ergebnis"></div>`;
                 ctx.tafel.querySelector('#nochmal').addEventListener('click', fragen);
                 ctx.tafel.querySelector('#uebersetzen').addEventListener('click', uebersetzen);
+                ctx.tafel.querySelector('#hinfuehren').addEventListener('click', hinfuehren);
+            }
+
+            // Hinführen: niemand soll suchen müssen – der Raum geht zum Gesuchten und zeigt es mit dem Pfeil.
+            // Zählt nicht als „auf Anhieb“.
+            function hinfuehren() {
+                const f = aktuelles();
+                if (!f || gesperrt) return;
+                hilfe = true;
+                ctx.fuehreZu(f.art === 'raum' ? 'raum-' + f.ziel : f.ziel);
+                ctx.tafel.querySelector('#hinfuehren').classList.add('benutzt');
             }
 
             // Frage aufdecken: russisch und deutsch. Zählt nicht als „auf Anhieb“.
@@ -70,6 +82,7 @@
                 G.gramZu(ctx.tafel.querySelector('#frage'));
                 ctx.tafel.querySelector('#uebersetzung').textContent = '';
                 ctx.tafel.querySelector('#uebersetzen').classList.remove('benutzt');
+                ctx.tafel.querySelector('#hinfuehren').classList.remove('benutzt');
                 hilfe = false;
                 if (raeume.length) {
                     // Zimmerfrage in der Gesamtansicht, Dingfrage im Zimmer
@@ -120,9 +133,11 @@
                 }
             }
 
-            ctx.beiKlick = (hsId) => {
+            // auch: im 3D-Raum kann eine Fläche für mehrere Wörter richtig sein (Koffer auf dem Band: Gepäck und Koffer)
+            ctx.beiKlick = (hsId, _e, auch) => {
                 const f = aktuelles();
                 if (!f || f.art !== 'ding') return;
+                if (auch && auch.includes(f.ziel)) hsId = f.ziel;
                 const getippt = woerter.find(x => x.hotspot === hsId);
                 if (!getippt) return;
                 antwort(hsId === f.ziel, hsId, getippt.ru, getippt.de);
@@ -158,8 +173,12 @@
                 ctx.sage(sterne === 3 ? 'Отли́чно!' : 'Хорошо́!');
             }
 
+            // Im 3D-Raum kann man Mitarbeiter fragen, wo etwas steht – nach dem Gesuchten gefragt zählt als Hilfe
+            const gefragt = (e) => { const f = aktuelles(); if (f && e.detail && e.detail.hotspot === f.ziel) hilfe = true; };
+            document.addEventListener('gorod-auskunft', gefragt);
+
             neueRunde();
-            return () => { laufend = false; ctx.entmarkiere('tipp'); ctx.ganzesErlaubt = true; };
+            return () => { laufend = false; document.removeEventListener('gorod-auskunft', gefragt); ctx.entmarkiere('tipp'); ctx.ganzesErlaubt = true; };
         }
     };
 })();

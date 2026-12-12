@@ -294,7 +294,7 @@
                 knopf.classList.add('daneben');
                 knopf.disabled = true;
                 rm.className = 'rueckmeldung schlecht';
-                rm.textContent = o.hinweis;
+                rm.innerHTML = Gorod.hinweisHtml(o.hinweis, o.text, o.de);
             }
 
             function ende() {

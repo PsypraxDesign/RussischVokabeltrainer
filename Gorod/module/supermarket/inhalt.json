@@ -1,4 +1,147 @@
 {
+ "auskunft": {
+  "titel": "Mitarbeiter fragen",
+  "gruss": {
+   "ru": "Здра́вствуйте! Чем могу́ помо́чь?",
+   "de": "Guten Tag! Wie kann ich helfen?"
+  },
+  "frage": {
+   "ru": "Извини́те, где {wort}?",
+   "de": "Entschuldigung, wo {ist} {wort}?"
+  },
+  "dank": {
+   "ru": "Спаси́бо!",
+   "de": "Danke!"
+  },
+  "bitte": {
+   "ru": "Пожа́луйста!",
+   "de": "Bitte!"
+  },
+  "nochmal": {
+   "ru": "Ещё раз",
+   "de": "Antwort noch einmal hören"
+  },
+  "weiter": {
+   "ru": "Друго́й вопро́с",
+   "de": "Nach etwas anderem fragen"
+  },
+  "richtung": {
+   "nah": {
+    "ru": "Вот здесь, ря́дом.",
+    "de": "Gleich hier, nebenan."
+   },
+   "vorn": {
+    "ru": "Вон там, пря́мо.",
+    "de": "Dort drüben, geradeaus."
+   },
+   "links": {
+    "ru": "Вон там, сле́ва от вас.",
+    "de": "Dort drüben, links von Ihnen."
+   },
+   "rechts": {
+    "ru": "Вон там, спра́ва от вас.",
+    "de": "Dort drüben, rechts von Ihnen."
+   },
+   "hinten": {
+    "ru": "Там, позади́ вас.",
+    "de": "Dort, hinter Ihnen."
+   }
+  },
+  "orte": {
+   "yabloki": {
+    "ru": "В отде́ле «О́вощи и фру́кты», в я́щике внизу́.",
+    "de": "In der Abteilung „Obst und Gemüse“, in der Kiste unten."
+   },
+   "banany": {
+    "ru": "В отде́ле «О́вощи и фру́кты», в я́щике внизу́.",
+    "de": "In der Abteilung „Obst und Gemüse“, in der Kiste unten."
+   },
+   "limony": {
+    "ru": "В отде́ле «О́вощи и фру́кты», в я́щике внизу́.",
+    "de": "In der Abteilung „Obst und Gemüse“, in der Kiste unten."
+   },
+   "pomidory": {
+    "ru": "В отде́ле «О́вощи и фру́кты», в я́щике внизу́.",
+    "de": "In der Abteilung „Obst und Gemüse“, in der Kiste unten."
+   },
+   "ogurtsy": {
+    "ru": "В отде́ле «О́вощи и фру́кты», в я́щике внизу́.",
+    "de": "In der Abteilung „Obst und Gemüse“, in der Kiste unten."
+   },
+   "chay": {
+    "ru": "В це́нтре за́ла, на по́лке наверху́, над со́ком.",
+    "de": "In der Mitte des Ladens, im Regal oben, über dem Saft."
+   },
+   "sok": {
+    "ru": "В це́нтре за́ла, на по́лке внизу́, под ча́ем.",
+    "de": "In der Mitte des Ladens, im Regal unten, unter dem Tee."
+   },
+   "voda": {
+    "ru": "В це́нтре за́ла, на по́лке внизу́, под я́йцами.",
+    "de": "In der Mitte des Ladens, im Regal unten, unter den Eiern."
+   },
+   "yaytsa": {
+    "ru": "В це́нтре за́ла, на по́лке наверху́, над водо́й.",
+    "de": "In der Mitte des Ladens, im Regal oben, über dem Wasser."
+   },
+   "khleb": {
+    "ru": "В це́нтре за́ла, под вы́веской «Хлеб».",
+    "de": "In der Mitte des Ladens, unter dem Schild „Brot“."
+   },
+   "moloko": {
+    "ru": "В холоди́льнике, под вы́веской «Молоко́».",
+    "de": "Im Kühlregal, unter dem Schild „Milch“."
+   },
+   "kholodilnik": {
+    "ru": "У стены́, напро́тив вхо́да.",
+    "de": "An der Wand, gegenüber vom Eingang."
+   },
+   "polka": {
+    "ru": "В це́нтре за́ла.",
+    "de": "In der Mitte des Ladens."
+   },
+   "syr": {
+    "ru": "На прила́вке, сле́ва от колбасы́.",
+    "de": "An der Theke, links von der Wurst."
+   },
+   "kolbasa": {
+    "ru": "На прила́вке, ме́жду сы́ром и ветчино́й.",
+    "de": "An der Theke, zwischen dem Käse und dem Schinken."
+   },
+   "vetchina": {
+    "ru": "На прила́вке, спра́ва от колбасы́.",
+    "de": "An der Theke, rechts von der Wurst."
+   },
+   "vesy": {
+    "ru": "На прила́вке, спра́ва от ветчины́.",
+    "de": "An der Theke, rechts vom Schinken."
+   },
+   "prodavshchitsa": {
+    "ru": "За прила́вком.",
+    "de": "Hinter der Theke."
+   },
+   "kassa": {
+    "ru": "У вы́хода, под вы́веской «Ка́сса».",
+    "de": "Am Ausgang, unter dem Schild „Kasse“."
+   },
+   "kassir": {
+    "ru": "За ка́ссой.",
+    "de": "An der Kasse (wörtlich: hinter der Kasse)."
+   },
+   "paket": {
+    "ru": "У ка́ссы.",
+    "de": "Bei der Kasse."
+   },
+   "telezhka": {
+    "ru": "Ме́жду вхо́дом и вы́ходом.",
+    "de": "Zwischen Eingang und Ausgang."
+   },
+   "korzina": {
+    "ru": "У вхо́да и у ка́ссы.",
+    "de": "Am Eingang und bei der Kasse."
+   }
+  }
+ },
  "entdecken_hinweis": "Was gibt es im Supermarkt? Tippe auf die Äpfel, die Milch, die Kasse …",
  "woerter": [
   {
@@ -277,13 +420,13 @@
      {
       "ware": "khleb",
       "menge": 1,
-      "text": "одна́ буха́нка хле́ба",
+      "text": "одну́ буха́нку хле́ба",
       "de": "1 Brot",
       "bild": "🍞",
       "preis": 55
      }
     ],
-    "liste_satz": "Купи́, пожа́луйста: три я́блока, два паке́та молока́, шесть яи́ц, одна́ буха́нка хле́ба.",
+    "liste_satz": "Купи́, пожа́луйста: три я́блока, два паке́та молока́, шесть яи́ц, одну́ буха́нку хле́ба.",
     "posten": [
      {
       "ru": "три я́блока",
@@ -441,7 +584,7 @@
      {
       "ware": "chay",
       "menge": 1,
-      "text": "одна́ па́чка ча́я",
+      "text": "одну́ па́чку ча́я",
       "de": "1 Packung Tee",
       "bild": "🍵",
       "preis": 150
@@ -455,7 +598,7 @@
       "preis": 200
      }
     ],
-    "liste_satz": "Купи́, пожа́луйста: четы́ре бана́на, две буты́лки воды́, одна́ па́чка ча́я, пять помидо́ров.",
+    "liste_satz": "Купи́, пожа́луйста: четы́ре бана́на, две буты́лки воды́, одну́ па́чку ча́я, пять помидо́ров.",
     "posten": [
      {
       "ru": "четы́ре бана́на",
@@ -621,13 +764,13 @@
      {
       "ware": "khleb",
       "menge": 1,
-      "text": "одна́ буха́нка хле́ба",
+      "text": "одну́ буха́нку хле́ба",
       "de": "1 Brot",
       "bild": "🍞",
       "preis": 55
      }
     ],
-    "liste_satz": "Купи́, пожа́луйста: два огурца́, три лимо́на, два паке́та со́ка, одна́ буха́нка хле́ба.",
+    "liste_satz": "Купи́, пожа́луйста: два огурца́, три лимо́на, два паке́та со́ка, одну́ буха́нку хле́ба.",
     "posten": [
      {
       "ru": "два огурца́",
@@ -793,13 +936,13 @@
      {
       "ware": "voda",
       "menge": 1,
-      "text": "одна́ буты́лка воды́",
+      "text": "одну́ буты́лку воды́",
       "de": "1 Flasche Wasser",
       "bild": "💧",
       "preis": 60
      }
     ],
-    "liste_satz": "Купи́, пожа́луйста: пять я́блок, оди́н паке́т молока́, четы́ре яйца́, одна́ буты́лка воды́.",
+    "liste_satz": "Купи́, пожа́луйста: пять я́блок, оди́н паке́т молока́, четы́ре яйца́, одну́ буты́лку воды́.",
     "posten": [
      {
       "ru": "пять я́блок",
@@ -965,13 +1108,13 @@
      {
       "ware": "chay",
       "menge": 1,
-      "text": "одна́ па́чка ча́я",
+      "text": "одну́ па́чку ча́я",
       "de": "1 Packung Tee",
       "bild": "🍵",
       "preis": 150
      }
     ],
-    "liste_satz": "Купи́, пожа́луйста: два помидо́ра, три огурца́, две буха́нки хле́ба, одна́ па́чка ча́я.",
+    "liste_satz": "Купи́, пожа́луйста: два помидо́ра, три огурца́, две буха́нки хле́ба, одну́ па́чку ча́я.",
     "posten": [
      {
       "ru": "два помидо́ра",

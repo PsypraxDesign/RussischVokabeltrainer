@@ -1,0 +1,45 @@
+{
+  "titel": {
+    "ru": "по́езд",
+    "de": "Zug"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я сажу́сь в по́езд.",
+  "satz_hin_de": "Ich steige in den Zug.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "platz",
+    "verstauen",
+    "tee",
+    "provodnitsa",
+    "sosedi",
+    "dialog",
+    "klasse",
+    "durchsagen"
+  ],
+  "stufen_titel": {
+    "entdecken": "Entdecken",
+    "hoeren": "Hören & Zeigen",
+    "platz": "Platz finden",
+    "verstauen": "Gepäck verstauen",
+    "tee": "Tee bestellen",
+    "provodnitsa": "Bettwäsche & Wecken",
+    "sosedi": "Mitreisende",
+    "dialog": "Speisewagen",
+    "klasse": "Zugklassen",
+    "durchsagen": "Durchsagen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🚂",
+      "text": "Der Zug wird bereitgestellt …"
+    }
+  },
+  "in_stadt": false,
+  "farbe": "#1f6b4a",
+  "breite": 270
+}

@@ -157,8 +157,758 @@
    "hotspot": "hs-vykhod",
    "satz": "Вы́ход – там, за тамо́жней.",
    "hinweis": "вход – der Eingang"
+  },
+  {
+   "id": "gate",
+   "ru": "вы́ход на поса́дку",
+   "de": "das Gate, der Flugsteig",
+   "genus": "m",
+   "hotspot": "hs-gate",
+   "satz": "Вы́ход на поса́дку но́мер пять – там.",
+   "hinweis": "поса́дка – das Einsteigen (ins Flugzeug); вы́ход allein heißt auch „Ausgang“"
+  },
+  {
+   "id": "gromkogovoritel",
+   "ru": "громкоговори́тель",
+   "de": "der Lautsprecher",
+   "genus": "m",
+   "hotspot": "hs-gromkogovoritel",
+   "satz": "Громкоговори́тель виси́т на стене́.",
+   "hinweis": "объявле́ние – die Durchsage"
   }
  ],
+ "umgebung": [
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Boden, der Fußboden",
+   "genus": "m",
+   "satz": "Пол в за́ле чи́стый.",
+   "hinweis": "на полу́ – auf dem Boden (Sonderendung wie в саду́)"
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "Часы́ вися́т на стене́.",
+   "hinweis": "Mehrzahl: сте́ны – die Betonung wandert nach vorn"
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke",
+   "genus": "m",
+   "satz": "Ла́мпы горя́т на потолке́.",
+   "hinweis": "Das о fällt weg: на потолке́ – an der Decke"
+  },
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die Lampe",
+   "genus": "f",
+   "satz": "Ла́мпа гори́т.",
+   "hinweis": "свет – das Licht; Deckenleuchte auch: свети́льник"
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "В за́ле больши́е о́кна.",
+   "hinweis": "Mehrzahl: о́кна – die Betonung wandert nach vorn"
+  },
+  {
+   "id": "steklo",
+   "ru": "стекло́",
+   "de": "das Glas, die Scheibe",
+   "genus": "n",
+   "satz": "Пограни́чник сиди́т за стекло́м.",
+   "hinweis": "Das Trinkglas heißt anders: стака́н"
+  },
+  {
+   "id": "peregorodka",
+   "ru": "перегоро́дка",
+   "de": "die Trennwand",
+   "genus": "f",
+   "satz": "За перегоро́дкой – зал."
+  },
+  {
+   "id": "ograzhdenie",
+   "ru": "огражде́ние",
+   "de": "die Absperrung",
+   "genus": "n",
+   "satz": "Огражде́ние стои́т пе́ред па́спортным контро́лем."
+  },
+  {
+   "id": "liniya",
+   "ru": "ли́ния",
+   "de": "die Linie",
+   "genus": "f",
+   "satz": "Жди́те за жёлтой ли́нией.",
+   "hinweis": "„Warten Sie hinter der gelben Linie.“ – steht so an jeder Passkontrolle"
+  },
+  {
+   "id": "plakat",
+   "ru": "плака́т",
+   "de": "das Plakat",
+   "genus": "m",
+   "satz": "На плака́те напи́сано: «Добро́ пожа́ловать!»",
+   "hinweis": "Добро́ пожа́ловать! – Herzlich willkommen!"
+  },
+  {
+   "id": "prilyot",
+   "ru": "прилёт",
+   "de": "die Ankunft (mit dem Flugzeug)",
+   "genus": "m",
+   "satz": "Э́то зал прилёта.",
+   "hinweis": "вы́лет – der Abflug"
+  },
+  {
+   "id": "ukazatel",
+   "ru": "указа́тель",
+   "de": "der Wegweiser",
+   "genus": "m",
+   "satz": "Указа́тель пока́зывает, где вы́ход.",
+   "hinweis": "endet auf -ь und ist männlich"
+  },
+  {
+   "id": "kresla",
+   "ru": "кре́сла",
+   "de": "die Sitze, die Sessel",
+   "genus": "pl",
+   "satz": "Кре́сла стоя́т у стены́.",
+   "hinweis": "Einzahl: кре́сло (sächlich)"
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "satz": "Часы́ вися́т на стене́.",
+   "hinweis": "nur in der Mehrzahl; час – die Stunde"
+  },
+  {
+   "id": "urna",
+   "ru": "у́рна",
+   "de": "der Abfalleimer",
+   "genus": "f",
+   "satz": "У́рна стои́т у стены́.",
+   "hinweis": "му́сор – der Müll"
+  },
+  {
+   "id": "bankomat",
+   "ru": "банкома́т",
+   "de": "der Geldautomat",
+   "genus": "m",
+   "satz": "В банкома́те мо́жно снять де́ньги.",
+   "hinweis": "де́ньги – das Geld (nur Mehrzahl)"
+  },
+  {
+   "id": "monitor",
+   "ru": "монито́р",
+   "de": "der Bildschirm",
+   "genus": "m",
+   "satz": "Сотру́дница смо́трит на монито́р."
+  },
+  {
+   "id": "passazhir",
+   "ru": "пассажи́р",
+   "de": "der Passagier",
+   "genus": "m",
+   "satz": "Пассажи́р ждёт бага́ж.",
+   "hinweis": "weiblich: пассажи́рка"
+  },
+  {
+   "id": "vylet",
+   "ru": "вы́лет",
+   "de": "der Abflug",
+   "genus": "m",
+   "satz": "Пассажи́ры иду́т в зал вы́лета.",
+   "hinweis": "прилёт – die Ankunft"
+  },
+  {
+   "id": "prokhod",
+   "ru": "прохо́д",
+   "de": "der Durchgang",
+   "genus": "m",
+   "satz": "Прохо́д ведёт в зал вы́лета.",
+   "hinweis": "проходи́ть – hindurchgehen"
+  },
+  {
+   "id": "teletrap",
+   "ru": "телетра́п",
+   "de": "die Fluggastbrücke",
+   "genus": "m",
+   "satz": "По телетра́пу пассажи́ры иду́т в самолёт.",
+   "hinweis": "трап – die Gangway (Treppe zum Flugzeug)"
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Дверь в телетра́п пока́ закры́та.",
+   "hinweis": "weiblich, obwohl auf -ь: э́та дверь"
+  },
+  {
+   "id": "sotrudnik",
+   "ru": "сотру́дник",
+   "de": "der Mitarbeiter",
+   "genus": "m",
+   "satz": "Сотру́дник проверя́ет поса́дочные тало́ны.",
+   "hinweis": "weiblich: сотру́дница"
+  },
+  {
+   "id": "kiosk",
+   "ru": "кио́ск",
+   "de": "der Kiosk",
+   "genus": "m",
+   "satz": "В кио́ске продаю́т ко́фе и газе́ты.",
+   "hinweis": "ко́фе ist männlich: чёрный ко́фе"
+  },
+  {
+   "id": "rastenie",
+   "ru": "расте́ние",
+   "de": "die Pflanze",
+   "genus": "n",
+   "satz": "Расте́ние стои́т у окна́.",
+   "hinweis": "Mehrzahl: расте́ния"
+  },
+  {
+   "id": "prodavshchitsa",
+   "ru": "продавщи́ца",
+   "de": "die Verkäuferin",
+   "genus": "f",
+   "satz": "Продавщи́ца продаёт ко́фе.",
+   "hinweis": "männlich: продаве́ц"
+  }
+ ],
+ "durchsagen": {
+  "titel": "ВЫЛЕТ",
+  "titel_de": "Abflug",
+  "stufe_titel": "Durchsagen am Gate",
+  "stimme_ersatz": [
+   [
+    "GD ",
+    "Гэ-Дэ "
+   ]
+  ],
+  "fluege": [
+   {
+    "id": "mue",
+    "nr": "GD 413",
+    "ziel": "МЮНХЕН",
+    "zeit": "13:05",
+    "gate": 3,
+    "status": "ПО РАСПИСАНИЮ"
+   },
+   {
+    "id": "wie",
+    "nr": "GD 307",
+    "ziel": "ВЕНА",
+    "zeit": "13:20",
+    "gate": 5,
+    "status": "ПО РАСПИСАНИЮ"
+   },
+   {
+    "id": "ber",
+    "nr": "GD 105",
+    "ziel": "БЕРЛИН",
+    "zeit": "13:30",
+    "gate": 1,
+    "status": "ПО РАСПИСАНИЮ"
+   },
+   {
+    "id": "fra",
+    "nr": "GD 219",
+    "ziel": "ФРАНКФУРТ",
+    "zeit": "13:45",
+    "gate": 2,
+    "status": "ПО РАСПИСАНИЮ"
+   },
+   {
+    "id": "zue",
+    "nr": "GD 528",
+    "ziel": "ЦЮРИХ",
+    "zeit": "14:10",
+    "gate": 6,
+    "status": "ПО РАСПИСАНИЮ"
+   },
+   {
+    "id": "ham",
+    "nr": "GD 631",
+    "ziel": "ГАМБУРГ",
+    "zeit": "14:35",
+    "gate": 3,
+    "status": "ПО РАСПИСАНИЮ"
+   },
+   {
+    "id": "ist",
+    "nr": "GD 742",
+    "ziel": "СТАМБУЛ",
+    "zeit": "14:55",
+    "gate": 2,
+    "status": "ПО РАСПИСАНИЮ"
+   },
+   {
+    "id": "pek",
+    "nr": "GD 857",
+    "ziel": "ПЕКИН",
+    "zeit": "15:15",
+    "gate": 6,
+    "status": "ПО РАСПИСАНИЮ"
+   }
+  ],
+  "ansagen": [
+   {
+    "id": "ber_spaet",
+    "flug": "ber",
+    "ru": "Уважа́емые пассажи́ры! Рейс GD 105 в Берли́н заде́рживается на два часа́.",
+    "de": "Sehr geehrte Fluggäste! Der Flug GD 105 nach Berlin hat zwei Stunden Verspätung.",
+    "status": {
+     "text": "ЗАДЕРЖАН",
+     "zeit": "15:30"
+    },
+    "fragen": [
+     {
+      "text": "На ско́лько заде́рживается рейс в Берли́н?",
+      "de": "Wie viel Verspätung hat der Flug nach Berlin?",
+      "richtig": {
+       "text": "На два часа́.",
+       "de": "Zwei Stunden."
+      },
+      "falsch": [
+       {
+        "text": "На два часо́в.",
+        "hinweis": "Nach 2, 3, 4 steht der Genitiv Singular: два часа́. часо́в kommt erst ab 5."
+       },
+       {
+        "text": "В два часа́.",
+        "hinweis": "в два часа́ heißt „um zwei Uhr“ (Uhrzeit). Eine Verspätung um eine Zeitspanne steht mit на + Akkusativ: на два часа́."
+       },
+       {
+        "text": "На три часа́.",
+        "hinweis": "три = drei. Angesagt war: два часа́ – zwei Stunden."
+       }
+      ]
+     },
+     {
+      "text": "Како́й рейс заде́рживается?",
+      "de": "Welcher Flug hat Verspätung?",
+      "richtig": {
+       "text": "Рейс в Берли́н.",
+       "de": "Der Flug nach Berlin."
+      },
+      "falsch": [
+       {
+        "text": "Рейс в Берли́не.",
+        "hinweis": "в Берли́не heißt „in Berlin“ (wo?). Der Flug geht wohin: в Берли́н (Akkusativ)."
+       },
+       {
+        "text": "Рейс из Берли́на.",
+        "hinweis": "из Берли́на = aus Berlin. Dieser Flug geht nach Berlin: в Берли́н."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "fra_pogoda",
+    "flug": "fra",
+    "ru": "Внима́ние! Рейс GD 219 во Фра́нкфурт заде́рживается из-за плохо́й пого́ды.",
+    "de": "Achtung! Der Flug GD 219 nach Frankfurt verspätet sich wegen schlechten Wetters.",
+    "status": {
+     "text": "ЗАДЕРЖАН"
+    },
+    "fragen": [
+     {
+      "text": "Почему́ заде́рживается рейс во Фра́нкфурт?",
+      "de": "Warum verspätet sich der Flug nach Frankfurt?",
+      "richtig": {
+       "text": "Из-за плохо́й пого́ды.",
+       "de": "Wegen schlechten Wetters."
+      },
+      "falsch": [
+       {
+        "text": "Из-за плоха́я пого́да.",
+        "hinweis": "Nach из-за steht der Genitiv: плоха́я пого́да → из-за плохо́й пого́ды."
+       },
+       {
+        "text": "По техни́ческим причи́нам.",
+        "hinweis": "Das hieße „aus technischen Gründen“. Angesagt war: из-за плохо́й пого́ды – wegen schlechten Wetters."
+       }
+      ]
+     },
+     {
+      "text": "Куда́ лети́т рейс GD 219?",
+      "de": "Wohin fliegt der Flug GD 219?",
+      "richtig": {
+       "text": "Во Фра́нкфурт.",
+       "de": "Nach Frankfurt."
+      },
+      "falsch": [
+       {
+        "text": "Во Фра́нкфурте.",
+        "hinweis": "во Фра́нкфурте heißt „in Frankfurt“ (wo?). Gefragt ist wohin: во Фра́нкфурт (Akkusativ)."
+       },
+       {
+        "text": "Из Фра́нкфурта.",
+        "hinweis": "из Фра́нкфурта = aus Frankfurt. Der Flug geht dorthin: во Фра́нкфурт."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "wie_posadka",
+    "flug": "wie",
+    "ru": "Уважа́емые пассажи́ры! Объявля́ется поса́дка на рейс GD 307 в Ве́ну. Пройди́те, пожа́луйста, к вы́ходу но́мер пять.",
+    "de": "Sehr geehrte Fluggäste! Das Boarding für den Flug GD 307 nach Wien beginnt. Bitte gehen Sie zu Gate Nummer fünf.",
+    "status": {
+     "text": "ПОСАДКА"
+    },
+    "fragen": [
+     {
+      "text": "К како́му вы́ходу на́до идти́?",
+      "de": "Zu welchem Gate muss man gehen?",
+      "richtig": {
+       "text": "К вы́ходу но́мер пять.",
+       "de": "Zu Gate Nummer fünf."
+      },
+      "falsch": [
+       {
+        "text": "К вы́ходу но́мер шесть.",
+        "hinweis": "шесть = sechs. Angesagt war: пять – fünf."
+       },
+       {
+        "text": "В вы́ход но́мер пять.",
+        "hinweis": "„Zum“ Gate gehen heißt к + Dativ: к вы́ходу. в + Akkusativ wäre „hinein“ (в зал, в самолёт)."
+       }
+      ]
+     },
+     {
+      "text": "Что начина́ется?",
+      "de": "Was beginnt?",
+      "richtig": {
+       "text": "Поса́дка на рейс в Ве́ну.",
+       "de": "Das Boarding für den Flug nach Wien."
+      },
+      "falsch": [
+       {
+        "text": "Регистра́ция на рейс в Ве́ну.",
+        "hinweis": "регистра́ция ist der Check-in. Angesagt war поса́дка – das Boarding (Einsteigen)."
+       },
+       {
+        "text": "Поса́дка на рейс в Ве́не.",
+        "hinweis": "в Ве́не heißt „in Wien“ (wo?). Der Flug geht wohin: в Ве́ну (Akkusativ)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "mue_konec",
+    "flug": "mue",
+    "ru": "Внима́ние! Зака́нчивается поса́дка на рейс GD 413 в Мю́нхен. Вы́ход но́мер три.",
+    "de": "Achtung! Das Boarding für den Flug GD 413 nach München endet gleich. Gate Nummer drei.",
+    "status": {
+     "text": "ПОСАДКА ЗАКАНЧИВАЕТСЯ"
+    },
+    "fragen": [
+     {
+      "text": "Что зака́нчивается?",
+      "de": "Was endet gleich?",
+      "richtig": {
+       "text": "Поса́дка на рейс в Мю́нхен.",
+       "de": "Das Boarding für den Flug nach München."
+      },
+      "falsch": [
+       {
+        "text": "Регистра́ция на рейс в Мю́нхен.",
+        "hinweis": "регистра́ция ist der Check-in – angesagt war поса́дка, das Boarding."
+       },
+       {
+        "text": "Поса́дка на рейс в Ве́ну.",
+        "hinweis": "Wien kam in einer anderen Durchsage vor. Diesmal ging es um München: в Мю́нхен."
+       }
+      ]
+     },
+     {
+      "text": "У како́го вы́хода идёт поса́дка?",
+      "de": "An welchem Gate läuft das Boarding?",
+      "richtig": {
+       "text": "У вы́хода но́мер три.",
+       "de": "An Gate Nummer drei."
+      },
+      "falsch": [
+       {
+        "text": "У вы́ход но́мер три.",
+        "hinweis": "Nach у steht der Genitiv: у вы́хода."
+       },
+       {
+        "text": "У вы́хода но́мер два.",
+        "hinweis": "два = zwei. Angesagt war: три – drei."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "zue_vykhod",
+    "flug": "zue",
+    "ru": "Внима́ние! Измене́ние вы́хода на поса́дку. Поса́дка на рейс GD 528 в Цю́рих бу́дет у вы́хода но́мер четы́ре.",
+    "de": "Achtung! Gate-Änderung. Das Boarding für den Flug GD 528 nach Zürich findet an Gate Nummer vier statt.",
+    "status": {
+     "text": "ВЫХОД ИЗМЕНЁН",
+     "gate": 4
+    },
+    "fragen": [
+     {
+      "text": "Где бу́дет поса́дка на рейс в Цю́рих?",
+      "de": "Wo findet das Boarding für den Flug nach Zürich statt?",
+      "richtig": {
+       "text": "У вы́хода но́мер четы́ре.",
+       "de": "An Gate Nummer vier."
+      },
+      "falsch": [
+       {
+        "text": "У вы́хода но́мер шесть.",
+        "hinweis": "Auf der Tafel stand bisher Gate 6 – das ist das alte Gate. Neu ist четы́ре – vier."
+       },
+       {
+        "text": "У вы́ходе но́мер четы́ре.",
+        "hinweis": "у verlangt den Genitiv: у вы́хода – der Präpositiv (вы́ходе) passt nur nach в und на."
+       }
+      ]
+     },
+     {
+      "text": "Что измени́лось?",
+      "de": "Was hat sich geändert?",
+      "richtig": {
+       "text": "Вы́ход на поса́дку.",
+       "de": "Das Gate."
+      },
+      "falsch": [
+       {
+        "text": "Вре́мя вы́лета.",
+        "hinweis": "вре́мя вы́лета = die Abflugzeit. Geändert hat sich вы́ход на поса́дку – das Gate."
+       },
+       {
+        "text": "Но́мер ре́йса.",
+        "hinweis": "Die Flugnummer bleibt GD 528. Geändert hat sich вы́ход на поса́дку – das Gate."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ham_otmena",
+    "flug": "ham",
+    "ru": "Уважа́емые пассажи́ры! Рейс GD 631 в Га́мбург отменён. Пассажи́ров про́сят подойти́ к сто́йке авиакомпа́нии.",
+    "de": "Sehr geehrte Fluggäste! Der Flug GD 631 nach Hamburg ist annulliert. Die Fluggäste werden gebeten, zum Schalter der Fluggesellschaft zu kommen.",
+    "status": {
+     "text": "ОТМЕНЁН"
+    },
+    "fragen": [
+     {
+      "text": "Что случи́лось с ре́йсом в Га́мбург?",
+      "de": "Was ist mit dem Flug nach Hamburg?",
+      "richtig": {
+       "text": "Он отменён.",
+       "de": "Er ist annulliert."
+      },
+      "falsch": [
+       {
+        "text": "Он заде́рживается.",
+        "hinweis": "заде́рживается = er hat Verspätung. Angesagt war отменён – annulliert, der Flug fällt aus."
+       },
+       {
+        "text": "Она́ отменена́.",
+        "hinweis": "рейс ist männlich: он отменён."
+       }
+      ]
+     },
+     {
+      "text": "Куда́ на́до подойти́ пассажи́рам?",
+      "de": "Wohin sollen die Fluggäste gehen?",
+      "richtig": {
+       "text": "К сто́йке авиакомпа́нии.",
+       "de": "Zum Schalter der Fluggesellschaft."
+      },
+      "falsch": [
+       {
+        "text": "К вы́ходу но́мер оди́н.",
+        "hinweis": "Ein Gate wurde nicht genannt – die Fluggäste sollen zum Schalter: к сто́йке авиакомпа́нии."
+       },
+       {
+        "text": "К сто́йка авиакомпа́нии.",
+        "hinweis": "к verlangt den Dativ: сто́йка → к сто́йке."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ist_spaet",
+    "flug": "ist",
+    "ru": "Внима́ние! Рейс GD 742 в Стамбу́л заде́рживается на со́рок мину́т.",
+    "de": "Achtung! Der Flug GD 742 nach Istanbul hat vierzig Minuten Verspätung.",
+    "status": {
+     "text": "ЗАДЕРЖАН",
+     "zeit": "15:35"
+    },
+    "fragen": [
+     {
+      "text": "На ско́лько заде́рживается рейс в Стамбу́л?",
+      "de": "Wie viel Verspätung hat der Flug nach Istanbul?",
+      "richtig": {
+       "text": "На со́рок мину́т.",
+       "de": "Vierzig Minuten."
+      },
+      "falsch": [
+       {
+        "text": "На со́рок мину́ты.",
+        "hinweis": "Ab 5 (auch nach 40) steht der Genitiv Plural: со́рок мину́т."
+       },
+       {
+        "text": "На четы́рнадцать мину́т.",
+        "hinweis": "четы́рнадцать = vierzehn. Angesagt war со́рок – vierzig."
+       },
+       {
+        "text": "На четы́ре мину́ты.",
+        "hinweis": "четы́ре = vier. Angesagt war со́рок – vierzig."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pek_tekh",
+    "flug": "pek",
+    "ru": "Уважа́емые пассажи́ры! Рейс GD 857 в Пеки́н заде́рживается на оди́н час по техни́ческим причи́нам.",
+    "de": "Sehr geehrte Fluggäste! Der Flug GD 857 nach Peking hat aus technischen Gründen eine Stunde Verspätung.",
+    "status": {
+     "text": "ЗАДЕРЖАН",
+     "zeit": "16:15"
+    },
+    "fragen": [
+     {
+      "text": "На ско́лько заде́рживается рейс в Пеки́н?",
+      "de": "Wie viel Verspätung hat der Flug nach Peking?",
+      "richtig": {
+       "text": "На оди́н час.",
+       "de": "Eine Stunde."
+      },
+      "falsch": [
+       {
+        "text": "На одну́ час.",
+        "hinweis": "час ist männlich: оди́н час."
+       },
+       {
+        "text": "На полчаса́.",
+        "hinweis": "полчаса́ = eine halbe Stunde. Angesagt war: оди́н час."
+       }
+      ]
+     },
+     {
+      "text": "Почему́ заде́рживается рейс в Пеки́н?",
+      "de": "Warum verspätet sich der Flug nach Peking?",
+      "richtig": {
+       "text": "По техни́ческим причи́нам.",
+       "de": "Aus technischen Gründen."
+      },
+      "falsch": [
+       {
+        "text": "Из-за плохо́й пого́ды.",
+        "hinweis": "Das hieße „wegen schlechten Wetters“. Angesagt war: по техни́ческим причи́нам."
+       },
+       {
+        "text": "По техни́ческие причи́ны.",
+        "hinweis": "по + Dativ Plural: по техни́ческим причи́нам."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ivanov",
+    "flug": "wie",
+    "ru": "Внима́ние! Пассажи́р Ивано́в, рейс GD 307 в Ве́ну! Вас ждут у вы́хода но́мер пять.",
+    "de": "Achtung! Fluggast Iwanow, Flug GD 307 nach Wien! Sie werden an Gate Nummer fünf erwartet.",
+    "fragen": [
+     {
+      "text": "Кого́ ждут у вы́хода но́мер пять?",
+      "de": "Wer wird an Gate fünf erwartet?",
+      "richtig": {
+       "text": "Пассажи́ра Ивано́ва.",
+       "de": "Den Fluggast Iwanow."
+      },
+      "falsch": [
+       {
+        "text": "Пассажи́р Ивано́в.",
+        "hinweis": "ждать verlangt den Akkusativ (Кого́?). Bei belebten männlichen Wörtern sieht er aus wie der Genitiv: пассажи́ра Ивано́ва."
+       },
+       {
+        "text": "Пассажи́рку Ивано́ву.",
+        "hinweis": "Gerufen wurde ein Mann: пассажи́р Ивано́в → пассажи́ра Ивано́ва."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bagazh",
+    "ru": "Уважа́емые пассажи́ры! Не оставля́йте, пожа́луйста, бага́ж без присмо́тра.",
+    "de": "Sehr geehrte Fluggäste! Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt.",
+    "fragen": [
+     {
+      "text": "О чём э́то объявле́ние?",
+      "de": "Worum geht es in dieser Durchsage?",
+      "richtig": {
+       "text": "О багаже́.",
+       "de": "Um das Gepäck."
+      },
+      "falsch": [
+       {
+        "text": "О пого́де.",
+        "hinweis": "о пого́де = über das Wetter. Es ging um das Gepäck: о багаже́."
+       },
+       {
+        "text": "О бага́ж.",
+        "hinweis": "Nach о steht der Präpositiv: бага́ж → о багаже́."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "kurenie",
+    "ru": "Внима́ние! Куре́ние в зда́нии аэропо́рта запрещено́.",
+    "de": "Achtung! Rauchen ist im Flughafengebäude verboten.",
+    "fragen": [
+     {
+      "text": "Что здесь нельзя́ де́лать?",
+      "de": "Was darf man hier nicht tun?",
+      "richtig": {
+       "text": "Кури́ть.",
+       "de": "Rauchen."
+      },
+      "falsch": [
+       {
+        "text": "Есть.",
+        "hinweis": "есть = essen. Verboten ist куре́ние – das Rauchen: кури́ть."
+       },
+       {
+        "text": "Спать.",
+        "hinweis": "спать = schlafen. Verboten ist куре́ние – das Rauchen: кури́ть."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
  "reise": {
   "figuren": {
    "pogranichnik": {

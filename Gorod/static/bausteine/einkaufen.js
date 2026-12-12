@@ -43,7 +43,8 @@
                     <ul>${wer.liste.map(p => `<li data-ware="${p.ware}">
                         <button class="ez-ru" data-text="${G.esc(p.text)}">${G.esc(p.text)}</button>
                         <span class="ez-de">${G.esc(p.de)}</span>
-                        <span class="ez-stand" data-stand="${p.ware}"></span></li>`).join('')}</ul>
+                        <span class="ez-stand" data-stand="${p.ware}"></span>
+                        <button class="ez-fuehr" data-ware="${p.ware}" title="Hinführen: zeigen, wo das steht (zählt als Hilfe)">🧭</button></li>`).join('')}</ul>
                     <button class="hilfe-knopf" id="ez-uebersetzen" title="Zettel auf Deutsch (zählt als Hilfe)"><span class="flagge" aria-hidden="true"></span>Übersetzung</button>
                   </div>
                   <div class="korb">
@@ -54,13 +55,19 @@
                   <div class="knopf-reihe" id="danach"><button class="knopf-haupt" id="pruefen" disabled>✓ Prüfen</button></div>`;
                 q('#vorlesen').addEventListener('click', () => ctx.sage(wer.liste_satz));
                 ctx.tafel.querySelectorAll('.ez-ru').forEach(b => b.addEventListener('click', () => ctx.sage(b.dataset.text)));
+                // Hinführen: niemand soll im Laden suchen müssen – hingehen und mit dem Pfeil zeigen
+                ctx.tafel.querySelectorAll('.ez-fuehr').forEach(b => b.addEventListener('click', () => {
+                    const w = woerter.find(x => x.id === b.dataset.ware);
+                    if (!w || !laufend) return;
+                    if (!b.classList.contains('benutzt')) hinweise++;
+                    b.classList.add('benutzt'); b.blur();
+                    ctx.fuehreZu(w.hotspot);
+                }));
                 const ezBox = document.createElement('div');
                 ezBox.className = 'gram-box';
                 ezBox.hidden = true;
                 q('.einkaufszettel ul').after(ezBox);
                 ctx.tafel.querySelectorAll('.ez-ru').forEach(b => G.satz(b, b.dataset.text, { box: ezBox }));
-                // Handschrift: Betonung selbst zeichnen (auch in der Überschrift)
-                ctx.tafel.querySelectorAll('.ez-ru, .ez-titel').forEach(G.betonungMalen);
                 q('#ez-uebersetzen').addEventListener('click', () => {
                     if (!uebersetzt) hinweise++;
                     uebersetzt = true;
@@ -101,6 +108,7 @@
 
             function aktualisieren() {
                 zeichneKorb();
+                if (ctx.raum3d) ctx.raum3d.korb(korb, wer.liste);       // im 3D-Raum: der Korb in der Hand füllt sich
                 hinweis(null);
                 q('#pruefen').disabled = !Object.values(korb).some(n => n > 0);
             }
@@ -132,6 +140,7 @@
                     return;
                 }
                 korb[w.id] = (korb[w.id] || 0) + 1;
+                ctx.entmarkiere('tipp');
                 ctx.markiere(hsId, 'richtig', 400);
                 plusEins(e, p.bild);
                 aktualisieren();

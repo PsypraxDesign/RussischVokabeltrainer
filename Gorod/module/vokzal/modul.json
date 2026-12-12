@@ -12,11 +12,17 @@
     "fahrplan",
     "fahrkarte",
     "zug",
+    "durchsagen",
     "wege"
   ],
   "grafik": {
     "aussen": "grafik/aussen.svg",
-    "innen": "grafik/innen.svg"
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🚆",
+      "text": "Der Bahnhof wird aufgebaut …"
+    }
   },
   "farbe": "#b8392b",
   "breite": 270

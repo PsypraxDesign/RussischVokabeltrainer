@@ -1,5 +1,899 @@
 {
  "entdecken_hinweis": "Was gibt es am Bahnhof? Tippe auf den Zug, die Kasse, die Uhr …",
+ "umgebung": [
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Boden, der Fußboden",
+   "genus": "m",
+   "satz": "Пол в за́ле чи́стый.",
+   "hinweis": "на полу́ – auf dem Boden (Sonderendung -у)"
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "Стена́ высо́кая.",
+   "hinweis": "на стене́ – an der Wand"
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke",
+   "genus": "m",
+   "satz": "Ла́мпы вися́т под потолко́м.",
+   "hinweis": "на потолке́ – an der Decke (das о fällt aus)"
+  },
+  {
+   "id": "lyustra",
+   "ru": "лю́стра",
+   "de": "der Kronleuchter",
+   "genus": "f",
+   "satz": "В за́ле виси́т больша́я лю́стра."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "В за́ле больши́е о́кна.",
+   "hinweis": "Mehrzahl: о́кна – die Betonung wandert nach vorn"
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Дверь в зал откры́та.",
+   "hinweis": "weiblich, obwohl auf -ь: э́та дверь"
+  },
+  {
+   "id": "vykhod",
+   "ru": "вы́ход",
+   "de": "der Ausgang",
+   "genus": "m",
+   "satz": "Вы́ход в го́род – напра́во.",
+   "hinweis": "на вы́ходе – am Ausgang (Schild: ВЫХОД В ГОРОД)"
+  },
+  {
+   "id": "arka",
+   "ru": "а́рка",
+   "de": "der Torbogen, der Durchgang",
+   "genus": "f",
+   "satz": "Че́рез а́рку мо́жно пройти́ на перро́н."
+  },
+  {
+   "id": "ukazatel",
+   "ru": "указа́тель",
+   "de": "der Wegweiser",
+   "genus": "m",
+   "satz": "Указа́тель пока́зывает доро́гу к поезда́м.",
+   "hinweis": "endet auf -ь und ist männlich (Plural: указа́тели)"
+  },
+  {
+   "id": "okoshko",
+   "ru": "око́шко",
+   "de": "das Schalterfenster",
+   "genus": "n",
+   "satz": "В око́шке продаю́т биле́ты.",
+   "hinweis": "Verkleinerungsform von окно́ – das kleine Fenster"
+  },
+  {
+   "id": "kolonna",
+   "ru": "коло́нна",
+   "de": "die Säule",
+   "genus": "f",
+   "satz": "Коло́нна стои́т в за́ле."
+  },
+  {
+   "id": "gromkogovoritel",
+   "ru": "громкоговори́тель",
+   "de": "der Lautsprecher",
+   "genus": "m",
+   "satz": "Из громкоговори́теля слы́шен го́лос.",
+   "hinweis": "endet auf -ь und ist männlich; из + Genitiv: из громкоговори́теля"
+  },
+  {
+   "id": "urna",
+   "ru": "у́рна",
+   "de": "der Abfalleimer",
+   "genus": "f",
+   "satz": "У́рна стои́т у скаме́йки.",
+   "hinweis": "му́сор – der Müll"
+  },
+  {
+   "id": "chemodan",
+   "ru": "чемода́н",
+   "de": "der Koffer",
+   "genus": "m",
+   "satz": "Чемода́н тяжёлый.",
+   "hinweis": "с чемода́ном – mit dem Koffer"
+  },
+  {
+   "id": "sumka",
+   "ru": "су́мка",
+   "de": "die Tasche",
+   "genus": "f",
+   "satz": "Су́мка лежи́т на скаме́йке."
+  },
+  {
+   "id": "passazhirka",
+   "ru": "пассажи́рка",
+   "de": "die Reisende",
+   "genus": "f",
+   "satz": "Пассажи́рка ждёт по́езд.",
+   "hinweis": "männlich: пассажи́р"
+  },
+  {
+   "id": "kiosk",
+   "ru": "кио́ск",
+   "de": "der Kiosk",
+   "genus": "m",
+   "satz": "В кио́ске продаю́т чай и пирожки́.",
+   "hinweis": "в кио́ске – im Kiosk"
+  },
+  {
+   "id": "prodavshchitsa",
+   "ru": "продавщи́ца",
+   "de": "die Verkäuferin",
+   "genus": "f",
+   "satz": "Продавщи́ца продаёт чай и пирожки́.",
+   "hinweis": "männlich: продаве́ц"
+  },
+  {
+   "id": "samovar",
+   "ru": "самова́р",
+   "de": "der Samowar",
+   "genus": "m",
+   "satz": "На столе́ стои́т самова́р."
+  },
+  {
+   "id": "rastenie",
+   "ru": "расте́ние",
+   "de": "die Pflanze",
+   "genus": "n",
+   "satz": "Расте́ние стои́т у окна́.",
+   "hinweis": "Mehrzahl: расте́ния"
+  },
+  {
+   "id": "plakat",
+   "ru": "плака́т",
+   "de": "das Plakat",
+   "genus": "m",
+   "satz": "На плака́те нарисо́ван по́езд."
+  },
+  {
+   "id": "zal_ozhidaniya",
+   "ru": "зал ожида́ния",
+   "de": "der Wartesaal",
+   "genus": "m",
+   "satz": "В за́ле ожида́ния тепло́.",
+   "hinweis": "Das zweite Wort steht im Genitiv: зал ожида́ния"
+  },
+  {
+   "id": "karta",
+   "ru": "ка́рта",
+   "de": "die Landkarte",
+   "genus": "f",
+   "satz": "На ка́рте мо́жно найти́ Москву́.",
+   "hinweis": "Streckenkarte an der Wand; ка́рта heißt auch die Spielkarte"
+  },
+  {
+   "id": "perron",
+   "ru": "перро́н",
+   "de": "der Bahnsteig (draußen, der Boden)",
+   "genus": "m",
+   "satz": "Перро́н широ́кий и чи́стый.",
+   "hinweis": "bedeutet dasselbe wie платфо́рма"
+  },
+  {
+   "id": "naves",
+   "ru": "наве́с",
+   "de": "das Vordach",
+   "genus": "m",
+   "satz": "Наве́с защища́ет от дождя́."
+  },
+  {
+   "id": "stolb",
+   "ru": "столб",
+   "de": "der Pfosten, der Mast",
+   "genus": "m",
+   "satz": "Теле́жка стои́т у столба́.",
+   "hinweis": "Plural: столбы́"
+  },
+  {
+   "id": "fonar",
+   "ru": "фона́рь",
+   "de": "die Laterne",
+   "genus": "m",
+   "satz": "Фона́рь гори́т но́чью.",
+   "hinweis": "endet auf -ь und ist männlich"
+  },
+  {
+   "id": "relsy",
+   "ru": "ре́льсы",
+   "de": "die Schienen",
+   "genus": "pl",
+   "satz": "Ре́льсы блестя́т на со́лнце.",
+   "hinweis": "Einzahl: рельс (männlich)"
+  },
+  {
+   "id": "nebo",
+   "ru": "не́бо",
+   "de": "der Himmel",
+   "genus": "n",
+   "satz": "Не́бо си́нее."
+  },
+  {
+   "id": "koleso",
+   "ru": "колесо́",
+   "de": "das Rad",
+   "genus": "n",
+   "satz": "Колесо́ по́езда большо́е.",
+   "hinweis": "Mehrzahl: колёса – die Betonung wandert"
+  },
+  {
+   "id": "nomer",
+   "ru": "но́мер",
+   "de": "die Nummer",
+   "genus": "m",
+   "satz": "Ваго́н но́мер семь.",
+   "hinweis": "ваго́н но́мер семь – die Zahl bleibt im Nominativ; Mehrzahl: номера́"
+  },
+  {
+   "id": "telezhka",
+   "ru": "теле́жка",
+   "de": "der Gepäckkarren",
+   "genus": "f",
+   "satz": "Теле́жка с чемода́нами стои́т у ваго́на."
+  },
+  {
+   "id": "golub",
+   "ru": "го́лубь",
+   "de": "die Taube",
+   "genus": "m",
+   "satz": "Го́лубь сиди́т на наве́се.",
+   "hinweis": "endet auf -ь und ist männлich; Mehrzahl: го́луби"
+  }
+ ],
+ "durchsagen": {
+  "titel": "ОТПРАВЛЕНИЕ",
+  "titel_de": "Abfahrt",
+  "stufe_titel": "Durchsagen am Bahnhof",
+  "spalten": [
+   "Вре́мя",
+   "По́езд",
+   "Куда́",
+   "Путь",
+   "Примеча́ние"
+  ],
+  "klassen": {
+   "ОПАЗДЫВАЕТ НА 20 МИН": "spaet",
+   "ОПАЗДЫВАЕТ НА 15 МИН": "spaet",
+   "ОПАЗДЫВАЕТ НА 40 МИН": "spaet",
+   "ОТМЕНЁН": "aus",
+   "ПОСАДКА": "los",
+   "ОТПРАВЛЯЕТСЯ": "los",
+   "ПОДАЁТСЯ": "los",
+   "ПУТЬ ИЗМЕНЁН": "neu"
+  },
+  "stimme_ersatz": [],
+  "fluege": [
+   {
+    "id": "z1",
+    "nr": "002",
+    "ziel": "МОСКВА",
+    "zeit": "08:15",
+    "gate": 1,
+    "status": "ПО РАСПИСАНИЮ"
+   },
+   {
+    "id": "z2",
+    "nr": "018",
+    "ziel": "С.-ПЕТЕРБУРГ",
+    "zeit": "09:40",
+    "gate": 3,
+    "status": "ПОСАДКА"
+   },
+   {
+    "id": "z3",
+    "nr": "102",
+    "ziel": "КАЗАНЬ",
+    "zeit": "10:25",
+    "gate": 5,
+    "status": "ПО РАСПИСАНИЮ"
+   },
+   {
+    "id": "z4",
+    "nr": "058",
+    "ziel": "СОЧИ",
+    "zeit": "12:50",
+    "gate": 2,
+    "status": "ОПАЗДЫВАЕТ НА 20 МИН"
+   },
+   {
+    "id": "z5",
+    "nr": "064",
+    "ziel": "Н. НОВГОРОД",
+    "zeit": "14:05",
+    "gate": 4,
+    "status": "ПО РАСПИСАНИЮ"
+   },
+   {
+    "id": "z6",
+    "nr": "076",
+    "ziel": "ЯРОСЛАВЛЬ",
+    "zeit": "16:30",
+    "gate": 6,
+    "status": "ОПАЗДЫВАЕТ НА 15 МИН"
+   },
+   {
+    "id": "z7",
+    "nr": "001",
+    "ziel": "ВЛАДИВОСТОК",
+    "zeit": "18:45",
+    "gate": 7,
+    "status": "ПО РАСПИСАНИЮ"
+   },
+   {
+    "id": "z8",
+    "nr": "090",
+    "ziel": "ЕКАТЕРИНБУРГ",
+    "zeit": "21:10",
+    "gate": 8,
+    "status": "ПО РАСПИСАНИЮ"
+   }
+  ],
+  "ansagen": [
+   {
+    "id": "msk_posadka",
+    "flug": "z1",
+    "status": {
+     "text": "ПОСАДКА"
+    },
+    "ru": "Уважа́емые пассажи́ры! Начина́ется поса́дка на по́езд но́мер два до Москвы́. По́езд стои́т на пе́рвом пути́.",
+    "de": "Sehr geehrte Fahrgäste! Das Einsteigen in den Zug Nummer zwei nach Moskau beginnt. Der Zug steht auf dem ersten Gleis.",
+    "fragen": [
+     {
+      "text": "На како́й по́езд начина́ется поса́дка?",
+      "de": "Für welchen Zug beginnt das Einsteigen?",
+      "richtig": {
+       "text": "На по́езд но́мер два.",
+       "de": "Auf Zug Nummer zwei."
+      },
+      "falsch": [
+       {
+        "text": "На по́езд но́мер пять.",
+        "hinweis": "пять = fünf. Angesagt war два – zwei."
+       },
+       {
+        "text": "На по́езд но́мер двух.",
+        "hinweis": "Nach но́мер steht die Zahl im Nominativ: но́мер два."
+       }
+      ]
+     },
+     {
+      "text": "Где стои́т по́езд?",
+      "de": "Wo steht der Zug?",
+      "richtig": {
+       "text": "На пе́рвом пути́.",
+       "de": "Auf dem ersten Gleis."
+      },
+      "falsch": [
+       {
+        "text": "На пе́рвом путе́.",
+        "hinweis": "Der Präpositiv von путь ist пути́ (unregelmäßig), nicht путе́."
+       },
+       {
+        "text": "В пе́рвом пути́.",
+        "hinweis": "Bei Gleisen steht на: на пе́рвом пути́. в пути́ heißt „unterwegs“."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "spb_otpravlenie",
+    "flug": "z2",
+    "status": {
+     "text": "ОТПРАВЛЯЕТСЯ"
+    },
+    "ru": "Внима́ние! До отправле́ния по́езда но́мер восемна́дцать до Санкт-Петербу́рга остаётся пять мину́т. Провожа́ющих про́сим вы́йти из ваго́нов.",
+    "de": "Achtung! Bis zur Abfahrt des Zuges Nummer achtzehn nach Sankt Petersburg bleiben noch fünf Minuten. Begleitpersonen bitten wir, aus den Waggons zu steigen.",
+    "fragen": [
+     {
+      "text": "Ско́лько мину́т остаётся до отправле́ния?",
+      "de": "Wie viele Minuten bleiben bis zur Abfahrt?",
+      "richtig": {
+       "text": "Пять мину́т.",
+       "de": "Fünf Minuten."
+      },
+      "falsch": [
+       {
+        "text": "Пять мину́ты.",
+        "hinweis": "Nach пять steht der Genitiv Plural: пять мину́т."
+       },
+       {
+        "text": "Пятна́дцать мину́т.",
+        "hinweis": "пятна́дцать = fünfzehn. Angesagt waren fünf Minuten: пять мину́т."
+       }
+      ]
+     },
+     {
+      "text": "Кого́ про́сят вы́йти из ваго́нов?",
+      "de": "Wen bittet man, aus den Waggons zu steigen?",
+      "richtig": {
+       "text": "Провожа́ющих.",
+       "de": "Die Begleitpersonen."
+      },
+      "falsch": [
+       {
+        "text": "Пассажи́ров.",
+        "hinweis": "Gemeint sind nicht die Reisenden, sondern die Begleitpersonen: провожа́ющих."
+       },
+       {
+        "text": "Провожа́ющие.",
+        "hinweis": "Belebt im Akkusativ wie im Genitiv: провожа́ющих (кого́?)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "kazan_put",
+    "flug": "z3",
+    "status": {
+     "text": "ПУТЬ ИЗМЕНЁН",
+     "gate": 9
+    },
+    "ru": "Внима́ние! По́езд но́мер сто два до Каза́ни отпра́вится с девя́того пути́, а не с пя́того.",
+    "de": "Achtung! Der Zug Nummer hundertzwei nach Kasan fährt von Gleis neun ab, nicht von Gleis fünf.",
+    "fragen": [
+     {
+      "text": "С како́го пути́ отпра́вится по́езд до Каза́ни?",
+      "de": "Von welchem Gleis fährt der Zug nach Kasan ab?",
+      "richtig": {
+       "text": "С девя́того пути́.",
+       "de": "Von Gleis neun."
+      },
+      "falsch": [
+       {
+        "text": "С пя́того пути́.",
+        "hinweis": "Das ist das alte Gleis. Neu ist es: с девя́того пути́."
+       },
+       {
+        "text": "С девя́того путь.",
+        "hinweis": "Nach с steht der Genitiv: пути́."
+       }
+      ]
+     },
+     {
+      "text": "С како́го пути́ отправля́лся по́езд ра́ньше?",
+      "de": "Von welchem Gleis fuhr der Zug früher ab?",
+      "richtig": {
+       "text": "С пя́того пути́.",
+       "de": "Von Gleis fünf."
+      },
+      "falsch": [
+       {
+        "text": "С девя́того пути́.",
+        "hinweis": "Das ist das neue Gleis: с девя́того пути́."
+       },
+       {
+        "text": "С пя́тый пути́.",
+        "hinweis": "Nach с steht der Genitiv: пя́того пути́ (Ordnungszahl)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sochi_opozdanie",
+    "flug": "z4",
+    "status": {
+     "text": "ОПАЗДЫВАЕТ НА 40 МИН",
+     "zeit": "13:30"
+    },
+    "ru": "Уважа́емые пассажи́ры! По́езд но́мер пятьдеся́т во́семь до Со́чи опа́здывает на со́рок мину́т. Прино́сим извине́ния за неудо́бства.",
+    "de": "Sehr geehrte Fahrgäste! Der Zug Nummer achtundfünfzig nach Sotschi hat vierzig Minuten Verspätung. Wir bitten um Entschuldigung für die Unannehmlichkeiten.",
+    "fragen": [
+     {
+      "text": "На ско́лько мину́т опа́здывает по́езд до Со́чи?",
+      "de": "Um wie viele Minuten hat der Zug nach Sotschi Verspätung?",
+      "richtig": {
+       "text": "На со́рок мину́т.",
+       "de": "Vierzig Minuten."
+      },
+      "falsch": [
+       {
+        "text": "На со́рок мину́ты.",
+        "hinweis": "Nach 40 steht der Genitiv Plural: со́рок мину́т."
+       },
+       {
+        "text": "На четы́рнадцать мину́т.",
+        "hinweis": "четы́рнадцать = vierzehn. Angesagt waren со́рок – vierzig."
+       }
+      ]
+     },
+     {
+      "text": "До како́го го́рода идёт по́езд но́мер пятьдеся́т во́семь?",
+      "de": "Bis zu welcher Stadt fährt der Zug Nummer achtundfünfzig?",
+      "richtig": {
+       "text": "До Со́чи.",
+       "de": "Bis Sotschi."
+      },
+      "falsch": [
+       {
+        "text": "До Каза́ни.",
+        "hinweis": "Nach Kasan fährt ein anderer Zug. Angesagt war: до Со́чи."
+       },
+       {
+        "text": "Из Со́чи.",
+        "hinweis": "из Со́чи heißt „aus Sotschi“. Der Zug fährt dorthin: до Со́чи."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "nn_otmena",
+    "flug": "z5",
+    "status": {
+     "text": "ОТМЕНЁН"
+    },
+    "ru": "Внима́ние! По́езд но́мер шестьдеся́т четы́ре до Ни́жнего Но́вгорода отменён по техни́ческим причи́нам.",
+    "de": "Achtung! Der Zug Nummer vierundsechzig nach Nischni Nowgorod ist aus technischen Gründen gestrichen.",
+    "fragen": [
+     {
+      "text": "Что с по́ездом до Ни́жнего Но́вгорода?",
+      "de": "Was ist mit dem Zug nach Nischni Nowgorod?",
+      "richtig": {
+       "text": "Он отменён.",
+       "de": "Er ist gestrichen."
+      },
+      "falsch": [
+       {
+        "text": "Он опа́здывает.",
+        "hinweis": "опа́здывает heißt „hat Verspätung“. Angesagt war отменён – er fällt aus."
+       },
+       {
+        "text": "Она́ отменена́.",
+        "hinweis": "по́езд ist männlich: он отменён."
+       }
+      ]
+     },
+     {
+      "text": "По каки́м причи́нам по́езд отменён?",
+      "de": "Aus welchen Gründen ist der Zug gestrichen?",
+      "richtig": {
+       "text": "По техни́ческим причи́нам.",
+       "de": "Aus technischen Gründen."
+      },
+      "falsch": [
+       {
+        "text": "Из-за плохо́й пого́ды.",
+        "hinweis": "Das heißt „wegen schlechten Wetters“. Angesagt waren technische Gründe: по техни́ческим причи́нам."
+       },
+       {
+        "text": "По техни́ческие причи́ны.",
+        "hinweis": "по + Dativ Plural: по техни́ческим причи́нам."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "yar_vovremya",
+    "flug": "z6",
+    "status": {
+     "text": "ПО РАСПИСАНИЮ"
+    },
+    "ru": "Уважа́емые пассажи́ры! По́езд но́мер се́мьдесят шесть до Яросла́вля отпра́вится по расписа́нию, в шестна́дцать три́дцать.",
+    "de": "Sehr geehrte Fahrgäste! Der Zug Nummer sechsundsiebzig nach Jaroslawl fährt planmäßig um sechzehn Uhr dreißig ab.",
+    "fragen": [
+     {
+      "text": "Идёт ли по́езд до Яросла́вля по расписа́нию?",
+      "de": "Fährt der Zug nach Jaroslawl planmäßig?",
+      "richtig": {
+       "text": "Да, по расписа́нию.",
+       "de": "Ja, pünktlich."
+      },
+      "falsch": [
+       {
+        "text": "Нет, он опа́здывает.",
+        "hinweis": "Angesagt war: по расписа́нию – er ist pünktlich."
+       },
+       {
+        "text": "Да, по расписа́ние.",
+        "hinweis": "по + Dativ: по расписа́нию."
+       }
+      ]
+     },
+     {
+      "text": "Во ско́лько отпра́вится по́езд до Яросла́вля?",
+      "de": "Um wie viel Uhr fährt der Zug nach Jaroslawl ab?",
+      "richtig": {
+       "text": "В шестна́дцать три́дцать.",
+       "de": "Um sechzehn Uhr dreißig."
+      },
+      "falsch": [
+       {
+        "text": "В шестна́дцать пятна́дцать.",
+        "hinweis": "Angesagt war 16:30 – шестна́дцать три́дцать."
+       },
+       {
+        "text": "На шестна́дцать три́дцать.",
+        "hinweis": "Uhrzeiten stehen mit в: в шестна́дцать три́дцать."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "vlad_podacha",
+    "flug": "z7",
+    "status": {
+     "text": "ПОДАЁТСЯ"
+    },
+    "ru": "Уважа́емые пассажи́ры! На седьмо́й путь подаётся по́езд но́мер оди́н до Владивосто́ка. Нумера́ция ваго́нов начина́ется с головы́ по́езда.",
+    "de": "Sehr geehrte Fahrgäste! Auf das siebte Gleis wird der Zug Nummer eins nach Wladiwostok bereitgestellt. Die Nummerierung der Waggons beginnt am Kopf des Zuges.",
+    "fragen": [
+     {
+      "text": "На како́й путь подаётся по́езд?",
+      "de": "Auf welches Gleis wird der Zug bereitgestellt?",
+      "richtig": {
+       "text": "На седьмо́й путь.",
+       "de": "Auf Gleis sieben."
+      },
+      "falsch": [
+       {
+        "text": "На шесто́й путь.",
+        "hinweis": "шесто́й = sechster. Angesagt war седьмо́й – der siebte."
+       },
+       {
+        "text": "На седьмо́м пути́.",
+        "hinweis": "Wohin? на + Akkusativ: на седьмо́й путь. На + Präpositiv (wo?) passt hier nicht."
+       }
+      ]
+     },
+     {
+      "text": "С чего́ начина́ется нумера́ция ваго́нов?",
+      "de": "Womit beginnt die Nummerierung der Waggons?",
+      "richtig": {
+       "text": "С головы́ по́езда.",
+       "de": "Vom Kopf des Zuges an (vorn)."
+      },
+      "falsch": [
+       {
+        "text": "С хвоста́ по́езда.",
+        "hinweis": "Das ist das Ende des Zuges. Angesagt war голова́ – der Kopf."
+       },
+       {
+        "text": "С голова́ по́езда.",
+        "hinweis": "с + Genitiv: с головы́ по́езда."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pribytie",
+    "ru": "Внима́ние! На второ́й путь прибыва́ет по́езд из Ми́нска. Бу́дьте осторо́жны: отойди́те от кра́я платфо́рмы.",
+    "de": "Achtung! Auf das zweite Gleis kommt der Zug aus Minsk. Seien Sie vorsichtig: treten Sie vom Bahnsteigrand zurück.",
+    "fragen": [
+     {
+      "text": "Куда́ прибыва́ет по́езд из Ми́нска?",
+      "de": "Auf welches Gleis kommt der Zug aus Minsk?",
+      "richtig": {
+       "text": "На второ́й путь.",
+       "de": "Auf Gleis zwei."
+      },
+      "falsch": [
+       {
+        "text": "На второ́м пути́.",
+        "hinweis": "Wohin? на + Akkusativ: на второ́й путь. На второ́м пути́ wäre „auf dem Gleis“ (wo?)."
+       },
+       {
+        "text": "Со второ́го пути́.",
+        "hinweis": "со второ́го пути́ heißt „von Gleis zwei“ – so fährt ein Zug ab. Dieser Zug kommt an: на второ́й путь."
+       }
+      ]
+     },
+     {
+      "text": "Что на́до сде́лать пассажи́рам?",
+      "de": "Was sollen die Fahrgäste tun?",
+      "richtig": {
+       "text": "Отойти́ от кра́я платфо́рмы.",
+       "de": "Vom Bahnsteigrand zurücktreten."
+      },
+      "falsch": [
+       {
+        "text": "Подойти́ к кра́ю платфо́рмы.",
+        "hinweis": "подойти́ heißt herantreten. Angesagt war отойти́ – zurücktreten."
+       },
+       {
+        "text": "Пойти́ на платфо́рму.",
+        "hinweis": "пойти́ на платфо́рму = auf den Bahnsteig gehen. Angesagt war: отойти́ от кра́я – vom Rand zurücktreten."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "veshchi",
+    "ru": "Уважа́емые пассажи́ры! Не оставля́йте свои́ ве́щи без присмо́тра.",
+    "de": "Sehr geehrte Fahrgäste! Lassen Sie Ihre Sachen nicht unbeaufsichtigt.",
+    "fragen": [
+     {
+      "text": "Что нельзя́ оставля́ть без присмо́тра?",
+      "de": "Was darf man nicht unbeaufsichtigt lassen?",
+      "richtig": {
+       "text": "Свои́ ве́щи.",
+       "de": "Die eigenen Sachen."
+      },
+      "falsch": [
+       {
+        "text": "Свою́ вещь.",
+        "hinweis": "свою́ вещь = die eigene Sache (Einzahl). Angesagt war die Mehrzahl: свои́ ве́щи."
+       },
+       {
+        "text": "Свои́х дете́й.",
+        "hinweis": "свои́х дете́й = die eigenen Kinder. Angesagt waren die Sachen: свои́ ве́щи."
+       }
+      ]
+     },
+     {
+      "text": "Без чего́ нельзя́ оставля́ть ве́щи?",
+      "de": "Ohne was darf man die Sachen nicht lassen?",
+      "richtig": {
+       "text": "Без присмо́тра.",
+       "de": "Ohne Aufsicht."
+      },
+      "falsch": [
+       {
+        "text": "Без присмо́тр.",
+        "hinweis": "Nach без steht der Genitiv: присмо́тра."
+       },
+       {
+        "text": "Без присмо́тре.",
+        "hinweis": "без + Genitiv: присмо́тра. Der Präpositiv passt nur nach в und на."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "kassy",
+    "ru": "Биле́тные ка́ссы нахо́дятся в гла́вном за́ле вокза́ла. Ка́ссы рабо́тают круглосу́точно.",
+    "de": "Die Fahrkartenschalter befinden sich in der Haupthalle des Bahnhofs. Die Schalter sind rund um die Uhr geöffnet.",
+    "fragen": [
+     {
+      "text": "Где нахо́дятся биле́тные ка́ссы?",
+      "de": "Wo befinden sich die Fahrkartenschalter?",
+      "richtig": {
+       "text": "В гла́вном за́ле вокза́ла.",
+       "de": "In der Haupthalle des Bahnhofs."
+      },
+      "falsch": [
+       {
+        "text": "В гла́вный зал вокза́ла.",
+        "hinweis": "Wo? в + Präpositiv: в гла́вном за́ле. В + Akkusativ wäre „wohin“."
+       },
+       {
+        "text": "В гла́вном за́ла вокза́ла.",
+        "hinweis": "Präpositiv von зал: в за́ле, nicht за́ла."
+       }
+      ]
+     },
+     {
+      "text": "Когда́ рабо́тают ка́ссы?",
+      "de": "Wann sind die Schalter geöffnet?",
+      "richtig": {
+       "text": "Круглосу́точно.",
+       "de": "Rund um die Uhr."
+      },
+      "falsch": [
+       {
+        "text": "По вто́рникам.",
+        "hinweis": "Angesagt war круглосу́точно – rund um die Uhr."
+       },
+       {
+        "text": "Круглосу́точные.",
+        "hinweis": "Das ist das Adjektiv. Die Antwort auf „Wann?“ ist das Adverb: круглосу́точно."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "vstrecha",
+    "ru": "Граждани́н Соколо́в, прибы́вший из Каза́ни! Вас ожида́ют у спра́вочного бюро́.",
+    "de": "Herr Sokolow, angekommen aus Kasan! Sie werden an der Auskunft erwartet.",
+    "fragen": [
+     {
+      "text": "Кого́ ожида́ют у спра́вочного бюро́?",
+      "de": "Wen erwartet man am Auskunftsbüro?",
+      "richtig": {
+       "text": "Граждани́на Соколо́ва.",
+       "de": "Herrn Sokolow (граждани́н = Bürger, amtliche Anrede)."
+      },
+      "falsch": [
+       {
+        "text": "Граждани́н Соколо́в.",
+        "hinweis": "ожида́ть verlangt den Akkusativ (Кого́?). Bei belebten männlichen Wörtern ist er wie der Genitiv: граждани́на Соколо́ва."
+       },
+       {
+        "text": "Гражда́нку Соколо́ву.",
+        "hinweis": "гражда́нка Соколо́ва wäre eine Frau. Gemeint ist ein Mann: граждани́на Соколо́ва."
+       }
+      ]
+     },
+     {
+      "text": "Где вас ожида́ют?",
+      "de": "Wo erwartet man Sie?",
+      "richtig": {
+       "text": "У спра́вочного бюро́.",
+       "de": "An der Auskunft."
+      },
+      "falsch": [
+       {
+        "text": "В спра́вочное бюро́.",
+        "hinweis": "Wo? → у + Genitiv: у спра́вочного бюро́. В + Akkusativ wäre „wohin“."
+       },
+       {
+        "text": "У спра́вочное бюро́.",
+        "hinweis": "у verlangt den Genitiv: у спра́вочного бюро́. бюро́ bleibt unverändert."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "kurenie",
+    "ru": "Уважа́емые пассажи́ры! На вокза́ле и в поезда́х кури́ть запрещено́.",
+    "de": "Sehr geehrte Fahrgäste! Im Bahnhof und in den Zügen ist Rauchen verboten.",
+    "fragen": [
+     {
+      "text": "Где нельзя́ кури́ть?",
+      "de": "Wo darf man nicht rauchen?",
+      "richtig": {
+       "text": "На вокза́ле и в поезда́х.",
+       "de": "Am Bahnhof und in den Zügen."
+      },
+      "falsch": [
+       {
+        "text": "На вокза́ла и в поезда́х.",
+        "hinweis": "Wo? на + Präpositiv: на вокза́ле."
+       },
+       {
+        "text": "На вокза́ле и в по́езд.",
+        "hinweis": "Wo? в + Präpositiv Plural: в поезда́х."
+       }
+      ]
+     },
+     {
+      "text": "Что запрещено́?",
+      "de": "Was ist verboten?",
+      "richtig": {
+       "text": "Кури́ть.",
+       "de": "Rauchen."
+      },
+      "falsch": [
+       {
+        "text": "Есть.",
+        "hinweis": "есть = essen. Verboten ist кури́ть – rauchen."
+       },
+       {
+        "text": "Спать.",
+        "hinweis": "спать = schlafen. Verboten ist кури́ть – rauchen."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
  "woerter": [
   {
    "id": "vokzal",
@@ -12657,6 +13551,12 @@
     "titel": "Im Zug",
     "zettel_titel": "Deine Fahrt",
     "geschafft": "Du sitzt im Zug – счастли́вого пути́!",
+    "danach": {
+     "modul": "poezd",
+     "knopf": "🚆 Einsteigen – в ваго́н",
+     "ru": "Я сажу́сь в по́езд.",
+     "de": "Ich steige in den Zug."
+    },
     "start": "bahnsteig",
     "knoten": {
      "bahnsteig": {

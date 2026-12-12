@@ -12,6 +12,11 @@
     const G = Gorod;
     let THREE = null;
     let beenden = null;
+    // Je Aufbau neu gefüllt (baueStadt setzt sie zurück):
+    let NACHT = [];             // was am Abend leuchtet: { m: Material, eig: Eigenschaft, tag, nacht }
+    let FAHNEN = [];            // Fahnen, die im Wind wehen
+    let zifferblatt = null;     // gemeinsames Zifferblatt aller Turmuhren (zeigt Moskauer Zeit)
+    let bilder = {};            // einmal gemalte Texturen (Ziegel, Dachschuppen, Lichtschein)
 
     // ---------------- Stadtplan ----------------
     // Norden = −z (oben auf der Karte). Kreml im Westen, GUM im Osten, Basilius im Süden,
@@ -94,8 +99,59 @@
 
     // ---------------- Hilfen für Grafik ----------------
     const farbe = (c) => new THREE.Color(c);
-    function mat(c, extra) { return new THREE.MeshLambertMaterial({ color: c, ...extra }); }
-    const gold = () => mat(0xd9a93a, { emissive: 0x3a2800 });
+    // Einfarbige Materialien gibt es je Farbe nur einmal – nur gleiche Materialien lassen sich später
+    // zu einem Netz zusammenfassen (siehe verschmelze). Sie werden deshalb nie nachträglich verändert.
+    function mat(c, extra) {
+        if (extra) return new THREE.MeshLambertMaterial({ color: c, ...extra });
+        return bilder['farbe ' + c] = bilder['farbe ' + c] || new THREE.MeshLambertMaterial({ color: c });
+    }
+    const gold = () => bilder.gold = bilder.gold || mat(0xd9a93a, { emissive: 0x3a2800 });
+    // Fasst die festen Teile einer Gruppe je Material zu einem einzigen Netz zusammen: aus Hunderten
+    // Zeichenaufrufen werden wenige – auf schwachen Rechnern der größte Zeitgewinn. Ausgenommen bleiben
+    // Bewegliches und Anklickbares (userData.einzeln, samt allem darunter), Sprites, Punkte und Instanzen.
+    // Netze mit mehreren Materialien (Hauswände, Mauern) werden nach ihren Materialgruppen aufgeteilt.
+    function verschmelze(wurzel) {
+        wurzel.updateMatrixWorld(true);
+        const zurueck = new THREE.Matrix4().copy(wurzel.matrixWorld).invert(), m4 = new THREE.Matrix4();
+        const FELDER = [['position', 3], ['normal', 3], ['uv', 2]];
+        const sorten = new Map(), weg = [];
+        (function sammle(o) {
+            if (o !== wurzel && o.userData.einzeln) return;
+            if (o.isMesh && !o.isInstancedMesh && !o.children.length && o.geometry.attributes.uv && o.geometry.attributes.normal) {
+                const geo = o.geometry.index ? o.geometry.toNonIndexed() : o.geometry.clone();
+                geo.applyMatrix4(m4.multiplyMatrices(zurueck, o.matrixWorld));
+                const viele = Array.isArray(o.material);
+                (viele ? geo.groups : [{ start: 0, count: geo.attributes.position.count, materialIndex: 0 }]).forEach(gr => {
+                    const m = viele ? o.material[gr.materialIndex] : o.material;
+                    const k = `${m.uuid} ${+o.castShadow}${+o.receiveShadow}`;
+                    if (!sorten.has(k)) sorten.set(k, { m, wirft: o.castShadow, faengt: o.receiveShadow, teile: [] });
+                    sorten.get(k).teile.push(FELDER.map(([name, n]) => geo.attributes[name].array.subarray(gr.start * n, (gr.start + gr.count) * n)));
+                });
+                weg.push(o);
+                return;
+            }
+            o.children.slice().forEach(sammle);
+        })(wurzel);
+        weg.forEach(o => { o.removeFromParent(); o.geometry.dispose(); });
+        sorten.forEach(({ m, wirft, faengt, teile }) => {
+            const geo = new THREE.BufferGeometry();
+            FELDER.forEach(([name, n], f) => {
+                const alle = new Float32Array(teile.reduce((s, t) => s + t[f].length, 0));
+                let ab = 0;
+                teile.forEach(t => { alle.set(t[f], ab); ab += t[f].length; });
+                geo.setAttribute(name, new THREE.BufferAttribute(alle, n));
+            });
+            const netz = new THREE.Mesh(geo, m);
+            netz.castShadow = wirft; netz.receiveShadow = faengt;
+            wurzel.add(netz);
+        });
+    }
+    // Merkt ein Material vor, das am Abend aufleuchtet (Fenster, Laternen, Sterne, Lichterketten)
+    function leuchtet(m, nacht, tag = 0, eig = 'emissiveIntensity') {
+        m[eig] = tag;
+        NACHT.push({ m, eig, tag, nacht });
+        return m;
+    }
     function kiste(w, h, d, material, x = 0, y = 0, z = 0) {
         const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), material);
         m.position.set(x, y + h / 2, z);
@@ -132,7 +188,25 @@
         }
         const geo = new THREE.ExtrudeGeometry(s, { depth: r * 0.25, bevelEnabled: true, bevelThickness: r * 0.08, bevelSize: r * 0.06, bevelSegments: 1 });
         geo.center();
-        return new THREE.Mesh(geo, mat(c, { emissive: leuchten }));
+        const m = new THREE.Mesh(geo, leuchtet(mat(c, { emissive: leuchten }), 2.4, 1));
+        m.userData.einzeln = true;      // dreht sich im Wind
+        return m;
+    }
+    // Lässt ein bemaltes Material am Abend von selbst schimmern – wie angestrahlt, aber ohne Lichtquelle
+    function strahlt(m, staerke = 0.22) { m.emissiveMap = m.map; m.emissive = farbe(0xffffff); return leuchtet(m, staerke); }
+    // Weicher Lichtfleck (für Lichterketten, Sternenschein, Abendsonne und Laternenlicht am Boden)
+    function scheinBild() {
+        return bilder.schein = bilder.schein || leinwand(128, 128, (g) => {
+            const v = g.createRadialGradient(64, 64, 0, 64, 64, 64);
+            v.addColorStop(0, 'rgba(255,255,255,1)'); v.addColorStop(0.35, 'rgba(255,255,255,.55)'); v.addColorStop(1, 'rgba(255,255,255,0)');
+            g.fillStyle = v; g.fillRect(0, 0, 128, 128);
+        });
+    }
+    // Lichthof um einen Stern: am Tag unsichtbar, am Abend ein roter (oder goldener) Schein
+    function lichthof(r, c) {
+        const sp = new THREE.Sprite(leuchtet(new THREE.SpriteMaterial({ map: scheinBild(), color: c, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }), 0.85, 0, 'opacity'));
+        sp.scale.set(r, r, 1);
+        return sp;
     }
     function leinwand(w, h, malen) {
         const c = document.createElement('canvas');
@@ -150,13 +224,17 @@
     }
     // Fassade mit Fensterraster (optional Tür unten in der Mitte)
     function fassade(spalten, reihen, wand, glas = '#9fcde3', tuer = false, rahmen = '#fbf7ef') {
-        return leinwand(64 * spalten, 64 * reihen, (g, w, h) => {
+        const fenster = [];
+        const t = leinwand(64 * spalten, 64 * reihen, (g, w, h) => {
             g.fillStyle = wand; g.fillRect(0, 0, w, h);
             for (let r = 0; r < reihen; r++) for (let s = 0; s < spalten; s++) {
                 if (tuer && r === reihen - 1 && Math.abs(s - (spalten - 1) / 2) < 0.6) continue;
                 const x = s * 64 + 14, y = r * 64 + 12;
                 g.fillStyle = rahmen; g.fillRect(x - 3, y - 3, 42, 46);
                 g.fillStyle = Math.random() < 0.18 ? '#ffe3a0' : glas; g.fillRect(x, y, 36, 40);
+                g.fillStyle = 'rgba(255,255,255,.22)'; g.fillRect(x, y, 36, 5);       // Spiegelung oben
+                g.fillStyle = rahmen; g.fillRect(x + 17, y, 2, 40);                   // Sprosse
+                fenster.push([x, y]);
             }
             if (tuer) {
                 const x = w / 2 - 26;
@@ -164,10 +242,26 @@
                 g.fillStyle = '#d6a446'; g.fillRect(x + 40, h - 30, 5, 5);
             }
         });
+        // Dasselbe Raster bei Nacht: etwa die Hälfte der Fenster ist erleuchtet
+        t.userData.nacht = leinwand(64 * spalten, 64 * reihen, (g, w, h) => {
+            g.fillStyle = '#000'; g.fillRect(0, 0, w, h);
+            fenster.forEach(([x, y]) => {
+                if (Math.random() > 0.5) return;
+                g.fillStyle = ['#ffd98a', '#ffe9b8', '#f2bd62', '#ffdfa6'][Math.random() * 4 | 0]; g.fillRect(x, y, 36, 40);
+                g.fillStyle = '#000'; g.fillRect(x + 17, y, 2, 40);
+            });
+        });
+        return t;
+    }
+    // Wandmaterial; hat die Textur ein Nachtbild, leuchten die Fenster am Abend
+    function wandMat(t) {
+        const m = mat(0xffffff, { map: t });
+        if (t.userData.nacht) { m.emissiveMap = t.userData.nacht; m.emissive = farbe(0xffffff); leuchtet(m, 1); }
+        return m;
     }
     function wandKiste(w, h, d, vorn, seite, dach = '#6b7a86') {
-        const mats = [mat(0xffffff, { map: seite }), mat(0xffffff, { map: seite }), mat(dach), mat(dach),
-            mat(0xffffff, { map: vorn }), mat(0xffffff, { map: seite })];
+        const s = wandMat(seite);
+        const mats = [s, s, mat(dach), mat(dach), wandMat(vorn), s];
         const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mats);
         m.position.y = h / 2; m.castShadow = true; m.receiveShadow = true;
         return m;
@@ -242,21 +336,126 @@
             }
         });
     }
-    function uhrTextur() {
-        return leinwand(256, 256, (g, w) => {
-            const m = w / 2;
-            g.fillStyle = '#1d1d22'; g.beginPath(); g.arc(m, m, 122, 0, 7); g.fill();
-            g.lineWidth = 10; g.strokeStyle = '#d9a93a'; g.stroke();
-            g.fillStyle = '#d9a93a';
-            for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6; g.beginPath(); g.arc(m + Math.sin(a) * 98, m - Math.cos(a) * 98, i % 3 ? 6 : 11, 0, 7); g.fill(); }
-            g.strokeStyle = '#d9a93a'; g.lineCap = 'round';
-            g.lineWidth = 12; g.beginPath(); g.moveTo(m, m); g.lineTo(m + 50, m - 22); g.stroke();
-            g.lineWidth = 8; g.beginPath(); g.moveTo(m, m); g.lineTo(m - 16, m - 84); g.stroke();
+    // Kopfsteinpflaster des Roten Platzes, nahtlos kachelbar. Das Relief ist ins Bild gemalt statt
+    // berechnet (die Sonne steht fest im Südosten): Kanten nach Osten und Süden hell, nach Westen und
+    // Norden dunkel. Das kostet keine Rechenzeit – wichtig für schwache Grafikkarten.
+    function kopfsteinBild() {
+        let saat = 23;
+        const rnd = () => (saat = (saat * 16807) % 2147483647) / 2147483647;
+        const steine = [];
+        for (let z = 0; z < 16; z++) for (let i = 0; i < 8; i++) steine.push([i * 64 + (z % 2) * 32, z * 32, 0.78 + rnd() * 0.36, rnd()]);
+        return leinwand(512, 512, (g) => {
+            g.fillStyle = '#1f2023'; g.fillRect(0, 0, 512, 512);
+            // jeder Stein auch um eine Kachelbreite versetzt: so passt der rechte Rand an den linken
+            steine.forEach(([sx, y, hell, warm]) => [0, -512].forEach(dx => {
+                const x = sx + dx;
+                g.fillStyle = `rgb(${100 * hell + warm * 12 | 0},${98 * hell + warm * 5 | 0},${101 * hell - warm * 6 | 0})`;
+                g.beginPath(); g.roundRect(x + 2, y + 2, 60, 28, 7); g.fill();
+                const v = g.createLinearGradient(x + 2, y + 2, x + 62, y + 30);
+                v.addColorStop(0, 'rgba(0,0,0,.34)'); v.addColorStop(0.3, 'rgba(0,0,0,0)'); v.addColorStop(0.72, 'rgba(255,255,255,0)'); v.addColorStop(1, 'rgba(255,250,235,.2)');
+                g.fillStyle = v; g.beginPath(); g.roundRect(x + 2, y + 2, 60, 28, 7); g.fill();
+                g.fillStyle = 'rgba(255,250,235,.13)'; g.fillRect(x + 57, y + 8, 3, 18); g.fillRect(x + 10, y + 26, 46, 2.5);     // Lichtkanten
+                g.fillStyle = 'rgba(0,0,0,.2)'; g.fillRect(x + 3, y + 7, 3, 18); g.fillRect(x + 9, y + 3, 46, 2.5);               // Schattenkanten
+            }));
         });
+    }
+    // Ziegelmauerwerk im Läuferverband; eine Kachel deckt 8 × 8 Einheiten
+    function ziegelBild() {
+        return bilder.ziegel = bilder.ziegel || leinwand(512, 512, (g) => maleZiegel(g, 512, 32));
+    }
+    function maleZiegel(g, hoehe, reihen) {
+        let saat = 5;
+        const rnd = () => (saat = (saat * 16807) % 2147483647) / 2147483647;
+        g.fillStyle = '#82291f'; g.fillRect(0, 0, 512, hoehe);      // Fugen
+        for (let r = 0; r < reihen; r++) for (let i = 0; i < 16; i++) {
+            const f = 0.89 + rnd() * 0.2, x = i * 32 + (r % 2) * 16;
+            g.fillStyle = `rgb(${Math.min(255, 174 * f) | 0},${59 * f | 0},${47 * f | 0})`;
+            g.fillRect(x + 1, r * 16 + 1, 30, 14);
+            if (x + 32 > 512) g.fillRect(x - 511, r * 16 + 1, 30, 14);
+        }
+    }
+    // Ziegelmaterial für eine Fläche von w × h Einheiten (die Ziegel bleiben überall gleich groß)
+    function ziegelMat(w, h) {
+        const k = `ziegel ${w}×${h}`;
+        return bilder[k] = bilder[k] || mat(0xffffff, { map: wiederholt(ziegelBild(), w / 8, h / 8) });
+    }
+    // Kremlmauer, 8 Einheiten breit und 12 hoch: Ziegel, heller Steingurt unter den Zinnen, unten dunkel verwittert
+    function mauerBild() {
+        return leinwand(512, 768, (g) => {
+            maleZiegel(g, 768, 48);
+            g.fillStyle = '#d8ccba'; g.fillRect(0, 58, 512, 9);
+            g.fillStyle = 'rgba(40,10,5,.35)'; g.fillRect(0, 67, 512, 5);
+            let v = g.createLinearGradient(0, 520, 0, 768);
+            v.addColorStop(0, 'rgba(30,12,8,0)'); v.addColorStop(1, 'rgba(30,12,8,.5)');
+            g.fillStyle = v; g.fillRect(0, 520, 512, 248);
+            v = g.createLinearGradient(0, 0, 0, 60);
+            v.addColorStop(0, 'rgba(255,220,190,.14)'); v.addColorStop(1, 'rgba(255,220,190,0)');
+            g.fillStyle = v; g.fillRect(0, 0, 512, 60);
+            // Regenstreifen unter dem Gurt
+            [[40, 210], [150, 130], [233, 260], [322, 170], [415, 230], [478, 120]].forEach(([x, lang]) => {
+                const s = g.createLinearGradient(0, 70, 0, 70 + lang);
+                s.addColorStop(0, 'rgba(35,12,8,.3)'); s.addColorStop(1, 'rgba(35,12,8,0)');
+                g.fillStyle = s; g.fillRect(x, 70, 9, lang);
+            });
+        });
+    }
+    // Grüne Dachschuppen der Kremltürme
+    function schuppenMat() {
+        if (bilder.schuppen) return bilder.schuppen;
+        const t = leinwand(128, 128, (g) => {
+            g.fillStyle = '#3f6b4a'; g.fillRect(0, 0, 128, 128);
+            for (let r = 0; r < 8; r++) for (let i = -1; i < 4; i++) {
+                const x = i * 32 + (r % 2) * 16 + 16, y = r * 16;
+                g.fillStyle = (r + i) % 3 ? '#467553' : '#3a6345';
+                g.beginPath(); g.moveTo(x - 15, y); g.lineTo(x + 15, y); g.lineTo(x + 15, y + 6); g.arc(x, y + 6, 15, 0, Math.PI); g.closePath(); g.fill();
+                g.strokeStyle = 'rgba(20,45,28,.55)'; g.lineWidth = 2; g.beginPath(); g.arc(x, y + 6, 15, 0, Math.PI); g.stroke();
+            }
+        });
+        t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(6, 4);
+        return bilder.schuppen = mat(0xffffff, { map: t });
+    }
+    // Tor eines Kremlturms: dunkler Bogen in weißem Steinrahmen, darüber eine Ikone
+    function torBild() {
+        return leinwand(256, 384, (g, w, h) => {
+            g.fillStyle = '#e9e2d4'; g.fillRect(0, 0, w, h);
+            g.fillStyle = '#d2c8b6'; g.fillRect(0, 0, 26, h); g.fillRect(w - 26, 0, 26, h); g.fillRect(0, 0, w, 20);
+            g.fillStyle = '#f7f2e8'; g.fillRect(6, 0, 6, h); g.fillRect(w - 20, 0, 6, h);
+            g.fillStyle = '#b9ad98'; g.beginPath(); g.roundRect(48, 122, 160, 262, [80, 80, 0, 0]); g.fill();
+            g.fillStyle = '#1c1412'; g.beginPath(); g.roundRect(62, 138, 132, 246, [66, 66, 0, 0]); g.fill();
+            g.fillStyle = '#3a2a22'; g.fillRect(126, 204, 4, 180);
+            g.fillStyle = '#c9a24a'; g.beginPath(); g.roundRect(98, 34, 60, 72, [30, 30, 4, 4]); g.fill();
+            g.fillStyle = '#7a3b22'; g.beginPath(); g.roundRect(106, 42, 44, 58, [22, 22, 2, 2]); g.fill();
+            g.fillStyle = '#e8c879'; g.beginPath(); g.arc(128, 62, 11, 0, 7); g.fill();
+        });
+    }
+    // Die Turmuhren zeigen die Moskauer Zeit; ein Zifferblatt für alle, am Abend beleuchtet
+    function stelleUhren() {
+        if (!zifferblatt) return;
+        const [std, min] = new Date().toLocaleTimeString('en-GB', { timeZone: 'Europe/Moscow', hour: '2-digit', minute: '2-digit' }).split(':').map(Number);
+        if (min === zifferblatt.minute) return;
+        zifferblatt.minute = min;
+        const g = zifferblatt.g, m = 128;
+        g.clearRect(0, 0, 256, 256);
+        g.fillStyle = '#1d1d22'; g.beginPath(); g.arc(m, m, 122, 0, 7); g.fill();
+        g.lineWidth = 10; g.strokeStyle = '#d9a93a'; g.stroke();
+        g.fillStyle = '#d9a93a';
+        for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6; g.beginPath(); g.arc(m + Math.sin(a) * 98, m - Math.cos(a) * 98, i % 3 ? 6 : 11, 0, 7); g.fill(); }
+        g.lineCap = 'round';
+        const zeiger = (a, lang, breit) => { g.lineWidth = breit; g.beginPath(); g.moveTo(m, m); g.lineTo(m + Math.sin(a) * lang, m - Math.cos(a) * lang); g.stroke(); };
+        zeiger((std % 12 + min / 60) * Math.PI / 6, 56, 13);
+        zeiger(min * Math.PI / 30, 88, 8);
+        g.beginPath(); g.arc(m, m, 9, 0, 7); g.fill();
+        zifferblatt.t.needsUpdate = true;
     }
     // Zifferblätter auf allen vier Seiten eines quadratischen Turms
     function uhren(g, y, halb, r) {
-        const m = mat(0xffffff, { map: uhrTextur() });
+        if (!zifferblatt) {
+            const c = document.createElement('canvas'); c.width = c.height = 256;
+            const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
+            zifferblatt = { g: c.getContext('2d'), t, minute: -1, m: leuchtet(mat(0xffffff, { map: t, emissiveMap: t, emissive: 0xffffff }), 0.9) };
+            stelleUhren();
+        }
+        const m = zifferblatt.m;
         [[0, 0, halb], [Math.PI, 0, -halb], [Math.PI / 2, halb, 0], [-Math.PI / 2, -halb, 0]].forEach(([dreh, x, z]) => {
             const u = new THREE.Mesh(new THREE.CircleGeometry(r, 32), m);
             u.position.set(x * 1.004, y, z * 1.004); u.rotation.y = dreh; g.add(u);
@@ -274,28 +473,53 @@
     }
     function turm(art, sterne) {
         const g = new THREE.Group();
-        const ziegel = mat(ZIEGEL), weiss = mat(0xf1ece2), gruen = mat(0x3f6b4a);
+        const ziegel = mat(ZIEGEL), weiss = mat(0xf1ece2), gruen = schuppenMat();
+        // weiße Ecktürmchen (Fialen) auf einem Gesims
+        const fialen = (halb, y, gr) => [-1, 1].forEach(sx => [-1, 1].forEach(sz =>
+            g.add(kiste(gr, gr * 2.2, gr, weiss, sx * halb, y, sz * halb), kegel(gr * 0.8, gr * 2, 4, weiss, sx * halb, y + gr * 2.2, sz * halb))));
         if (art === 'rund') {
-            g.add(zylinder(6.5, 22, 20, ziegel, 0, 0, 0, 5.9));
-            g.add(zylinder(6.4, 2.6, 20, ziegel, 0, 22, 0));
+            g.add(zylinder(6.5, 22, 20, ziegelMat(40, 22), 0, 0, 0, 5.9));
+            g.add(zylinder(6.75, 0.5, 20, weiss, 0, 21.5, 0));
+            g.add(zylinder(6.9, 2.6, 20, ziegelMat(43, 2.6), 0, 22, 0));
+            for (let i = 0; i < 20; i++) {      // Zinnenkranz
+                const w = i * Math.PI / 10;
+                const z = kiste(1.3, 1.5, 0.7, ziegel, Math.sin(w) * 6.55, 24.6, Math.cos(w) * 6.55); z.rotation.y = w; g.add(z);
+            }
             g.add(kegel(6, 12, 16, gruen, 0, 24.6, 0));
             g.add(zylinder(1.2, 3, 8, ziegel, 0, 36.6, 0), kegel(1.5, 4, 8, gruen, 0, 39.6, 0));
         } else if (art === 'klein') {
-            g.add(kiste(8, 17, 8, ziegel), kiste(8.8, 1, 8.8, weiss, 0, 17, 0));
+            g.add(kiste(8, 17, 8, ziegelMat(8, 17)), kiste(8.8, 1, 8.8, weiss, 0, 17, 0));
+            fialen(3.7, 18, 0.8);
             g.add(kegel(6.2, 11, 4, gruen, 0, 18, 0));
         } else {      // Spasskaja, Nikolskaja und weitere Türme mit Rubinstern
             const spass = art === 'spasskaja', b = spass ? 13 : 10, h1 = spass ? 22 : 20;
-            g.add(kiste(b, h1, b, ziegel));
-            if (art !== 'stern') g.add(kiste(0.3, 8, 4.6, mat(0x2a1d18), b / 2, 0, 0));    // Tor zum Platz
+            g.add(kiste(b, h1, b, ziegelMat(b, h1)));
+            g.add(kiste(b + 0.5, 1.4, b + 0.5, mat(0xd8ccba)));                       // Steinsockel
+            if (art !== 'stern') {      // Tor zum Platz
+                const tor = new THREE.Mesh(new THREE.PlaneGeometry(6.4, 9.6), mat(0xffffff, { map: torBild() }));
+                tor.position.set(b / 2 + 0.3, 4.8, 0); tor.rotation.y = Math.PI / 2; g.add(tor);
+            }
             g.add(kiste(b + 0.6, 1, b + 0.6, weiss, 0, h1, 0));
+            fialen(b / 2 - 0.5, h1 + 1, spass ? 1.2 : 1);
             const b2 = b - 2, h2 = spass ? 12 : 8;
-            g.add(kiste(b2, h2, b2, spass ? ziegel : weiss, 0, h1 + 1, 0));
-            if (spass) uhren(g, h1 + 1 + h2 / 2, b2 / 2 + 0.02, 3.4);
+            g.add(kiste(b2, h2, b2, spass ? ziegelMat(b2, h2) : weiss, 0, h1 + 1, 0));
+            if (spass) {
+                uhren(g, h1 + 1 + h2 / 2, b2 / 2 + 0.02, 3.4);
+                g.add(kiste(b2 + 0.5, 0.6, b2 + 0.5, weiss, 0, h1 + 1 + h2 - 0.6, 0));
+                fialen(b2 / 2 - 0.3, h1 + 1 + h2, 0.8);
+            }
             const y3 = h1 + 1 + h2, zelt = spass ? 16 : 13, r = spass ? 2.2 : 1.8;
             g.add(zylinder(b2 / 2 - 0.6, 7, 8, weiss, 0, y3, 0, b2 / 2 - 1));
+            // Schallöffnungen der Glockenstube
+            for (let i = 0; i < 8; i++) {
+                const w = i * Math.PI / 4 + Math.PI / 8, a = (b2 / 2 - 0.8) * Math.cos(Math.PI / 8) + 0.03;
+                const o = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 4), mat(0x2a2320));
+                o.position.set(Math.sin(w) * a, y3 + 3.3, Math.cos(w) * a); o.rotation.y = w; g.add(o);
+            }
             g.add(kegel(b2 / 2 - 0.8, zelt, 8, gruen, 0, y3 + 7, 0));
             const st = stern(r, 0xd62a1e, 0x7a0a05);
             st.position.y = y3 + 7 + zelt + r + 0.4; g.add(st); sterne.push(st);
+            const hof = lichthof(r * 7, 0xff3a22); hof.position.y = st.position.y; g.add(hof);
             g.add(zylinder(0.25, 1.4, 6, gold(), 0, y3 + 7 + zelt - 0.6, 0));
         }
         return g;
@@ -313,10 +537,16 @@
     function kreml(szene, hindernisse, sterne) {
         const ziegel = mat(ZIEGEL);
         const { ost, nord, sued, west } = KREML;
-        const zinnen = [];
+        const zinnen = [], mauer = mauerBild(), sockel = mat(0x8a2e25);
         [[ost, nord, ost, sued], [west, sued, ost, sued], [west, nord, ost, nord], [west, nord, west, sued]].forEach(([x1, z1, x2, z2]) => {
             const lang = Math.hypot(x2 - x1, z2 - z1), w = Math.atan2(z2 - z1, x2 - x1);
-            const m = kiste(lang, 12, 4, ziegel); m.position.set((x1 + x2) / 2, 6, (z1 + z2) / 2); m.rotation.y = -w; szene.add(m);
+            // Langseiten gemauert und am Abend sanft angestrahlt
+            const bild = wiederholt(mauer, lang / 8, 1);
+            const seite = leuchtet(mat(0xffffff, { map: bild, emissiveMap: bild, emissive: 0xffffff }), 0.3);
+            const m = new THREE.Mesh(new THREE.BoxGeometry(lang, 12, 4), [ziegel, ziegel, ziegel, ziegel, seite, seite]);
+            m.castShadow = m.receiveShadow = true;
+            m.position.set((x1 + x2) / 2, 6, (z1 + z2) / 2); m.rotation.y = -w; szene.add(m);
+            const fuss = kiste(lang, 1, 4.7, sockel); fuss.position.set((x1 + x2) / 2, 0.5, (z1 + z2) / 2); fuss.rotation.y = -w; szene.add(fuss);
             for (let t = 1.3; t < lang; t += 2.6) zinnen.push([x1 + Math.cos(w) * t, z1 + Math.sin(w) * t, -w]);
         });
         const inst = new THREE.InstancedMesh(zinnenGeo(), ziegel, zinnen.length);
@@ -336,10 +566,10 @@
         const kuppel = new THREE.Mesh(new THREE.SphereGeometry(6, 24, 12, 0, Math.PI * 2, 0, Math.PI / 2), mat(0x4f7d5c));
         kuppel.position.set(-80, 20, -10); szene.add(kuppel);
         szene.add(kiste(0.25, 9, 0.25, mat(0x8a8f94), -80, 25, -10));
-        const fahne = new THREE.Mesh(new THREE.PlaneGeometry(4.5, 3), mat(0xffffff, {
+        const fahne = new THREE.Mesh(new THREE.PlaneGeometry(4.5, 3, 14, 1), mat(0xffffff, {
             side: THREE.DoubleSide, map: leinwand(90, 60, (g) => { [['#ffffff', 0], ['#1c57a5', 20], ['#d52b1e', 40]].forEach(([c, y]) => { g.fillStyle = c; g.fillRect(0, y, 90, 20); }); })
         }));
-        fahne.position.set(-77.7, 32.4, -10); szene.add(fahne);
+        fahne.position.set(-77.7, 32.4, -10); fahne.userData.einzeln = true; szene.add(fahne); FAHNEN.push(fahne);
 
         // Glockenturm Iwan der Große und Kathedralen mit goldenen Kuppeln
         const weiss = mat(0xf3eee4);
@@ -377,6 +607,7 @@
                 [16, 48, 80, 112].forEach(x => { c.beginPath(); c.roundRect(x - 6, 16, 12, 34, [6, 6, 0, 0]); c.fill(); });
             }), 3, 1),
         });
+        strahlt(ziegel, 0.2); strahlt(trommel, 0.3);      // am Abend angestrahlt
         const ACHT = Math.PI / 8;     // Kokoschniki sitzen mittig auf den Seiten des Achtecks
         g.add(kiste(32, 6, 32, ziegel), kiste(32.6, 0.8, 32.6, weiss, 0, 6, 0));
 
@@ -403,7 +634,7 @@
             g.add(zylinder(3.8, 15, 8, ziegel, x, 6.8, z), zylinder(4, 0.5, 8, weiss, x, 21.8, z));
             kokoschniki(g, 3.65, 22.3, 8, 1.1, ACHT, x, z);
             g.add(zylinder(2.1, 5, 16, trommel, x, 22.3, z));
-            const k = prachtKuppel(3.5, 7.5, kuppelMat(art, a, b, rippen), rippen, drall); k.position.set(x, 27.3, z); g.add(k);
+            const k = prachtKuppel(3.5, 7.5, strahlt(kuppelMat(art, a, b, rippen), 0.4), rippen, drall); k.position.set(x, 27.3, z); g.add(k);
             kreuz(g, x, 27.3 + 7.5 * 1.14, z, 1.7);
 
             const w2 = w + Math.PI / 4, x2 = Math.sin(w2) * 10.5, z2 = Math.cos(w2) * 10.5;
@@ -411,7 +642,7 @@
             g.add(zylinder(2.6, 11, 8, ziegel, x2, 6.8, z2), zylinder(2.8, 0.4, 8, weiss, x2, 17.8, z2));
             kokoschniki(g, 2.5, 18.2, 8, 0.75, ACHT, x2, z2);
             g.add(zylinder(1.45, 3.6, 16, trommel, x2, 18.2, z2));
-            const k2 = prachtKuppel(2.5, 5.4, kuppelMat(art2, a2, b2, rippen2), rippen2, drall2); k2.position.set(x2, 21.8, z2); g.add(k2);
+            const k2 = prachtKuppel(2.5, 5.4, strahlt(kuppelMat(art2, a2, b2, rippen2), 0.4), rippen2, drall2); k2.position.set(x2, 21.8, z2); g.add(k2);
             kreuz(g, x2, 21.8 + 5.4 * 1.14, z2, 1.3);
         }
         // Glockenturm daneben: offene Glockenstube, grünes Zeltdach, kleine Zwiebel
@@ -453,7 +684,8 @@
             f.moveTo(-s, 0); f.quadraticCurveTo(-s, s * 1.1, 0, s * 1.6); f.quadraticCurveTo(s, s * 1.1, s, 0); f.closePath();
             return new THREE.ShapeGeometry(f, 8);
         };
-        const weiss = mat(0xf1ece2, { side: THREE.DoubleSide }), rot = mat(0xb03a2e, { side: THREE.DoubleSide });
+        const weiss = bilder.giebelWeiss = bilder.giebelWeiss || mat(0xf1ece2, { side: THREE.DoubleSide });
+        const rot = bilder.giebelRot = bilder.giebelRot || mat(0xb03a2e, { side: THREE.DoubleSide });
         const aussen = form(gr), innen = form(gr * 0.68);
         for (let i = 0; i < n; i++) {
             const w = versatz + i * 2 * Math.PI / n;
@@ -473,21 +705,56 @@
     }
 
     // ---------------- GUM, Museum und Nachbarn ----------------
+    // Eine Bucht der GUM-Fassade (9 Einheiten breit, 18 hoch): drei Geschosse mit Bogenfenstern,
+    // Gesimse, Pilaster, Rustika im Erdgeschoss. Das Nachtbild zeigt dieselben Fenster erleuchtet.
     function gumTextur(buchten) {
-        const t = leinwand(128, 256, (g, w) => {
-            g.fillStyle = '#ecd9c3'; g.fillRect(0, 0, w, 256);
-            g.fillStyle = '#dcc3a6'; g.fillRect(0, 0, 8, 256); g.fillRect(w - 8, 0, 8, 256);
-            g.fillRect(0, 0, w, 10); g.fillRect(0, 86, w, 6); g.fillRect(0, 170, w, 6);
-            const bogen = (x, y, b, hh, glas) => {
-                g.fillStyle = '#f8f0e4'; g.beginPath(); g.roundRect(x - 3, y - 3, b + 6, hh + 4, [b / 2 + 3, b / 2 + 3, 0, 0]); g.fill();
-                g.fillStyle = glas; g.beginPath(); g.roundRect(x, y, b, hh, [b / 2, b / 2, 0, 0]); g.fill();
+        const male = (nacht) => leinwand(256, 512, (g, w, h) => {
+            if (nacht) { g.fillStyle = '#000'; g.fillRect(0, 0, w, h); }
+            else {
+                g.fillStyle = '#ead8c0'; g.fillRect(0, 0, w, h);
+                g.fillStyle = 'rgba(120,88,58,.2)'; for (let y = 356; y < h; y += 20) g.fillRect(0, y, w, 2);     // Rustika
+                g.fillStyle = '#dcc5a8'; g.fillRect(0, 0, 16, h); g.fillRect(w - 16, 0, 16, h);                    // Pilaster
+                g.fillStyle = 'rgba(255,255,255,.4)'; g.fillRect(3, 0, 3, h); g.fillRect(w - 13, 0, 3, h);
+                g.fillStyle = 'rgba(90,60,30,.25)'; g.fillRect(13, 0, 3, h); g.fillRect(w - 3, 0, 3, h);
+                [[0, 22], [166, 12], [338, 14]].forEach(([y, d]) => {                                              // Gesimse mit Schatten
+                    g.fillStyle = '#f7eede'; g.fillRect(0, y, w, d);
+                    g.fillStyle = 'rgba(90,60,30,.38)'; g.fillRect(0, y + d, w, 4);
+                });
+                g.fillStyle = '#c9ae8e'; for (let x = 3; x < w; x += 12) g.fillRect(x, 27, 6, 7);                  // Zahnschnitt
+            }
+            const bogen = (x, y, b, hh, glas, licht) => {
+                if (nacht) {
+                    if (!licht) return;
+                    g.fillStyle = licht; g.beginPath(); g.roundRect(x, y, b, hh, [b / 2, b / 2, 0, 0]); g.fill();
+                    g.fillStyle = '#000'; g.fillRect(x + b / 2 - 1, y, 3, hh); g.fillRect(x, y + b / 2, b, 3);
+                    return;
+                }
+                g.fillStyle = '#f8f0e4'; g.beginPath(); g.roundRect(x - 6, y - 6, b + 12, hh + 8, [b / 2 + 6, b / 2 + 6, 0, 0]); g.fill();
+                g.fillStyle = 'rgba(90,60,30,.3)'; g.beginPath(); g.roundRect(x - 1, y - 1, b + 2, hh + 1, [b / 2 + 1, b / 2 + 1, 0, 0]); g.fill();
+                const v = g.createLinearGradient(x, y, x + b, y + hh);
+                v.addColorStop(0, '#8fa8ba'); v.addColorStop(0.5, glas); v.addColorStop(1, '#3f5364');
+                g.fillStyle = v; g.beginPath(); g.roundRect(x, y, b, hh, [b / 2, b / 2, 0, 0]); g.fill();
+                g.fillStyle = '#f1e7d6'; g.fillRect(x + b / 2 - 1, y, 3, hh); g.fillRect(x, y + b / 2, b, 3);      // Sprossen
+                g.fillStyle = '#e9dcc6'; g.fillRect(x + b / 2 - 5, y - 9, 10, 9);                                  // Schlussstein
+                g.fillStyle = '#f7eede'; g.fillRect(x - 8, y + hh, b + 16, 5);                                     // Fensterbank
             };
-            bogen(22, 22, 30, 54, '#6b8396'); bogen(76, 22, 30, 54, '#6b8396');
-            bogen(22, 106, 30, 54, '#6b8396'); bogen(76, 106, 30, 54, '#6b8396');
-            bogen(16, 186, 42, 66, '#4d6475'); bogen(70, 186, 42, 66, '#4d6475');
+            bogen(38, 58, 68, 96, '#6b8396', '#ffdc9c'); bogen(150, 58, 68, 96, '#6b8396', '');
+            bogen(38, 204, 68, 120, '#6b8396', ''); bogen(150, 204, 68, 120, '#6b8396', '#ffe6b4');
+            bogen(30, 376, 86, 136, '#4d6475', '#ffd487'); bogen(140, 376, 86, 136, '#4d6475', '#ffd487');       // Schaufenster
         });
-        t.wrapS = THREE.RepeatWrapping; t.repeat.set(buchten, 1);
-        return mat(0xffffff, { map: t });
+        const tag = male(false), nacht = male(true);
+        [tag, nacht].forEach(t => { t.wrapS = THREE.RepeatWrapping; t.repeat.set(buchten, 1); });
+        return leuchtet(mat(0xffffff, { map: tag, emissiveMap: nacht, emissive: 0xffffff }), 1);
+    }
+    // Lichterketten: warme Punkte, die am Abend die Fassade nachzeichnen
+    function lichterkette(punkte, groesse = 0.75) {
+        const geo = new THREE.BufferGeometry();
+        geo.setAttribute('position', new THREE.Float32BufferAttribute(punkte.flat(), 3));
+        const p = new THREE.Points(geo, leuchtet(new THREE.PointsMaterial({
+            map: scheinBild(), color: 0xffcf85, size: groesse, sizeAttenuation: true, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+        }), 1, 0, 'opacity'));
+        p.raycast = () => {};      // Lichter fangen keine Klicks ab
+        return p;
     }
     function gum() {      // Fassade nach Westen (−x) zum Platz
         const g = new THREE.Group();
@@ -495,6 +762,21 @@
         const lang = gumTextur(L / 9), kurz = gumTextur(4);
         const k = new THREE.Mesh(new THREE.BoxGeometry(B, H, L), [lang, lang, dach, dach, kurz, kurz]);
         k.position.y = H / 2; k.castShadow = k.receiveShadow = true; g.add(k);
+        // Vorspringendes Dachgesims, Gurtgesimse und Sockel an der Platzseite
+        const sims = mat(0xf3e8d6);
+        g.add(kiste(1.3, 0.7, L + 0.6, sims, -B / 2 - 0.35, H - 0.35, 0), kiste(0.6, 1, L, mat(0xe6d2bb), -B / 2 - 0.1, H + 0.35, 0));
+        [5.75, 11.85].forEach(y => g.add(kiste(0.4, 0.4, L, sims, -B / 2 - 0.05, y, 0)));
+        g.add(kiste(0.5, 0.9, L, mat(0xbfa98c), -B / 2, 0, 0));
+        // Lichterketten an Gesimsen, Pilastern und am Hauptportal – nicht quer durch die Eingänge
+        const lichter = [], xl = -B / 2 - 0.6;
+        const tueren = ['cafe', 'supermarket', 'zhenskaya', 'muzhskaya'].map(id => PLAETZE[id].z + 19).concat(0);     // GUM steht bei z = −19
+        const kette = (x, y, z) => { if (y > 11.6 || !tueren.some(t => Math.abs(z - t) < (t ? 5.6 : 8.6))) lichter.push([x, y, z]); };
+        for (let z = -L / 2; z <= L / 2; z += 0.9) [6.4, 12.5, H + 0.75].forEach(y => kette(y > H ? xl - 0.15 : xl, y, z));
+        for (let z = -L / 2; z <= L / 2; z += 9) for (let y = 1.2; y < H; y += 0.9) kette(xl, y, z);
+        for (let y = 0.6; y <= 26; y += 0.9) [-8.15, 8.15].forEach(z => lichter.push([-B / 2 - 3.15, y, z]));
+        for (let z = -8; z <= 8; z += 0.9) lichter.push([-B / 2 - 3.15, 26.2, z]);
+        for (let a = 0; a <= Math.PI; a += 0.16) lichter.push([-B / 2 - 3.2, 10.2 + Math.sin(a) * 2.4, Math.cos(a) * 3.8]);
+        g.add(lichterkette(lichter));
         // Glasdächer der drei Passagen
         const glas = new THREE.MeshLambertMaterial({ color: 0xbcd7e4, transparent: true, opacity: 0.85, side: THREE.DoubleSide });
         [-9, 0, 9].forEach(x => {
@@ -508,6 +790,30 @@
             g.add(kiste(4, 6, 4, stein, -B / 2 + 1.5, H, z), kegel(3, 5, 4, gruen, -B / 2 + 1.5, H + 6, z));
         }
         g.add(kiste(4, 26, 16, stein, -B / 2 - 1, 0, 0), kiste(0.3, 10, 7, mat(0x3a2c24), -B / 2 - 3.05, 0, 0));
+        // Schauseite des Hauptportals: Gesimse in Höhe der Fassade, Bogenfenster, gerahmtes Tor
+        const male = (nacht) => leinwand(320, 520, (c, w, h) => {
+            c.fillStyle = nacht ? '#000' : '#e6d2bb'; c.fillRect(0, 0, w, h);
+            const fenster = (x, y, b, hh) => {
+                if (nacht) { c.fillStyle = '#ffdc9c'; c.beginPath(); c.roundRect(x, y, b, hh, [b / 2, b / 2, 0, 0]); c.fill(); return; }
+                c.fillStyle = '#f8f0e4'; c.beginPath(); c.roundRect(x - 5, y - 5, b + 10, hh + 8, [b / 2 + 5, b / 2 + 5, 0, 0]); c.fill();
+                const v = c.createLinearGradient(x, y, x + b, y + hh); v.addColorStop(0, '#8fa8ba'); v.addColorStop(1, '#3f5364');
+                c.fillStyle = v; c.beginPath(); c.roundRect(x, y, b, hh, [b / 2, b / 2, 0, 0]); c.fill();
+                c.fillStyle = '#f1e7d6'; c.fillRect(x + b / 2 - 1, y, 3, hh);
+            };
+            if (!nacht) {
+                c.fillStyle = 'rgba(120,88,58,.2)'; for (let y = 404; y < h; y += 20) c.fillRect(0, y, w, 2);
+                c.fillStyle = '#d7bf9f'; c.fillRect(0, 0, 18, h); c.fillRect(w - 18, 0, 18, h);
+                [[0, 16], [150, 14], [276, 10], [394, 10]].forEach(([y, d]) => {
+                    c.fillStyle = '#f7eede'; c.fillRect(0, y, w, d); c.fillStyle = 'rgba(90,60,30,.38)'; c.fillRect(0, y + d, w, 4);
+                });
+                c.fillStyle = '#f8f0e4'; c.beginPath(); c.roundRect(72, 300, 176, 220, [88, 88, 0, 0]); c.fill();      // Torrahmen
+                c.fillStyle = '#cbb596'; c.beginPath(); c.roundRect(84, 312, 152, 208, [76, 76, 0, 0]); c.fill();
+            }
+            [62, 134, 206].forEach(x => fenster(x, 44, 52, 92));
+            [26, 250].forEach(x => { fenster(x, 186, 44, 78); fenster(x, 306, 44, 76); });
+        });
+        const schau = new THREE.Mesh(new THREE.PlaneGeometry(16, 26), leuchtet(mat(0xffffff, { map: male(false), emissiveMap: male(true), emissive: 0xffffff }), 1));
+        schau.position.set(-B / 2 - 3.02, 13, 0); schau.rotation.y = -Math.PI / 2; schau.receiveShadow = true; g.add(schau);
         [-6, 6].forEach(z => g.add(kiste(3.4, 6, 3.4, stein, -B / 2 - 1, 26, z), kegel(2.6, 6, 4, gruen, -B / 2 - 1, 32, z)));
         const s = schild('ГУМ', 8, 2.6, '#3f6b4a', '#f3e2b0');
         s.position.set(-B / 2 - 3.06, 13.5, 0); s.rotation.y = -Math.PI / 2; g.add(s);
@@ -707,6 +1013,7 @@
         const haube = new THREE.Mesh(new THREE.SphereGeometry(0.32, 16, 8, 0, Math.PI * 2, 0, Math.PI / 2), mat(muetze ?? 0x5a3a22));
         haube.position.y = 2.15; g.add(haube);
         g.userData.beine = beine;
+        g.userData.einzeln = true;      // läuft herum
         return g;
     }
     function boot() {
@@ -728,6 +1035,7 @@
             <div class="s3-laden" id="s3-laden"><span class="s3-kran">🏗️</span><span>Moskau wird gebaut …</span></div>
             <div class="s3-ort" id="s3-ort"><span class="ru"></span><span class="de"></span></div>
             <div class="s3-knoepfe">
+              <button class="s3-knopf" id="s3-zeit-knopf" title="Abendstimmung ein/aus">🌙 Abend</button>
               <button class="s3-knopf" id="s3-hilfe-knopf" title="Steuerung">?</button>
             </div>
             <div class="s3-hilfe" id="s3-hilfe">
@@ -737,7 +1045,7 @@
               <span>Maus ziehen: umschauen (nach unten ziehen = hochschauen) · Mausrad: näher/weiter</span>
               <span><strong>Hineingehen:</strong> aufs Haus klicken, durch die Tür laufen oder <kbd>Enter</kbd></span>
               <span>Café, Supermarkt, Damen- und Herrenmode sind im GUM · 🚇 Metro zu Bahnhof und Flughafen · 📜 Geschichtsstunde am Mausoleum</span>
-              <span class="klein">Goldene Ringe zeigen die Türen.</span>
+              <span class="klein">Goldene Ringe zeigen die Türen. · 🌙 oben rechts: der Platz am Abend, mit Lichtern.</span>
             </div>
             <div class="s3-tuer" id="s3-tuer" hidden></div>
             <div class="s3-steuer" aria-label="Steuerung">
@@ -770,17 +1078,68 @@
         renderer.shadowMap.type = THREE.PCFSoftShadowMap;
         buehne.prepend(renderer.domElement);
 
+        NACHT = []; FAHNEN = []; zifferblatt = null; bilder = {};
+
         const szene = new THREE.Scene();
         szene.background = farbe('#bfe3f2');
         szene.fog = new THREE.Fog('#d7ecf4', 190, 720);
         const kamera = new THREE.PerspectiveCamera(60, 1, 0.5, 1500);
 
-        szene.add(new THREE.HemisphereLight(0xffffff, 0x8aa070, 1.6));
+        const himmelslicht = new THREE.HemisphereLight(0xffffff, 0x8aa070, 1.6);
+        szene.add(himmelslicht);
         const sonne = new THREE.DirectionalLight(0xfff2d6, 2.2);
         sonne.castShadow = true;
         sonne.shadow.mapSize.set(2048, 2048);
+        sonne.shadow.bias = -0.0004; sonne.shadow.normalBias = 0.4;
         Object.assign(sonne.shadow.camera, { left: -70, right: 70, top: 70, bottom: -70, near: 1, far: 300 });
         szene.add(sonne, sonne.target);
+
+        // Himmel: Kuppel mit Farbverlauf vom Horizont zum Zenit und Sonnenschein; wandert mit der Kamera
+        // Die Farbe wird je Eckpunkt gerechnet (nicht je Bildpunkt) – das genügt für den weichen Verlauf und ist billig.
+        const himmel = new THREE.Mesh(new THREE.SphereGeometry(1200, 48, 40), new THREE.ShaderMaterial({
+            side: THREE.BackSide, depthWrite: false, fog: false,
+            uniforms: { oben: { value: farbe(0) }, horizont: { value: farbe(0) }, glut: { value: farbe(0) }, sonne: { value: new THREE.Vector3(0, 1, 0) }, abend: { value: 0 } },
+            vertexShader: `uniform vec3 oben, horizont, glut, sonne; uniform float abend; varying vec3 c;
+                void main() {
+                    vec3 d = normalize(position);
+                    c = mix(horizont, oben, pow(clamp(d.y, 0.0, 1.0), mix(0.5, 0.42, abend)));
+                    float s = max(dot(d, sonne), 0.0);
+                    float tief = 1.0 - smoothstep(0.0, 0.45, d.y);                      // Abendrot nur nahe am Horizont
+                    c += glut * pow(s, mix(10.0, 3.0, abend)) * mix(0.22, 0.85 * tief, abend);
+                    gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+                }`,
+            fragmentShader: `varying vec3 c;
+                void main() {
+                    gl_FragColor = vec4(c, 1.0);
+                    #include <colorspace_fragment>
+                }`,
+        }));
+        himmel.raycast = () => {};
+        himmel.renderOrder = 1;      // nach den Häusern zeichnen: so wird nur der sichtbare Himmel berechnet
+        szene.add(himmel);
+        // Die untergehende Sonne im Westen, hinter den Kremltürmen (nur am Abend zu sehen)
+        const abendsonne = new THREE.Sprite(new THREE.SpriteMaterial({ map: scheinBild(), color: 0xffb060, transparent: true, opacity: 0, depthWrite: false, fog: false, blending: THREE.AdditiveBlending }));
+        abendsonne.scale.set(190, 190, 1); abendsonne.position.set(-1000, 60, 200);
+        himmel.add(abendsonne);
+        // Sterne, die am Abend erscheinen
+        const gestirne = new THREE.Points(new THREE.BufferGeometry(), new THREE.PointsMaterial({ color: 0xffffff, size: 1.8, sizeAttenuation: false, transparent: true, opacity: 0, fog: false, depthWrite: false }));
+        {
+            const p = [];
+            for (let i = 0; i < 700; i++) {
+                const w = Math.random() * Math.PI * 2, y = 0.12 + Math.random() * 0.88, q = Math.sqrt(1 - y * y);
+                p.push(Math.sin(w) * q * 1100, y * 1100, Math.cos(w) * q * 1100);
+            }
+            gestirne.geometry.setAttribute('position', new THREE.Float32BufferAttribute(p, 3));
+        }
+        gestirne.raycast = () => {}; gestirne.frustumCulled = false;
+        szene.add(gestirne);
+        // Strahler, die am Abend Türme und Kathedrale von unten anleuchten (am Tag aus)
+        const strahler = [];
+        function strahlerAuf(x, z, zx, zy, zz, staerke, winkel = 0.6) {
+            const l = new THREE.SpotLight(0xffe0bc, 0, 0, winkel, 0.8, 1.3);
+            l.position.set(x, 0.6, z); l.target.position.set(zx, zy, zz); l.userData.nacht = staerke;
+            szene.add(l, l.target); strahler.push(l);
+        }
 
         const hindernisse = [], sterne = [];
         // Boden: Wiese nördlich und südlich der Moskwa, darauf Pflaster
@@ -794,7 +1153,40 @@
             const f = new THREE.Mesh(new THREE.PlaneGeometry(x2 - x1, z2 - z1), mat(0xffffff, { map: wiederholt(textur, (x2 - x1) / kachel, (z2 - z1) / kachel) }));
             f.rotation.x = -Math.PI / 2; f.position.set((x1 + x2) / 2, y, (z1 + z2) / 2); f.receiveShadow = true; szene.add(f);
         }
-        flaeche(-36, 38, -128, 160, kopfstein, 8, 0.04);        // Roter Platz und Wassiljewski-Hang
+        // Roter Platz und Wassiljewski-Hang: Kopfstein mit gemaltem Relief. Ein zweites, über den ganzen
+        // Platz gespanntes Bild (aoMap) dunkelt Flecken und die Ränder an den Mauern ab – im selben Zeichengang.
+        {
+            let saat = 31;
+            const rnd = () => (saat = (saat * 16807) % 2147483647) / 2147483647;
+            const flecken = leinwand(256, 1024, (g, w, h) => {
+                g.fillStyle = '#d2d2d2'; g.fillRect(0, 0, w, h);
+                for (let i = 0; i < 130; i++) {
+                    const x = rnd() * w, y = rnd() * h, r = 14 + rnd() * 60, t = i % 3 ? '70,70,70' : '255,255,255';
+                    const v = g.createRadialGradient(x, y, 0, x, y, r);
+                    v.addColorStop(0, `rgba(${t},.34)`); v.addColorStop(1, `rgba(${t},0)`);
+                    g.fillStyle = v; g.fillRect(x - r, y - r, r * 2, r * 2);
+                }
+                [[0, 30], [w, w - 30]].forEach(([x1, x2]) => {
+                    const v = g.createLinearGradient(x1, 0, x2, 0); v.addColorStop(0, 'rgba(30,30,30,.75)'); v.addColorStop(1, 'rgba(30,30,30,0)');
+                    g.fillStyle = v; g.fillRect(Math.min(x1, x2), 0, 30, h);
+                });
+            });
+            flecken.colorSpace = THREE.NoColorSpace;
+            const f = new THREE.Mesh(new THREE.PlaneGeometry(74, 288), mat(0xffffff, { map: wiederholt(kopfsteinBild(), 74 / 8, 288 / 8), aoMap: flecken, aoMapIntensity: 1.25 }));
+            f.rotation.x = -Math.PI / 2; f.position.set(1, 0.04, 16); f.receiveShadow = true; szene.add(f);
+            // Weiße Paradelinien: drei lange Linien längs über den Platz, dazu Querstriche; stellenweise abgetreten
+            const abrieb = leinwand(16, 256, (g) => {
+                for (let y = 0; y < 256; y += 4) { g.fillStyle = `rgba(228,226,216,${0.2 + rnd() * 0.32})`; g.fillRect(0, y, 16, 4); }
+            });
+            const linienMat = new THREE.MeshLambertMaterial({ map: abrieb, transparent: true, depthWrite: false });
+            const linie = (x, z, breit, lang) => {
+                const l = new THREE.Mesh(new THREE.PlaneGeometry(breit, lang), linienMat);
+                l.rotation.x = -Math.PI / 2;
+                l.position.set(x, 0.07, z); l.receiveShadow = true; l.raycast = () => {}; szene.add(l);
+            };
+            [-13.8, 1, 15.8].forEach(x => linie(x, -10, 0.38, 188));
+            for (let z = -104; z <= 84; z += 23.5) linie(1, z, 29.6, 0.3);
+        }
         flaeche(-160, 175, -235, -128, granitPlatten, 14, 0.03); // Manegeplatz
         flaeche(38, 175, -128, 160, gehweg, 12, 0.03);           // Kitai-Gorod und Warwarka
         flaeche(-250, -36, 146, 160, granitPlatten, 14, 0.03);   // Kremlufer
@@ -822,7 +1214,7 @@
         [172, 188].forEach(z => szene.add(kiste(22, 1.9, 3, granit, bx, -2.7, z)));
         hindernisse.push({ x: (-700 + FLUSS.bruecke[0]) / 2, z: bm, w: 700 + FLUSS.bruecke[0], d: FLUSS.z[1] - FLUSS.z[0] });
         hindernisse.push({ x: (FLUSS.bruecke[1] + 700) / 2, z: bm, w: 700 - FLUSS.bruecke[1], d: FLUSS.z[1] - FLUSS.z[0] });
-        const schiff = boot(); schiff.position.set(-300, FLUSS.wasser, 186); schiff.rotation.y = Math.PI / 2; szene.add(schiff);
+        const schiff = boot(); schiff.position.set(-300, FLUSS.wasser, 186); schiff.rotation.y = Math.PI / 2; schiff.userData.einzeln = true; szene.add(schiff);
 
         // Kreml, Basilius, GUM, Museum, Tor, Kasaner Kathedrale, Minin und Poscharski
         kreml(szene, hindernisse, sterne);
@@ -854,6 +1246,29 @@
         const schildchen = new THREE.Mesh(new THREE.CircleGeometry(0.7, 16), bronze); schildchen.position.set(15.9, 5.4, 97.5); schildchen.rotation.y = 0.6; szene.add(schildchen);
         hindernisse.push({ x: 14, z: 97, w: 5.4, d: 3.8 });
 
+        // Lobnoje Mesto: runde Steintribüne mit Brüstung, Treppe und Gittertor nach Westen
+        const LOBNOJE = { x: 33, z: 76 };
+        {
+            const l = new THREE.Group(), kalk = mat(0xe9e3d6), kalkDunkel = mat(0xcfc7b6);
+            l.add(zylinder(6.3, 0.5, 40, kalkDunkel), zylinder(6, 1.1, 40, kalk, 0, 0.5, 0));
+            const ring = (innen, aussen, y1, y2, m) => {
+                const k = new THREE.Mesh(new THREE.LatheGeometry([[aussen, y1], [aussen, y2], [innen, y2], [innen, y1], [aussen, y1]].map(([a, b]) => new THREE.Vector2(a, b)), 40), m);
+                k.castShadow = k.receiveShadow = true; return k;
+            };
+            l.add(ring(5.3, 6, 1.6, 2.7, kalk), ring(5.2, 6.15, 2.7, 2.95, kalkDunkel));
+            l.add(zylinder(1.5, 0.5, 24, kalkDunkel, 0, 1.6, 0), zylinder(1.2, 0.5, 24, kalk, 0, 2.1, 0));      // Podest in der Mitte
+            for (let i = 0; i < 4; i++) l.add(kiste(1.1, 0.4 * (4 - i), 3.4, kalk, -6.4 - i * 1.05, 0, 0));      // Stufen
+            l.add(kiste(0.5, 3.4, 0.5, kalk, -6.1, 0, -1.9), kiste(0.5, 3.4, 0.5, kalk, -6.1, 0, 1.9), kiste(0.25, 1.5, 3.3, mat(0x2a2d2f), -6.1, 1.6, 0));
+            l.position.set(LOBNOJE.x, 0, LOBNOJE.z); szene.add(l);
+            hindernisse.push({ x: LOBNOJE.x, z: LOBNOJE.z, w: 12.4, d: 12.4 }, { x: LOBNOJE.x - 8.3, z: LOBNOJE.z, w: 4.4, d: 3.4 });
+        }
+
+        // Strahler für den Abend: Basilius, Spasskaja-Turm, Mausoleum, Museum (bewusst nur vier – jeder kostet Rechenzeit)
+        strahlerAuf(6, 88, 14, 24, 122, 400, 0.8);
+        strahlerAuf(-14, 88, -38, 30, 88, 520, 0.55);
+        strahlerAuf(-4, -5, -27, 6, -5, 260, 0.8);
+        strahlerAuf(-13, -104, -13, 20, -140, 480, 0.8);
+
         // Altbauten am Rand: Kitai-Gorod, Manegeplatz, Samoskworetschje
         const PASTELL = ['#e9c46a', '#a8d5ba', '#e8b4a8', '#a9c4dd', '#efe2c4', '#d9a6c4', '#f2d0a4'];
         let n = 0;
@@ -877,11 +1292,12 @@
             const h = w * 360 / 1024, d = DREH[blick];
             const platte = new THREE.Mesh(new THREE.BoxGeometry(w, h, 0.12), [mat(0x8a6d2e), mat(0x8a6d2e), mat(0x8a6d2e), mat(0x8a6d2e), mat(0xffffff, { map: t, emissive: 0x1a1a1a }), mat(0x8a6d2e)]);
             platte.position.set(x + Math.sin(d) * 0.08, y, z + Math.cos(d) * 0.08); platte.rotation.y = d;
-            platte.userData.tafel = { ru, de };
+            platte.userData.tafel = { ru, de }; platte.userData.einzeln = true;      // bleibt einzeln anklickbar
             szene.add(platte); tafeln.push(platte);
         }
         tafelAn(4, 3, 105.9, 'n', 'Храм Васи́лия Блаже́нного', 'Basilius-Kathedrale · 1555–1561', 5.4);
         tafelAn(14, 2.3, 95.5, 'n', 'Па́мятник Ми́нину и Пожа́рскому', 'Denkmal für Minin und Poscharski · 1818', 4.2);
+        tafelAn(LOBNOJE.x, 2.15, LOBNOJE.z - 6.05, 'n', 'Ло́бное ме́сто', 'Lobnoje Mesto · steinerne Tribüne für Bekanntmachungen, 16. Jh.', 3.2);
         tafelAn(37.9, 3, -34, 'w', 'ГУМ – Гла́вный универса́льный магази́н', 'Kaufhaus GUM · 1893', 5.4);
         tafelAn(-30, 3.2, -127.95, 's', 'Госуда́рственный истори́ческий музе́й', 'Historisches Museum · eröffnet 1883', 5.4);
         tafelAn(21, 4, -135.95, 's', 'Воскресе́нские воро́та', 'Auferstehungstor · 1680, wiederaufgebaut 1995', 3.6);
@@ -904,6 +1320,7 @@
         const haeuser = [];
         function stelle(platz, bau, eintrag) {
             const t = DREH[platz.blick];
+            verschmelze(bau.g); bau.g.userData.einzeln = true;      // bleibt als Ganzes anklickbar
             bau.g.position.set(platz.x, 0, platz.z); bau.g.rotation.y = t; szene.add(bau.g);
             const [tx, tz] = drehe(0, bau.tiefe / 2 + 1.6, t);
             const tuer = { x: platz.x + tx, z: platz.z + tz };
@@ -914,7 +1331,7 @@
                 hindernisse.push({ x: platz.x + ex, z: platz.z + ez, w: quer ? e.d : e.w, d: quer ? e.w : e.d });
             });
             const ring = new THREE.Mesh(new THREE.RingGeometry(1.3, 1.9, 40), new THREE.MeshBasicMaterial({ color: GELB, transparent: true, opacity: 0.8 }));
-            ring.rotation.x = -Math.PI / 2; ring.position.set(tuer.x, 0.2, tuer.z); szene.add(ring);
+            ring.rotation.x = -Math.PI / 2; ring.position.set(tuer.x, 0.2, tuer.z); ring.userData.einzeln = true; szene.add(ring);
             const name = namensschild(eintrag.titel.ru, eintrag.titel.de, eintrag.farbe, bau.schildBreite);
             const ort = bau.schildVorn ? tuer : platz;
             name.position.set(ort.x, bau.schildY ?? bau.hoehe + 6, ort.z); szene.add(name);
@@ -923,7 +1340,7 @@
         }
         let frei = 0;
         G.module.forEach(m => {
-            if (METRO_ZIELE[m.id]) return;
+            if (METRO_ZIELE[m.id] || m.in_stadt === false) return;     // in_stadt: false (Zug): kein Haus, kein freier Platz
             const platz = PLAETZE[m.id] || FREIE_PLAETZE[frei++];
             if (!platz) return;
             const bau = (BAUER[m.id] || (() => standardHaus(m)))(m);
@@ -940,11 +1357,13 @@
         hindernisse.push({ x: 34, z: 281, w: 30, d: 10 });
         const fontaenen = [-10, -5, 0, 5, 10].map(dx => {
             const f = new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.4, 4, 8), new THREE.MeshLambertMaterial({ color: 0xffffff, transparent: true, opacity: 0.7 }));
-            f.position.set(34 + dx, 2.7, 281); szene.add(f); return f;
+            f.position.set(34 + dx, 2.7, 281); f.userData.einzeln = true; szene.add(f); return f;
         });
 
         // Bäume und Laternen
-        const stamm = mat(0x7a4a2b), krone = mat(0x4f8f46), krone2 = mat(0x5f9a4e), lampe = mat(0x3a3f44), licht = mat(0xfff3c4, { emissive: 0x6b5a20 });
+        const stamm = mat(0x7a4a2b), krone = mat(0x4f8f46), krone2 = mat(0x5f9a4e), lampe = mat(0x3a3f44);
+        const licht = leuchtet(mat(0xfff3c4, { emissive: 0xffdc96 }), 1.5, 0.4);     // Laternenglas: am Abend hell
+        const lampenOrte = [];      // [x, z, Durchmesser des Lichtkreises am Boden]
         const istFrei = (x, z, r = 3) => !hindernisse.some(h => Math.abs(x - h.x) < h.w / 2 + r && Math.abs(z - h.z) < h.d / 2 + r)
             && !haeuser.some(h => Math.hypot(x - h.tuer.x, z - h.tuer.z) < 7);
         let saat = 7;
@@ -975,21 +1394,76 @@
             l.add(kiste(0.2, 5.5, 0.2, lampe));
             const kugel = new THREE.Mesh(new THREE.SphereGeometry(0.4, 10, 8), licht); kugel.position.y = 5.7; l.add(kugel);
             l.position.set(x, 0, z); szene.add(l);
+            lampenOrte.push([x, z, 13]);
+        }
+        // Kandelaber auf dem Roten Platz: gusseiserner Mast, Querarm, drei Glaskugeln
+        function kandelaber(x, z) {
+            const l = new THREE.Group();
+            l.add(zylinder(0.42, 0.5, 8, lampe), zylinder(0.3, 0.9, 8, lampe, 0, 0.5, 0, 0.16), zylinder(0.14, 5.2, 8, lampe, 0, 1.4, 0, 0.1));
+            l.add(kiste(0.14, 0.14, 2.8, lampe, 0, 6.2, 0), zylinder(0.1, 1.3, 6, lampe, 0, 6.3, 0));
+            [[-1.4, 6.3], [1.4, 6.3], [0, 7.6]].forEach(([dz, y]) => {
+                l.add(zylinder(0.16, 0.25, 8, lampe, 0, y, dz));
+                const kugel = new THREE.Mesh(new THREE.SphereGeometry(0.42, 12, 10), licht); kugel.position.set(0, y + 0.6, dz); l.add(kugel);
+            });
+            l.position.set(x, 0, z); szene.add(l);
+            lampenOrte.push([x, z, 20]);
+        }
+        [-112, -73, -40, 3, 37, 63].forEach(z => { if (istFrei(31, z, 1)) kandelaber(31, z); });           // vor dem GUM
+        [-112, -78, -46, 36, 64, 112, 128].forEach(z => kandelaber(-29.5, z));                                // vor der Kremlmauer
+        // Blautannen an der Kremlmauer (Nekropole), mit Lücken für Mausoleum, Türme und Tafeln
+        const nadel = mat(0x5f8a8f), nadelHell = mat(0x6f9a9c);
+        for (let z = -82; z <= 78; z += 7.5) {
+            if (Math.abs(z + 5) < 33 || Math.abs(z - 40) < 5 || Math.abs(z + 86) < 5) continue;
+            const gr = 0.85 + zufall() * 0.4, t = new THREE.Group();
+            t.add(zylinder(0.25, 1, 6, stamm), kegel(1.7 * gr, 3.4 * gr, 9, nadel, 0, 0.8, 0), kegel(1.3 * gr, 3 * gr, 9, nadelHell, 0, 0.8 + 2.2 * gr, 0), kegel(0.85 * gr, 2.6 * gr, 9, nadel, 0, 0.8 + 4.2 * gr, 0));
+            t.position.set(-33, 0, z); szene.add(t);
         }
         for (let x = -150; x <= 170; x += 16) { if (x < 18 || x > 50) { laterne(x, 157); laterne(x, 203); } }
         for (let z = 162; z <= 198; z += 12) { laterne(FLUSS.bruecke[0] + 0.6, z); laterne(FLUSS.bruecke[1] - 0.6, z); }
         for (let x = -140; x <= 160; x += 28) if (istFrei(x, -168, 1)) laterne(x, -168);
         for (let z = 214; z <= 296; z += 14) { laterne(19, z); laterne(49, z); }
 
-        // Wolken
+        // Lichtkreise der Laternen auf dem Pflaster (nur am Abend sichtbar)
+        {
+            const kreis = new THREE.PlaneGeometry(1, 1); kreis.rotateX(-Math.PI / 2);
+            const kreise = new THREE.InstancedMesh(kreis, leuchtet(new THREE.MeshBasicMaterial({
+                map: scheinBild(), color: 0xffb968, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+            }), 0.5, 0, 'opacity'), lampenOrte.length);
+            const d = new THREE.Object3D();
+            lampenOrte.forEach(([x, z, gr], i) => { d.position.set(x, 0.1, z); d.scale.set(gr, 1, gr); d.updateMatrix(); kreise.setMatrixAt(i, d.matrix); });
+            kreise.raycast = () => {}; kreise.frustumCulled = false;
+            szene.add(kreise);
+        }
+
+        // Wolken: weiche Bäusche statt Kugeln; am Abend färben sie sich rosa
+        // Jede Wolke ist ein einziges Bild (drei gemalte Formen) – viele überlagerte Bäusche wären teuer.
         const wolken = [];
-        for (let i = 0; i < 12; i++) {
-            const w = new THREE.Group();
-            for (let k = 0; k < 4; k++) {
-                const s = new THREE.Mesh(new THREE.SphereGeometry(4 + Math.random() * 3, 10, 8), new THREE.MeshLambertMaterial({ color: 0xffffff, emissive: 0x888888 }));
-                s.position.set(k * 5 - 8, Math.random() * 2, Math.random() * 4); w.add(s);
-            }
-            w.position.set(-300 + Math.random() * 600, 80 + Math.random() * 30, -250 + Math.random() * 650);
+        const wolkenMats = [0, 1, 2].map(() => new THREE.SpriteMaterial({
+            transparent: true, depthWrite: false, fog: false, opacity: 0.95,
+            map: leinwand(256, 128, (g) => {
+                const bausch = (x, y, r, a) => {
+                    const v = g.createRadialGradient(x, y, 0, x, y, r);
+                    v.addColorStop(0, `rgba(255,255,255,${a})`); v.addColorStop(0.55, `rgba(255,255,255,${a * 0.75})`); v.addColorStop(1, 'rgba(255,255,255,0)');
+                    g.fillStyle = v; g.fillRect(x - r, y - r, r * 2, r * 2);
+                };
+                const n = 6 + Math.random() * 3 | 0;
+                for (let k = 0; k < n; k++) {      // unten flach, oben aufgetürmt
+                    const t = (k + 0.5) / n, hoch = Math.sin(t * Math.PI);
+                    bausch(40 + t * 176, 86 - hoch * (14 + Math.random() * 22), 20 + hoch * (10 + Math.random() * 14), 0.85);
+                }
+                bausch(128, 90, 60, 0.5);
+                let v = g.createLinearGradient(0, 80, 0, 106);        // leicht graue Unterseite …
+                v.addColorStop(0, 'rgba(150,165,185,0)'); v.addColorStop(1, 'rgba(150,165,185,.4)');
+                g.globalCompositeOperation = 'source-atop'; g.fillStyle = v; g.fillRect(0, 80, 256, 48);
+                v = g.createLinearGradient(0, 92, 0, 112);            // … die nach unten weich ausläuft
+                v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,1)');
+                g.globalCompositeOperation = 'destination-out'; g.fillStyle = v; g.fillRect(0, 92, 256, 36);
+            }),
+        }));
+        for (let i = 0; i < 14; i++) {
+            const w = new THREE.Sprite(wolkenMats[i % 3]), gr = 70 + Math.random() * 60;
+            w.scale.set(gr, gr / 2, 1);
+            w.position.set(-300 + Math.random() * 600, 95 + Math.random() * 45, -250 + Math.random() * 650);
             szene.add(w); wolken.push(w);
         }
 
@@ -1048,6 +1522,7 @@
             rechteck(-33, -153, 7, -127, '#a63a2c');                   // Museum
             kg.fillStyle = '#e8b830'; kg.beginPath(); kg.arc(KX(14), KZ(122), 4, 0, 7); kg.fill();
             kg.fillStyle = '#c8302a'; kg.beginPath(); kg.arc(KX(14), KZ(122), 2, 0, 7); kg.fill();
+            kg.fillStyle = '#efe9dc'; kg.beginPath(); kg.arc(KX(LOBNOJE.x), KZ(LOBNOJE.z), 2.6, 0, 7); kg.fill();      // Lobnoje Mesto
             haeuser.forEach(h => {
                 if (h.metro) {
                     kg.fillStyle = '#d52b1e'; kg.beginPath(); kg.arc(KX(h.platz.x), KZ(h.platz.z), 6, 0, 7); kg.fill();
@@ -1111,8 +1586,7 @@
             const h = treffer(e);
             // nur wenn die Tafel vorn liegt, nicht hinter einem anderen Gebäude
             const vorn = tafelTreffer() && strahl.intersectObjects(szene.children, true).find(x => x.object.visible && !x.object.isSprite);
-            const tafel = vorn && vorn.object.userData.tafel;
-            if (tafel) { Stimmen.sage(tafel.ru); G.toast(`${tafel.ru.replace(/́/g, '')} – ${tafel.de}`); return; }
+            const tafel = vorn && vorn.object.userData.tafel;            if (tafel) { Stimmen.sage(tafel.ru); G.toast(`${tafel.ru.replace(/́/g, '')} – ${tafel.de}`); return; }
             if (h) eintreten(h);
         });
         renderer.domElement.addEventListener('wheel', (e) => { kameraAbstand = Math.max(0.5, Math.min(2.2, kameraAbstand + e.deltaY * 0.001)); e.preventDefault(); }, { passive: false });
@@ -1124,6 +1598,40 @@
         // Knöpfe geben den Tastaturfokus sofort zurück – sonst löst Enter den Knopf aus statt die Tür
         const hilfe = document.getElementById('s3-hilfe');
         document.getElementById('s3-hilfe-knopf').addEventListener('click', (e) => { hilfe.classList.toggle('zu'); e.currentTarget.blur(); });
+
+        // ---------------- Tag und Abend ----------------
+        // abend läuft weich von 0 (Tag) nach 1 (Abend): Himmel, Licht, Nebel, Fenster, Laternen, Sterne
+        const TAG = { oben: farbe('#3a86d8'), horizont: farbe('#cde5f1'), glut: farbe('#fff0cc'), himmel: farbe(0xffffff), boden: farbe(0x8aa070), sonne: farbe(0xfff2d6), wolke: farbe(0xffffff) };
+        const ABEND = { oben: farbe('#0a1233'), horizont: farbe('#474a80'), glut: farbe('#ff8438'), himmel: farbe('#8b9cdc'), boden: farbe('#3b3552'), sonne: farbe('#a9bcff'), wolke: farbe('#c08a9a') };
+        const SONNE_TAG = new THREE.Vector3(40, 80, 30).normalize(), SONNE_ABEND = new THREE.Vector3(-1, 0.06, 0.2).normalize();
+        let abendZiel = st.abend ? 1 : 0, abend = abendZiel;
+        function stimmung(a) {
+            const u = himmel.material.uniforms;
+            ['oben', 'horizont', 'glut'].forEach(k => u[k].value.lerpColors(TAG[k], ABEND[k], a));
+            u.sonne.value.lerpVectors(SONNE_TAG, SONNE_ABEND, a).normalize();
+            u.abend.value = a;
+            szene.fog.color.copy(u.horizont.value); szene.background.copy(u.horizont.value);
+            himmelslicht.color.lerpColors(TAG.himmel, ABEND.himmel, a); himmelslicht.groundColor.lerpColors(TAG.boden, ABEND.boden, a);
+            himmelslicht.intensity = 1.6 - a * 1.0;
+            sonne.color.lerpColors(TAG.sonne, ABEND.sonne, a); sonne.intensity = 2.2 - a * 1.75;
+            // Strahler und alles, was nur am Abend leuchtet, sind am Tag ganz abgeschaltet (kostet dann nichts)
+            strahler.forEach(l => { l.visible = a > 0; l.intensity = l.userData.nacht * a; });
+            NACHT.forEach(n => { n.m[n.eig] = n.tag + (n.nacht - n.tag) * a; if (n.eig === 'opacity') n.m.visible = n.m.opacity > 0.004; });
+            gestirne.visible = a > 0; gestirne.material.opacity = a * a * 0.9;
+            abendsonne.material.opacity = a * 0.9; abendsonne.visible = a > 0;
+            wolkenMats.forEach(m => m.color.lerpColors(TAG.wolke, ABEND.wolke, a));
+        }
+        stimmung(abend);
+        const zeitKnopf = document.getElementById('s3-zeit-knopf');
+        const zeitText = () => { zeitKnopf.textContent = abendZiel ? '☀️ Tag' : '🌙 Abend'; };
+        zeitText();
+        zeitKnopf.addEventListener('click', (e) => {
+            abendZiel = abendZiel ? 0 : 1; st.abend = !!abendZiel;
+            zeitText(); e.currentTarget.blur(); speichern();
+            const ru = abendZiel ? 'Ве́чер на Кра́сной пло́щади' : 'День на Кра́сной пло́щади';
+            Stimmen.sage(ru + '.');
+            G.toast(`${ru.replace(/́/g, '')} – ${abendZiel ? 'Abend' : 'Tag'} auf dem Roten Platz`);
+        });
         setTimeout(() => hilfe.classList.add('zu'), 9000);
 
         function naechsteTuer() {
@@ -1387,7 +1895,7 @@
         addEventListener('resize', groesse); groesse();
         const uhr = new THREE.Clock();
         const kamPos = new THREE.Vector3(), blickZiel = new THREE.Vector3();
-        let ersterFrame = true, druck = 0;
+        let ersterFrame = true, druck = 0, uhrGestellt = 0;
 
         function schritt() {
             laufendId = requestAnimationFrame(schritt);
@@ -1425,6 +1933,19 @@
             blickZiel.set(s.x + Math.sin(s.dreh) * 8, 5 + blickHoch, s.z + Math.cos(s.dreh) * 8);
             kamera.lookAt(blickZiel);
             sonne.position.set(s.x + 40, 80, s.z + 30); sonne.target.position.set(s.x, 0, s.z);
+            himmel.position.copy(kamera.position); gestirne.position.copy(kamera.position);
+
+            // Übergang zwischen Tag und Abend (gut zwei Sekunden), Uhren, Fahne
+            if (abend !== abendZiel) {
+                abend = abendZiel > abend ? Math.min(abendZiel, abend + dt / 2.4) : Math.max(abendZiel, abend - dt / 2.4);
+                stimmung(abend * abend * (3 - 2 * abend));
+            }
+            if (zeit - uhrGestellt > 5) { uhrGestellt = zeit; stelleUhren(); }
+            FAHNEN.forEach(f => {
+                const p = f.geometry.attributes.position;
+                for (let i = 0; i < p.count; i++) { const x = p.getX(i) + 2.25; p.setZ(i, Math.sin(x * 1.7 - zeit * 5) * 0.1 * x); }
+                p.needsUpdate = true;
+            });
 
             // Passanten
             leute.forEach(p => {
@@ -1468,6 +1989,9 @@
             zeichneKarte();
             renderer.render(szene, kamera);
         }
+        // Alles Feste der Stadt je Material zusammenfassen (Bewegliches und die Häuser der Module sind ausgenommen)
+        himmel.userData.einzeln = true;
+        verschmelze(szene);
         document.getElementById('s3-laden').remove();
         schritt();
 
@@ -1481,9 +2005,10 @@
             removeEventListener('blur', loslassen); removeEventListener('resize', groesse);
             szene.traverse(o => {
                 if (o.geometry) o.geometry.dispose();
-                [].concat(o.material || []).forEach(m => { if (m.map) m.map.dispose(); m.dispose(); });
+                [].concat(o.material || []).forEach(m => { ['map', 'emissiveMap', 'aoMap'].forEach(k => { if (m[k]) m[k].dispose(); }); m.dispose(); });
             });
             renderer.dispose();
+            renderer.forceContextLoss();      // Grafikspeicher sofort freigeben, nicht erst beim Aufräumen des Browsers
             renderer.domElement.remove();
             beenden = null;
         };

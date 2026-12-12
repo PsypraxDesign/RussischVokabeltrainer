@@ -52,6 +52,22 @@
     <path d="M1080 28 V48 M1152 28 V48" stroke="#9aa1a7" stroke-width="3"/>
   </g>
 
+  <!-- Wegweiser zu den Gates (Abflug liegt links hinter der Passkontrolle) und ein Lautsprecher -->
+  <g id="hs-gate" class="hotspot">
+    <path d="M60 28 V150 M156 28 V150" stroke="#9aa1a7" stroke-width="3"/>
+    <rect x="26" y="150" width="168" height="46" rx="6" fill="#2b6f9e"/>
+    <path d="M52 173 H36 M44 165 L36 173 L44 181" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <text x="120" y="180" text-anchor="middle" font-family="Manrope, sans-serif" font-size="19" font-weight="800" fill="#fff">ВЫХОД 5</text>
+  </g>
+  <g id="hs-gromkogovoritel" class="hotspot">
+    <rect x="214" y="58" width="12" height="10" fill="#9aa1a7"/>
+    <g transform="rotate(14 230 86)">
+      <rect x="212" y="66" width="36" height="42" rx="5" fill="#e4e1da" stroke="#9aa1a7" stroke-width="2"/>
+      <rect x="218" y="72" width="24" height="30" rx="3" fill="#3a3f45"/>
+      <g fill="#22262a"><circle cx="224" cy="78" r="1.6"/><circle cx="230" cy="78" r="1.6"/><circle cx="236" cy="78" r="1.6"/><circle cx="224" cy="86" r="1.6"/><circle cx="230" cy="86" r="1.6"/><circle cx="236" cy="86" r="1.6"/><circle cx="224" cy="94" r="1.6"/><circle cx="230" cy="94" r="1.6"/><circle cx="236" cy="94" r="1.6"/></g>
+    </g>
+  </g>
+
   <!-- Boden -->
   <rect y="560" width="1200" height="120" fill="url(#aer-boden)"/>
   <rect y="556" width="1200" height="6" fill="#b9b3a7"/>

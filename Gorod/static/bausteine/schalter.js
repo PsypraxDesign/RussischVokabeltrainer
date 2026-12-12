@@ -6,7 +6,7 @@
 // Eine Reise (= ein Pass) gilt für alle Schalter-Stufen, bis man eine neue beginnt.
 //
 // Nutzt aus inhalt.json: reise { figuren{}, reisende[], szenen{<stufe>} }
-// Szene:   titel, zettel_titel, start, knoten{}, geschafft (Satz für das Ende)
+// Szene:   titel, zettel_titel, start, knoten{}, geschafft (Satz für das Ende), danach { modul, knopf, ru, de }
 // Knoten:  sprecher, text, de, dann optionen[] | feld, weiter?, pause? (ms),
 //          aktion? ("stempel" | "bezahlen" | "drucken" | "scannen" | "klingeln": element wackelt, Glocke)
 // Option:  text, de, weiter | ende | hinweis, zahlart? ("bar" | "karte", geprüft gegen reisende[].zahlart)
@@ -18,7 +18,8 @@
 // Platzhalter {schluessel} in Texten kommen aus reisende[].p
 
 (function () {
-    const SCHALTER_STUFEN = ['pass', 'gepaeck', 'zoll', 'fahrkarte', 'zug', 'theke', 'kasse', 'unterricht', 'anprobe'];
+    const SCHALTER_STUFEN = ['pass', 'gepaeck', 'zoll', 'fahrkarte', 'zug', 'theke', 'kasse', 'unterricht', 'anprobe',
+        'tee', 'provodnitsa', 'sosedi', 'klasse'];     // Zug (module/poezd)
 
     // Eine Reise (ein Pass, ein Fahrauftrag, ein Einkaufszettel) gilt über mehrere Stufen,
     // auch über andere Bausteine (Einkaufen) – deshalb hier für alle.
@@ -61,8 +62,10 @@
         const stimmeVon = (s) => s === 'ich'
             ? (wer.geschlecht === 'f' ? 'weiblich' : 'maennlich')
             : (fig[s] && fig[s].stimme) || 'erzaehler';
+        // Preis/Posten der laufenden Stufe: reisende[].preise[<stufe>] überschreibt das Top-Level-preis/-posten
+        const kasseWer = () => ({ preis: wer.preis, posten: wer.posten, ...((wer.preise || {})[ctx.stufe] || {}) });
         const platzhalter = () => ({
-            ...(wer.preis ? { summe: Zahlwort.rubel(wer.preis), summe_de: `${wer.preis} Rubel` } : {}),
+            ...(kasseWer().preis ? { summe: Zahlwort.rubel(kasseWer().preis), summe_de: `${kasseWer().preis} Rubel` } : {}),
             ...(wer.p || {})
         });
         const ersetze = (t) => { const p = platzhalter(); return String(t || '').replace(/\{(\w+)\}/g, (m, k) => (k in p ? p[k] : m)); };
@@ -169,10 +172,11 @@
             div.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
         }
 
-        function hinweis(text) {
+        // Zuerst und hervorgehoben, was die gewählte Antwort schlicht heißt – dann erst, warum sie nicht passt
+        function hinweis(text, o) {
             const h = q('#hinweis');
             if (!text) { h.hidden = true; return; }
-            h.textContent = text;
+            h.innerHTML = G.hinweisHtml(text, o && ersetze(o.text), o && o.de && ersetze(o.de));
             h.hidden = false;
             h.classList.remove('auf'); void h.offsetWidth; h.classList.add('auf');
         }
@@ -218,17 +222,18 @@
             else if (k.weiter) knoten(k.weiter);
         }
 
-        const kassenzettel = () => (Array.isArray(wer.posten) ? wer.posten : [{ ru: wer.posten || 'биле́т', preis: wer.preis }]);
+        const kassenzettel = () => { const w = kasseWer(); return Array.isArray(w.posten) ? w.posten : [{ ru: w.posten || 'биле́т', preis: w.preis }]; };
 
         // Waren laufen über den Scanner: Piep, Zeile, die Summe zählt mit
         async function scannen() {
             const box = q('#kasse-box');
             box.innerHTML = `<div class="scanner"><div class="scan-kopf"><span>Ка́сса</span><span class="scan-anzeige">ИТОГО: <b id="scan-summe">0</b> ₽</span></div><ul id="scan-liste"></ul></div>`;
             box.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-            let summe = 0;
+            let summe = 0, nr = 0;
             for (const p of kassenzettel()) {
                 await G.pause(520);
                 if (!laufend) return;
+                if (ctx.raum3d) ctx.raum3d.aktion('scannen', { nr: nr++, text: p.ru, liste: wer.liste || [] });      // im 3D-Raum läuft die Ware übers Band
                 const li = document.createElement('li');
                 li.innerHTML = `<span>${G.esc(p.ru)}</span><span>${p.preis} ₽</span>`;
                 q('#scan-liste').appendChild(li);
@@ -247,13 +252,13 @@
             ctx.tafel.classList.add('beim-zahlen');
             let erg;
             if (zahlart === 'karte') {
-                const versuch = bz.mitKarte(ctx, box, wer.preis, posten);
+                const versuch = bz.mitKarte(ctx, box, kasseWer().preis, posten);
                 box.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
                 erg = await versuch;
                 if (!laufend) return;
-                if (erg.abgelehnt) { await G.pause(700); erg = await bz.kassieren(ctx, box, wer.preis, posten); }
+                if (erg.abgelehnt) { await G.pause(700); erg = await bz.kassieren(ctx, box, kasseWer().preis, posten); }
             } else {
-                const kassiert = bz.kassieren(ctx, box, wer.preis, posten);
+                const kassiert = bz.kassieren(ctx, box, kasseWer().preis, posten);
                 box.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
                 erg = await kassiert;
             }
@@ -296,7 +301,7 @@
                 hinweise++;
                 knopf.classList.add('daneben');
                 knopf.disabled = true;
-                hinweis(o.hinweis);
+                hinweis(o.hinweis, o);
                 return;
             }
             hinweis(null);
@@ -318,11 +323,14 @@
             // Nächster Schalter dieser Reise, sonst eine neue Reise
             const stufen = ctx.modul.stufen.filter(s => SCHALTER_STUFEN.includes(s));
             const naechste = stufen[stufen.indexOf(ctx.stufe) + 1];
+            // szene.danach { modul, knopf, ru, de }: Knopf, der nach der Szene in ein anderes Modul führt (Bahnhof → Zug)
+            const danach = szene.danach && G.module.some(m => m.id === szene.danach.modul) ? szene.danach : null;
             q('#antworten').innerHTML = `
               <div class="ergebnis">
                 <div class="sterne">${G.sterne(sterne)}</div>
                 <p><strong>${G.esc(szene.geschafft || 'Geschafft!')}</strong></p>
                 <p class="klein">${hinweise === 0 ? 'Ganz ohne Hinweis – отли́чно!' : `${hinweise} Hinweis${hinweise > 1 ? 'e' : ''} gebraucht.`}</p>
+                ${danach ? `<div class="knopf-reihe"><button class="knopf-haupt" id="danach">${G.esc(danach.knopf)}</button></div>` : ''}
                 <div class="knopf-reihe">
                   <button class="knopf-zweit" id="nochmal">↻ Noch einmal</button>
                   ${naechste
@@ -330,6 +338,10 @@
                       : `<button class="knopf-haupt" id="neue-reise" title="Neue Reise, neue Papiere">${G.esc(reise.neu_knopf || '✈ Neue Reise')}</button>`}
                 </div>
               </div>`;
+            if (danach) {
+                q('#danach').addEventListener('click', () => G.oeffneModul(danach.modul, danach.ru, danach.de));
+                q('.ergebnis').scrollIntoView({ block: 'end', behavior: 'smooth' });
+            }
             q('#nochmal').addEventListener('click', () => start(false));
             if (naechste) q('#weiter').addEventListener('click', () => ctx.zuStufe(naechste));
             else q('#neue-reise').addEventListener('click', () => {

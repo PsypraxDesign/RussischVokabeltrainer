@@ -66,10 +66,11 @@
                 div.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
             }
 
-            function hinweis(text) {
+            // Zuerst und hervorgehoben, was die gewählte Antwort schlicht heißt – dann erst, warum sie nicht passt
+            function hinweis(text, o) {
                 const h = q('#hinweis');
                 if (!text) { h.hidden = true; return; }
-                h.textContent = text;
+                h.innerHTML = G.hinweisHtml(text, o && ersetze(o.text), o && o.de && ersetze(o.de));
                 h.hidden = false;
                 h.classList.remove('auf'); void h.offsetWidth; h.classList.add('auf');
             }
@@ -191,7 +192,7 @@
                     hinweise++;
                     knopf.classList.add('daneben');
                     knopf.disabled = true;
-                    hinweis(o.hinweis);
+                    hinweis(o.hinweis, o);
                     return;
                 }
                 hinweis(null);

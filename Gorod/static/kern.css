@@ -2,7 +2,7 @@
    Richtung: Moskauer Café, warm illustriert. Malachitgrün als Grundton,
    Terrakotta und Messing als Akzente, Papier statt Weiß.
    Schriften: Playfair Display (Titel), PT Serif (alles Russische),
-   Manrope (Bedienung), Caveat (Kreide, Zettel). */
+   Manrope (Bedienung, Zettel in Druckschrift), Caveat (Kreide). */
 
 :root {
     --malachit: #1f4e47;
@@ -411,7 +411,7 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 3px s
     background: rgba(214, 164, 70, .45);
 }
 .zettel-titel { display: block; font-size: 11px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--messing-tief); }
-.zettel-text { display: block; font-family: var(--schrift-hand); font-size: 27px; line-height: 1.15; color: #3b2d22; }
+.zettel-text { display: block; font-family: var(--schrift-ui); font-size: 18px; font-weight: 600; line-height: 1.3; color: #3b2d22; }
 .gespraech { display: flex; flex-direction: column; gap: 8px; max-height: 250px; overflow-y: auto; padding: 2px 2px 6px; scrollbar-width: thin; }
 .zeile { max-width: 88%; padding: 7px 13px 9px; border-radius: 15px; animation: rein .35s var(--sanft); }
 .zeile.sie { align-self: flex-start; background: #fff; box-shadow: inset 0 0 0 1px var(--grau-hell); border-bottom-left-radius: 5px; }
@@ -818,7 +818,7 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 3px s
     100% { opacity: .85; transform: rotate(-14deg) scale(1); }
 }
 .reise-zettel { margin: 2px 4px 10px; padding: 10px 14px; }
-.zettel-zeile { display: block; font-family: var(--schrift-hand); font-size: 21px; line-height: 1.12; color: #3b2d22; }
+.zettel-zeile { display: block; font-family: var(--schrift-ui); font-size: 15px; font-weight: 600; line-height: 1.35; color: #3b2d22; }
 .gepaeck-bild { display: block; width: 50px; height: 54px; margin-top: 4px; }
 .zeile.erzaehler { align-self: center; max-width: 94%; background: transparent; box-shadow: none; text-align: center; }
 .zeile.erzaehler .zeile-ru { font-style: italic; font-weight: 400; color: var(--grau); text-align: center; }
@@ -884,13 +884,13 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 3px s
 }
 .einkaufszettel::before { content: ''; position: absolute; left: 28px; top: 0; bottom: 0; width: 2px; background: #e8a3a3; }
 .ez-kopf { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 2px; }
-.ez-titel { font-family: var(--schrift-hand); font-size: 26px; font-weight: 700; color: var(--malachit); }
+.ez-titel { font-family: var(--schrift-ui); font-size: 19px; font-weight: 800; color: var(--malachit); }
 .einkaufszettel ul { list-style: none; margin: 0 0 8px; padding: 0; }
 .einkaufszettel li { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; padding: 1px 6px; border-radius: 8px; transition: background .25s; }
 .einkaufszettel li.falsch { background: var(--schlecht-hell); }
 .einkaufszettel li.richtig { background: var(--gut-hell); }
 .einkaufszettel li.richtig .ez-ru::after { content: ' ✓'; color: var(--gut); }
-.ez-ru { border: 0; background: none; padding: 0; cursor: pointer; font-family: var(--schrift-hand); font-size: 25px; line-height: 1.15; color: #26374f; text-align: left; }
+.ez-ru { border: 0; background: none; padding: 0; cursor: pointer; font-family: var(--schrift-ui); font-size: 19px; font-weight: 600; line-height: 28px; color: #26374f; text-align: left; }
 .ez-de { display: none; font-size: 13px; color: var(--grau); }
 .einkaufszettel.mit-de .ez-de { display: inline; }
 .ez-stand { margin-left: auto; font: 800 13px var(--schrift-ui); color: var(--malachit); }
@@ -991,6 +991,73 @@ body[data-ansicht="stadt3d"] { overflow: hidden; }
     .s3-tuer { bottom: 130px; }
     .s3-ort .ru { font-size: 16px; }
 }
+
+/* ------------------------------------------------------------------ 3D-Raum im Modul (raum3d.js) */
+.szene.drei { aspect-ratio: 16 / 10; max-height: calc(100vh - 150px); min-height: 300px; background: #1c1c1c; }
+.szene.drei > svg { display: none; }
+.r3 { position: absolute; inset: 0; }
+.r3 canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+.r3 canvas:active { cursor: grabbing; }
+.r3-laden { position: absolute; inset: 0; display: grid; place-items: center; align-content: center; gap: 10px; font: 700 18px var(--schrift-ui); color: #fbf7ef; }
+.r3-ui { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.r3-ui button { pointer-events: auto; }
+.r3-orte { position: absolute; left: 12px; top: 12px; display: flex; flex-wrap: wrap; gap: 6px; max-width: calc(100% - 190px); }
+.r3-ort {
+    padding: 5px 12px 6px; border: 0; border-radius: 999px; cursor: pointer; font: 700 14.5px var(--schrift-ru); color: var(--malachit);
+    background: rgba(251, 247, 239, .9); box-shadow: 0 6px 16px -8px rgba(0, 0, 0, .5); transition: transform .15s, background .15s;
+}
+.r3-ort:hover { background: #fff; transform: translateY(-1px); }
+.r3-knoepfe { position: absolute; right: 12px; top: 12px; display: flex; gap: 6px; }
+.r3-knoepfe .s3-knopf, .zu-3d { padding: 6px 11px; font-size: 13px; }
+.zu-3d { position: absolute; right: 12px; top: 12px; z-index: 5; }
+.r3-hilfe { right: 12px; top: 52px; max-width: 300px; font-size: 13px; }
+.r3-steuer { left: 12px; bottom: 12px; grid-template-columns: repeat(3, 38px); grid-template-rows: repeat(2, 38px); gap: 4px; }
+.r3-steuer button { font-size: 15px; border-radius: 10px; background: rgba(251, 247, 239, .7); }
+.r3-schild {
+    position: absolute; left: 0; top: 0; display: flex; flex-direction: column; align-items: center; padding: 3px 12px 4px; white-space: nowrap;
+    border-radius: 10px; border: 2px solid #ffc94a; background: var(--papier); box-shadow: 0 8px 18px -8px rgba(0, 0, 0, .55);
+    animation: r3-schild .3s var(--feder);
+}
+.r3-schild::after { content: ''; position: absolute; left: 50%; bottom: -7px; width: 10px; height: 10px; margin-left: -5px; background: var(--papier); border: 2px solid; border-color: transparent #ffc94a #ffc94a transparent; transform: rotate(45deg); }
+.r3-schild .ru { font: 700 19px var(--schrift-ru); color: var(--tinte); }
+.r3-schild .de { font-size: 12px; color: var(--grau); margin-top: -2px; }
+.r3-schild.richtig { border-color: #35c46a; }
+.r3-schild.richtig::after { border-color: transparent #35c46a #35c46a transparent; }
+.r3-schild.falsch { border-color: #ff5340; }
+.r3-schild.falsch::after { border-color: transparent #ff5340 #ff5340 transparent; }
+.r3-schild.name { border-color: var(--grau-hell); }
+.r3-schild.name::after { border-color: transparent var(--grau-hell) var(--grau-hell) transparent; }
+@keyframes r3-schild { from { opacity: 0; margin-top: 8px; } }
+/* Auskunft: „?“ über den Mitarbeitern, Auswahl „Извини́те, где …?“ unten im Bild */
+.r3-schild.frag {
+    width: 26px; height: 26px; padding: 0; justify-content: center; border-radius: 50%; border-color: var(--malachit);
+    background: var(--malachit); color: var(--papier); font: 800 16px var(--schrift-ui);
+}
+.r3-schild.frag::after { display: none; }
+.r3-frage {
+    position: absolute; left: 50%; bottom: 12px; transform: translateX(-50%); width: min(620px, calc(100% - 130px));
+    pointer-events: auto; padding: 10px 14px 12px; border-radius: 16px; background: var(--papier);
+    border: 2px solid var(--malachit); box-shadow: 0 14px 30px -12px rgba(0, 0, 0, .6); animation: r3-schild .3s var(--feder);
+}
+.r3-frage-kopf { display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 10px; padding-right: 26px; margin-bottom: 8px; }
+.r3-frage-kopf .ru { font: 700 19px var(--schrift-ru); color: var(--tinte); }
+.r3-frage-kopf .de { font-size: 12.5px; color: var(--grau); }
+.r3-frage-zu {
+    position: absolute; right: 8px; top: 6px; width: 26px; height: 26px; border: 0; border-radius: 50%;
+    background: transparent; color: var(--grau); font-size: 20px; line-height: 1; cursor: pointer;
+}
+.r3-frage-zu:hover { background: rgba(0, 0, 0, .07); color: var(--tinte); }
+.r3-frage-wahl, .r3-frage-nach { display: flex; flex-wrap: wrap; gap: 6px; }
+.r3-frage-wahl[hidden], .r3-frage-nach[hidden] { display: none; }
+.r3-frage-wahl button, .r3-frage-nach button {
+    border: 1.5px solid var(--grau-hell); background: #fff; border-radius: 999px; padding: 4px 11px; cursor: pointer;
+    font: 700 15px var(--schrift-ru); color: var(--tinte); transition: border-color .2s, background .2s, transform .2s;
+}
+.r3-frage-wahl button:hover, .r3-frage-nach button:hover { border-color: var(--malachit); transform: translateY(-1px); }
+.r3-frage-nach button { font: 700 13px var(--schrift-ui); padding: 6px 12px; }
+.r3-frage-nach button.haupt { margin-left: auto; border-color: var(--malachit); background: var(--malachit); color: var(--papier); font: 700 15px var(--schrift-ru); }
+.r3-frage-de { margin: 8px 0 0; font-size: 13.5px; font-style: italic; color: var(--grau); line-height: 1.4; }
+@media (max-width: 720px) { .r3-steuer { display: none; } .r3-ort { font-size: 13px; padding: 4px 9px; } }
 
 /* Metro: Ziel wählen, dann Fahrt mit Ansagen */
 .s3-metro {
@@ -1114,9 +1181,10 @@ body[data-ansicht="stadt3d"] { overflow: hidden; }
 .wo-optionen.zahlen .antwort .ru { font-size: 26px; }
 
 /* Literatur: aufgeschlagenes Buch */
-.buch-buehne { position: absolute; inset: 0; z-index: 2; display: grid; place-items: center; padding: 3%; background: rgba(28, 32, 30, .5); backdrop-filter: blur(2px); animation: rein .4s var(--sanft); }
+.buch-buehne { position: absolute; inset: 0; z-index: 2; display: flex; align-items: center; justify-content: center; padding: 3%; background: rgba(28, 32, 30, .5); backdrop-filter: blur(2px); animation: rein .4s var(--sanft); }
+/* Längere Texte: das Buch bleibt in der Bühne, die Textseite scrollt (Zeile minmax(0, 1fr) unter max-height) */
 .buch {
-    display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); width: min(100%, 820px); max-height: 100%;
+    display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); grid-template-rows: minmax(0, 1fr); width: min(100%, 820px); max-height: 100%;
     border-radius: 6px 6px 10px 10px; box-shadow: 0 26px 46px -18px rgba(0, 0, 0, .7); background: #6b4226; padding: 8px;
 }
 .buch-seite { background: #fbf6ea; min-height: 0; overflow: auto; }
@@ -1246,6 +1314,10 @@ body[data-ansicht="stadt3d"] { overflow: hidden; }
 .gram-stelle.aktiv { background: #fff3c4; border-bottom: 2px solid #ffb300; }
 .gram-box { margin: -6px 0 14px; padding: 10px 14px; border-radius: 12px; background: #fffaf0; box-shadow: inset 4px 0 0 #ffb300, 0 0 0 1px var(--grau-hell); font-size: 14.5px; line-height: 1.45; color: var(--tinte); animation: rein .25s var(--sanft); }
 .gram-box[hidden] { display: none; }
+/* Schließen-Knopf oben rechts; float, damit der Text daneben weiterläuft */
+.gram-zu { float: right; margin: -4px -6px 4px 10px; width: 30px; height: 30px; padding: 0; border: 0; border-radius: 50%;
+    background: rgba(0, 0, 0, .06); color: var(--grau); font: 600 20px/30px var(--schrift-ui); cursor: pointer; transition: background .15s, color .15s; }
+.gram-zu:hover, .gram-zu:focus-visible { background: #ffb300; color: #fff; outline: none; }
 .gram-box p { margin: 4px 0 0; }
 /* Wörter zum Antippen: unauffällig, beim Zeigen und Antippen hervorgehoben */
 .wort { cursor: pointer; border-radius: 3px; transition: background .15s; }
@@ -1279,3 +1351,118 @@ body[data-ansicht="stadt3d"] { overflow: hidden; }
     content: ''; position: absolute; left: 54%; top: .17em; width: .085em; height: .2em;
     background: currentColor; border-radius: .05em; transform: translateX(-20%) rotate(28deg); transform-origin: bottom center;
 }
+
+/* Lautsprecher-Durchsagen am Flughafen (bausteine/durchsage.js, module/aeroport/raum3d.js) */
+.ds-band { position: absolute; z-index: 6; right: 12px; bottom: 12px; width: min(700px, calc(100% - 160px)); min-width: 300px; color: #f3efe6; }      /* links bleibt Platz für die Pfeiltasten */
+.ds-band[hidden] { display: none; }
+.ds-band.auf { animation: ds-rein .35s var(--sanft); }
+@keyframes ds-rein { from { opacity: 0; transform: translateY(14px); } }
+.ds-zeile { position: relative; display: flex; align-items: center; gap: 12px; padding: 10px 10px 10px 12px; border-radius: 14px; background: rgba(20, 26, 30, .93); box-shadow: 0 18px 36px -16px rgba(0, 0, 0, .7), inset 0 0 0 1px rgba(255, 209, 102, .28); }
+.ds-laut { position: relative; flex: none; width: 46px; height: 46px; display: grid; place-items: center; border-radius: 50%; background: #2b6f9e; box-shadow: inset 0 -3px 0 rgba(0, 0, 0, .2); }
+.ds-horn { font-size: 22px; line-height: 1; }
+.ds-laut i { position: absolute; inset: 0; border-radius: 50%; border: 2px solid #ffd166; opacity: 0; pointer-events: none; }
+.ds-band.spricht .ds-laut i { animation: ds-welle 1.5s ease-out infinite; }
+.ds-band.spricht .ds-laut i:nth-of-type(2) { animation-delay: .5s; }
+.ds-band.spricht .ds-laut i:nth-of-type(3) { animation-delay: 1s; }
+.ds-band.spricht .ds-horn { animation: ds-wackel .5s ease-in-out infinite alternate; }
+@keyframes ds-welle { from { transform: scale(1); opacity: .95; } to { transform: scale(2.1); opacity: 0; } }
+@keyframes ds-wackel { from { transform: rotate(-6deg) scale(1); } to { transform: rotate(4deg) scale(1.08); } }
+.ds-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.ds-kopf { padding-right: 270px; min-height: 26px; display: flex; align-items: center; gap: 4px; font: 800 11px var(--schrift-ui); letter-spacing: .14em; text-transform: uppercase; color: #ffd166; }
+.ds-kopf span { color: #9fb0ba; letter-spacing: .02em; text-transform: none; font-weight: 600; }
+.ds-text .ru { font: 700 17px/1.38 var(--schrift-ru); color: #fff; }
+.ds-text .de { font-size: 13px; line-height: 1.35; color: #b9c6cd; }
+.ds-text .de[hidden] { display: none; }
+.ds-text .ru[hidden] ~ .de { font-size: 15.5px; color: #e8edf0; }      /* nur Deutsch: größer */
+.ds-verdeckt { display: none; align-items: center; gap: 10px; font: 600 15px var(--schrift-ui); color: #d5dee2; }
+.ds-text .ru[hidden] { display: none; }
+.ds-band.stumm .ds-verdeckt { display: flex; }      /* beides ausgeblendet oder noch verdeckt */
+.ds-pegel { display: inline-flex; align-items: flex-end; gap: 3px; height: 18px; }
+.ds-pegel b { width: 4px; height: 4px; border-radius: 2px; background: #ffd166; }
+.ds-band.spricht .ds-pegel b { animation: ds-pegel .9s ease-in-out infinite alternate; }
+.ds-pegel b:nth-child(2) { animation-delay: -.3s !important; } .ds-pegel b:nth-child(3) { animation-delay: -.6s !important; }
+.ds-pegel b:nth-child(4) { animation-delay: -.15s !important; } .ds-pegel b:nth-child(5) { animation-delay: -.45s !important; }
+@keyframes ds-pegel { from { height: 4px; } to { height: 18px; } }
+.ds-knoepfe { position: absolute; top: 8px; right: 8px; display: flex; gap: 4px; }
+.ds-knoepfe button { width: 32px; height: 32px; border-radius: 9px; border: 0; background: rgba(255, 255, 255, .1); color: #fff; font: 800 12px var(--schrift-ui); cursor: pointer; }
+.ds-knoepfe button:hover { background: rgba(255, 255, 255, .22); }
+.ds-knoepfe button[hidden] { display: none; }
+.ds-knoepfe .ds-sprache { width: auto; padding: 0 10px; display: inline-flex; align-items: center; font-weight: 700; font-size: 12.5px; color: #c9d3d8; }
+.ds-knoepfe .ds-sprache .flagge { margin-right: 6px; opacity: .55; }
+.ds-knoepfe .ds-sprache.an { background: #ffd166; color: #1d2b33; }
+.ds-knoepfe .ds-sprache.an .flagge { opacity: 1; }
+.flagge.ru { background: linear-gradient(#fff 0 33.3%, #1c57a5 33.3% 66.6%, #d52b1e 66.6%); }
+.ds-gram { position: absolute; left: 0; right: 0; bottom: calc(100% + 8px); margin: 0; max-height: 240px; overflow: auto; }
+.ds-lauscht { font: 600 16px var(--schrift-ui); color: var(--grau); }
+.ds-buehne { place-items: start center; padding: 2% 3% 0; }
+.ds-buehne .abfahrt-tafel { padding: 8px 12px 10px; }
+.ds-buehne .at-zeile { --raster: 3.6em 4.6em minmax(0, 1fr) 3.4em minmax(0, 1.6fr); padding: 2px 4px; font-size: clamp(10px, 1.25vw, 14px); }
+.ds-buehne .at-spalten { font-size: clamp(9px, 1vw, 11px); }
+.ds-buehne .at-kopf { margin-bottom: 4px; padding-right: 64px; }      /* rechts oben liegt der Knopf „3D“ */
+.at-zeile.los .status { color: #6fcf97; }
+.at-zeile.aus .status { color: #ff6b5c; }
+.at-zeile.neu .status { color: #ffd166; }
+@media (prefers-reduced-motion: reduce) { .ds-band.spricht .ds-laut i, .ds-band.spricht .ds-horn, .ds-band.spricht .ds-pegel b { animation: none; } }
+@media (max-width: 720px) { .ds-band { width: calc(100% - 24px); min-width: 0; } .ds-kopf { padding-right: 0; margin-top: 34px; } }
+
+/* ------------------------------------------------------------------ Module mit vielen Stufen (Zug: 10) */
+/* Die Stufenleiste bricht um statt abzuschneiden; die anderen Module (≤ 8 Stufen) bleiben unverändert */
+.stufen.viele { flex-wrap: wrap; border-radius: 22px; max-width: 100%; }
+.stufen.viele button { padding: 5px 11px 5px 5px; font-size: 13px; gap: 6px; white-space: nowrap; }
+.stufen.viele .nr { width: 22px; height: 22px; font-size: 11.5px; }
+
+/* ------------------------------------------------------------------ Auftrags-Stufen (Baustein auftrag.js) */
+/* Ziele im gezeichneten Bild: nur in Auftrags-Stufen antippbar, sonst unsichtbar für Maus und Hervorhebung */
+.hotspot.ziel { pointer-events: none; }
+.szene.klickbar .hotspot.ziel:hover { filter: none; }
+.szene.ziele-an .hotspot:not(.ziel) { pointer-events: none; }
+.szene.ziele-an .hotspot.ziel, .szene.ziele-an .hotspot.ziel * { pointer-events: all; cursor: pointer; }
+.szene.ziele-an .hotspot.ziel.ziel-aus, .szene.ziele-an .hotspot.ziel.ziel-aus * { pointer-events: none; cursor: default; }
+.szene.ziele-an .hotspot.ziel.ziel-aus:hover { filter: none; }
+.szene.ziele-an .hotspot.ziel:hover { filter: drop-shadow(0 0 5px rgba(255, 220, 130, .95)) drop-shadow(0 0 1.5px #fff); }
+
+.auftrag-satz { flex: 1; min-width: 0; }
+.auftrag-satz .hoer-frage { font-size: 26px; line-height: 1.25; }
+.auftrag-karte { margin: 0 0 12px; }
+.auftrag-karte .fk-kopf { display: flex; justify-content: space-between; align-items: baseline; }
+.auftrag-karte .fk-felder { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.auftrag-karte .fk-felder dd { font-size: 17px; }
+.auftrag-karte .fk-felder .gross dd { font-size: 24px; color: #b8392b; }
+.auftrag-knoepfe { display: flex; flex-wrap: wrap; gap: 8px; margin: 2px 0 10px; }
+.auftrag-knoepfe .hilfe-knopf.benutzt { background: #fff6dd; border-color: var(--messing); }
+.auftrag-tipp { margin: 0 0 10px; }
+.auftrag-tipp:empty { display: none; }
+.auftrag-danach { margin-top: 8px; padding-top: 8px; border-top: 1px dashed rgba(29, 90, 55, .35); font-family: var(--schrift-ru); }
+.auftrag-danach .de { display: block; font: italic 13.5px var(--schrift-ui); opacity: .8; }
+.rueckmeldung .auftrag-wo { display: block; margin-bottom: 4px; }
+.rueckmeldung .auftrag-wo .de { font-weight: 400; font-size: 14px; opacity: .85; }
+.auftrag-weiter { margin-top: 10px; }
+
+/* Knopf „Einsteigen“ am Bahnsteig (module/vokzal/raum3d_bahnsteig.js), unten Mitte über der Durchsage-Leiste */
+.r3-einsteigen {
+    position: absolute; left: 50%; bottom: 84px; transform: translateX(-50%); z-index: 7;
+    padding: 12px 22px; border-radius: 14px; border: 0; cursor: pointer; font: 800 16px var(--schrift-ui);
+    background: var(--malachit); color: var(--papier); box-shadow: 0 4px 0 var(--malachit-tief), 0 12px 26px -10px rgba(0, 0, 0, .55);
+    animation: einsteigen-hupf 1.4s var(--feder) infinite;
+}
+.r3-einsteigen[hidden] { display: none; }
+.r3-einsteigen:hover { background: #2f6d63; }
+.r3-einsteigen .ru { font-family: var(--schrift-ru); }
+@keyframes einsteigen-hupf { 0%, 100% { transform: translateX(-50%); } 50% { transform: translateX(-50%) translateY(-4px); } }
+@media (max-width: 720px) { .r3-einsteigen { bottom: 60px; font-size: 14px; padding: 10px 16px; } }
+
+/* Hinführen: Knopf in Hören & Zeigen, Auftrag, Entdecken, Einkaufszettel – führt im Raum zum Gesuchten */
+.fehlt-knopf { display: inline-block; margin: 2px 0 12px; }
+.fehlt-knopf[hidden] { display: none; }
+.ez-fuehr { flex: none; border: 1.5px solid var(--grau-hell); background: #fff; border-radius: 999px; padding: 1px 7px; font-size: 13px; cursor: pointer; margin-left: 6px; }
+.ez-fuehr:hover { border-color: var(--malachit); }
+.ez-fuehr.benutzt { background: #fff6dd; border-color: var(--messing); }
+/* Erklärungen: zuerst und groß die schlichte Übersetzung, erst darunter Regel und Einzelheiten (Wunsch 12.12.) */
+.gb-ueb { margin: 6px 0 8px; padding: 7px 12px; border-radius: 10px; background: #e3f1ea; color: var(--malachit); font: 700 19px/1.3 var(--schrift-ui); }
+.gb-regel { margin-top: 2px; font-size: 12.5px; font-weight: 700; color: var(--grau); text-transform: none; }
+.gb-erkl { font-size: 13.5px; color: #4d4a44; }
+.hk-ueb { margin: 0 0 6px; padding: 6px 10px; border-radius: 8px; background: #fff; font-size: 17px; line-height: 1.35; }
+.hk-ueb .ru { font-family: var(--schrift-ru); color: var(--grau); font-size: 15px; display: block; }
+.hk-ueb b { color: var(--malachit); }
+.hk-text { font-size: 13.5px; }
+.hk-ueb small { font-size: 11.5px; color: var(--grau); font-weight: 400; margin-left: 4px; }

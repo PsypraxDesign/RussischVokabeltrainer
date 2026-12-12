@@ -12,8 +12,11 @@ modul = {
   "praeposition": "в",
   "satz_hin": "Я е́ду в аэропо́рт.",
   "satz_hin_de": "Ich fahre zum Flughafen.",
-  "stufen": ["entdecken", "hoeren", "pass", "gepaeck", "zoll"],
-  "grafik": {"aussen": "grafik/aussen.svg", "innen": "grafik/innen.svg"},
+  "stufen": ["entdecken", "hoeren", "pass", "gepaeck", "zoll", "durchsagen"],
+  # raum3d: begehbare Halle (module/aeroport/raum3d.js) – Ankunft im Osten, Abflug (Gates) im Westen;
+  # innen.svg bleibt der Ersatz ohne 3D
+  "grafik": {"aussen": "grafik/aussen.svg", "innen": "grafik/innen.svg", "raum3d": "raum3d.js",
+             "raum3d_laden": {"zeichen": "✈️", "text": "Der Flughafen wird aufgebaut …"}},
   "farbe": "#2b6f9e",
   "breite": 250
 }
@@ -37,6 +40,11 @@ W = [
  ("tamozhnya", "тамо́жня", "der Zoll", "f", "hs-tamozhnya", "Тамо́жня – в конце́ за́ла.", "Grüner Ausgang: „Не́чего деклари́ровать“ – nichts zu verzollen"),
  ("tamozhennik", "тамо́женник", "der Zollbeamte", "m", "hs-tamozhennik", "Тамо́женник проверя́ет су́мки.", None),
  ("vykhod", "вы́ход", "der Ausgang", "m", "hs-vykhod", "Вы́ход – там, за тамо́жней.", "вход – der Eingang"),
+ # Abflugbereich (Gates, westlich der Passkontrolle)
+ ("gate", "вы́ход на поса́дку", "das Gate, der Flugsteig", "m", "hs-gate", "Вы́ход на поса́дку но́мер пять – там.",
+  "поса́дка – das Einsteigen (ins Flugzeug); вы́ход allein heißt auch „Ausgang“"),
+ ("gromkogovoritel", "громкоговори́тель", "der Lautsprecher", "m", "hs-gromkogovoritel", "Громкоговори́тель виси́т на стене́.",
+  "объявле́ние – die Durchsage"),
 ]
 
 # ------------------------------------------------------------------ Bausteine für die Reisenden
@@ -353,10 +361,215 @@ szenen = {
   }},
 }
 
+# Das Drumherum der 3D-Halle (module/aeroport/raum3d.js: k.zone('<id>', …), Boden: Rückgabe boden: 'pol').
+# Jedes Ding und jede Fläche im Raum hat einen Namen – auch Boden, Wand, Decke, Lampen, Fenster.
+# (id, Russisch, Deutsch, Genus, Beispielsatz, Hinweis)
+U = [
+ ("pol", "пол", "der Boden, der Fußboden", "m", "Пол в за́ле чи́стый.", "на полу́ – auf dem Boden (Sonderendung wie в саду́)"),
+ ("stena", "стена́", "die Wand", "f", "Часы́ вися́т на стене́.", "Mehrzahl: сте́ны – die Betonung wandert nach vorn"),
+ ("potolok", "потоло́к", "die Decke", "m", "Ла́мпы горя́т на потолке́.", "Das о fällt weg: на потолке́ – an der Decke"),
+ ("lampa", "ла́мпа", "die Lampe", "f", "Ла́мпа гори́т.", "свет – das Licht; Deckenleuchte auch: свети́льник"),
+ ("okno", "окно́", "das Fenster", "n", "В за́ле больши́е о́кна.", "Mehrzahl: о́кна – die Betonung wandert nach vorn"),
+ ("steklo", "стекло́", "das Glas, die Scheibe", "n", "Пограни́чник сиди́т за стекло́м.", "Das Trinkglas heißt anders: стака́н"),
+ ("peregorodka", "перегоро́дка", "die Trennwand", "f", "За перегоро́дкой – зал.", None),
+ ("ograzhdenie", "огражде́ние", "die Absperrung", "n", "Огражде́ние стои́т пе́ред па́спортным контро́лем.", None),
+ ("liniya", "ли́ния", "die Linie", "f", "Жди́те за жёлтой ли́нией.", "„Warten Sie hinter der gelben Linie.“ – steht so an jeder Passkontrolle"),
+ ("plakat", "плака́т", "das Plakat", "m", "На плака́те напи́сано: «Добро́ пожа́ловать!»", "Добро́ пожа́ловать! – Herzlich willkommen!"),
+ ("prilyot", "прилёт", "die Ankunft (mit dem Flugzeug)", "m", "Э́то зал прилёта.", "вы́лет – der Abflug"),
+ ("ukazatel", "указа́тель", "der Wegweiser", "m", "Указа́тель пока́зывает, где вы́ход.", "endet auf -ь und ist männlich"),
+ ("kresla", "кре́сла", "die Sitze, die Sessel", "pl", "Кре́сла стоя́т у стены́.", "Einzahl: кре́сло (sächlich)"),
+ ("chasy", "часы́", "die Uhr", "pl", "Часы́ вися́т на стене́.", "nur in der Mehrzahl; час – die Stunde"),
+ ("urna", "у́рна", "der Abfalleimer", "f", "У́рна стои́т у стены́.", "му́сор – der Müll"),
+ ("bankomat", "банкома́т", "der Geldautomat", "m", "В банкома́те мо́жно снять де́ньги.", "де́ньги – das Geld (nur Mehrzahl)"),
+ ("monitor", "монито́р", "der Bildschirm", "m", "Сотру́дница смо́трит на монито́р.", None),
+ ("passazhir", "пассажи́р", "der Passagier", "m", "Пассажи́р ждёт бага́ж.", "weiblich: пассажи́рка"),
+ # Abflugbereich
+ ("vylet", "вы́лет", "der Abflug", "m", "Пассажи́ры иду́т в зал вы́лета.", "прилёт – die Ankunft"),
+ ("prokhod", "прохо́д", "der Durchgang", "m", "Прохо́д ведёт в зал вы́лета.", "проходи́ть – hindurchgehen"),
+ ("teletrap", "телетра́п", "die Fluggastbrücke", "m", "По телетра́пу пассажи́ры иду́т в самолёт.",
+  "трап – die Gangway (Treppe zum Flugzeug)"),
+ ("dver", "дверь", "die Tür", "f", "Дверь в телетра́п пока́ закры́та.", "weiblich, obwohl auf -ь: э́та дверь"),
+ ("sotrudnik", "сотру́дник", "der Mitarbeiter", "m", "Сотру́дник проверя́ет поса́дочные тало́ны.", "weiblich: сотру́дница"),
+ ("kiosk", "кио́ск", "der Kiosk", "m", "В кио́ске продаю́т ко́фе и газе́ты.", "ко́фе ist männlich: чёрный ко́фе"),
+ ("rastenie", "расте́ние", "die Pflanze", "n", "Расте́ние стои́т у окна́.", "Mehrzahl: расте́ния"),
+ ("prodavshchitsa", "продавщи́ца", "die Verkäuferin", "f", "Продавщи́ца продаёт ко́фе.", "männlich: продаве́ц"),
+]
+
+# ------------------------------------------------------------------ Durchsagen im Abflugbereich
+# Stufe „durchsagen“ (Baustein durchsage.js) und die Lautsprecher in der 3D-Halle (raum3d.js) nutzen dieselbe Liste.
+# Flüge auf der Abflugtafel: (id, Nummer, Ziel auf der Tafel, Zeit, Gate)
+# Die Uhr der Halle zeigt 12:40 (Ankunftstafel): Wien steigt gerade ein, München schließt gleich.
+FLUEGE = [
+ ("mue", "GD 413", "МЮНХЕН", "13:05", 3),
+ ("wie", "GD 307", "ВЕНА", "13:20", 5),
+ ("ber", "GD 105", "БЕРЛИН", "13:30", 1),
+ ("fra", "GD 219", "ФРАНКФУРТ", "13:45", 2),
+ ("zue", "GD 528", "ЦЮРИХ", "14:10", 6),
+ ("ham", "GD 631", "ГАМБУРГ", "14:35", 3),
+ ("ist", "GD 742", "СТАМБУЛ", "14:55", 2),
+ ("pek", "GD 857", "ПЕКИН", "15:15", 6),
+]
+
+def frage(text, de, richtig, richtig_de, *falsch):
+    return {"text": text, "de": de, "richtig": {"text": richtig, "de": richtig_de},
+            "falsch": [{"text": t, "hinweis": h} for t, h in falsch]}
+
+# Durchsage: id, Flug, Russisch, Deutsch, neuer Stand auf der Tafel, Fragen (eine je Runde, zufällig)
+# status: {"text": …, "zeit": neue Zeit, "gate": neues Gate} – alles optional
+DURCHSAGEN = [
+ dict(id="ber_spaet", flug="ber",
+  ru="Уважа́емые пассажи́ры! Рейс GD 105 в Берли́н заде́рживается на два часа́.",
+  de="Sehr geehrte Fluggäste! Der Flug GD 105 nach Berlin hat zwei Stunden Verspätung.",
+  status={"text": "ЗАДЕРЖАН", "zeit": "15:30"},
+  fragen=[
+   frage("На ско́лько заде́рживается рейс в Берли́н?", "Wie viel Verspätung hat der Flug nach Berlin?",
+         "На два часа́.", "Zwei Stunden.",
+         ("На два часо́в.", "Nach 2, 3, 4 steht der Genitiv Singular: два часа́. часо́в kommt erst ab 5."),
+         ("В два часа́.", "в два часа́ heißt „um zwei Uhr“ (Uhrzeit). Eine Verspätung um eine Zeitspanne steht mit на + Akkusativ: на два часа́."),
+         ("На три часа́.", "три = drei. Angesagt war: два часа́ – zwei Stunden.")),
+   frage("Како́й рейс заде́рживается?", "Welcher Flug hat Verspätung?",
+         "Рейс в Берли́н.", "Der Flug nach Berlin.",
+         ("Рейс в Берли́не.", "в Берли́не heißt „in Berlin“ (wo?). Der Flug geht wohin: в Берли́н (Akkusativ)."),
+         ("Рейс из Берли́на.", "из Берли́на = aus Berlin. Dieser Flug geht nach Berlin: в Берли́н.")),
+  ]),
+ dict(id="fra_pogoda", flug="fra",
+  ru="Внима́ние! Рейс GD 219 во Фра́нкфурт заде́рживается из-за плохо́й пого́ды.",
+  de="Achtung! Der Flug GD 219 nach Frankfurt verspätet sich wegen schlechten Wetters.",
+  status={"text": "ЗАДЕРЖАН"},
+  fragen=[
+   frage("Почему́ заде́рживается рейс во Фра́нкфурт?", "Warum verspätet sich der Flug nach Frankfurt?",
+         "Из-за плохо́й пого́ды.", "Wegen schlechten Wetters.",
+         ("Из-за плоха́я пого́да.", "Nach из-за steht der Genitiv: плоха́я пого́да → из-за плохо́й пого́ды."),
+         ("По техни́ческим причи́нам.", "Das hieße „aus technischen Gründen“. Angesagt war: из-за плохо́й пого́ды – wegen schlechten Wetters.")),
+   frage("Куда́ лети́т рейс GD 219?", "Wohin fliegt der Flug GD 219?",
+         "Во Фра́нкфурт.", "Nach Frankfurt.",
+         ("Во Фра́нкфурте.", "во Фра́нкфурте heißt „in Frankfurt“ (wo?). Gefragt ist wohin: во Фра́нкфурт (Akkusativ)."),
+         ("Из Фра́нкфурта.", "из Фра́нкфурта = aus Frankfurt. Der Flug geht dorthin: во Фра́нкфурт.")),
+  ]),
+ dict(id="wie_posadka", flug="wie",
+  ru="Уважа́емые пассажи́ры! Объявля́ется поса́дка на рейс GD 307 в Ве́ну. Пройди́те, пожа́луйста, к вы́ходу но́мер пять.",
+  de="Sehr geehrte Fluggäste! Das Boarding für den Flug GD 307 nach Wien beginnt. Bitte gehen Sie zu Gate Nummer fünf.",
+  status={"text": "ПОСАДКА"},
+  fragen=[
+   frage("К како́му вы́ходу на́до идти́?", "Zu welchem Gate muss man gehen?",
+         "К вы́ходу но́мер пять.", "Zu Gate Nummer fünf.",
+         ("К вы́ходу но́мер шесть.", "шесть = sechs. Angesagt war: пять – fünf."),
+         ("В вы́ход но́мер пять.", "„Zum“ Gate gehen heißt к + Dativ: к вы́ходу. в + Akkusativ wäre „hinein“ (в зал, в самолёт).")),
+   frage("Что начина́ется?", "Was beginnt?",
+         "Поса́дка на рейс в Ве́ну.", "Das Boarding für den Flug nach Wien.",
+         ("Регистра́ция на рейс в Ве́ну.", "регистра́ция ist der Check-in. Angesagt war поса́дка – das Boarding (Einsteigen)."),
+         ("Поса́дка на рейс в Ве́не.", "в Ве́не heißt „in Wien“ (wo?). Der Flug geht wohin: в Ве́ну (Akkusativ).")),
+  ]),
+ dict(id="mue_konec", flug="mue",
+  ru="Внима́ние! Зака́нчивается поса́дка на рейс GD 413 в Мю́нхен. Вы́ход но́мер три.",
+  de="Achtung! Das Boarding für den Flug GD 413 nach München endet gleich. Gate Nummer drei.",
+  status={"text": "ПОСАДКА ЗАКАНЧИВАЕТСЯ"},
+  fragen=[
+   frage("Что зака́нчивается?", "Was endet gleich?",
+         "Поса́дка на рейс в Мю́нхен.", "Das Boarding für den Flug nach München.",
+         ("Регистра́ция на рейс в Мю́нхен.", "регистра́ция ist der Check-in – angesagt war поса́дка, das Boarding."),
+         ("Поса́дка на рейс в Ве́ну.", "Wien kam in einer anderen Durchsage vor. Diesmal ging es um München: в Мю́нхен.")),
+   frage("У како́го вы́хода идёт поса́дка?", "An welchem Gate läuft das Boarding?",
+         "У вы́хода но́мер три.", "An Gate Nummer drei.",
+         ("У вы́ход но́мер три.", "Nach у steht der Genitiv: у вы́хода."),
+         ("У вы́хода но́мер два.", "два = zwei. Angesagt war: три – drei.")),
+  ]),
+ dict(id="zue_vykhod", flug="zue",
+  ru="Внима́ние! Измене́ние вы́хода на поса́дку. Поса́дка на рейс GD 528 в Цю́рих бу́дет у вы́хода но́мер четы́ре.",
+  de="Achtung! Gate-Änderung. Das Boarding für den Flug GD 528 nach Zürich findet an Gate Nummer vier statt.",
+  status={"text": "ВЫХОД ИЗМЕНЁН", "gate": 4},
+  fragen=[
+   frage("Где бу́дет поса́дка на рейс в Цю́рих?", "Wo findet das Boarding für den Flug nach Zürich statt?",
+         "У вы́хода но́мер четы́ре.", "An Gate Nummer vier.",
+         ("У вы́хода но́мер шесть.", "Auf der Tafel stand bisher Gate 6 – das ist das alte Gate. Neu ist четы́ре – vier."),
+         ("У вы́ходе но́мер четы́ре.", "у verlangt den Genitiv: у вы́хода – der Präpositiv (вы́ходе) passt nur nach в und на.")),
+   frage("Что измени́лось?", "Was hat sich geändert?",
+         "Вы́ход на поса́дку.", "Das Gate.",
+         ("Вре́мя вы́лета.", "вре́мя вы́лета = die Abflugzeit. Geändert hat sich вы́ход на поса́дку – das Gate."),
+         ("Но́мер ре́йса.", "Die Flugnummer bleibt GD 528. Geändert hat sich вы́ход на поса́дку – das Gate.")),
+  ]),
+ dict(id="ham_otmena", flug="ham",
+  ru="Уважа́емые пассажи́ры! Рейс GD 631 в Га́мбург отменён. Пассажи́ров про́сят подойти́ к сто́йке авиакомпа́нии.",
+  de="Sehr geehrte Fluggäste! Der Flug GD 631 nach Hamburg ist annulliert. Die Fluggäste werden gebeten, zum Schalter der Fluggesellschaft zu kommen.",
+  status={"text": "ОТМЕНЁН"},
+  fragen=[
+   frage("Что случи́лось с ре́йсом в Га́мбург?", "Was ist mit dem Flug nach Hamburg?",
+         "Он отменён.", "Er ist annulliert.",
+         ("Он заде́рживается.", "заде́рживается = er hat Verspätung. Angesagt war отменён – annulliert, der Flug fällt aus."),
+         ("Она́ отменена́.", "рейс ist männlich: он отменён.")),
+   frage("Куда́ на́до подойти́ пассажи́рам?", "Wohin sollen die Fluggäste gehen?",
+         "К сто́йке авиакомпа́нии.", "Zum Schalter der Fluggesellschaft.",
+         ("К вы́ходу но́мер оди́н.", "Ein Gate wurde nicht genannt – die Fluggäste sollen zum Schalter: к сто́йке авиакомпа́нии."),
+         ("К сто́йка авиакомпа́нии.", "к verlangt den Dativ: сто́йка → к сто́йке.")),
+  ]),
+ dict(id="ist_spaet", flug="ist",
+  ru="Внима́ние! Рейс GD 742 в Стамбу́л заде́рживается на со́рок мину́т.",
+  de="Achtung! Der Flug GD 742 nach Istanbul hat vierzig Minuten Verspätung.",
+  status={"text": "ЗАДЕРЖАН", "zeit": "15:35"},
+  fragen=[
+   frage("На ско́лько заде́рживается рейс в Стамбу́л?", "Wie viel Verspätung hat der Flug nach Istanbul?",
+         "На со́рок мину́т.", "Vierzig Minuten.",
+         ("На со́рок мину́ты.", "Ab 5 (auch nach 40) steht der Genitiv Plural: со́рок мину́т."),
+         ("На четы́рнадцать мину́т.", "четы́рнадцать = vierzehn. Angesagt war со́рок – vierzig."),
+         ("На четы́ре мину́ты.", "четы́ре = vier. Angesagt war со́рок – vierzig.")),
+  ]),
+ dict(id="pek_tekh", flug="pek",
+  ru="Уважа́емые пассажи́ры! Рейс GD 857 в Пеки́н заде́рживается на оди́н час по техни́ческим причи́нам.",
+  de="Sehr geehrte Fluggäste! Der Flug GD 857 nach Peking hat aus technischen Gründen eine Stunde Verspätung.",
+  status={"text": "ЗАДЕРЖАН", "zeit": "16:15"},
+  fragen=[
+   frage("На ско́лько заде́рживается рейс в Пеки́н?", "Wie viel Verspätung hat der Flug nach Peking?",
+         "На оди́н час.", "Eine Stunde.",
+         ("На одну́ час.", "час ist männlich: оди́н час."),
+         ("На полчаса́.", "полчаса́ = eine halbe Stunde. Angesagt war: оди́н час.")),
+   frage("Почему́ заде́рживается рейс в Пеки́н?", "Warum verspätet sich der Flug nach Peking?",
+         "По техни́ческим причи́нам.", "Aus technischen Gründen.",
+         ("Из-за плохо́й пого́ды.", "Das hieße „wegen schlechten Wetters“. Angesagt war: по техни́ческим причи́нам."),
+         ("По техни́ческие причи́ны.", "по + Dativ Plural: по техни́ческим причи́нам.")),
+  ]),
+ dict(id="ivanov", flug="wie",
+  ru="Внима́ние! Пассажи́р Ивано́в, рейс GD 307 в Ве́ну! Вас ждут у вы́хода но́мер пять.",
+  de="Achtung! Fluggast Iwanow, Flug GD 307 nach Wien! Sie werden an Gate Nummer fünf erwartet.",
+  fragen=[
+   frage("Кого́ ждут у вы́хода но́мер пять?", "Wer wird an Gate fünf erwartet?",
+         "Пассажи́ра Ивано́ва.", "Den Fluggast Iwanow.",
+         ("Пассажи́р Ивано́в.", "ждать verlangt den Akkusativ (Кого́?). Bei belebten männlichen Wörtern sieht er aus wie der Genitiv: пассажи́ра Ивано́ва."),
+         ("Пассажи́рку Ивано́ву.", "Gerufen wurde ein Mann: пассажи́р Ивано́в → пассажи́ра Ивано́ва.")),
+  ]),
+ dict(id="bagazh", flug=None,
+  ru="Уважа́емые пассажи́ры! Не оставля́йте, пожа́луйста, бага́ж без присмо́тра.",
+  de="Sehr geehrte Fluggäste! Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt.",
+  fragen=[
+   frage("О чём э́то объявле́ние?", "Worum geht es in dieser Durchsage?",
+         "О багаже́.", "Um das Gepäck.",
+         ("О пого́де.", "о пого́де = über das Wetter. Es ging um das Gepäck: о багаже́."),
+         ("О бага́ж.", "Nach о steht der Präpositiv: бага́ж → о багаже́.")),
+  ]),
+ dict(id="kurenie", flug=None,
+  ru="Внима́ние! Куре́ние в зда́нии аэропо́рта запрещено́.",
+  de="Achtung! Rauchen ist im Flughafengebäude verboten.",
+  fragen=[
+   frage("Что здесь нельзя́ де́лать?", "Was darf man hier nicht tun?",
+         "Кури́ть.", "Rauchen.",
+         ("Есть.", "есть = essen. Verboten ist куре́ние – das Rauchen: кури́ть."),
+         ("Спать.", "спать = schlafen. Verboten ist куре́ние – das Rauchen: кури́ть.")),
+  ]),
+]
+
 inhalt = {
   "entdecken_hinweis": "Was gibt es am Flughafen? Tippe auf das Flugzeug, den Koffer, die Passkontrolle …",
   "woerter": [dict(id=i, ru=ru, de=de, genus=g, hotspot=hs, satz=satz, **({"hinweis": h} if h else {}))
               for i, ru, de, g, hs, satz, h in W],
+  "umgebung": [dict(id=i, ru=ru, de=de, genus=g, satz=satz, **({"hinweis": h} if h else {}))
+               for i, ru, de, g, satz, h in U],
+  "durchsagen": {
+    "titel": "ВЫЛЕТ", "titel_de": "Abflug",
+    "stufe_titel": "Durchsagen am Gate",
+    # so liest die Stimme die Flugnummer: „Гэ-Дэ сто пять“
+    "stimme_ersatz": [["GD ", "Гэ-Дэ "]],
+    "fluege": [dict(id=i, nr=nr, ziel=ziel, zeit=zeit, gate=gate, status="ПО РАСПИСАНИЮ") for i, nr, ziel, zeit, gate in FLUEGE],
+    "ansagen": [{k: v for k, v in d.items() if v is not None} for d in DURCHSAGEN],
+  },
   "reise": {
     "figuren": {
       "pogranichnik": {"name": "Пограни́чник", "stimme": "maennlich", "blase": {"x": 0.115, "y": 0.43}},

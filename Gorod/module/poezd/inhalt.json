@@ -1,0 +1,4540 @@
+{
+ "entdecken_hinweis": "Du sitzt im Zug nach Kasan! Tippe auf die Liege, den Teeglashalter, die Schaffnerin …",
+ "umgebung": [
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Boden, der Fußboden",
+   "genus": "m",
+   "satz": "Пол в ваго́не чи́стый.",
+   "hinweis": "на полу́ – auf dem Boden (Sonderendung -у)"
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "Сто́лик стои́т у стены́.",
+   "hinweis": "на стене́ – an der Wand"
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (des Raums)",
+   "genus": "m",
+   "satz": "На потолке́ ла́мпа.",
+   "hinweis": "на потолке́ – an der Decke (das о fällt aus)"
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "Я смотрю́ в окно́.",
+   "hinweis": "в окно́ – zum Fenster hinaus (Akkusativ); у окна́ – am Fenster. Mehrzahl: о́кна"
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Дверь купе́ закры́та.",
+   "hinweis": "weiblich, obwohl auf -ь: э́та дверь; в плацка́рте нет двере́й – im Platzkartenwagen gibt es keine Türen"
+  },
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die Lampe",
+   "genus": "f",
+   "satz": "Ла́мпа свети́т над по́лкой."
+  },
+  {
+   "id": "koridor",
+   "ru": "коридо́р",
+   "de": "der Gang (im Wagen)",
+   "genus": "m",
+   "satz": "Коридо́р в ваго́не у́зкий.",
+   "hinweis": "в коридо́ре – im Gang; so heißt der lange Seitengang des Wagens"
+  },
+  {
+   "id": "tambur",
+   "ru": "та́мбур",
+   "de": "der Vorraum (Tambur)",
+   "genus": "m",
+   "satz": "В та́мбуре о́чень хо́лодно.",
+   "hinweis": "der Raum am Wagenende bei der Außentür; в та́мбуре – im Vorraum"
+  },
+  {
+   "id": "perekhod",
+   "ru": "перехо́д",
+   "de": "der Übergang (zwischen den Wagen)",
+   "genus": "m",
+   "satz": "Перехо́д ведёт в друго́й ваго́н.",
+   "hinweis": "Durch den Übergang geht man von Wagen zu Wagen"
+  },
+  {
+   "id": "kovyor",
+   "ru": "ковёр",
+   "de": "der Läufer, der Teppich",
+   "genus": "m",
+   "satz": "На полу́ в коридо́ре лежи́т ковёр.",
+   "hinweis": "Genitiv: ковра́ – das ё fällt weg, die Betonung wandert"
+  },
+  {
+   "id": "zanaveska",
+   "ru": "занаве́ска",
+   "de": "die Gardine",
+   "genus": "f",
+   "satz": "Занаве́ска виси́т у окна́."
+  },
+  {
+   "id": "lestnitsa",
+   "ru": "ле́сенка",
+   "de": "die Trittleiter",
+   "genus": "f",
+   "satz": "Ле́сенка ведёт на ве́рхнюю по́лку.",
+   "hinweis": "ле́стница = die Treppe, ле́сенка = die kleine Leiter"
+  },
+  {
+   "id": "kryuchok",
+   "ru": "крючо́к",
+   "de": "der Haken",
+   "genus": "m",
+   "satz": "На крючке́ виси́т ку́ртка.",
+   "hinweis": "на крючке́ – am Haken (das о fällt aus: крючо́к → крючка́)"
+  },
+  {
+   "id": "veshalka",
+   "ru": "ве́шалка",
+   "de": "der Kleiderbügel",
+   "genus": "f",
+   "satz": "Ку́ртка виси́т на ве́шалке.",
+   "hinweis": "пове́сить ку́ртку на ве́шалку – die Jacke an den Bügel hängen"
+  },
+  {
+   "id": "zerkalo",
+   "ru": "зе́ркало",
+   "de": "der Spiegel",
+   "genus": "n",
+   "satz": "В купе́ есть большо́е зе́ркало.",
+   "hinweis": "Mehrzahl: зеркала́"
+  },
+  {
+   "id": "rozetka",
+   "ru": "розе́тка",
+   "de": "die Steckdose",
+   "genus": "f",
+   "satz": "Телефо́н лежи́т у розе́тки.",
+   "hinweis": "Hier lädt man das Handy auf"
+  },
+  {
+   "id": "bagazhnaya_polka",
+   "ru": "бага́жная по́лка",
+   "de": "die Gepäckablage",
+   "genus": "f",
+   "satz": "Рюкза́к лежи́т на бага́жной по́лке.",
+   "hinweis": "бага́жный = Gepäck-; на бага́жную по́лку – wohin?, на бага́жной по́лке – wo?"
+  },
+  {
+   "id": "setka",
+   "ru": "се́тка",
+   "de": "das Netz (an der Wand)",
+   "genus": "f",
+   "satz": "В се́тке лежи́т газе́та.",
+   "hinweis": "Für kleine Sachen wie Handy, Zeitung, Brille"
+  },
+  {
+   "id": "matras",
+   "ru": "матра́с",
+   "de": "die Matratze",
+   "genus": "m",
+   "satz": "Матра́с мя́гкий.",
+   "hinweis": "Tagsüber sitzt man darauf"
+  },
+  {
+   "id": "poruchen",
+   "ru": "по́ручень",
+   "de": "der Haltegriff",
+   "genus": "m",
+   "satz": "Держи́тесь за по́ручень!",
+   "hinweis": "держа́ться за + Akkusativ – sich festhalten. Genitiv: по́ручня (das е fällt aus)"
+  },
+  {
+   "id": "nomer",
+   "ru": "но́мер",
+   "de": "die Nummer",
+   "genus": "m",
+   "satz": "Но́мер ме́ста — пять.",
+   "hinweis": "но́мер ваго́на – die Wagennummer, но́мер ме́ста – die Platznummer. Mehrzahl: номера́"
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка",
+   "de": "das Schild",
+   "genus": "f",
+   "satz": "На табли́чке напи́сано: «Туале́т».",
+   "hinweis": "das kleine Schild, z. B. an der Tür oder über dem Platz"
+  },
+  {
+   "id": "musor",
+   "ru": "му́сорный я́щик",
+   "de": "der Mülleimer",
+   "genus": "m",
+   "satz": "Му́сорный я́щик стои́т в коридо́ре.",
+   "hinweis": "му́сор = der Müll, я́щик = der Kasten, die Kiste"
+  },
+  {
+   "id": "ognetushitel",
+   "ru": "огнетуши́тель",
+   "de": "der Feuerlöscher",
+   "genus": "m",
+   "satz": "Огнетуши́тель виси́т на стене́.",
+   "hinweis": "туши́ть = löschen, ого́нь = das Feuer"
+  },
+  {
+   "id": "les",
+   "ru": "лес",
+   "de": "der Wald",
+   "genus": "m",
+   "satz": "За окно́м лес.",
+   "hinweis": "в лесу́ – im Wald (Sonderendung -у); aber о ле́се – über den Wald"
+  },
+  {
+   "id": "nebo",
+   "ru": "не́бо",
+   "de": "der Himmel",
+   "genus": "n",
+   "satz": "Не́бо за окно́м си́нее."
+  },
+  {
+   "id": "passazhir",
+   "ru": "пассажи́р",
+   "de": "der Fahrgast",
+   "genus": "m",
+   "satz": "Пассажи́р чита́ет кни́гу.",
+   "hinweis": "Weiblich: пассажи́рка"
+  },
+  {
+   "id": "passazhirka",
+   "ru": "пассажи́рка",
+   "de": "die Fahrgästin",
+   "genus": "f",
+   "satz": "Пассажи́рка пьёт чай.",
+   "hinweis": "Männlich: пассажи́р"
+  },
+  {
+   "id": "stol",
+   "ru": "стол",
+   "de": "der Tisch",
+   "genus": "m",
+   "satz": "Стол стои́т у окна́.",
+   "hinweis": "Im Speisewagen stehen Tische; das kleine Tischchen im Abteil: сто́лик"
+  },
+  {
+   "id": "skatert",
+   "ru": "ска́терть",
+   "de": "die Tischdecke",
+   "genus": "f",
+   "satz": "На столе́ ска́терть.",
+   "hinweis": "endet auf -ь und ist weiblich: на ска́терти"
+  },
+  {
+   "id": "divan",
+   "ru": "дива́н",
+   "de": "die Sitzbank",
+   "genus": "m",
+   "satz": "Мы сиди́м на дива́не в ваго́не-рестора́не.",
+   "hinweis": "Hier: die gepolsterte Bank am Tisch; sonst auch das Sofa"
+  },
+  {
+   "id": "stoyka",
+   "ru": "сто́йка",
+   "de": "die Theke",
+   "genus": "f",
+   "satz": "Официа́нт стои́т за сто́йкой.",
+   "hinweis": "за сто́йкой – hinter der Theke"
+  },
+  {
+   "id": "kukhnya",
+   "ru": "ку́хня",
+   "de": "die Küche",
+   "genus": "f",
+   "satz": "На ку́хне гото́вят суп.",
+   "hinweis": "на ку́хне – in der Küche (mit на!)"
+  },
+  {
+   "id": "tarelka",
+   "ru": "таре́лка",
+   "de": "der Teller",
+   "genus": "f",
+   "satz": "На таре́лке лежи́т хлеб."
+  },
+  {
+   "id": "stakan",
+   "ru": "стака́н",
+   "de": "das Glas",
+   "genus": "m",
+   "satz": "Чай в стака́не.",
+   "hinweis": "Tee trinkt man aus dem Glas (стака́н), nicht aus der Tasse (ча́шка)"
+  },
+  {
+   "id": "butylka",
+   "ru": "буты́лка",
+   "de": "die Flasche",
+   "genus": "f",
+   "satz": "Буты́лка стои́т на сто́лике.",
+   "hinweis": "буты́лка воды́ – eine Flasche Wasser"
+  },
+  {
+   "id": "tsvety",
+   "ru": "цветы́",
+   "de": "die Blumen",
+   "genus": "pl",
+   "satz": "Цветы́ стоя́т на столе́.",
+   "hinweis": "Einzahl: цвето́к (Genitiv цветка́)"
+  },
+  {
+   "id": "sumka",
+   "ru": "су́мка",
+   "de": "die Tasche",
+   "genus": "f",
+   "satz": "Су́мка лежи́т на по́лке."
+  },
+  {
+   "id": "ryukzak",
+   "ru": "рюкза́к",
+   "de": "der Rucksack",
+   "genus": "m",
+   "satz": "Рюкза́к тяжёлый."
+  },
+  {
+   "id": "kurtka",
+   "ru": "ку́ртка",
+   "de": "die Jacke",
+   "genus": "f",
+   "satz": "Ку́ртка виси́т на крючке́.",
+   "hinweis": "пове́сить ку́ртку – die Jacke aufhängen"
+  },
+  {
+   "id": "gazeta",
+   "ru": "газе́та",
+   "de": "die Zeitung",
+   "genus": "f",
+   "satz": "Он чита́ет газе́ту.",
+   "hinweis": "чита́ть газе́ту – Zeitung lesen (Akkusativ)"
+  },
+  {
+   "id": "kniga",
+   "ru": "кни́га",
+   "de": "das Buch",
+   "genus": "f",
+   "satz": "Же́нщина чита́ет кни́гу."
+  },
+  {
+   "id": "podlokotnik",
+   "ru": "подлоко́тник",
+   "de": "die Armlehne",
+   "genus": "m",
+   "satz": "Рука́ лежи́т на подлоко́тнике.",
+   "hinweis": "wörtlich: „unter dem Ellbogen“ (под + ло́коть)"
+  }
+ ],
+ "woerter": [
+  {
+   "id": "provodnitsa",
+   "ru": "проводни́ца",
+   "de": "die Schaffnerin",
+   "genus": "f",
+   "hotspot": "hs-provodnitsa",
+   "satz": "Проводни́ца разно́сит чай.",
+   "hinweis": "Sie betreut einen Wagen: Fahrkarten, Bettwäsche, Tee. Männlich: проводни́к"
+  },
+  {
+   "id": "titan",
+   "ru": "тита́н",
+   "de": "der Heißwasserkessel (Titan)",
+   "genus": "m",
+   "hotspot": "hs-titan",
+   "satz": "В тита́не всегда́ есть кипято́к.",
+   "hinweis": "кипято́к = kochendes Wasser aus dem Titan, kostenlos für alle"
+  },
+  {
+   "id": "podstakannik",
+   "ru": "подстака́нник",
+   "de": "der Teeglashalter",
+   "genus": "m",
+   "hotspot": "hs-podstakannik",
+   "satz": "Стака́н с ча́ем стои́т в подстака́ннике.",
+   "hinweis": "Das Teeglas im Metallhalter – typisch für russische Züge"
+  },
+  {
+   "id": "kupe",
+   "ru": "купе́",
+   "de": "das Abteil",
+   "genus": "n",
+   "hotspot": "hs-kupe",
+   "satz": "В купе́ четы́ре ме́ста.",
+   "hinweis": "unveränderlich und sächlich: в купе́, из купе́, о купе́"
+  },
+  {
+   "id": "polka",
+   "ru": "по́лка",
+   "de": "die Liege",
+   "genus": "f",
+   "hotspot": "hs-polka",
+   "satz": "Моя́ по́лка — ве́рхняя.",
+   "hinweis": "Im Zug heißt по́лка die Liege (sonst das Regal): ни́жняя / ве́рхняя по́лка = untere / obere; на ве́рхней по́лке"
+  },
+  {
+   "id": "stolik",
+   "ru": "сто́лик",
+   "de": "das Tischchen",
+   "genus": "m",
+   "hotspot": "hs-stolik",
+   "satz": "У окна́ стои́т сто́лик.",
+   "hinweis": "Verkleinerungsform von стол – der Tisch"
+  },
+  {
+   "id": "belyo",
+   "ru": "посте́льное бельё",
+   "de": "die Bettwäsche",
+   "genus": "n",
+   "hotspot": "hs-belyo",
+   "satz": "Посте́льное бельё лежи́т на по́лке.",
+   "hinweis": "nur Einzahl und sächlich: das ganze Set für das Bett"
+  },
+  {
+   "id": "podushka",
+   "ru": "поду́шка",
+   "de": "das Kissen",
+   "genus": "f",
+   "hotspot": "hs-podushka",
+   "satz": "Поду́шка мя́гкая."
+  },
+  {
+   "id": "odeyalo",
+   "ru": "одея́ло",
+   "de": "die Decke (zum Zudecken)",
+   "genus": "n",
+   "hotspot": "hs-odeyalo",
+   "satz": "Одея́ло тёплое.",
+   "hinweis": "Nicht verwechseln mit ска́терть (Tischdecke)"
+  },
+  {
+   "id": "chemodan",
+   "ru": "чемода́н",
+   "de": "der Koffer",
+   "genus": "m",
+   "hotspot": "hs-chemodan",
+   "satz": "Чемода́н стои́т под ни́жней по́лкой.",
+   "hinweis": "Unter der unteren Liege ist ein Kasten für große Koffer"
+  },
+  {
+   "id": "poputchik",
+   "ru": "попу́тчик",
+   "de": "der Mitreisende",
+   "genus": "m",
+   "hotspot": "hs-poputchik",
+   "satz": "Мой попу́тчик чита́ет газе́ту.",
+   "hinweis": "wörtlich: wer denselben Weg (путь) hat. Weiblich: попу́тчица"
+  },
+  {
+   "id": "marshrut",
+   "ru": "расписа́ние",
+   "de": "der Fahrplan",
+   "genus": "n",
+   "hotspot": "hs-marshrut",
+   "satz": "Расписа́ние виси́т в коридо́ре.",
+   "hinweis": "Der Aushang zeigt alle Halte der Strecke. по расписа́нию = planmäßig"
+  },
+  {
+   "id": "tualet",
+   "ru": "туале́т",
+   "de": "die Toilette",
+   "genus": "m",
+   "hotspot": "hs-tualet",
+   "satz": "Туале́т — в конце́ ваго́на.",
+   "hinweis": "Vor Bahnhöfen ist er oft закры́т (geschlossen)"
+  },
+  {
+   "id": "stopkran",
+   "ru": "стоп-кра́н",
+   "de": "die Notbremse",
+   "genus": "m",
+   "hotspot": "hs-stopkran",
+   "satz": "Стоп-кра́н нельзя́ тро́гать!",
+   "hinweis": "кран = der Hahn: der „Stopp-Hahn“. Nur im Notfall ziehen! Genitiv: стоп-кра́на"
+  },
+  {
+   "id": "restoran",
+   "ru": "ваго́н-рестора́н",
+   "de": "der Speisewagen",
+   "genus": "m",
+   "hotspot": "hs-restoran",
+   "satz": "Мы идём в ваго́н-рестора́н.",
+   "hinweis": "в ваго́не-рестора́не – im Speisewagen (beide Teile bekommen die Endung)"
+  },
+  {
+   "id": "ofitsiant",
+   "ru": "официа́нт",
+   "de": "der Kellner",
+   "genus": "m",
+   "hotspot": "hs-ofitsiant",
+   "satz": "Официа́нт принёс меню́.",
+   "hinweis": "Weiblich: официа́нтка"
+  },
+  {
+   "id": "menyu",
+   "ru": "меню́",
+   "de": "die Speisekarte",
+   "genus": "n",
+   "hotspot": "hs-menyu",
+   "satz": "Меню́ лежи́т на столе́.",
+   "hinweis": "unveränderlich und sächlich: меню́ hat keine Endungen"
+  },
+  {
+   "id": "platskart",
+   "ru": "плацка́рт",
+   "de": "der Großraum-Liegewagen",
+   "genus": "m",
+   "hotspot": "hs-platskart",
+   "satz": "В плацка́рте нет двере́й.",
+   "hinweis": "offene Buchten ohne Türen (im Bahnhof-Modul: „offener Schlafwagen“) – die günstige Klasse; в плацка́рте = im Platzkartenwagen"
+  },
+  {
+   "id": "sv",
+   "ru": "спа́льный ваго́н",
+   "de": "der Schlafwagen (СВ, 1. Klasse)",
+   "genus": "m",
+   "hotspot": "hs-sv",
+   "satz": "В спа́льном ваго́не в купе́ два ме́ста.",
+   "hinweis": "Kurz: СВ, gesprochen «эс-вэ́». Die teuerste Klasse: nur zwei Plätze, beide unten"
+  },
+  {
+   "id": "kreslo",
+   "ru": "кре́сло",
+   "de": "der Sitz, der Sessel",
+   "genus": "n",
+   "hotspot": "hs-kreslo",
+   "satz": "В сидя́чем ваго́не есть удо́бные кре́сла.",
+   "hinweis": "сидя́чий ваго́н = der Sitzwagen (günstig, für Tagesfahrten)"
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-m7-1": {
+    "ru": "ваго́н 7, ме́сто 1 — ни́жнее",
+    "de": "Wagen 7, Platz 1 – unten"
+   },
+   "ziel-m7-2": {
+    "ru": "ваго́н 7, ме́сто 2 — ве́рхнее",
+    "de": "Wagen 7, Platz 2 – oben"
+   },
+   "ziel-m7-3": {
+    "ru": "ваго́н 7, ме́сто 3 — ни́жнее",
+    "de": "Wagen 7, Platz 3 – unten"
+   },
+   "ziel-m7-4": {
+    "ru": "ваго́н 7, ме́сто 4 — ве́рхнее",
+    "de": "Wagen 7, Platz 4 – oben"
+   },
+   "ziel-m7-5": {
+    "ru": "ваго́н 7, ме́сто 5 — ни́жнее",
+    "de": "Wagen 7, Platz 5 – unten"
+   },
+   "ziel-m7-6": {
+    "ru": "ваго́н 7, ме́сто 6 — ве́рхнее",
+    "de": "Wagen 7, Platz 6 – oben"
+   },
+   "ziel-m7-7": {
+    "ru": "ваго́н 7, ме́сто 7 — ни́жнее",
+    "de": "Wagen 7, Platz 7 – unten"
+   },
+   "ziel-m7-8": {
+    "ru": "ваго́н 7, ме́сто 8 — ве́рхнее",
+    "de": "Wagen 7, Platz 8 – oben"
+   },
+   "ziel-m7-9": {
+    "ru": "ваго́н 7, ме́сто 9 — ни́жнее",
+    "de": "Wagen 7, Platz 9 – unten"
+   },
+   "ziel-m7-10": {
+    "ru": "ваго́н 7, ме́сто 10 — ве́рхнее",
+    "de": "Wagen 7, Platz 10 – oben"
+   },
+   "ziel-m7-11": {
+    "ru": "ваго́н 7, ме́сто 11 — ни́жнее",
+    "de": "Wagen 7, Platz 11 – unten"
+   },
+   "ziel-m7-12": {
+    "ru": "ваго́н 7, ме́сто 12 — ве́рхнее",
+    "de": "Wagen 7, Platz 12 – oben"
+   },
+   "ziel-m7-13": {
+    "ru": "ваго́н 7, ме́сто 13 — ни́жнее",
+    "de": "Wagen 7, Platz 13 – unten"
+   },
+   "ziel-m7-14": {
+    "ru": "ваго́н 7, ме́сто 14 — ве́рхнее",
+    "de": "Wagen 7, Platz 14 – oben"
+   },
+   "ziel-m7-15": {
+    "ru": "ваго́н 7, ме́сто 15 — ни́жнее",
+    "de": "Wagen 7, Platz 15 – unten"
+   },
+   "ziel-m7-16": {
+    "ru": "ваго́н 7, ме́сто 16 — ве́рхнее",
+    "de": "Wagen 7, Platz 16 – oben"
+   },
+   "ziel-m8-1": {
+    "ru": "ваго́н 8, ме́сто 1 — ни́жнее",
+    "de": "Wagen 8, Platz 1 – unten"
+   },
+   "ziel-m8-2": {
+    "ru": "ваго́н 8, ме́сто 2 — ве́рхнее",
+    "de": "Wagen 8, Platz 2 – oben"
+   },
+   "ziel-m8-3": {
+    "ru": "ваго́н 8, ме́сто 3 — ни́жнее",
+    "de": "Wagen 8, Platz 3 – unten"
+   },
+   "ziel-m8-4": {
+    "ru": "ваго́н 8, ме́сто 4 — ве́рхнее",
+    "de": "Wagen 8, Platz 4 – oben"
+   },
+   "ziel-m8-5": {
+    "ru": "ваго́н 8, ме́сто 5 — ни́жнее",
+    "de": "Wagen 8, Platz 5 – unten"
+   },
+   "ziel-m8-6": {
+    "ru": "ваго́н 8, ме́сто 6 — ве́рхнее",
+    "de": "Wagen 8, Platz 6 – oben"
+   },
+   "ziel-m8-7": {
+    "ru": "ваго́н 8, ме́сто 7 — ни́жнее",
+    "de": "Wagen 8, Platz 7 – unten"
+   },
+   "ziel-m8-8": {
+    "ru": "ваго́н 8, ме́сто 8 — ве́рхнее",
+    "de": "Wagen 8, Platz 8 – oben"
+   },
+   "ziel-m8-9": {
+    "ru": "ваго́н 8, ме́сто 9 — ни́жнее",
+    "de": "Wagen 8, Platz 9 – unten"
+   },
+   "ziel-m8-10": {
+    "ru": "ваго́н 8, ме́сто 10 — ве́рхнее",
+    "de": "Wagen 8, Platz 10 – oben"
+   },
+   "ziel-m8-11": {
+    "ru": "ваго́н 8, ме́сто 11 — ни́жнее",
+    "de": "Wagen 8, Platz 11 – unten"
+   },
+   "ziel-m8-12": {
+    "ru": "ваго́н 8, ме́сто 12 — ве́рхнее",
+    "de": "Wagen 8, Platz 12 – oben"
+   },
+   "ziel-m8-49": {
+    "ru": "ваго́н 8, ме́сто 49 — боково́е ни́жнее",
+    "de": "Wagen 8, Platz 49 – Seitenplatz unten"
+   },
+   "ziel-m8-50": {
+    "ru": "ваго́н 8, ме́сто 50 — боково́е ве́рхнее",
+    "de": "Wagen 8, Platz 50 – Seitenplatz oben"
+   },
+   "ziel-m8-51": {
+    "ru": "ваго́н 8, ме́сто 51 — боково́е ни́жнее",
+    "de": "Wagen 8, Platz 51 – Seitenplatz unten"
+   },
+   "ziel-m8-52": {
+    "ru": "ваго́н 8, ме́сто 52 — боково́е ве́рхнее",
+    "de": "Wagen 8, Platz 52 – Seitenplatz oben"
+   },
+   "ziel-m8-53": {
+    "ru": "ваго́н 8, ме́сто 53 — боково́е ни́жнее",
+    "de": "Wagen 8, Platz 53 – Seitenplatz unten"
+   },
+   "ziel-m8-54": {
+    "ru": "ваго́н 8, ме́сто 54 — боково́е ве́рхнее",
+    "de": "Wagen 8, Platz 54 – Seitenplatz oben"
+   },
+   "ziel-m5-1": {
+    "ru": "ваго́н 5, ме́сто 1",
+    "de": "Wagen 5, Platz 1"
+   },
+   "ziel-m5-2": {
+    "ru": "ваго́н 5, ме́сто 2",
+    "de": "Wagen 5, Platz 2"
+   },
+   "ziel-m5-3": {
+    "ru": "ваго́н 5, ме́сто 3",
+    "de": "Wagen 5, Platz 3"
+   },
+   "ziel-m5-4": {
+    "ru": "ваго́н 5, ме́сто 4",
+    "de": "Wagen 5, Platz 4"
+   },
+   "ziel-m9-1": {
+    "ru": "ваго́н 9, ме́сто 1 — у окна́",
+    "de": "Wagen 9, Platz 1 – am Fenster"
+   },
+   "ziel-m9-2": {
+    "ru": "ваго́н 9, ме́сто 2 — у прохо́да",
+    "de": "Wagen 9, Platz 2 – am Gang"
+   },
+   "ziel-m9-3": {
+    "ru": "ваго́н 9, ме́сто 3 — у прохо́да",
+    "de": "Wagen 9, Platz 3 – am Gang"
+   },
+   "ziel-m9-4": {
+    "ru": "ваго́н 9, ме́сто 4 — у окна́",
+    "de": "Wagen 9, Platz 4 – am Fenster"
+   },
+   "ziel-m9-5": {
+    "ru": "ваго́н 9, ме́сто 5 — у окна́",
+    "de": "Wagen 9, Platz 5 – am Fenster"
+   },
+   "ziel-m9-6": {
+    "ru": "ваго́н 9, ме́сто 6 — у прохо́да",
+    "de": "Wagen 9, Platz 6 – am Gang"
+   },
+   "ziel-m9-7": {
+    "ru": "ваго́н 9, ме́сто 7 — у прохо́да",
+    "de": "Wagen 9, Platz 7 – am Gang"
+   },
+   "ziel-m9-8": {
+    "ru": "ваго́н 9, ме́сто 8 — у окна́",
+    "de": "Wagen 9, Platz 8 – am Fenster"
+   },
+   "ziel-m9-9": {
+    "ru": "ваго́н 9, ме́сто 9 — у окна́",
+    "de": "Wagen 9, Platz 9 – am Fenster"
+   },
+   "ziel-m9-10": {
+    "ru": "ваго́н 9, ме́сто 10 — у прохо́да",
+    "de": "Wagen 9, Platz 10 – am Gang"
+   },
+   "ziel-m9-11": {
+    "ru": "ваго́н 9, ме́сто 11 — у прохо́да",
+    "de": "Wagen 9, Platz 11 – am Gang"
+   },
+   "ziel-m9-12": {
+    "ru": "ваго́н 9, ме́сто 12 — у окна́",
+    "de": "Wagen 9, Platz 12 – am Fenster"
+   },
+   "ziel-pod-polku": {
+    "ru": "я́щик под ни́жней по́лкой",
+    "de": "der Kasten unter der unteren Liege"
+   },
+   "ziel-bagazhnaya-polka": {
+    "ru": "бага́жная по́лка",
+    "de": "die Gepäckablage über der Tür"
+   },
+   "ziel-kryuchok": {
+    "ru": "крючо́к",
+    "de": "der Haken an der Wand"
+   },
+   "ziel-veshalka": {
+    "ru": "ве́шалка",
+    "de": "der Kleiderbügel"
+   },
+   "ziel-stolik": {
+    "ru": "сто́лик",
+    "de": "das Tischchen am Fenster"
+   },
+   "ziel-setka": {
+    "ru": "се́тка",
+    "de": "das Netz an der Wand"
+   }
+  },
+  "platz": {
+   "titel": "Platz finden",
+   "text": "Die Schaffnerin oder die Fahrkarte nennt dir Wagen und Platz. Lies den Satz (oder hör ihn dir an) und tippe im Zug auf den richtigen Platz. Unterwegs durch die Wagen: купе́ = 7, плацка́рт = 8, СВ = 5, сидя́чий = 9.",
+   "runde": 8,
+   "ziel_muster": "^ziel-m\\d",
+   "aufgaben": [
+    {
+     "id": "p7_5",
+     "ru": "Ваш ваго́н — седьмо́й, купе́йный. Ме́сто пя́тое, ни́жнее.",
+     "de": "Ihr Wagen ist der siebte, ein Abteilwagen. Platz fünf, unten.",
+     "ziel": "ziel-m7-5",
+     "karte": {
+      "poezd": "024Г",
+      "wagen": "07",
+      "mesto": "005",
+      "klasse": "купе́",
+      "ziel_ort": "Каза́нь"
+     },
+     "hinweis": "Wagen 7 ist ein купе́: Abteile mit Tür, der Reihe nach nummeriert – Plätze 1–4 im ersten Abteil, 5–8 im zweiten, 9–12 im dritten, 13–16 im vierten. Platz 5 liegt im Abteil 2 (Plätze 5–8). Ungerade Nummer = unten (ни́жнее), gerade = oben (ве́рхнее): 5 ist unten.",
+     "falsch": {
+      "wagen": "Das ist ein anderer Wagen. Gesucht ist Wagen 7 – седьмо́й. (купе́ = Wagen 7; плацка́рт = Wagen 8; СВ = Wagen 5; сидя́чий ваго́н = Wagen 9; Speisewagen = 6.)",
+      "hoehe": "Richtiger Wagen, aber oben und unten vertauscht: Platz 5 liegt unten (ни́жнее) – ungerade Nummern unten, gerade oben.",
+      "seite": "Richtiger Wagen, aber nicht der richtige Platz. Wagen 7 ist ein купе́: Abteile mit Tür, der Reihe nach nummeriert – Plätze 1–4 im ersten Abteil, 5–8 im zweiten, 9–12 im dritten, 13–16 im vierten. Platz 5 liegt im Abteil 2 (Plätze 5–8). Ungerade Nummer = unten (ни́жнее), gerade = oben (ве́рхнее): 5 ist unten."
+     }
+    },
+    {
+     "id": "p8_54",
+     "ru": "У вас плацка́рт: восьмо́й ваго́н, ме́сто пятьдеся́т четвёртое, боково́е ве́рхнее.",
+     "de": "Sie haben Platzkart: achter Wagen, Platz 54, Seitenplatz oben.",
+     "ziel": "ziel-m8-54",
+     "karte": {
+      "poezd": "024Г",
+      "wagen": "08",
+      "mesto": "054",
+      "klasse": "плацка́рт",
+      "ziel_ort": "Каза́нь"
+     },
+     "hinweis": "Wagen 8 ist ein плацка́рт. Die Plätze 49–54 sind die Seitenplätze (боковы́е ме́ста) am Fenster, längs zum Wagen, gegenüber den Buchten. Ungerade = unten, gerade = oben: 54 ist oben.",
+     "falsch": {
+      "wagen": "Das ist ein anderer Wagen. Gesucht ist Wagen 8 – восьмо́й. (купе́ = Wagen 7; плацка́рт = Wagen 8; СВ = Wagen 5; сидя́чий ваго́н = Wagen 9; Speisewagen = 6.)",
+      "hoehe": "Richtiger Wagen, aber oben und unten vertauscht: Platz 54 liegt oben (ве́рхнее) – ungerade Nummern unten, gerade oben.",
+      "seite": "Richtiger Wagen, aber nicht der richtige Platz. Wagen 8 ist ein плацка́рт. Die Plätze 49–54 sind die Seitenplätze (боковы́е ме́ста) am Fenster, längs zum Wagen, gegenüber den Buchten. Ungerade = unten, gerade = oben: 54 ist oben."
+     }
+    },
+    {
+     "id": "p9_12",
+     "ru": "Ва́ше ме́сто — двена́дцатое, у окна́, в девя́том ваго́не.",
+     "de": "Ihr Platz ist der zwölfte, am Fenster, im neunten Wagen.",
+     "ziel": "ziel-m9-12",
+     "karte": {
+      "poezd": "024Г",
+      "wagen": "09",
+      "mesto": "012",
+      "klasse": "сидя́чий",
+      "ziel_ort": "Каза́нь"
+     },
+     "hinweis": "Wagen 9 ist ein сидя́чий ваго́н: nur Sitze, 4 pro Reihe (1–4, 5–8, 9–12). In jeder Reihe: Fenster, Gang, Gang, Fenster – der erste und vierte Platz sitzt am Fenster (у окна́), der zweite und dritte am Gang (у прохо́да). Platz 12 sitzt am Fenster.",
+     "falsch": {
+      "wagen": "Das ist ein anderer Wagen. Gesucht ist Wagen 9 – девя́тый. (купе́ = Wagen 7; плацка́рт = Wagen 8; СВ = Wagen 5; сидя́чий ваго́н = Wagen 9; Speisewagen = 6.)",
+      "hoehe": "Richtiger Wagen, aber Fenster und Gang sind vertauscht. Schau auf die Nummer in der Reihe (Fenster, Gang, Gang, Fenster).",
+      "seite": "Richtiger Wagen, aber nicht der richtige Platz. Wagen 9 ist ein сидя́чий ваго́н: nur Sitze, 4 pro Reihe (1–4, 5–8, 9–12). In jeder Reihe: Fenster, Gang, Gang, Fenster – der erste und vierte Platz sitzt am Fenster (у окна́), der zweite und dritte am Gang (у прохо́да). Platz 12 sitzt am Fenster."
+     }
+    },
+    {
+     "id": "p5_3",
+     "ru": "Вам в спа́льный ваго́н, пя́тый. Ме́сто тре́тье.",
+     "de": "Sie müssen in den Schlafwagen, den fünften. Platz drei.",
+     "ziel": "ziel-m5-3",
+     "karte": {
+      "poezd": "024Г",
+      "wagen": "05",
+      "mesto": "003",
+      "klasse": "СВ",
+      "ziel_ort": "Каза́нь"
+     },
+     "hinweis": "Wagen 5 ist der СВ (спа́льный ваго́н): nur zwei Abteile mit je zwei Plätzen, alle unten. Platz 3 liegt im Abteil 2 (Plätze 3–4).",
+     "falsch": {
+      "wagen": "Das ist ein anderer Wagen. Gesucht ist Wagen 5 – пя́тый. (купе́ = Wagen 7; плацка́рт = Wagen 8; СВ = Wagen 5; сидя́чий ваго́н = Wagen 9; Speisewagen = 6.)",
+      "seite": "Richtiger Wagen, aber nicht der richtige Platz. Wagen 5 ist der СВ (спа́льный ваго́н): nur zwei Abteile mit je zwei Plätzen, alle unten. Platz 3 liegt im Abteil 2 (Plätze 3–4)."
+     }
+    },
+    {
+     "id": "p7_14",
+     "ru": "Ваш ваго́н — седьмо́й. Ме́сто четы́рнадцатое, ве́рхнее.",
+     "de": "Ihr Wagen ist der siebte. Platz vierzehn, oben.",
+     "ziel": "ziel-m7-14",
+     "karte": {
+      "poezd": "024Г",
+      "wagen": "07",
+      "mesto": "014",
+      "klasse": "купе́",
+      "ziel_ort": "Каза́нь"
+     },
+     "hinweis": "Wagen 7 ist ein купе́: Abteile mit Tür, der Reihe nach nummeriert – Plätze 1–4 im ersten Abteil, 5–8 im zweiten, 9–12 im dritten, 13–16 im vierten. Platz 14 liegt im Abteil 4 (Plätze 13–16). Ungerade Nummer = unten (ни́жнее), gerade = oben (ве́рхнее): 14 ist oben.",
+     "falsch": {
+      "wagen": "Das ist ein anderer Wagen. Gesucht ist Wagen 7 – седьмо́й. (купе́ = Wagen 7; плацка́рт = Wagen 8; СВ = Wagen 5; сидя́чий ваго́н = Wagen 9; Speisewagen = 6.)",
+      "hoehe": "Richtiger Wagen, aber oben und unten vertauscht: Platz 14 liegt oben (ве́рхнее) – ungerade Nummern unten, gerade oben.",
+      "seite": "Richtiger Wagen, aber nicht der richtige Platz. Wagen 7 ist ein купе́: Abteile mit Tür, der Reihe nach nummeriert – Plätze 1–4 im ersten Abteil, 5–8 im zweiten, 9–12 im dritten, 13–16 im vierten. Platz 14 liegt im Abteil 4 (Plätze 13–16). Ungerade Nummer = unten (ни́жнее), gerade = oben (ве́рхнее): 14 ist oben."
+     }
+    },
+    {
+     "id": "p8_6",
+     "ru": "Проходи́те в восьмо́й ваго́н. Ме́сто шесто́е, ве́рхнее.",
+     "de": "Gehen Sie in den achten Wagen. Platz sechs, oben.",
+     "ziel": "ziel-m8-6",
+     "karte": {
+      "poezd": "024Г",
+      "wagen": "08",
+      "mesto": "006",
+      "klasse": "плацка́рт",
+      "ziel_ort": "Каза́нь"
+     },
+     "hinweis": "Wagen 8 ist ein плацка́рт: offene Buchten ohne Türen, je vier Plätze. Platz 6 liegt in Bucht 2 (Plätze 5–8). Ungerade Nummer = unten, gerade = oben: 6 ist oben.",
+     "falsch": {
+      "wagen": "Das ist ein anderer Wagen. Gesucht ist Wagen 8 – восьмо́й. (купе́ = Wagen 7; плацка́рт = Wagen 8; СВ = Wagen 5; сидя́чий ваго́н = Wagen 9; Speisewagen = 6.)",
+      "hoehe": "Richtiger Wagen, aber oben und unten vertauscht: Platz 6 liegt oben (ве́рхнее) – ungerade Nummern unten, gerade oben.",
+      "seite": "Richtiger Wagen, aber nicht der richtige Platz. Wagen 8 ist ein плацка́рт: offene Buchten ohne Türen, je vier Plätze. Platz 6 liegt in Bucht 2 (Plätze 5–8). Ungerade Nummer = unten, gerade = oben: 6 ist oben."
+     }
+    },
+    {
+     "id": "p7_3",
+     "ru": "Ваш ваго́н — седьмо́й. Ме́сто тре́тье, ни́жнее.",
+     "de": "Ihr Wagen ist der siebte. Platz drei, unten.",
+     "ziel": "ziel-m7-3",
+     "karte": {
+      "poezd": "024Г",
+      "wagen": "07",
+      "mesto": "003",
+      "klasse": "купе́",
+      "ziel_ort": "Каза́нь"
+     },
+     "hinweis": "Wagen 7 ist ein купе́: Abteile mit Tür, der Reihe nach nummeriert – Plätze 1–4 im ersten Abteil, 5–8 im zweiten, 9–12 im dritten, 13–16 im vierten. Platz 3 liegt im Abteil 1 (Plätze 1–4). Ungerade Nummer = unten (ни́жнее), gerade = oben (ве́рхнее): 3 ist unten.",
+     "falsch": {
+      "wagen": "Das ist ein anderer Wagen. Gesucht ist Wagen 7 – седьмо́й. (купе́ = Wagen 7; плацка́рт = Wagen 8; СВ = Wagen 5; сидя́чий ваго́н = Wagen 9; Speisewagen = 6.)",
+      "hoehe": "Richtiger Wagen, aber oben und unten vertauscht: Platz 3 liegt unten (ни́жнее) – ungerade Nummern unten, gerade oben.",
+      "seite": "Richtiger Wagen, aber nicht der richtige Platz. Wagen 7 ist ein купе́: Abteile mit Tür, der Reihe nach nummeriert – Plätze 1–4 im ersten Abteil, 5–8 im zweiten, 9–12 im dritten, 13–16 im vierten. Platz 3 liegt im Abteil 1 (Plätze 1–4). Ungerade Nummer = unten (ни́жнее), gerade = oben (ве́рхнее): 3 ist unten."
+     }
+    },
+    {
+     "id": "p8_11",
+     "ru": "Вы е́дете в плацка́рте: ваго́н восьмо́й, ме́сто оди́ннадцатое, ни́жнее.",
+     "de": "Sie fahren Platzkart: Wagen acht, Platz elf, unten.",
+     "ziel": "ziel-m8-11",
+     "karte": {
+      "poezd": "024Г",
+      "wagen": "08",
+      "mesto": "011",
+      "klasse": "плацка́рт",
+      "ziel_ort": "Каза́нь"
+     },
+     "hinweis": "Wagen 8 ist ein плацка́рт: offene Buchten ohne Türen, je vier Plätze. Platz 11 liegt in Bucht 3 (Plätze 9–12). Ungerade Nummer = unten, gerade = oben: 11 ist unten.",
+     "falsch": {
+      "wagen": "Das ist ein anderer Wagen. Gesucht ist Wagen 8 – восьмо́й. (купе́ = Wagen 7; плацка́рт = Wagen 8; СВ = Wagen 5; сидя́чий ваго́н = Wagen 9; Speisewagen = 6.)",
+      "hoehe": "Richtiger Wagen, aber oben und unten vertauscht: Platz 11 liegt unten (ни́жнее) – ungerade Nummern unten, gerade oben.",
+      "seite": "Richtiger Wagen, aber nicht der richtige Platz. Wagen 8 ist ein плацка́рт: offene Buchten ohne Türen, je vier Plätze. Platz 11 liegt in Bucht 3 (Plätze 9–12). Ungerade Nummer = unten, gerade = oben: 11 ist unten."
+     }
+    },
+    {
+     "id": "p9_6",
+     "ru": "Ва́ше ме́сто — шесто́е, у прохо́да. Ваго́н девя́тый, сидя́чий.",
+     "de": "Ihr Platz ist der sechste, am Gang. Wagen neun, Sitzwagen.",
+     "ziel": "ziel-m9-6",
+     "karte": {
+      "poezd": "024Г",
+      "wagen": "09",
+      "mesto": "006",
+      "klasse": "сидя́чий",
+      "ziel_ort": "Каза́нь"
+     },
+     "hinweis": "Wagen 9 ist ein сидя́чий ваго́н: nur Sitze, 4 pro Reihe (1–4, 5–8, 9–12). In jeder Reihe: Fenster, Gang, Gang, Fenster – der erste und vierte Platz sitzt am Fenster (у окна́), der zweite und dritte am Gang (у прохо́да). Platz 6 sitzt am Gang.",
+     "falsch": {
+      "wagen": "Das ist ein anderer Wagen. Gesucht ist Wagen 9 – девя́тый. (купе́ = Wagen 7; плацка́рт = Wagen 8; СВ = Wagen 5; сидя́чий ваго́н = Wagen 9; Speisewagen = 6.)",
+      "hoehe": "Richtiger Wagen, aber Fenster und Gang sind vertauscht. Schau auf die Nummer in der Reihe (Fenster, Gang, Gang, Fenster).",
+      "seite": "Richtiger Wagen, aber nicht der richtige Platz. Wagen 9 ist ein сидя́чий ваго́н: nur Sitze, 4 pro Reihe (1–4, 5–8, 9–12). In jeder Reihe: Fenster, Gang, Gang, Fenster – der erste und vierte Platz sitzt am Fenster (у окна́), der zweite und dritte am Gang (у прохо́да). Platz 6 sitzt am Gang."
+     }
+    },
+    {
+     "id": "p5_2",
+     "ru": "Ваш ваго́н — пя́тый, спа́льный. Ме́сто второ́е.",
+     "de": "Ihr Wagen ist der fünfte, der Schlafwagen. Platz zwei.",
+     "ziel": "ziel-m5-2",
+     "karte": {
+      "poezd": "024Г",
+      "wagen": "05",
+      "mesto": "002",
+      "klasse": "СВ",
+      "ziel_ort": "Каза́нь"
+     },
+     "hinweis": "Wagen 5 ist der СВ (спа́льный ваго́н): nur zwei Abteile mit je zwei Plätzen, alle unten. Platz 2 liegt im Abteil 1 (Plätze 1–2).",
+     "falsch": {
+      "wagen": "Das ist ein anderer Wagen. Gesucht ist Wagen 5 – пя́тый. (купе́ = Wagen 7; плацка́рт = Wagen 8; СВ = Wagen 5; сидя́чий ваго́н = Wagen 9; Speisewagen = 6.)",
+      "seite": "Richtiger Wagen, aber nicht der richtige Platz. Wagen 5 ist der СВ (спа́льный ваго́н): nur zwei Abteile mit je zwei Plätzen, alle unten. Platz 2 liegt im Abteil 1 (Plätze 1–2)."
+     }
+    },
+    {
+     "id": "p7_11",
+     "ru": "Ваш ваго́н — седьмо́й. Ме́сто оди́ннадцатое, ни́жнее.",
+     "de": "Ihr Wagen ist der siebte. Platz elf, unten.",
+     "ziel": "ziel-m7-11",
+     "karte": {
+      "poezd": "024Г",
+      "wagen": "07",
+      "mesto": "011",
+      "klasse": "купе́",
+      "ziel_ort": "Каза́нь"
+     },
+     "hinweis": "Wagen 7 ist ein купе́: Abteile mit Tür, der Reihe nach nummeriert – Plätze 1–4 im ersten Abteil, 5–8 im zweiten, 9–12 im dritten, 13–16 im vierten. Platz 11 liegt im Abteil 3 (Plätze 9–12). Ungerade Nummer = unten (ни́жнее), gerade = oben (ве́рхнее): 11 ist unten.",
+     "falsch": {
+      "wagen": "Das ist ein anderer Wagen. Gesucht ist Wagen 7 – седьмо́й. (купе́ = Wagen 7; плацка́рт = Wagen 8; СВ = Wagen 5; сидя́чий ваго́н = Wagen 9; Speisewagen = 6.)",
+      "hoehe": "Richtiger Wagen, aber oben und unten vertauscht: Platz 11 liegt unten (ни́жнее) – ungerade Nummern unten, gerade oben.",
+      "seite": "Richtiger Wagen, aber nicht der richtige Platz. Wagen 7 ist ein купе́: Abteile mit Tür, der Reihe nach nummeriert – Plätze 1–4 im ersten Abteil, 5–8 im zweiten, 9–12 im dritten, 13–16 im vierten. Platz 11 liegt im Abteil 3 (Plätze 9–12). Ungerade Nummer = unten (ни́жнее), gerade = oben (ве́рхнее): 11 ist unten."
+     }
+    },
+    {
+     "id": "p8_51",
+     "ru": "У вас плацка́рт: ваго́н восьмо́й, ме́сто пятьдеся́т пе́рвое, боково́е ни́жнее.",
+     "de": "Sie haben Platzkart: Wagen acht, Platz 51, Seitenplatz unten.",
+     "ziel": "ziel-m8-51",
+     "karte": {
+      "poezd": "024Г",
+      "wagen": "08",
+      "mesto": "051",
+      "klasse": "плацка́рт",
+      "ziel_ort": "Каза́нь"
+     },
+     "hinweis": "Wagen 8 ist ein плацка́рт. Die Plätze 49–54 sind die Seitenplätze (боковы́е ме́ста) am Fenster, längs zum Wagen, gegenüber den Buchten. Ungerade = unten, gerade = oben: 51 ist unten.",
+     "falsch": {
+      "wagen": "Das ist ein anderer Wagen. Gesucht ist Wagen 8 – восьмо́й. (купе́ = Wagen 7; плацка́рт = Wagen 8; СВ = Wagen 5; сидя́чий ваго́н = Wagen 9; Speisewagen = 6.)",
+      "hoehe": "Richtiger Wagen, aber oben und unten vertauscht: Platz 51 liegt unten (ни́жнее) – ungerade Nummern unten, gerade oben.",
+      "seite": "Richtiger Wagen, aber nicht der richtige Platz. Wagen 8 ist ein плацка́рт. Die Plätze 49–54 sind die Seitenplätze (боковы́е ме́ста) am Fenster, längs zum Wagen, gegenüber den Buchten. Ungerade = unten, gerade = oben: 51 ist unten."
+     }
+    },
+    {
+     "id": "p9_4",
+     "ru": "Ва́ше ме́сто — четвёртое, у окна́, в девя́том ваго́не.",
+     "de": "Ihr Platz ist der vierte, am Fenster, im neunten Wagen.",
+     "ziel": "ziel-m9-4",
+     "karte": {
+      "poezd": "024Г",
+      "wagen": "09",
+      "mesto": "004",
+      "klasse": "сидя́чий",
+      "ziel_ort": "Каза́нь"
+     },
+     "hinweis": "Wagen 9 ist ein сидя́чий ваго́н: nur Sitze, 4 pro Reihe (1–4, 5–8, 9–12). In jeder Reihe: Fenster, Gang, Gang, Fenster – der erste und vierte Platz sitzt am Fenster (у окна́), der zweite und dritte am Gang (у прохо́да). Platz 4 sitzt am Fenster.",
+     "falsch": {
+      "wagen": "Das ist ein anderer Wagen. Gesucht ist Wagen 9 – девя́тый. (купе́ = Wagen 7; плацка́рт = Wagen 8; СВ = Wagen 5; сидя́чий ваго́н = Wagen 9; Speisewagen = 6.)",
+      "hoehe": "Richtiger Wagen, aber Fenster und Gang sind vertauscht. Schau auf die Nummer in der Reihe (Fenster, Gang, Gang, Fenster).",
+      "seite": "Richtiger Wagen, aber nicht der richtige Platz. Wagen 9 ist ein сидя́чий ваго́н: nur Sitze, 4 pro Reihe (1–4, 5–8, 9–12). In jeder Reihe: Fenster, Gang, Gang, Fenster – der erste und vierte Platz sitzt am Fenster (у окна́), der zweite und dritte am Gang (у прохо́да). Platz 4 sitzt am Fenster."
+     }
+    },
+    {
+     "id": "p7_16",
+     "ru": "Ваш ваго́н — седьмо́й. Ме́сто шестна́дцатое, ве́рхнее.",
+     "de": "Ihr Wagen ist der siebte. Platz sechzehn, oben.",
+     "ziel": "ziel-m7-16",
+     "karte": {
+      "poezd": "024Г",
+      "wagen": "07",
+      "mesto": "016",
+      "klasse": "купе́",
+      "ziel_ort": "Каза́нь"
+     },
+     "hinweis": "Wagen 7 ist ein купе́: Abteile mit Tür, der Reihe nach nummeriert – Plätze 1–4 im ersten Abteil, 5–8 im zweiten, 9–12 im dritten, 13–16 im vierten. Platz 16 liegt im Abteil 4 (Plätze 13–16). Ungerade Nummer = unten (ни́жнее), gerade = oben (ве́рхнее): 16 ist oben.",
+     "falsch": {
+      "wagen": "Das ist ein anderer Wagen. Gesucht ist Wagen 7 – седьмо́й. (купе́ = Wagen 7; плацка́рт = Wagen 8; СВ = Wagen 5; сидя́чий ваго́н = Wagen 9; Speisewagen = 6.)",
+      "hoehe": "Richtiger Wagen, aber oben und unten vertauscht: Platz 16 liegt oben (ве́рхнее) – ungerade Nummern unten, gerade oben.",
+      "seite": "Richtiger Wagen, aber nicht der richtige Platz. Wagen 7 ist ein купе́: Abteile mit Tür, der Reihe nach nummeriert – Plätze 1–4 im ersten Abteil, 5–8 im zweiten, 9–12 im dritten, 13–16 im vierten. Platz 16 liegt im Abteil 4 (Plätze 13–16). Ungerade Nummer = unten (ни́жнее), gerade = oben (ве́рхнее): 16 ist oben."
+     }
+    },
+    {
+     "id": "p8_49",
+     "ru": "Ме́сто со́рок девя́тое, боково́е ни́жнее. Э́то восьмо́й ваго́н.",
+     "de": "Platz 49, Seitenplatz unten. Das ist der achte Wagen.",
+     "ziel": "ziel-m8-49",
+     "karte": {
+      "poezd": "024Г",
+      "wagen": "08",
+      "mesto": "049",
+      "klasse": "плацка́рт",
+      "ziel_ort": "Каза́нь"
+     },
+     "hinweis": "Wagen 8 ist ein плацка́рт. Die Plätze 49–54 sind die Seitenplätze (боковы́е ме́ста) am Fenster, längs zum Wagen, gegenüber den Buchten. Ungerade = unten, gerade = oben: 49 ist unten.",
+     "falsch": {
+      "wagen": "Das ist ein anderer Wagen. Gesucht ist Wagen 8 – восьмо́й. (купе́ = Wagen 7; плацка́рт = Wagen 8; СВ = Wagen 5; сидя́чий ваго́н = Wagen 9; Speisewagen = 6.)",
+      "hoehe": "Richtiger Wagen, aber oben und unten vertauscht: Platz 49 liegt unten (ни́жнее) – ungerade Nummern unten, gerade oben.",
+      "seite": "Richtiger Wagen, aber nicht der richtige Platz. Wagen 8 ist ein плацка́рт. Die Plätze 49–54 sind die Seitenplätze (боковы́е ме́ста) am Fenster, längs zum Wagen, gegenüber den Buchten. Ungerade = unten, gerade = oben: 49 ist unten."
+     }
+    },
+    {
+     "id": "p7_9",
+     "ru": "Вам в ваго́н но́мер семь. Ме́сто девя́тое, ни́жнее.",
+     "de": "Sie müssen in Wagen Nummer sieben. Platz neun, unten.",
+     "ziel": "ziel-m7-9",
+     "karte": {
+      "poezd": "024Г",
+      "wagen": "07",
+      "mesto": "009",
+      "klasse": "купе́",
+      "ziel_ort": "Каза́нь"
+     },
+     "hinweis": "Wagen 7 ist ein купе́: Abteile mit Tür, der Reihe nach nummeriert – Plätze 1–4 im ersten Abteil, 5–8 im zweiten, 9–12 im dritten, 13–16 im vierten. Platz 9 liegt im Abteil 3 (Plätze 9–12). Ungerade Nummer = unten (ни́жнее), gerade = oben (ве́рхнее): 9 ist unten.",
+     "falsch": {
+      "wagen": "Das ist ein anderer Wagen. Gesucht ist Wagen 7 – седьмо́й. (купе́ = Wagen 7; плацка́рт = Wagen 8; СВ = Wagen 5; сидя́чий ваго́н = Wagen 9; Speisewagen = 6.)",
+      "hoehe": "Richtiger Wagen, aber oben und unten vertauscht: Platz 9 liegt unten (ни́жнее) – ungerade Nummern unten, gerade oben.",
+      "seite": "Richtiger Wagen, aber nicht der richtige Platz. Wagen 7 ist ein купе́: Abteile mit Tür, der Reihe nach nummeriert – Plätze 1–4 im ersten Abteil, 5–8 im zweiten, 9–12 im dritten, 13–16 im vierten. Platz 9 liegt im Abteil 3 (Plätze 9–12). Ungerade Nummer = unten (ни́жнее), gerade = oben (ве́рхнее): 9 ist unten."
+     }
+    },
+    {
+     "id": "p8_2",
+     "ru": "Ваш ваго́н — восьмо́й, плацка́рт. Ме́сто второ́е, ве́рхнее.",
+     "de": "Ihr Wagen ist der achte, Platzkart. Platz zwei, oben.",
+     "ziel": "ziel-m8-2",
+     "karte": {
+      "poezd": "024Г",
+      "wagen": "08",
+      "mesto": "002",
+      "klasse": "плацка́рт",
+      "ziel_ort": "Каза́нь"
+     },
+     "hinweis": "Wagen 8 ist ein плацка́рт: offene Buchten ohne Türen, je vier Plätze. Platz 2 liegt in Bucht 1 (Plätze 1–4). Ungerade Nummer = unten, gerade = oben: 2 ist oben.",
+     "falsch": {
+      "wagen": "Das ist ein anderer Wagen. Gesucht ist Wagen 8 – восьмо́й. (купе́ = Wagen 7; плацка́рт = Wagen 8; СВ = Wagen 5; сидя́чий ваго́н = Wagen 9; Speisewagen = 6.)",
+      "hoehe": "Richtiger Wagen, aber oben und unten vertauscht: Platz 2 liegt oben (ве́рхнее) – ungerade Nummern unten, gerade oben.",
+      "seite": "Richtiger Wagen, aber nicht der richtige Platz. Wagen 8 ist ein плацка́рт: offene Buchten ohne Türen, je vier Plätze. Platz 2 liegt in Bucht 1 (Plätze 1–4). Ungerade Nummer = unten, gerade = oben: 2 ist oben."
+     }
+    },
+    {
+     "id": "p5_4",
+     "ru": "Ваш ваго́н — пя́тый. Ме́сто четвёртое.",
+     "de": "Ihr Wagen ist der fünfte. Platz vier.",
+     "ziel": "ziel-m5-4",
+     "karte": {
+      "poezd": "024Г",
+      "wagen": "05",
+      "mesto": "004",
+      "klasse": "СВ",
+      "ziel_ort": "Каза́нь"
+     },
+     "hinweis": "Wagen 5 ist der СВ (спа́льный ваго́н): nur zwei Abteile mit je zwei Plätzen, alle unten. Platz 4 liegt im Abteil 2 (Plätze 3–4).",
+     "falsch": {
+      "wagen": "Das ist ein anderer Wagen. Gesucht ist Wagen 5 – пя́тый. (купе́ = Wagen 7; плацка́рт = Wagen 8; СВ = Wagen 5; сидя́чий ваго́н = Wagen 9; Speisewagen = 6.)",
+      "seite": "Richtiger Wagen, aber nicht der richtige Platz. Wagen 5 ist der СВ (спа́льный ваго́н): nur zwei Abteile mit je zwei Plätzen, alle unten. Platz 4 liegt im Abteil 2 (Plätze 3–4)."
+     }
+    },
+    {
+     "id": "p9_7",
+     "ru": "Ва́ше ме́сто — седьмо́е, у прохо́да, ваго́н девя́тый.",
+     "de": "Ihr Platz ist der siebte, am Gang, Wagen neun.",
+     "ziel": "ziel-m9-7",
+     "karte": {
+      "poezd": "024Г",
+      "wagen": "09",
+      "mesto": "007",
+      "klasse": "сидя́чий",
+      "ziel_ort": "Каза́нь"
+     },
+     "hinweis": "Wagen 9 ist ein сидя́чий ваго́н: nur Sitze, 4 pro Reihe (1–4, 5–8, 9–12). In jeder Reihe: Fenster, Gang, Gang, Fenster – der erste und vierte Platz sitzt am Fenster (у окна́), der zweite und dritte am Gang (у прохо́да). Platz 7 sitzt am Gang.",
+     "falsch": {
+      "wagen": "Das ist ein anderer Wagen. Gesucht ist Wagen 9 – девя́тый. (купе́ = Wagen 7; плацка́рт = Wagen 8; СВ = Wagen 5; сидя́чий ваго́н = Wagen 9; Speisewagen = 6.)",
+      "hoehe": "Richtiger Wagen, aber Fenster und Gang sind vertauscht. Schau auf die Nummer in der Reihe (Fenster, Gang, Gang, Fenster).",
+      "seite": "Richtiger Wagen, aber nicht der richtige Platz. Wagen 9 ist ein сидя́чий ваго́н: nur Sitze, 4 pro Reihe (1–4, 5–8, 9–12). In jeder Reihe: Fenster, Gang, Gang, Fenster – der erste und vierte Platz sitzt am Fenster (у окна́), der zweite und dritte am Gang (у прохо́да). Platz 7 sitzt am Gang."
+     }
+    },
+    {
+     "id": "p7_8",
+     "ru": "Ваш ваго́н — седьмо́й. Ме́сто восьмо́е, ве́рхнее.",
+     "de": "Ihr Wagen ist der siebte. Platz acht, oben.",
+     "ziel": "ziel-m7-8",
+     "karte": {
+      "poezd": "024Г",
+      "wagen": "07",
+      "mesto": "008",
+      "klasse": "купе́",
+      "ziel_ort": "Каза́нь"
+     },
+     "hinweis": "Wagen 7 ist ein купе́: Abteile mit Tür, der Reihe nach nummeriert – Plätze 1–4 im ersten Abteil, 5–8 im zweiten, 9–12 im dritten, 13–16 im vierten. Platz 8 liegt im Abteil 2 (Plätze 5–8). Ungerade Nummer = unten (ни́жнее), gerade = oben (ве́рхнее): 8 ist oben.",
+     "falsch": {
+      "wagen": "Das ist ein anderer Wagen. Gesucht ist Wagen 7 – седьмо́й. (купе́ = Wagen 7; плацка́рт = Wagen 8; СВ = Wagen 5; сидя́чий ваго́н = Wagen 9; Speisewagen = 6.)",
+      "hoehe": "Richtiger Wagen, aber oben und unten vertauscht: Platz 8 liegt oben (ве́рхнее) – ungerade Nummern unten, gerade oben.",
+      "seite": "Richtiger Wagen, aber nicht der richtige Platz. Wagen 7 ist ein купе́: Abteile mit Tür, der Reihe nach nummeriert – Plätze 1–4 im ersten Abteil, 5–8 im zweiten, 9–12 im dritten, 13–16 im vierten. Platz 8 liegt im Abteil 2 (Plätze 5–8). Ungerade Nummer = unten (ни́жнее), gerade = oben (ве́рхнее): 8 ist oben."
+     }
+    }
+   ]
+  },
+  "verstauen": {
+   "titel": "Gepäck verstauen",
+   "text": "Die Schaffnerin sagt dir, wohin dein Gepäck soll. Tippe im Abteil auf die richtige Stelle – das Ding wird dort verstaut. Achte auf das Verb: поста́вить (stellen), положи́ть (legen), пове́сить (hängen).",
+   "runde": 8,
+   "ziel_muster": "^ziel-(?!m\\d)",
+   "aufgaben": [
+    {
+     "id": "v1",
+     "ru": "Поста́вьте чемода́н под ни́жнюю по́лку.",
+     "de": "Stellen Sie den Koffer unter die untere Liege.",
+     "ding": "chemodan",
+     "ziel": "ziel-pod-polku",
+     "danach": {
+      "ru": "Чемода́н стои́т под ни́жней по́лкой.",
+      "de": "Der Koffer steht unter der unteren Liege."
+     },
+     "hinweis": "поста́вить = hinstellen (was danach aufrecht steht: стои́т – Flasche, Koffer, Rucksack unter der Liege), положи́ть = hinlegen (was danach flach liegt: лежи́т – Handy, Schirm, Tasche oder Koffer auf der Ablage), пове́сить = aufhängen (was danach hängt: виси́т – Jacke, Handtuch). Auf die Frage куда́? (wohin?) folgt der Akkusativ: под ни́жнюю по́лку = unter die untere Liege (Richtung: под + Akkusativ); danach steht er под ни́жней по́лкой (Instrumental: wo?). Schwere Koffer stellt man gern in den Kasten unter der unteren Liege.",
+     "falsch": {
+      "ziel-stolik": "Der Koffer ist zu groß für das Tischchen. Gesucht: под ни́жнюю по́лку = unter die untere Liege.",
+      "ziel-setka": "Das Netz ist nur für Kleinigkeiten. Der Koffer kommt под ни́жнюю по́лку – unter die untere Liege.",
+      "ziel-kryuchok": "Am Haken hängt man Jacken, keinen Koffer. Gesucht: под ни́жнюю по́лку."
+     }
+    },
+    {
+     "id": "v2",
+     "ru": "Положи́те рюкза́к на бага́жную по́лку.",
+     "de": "Legen Sie den Rucksack auf die Gepäckablage.",
+     "ding": "ryukzak",
+     "ziel": "ziel-bagazhnaya-polka",
+     "danach": {
+      "ru": "Рюкза́к лежи́т на бага́жной по́лке.",
+      "de": "Der Rucksack liegt auf der Gepäckablage."
+     },
+     "hinweis": "поста́вить = hinstellen (was danach aufrecht steht: стои́т – Flasche, Koffer, Rucksack unter der Liege), положи́ть = hinlegen (was danach flach liegt: лежи́т – Handy, Schirm, Tasche oder Koffer auf der Ablage), пове́сить = aufhängen (was danach hängt: виси́т – Jacke, Handtuch). Auf die Frage куда́? (wohin?) folgt der Akkusativ: на бага́жную по́лку = auf die Gepäckablage (на + Akkusativ: wohin?); danach liegt er на бага́жной по́лке (Präpositiv: wo?).",
+     "falsch": {
+      "ziel-pod-polku": "под ни́жнюю по́лку hieße „unter die untere Liege“. Gesucht: на бага́жную по́лку – die Ablage über der Tür.",
+      "ziel-stolik": "сто́лик = das Tischchen. Gesucht: на бага́жную по́лку – die Gepäckablage.",
+      "ziel-setka": "се́тка = das Netz an der Wand. Gesucht: на бага́жную по́лку."
+     }
+    },
+    {
+     "id": "v3",
+     "ru": "Пове́сьте ку́ртку на ве́шалку.",
+     "de": "Hängen Sie die Jacke an den Kleiderbügel.",
+     "ding": "kurtka",
+     "ziel": "ziel-veshalka",
+     "danach": {
+      "ru": "Ку́ртка виси́т на ве́шалке.",
+      "de": "Die Jacke hängt am Kleiderbügel."
+     },
+     "hinweis": "поста́вить = hinstellen (was danach aufrecht steht: стои́т – Flasche, Koffer, Rucksack unter der Liege), положи́ть = hinlegen (was danach flach liegt: лежи́т – Handy, Schirm, Tasche oder Koffer auf der Ablage), пове́сить = aufhängen (was danach hängt: виси́т – Jacke, Handtuch). Auf die Frage куда́? (wohin?) folgt der Akkusativ: ку́ртка ist weiblich: ку́ртку (Akkusativ). на ве́шалку = an den Bügel (wohin?); danach виси́т на ве́шалке (wo?).",
+     "falsch": {
+      "ziel-kryuchok": "крючо́к ist der Haken – ein anderes Wort. Gesucht ist die ве́шалка, der Kleiderbügel.",
+      "ziel-stolik": "Eine Jacke wird aufgehängt, nicht aufs Tischchen gelegt – gesucht: на ве́шалку (Kleiderbügel).",
+      "ziel-pod-polku": "Unter der Liege steht Gepäck. Die Jacke wird aufgehängt: на ве́шалку."
+     }
+    },
+    {
+     "id": "v4",
+     "ru": "Пове́сьте полоте́нце на крючо́к.",
+     "de": "Hängen Sie das Handtuch an den Haken.",
+     "ding": "polotentse",
+     "ziel": "ziel-kryuchok",
+     "danach": {
+      "ru": "Полоте́нце виси́т на крючке́.",
+      "de": "Das Handtuch hängt am Haken."
+     },
+     "hinweis": "поста́вить = hinstellen (was danach aufrecht steht: стои́т – Flasche, Koffer, Rucksack unter der Liege), положи́ть = hinlegen (was danach flach liegt: лежи́т – Handy, Schirm, Tasche oder Koffer auf der Ablage), пове́сить = aufhängen (was danach hängt: виси́т – Jacke, Handtuch). Auf die Frage куда́? (wohin?) folgt der Akkusativ: крючо́к = der Haken (unbelebt: Akkusativ = Nominativ). Danach: на крючке́ (Präpositiv, das о fällt aus).",
+     "falsch": {
+      "ziel-veshalka": "ве́шалка = der Kleiderbügel – gesucht ist der крючо́к, der kleine Haken an der Wand.",
+      "ziel-stolik": "Hier soll das Handtuch hängen (пове́сить), nicht liegen. Gesucht: на крючо́к – an den Haken.",
+      "ziel-setka": "Im Netz liegen kleine Dinge. Das Handtuch wird aufgehängt: на крючо́к."
+     }
+    },
+    {
+     "id": "v5",
+     "ru": "Поста́вьте буты́лку на сто́лик.",
+     "de": "Stellen Sie die Flasche auf das Tischchen.",
+     "ding": "butylka",
+     "ziel": "ziel-stolik",
+     "danach": {
+      "ru": "Буты́лка стои́т на сто́лике.",
+      "de": "Die Flasche steht auf dem Tischchen."
+     },
+     "hinweis": "поста́вить = hinstellen (was danach aufrecht steht: стои́т – Flasche, Koffer, Rucksack unter der Liege), положи́ть = hinlegen (was danach flach liegt: лежи́т – Handy, Schirm, Tasche oder Koffer auf der Ablage), пове́сить = aufhängen (was danach hängt: виси́т – Jacke, Handtuch). Auf die Frage куда́? (wohin?) folgt der Akkusativ: буты́лка steht senkrecht, also поста́вить; на сто́лик = auf das Tischchen (wohin?), danach на сто́лике (wo?).",
+     "falsch": {
+      "ziel-setka": "Im Netz kann eine Flasche nicht stehen. Gesucht: на сто́лик – auf das Tischchen.",
+      "ziel-bagazhnaya-polka": "Dort oben steht sie schlecht und fällt beim Fahren. Gesucht: на сто́лик.",
+      "ziel-pod-polku": "Unter die Liege stellt man Koffer. Die Flasche kommt на сто́лик."
+     }
+    },
+    {
+     "id": "v6",
+     "ru": "Положи́те телефо́н в се́тку.",
+     "de": "Legen Sie das Handy ins Netz.",
+     "ding": "telefon",
+     "ziel": "ziel-setka",
+     "danach": {
+      "ru": "Телефо́н лежи́т в се́тке.",
+      "de": "Das Handy liegt im Netz."
+     },
+     "hinweis": "поста́вить = hinstellen (was danach aufrecht steht: стои́т – Flasche, Koffer, Rucksack unter der Liege), положи́ть = hinlegen (was danach flach liegt: лежи́т – Handy, Schirm, Tasche oder Koffer auf der Ablage), пове́сить = aufhängen (was danach hängt: виси́т – Jacke, Handtuch). Auf die Frage куда́? (wohin?) folgt der Akkusativ: в се́тку = ins Netz (в + Akkusativ: wohin?); danach лежи́т в се́тке (Präpositiv: wo?). Kleine Dinge kommen ins Netz.",
+     "falsch": {
+      "ziel-stolik": "сто́лик ist das Tischchen – ein anderes Ziel. Gesucht: в се́тку – ins Netz.",
+      "ziel-kryuchok": "Am Haken hängen Jacken, kein Handy. Gesucht: в се́тку.",
+      "ziel-pod-polku": "Unter der Liege steht großes Gepäck. Das Handy kommt в се́тку – ins Netz."
+     }
+    },
+    {
+     "id": "v7",
+     "ru": "Положи́те зонт на бага́жную по́лку.",
+     "de": "Legen Sie den Schirm auf die Gepäckablage.",
+     "ding": "zont",
+     "ziel": "ziel-bagazhnaya-polka",
+     "danach": {
+      "ru": "Зонт лежи́т на бага́жной по́лке.",
+      "de": "Der Schirm liegt auf der Gepäckablage."
+     },
+     "hinweis": "поста́вить = hinstellen (was danach aufrecht steht: стои́т – Flasche, Koffer, Rucksack unter der Liege), положи́ть = hinlegen (was danach flach liegt: лежи́т – Handy, Schirm, Tasche oder Koffer auf der Ablage), пове́сить = aufhängen (was danach hängt: виси́т – Jacke, Handtuch). Auf die Frage куда́? (wohin?) folgt der Akkusativ: зонт liegt, also положи́ть. на бага́жную по́лку (wohin?) → лежи́т на бага́жной по́лке (wo?).",
+     "falsch": {
+      "ziel-veshalka": "Am Kleiderbügel hängt man Kleidung. Gesucht: на бага́жную по́лку.",
+      "ziel-stolik": "Ein langer Schirm passt nicht auf das Tischchen. Gesucht: на бага́жную по́лку.",
+      "ziel-kryuchok": "Der Haken ist für Jacken und Handtücher. Der Schirm kommt на бага́жную по́лку."
+     }
+    },
+    {
+     "id": "v8",
+     "ru": "Поста́вьте су́мку под по́лку.",
+     "de": "Stellen Sie die Tasche unter die Liege.",
+     "ding": "sumka",
+     "ziel": "ziel-pod-polku",
+     "danach": {
+      "ru": "Су́мка стои́т под по́лкой.",
+      "de": "Die Tasche steht unter der Liege."
+     },
+     "hinweis": "поста́вить = hinstellen (was danach aufrecht steht: стои́т – Flasche, Koffer, Rucksack unter der Liege), положи́ть = hinlegen (was danach flach liegt: лежи́т – Handy, Schirm, Tasche oder Koffer auf der Ablage), пове́сить = aufhängen (was danach hängt: виси́т – Jacke, Handtuch). Auf die Frage куда́? (wohin?) folgt der Akkusativ: су́мка ist weiblich: су́мку (Akkusativ). под по́лку = unter die Liege (wohin?) → стои́т под по́лкой (wo?, Instrumental).",
+     "falsch": {
+      "ziel-bagazhnaya-polka": "Das wäre über der Tür. Gesucht: под по́лку – unter die Liege.",
+      "ziel-setka": "Eine Tasche passt nicht ins Netz. Gesucht: под по́лку – unter die Liege.",
+      "ziel-stolik": "Auf dem Tischchen ist zu wenig Platz. Gesucht: под по́лку – unter die Liege."
+     }
+    },
+    {
+     "id": "v9",
+     "ru": "Пове́сьте ку́ртку на крючо́к.",
+     "de": "Hängen Sie die Jacke an den Haken.",
+     "ding": "kurtka",
+     "ziel": "ziel-kryuchok",
+     "danach": {
+      "ru": "Ку́ртка виси́т на крючке́.",
+      "de": "Die Jacke hängt am Haken."
+     },
+     "hinweis": "поста́вить = hinstellen (was danach aufrecht steht: стои́т – Flasche, Koffer, Rucksack unter der Liege), положи́ть = hinlegen (was danach flach liegt: лежи́т – Handy, Schirm, Tasche oder Koffer auf der Ablage), пове́сить = aufhängen (was danach hängt: виси́т – Jacke, Handtuch). Auf die Frage куда́? (wohin?) folgt der Akkusativ: ку́ртка → ку́ртку (Akkusativ). на крючо́к = an den Haken (wohin?) → на крючке́ (wo?).",
+     "falsch": {
+      "ziel-veshalka": "ве́шалка ist der Kleiderbügel – ein anderes Wort. Gesucht ist der крючо́к, der Haken an der Wand.",
+      "ziel-setka": "Eine Jacke gehört nicht ins Netz. Gesucht: на крючо́к – an den Haken.",
+      "ziel-stolik": "Eine Jacke wird aufgehängt, nicht aufs Tischchen gelegt. Gesucht: на крючо́к."
+     }
+    },
+    {
+     "id": "v10",
+     "ru": "Положи́те су́мку на бага́жную по́лку.",
+     "de": "Legen Sie die Tasche auf die Gepäckablage.",
+     "ding": "sumka",
+     "ziel": "ziel-bagazhnaya-polka",
+     "danach": {
+      "ru": "Су́мка лежи́т на бага́жной по́лке.",
+      "de": "Die Tasche liegt auf der Gepäckablage."
+     },
+     "hinweis": "поста́вить = hinstellen (was danach aufrecht steht: стои́т – Flasche, Koffer, Rucksack unter der Liege), положи́ть = hinlegen (was danach flach liegt: лежи́т – Handy, Schirm, Tasche oder Koffer auf der Ablage), пове́сить = aufhängen (was danach hängt: виси́т – Jacke, Handtuch). Auf die Frage куда́? (wohin?) folgt der Akkusativ: су́мка ist weiblich: су́мку. на бага́жную по́лку (wohin?) → на бага́жной по́лке (wo?).",
+     "falsch": {
+      "ziel-pod-polku": "Gesucht: на бага́жную по́лку – oben. под по́лку wäre unter die Liege.",
+      "ziel-setka": "Das Netz ist zu klein für eine Tasche. Gesucht: на бага́жную по́лку.",
+      "ziel-stolik": "Gesucht: на бага́жную по́лку. Auf dem Tischchen soll der Platz frei bleiben."
+     }
+    },
+    {
+     "id": "v11",
+     "ru": "Положи́те чемода́н на бага́жную по́лку.",
+     "de": "Legen Sie den Koffer auf die Gepäckablage.",
+     "ding": "chemodan",
+     "ziel": "ziel-bagazhnaya-polka",
+     "danach": {
+      "ru": "Чемода́н лежи́т на бага́жной по́лке.",
+      "de": "Der Koffer liegt auf der Gepäckablage."
+     },
+     "hinweis": "поста́вить = hinstellen (was danach aufrecht steht: стои́т – Flasche, Koffer, Rucksack unter der Liege), положи́ть = hinlegen (was danach flach liegt: лежи́т – Handy, Schirm, Tasche oder Koffer auf der Ablage), пове́сить = aufhängen (was danach hängt: виси́т – Jacke, Handtuch). Auf die Frage куда́? (wohin?) folgt der Akkusativ: чемода́н → чемода́н (unbelebt: Akkusativ = Nominativ). на бага́жную по́лку (wohin?) → на бага́жной по́лке (wo?).",
+     "falsch": {
+      "ziel-pod-polku": "Gesucht: на бага́жную по́лку – nach oben. под по́лку wäre unter die Liege.",
+      "ziel-stolik": "Der Koffer ist zu groß für das Tischchen. Gesucht: на бага́жную по́лку.",
+      "ziel-veshalka": "Am Kleiderbügel hängt man Kleidung. Der Koffer kommt на бага́жную по́лку."
+     }
+    },
+    {
+     "id": "v12",
+     "ru": "Положи́те полоте́нце на сто́лик.",
+     "de": "Legen Sie das Handtuch auf das Tischchen.",
+     "ding": "polotentse",
+     "ziel": "ziel-stolik",
+     "danach": {
+      "ru": "Полоте́нце лежи́т на сто́лике.",
+      "de": "Das Handtuch liegt auf dem Tischchen."
+     },
+     "hinweis": "поста́вить = hinstellen (was danach aufrecht steht: стои́т – Flasche, Koffer, Rucksack unter der Liege), положи́ть = hinlegen (was danach flach liegt: лежи́т – Handy, Schirm, Tasche oder Koffer auf der Ablage), пове́сить = aufhängen (was danach hängt: виси́т – Jacke, Handtuch). Auf die Frage куда́? (wohin?) folgt der Akkusativ: Hier liegt das Handtuch, also положи́ть (nicht пове́сить). на сто́лик (wohin?) → на сто́лике (wo?).",
+     "falsch": {
+      "ziel-kryuchok": "Am Haken würde es hängen – das wäre пове́сить. Gesucht ist положи́ть на сто́лик.",
+      "ziel-veshalka": "Am Bügel würde es hängen – das wäre пове́сить. Gesucht: положи́ть на сто́лик.",
+      "ziel-setka": "Gesucht: на сто́лик – auf das Tischchen, nicht ins Netz."
+     }
+    },
+    {
+     "id": "v13",
+     "ru": "Поста́вьте рюкза́к под ни́жнюю по́лку.",
+     "de": "Stellen Sie den Rucksack unter die untere Liege.",
+     "ding": "ryukzak",
+     "ziel": "ziel-pod-polku",
+     "danach": {
+      "ru": "Рюкза́к стои́т под ни́жней по́лкой.",
+      "de": "Der Rucksack steht unter der unteren Liege."
+     },
+     "hinweis": "поста́вить = hinstellen (was danach aufrecht steht: стои́т – Flasche, Koffer, Rucksack unter der Liege), положи́ть = hinlegen (was danach flach liegt: лежи́т – Handy, Schirm, Tasche oder Koffer auf der Ablage), пове́сить = aufhängen (was danach hängt: виси́т – Jacke, Handtuch). Auf die Frage куда́? (wohin?) folgt der Akkusativ: рюкза́к steht hier aufrecht, also поста́вить. под ни́жнюю по́лку (wohin?) → под ни́жней по́лкой (wo?).",
+     "falsch": {
+      "ziel-bagazhnaya-polka": "Gesucht: под ни́жнюю по́лку – unter die Liege, nicht nach oben.",
+      "ziel-stolik": "Ein Rucksack ist zu groß für das Tischchen. Gesucht: под ни́жнюю по́лку.",
+      "ziel-setka": "Das Netz ist zu klein. Gesucht: под ни́жнюю по́лку."
+     }
+    },
+    {
+     "id": "v14",
+     "ru": "Пове́сьте полоте́нце на ве́шалку.",
+     "de": "Hängen Sie das Handtuch an den Kleiderbügel.",
+     "ding": "polotentse",
+     "ziel": "ziel-veshalka",
+     "danach": {
+      "ru": "Полоте́нце виси́т на ве́шалке.",
+      "de": "Das Handtuch hängt am Kleiderbügel."
+     },
+     "hinweis": "поста́вить = hinstellen (was danach aufrecht steht: стои́т – Flasche, Koffer, Rucksack unter der Liege), положи́ть = hinlegen (was danach flach liegt: лежи́т – Handy, Schirm, Tasche oder Koffer auf der Ablage), пове́сить = aufhängen (was danach hängt: виси́т – Jacke, Handtuch). Auf die Frage куда́? (wohin?) folgt der Akkusativ: полоте́нце ist sächlich und bleibt im Akkusativ gleich. на ве́шалку (wohin?) → на ве́шалке (wo?).",
+     "falsch": {
+      "ziel-kryuchok": "крючо́к ist der Haken – ein anderes Wort. Gesucht ist die ве́шалка, der Kleiderbügel.",
+      "ziel-stolik": "Gesucht: на ве́шалку – aufhängen, nicht auf das Tischchen legen.",
+      "ziel-setka": "Ein Handtuch gehört nicht ins Netz. Gesucht: на ве́шалку."
+     }
+    },
+    {
+     "id": "v15",
+     "ru": "Положи́те зонт в се́тку.",
+     "de": "Legen Sie den Schirm ins Netz.",
+     "ding": "zont",
+     "ziel": "ziel-setka",
+     "danach": {
+      "ru": "Зонт лежи́т в се́тке.",
+      "de": "Der Schirm liegt im Netz."
+     },
+     "hinweis": "поста́вить = hinstellen (was danach aufrecht steht: стои́т – Flasche, Koffer, Rucksack unter der Liege), положи́ть = hinlegen (was danach flach liegt: лежи́т – Handy, Schirm, Tasche oder Koffer auf der Ablage), пове́сить = aufhängen (was danach hängt: виси́т – Jacke, Handtuch). Auf die Frage куда́? (wohin?) folgt der Akkusativ: в се́тку = ins Netz (wohin?) → лежи́т в се́тке (wo?). Ein zusammengeklappter Schirm passt hinein.",
+     "falsch": {
+      "ziel-bagazhnaya-polka": "Das wäre die Gepäckablage. Gesucht: в се́тку – das Netz an der Wand.",
+      "ziel-kryuchok": "Am Haken würde er hängen. Gesucht: в се́тку – hineinlegen.",
+      "ziel-stolik": "Gesucht: в се́тку – ins Netz, nicht auf das Tischchen."
+     }
+    },
+    {
+     "id": "v16",
+     "ru": "Положи́те телефо́н на сто́лик.",
+     "de": "Legen Sie das Handy auf das Tischchen.",
+     "ding": "telefon",
+     "ziel": "ziel-stolik",
+     "danach": {
+      "ru": "Телефо́н лежи́т на сто́лике.",
+      "de": "Das Handy liegt auf dem Tischchen."
+     },
+     "hinweis": "поста́вить = hinstellen (was danach aufrecht steht: стои́т – Flasche, Koffer, Rucksack unter der Liege), положи́ть = hinlegen (was danach flach liegt: лежи́т – Handy, Schirm, Tasche oder Koffer auf der Ablage), пове́сить = aufhängen (was danach hängt: виси́т – Jacke, Handtuch). Auf die Frage куда́? (wohin?) folgt der Akkusativ: на сто́лик (wohin?) → на сто́лике (wo?). телефо́н = unbelebt, der Akkusativ sieht aus wie der Nominativ.",
+     "falsch": {
+      "ziel-setka": "Gesucht: на сто́лик – auf das Tischchen, nicht в се́тку (ins Netz).",
+      "ziel-kryuchok": "Ein Handy hängt man nicht an den Haken. Gesucht: на сто́лик.",
+      "ziel-pod-polku": "Unter der Liege steht großes Gepäck. Das Handy kommt на сто́лик."
+     }
+    }
+   ]
+  }
+ },
+ "reise": {
+  "neu_knopf": "Neue Reise →",
+  "figuren": {
+   "provodnitsa": {
+    "name": "Проводни́ца",
+    "stimme": "weiblich",
+    "blase": {
+     "x": 0.705,
+     "y": 0.45
+    }
+   },
+   "sosed": {
+    "name": "Сосе́д",
+    "stimme": "maennlich",
+    "blase": {
+     "x": 0.066,
+     "y": 0.65
+    }
+   },
+   "sosedka": {
+    "name": "Сосе́дка",
+    "stimme": "weiblich",
+    "blase": {
+     "x": 0.13,
+     "y": 0.65
+    }
+   },
+   "erzaehler": {
+    "name": "",
+    "stimme": "erzaehler",
+    "blase": {
+     "x": 0.47,
+     "y": 0.2
+    }
+   }
+  },
+  "reisende": [
+   {
+    "id": "dima",
+    "geschlecht": "m",
+    "preis": 140,
+    "zahlart": "karte",
+    "posten": [
+     {
+      "ru": "чай",
+      "preis": 80
+     },
+     {
+      "ru": "пече́нье",
+      "preis": 60
+     }
+    ],
+    "preise": {
+     "klasse": {
+      "preis": 3200,
+      "posten": [
+       {
+        "ru": "допла́та за СВ",
+        "preis": 3200
+       }
+      ]
+     }
+    },
+    "bilet": {
+     "poezd": "024Г",
+     "abfahrt": "20:20",
+     "datum": "12.08.",
+     "ziel": "Каза́нь",
+     "wagen": "07",
+     "mesto": "006",
+     "klasse": "КУПЕ",
+     "preis": 4200
+    },
+    "p": {
+     "temp_antwort": "Коне́чно! Вот, возьми́те одея́ло.",
+     "temp_antwort_de": "Natürlich! Hier, nehmen Sie eine Decke.",
+     "tausch": "Мне тру́дно ла́зить наве́рх. Мо́жно поменя́ться места́ми? У меня́ ве́рхнее.",
+     "tausch_de": "Mir fällt das Klettern nach oben schwer. Können wir die Plätze tauschen? Ich habe oben.",
+     "tausch_ende": "Ничего́ стра́шного. Спаси́бо!",
+     "tausch_ende_de": "Nicht schlimm. Danke!",
+     "erklaerung": "В СВ в купе́ то́лько два ме́ста. Там ти́ше и удо́бнее.",
+     "erklaerung_de": "Im СВ gibt es im Abteil nur zwei Plätze. Dort ist es ruhiger und bequemer.",
+     "neu": "пя́тый, ме́сто тре́тье",
+     "neu_de": "Wagen 5, Platz 3"
+    },
+    "zettel": {
+     "tee": [
+      "Du bestellst bei der Schaffnerin schwarzen Tee",
+      "mit Zucker",
+      "mit Zitrone",
+      "dazu: Kekse",
+      "Bezahlen: mit Karte"
+     ],
+     "provodnitsa": [
+      "Du bekommst die Bettwäsche",
+      "Du möchtest geweckt werden: eine Stunde vor Kasan",
+      "Du fragst, wann ihr in Kasan ankommt",
+      "Dir ist kalt – du möchtest eine zweite Decke"
+     ],
+     "sosedi": [
+      "Du kommst aus Berlin",
+      "Du fährst auf Dienstreise",
+      "Dein Platz: Platz 6, oben",
+      "Eine Mitreisende möchte tauschen, aber du liegst selbst oben – lehne höflich ab"
+     ],
+     "klasse": [
+      "Du fährst im Abteil (купе́)",
+      "Du möchtest in den Schlafwagen (СВ) wechseln",
+      "Zuzahlung: 3200 ₽, mit Karte"
+     ]
+    },
+    "felder": {
+     "sorte": {
+      "richtig": {
+       "text": "Чёрный, пожа́луйста.",
+       "de": "Schwarzer Tee, bitte."
+      },
+      "falsch": [
+       {
+        "text": "Зелёный, пожа́луйста.",
+        "de": "",
+        "hinweis": "Laut Zettel möchtest du schwarzen Tee: чёрный. зелёный heißt grün."
+       },
+       {
+        "text": "Чёрная, пожа́луйста.",
+        "de": "",
+        "hinweis": "чай ist männlich – deshalb чёрный чай (nicht чёрная)."
+       }
+      ]
+     },
+     "zucker": {
+      "richtig": {
+       "text": "С са́харом, пожа́луйста.",
+       "de": "Mit Zucker, bitte."
+      },
+      "falsch": [
+       {
+        "text": "Без са́хара, пожа́луйста.",
+        "de": "",
+        "hinweis": "без са́хара heißt „ohne Zucker“. Laut Zettel: mit Zucker – с са́харом."
+       },
+       {
+        "text": "С са́хар, пожа́луйста.",
+        "de": "",
+        "hinweis": "с + Instrumental: са́хар → с са́харом."
+       }
+      ]
+     },
+     "zitrone": {
+      "richtig": {
+       "text": "Да, с лимо́ном, пожа́луйста.",
+       "de": "Ja, mit Zitrone, bitte."
+      },
+      "falsch": [
+       {
+        "text": "Нет, с лимо́ном, пожа́луйста.",
+        "de": "",
+        "hinweis": "Нет und „mit Zitrone“ passen nicht zusammen. Laut Zettel möchtest du Zitrone: Да."
+       },
+       {
+        "text": "Да, с лимо́н, пожа́луйста.",
+        "de": "",
+        "hinweis": "с + Instrumental: лимо́н → с лимо́ном."
+       }
+      ]
+     },
+     "gebaeck": {
+      "richtig": {
+       "text": "Да, пожа́луйста, пече́нье.",
+       "de": "Ja, bitte, Kekse."
+      },
+      "falsch": [
+       {
+        "text": "Да, пожа́луйста, ва́фли.",
+        "de": "",
+        "hinweis": "Laut Zettel möchtest du Kekse: пече́нье. ва́фли heißt Waffeln."
+       },
+       {
+        "text": "Да, пожа́луйста, шокола́д.",
+        "de": "",
+        "hinweis": "Laut Zettel möchtest du Kekse: пече́нье. шокола́д heißt Schokolade."
+       },
+       {
+        "text": "Нет, спаси́бо.",
+        "de": "",
+        "hinweis": "Auf deinem Zettel steht etwas Kleines zum Tee – sag Да."
+       }
+      ]
+     },
+     "wecken": {
+      "richtig": {
+       "text": "Разбуди́те меня́, пожа́луйста, за час до Каза́ни.",
+       "de": "Wecken Sie mich bitte eine Stunde vor Kasan."
+      },
+      "falsch": [
+       {
+        "text": "Разбуди́те меня́, пожа́луйста, за два часа́ до Каза́ни.",
+        "de": "",
+        "hinweis": "за два часа́ = zwei Stunden vor Kasan. Laut Zettel eine Stunde: за час."
+       },
+       {
+        "text": "Разбуди́те меня́, пожа́луйста, за час до Каза́нь.",
+        "de": "",
+        "hinweis": "до + Genitiv: до Каза́ни."
+       }
+      ]
+     },
+     "temperatur": {
+      "richtig": {
+       "text": "Мне хо́лодно. Мо́жно ещё одно́ одея́ло?",
+       "de": "Mir ist kalt. Kann ich noch eine Decke haben?"
+      },
+      "falsch": [
+       {
+        "text": "Мне жа́рко. Мо́жно ещё одно́ одея́ло?",
+        "de": "",
+        "hinweis": "жа́рко heißt „heiß“. Dir ist kalt: хо́лодно."
+       },
+       {
+        "text": "Мне хо́лодно. Мо́жно ещё одно́ одея́ла?",
+        "de": "",
+        "hinweis": "Nach одно́ steht die Grundform: одно́ одея́ло (sächlich)."
+       }
+      ]
+     },
+     "herkunft": {
+      "richtig": {
+       "text": "Я из Берли́на.",
+       "de": "Ich komme aus Berlin."
+      },
+      "falsch": [
+       {
+        "text": "Я в Берли́не.",
+        "de": "",
+        "hinweis": "в … heißt „in … (wo?)“. Die Herkunft nennt man mit из + Genitiv: из Берли́на."
+       },
+       {
+        "text": "Я из Берли́н.",
+        "de": "",
+        "hinweis": "из + Genitiv: Берли́н → из Берли́на."
+       }
+      ]
+     },
+     "zweck": {
+      "richtig": {
+       "text": "Я е́ду в командиро́вку.",
+       "de": "Ich fahre auf Dienstreise."
+      },
+      "falsch": [
+       {
+        "text": "Я е́ду в о́тпуск.",
+        "de": "",
+        "hinweis": "Laut Zettel fährst du auf Dienstreise: в командиро́вку. Das andere Wort ist der Urlaub."
+       },
+       {
+        "text": "Я е́ду на командиро́вку.",
+        "de": "",
+        "hinweis": "Man sagt в командиро́вку (в + Akkusativ), nicht на."
+       }
+      ]
+     },
+     "tausch": {
+      "richtig": {
+       "text": "К сожале́нию, у меня́ то́же ве́рхнее ме́сто.",
+       "de": "Leider habe ich auch einen Platz oben."
+      },
+      "falsch": [
+       {
+        "text": "Да, коне́чно. Я могу́ спать наверху́.",
+        "de": "",
+        "hinweis": "Du selbst liegst oben (laut Fahrkarte). Tauschen würde ihr nicht helfen."
+       },
+       {
+        "text": "К сожале́нию, у меня́ ни́жнее ме́сто.",
+        "de": "",
+        "hinweis": "Auf deiner Fahrkarte steht ве́рхнее (oben). ни́жнее heißt unten."
+       }
+      ]
+     },
+     "bitte": {
+      "richtig": {
+       "text": "Я е́ду в купе́. Мо́жно перейти́ в СВ?",
+       "de": "Ich fahre im Abteil. Kann ich in den Schlafwagen wechseln?"
+      },
+      "falsch": [
+       {
+        "text": "Я е́ду в купе́. Мо́жно перейти́ в плацка́рт?",
+        "de": "",
+        "hinweis": "плацка́рт ist die einfachere Klasse. Laut Zettel möchtest du in den СВ (спа́льный ваго́н)."
+       },
+       {
+        "text": "Я е́ду в СВ. Мо́жно перейти́ в купе́?",
+        "de": "",
+        "hinweis": "Umgekehrt: Du fährst im купе́ und möchtest in den СВ wechseln."
+       }
+      ]
+     },
+     "unterschied": {
+      "richtig": {
+       "text": "Чем отлича́ется СВ от купе́?",
+       "de": "Wodurch unterscheidet sich der Schlafwagen vom Abteil?"
+      },
+      "falsch": [
+       {
+        "text": "Что отлича́ется СВ от купе́?",
+        "de": "",
+        "hinweis": "Wodurch? heißt чем (Instrumental). что heißt „was“."
+       },
+       {
+        "text": "Чем отлича́ется СВ с купе́?",
+        "de": "",
+        "hinweis": "отлича́ться от + Genitiv: от купе́ (nicht с). купе́ bleibt unverändert."
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "olga",
+    "geschlecht": "f",
+    "preis": 150,
+    "zahlart": "bar",
+    "posten": [
+     {
+      "ru": "чай",
+      "preis": 80
+     },
+     {
+      "ru": "ва́фли",
+      "preis": 70
+     }
+    ],
+    "preise": {
+     "klasse": {
+      "preis": 2900,
+      "posten": [
+       {
+        "ru": "допла́та за СВ",
+        "preis": 2900
+       }
+      ]
+     }
+    },
+    "bilet": {
+     "poezd": "024Г",
+     "abfahrt": "20:20",
+     "datum": "12.08.",
+     "ziel": "Каза́нь",
+     "wagen": "07",
+     "mesto": "005",
+     "klasse": "КУПЕ",
+     "preis": 4200
+    },
+    "p": {
+     "temp_antwort": "Да, сейча́с включу́ кондицио́нер.",
+     "temp_antwort_de": "Ja, ich schalte die Klimaanlage gleich ein.",
+     "tausch": "Мне тру́дно ла́зить наве́рх. Мо́жно поменя́ться места́ми? У меня́ ве́рхнее.",
+     "tausch_de": "Mir fällt das Klettern nach oben schwer. Können wir die Plätze tauschen? Ich habe oben.",
+     "tausch_ende": "Спаси́бо вам большо́е! Вы о́чень добры́.",
+     "tausch_ende_de": "Vielen Dank! Das ist sehr freundlich von Ihnen.",
+     "erklaerung": "В СВ в купе́ то́лько два ме́ста. Там ти́ше и удо́бнее.",
+     "erklaerung_de": "Im СВ gibt es im Abteil nur zwei Plätze. Dort ist es ruhiger und bequemer.",
+     "neu": "пя́тый, ме́сто второ́е",
+     "neu_de": "Wagen 5, Platz 2"
+    },
+    "zettel": {
+     "tee": [
+      "Du bestellst bei der Schaffnerin grünen Tee",
+      "ohne Zucker",
+      "ohne Zitrone",
+      "dazu: Waffeln",
+      "Bezahlen: bar"
+     ],
+     "provodnitsa": [
+      "Du bekommst die Bettwäsche",
+      "Du möchtest geweckt werden: zwei Stunden vor Kasan",
+      "Du fragst, wann ihr in Kasan ankommt",
+      "Dir ist heiß – du fragst nach der Klimaanlage"
+     ],
+     "sosedi": [
+      "Du kommst aus München",
+      "Du fährst in den Urlaub",
+      "Dein Platz: Platz 5, unten",
+      "Eine Mitreisende fragt, ob ihr tauschen könnt – du liegst unten und tauschst gern"
+     ],
+     "klasse": [
+      "Du fährst im Abteil (купе́)",
+      "Du möchtest in den Schlafwagen (СВ) wechseln",
+      "Zuzahlung: 2900 ₽, bar"
+     ]
+    },
+    "felder": {
+     "sorte": {
+      "richtig": {
+       "text": "Зелёный, пожа́луйста.",
+       "de": "Grüner Tee, bitte."
+      },
+      "falsch": [
+       {
+        "text": "Чёрный, пожа́луйста.",
+        "de": "",
+        "hinweis": "Laut Zettel möchtest du grünen Tee: зелёный. чёрный heißt schwarz."
+       },
+       {
+        "text": "Зелёная, пожа́луйста.",
+        "de": "",
+        "hinweis": "чай ist männlich – deshalb зелёный чай (nicht зелёная)."
+       }
+      ]
+     },
+     "zucker": {
+      "richtig": {
+       "text": "Без са́хара, пожа́луйста.",
+       "de": "Ohne Zucker, bitte."
+      },
+      "falsch": [
+       {
+        "text": "С са́харом, пожа́луйста.",
+        "de": "",
+        "hinweis": "с са́харом heißt „mit Zucker“. Laut Zettel: ohne Zucker – без са́хара."
+       },
+       {
+        "text": "Без са́харом, пожа́луйста.",
+        "de": "",
+        "hinweis": "без verlangt den Genitiv: без са́хара."
+       }
+      ]
+     },
+     "zitrone": {
+      "richtig": {
+       "text": "Нет, без лимо́на, пожа́луйста.",
+       "de": "Nein, ohne Zitrone, bitte."
+      },
+      "falsch": [
+       {
+        "text": "Да, без лимо́на, пожа́луйста.",
+        "de": "",
+        "hinweis": "Die Frage war „Mit Zitrone?“. Du möchtest keine – also beginnst du mit Нет."
+       },
+       {
+        "text": "Нет, без лимо́ном, пожа́луйста.",
+        "de": "",
+        "hinweis": "без + Genitiv: без лимо́на."
+       }
+      ]
+     },
+     "gebaeck": {
+      "richtig": {
+       "text": "Да, пожа́луйста, ва́фли.",
+       "de": "Ja, bitte, Waffeln."
+      },
+      "falsch": [
+       {
+        "text": "Да, пожа́луйста, пече́нье.",
+        "de": "",
+        "hinweis": "Laut Zettel möchtest du Waffeln: ва́фли. пече́нье heißt Kekse."
+       },
+       {
+        "text": "Да, пожа́луйста, шокола́д.",
+        "de": "",
+        "hinweis": "Laut Zettel möchtest du Waffeln: ва́фли. шокола́д heißt Schokolade."
+       },
+       {
+        "text": "Нет, спаси́бо.",
+        "de": "",
+        "hinweis": "Auf deinem Zettel steht etwas Kleines zum Tee – sag Да."
+       }
+      ]
+     },
+     "wecken": {
+      "richtig": {
+       "text": "Разбуди́те меня́, пожа́луйста, за два часа́ до Каза́ни.",
+       "de": "Wecken Sie mich bitte zwei Stunden vor Kasan."
+      },
+      "falsch": [
+       {
+        "text": "Разбуди́те меня́, пожа́луйста, за час до Каза́ни.",
+        "de": "",
+        "hinweis": "за час = eine Stunde vor Kasan. Laut Zettel zwei Stunden: за два часа́."
+       },
+       {
+        "text": "Разбуди́те меня́, пожа́луйста, за два час до Каза́ни.",
+        "de": "",
+        "hinweis": "Nach два steht der Genitiv Singular: два часа́."
+       }
+      ]
+     },
+     "temperatur": {
+      "richtig": {
+       "text": "Мне о́чень жа́рко. Мо́жно включи́ть кондицио́нер?",
+       "de": "Mir ist sehr heiß. Kann man die Klimaanlage einschalten?"
+      },
+      "falsch": [
+       {
+        "text": "Мне о́чень хо́лодно. Мо́жно включи́ть кондицио́нер?",
+        "de": "",
+        "hinweis": "хо́лодно heißt „kalt“. Dir ist heiß: жа́рко."
+       },
+       {
+        "text": "Мне о́чень жа́рко. Мо́жно включи́ть кондицио́нера?",
+        "de": "",
+        "hinweis": "включи́ть + Akkusativ: кондицио́нер (unbelebt: Akkusativ = Nominativ)."
+       }
+      ]
+     },
+     "herkunft": {
+      "richtig": {
+       "text": "Я из Мю́нхена.",
+       "de": "Ich komme aus München."
+      },
+      "falsch": [
+       {
+        "text": "Я в Мю́нхене.",
+        "de": "",
+        "hinweis": "в … heißt „in … (wo?)“. Die Herkunft nennt man mit из + Genitiv: из Мю́нхена."
+       },
+       {
+        "text": "Я из Мю́нхен.",
+        "de": "",
+        "hinweis": "из + Genitiv: Мю́нхен → из Мю́нхена."
+       }
+      ]
+     },
+     "zweck": {
+      "richtig": {
+       "text": "Я е́ду в о́тпуск.",
+       "de": "Ich fahre in den Urlaub."
+      },
+      "falsch": [
+       {
+        "text": "Я е́ду в командиро́вку.",
+        "de": "",
+        "hinweis": "Laut Zettel fährst du in den Urlaub: в о́тпуск. Das andere Wort ist die Dienstreise."
+       },
+       {
+        "text": "Я е́ду на о́тпуск.",
+        "de": "",
+        "hinweis": "Man sagt в о́тпуск (в + Akkusativ), nicht на."
+       }
+      ]
+     },
+     "tausch": {
+      "richtig": {
+       "text": "Да, коне́чно. Я могу́ спать наверху́.",
+       "de": "Ja, natürlich. Ich kann oben schlafen."
+      },
+      "falsch": [
+       {
+        "text": "К сожале́нию, нет.",
+        "de": "",
+        "hinweis": "Du liegst unten und bist hilfsbereit – laut Zettel tauschst du gern."
+       },
+       {
+        "text": "Да, коне́чно. Я могу́ спать наве́рх.",
+        "de": "",
+        "hinweis": "наверху́ = oben (wo?); наве́рх = nach oben (wohin?). Hier: wo schläfst du? – наверху́."
+       }
+      ]
+     },
+     "bitte": {
+      "richtig": {
+       "text": "Я е́ду в купе́. Мо́жно перейти́ в СВ?",
+       "de": "Ich fahre im Abteil. Kann ich in den Schlafwagen wechseln?"
+      },
+      "falsch": [
+       {
+        "text": "Я е́ду в купе́. Мо́жно перейти́ в плацка́рт?",
+        "de": "",
+        "hinweis": "плацка́рт ist die einfachere Klasse. Laut Zettel möchtest du in den СВ (спа́льный ваго́н)."
+       },
+       {
+        "text": "Я е́ду в СВ. Мо́жно перейти́ в купе́?",
+        "de": "",
+        "hinweis": "Umgekehrt: Du fährst im купе́ und möchtest in den СВ wechseln."
+       }
+      ]
+     },
+     "unterschied": {
+      "richtig": {
+       "text": "Чем отлича́ется СВ от купе́?",
+       "de": "Wodurch unterscheidet sich der Schlafwagen vom Abteil?"
+      },
+      "falsch": [
+       {
+        "text": "Что отлича́ется СВ от купе́?",
+        "de": "",
+        "hinweis": "Wodurch? heißt чем (Instrumental). что heißt „was“."
+       },
+       {
+        "text": "Чем отлича́ется СВ с купе́?",
+        "de": "",
+        "hinweis": "отлича́ться от + Genitiv: от купе́ (nicht с). купе́ bleibt unverändert."
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "pavel",
+    "geschlecht": "m",
+    "preis": 180,
+    "zahlart": "bar",
+    "posten": [
+     {
+      "ru": "чай",
+      "preis": 80
+     },
+     {
+      "ru": "шокола́д",
+      "preis": 100
+     }
+    ],
+    "preise": {
+     "klasse": {
+      "preis": 1800,
+      "posten": [
+       {
+        "ru": "допла́та за купе́",
+        "preis": 1800
+       }
+      ]
+     }
+    },
+    "bilet": {
+     "poezd": "024Г",
+     "abfahrt": "20:20",
+     "datum": "12.08.",
+     "ziel": "Каза́нь",
+     "wagen": "08",
+     "mesto": "011",
+     "klasse": "ПЛАЦКАРТ",
+     "preis": 2600
+    },
+    "p": {
+     "temp_antwort": "Коне́чно! Вот, возьми́те одея́ло.",
+     "temp_antwort_de": "Natürlich! Hier, nehmen Sie eine Decke.",
+     "tausch": "Мне тру́дно ла́зить наве́рх. Мо́жно поменя́ться места́ми? У меня́ ве́рхнее.",
+     "tausch_de": "Mir fällt das Klettern nach oben schwer. Können wir die Plätze tauschen? Ich habe oben.",
+     "tausch_ende": "Спаси́бо вам большо́е! Вы о́чень добры́.",
+     "tausch_ende_de": "Vielen Dank! Das ist sehr freundlich von Ihnen.",
+     "erklaerung": "В купе́ четы́ре ме́ста и дверь. В плацка́рте двере́й нет.",
+     "erklaerung_de": "Im Abteil gibt es vier Plätze und eine Tür. Im Platzkartenwagen gibt es keine Türen.",
+     "neu": "седьмо́й, ме́сто девя́тое, ни́жнее",
+     "neu_de": "Wagen 7, Platz 9, unten"
+    },
+    "zettel": {
+     "tee": [
+      "Du bestellst bei der Schaffnerin schwarzen Tee",
+      "ohne Zucker",
+      "mit Zitrone",
+      "dazu: Schokolade",
+      "Bezahlen: bar"
+     ],
+     "provodnitsa": [
+      "Du bekommst die Bettwäsche",
+      "Du möchtest geweckt werden: eine halbe Stunde vor Kasan",
+      "Du fragst, wann ihr in Kasan ankommt",
+      "Dir ist kalt – du möchtest eine zweite Decke"
+     ],
+     "sosedi": [
+      "Du kommst aus Hamburg",
+      "Du fährst auf Dienstreise",
+      "Dein Platz: Platz 11, unten",
+      "Eine Mitreisende fragt, ob ihr tauschen könnt – du liegst unten und tauschst gern"
+     ],
+     "klasse": [
+      "Du fährst im Platzkartenwagen (плацка́рт)",
+      "Du möchtest ins Abteil (купе́) wechseln",
+      "Zuzahlung: 1800 ₽, bar"
+     ]
+    },
+    "felder": {
+     "sorte": {
+      "richtig": {
+       "text": "Чёрный, пожа́луйста.",
+       "de": "Schwarzer Tee, bitte."
+      },
+      "falsch": [
+       {
+        "text": "Зелёный, пожа́луйста.",
+        "de": "",
+        "hinweis": "Laut Zettel möchtest du schwarzen Tee: чёрный. зелёный heißt grün."
+       },
+       {
+        "text": "Чёрная, пожа́луйста.",
+        "de": "",
+        "hinweis": "чай ist männlich – deshalb чёрный чай (nicht чёрная)."
+       }
+      ]
+     },
+     "zucker": {
+      "richtig": {
+       "text": "Без са́хара, пожа́луйста.",
+       "de": "Ohne Zucker, bitte."
+      },
+      "falsch": [
+       {
+        "text": "С са́харом, пожа́луйста.",
+        "de": "",
+        "hinweis": "с са́харом heißt „mit Zucker“. Laut Zettel: ohne Zucker – без са́хара."
+       },
+       {
+        "text": "Без са́харом, пожа́луйста.",
+        "de": "",
+        "hinweis": "без verlangt den Genitiv: без са́хара."
+       }
+      ]
+     },
+     "zitrone": {
+      "richtig": {
+       "text": "Да, с лимо́ном, пожа́луйста.",
+       "de": "Ja, mit Zitrone, bitte."
+      },
+      "falsch": [
+       {
+        "text": "Нет, с лимо́ном, пожа́луйста.",
+        "de": "",
+        "hinweis": "Нет und „mit Zitrone“ passen nicht zusammen. Laut Zettel möchtest du Zitrone: Да."
+       },
+       {
+        "text": "Да, с лимо́н, пожа́луйста.",
+        "de": "",
+        "hinweis": "с + Instrumental: лимо́н → с лимо́ном."
+       }
+      ]
+     },
+     "gebaeck": {
+      "richtig": {
+       "text": "Да, пожа́луйста, шокола́д.",
+       "de": "Ja, bitte, Schokolade."
+      },
+      "falsch": [
+       {
+        "text": "Да, пожа́луйста, пече́нье.",
+        "de": "",
+        "hinweis": "Laut Zettel möchtest du Schokolade: шокола́д. пече́нье heißt Kekse."
+       },
+       {
+        "text": "Да, пожа́луйста, ва́фли.",
+        "de": "",
+        "hinweis": "Laut Zettel möchtest du Schokolade: шокола́д. ва́фли heißt Waffeln."
+       },
+       {
+        "text": "Нет, спаси́бо.",
+        "de": "",
+        "hinweis": "Auf deinem Zettel steht etwas Kleines zum Tee – sag Да."
+       }
+      ]
+     },
+     "wecken": {
+      "richtig": {
+       "text": "Разбуди́те меня́, пожа́луйста, за полчаса́ до Каза́ни.",
+       "de": "Wecken Sie mich bitte eine halbe Stunde vor Kasan."
+      },
+      "falsch": [
+       {
+        "text": "Разбуди́те меня́, пожа́луйста, за час до Каза́ни.",
+        "de": "",
+        "hinweis": "за час = eine ganze Stunde. Laut Zettel eine halbe: за полчаса́."
+       },
+       {
+        "text": "Разбуди́те меня́, пожа́луйста, за полчаса́ в Каза́ни.",
+        "de": "",
+        "hinweis": "„Vor Kasan“ heißt до Каза́ни (до + Genitiv). в Каза́ни = in Kasan."
+       }
+      ]
+     },
+     "temperatur": {
+      "richtig": {
+       "text": "Мне хо́лодно. Мо́жно ещё одно́ одея́ло?",
+       "de": "Mir ist kalt. Kann ich noch eine Decke haben?"
+      },
+      "falsch": [
+       {
+        "text": "Мне жа́рко. Мо́жно ещё одно́ одея́ло?",
+        "de": "",
+        "hinweis": "жа́рко heißt „heiß“. Dir ist kalt: хо́лодно."
+       },
+       {
+        "text": "Мне хо́лодно. Мо́жно ещё одно́ одея́ла?",
+        "de": "",
+        "hinweis": "Nach одно́ steht die Grundform: одно́ одея́ло (sächlich)."
+       }
+      ]
+     },
+     "herkunft": {
+      "richtig": {
+       "text": "Я из Гамбу́рга.",
+       "de": "Ich komme aus Hamburg."
+      },
+      "falsch": [
+       {
+        "text": "Я в Гамбу́рге.",
+        "de": "",
+        "hinweis": "в … heißt „in … (wo?)“. Die Herkunft nennt man mit из + Genitiv: из Гамбу́рга."
+       },
+       {
+        "text": "Я из Гамбу́рг.",
+        "de": "",
+        "hinweis": "из + Genitiv: Гамбу́рг → из Гамбу́рга."
+       }
+      ]
+     },
+     "zweck": {
+      "richtig": {
+       "text": "Я е́ду в командиро́вку.",
+       "de": "Ich fahre auf Dienstreise."
+      },
+      "falsch": [
+       {
+        "text": "Я е́ду в о́тпуск.",
+        "de": "",
+        "hinweis": "Laut Zettel fährst du auf Dienstreise: в командиро́вку. Das andere Wort ist der Urlaub."
+       },
+       {
+        "text": "Я е́ду на командиро́вку.",
+        "de": "",
+        "hinweis": "Man sagt в командиро́вку (в + Akkusativ), nicht на."
+       }
+      ]
+     },
+     "tausch": {
+      "richtig": {
+       "text": "Да, коне́чно. Я могу́ спать наверху́.",
+       "de": "Ja, natürlich. Ich kann oben schlafen."
+      },
+      "falsch": [
+       {
+        "text": "К сожале́нию, нет.",
+        "de": "",
+        "hinweis": "Du liegst unten und bist hilfsbereit – laut Zettel tauschst du gern."
+       },
+       {
+        "text": "Да, коне́чно. Я могу́ спать наве́рх.",
+        "de": "",
+        "hinweis": "наверху́ = oben (wo?); наве́рх = nach oben (wohin?). Hier: wo schläfst du? – наверху́."
+       }
+      ]
+     },
+     "bitte": {
+      "richtig": {
+       "text": "Я е́ду в плацка́рте. Мо́жно перейти́ в купе́?",
+       "de": "Ich fahre im Platzkartenwagen. Kann ich ins Abteil wechseln?"
+      },
+      "falsch": [
+       {
+        "text": "Я е́ду в плацка́рт. Мо́жно перейти́ в купе́?",
+        "de": "",
+        "hinweis": "Wo du jetzt fährst, steht im Präpositiv: в плацка́рте. в плацка́рт (Akkusativ) hieße „in den Platzkartenwagen hinein“."
+       },
+       {
+        "text": "Я е́ду в плацка́рте. Мо́жно перейти́ в плацка́рт?",
+        "de": "",
+        "hinweis": "Du möchtest in eine bessere Klasse wechseln: в купе́ (Abteil) – laut Zettel."
+       }
+      ]
+     },
+     "unterschied": {
+      "richtig": {
+       "text": "Чем отлича́ется купе́ от плацка́рта?",
+       "de": "Wodurch unterscheidet sich das Abteil vom Platzkartenwagen?"
+      },
+      "falsch": [
+       {
+        "text": "Что отлича́ется купе́ от плацка́рта?",
+        "de": "",
+        "hinweis": "Wodurch? heißt чем (Instrumental). что heißt „was“."
+       },
+       {
+        "text": "Чем отлича́ется купе́ с плацка́рта?",
+        "de": "",
+        "hinweis": "отлича́ться от + Genitiv: от плацка́рта (nicht с)."
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "irina",
+    "geschlecht": "f",
+    "preis": 140,
+    "zahlart": "karte",
+    "posten": [
+     {
+      "ru": "чай",
+      "preis": 80
+     },
+     {
+      "ru": "пече́нье",
+      "preis": 60
+     }
+    ],
+    "preise": {
+     "klasse": {
+      "preis": 2100,
+      "posten": [
+       {
+        "ru": "допла́та за купе́",
+        "preis": 2100
+       }
+      ]
+     }
+    },
+    "bilet": {
+     "poezd": "024Г",
+     "abfahrt": "20:20",
+     "datum": "12.08.",
+     "ziel": "Каза́нь",
+     "wagen": "08",
+     "mesto": "054",
+     "klasse": "ПЛАЦКАРТ",
+     "preis": 2600
+    },
+    "p": {
+     "temp_antwort": "Да, сейча́с включу́ кондицио́нер.",
+     "temp_antwort_de": "Ja, ich schalte die Klimaanlage gleich ein.",
+     "tausch": "Мне тру́дно ла́зить наве́рх. Мо́жно поменя́ться места́ми? У меня́ ве́рхнее.",
+     "tausch_de": "Mir fällt das Klettern nach oben schwer. Können wir die Plätze tauschen? Ich habe oben.",
+     "tausch_ende": "Ничего́ стра́шного. Спаси́бо!",
+     "tausch_ende_de": "Nicht schlimm. Danke!",
+     "erklaerung": "В купе́ четы́ре ме́ста и дверь. В плацка́рте двере́й нет.",
+     "erklaerung_de": "Im Abteil gibt es vier Plätze und eine Tür. Im Platzkartenwagen gibt es keine Türen.",
+     "neu": "седьмо́й, ме́сто пятна́дцатое, ни́жнее",
+     "neu_de": "Wagen 7, Platz 15, unten"
+    },
+    "zettel": {
+     "tee": [
+      "Du bestellst bei der Schaffnerin grünen Tee",
+      "mit Zucker",
+      "ohne Zitrone",
+      "dazu: Kekse",
+      "Bezahlen: mit Karte"
+     ],
+     "provodnitsa": [
+      "Du bekommst die Bettwäsche",
+      "Du möchtest geweckt werden: um sieben Uhr",
+      "Du fragst, wann ihr in Kasan ankommt",
+      "Dir ist heiß – du fragst nach der Klimaanlage"
+     ],
+     "sosedi": [
+      "Du kommst aus Köln",
+      "Du fährst in den Urlaub",
+      "Dein Platz: Platz 54, Seitenplatz oben",
+      "Eine Mitreisende möchte tauschen, aber du liegst selbst oben – lehne höflich ab"
+     ],
+     "klasse": [
+      "Du fährst im Platzkartenwagen (плацка́рт)",
+      "Du möchtest ins Abteil (купе́) wechseln",
+      "Zuzahlung: 2100 ₽, mit Karte"
+     ]
+    },
+    "felder": {
+     "sorte": {
+      "richtig": {
+       "text": "Зелёный, пожа́луйста.",
+       "de": "Grüner Tee, bitte."
+      },
+      "falsch": [
+       {
+        "text": "Чёрный, пожа́луйста.",
+        "de": "",
+        "hinweis": "Laut Zettel möchtest du grünen Tee: зелёный. чёрный heißt schwarz."
+       },
+       {
+        "text": "Зелёная, пожа́луйста.",
+        "de": "",
+        "hinweis": "чай ist männlich – deshalb зелёный чай (nicht зелёная)."
+       }
+      ]
+     },
+     "zucker": {
+      "richtig": {
+       "text": "С са́харом, пожа́луйста.",
+       "de": "Mit Zucker, bitte."
+      },
+      "falsch": [
+       {
+        "text": "Без са́хара, пожа́луйста.",
+        "de": "",
+        "hinweis": "без са́хара heißt „ohne Zucker“. Laut Zettel: mit Zucker – с са́харом."
+       },
+       {
+        "text": "С са́хар, пожа́луйста.",
+        "de": "",
+        "hinweis": "с + Instrumental: са́хар → с са́харом."
+       }
+      ]
+     },
+     "zitrone": {
+      "richtig": {
+       "text": "Нет, без лимо́на, пожа́луйста.",
+       "de": "Nein, ohne Zitrone, bitte."
+      },
+      "falsch": [
+       {
+        "text": "Да, без лимо́на, пожа́луйста.",
+        "de": "",
+        "hinweis": "Die Frage war „Mit Zitrone?“. Du möchtest keine – also beginnst du mit Нет."
+       },
+       {
+        "text": "Нет, без лимо́ном, пожа́луйста.",
+        "de": "",
+        "hinweis": "без + Genitiv: без лимо́на."
+       }
+      ]
+     },
+     "gebaeck": {
+      "richtig": {
+       "text": "Да, пожа́луйста, пече́нье.",
+       "de": "Ja, bitte, Kekse."
+      },
+      "falsch": [
+       {
+        "text": "Да, пожа́луйста, ва́фли.",
+        "de": "",
+        "hinweis": "Laut Zettel möchtest du Kekse: пече́нье. ва́фли heißt Waffeln."
+       },
+       {
+        "text": "Да, пожа́луйста, шокола́д.",
+        "de": "",
+        "hinweis": "Laut Zettel möchtest du Kekse: пече́нье. шокола́д heißt Schokolade."
+       },
+       {
+        "text": "Нет, спаси́бо.",
+        "de": "",
+        "hinweis": "Auf deinem Zettel steht etwas Kleines zum Tee – sag Да."
+       }
+      ]
+     },
+     "wecken": {
+      "richtig": {
+       "text": "Разбуди́те меня́, пожа́луйста, в семь часо́в.",
+       "de": "Wecken Sie mich bitte um sieben Uhr."
+      },
+      "falsch": [
+       {
+        "text": "Разбуди́те меня́, пожа́луйста, в во́семь часо́в.",
+        "de": "",
+        "hinweis": "во́семь = acht. Laut Zettel sieben Uhr: в семь часо́в."
+       },
+       {
+        "text": "Разбуди́те меня́, пожа́луйста, в семь часа́.",
+        "de": "",
+        "hinweis": "Nach семь steht часо́в (Genitiv Plural); часа́ steht nur nach 2, 3 und 4."
+       }
+      ]
+     },
+     "temperatur": {
+      "richtig": {
+       "text": "Мне о́чень жа́рко. Мо́жно включи́ть кондицио́нер?",
+       "de": "Mir ist sehr heiß. Kann man die Klimaanlage einschalten?"
+      },
+      "falsch": [
+       {
+        "text": "Мне о́чень хо́лодно. Мо́жно включи́ть кондицио́нер?",
+        "de": "",
+        "hinweis": "хо́лодно heißt „kalt“. Dir ist heiß: жа́рко."
+       },
+       {
+        "text": "Мне о́чень жа́рко. Мо́жно включи́ть кондицио́нера?",
+        "de": "",
+        "hinweis": "включи́ть + Akkusativ: кондицио́нер (unbelebt: Akkusativ = Nominativ)."
+       }
+      ]
+     },
+     "herkunft": {
+      "richtig": {
+       "text": "Я из Ко́льна.",
+       "de": "Ich komme aus Köln."
+      },
+      "falsch": [
+       {
+        "text": "Я в Ко́льне.",
+        "de": "",
+        "hinweis": "в … heißt „in … (wo?)“. Die Herkunft nennt man mit из + Genitiv: из Ко́льна."
+       },
+       {
+        "text": "Я из Кольн.",
+        "de": "",
+        "hinweis": "из + Genitiv: Кольн → из Ко́льна."
+       }
+      ]
+     },
+     "zweck": {
+      "richtig": {
+       "text": "Я е́ду в о́тпуск.",
+       "de": "Ich fahre in den Urlaub."
+      },
+      "falsch": [
+       {
+        "text": "Я е́ду в командиро́вку.",
+        "de": "",
+        "hinweis": "Laut Zettel fährst du in den Urlaub: в о́тпуск. Das andere Wort ist die Dienstreise."
+       },
+       {
+        "text": "Я е́ду на о́тпуск.",
+        "de": "",
+        "hinweis": "Man sagt в о́тпуск (в + Akkusativ), nicht на."
+       }
+      ]
+     },
+     "tausch": {
+      "richtig": {
+       "text": "К сожале́нию, у меня́ то́же ве́рхнее ме́сто.",
+       "de": "Leider habe ich auch einen Platz oben."
+      },
+      "falsch": [
+       {
+        "text": "Да, коне́чно. Я могу́ спать наверху́.",
+        "de": "",
+        "hinweis": "Du selbst liegst oben (laut Fahrkarte). Tauschen würde ihr nicht helfen."
+       },
+       {
+        "text": "К сожале́нию, у меня́ ни́жнее ме́сто.",
+        "de": "",
+        "hinweis": "Auf deiner Fahrkarte steht ве́рхнее (oben). ни́жнее heißt unten."
+       }
+      ]
+     },
+     "bitte": {
+      "richtig": {
+       "text": "Я е́ду в плацка́рте. Мо́жно перейти́ в купе́?",
+       "de": "Ich fahre im Platzkartenwagen. Kann ich ins Abteil wechseln?"
+      },
+      "falsch": [
+       {
+        "text": "Я е́ду в плацка́рт. Мо́жно перейти́ в купе́?",
+        "de": "",
+        "hinweis": "Wo du jetzt fährst, steht im Präpositiv: в плацка́рте. в плацка́рт (Akkusativ) hieße „in den Platzkartenwagen hinein“."
+       },
+       {
+        "text": "Я е́ду в плацка́рте. Мо́жно перейти́ в плацка́рт?",
+        "de": "",
+        "hinweis": "Du möchtest in eine bessere Klasse wechseln: в купе́ (Abteil) – laut Zettel."
+       }
+      ]
+     },
+     "unterschied": {
+      "richtig": {
+       "text": "Чем отлича́ется купе́ от плацка́рта?",
+       "de": "Wodurch unterscheidet sich das Abteil vom Platzkartenwagen?"
+      },
+      "falsch": [
+       {
+        "text": "Что отлича́ется купе́ от плацка́рта?",
+        "de": "",
+        "hinweis": "Wodurch? heißt чем (Instrumental). что heißt „was“."
+       },
+       {
+        "text": "Чем отлича́ется купе́ с плацка́рта?",
+        "de": "",
+        "hinweis": "отлича́ться от + Genitiv: от плацка́рта (nicht с)."
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "maksim",
+    "geschlecht": "m",
+    "preis": 150,
+    "zahlart": "bar",
+    "posten": [
+     {
+      "ru": "чай",
+      "preis": 80
+     },
+     {
+      "ru": "ва́фли",
+      "preis": 70
+     }
+    ],
+    "preise": {
+     "klasse": {
+      "preis": 1500,
+      "posten": [
+       {
+        "ru": "допла́та за плацка́рт",
+        "preis": 1500
+       }
+      ]
+     }
+    },
+    "bilet": {
+     "poezd": "024Г",
+     "abfahrt": "20:20",
+     "datum": "12.08.",
+     "ziel": "Каза́нь",
+     "wagen": "09",
+     "mesto": "004",
+     "klasse": "СИДЯЧИЙ",
+     "preis": 1900
+    },
+    "p": {
+     "temp_antwort": "Коне́чно! Вот, возьми́те одея́ло.",
+     "temp_antwort_de": "Natürlich! Hier, nehmen Sie eine Decke.",
+     "tausch": "Я люблю́ сиде́ть у окна́. Мо́жно поменя́ться места́ми?",
+     "tausch_de": "Ich sitze gern am Fenster. Können wir die Plätze tauschen?",
+     "tausch_ende": "Спаси́бо вам большо́е! Вы о́чень добры́.",
+     "tausch_ende_de": "Vielen Dank! Das ist sehr freundlich von Ihnen.",
+     "erklaerung": "В плацка́рте есть по́лки, и мо́жно лежа́ть. В сидя́чем ваго́не то́лько кре́сла.",
+     "erklaerung_de": "Im Platzkartenwagen gibt es Liegen, man kann liegen. Im Sitzwagen gibt es nur Sessel.",
+     "neu": "восьмо́й, ме́сто девя́тое, ни́жнее",
+     "neu_de": "Wagen 8, Platz 9, unten"
+    },
+    "zettel": {
+     "tee": [
+      "Du bestellst bei der Schaffnerin schwarzen Tee",
+      "mit Zucker",
+      "ohne Zitrone",
+      "dazu: Waffeln",
+      "Bezahlen: bar"
+     ],
+     "provodnitsa": [
+      "Du bekommst die Bettwäsche",
+      "Du möchtest geweckt werden: eine Stunde vor Kasan",
+      "Du fragst, wann ihr in Kasan ankommt",
+      "Dir ist kalt – du möchtest eine zweite Decke"
+     ],
+     "sosedi": [
+      "Du kommst aus Frankfurt",
+      "Du fährst auf Dienstreise",
+      "Dein Platz: Platz 4, am Fenster",
+      "Eine Mitreisende möchte am Fenster sitzen – du tauschst gern (du sitzt am Fenster)"
+     ],
+     "klasse": [
+      "Du fährst im Sitzwagen (сидя́чий ваго́н)",
+      "Du möchtest in den Platzkartenwagen (плацка́рт) wechseln",
+      "Zuzahlung: 1500 ₽, bar"
+     ]
+    },
+    "felder": {
+     "sorte": {
+      "richtig": {
+       "text": "Чёрный, пожа́луйста.",
+       "de": "Schwarzer Tee, bitte."
+      },
+      "falsch": [
+       {
+        "text": "Зелёный, пожа́луйста.",
+        "de": "",
+        "hinweis": "Laut Zettel möchtest du schwarzen Tee: чёрный. зелёный heißt grün."
+       },
+       {
+        "text": "Чёрная, пожа́луйста.",
+        "de": "",
+        "hinweis": "чай ist männlich – deshalb чёрный чай (nicht чёрная)."
+       }
+      ]
+     },
+     "zucker": {
+      "richtig": {
+       "text": "С са́харом, пожа́луйста.",
+       "de": "Mit Zucker, bitte."
+      },
+      "falsch": [
+       {
+        "text": "Без са́хара, пожа́луйста.",
+        "de": "",
+        "hinweis": "без са́хара heißt „ohne Zucker“. Laut Zettel: mit Zucker – с са́харом."
+       },
+       {
+        "text": "С са́хар, пожа́луйста.",
+        "de": "",
+        "hinweis": "с + Instrumental: са́хар → с са́харом."
+       }
+      ]
+     },
+     "zitrone": {
+      "richtig": {
+       "text": "Нет, без лимо́на, пожа́луйста.",
+       "de": "Nein, ohne Zitrone, bitte."
+      },
+      "falsch": [
+       {
+        "text": "Да, без лимо́на, пожа́луйста.",
+        "de": "",
+        "hinweis": "Die Frage war „Mit Zitrone?“. Du möchtest keine – also beginnst du mit Нет."
+       },
+       {
+        "text": "Нет, без лимо́ном, пожа́луйста.",
+        "de": "",
+        "hinweis": "без + Genitiv: без лимо́на."
+       }
+      ]
+     },
+     "gebaeck": {
+      "richtig": {
+       "text": "Да, пожа́луйста, ва́фли.",
+       "de": "Ja, bitte, Waffeln."
+      },
+      "falsch": [
+       {
+        "text": "Да, пожа́луйста, пече́нье.",
+        "de": "",
+        "hinweis": "Laut Zettel möchtest du Waffeln: ва́фли. пече́нье heißt Kekse."
+       },
+       {
+        "text": "Да, пожа́луйста, шокола́д.",
+        "de": "",
+        "hinweis": "Laut Zettel möchtest du Waffeln: ва́фли. шокола́д heißt Schokolade."
+       },
+       {
+        "text": "Нет, спаси́бо.",
+        "de": "",
+        "hinweis": "Auf deinem Zettel steht etwas Kleines zum Tee – sag Да."
+       }
+      ]
+     },
+     "wecken": {
+      "richtig": {
+       "text": "Разбуди́те меня́, пожа́луйста, за час до Каза́ни.",
+       "de": "Wecken Sie mich bitte eine Stunde vor Kasan."
+      },
+      "falsch": [
+       {
+        "text": "Разбуди́те меня́, пожа́луйста, за два часа́ до Каза́ни.",
+        "de": "",
+        "hinweis": "за два часа́ = zwei Stunden vor Kasan. Laut Zettel eine Stunde: за час."
+       },
+       {
+        "text": "Разбуди́те меня́, пожа́луйста, за час до Каза́нь.",
+        "de": "",
+        "hinweis": "до + Genitiv: до Каза́ни."
+       }
+      ]
+     },
+     "temperatur": {
+      "richtig": {
+       "text": "Мне хо́лодно. Мо́жно ещё одно́ одея́ло?",
+       "de": "Mir ist kalt. Kann ich noch eine Decke haben?"
+      },
+      "falsch": [
+       {
+        "text": "Мне жа́рко. Мо́жно ещё одно́ одея́ло?",
+        "de": "",
+        "hinweis": "жа́рко heißt „heiß“. Dir ist kalt: хо́лодно."
+       },
+       {
+        "text": "Мне хо́лодно. Мо́жно ещё одно́ одея́ла?",
+        "de": "",
+        "hinweis": "Nach одно́ steht die Grundform: одно́ одея́ло (sächlich)."
+       }
+      ]
+     },
+     "herkunft": {
+      "richtig": {
+       "text": "Я из Фра́нкфурта.",
+       "de": "Ich komme aus Frankfurt."
+      },
+      "falsch": [
+       {
+        "text": "Я в Фра́нкфурте.",
+        "de": "",
+        "hinweis": "в … heißt „in … (wo?)“. Die Herkunft nennt man mit из + Genitiv: из Фра́нкфурта."
+       },
+       {
+        "text": "Я из Фра́нкфурт.",
+        "de": "",
+        "hinweis": "из + Genitiv: Фра́нкфурт → из Фра́нкфурта."
+       }
+      ]
+     },
+     "zweck": {
+      "richtig": {
+       "text": "Я е́ду в командиро́вку.",
+       "de": "Ich fahre auf Dienstreise."
+      },
+      "falsch": [
+       {
+        "text": "Я е́ду в о́тпуск.",
+        "de": "",
+        "hinweis": "Laut Zettel fährst du auf Dienstreise: в командиро́вку. Das andere Wort ist der Urlaub."
+       },
+       {
+        "text": "Я е́ду на командиро́вку.",
+        "de": "",
+        "hinweis": "Man sagt в командиро́вку (в + Akkusativ), nicht на."
+       }
+      ]
+     },
+     "tausch": {
+      "richtig": {
+       "text": "Да, коне́чно. Дава́йте поменя́емся.",
+       "de": "Ja, natürlich. Tauschen wir."
+      },
+      "falsch": [
+       {
+        "text": "К сожале́нию, нет.",
+        "de": "",
+        "hinweis": "Du sitzt selbst am Fenster, aber du bist hilfsbereit – laut Zettel tauschst du gern."
+       },
+       {
+        "text": "К сожале́нию, у меня́ ме́сто у прохо́да.",
+        "de": "",
+        "hinweis": "Auf deiner Fahrkarte steht Platz 4 – am Fenster (у окна́), nicht am Gang."
+       }
+      ]
+     },
+     "bitte": {
+      "richtig": {
+       "text": "Я е́ду в сидя́чем ваго́не. Мо́жно перейти́ в плацка́рт?",
+       "de": "Ich fahre im Sitzwagen. Kann ich in den Platzkartenwagen wechseln?"
+      },
+      "falsch": [
+       {
+        "text": "Я е́ду в сидя́чий ваго́н. Мо́жно перейти́ в плацка́рт?",
+        "de": "",
+        "hinweis": "Wo du jetzt sitzt, steht im Präpositiv: в сидя́чем ваго́не."
+       },
+       {
+        "text": "Я е́ду в сидя́чем ваго́не. Мо́жно перейти́ в купе́?",
+        "de": "",
+        "hinweis": "Laut Zettel möchtest du in den плацка́рт (offener Liegewagen) wechseln – das Abteil wäre noch teurer."
+       }
+      ]
+     },
+     "unterschied": {
+      "richtig": {
+       "text": "Чем отлича́ется плацка́рт от сидя́чего ваго́на?",
+       "de": "Wodurch unterscheidet sich der Platzkartenwagen vom Sitzwagen?"
+      },
+      "falsch": [
+       {
+        "text": "Что отлича́ется плацка́рт от сидя́чего ваго́на?",
+        "de": "",
+        "hinweis": "Wodurch? heißt чем (Instrumental). что heißt „was“."
+       },
+       {
+        "text": "Чем отлича́ется плацка́рт от сидя́чий ваго́н?",
+        "de": "",
+        "hinweis": "отлича́ться от + Genitiv: от сидя́чего ваго́на."
+       }
+      ]
+     }
+    }
+   },
+   {
+    "id": "tamara",
+    "geschlecht": "f",
+    "preis": 180,
+    "zahlart": "karte",
+    "posten": [
+     {
+      "ru": "чай",
+      "preis": 80
+     },
+     {
+      "ru": "шокола́д",
+      "preis": 100
+     }
+    ],
+    "preise": {
+     "klasse": {
+      "preis": 3400,
+      "posten": [
+       {
+        "ru": "допла́та за СВ",
+        "preis": 3400
+       }
+      ]
+     }
+    },
+    "bilet": {
+     "poezd": "024Г",
+     "abfahrt": "20:20",
+     "datum": "12.08.",
+     "ziel": "Каза́нь",
+     "wagen": "07",
+     "mesto": "007",
+     "klasse": "КУПЕ",
+     "preis": 4200
+    },
+    "p": {
+     "temp_antwort": "Да, сейча́с включу́ кондицио́нер.",
+     "temp_antwort_de": "Ja, ich schalte die Klimaanlage gleich ein.",
+     "tausch": "Мне тру́дно ла́зить наве́рх. Мо́жно поменя́ться места́ми? У меня́ ве́рхнее.",
+     "tausch_de": "Mir fällt das Klettern nach oben schwer. Können wir die Plätze tauschen? Ich habe oben.",
+     "tausch_ende": "Спаси́бо вам большо́е! Вы о́чень добры́.",
+     "tausch_ende_de": "Vielen Dank! Das ist sehr freundlich von Ihnen.",
+     "erklaerung": "В СВ в купе́ то́лько два ме́ста. Там ти́ше и удо́бнее.",
+     "erklaerung_de": "Im СВ gibt es im Abteil nur zwei Plätze. Dort ist es ruhiger und bequemer.",
+     "neu": "пя́тый, ме́сто четвёртое",
+     "neu_de": "Wagen 5, Platz 4"
+    },
+    "zettel": {
+     "tee": [
+      "Du bestellst bei der Schaffnerin grünen Tee",
+      "mit Zucker",
+      "mit Zitrone",
+      "dazu: Schokolade",
+      "Bezahlen: mit Karte"
+     ],
+     "provodnitsa": [
+      "Du bekommst die Bettwäsche",
+      "Du möchtest geweckt werden: eine halbe Stunde vor Kasan",
+      "Du fragst, wann ihr in Kasan ankommt",
+      "Dir ist heiß – du fragst nach der Klimaanlage"
+     ],
+     "sosedi": [
+      "Du kommst aus Leipzig",
+      "Du fährst in den Urlaub",
+      "Dein Platz: Platz 7, unten",
+      "Eine Mitreisende fragt, ob ihr tauschen könnt – du liegst unten und tauschst gern"
+     ],
+     "klasse": [
+      "Du fährst im Abteil (купе́)",
+      "Du möchtest in den Schlafwagen (СВ) wechseln",
+      "Zuzahlung: 3400 ₽, mit Karte"
+     ]
+    },
+    "felder": {
+     "sorte": {
+      "richtig": {
+       "text": "Зелёный, пожа́луйста.",
+       "de": "Grüner Tee, bitte."
+      },
+      "falsch": [
+       {
+        "text": "Чёрный, пожа́луйста.",
+        "de": "",
+        "hinweis": "Laut Zettel möchtest du grünen Tee: зелёный. чёрный heißt schwarz."
+       },
+       {
+        "text": "Зелёная, пожа́луйста.",
+        "de": "",
+        "hinweis": "чай ist männlich – deshalb зелёный чай (nicht зелёная)."
+       }
+      ]
+     },
+     "zucker": {
+      "richtig": {
+       "text": "С са́харом, пожа́луйста.",
+       "de": "Mit Zucker, bitte."
+      },
+      "falsch": [
+       {
+        "text": "Без са́хара, пожа́луйста.",
+        "de": "",
+        "hinweis": "без са́хара heißt „ohne Zucker“. Laut Zettel: mit Zucker – с са́харом."
+       },
+       {
+        "text": "С са́хар, пожа́луйста.",
+        "de": "",
+        "hinweis": "с + Instrumental: са́хар → с са́харом."
+       }
+      ]
+     },
+     "zitrone": {
+      "richtig": {
+       "text": "Да, с лимо́ном, пожа́луйста.",
+       "de": "Ja, mit Zitrone, bitte."
+      },
+      "falsch": [
+       {
+        "text": "Нет, с лимо́ном, пожа́луйста.",
+        "de": "",
+        "hinweis": "Нет und „mit Zitrone“ passen nicht zusammen. Laut Zettel möchtest du Zitrone: Да."
+       },
+       {
+        "text": "Да, с лимо́н, пожа́луйста.",
+        "de": "",
+        "hinweis": "с + Instrumental: лимо́н → с лимо́ном."
+       }
+      ]
+     },
+     "gebaeck": {
+      "richtig": {
+       "text": "Да, пожа́луйста, шокола́д.",
+       "de": "Ja, bitte, Schokolade."
+      },
+      "falsch": [
+       {
+        "text": "Да, пожа́луйста, пече́нье.",
+        "de": "",
+        "hinweis": "Laut Zettel möchtest du Schokolade: шокола́д. пече́нье heißt Kekse."
+       },
+       {
+        "text": "Да, пожа́луйста, ва́фли.",
+        "de": "",
+        "hinweis": "Laut Zettel möchtest du Schokolade: шокола́д. ва́фли heißt Waffeln."
+       },
+       {
+        "text": "Нет, спаси́бо.",
+        "de": "",
+        "hinweis": "Auf deinem Zettel steht etwas Kleines zum Tee – sag Да."
+       }
+      ]
+     },
+     "wecken": {
+      "richtig": {
+       "text": "Разбуди́те меня́, пожа́луйста, за полчаса́ до Каза́ни.",
+       "de": "Wecken Sie mich bitte eine halbe Stunde vor Kasan."
+      },
+      "falsch": [
+       {
+        "text": "Разбуди́те меня́, пожа́луйста, за час до Каза́ни.",
+        "de": "",
+        "hinweis": "за час = eine ganze Stunde. Laut Zettel eine halbe: за полчаса́."
+       },
+       {
+        "text": "Разбуди́те меня́, пожа́луйста, за полчаса́ в Каза́ни.",
+        "de": "",
+        "hinweis": "„Vor Kasan“ heißt до Каза́ни (до + Genitiv). в Каза́ни = in Kasan."
+       }
+      ]
+     },
+     "temperatur": {
+      "richtig": {
+       "text": "Мне о́чень жа́рко. Мо́жно включи́ть кондицио́нер?",
+       "de": "Mir ist sehr heiß. Kann man die Klimaanlage einschalten?"
+      },
+      "falsch": [
+       {
+        "text": "Мне о́чень хо́лодно. Мо́жно включи́ть кондицио́нер?",
+        "de": "",
+        "hinweis": "хо́лодно heißt „kalt“. Dir ist heiß: жа́рко."
+       },
+       {
+        "text": "Мне о́чень жа́рко. Мо́жно включи́ть кондицио́нера?",
+        "de": "",
+        "hinweis": "включи́ть + Akkusativ: кондицио́нер (unbelebt: Akkusativ = Nominativ)."
+       }
+      ]
+     },
+     "herkunft": {
+      "richtig": {
+       "text": "Я из Ле́йпцига.",
+       "de": "Ich komme aus Leipzig."
+      },
+      "falsch": [
+       {
+        "text": "Я в Ле́йпциге.",
+        "de": "",
+        "hinweis": "в … heißt „in … (wo?)“. Die Herkunft nennt man mit из + Genitiv: из Ле́йпцига."
+       },
+       {
+        "text": "Я из Ле́йпциг.",
+        "de": "",
+        "hinweis": "из + Genitiv: Ле́йпциг → из Ле́йпцига."
+       }
+      ]
+     },
+     "zweck": {
+      "richtig": {
+       "text": "Я е́ду в о́тпуск.",
+       "de": "Ich fahre in den Urlaub."
+      },
+      "falsch": [
+       {
+        "text": "Я е́ду в командиро́вку.",
+        "de": "",
+        "hinweis": "Laut Zettel fährst du in den Urlaub: в о́тпуск. Das andere Wort ist die Dienstreise."
+       },
+       {
+        "text": "Я е́ду на о́тпуск.",
+        "de": "",
+        "hinweis": "Man sagt в о́тпуск (в + Akkusativ), nicht на."
+       }
+      ]
+     },
+     "tausch": {
+      "richtig": {
+       "text": "Да, коне́чно. Я могу́ спать наверху́.",
+       "de": "Ja, natürlich. Ich kann oben schlafen."
+      },
+      "falsch": [
+       {
+        "text": "К сожале́нию, нет.",
+        "de": "",
+        "hinweis": "Du liegst unten und bist hilfsbereit – laut Zettel tauschst du gern."
+       },
+       {
+        "text": "Да, коне́чно. Я могу́ спать наве́рх.",
+        "de": "",
+        "hinweis": "наверху́ = oben (wo?); наве́рх = nach oben (wohin?). Hier: wo schläfst du? – наверху́."
+       }
+      ]
+     },
+     "bitte": {
+      "richtig": {
+       "text": "Я е́ду в купе́. Мо́жно перейти́ в СВ?",
+       "de": "Ich fahre im Abteil. Kann ich in den Schlafwagen wechseln?"
+      },
+      "falsch": [
+       {
+        "text": "Я е́ду в купе́. Мо́жно перейти́ в плацка́рт?",
+        "de": "",
+        "hinweis": "плацка́рт ist die einfachere Klasse. Laut Zettel möchtest du in den СВ (спа́льный ваго́н)."
+       },
+       {
+        "text": "Я е́ду в СВ. Мо́жно перейти́ в купе́?",
+        "de": "",
+        "hinweis": "Umgekehrt: Du fährst im купе́ und möchtest in den СВ wechseln."
+       }
+      ]
+     },
+     "unterschied": {
+      "richtig": {
+       "text": "Чем отлича́ется СВ от купе́?",
+       "de": "Wodurch unterscheidet sich der Schlafwagen vom Abteil?"
+      },
+      "falsch": [
+       {
+        "text": "Что отлича́ется СВ от купе́?",
+        "de": "",
+        "hinweis": "Wodurch? heißt чем (Instrumental). что heißt „was“."
+       },
+       {
+        "text": "Чем отлича́ется СВ с купе́?",
+        "de": "",
+        "hinweis": "отлича́ться от + Genitiv: от купе́ (nicht с). купе́ bleibt unverändert."
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "szenen": {
+   "tee": {
+    "titel": "Tee bestellen",
+    "zettel_titel": "Dein Auftrag",
+    "geschafft": "Der Tee steht im Glashalter – прия́тного аппети́та!",
+    "start": "gruss",
+    "knoten": {
+     "gruss": {
+      "sprecher": "provodnitsa",
+      "text": "До́брый ве́чер! Чай бу́дете?",
+      "de": "Guten Abend! Möchten Sie Tee?",
+      "optionen": [
+       {
+        "text": "Да, пожа́луйста.",
+        "de": "Ja, bitte.",
+        "weiter": "sorte"
+       },
+       {
+        "text": "Нет, спаси́бо.",
+        "de": "Nein, danke.",
+        "hinweis": "Auf deinem Zettel steht, dass du Tee bestellen möchtest – sag Да."
+       },
+       {
+        "text": "До свида́ния!",
+        "de": "Auf Wiedersehen!",
+        "hinweis": "Das sagt man zum Abschied. Die Schaffnerin hat dich gerade gefragt, ob du Tee möchtest."
+       }
+      ]
+     },
+     "sorte": {
+      "sprecher": "provodnitsa",
+      "text": "Како́й чай: чёрный и́ли зелёный?",
+      "de": "Welchen Tee: schwarz oder grün?",
+      "feld": "sorte",
+      "weiter": "zucker"
+     },
+     "zucker": {
+      "sprecher": "provodnitsa",
+      "text": "С са́харом и́ли без са́хара?",
+      "de": "Mit Zucker oder ohne Zucker?",
+      "feld": "zucker",
+      "weiter": "zitrone"
+     },
+     "zitrone": {
+      "sprecher": "provodnitsa",
+      "text": "С лимо́ном?",
+      "de": "Mit Zitrone?",
+      "feld": "zitrone",
+      "weiter": "gebaeck"
+     },
+     "gebaeck": {
+      "sprecher": "provodnitsa",
+      "text": "Что́-нибудь к ча́ю? Пече́нье, ва́фли, шокола́д?",
+      "de": "Etwas zum Tee? Kekse, Waffeln, Schokolade?",
+      "feld": "gebaeck",
+      "weiter": "bringen"
+     },
+     "bringen": {
+      "sprecher": "provodnitsa",
+      "text": "Вот ваш чай. Осторо́жно, горя́чий!",
+      "de": "Hier ist Ihr Tee. Vorsicht, heiß!",
+      "pause": 500,
+      "optionen": [
+       {
+        "text": "Спаси́бо! Ско́лько с меня́?",
+        "de": "Danke! Was muss ich zahlen?",
+        "weiter": "zahlart"
+       },
+       {
+        "text": "Спаси́бо! Ско́лько с вас?",
+        "de": "",
+        "hinweis": "с меня́ = von mir. Du bist es, der zahlt – deshalb: Ско́лько с меня́?"
+       },
+       {
+        "text": "Спаси́бо! Ско́лько у меня́?",
+        "de": "",
+        "hinweis": "Damit fragst du, wie viel du hast. Gemeint ist: wie viel du zahlen musst – Ско́лько с меня́?"
+       }
+      ]
+     },
+     "zahlart": {
+      "sprecher": "provodnitsa",
+      "text": "Вы бу́дете плати́ть нали́чными и́ли ка́ртой?",
+      "de": "Zahlen Sie bar oder mit Karte?",
+      "optionen": [
+       {
+        "text": "Нали́чными.",
+        "de": "Bar.",
+        "zahlart": "bar",
+        "weiter": "summe"
+       },
+       {
+        "text": "Ка́ртой, пожа́луйста.",
+        "de": "Mit Karte, bitte.",
+        "zahlart": "karte",
+        "weiter": "summe"
+       }
+      ]
+     },
+     "summe": {
+      "sprecher": "provodnitsa",
+      "text": "С вас {summe}.",
+      "de": "Das macht {summe_de}.",
+      "aktion": "bezahlen",
+      "weiter": "titan"
+     },
+     "titan": {
+      "sprecher": "provodnitsa",
+      "text": "Кипято́к из тита́на — беспла́тно.",
+      "de": "Kochendes Wasser aus dem Titan ist kostenlos.",
+      "optionen": [
+       {
+        "text": "Спаси́бо! До свида́ния!",
+        "de": "Danke! Auf Wiedersehen!",
+        "ende": true
+       },
+       {
+        "text": "Пожа́луйста!",
+        "de": "Bitte!",
+        "hinweis": "Du bekommst etwas – also bedankst du dich: Спаси́бо!"
+       },
+       {
+        "text": "До́брое у́тро!",
+        "de": "Guten Morgen!",
+        "hinweis": "Es ist Abend, und du verabschiedest dich: До свида́ния!"
+       }
+      ]
+     }
+    }
+   },
+   "provodnitsa": {
+    "titel": "Bettwäsche & Wecken",
+    "zettel_titel": "Deine Nacht",
+    "geschafft": "Du bist versorgt – споко́йной но́чи!",
+    "start": "belyo",
+    "knoten": {
+     "belyo": {
+      "sprecher": "provodnitsa",
+      "text": "Здра́вствуйте! Вот ва́ше посте́льное бельё.",
+      "de": "Guten Tag! Hier ist Ihre Bettwäsche.",
+      "optionen": [
+       {
+        "text": "Спаси́бо!",
+        "de": "Danke!",
+        "weiter": "wecken"
+       },
+       {
+        "text": "Пожа́луйста!",
+        "de": "Bitte!",
+        "hinweis": "Du bekommst etwas – also bedankst du dich: Спаси́бо!"
+       },
+       {
+        "text": "Не на́до, спаси́бо.",
+        "de": "Nicht nötig, danke.",
+        "hinweis": "Ohne Bettwäsche hast du nachts kein Bettzeug. Nimm sie: Спаси́бо!"
+       }
+      ]
+     },
+     "wecken": {
+      "sprecher": "provodnitsa",
+      "text": "Когда́ вас разбуди́ть?",
+      "de": "Wann soll ich Sie wecken?",
+      "feld": "wecken",
+      "weiter": "gut"
+     },
+     "gut": {
+      "sprecher": "provodnitsa",
+      "text": "Хорошо́, я вас разбужу́.",
+      "de": "Gut, ich wecke Sie.",
+      "pause": 300,
+      "weiter": "frage"
+     },
+     "frage": {
+      "sprecher": "erzaehler",
+      "text": "Вы хоти́те узна́ть, когда́ по́езд прибыва́ет в Каза́нь.",
+      "de": "Sie möchten wissen, wann der Zug in Kasan ankommt.",
+      "optionen": [
+       {
+        "text": "Скажи́те, пожа́луйста, когда́ мы приезжа́ем в Каза́нь?",
+        "de": "Sagen Sie bitte, wann kommen wir in Kasan an?",
+        "weiter": "ankunft"
+       },
+       {
+        "text": "Скажи́те, пожа́луйста, где мы приезжа́ем в Каза́нь?",
+        "de": "",
+        "hinweis": "где heißt „wo“. „Wann“ heißt когда́."
+       },
+       {
+        "text": "Скажи́те, пожа́луйста, когда́ мы приезжа́ем в Каза́ни?",
+        "de": "",
+        "hinweis": "Nach приезжа́ть steht в + Akkusativ (Richtung): в Каза́нь. в Каза́ни hieße „in Kasan“ (wo?)."
+       }
+      ]
+     },
+     "ankunft": {
+      "sprecher": "provodnitsa",
+      "text": "Мы приезжа́ем в во́семь три́дцать пять.",
+      "de": "Wir kommen um 8:35 Uhr an.",
+      "weiter": "wohl"
+     },
+     "wohl": {
+      "sprecher": "provodnitsa",
+      "text": "Вам удо́бно? Всё в поря́дке?",
+      "de": "Ist es bequem? Ist alles in Ordnung?",
+      "feld": "temperatur",
+      "weiter": "antwort"
+     },
+     "antwort": {
+      "sprecher": "provodnitsa",
+      "text": "{temp_antwort}",
+      "de": "{temp_antwort_de}",
+      "optionen": [
+       {
+        "text": "Спаси́бо! Споко́йной но́чи!",
+        "de": "Danke! Gute Nacht!",
+        "ende": true
+       },
+       {
+        "text": "Спаси́бо! До́брое у́тро!",
+        "de": "Danke! Guten Morgen!",
+        "hinweis": "Es ist Abend. Vor der Nacht wünscht man: Споко́йной но́чи!"
+       },
+       {
+        "text": "Пожа́луйста!",
+        "de": "Bitte!",
+        "hinweis": "Du hast etwas bekommen oder erfahren – du bedankst dich: Спаси́бо!"
+       }
+      ]
+     }
+    }
+   },
+   "sosedi": {
+    "titel": "Mitreisende",
+    "zettel_titel": "Im Abteil",
+    "geschafft": "Ihr habt euch gut verstanden – хоро́шая попу́тчица, хоро́ший сосе́д!",
+    "start": "gruss",
+    "knoten": {
+     "gruss": {
+      "sprecher": "sosed",
+      "text": "Здра́вствуйте! Заходи́те, сади́тесь.",
+      "de": "Guten Tag! Kommen Sie herein, setzen Sie sich.",
+      "optionen": [
+       {
+        "text": "Здра́вствуйте!",
+        "de": "Guten Tag!",
+        "weiter": "kuda"
+       },
+       {
+        "text": "Приве́т!",
+        "de": "Hallo!",
+        "hinweis": "Приве́т sagt man zu Freunden. Fremde grüßt man mit Здра́вствуйте (Sie-Form)."
+       },
+       {
+        "text": "До свида́ния!",
+        "de": "Auf Wiedersehen!",
+        "hinweis": "Das sagt man zum Abschied. Du kommst gerade herein: Здра́вствуйте!"
+       }
+      ]
+     },
+     "kuda": {
+      "sprecher": "sosed",
+      "text": "Куда́ вы е́дете?",
+      "de": "Wohin fahren Sie?",
+      "optionen": [
+       {
+        "text": "Я е́ду в Каза́нь.",
+        "de": "Ich fahre nach Kasan.",
+        "weiter": "auch"
+       },
+       {
+        "text": "Я е́ду из Каза́ни.",
+        "de": "",
+        "hinweis": "из Каза́ни heißt „aus Kasan“. Du fährst dorthin: в Каза́нь."
+       },
+       {
+        "text": "Я е́ду в Каза́ни.",
+        "de": "",
+        "hinweis": "в Каза́ни heißt „in Kasan“ (wo?). Auf die Frage куда́? (wohin?) folgt в + Akkusativ: в Каза́нь."
+       }
+      ]
+     },
+     "auch": {
+      "sprecher": "sosedka",
+      "text": "Мы то́же е́дем в Каза́нь, к до́чери. А отку́да вы?",
+      "de": "Wir fahren auch nach Kasan, zu unserer Tochter. Und woher kommen Sie?",
+      "feld": "herkunft",
+      "weiter": "zweck"
+     },
+     "zweck": {
+      "sprecher": "sosed",
+      "text": "Вы е́дете в командиро́вку и́ли в о́тпуск?",
+      "de": "Fahren Sie auf Dienstreise oder in den Urlaub?",
+      "feld": "zweck",
+      "weiter": "tausch"
+     },
+     "tausch": {
+      "sprecher": "sosedka",
+      "text": "{tausch}",
+      "de": "{tausch_de}",
+      "feld": "tausch",
+      "weiter": "tausch_ende"
+     },
+     "tausch_ende": {
+      "sprecher": "sosedka",
+      "text": "{tausch_ende}",
+      "de": "{tausch_ende_de}",
+      "weiter": "fenster"
+     },
+     "fenster": {
+      "sprecher": "sosed",
+      "text": "Ну, как вам в по́езде? Всё хорошо́?",
+      "de": "Na, wie gefällt es Ihnen im Zug? Alles gut?",
+      "optionen": [
+       {
+        "text": "Здесь ду́шно. Мо́жно откры́ть окно́?",
+        "de": "Hier ist es stickig. Darf ich das Fenster öffnen?",
+        "weiter": "fenster_ok"
+       },
+       {
+        "text": "Здесь ду́шно. Мо́жно закры́ть окно́?",
+        "de": "",
+        "hinweis": "закры́ть heißt „schließen“. Du möchtest frische Luft: откры́ть (öffnen)."
+       },
+       {
+        "text": "Здесь хо́лодно. Мо́жно откры́ть окно́?",
+        "de": "",
+        "hinweis": "хо́лодно heißt „kalt“ – bei Kälte öffnet man kein Fenster. Gemeint ist ду́шно (stickig)."
+       }
+      ]
+     },
+     "fenster_ok": {
+      "sprecher": "sosed",
+      "text": "Да, коне́чно. Мне то́же ду́шно.",
+      "de": "Ja, natürlich. Mir ist es auch stickig.",
+      "weiter": "tee"
+     },
+     "tee": {
+      "sprecher": "sosedka",
+      "text": "Хоти́те вы́пить с на́ми ча́ю?",
+      "de": "Möchten Sie mit uns Tee trinken?",
+      "optionen": [
+       {
+        "text": "Да, с удово́льствием! Спаси́бо.",
+        "de": "Ja, sehr gern! Danke.",
+        "ende": true
+       },
+       {
+        "text": "Да, с удово́льствие! Спаси́бо.",
+        "de": "",
+        "hinweis": "с + Instrumental: удово́льствие → с удово́льствием."
+       },
+       {
+        "text": "До свида́ния!",
+        "de": "Auf Wiedersehen!",
+        "hinweis": "Du wirst zum Tee eingeladen – nimm die Einladung an: Да, с удово́льствием!"
+       }
+      ]
+     }
+    }
+   },
+   "klasse": {
+    "titel": "Zugklassen",
+    "zettel_titel": "Dein Wunsch",
+    "geschafft": "Du hast den Wagen gewechselt – споко́йной но́чи!",
+    "start": "slushayu",
+    "knoten": {
+     "slushayu": {
+      "sprecher": "provodnitsa",
+      "text": "Здра́вствуйте! Слу́шаю вас.",
+      "de": "Guten Tag! Ich höre.",
+      "feld": "bitte",
+      "weiter": "frei"
+     },
+     "frei": {
+      "sprecher": "provodnitsa",
+      "text": "Свобо́дные места́ есть. Но э́то до́роже.",
+      "de": "Es gibt freie Plätze. Aber das ist teurer.",
+      "weiter": "frage"
+     },
+     "frage": {
+      "sprecher": "erzaehler",
+      "text": "Вы хоти́те узна́ть, чем отлича́ются ваго́ны.",
+      "de": "Sie möchten wissen, wodurch sich die Wagen unterscheiden.",
+      "feld": "unterschied",
+      "weiter": "erklaerung"
+     },
+     "erklaerung": {
+      "sprecher": "provodnitsa",
+      "text": "{erklaerung}",
+      "de": "{erklaerung_de}",
+      "weiter": "preis"
+     },
+     "preis": {
+      "sprecher": "erzaehler",
+      "text": "Вы хоти́те узна́ть цену́.",
+      "de": "Sie möchten den Preis wissen.",
+      "optionen": [
+       {
+        "text": "Ско́лько сто́ит допла́та?",
+        "de": "Wie viel kostet die Zuzahlung?",
+        "weiter": "zahlart"
+       },
+       {
+        "text": "Ско́лько сто́ит допла́ту?",
+        "de": "",
+        "hinweis": "допла́та ist das Subjekt (was kostet?) und steht im Nominativ: допла́та."
+       },
+       {
+        "text": "Ско́лько стоя́т допла́та?",
+        "de": "",
+        "hinweis": "допла́та ist Singular – deshalb сто́ит (nicht стоя́т)."
+       }
+      ]
+     },
+     "zahlart": {
+      "sprecher": "provodnitsa",
+      "text": "Как бу́дете плати́ть: нали́чными и́ли ка́ртой?",
+      "de": "Wie zahlen Sie: bar oder mit Karte?",
+      "optionen": [
+       {
+        "text": "Нали́чными.",
+        "de": "Bar.",
+        "zahlart": "bar",
+        "weiter": "summe"
+       },
+       {
+        "text": "Ка́ртой, пожа́луйста.",
+        "de": "Mit Karte, bitte.",
+        "zahlart": "karte",
+        "weiter": "summe"
+       }
+      ]
+     },
+     "summe": {
+      "sprecher": "provodnitsa",
+      "text": "Допла́та — {summe}.",
+      "de": "Die Zuzahlung beträgt {summe_de}.",
+      "aktion": "bezahlen",
+      "weiter": "neu"
+     },
+     "neu": {
+      "sprecher": "provodnitsa",
+      "text": "Ваш но́вый ваго́н — {neu}.",
+      "de": "Ihr neuer Platz: {neu_de}.",
+      "optionen": [
+       {
+        "text": "Большо́е спаси́бо!",
+        "de": "Vielen Dank!",
+        "ende": true
+       },
+       {
+        "text": "Пожа́луйста!",
+        "de": "Bitte!",
+        "hinweis": "Du bekommst einen besseren Platz – also bedankst du dich: Большо́е спаси́бо!"
+       },
+       {
+        "text": "До́брое у́тро!",
+        "de": "Guten Morgen!",
+        "hinweis": "Das ist eine Begrüßung am Morgen. Hier bedankst du dich: Большо́е спаси́бо!"
+       }
+      ]
+     }
+    }
+   }
+  }
+ },
+ "menue": [
+  {
+   "id": "chai",
+   "ru": "чай",
+   "de": "einen Tee",
+   "art": "getraenk",
+   "preis": 120,
+   "hinweis": "Im Zug trinkt man ihn aus dem Glas im подстака́нник"
+  },
+  {
+   "id": "kofe",
+   "ru": "ко́фе",
+   "de": "einen Kaffee",
+   "art": "getraenk",
+   "preis": 180,
+   "hinweis": "ко́фе ist männlich: чёрный ко́фе"
+  },
+  {
+   "id": "kompot",
+   "ru": "компо́т",
+   "de": "ein Kompott",
+   "art": "getraenk",
+   "preis": 140,
+   "hinweis": "kaltes Fruchtgetränk aus gekochtem Obst – sehr russisch"
+  },
+  {
+   "id": "sok",
+   "ru": "сок",
+   "de": "einen Saft",
+   "art": "getraenk",
+   "preis": 150
+  },
+  {
+   "id": "voda_gaz",
+   "ru": "минера́льная вода́ с га́зом",
+   "akk": "минера́льную во́ду с га́зом",
+   "de": "ein Mineralwasser mit Kohlensäure",
+   "art": "getraenk",
+   "preis": 120,
+   "hinweis": "Akkusativ: вода́ → во́ду (auch die Betonung wandert)"
+  },
+  {
+   "id": "voda",
+   "ru": "минера́льная вода́ без га́за",
+   "akk": "минера́льную во́ду без га́за",
+   "de": "ein stilles Mineralwasser",
+   "art": "getraenk",
+   "preis": 120,
+   "hinweis": "без га́за = ohne Kohlensäure"
+  },
+  {
+   "id": "borshch",
+   "ru": "борщ",
+   "de": "Borschtsch",
+   "art": "essen",
+   "preis": 320,
+   "hinweis": "Rote-Bete-Suppe, oft mit saurer Sahne"
+  },
+  {
+   "id": "solyanka",
+   "ru": "соля́нка",
+   "akk": "соля́нку",
+   "de": "Soljanka",
+   "art": "essen",
+   "preis": 350,
+   "hinweis": "Akkusativ: соля́нка → соля́нку; kräftige, leicht saure Suppe"
+  },
+  {
+   "id": "pelmeni",
+   "ru": "пельме́ни",
+   "de": "Pelmeni",
+   "art": "essen",
+   "preis": 420,
+   "hinweis": "gefüllte Teigtaschen; nur im Plural"
+  },
+  {
+   "id": "kotleta",
+   "ru": "котле́та с пюре́",
+   "akk": "котле́ту с пюре́",
+   "de": "ein Hacksteak mit Kartoffelpüree",
+   "art": "essen",
+   "preis": 450,
+   "hinweis": "Akkusativ: котле́та → котле́ту; пюре́ ist unveränderlich. Russisch котле́та ist ein gebratenes Hacksteak"
+  },
+  {
+   "id": "bliny",
+   "ru": "блины́",
+   "de": "Blini",
+   "art": "essen",
+   "preis": 300,
+   "hinweis": "Blini sind dünne Pfannkuchen"
+  },
+  {
+   "id": "salat",
+   "ru": "сала́т",
+   "de": "einen Salat",
+   "art": "essen",
+   "preis": 280
+  },
+  {
+   "id": "khleb",
+   "ru": "хлеб",
+   "de": "Brot",
+   "art": "extra",
+   "preis": 30,
+   "hinweis": "Im Speisewagen kostet das Brot extra"
+  },
+  {
+   "id": "smetana",
+   "ru": "смета́на",
+   "akk": "смета́ну",
+   "de": "saure Sahne",
+   "art": "extra",
+   "preis": 50,
+   "hinweis": "Akkusativ: смета́на → смета́ну; passt zu борщ, пельме́ни und блины́"
+  }
+ ],
+ "arten": {
+  "getraenk": {
+   "ru": "Напи́тки",
+   "de": "Getränke"
+  },
+  "essen": {
+   "ru": "Еда́",
+   "de": "Essen"
+  },
+  "extra": {
+   "ru": "Дополни́тельно",
+   "de": "Dazu"
+  }
+ },
+ "dialog": {
+  "start": "begruessung",
+  "figuren": {
+   "ofitsiant": {
+    "name": "Официа́нт",
+    "stimme": "maennlich",
+    "hotspot": "hs-ofitsiant",
+    "blase": {
+     "x": 0.613,
+     "y": 0.74
+    }
+   },
+   "ich": {
+    "stimme": "maennlich"
+   }
+  },
+  "auftraege": [
+   {
+    "de": "Borschtsch mit Brot und einen Tee",
+    "teile": [
+     "borshch",
+     "khleb",
+     "chai"
+    ]
+   },
+   {
+    "de": "Pelmeni mit saurer Sahne und ein Kompott",
+    "teile": [
+     "kompot",
+     "pelmeni",
+     "smetana"
+    ]
+   },
+   {
+    "de": "ein Hacksteak mit Kartoffelpüree und einen Saft",
+    "teile": [
+     "sok",
+     "kotleta"
+    ]
+   },
+   {
+    "de": "Soljanka mit Brot und ein Mineralwasser mit Kohlensäure",
+    "teile": [
+     "voda_gaz",
+     "solyanka",
+     "khleb"
+    ]
+   },
+   {
+    "de": "Blini mit saurer Sahne und einen Kaffee",
+    "teile": [
+     "kofe",
+     "bliny",
+     "smetana"
+    ]
+   },
+   {
+    "de": "einen Salat mit Brot und ein stilles Mineralwasser",
+    "teile": [
+     "voda",
+     "salat",
+     "khleb"
+    ]
+   },
+   {
+    "de": "Borschtsch mit saurer Sahne und Brot und ein Kompott",
+    "teile": [
+     "kompot",
+     "borshch",
+     "smetana",
+     "khleb"
+    ]
+   },
+   {
+    "de": "Pelmeni und einen Tee",
+    "teile": [
+     "chai",
+     "pelmeni"
+    ]
+   }
+  ],
+  "knoten": {
+   "begruessung": {
+    "sprecher": "ofitsiant",
+    "text": "Здра́вствуйте! Проходи́те, сади́тесь.",
+    "de": "Guten Tag! Kommen Sie herein, setzen Sie sich.",
+    "optionen": [
+     {
+      "text": "Здра́вствуйте! Здесь свобо́дно?",
+      "de": "Guten Tag! Ist hier frei?",
+      "weiter": "svobodno"
+     },
+     {
+      "text": "До свида́ния!",
+      "de": "Auf Wiedersehen!",
+      "hinweis": "„До свида́ния“ sagt man zum Abschied – du bist doch gerade erst gekommen: Здра́вствуйте!"
+     },
+     {
+      "text": "Спаси́бо, не на́до.",
+      "de": "Danke, nicht nötig.",
+      "hinweis": "Damit lehnst du ab – du möchtest doch im Speisewagen essen."
+     }
+    ]
+   },
+   "svobodno": {
+    "sprecher": "ofitsiant",
+    "text": "Да, свобо́дно. Вот меню́.",
+    "de": "Ja, hier ist frei. Hier ist die Speisekarte.",
+    "optionen": [
+     {
+      "text": "Спаси́бо.",
+      "de": "Danke.",
+      "weiter": "getraenk"
+     },
+     {
+      "text": "Пожа́луйста.",
+      "de": "Bitte.",
+      "hinweis": "Du bekommst die Speisekarte – also bedankst du dich: Спаси́бо."
+     }
+    ]
+   },
+   "getraenk": {
+    "sprecher": "ofitsiant",
+    "text": "Что бу́дете пить?",
+    "de": "Was möchten Sie trinken?",
+    "auswahl": {
+     "art": "getraenk",
+     "muster": "Мне {akk}, пожа́луйста.",
+     "muster_de": "Für mich {de}, bitte."
+    },
+    "weiter": "essen"
+   },
+   "essen": {
+    "sprecher": "ofitsiant",
+    "text": "А что бу́дете есть?",
+    "de": "Und was möchten Sie essen?",
+    "auswahl": {
+     "art": "essen",
+     "muster": "Мне {akk}, пожа́луйста.",
+     "muster_de": "Für mich {de}, bitte."
+    },
+    "weiter": "noch"
+   },
+   "noch": {
+    "sprecher": "ofitsiant",
+    "text": "Что́-нибудь ещё?",
+    "de": "Sonst noch etwas?",
+    "auswahl": {
+     "art": "extra",
+     "muster": "Да, ещё {akk}, пожа́луйста.",
+     "muster_de": "Ja, noch {de}, bitte.",
+     "wiederholen": true,
+     "abschluss": {
+      "text": "Нет, спаси́бо. Э́то всё.",
+      "de": "Nein, danke. Das ist alles."
+     }
+    },
+    "weiter": "bringen"
+   },
+   "bringen": {
+    "sprecher": "ofitsiant",
+    "text": "Хорошо́. Сейча́с принесу́.",
+    "de": "Gut. Ich bringe es sofort.",
+    "aktion": "servieren",
+    "weiter": "appetit"
+   },
+   "appetit": {
+    "sprecher": "ofitsiant",
+    "text": "Прия́тного аппети́та!",
+    "de": "Guten Appetit!",
+    "optionen": [
+     {
+      "text": "Спаси́бо!",
+      "de": "Danke!",
+      "weiter": "spaeter"
+     },
+     {
+      "text": "Пожа́луйста!",
+      "de": "Bitte!",
+      "hinweis": "Auf „Прия́тного аппети́та“ antwortet man mit „Спаси́бо“, nicht mit „Пожа́луйста“."
+     }
+    ]
+   },
+   "spaeter": {
+    "sprecher": "ofitsiant",
+    "text": "Всё бы́ло вку́сно?",
+    "de": "War alles lecker?",
+    "optionen": [
+     {
+      "text": "Да, о́чень вку́сно! Счёт, пожа́луйста.",
+      "de": "Ja, sehr lecker! Die Rechnung, bitte.",
+      "weiter": "zahlart"
+     },
+     {
+      "text": "Да, о́чень вку́сно! Меню́, пожа́луйста.",
+      "de": "Ja, sehr lecker! Die Speisekarte, bitte.",
+      "hinweis": "Die Karte hast du schon gesehen – du möchtest zahlen: «Счёт, пожа́луйста»."
+     },
+     {
+      "text": "Ещё чай, пожа́луйста.",
+      "de": "Noch einen Tee, bitte.",
+      "hinweis": "Du bist satt und möchtest zahlen: «Счёт, пожа́луйста»."
+     }
+    ]
+   },
+   "zahlart": {
+    "sprecher": "ofitsiant",
+    "text": "Вы бу́дете плати́ть нали́чными и́ли ка́ртой?",
+    "de": "Zahlen Sie bar oder mit Karte?",
+    "optionen": [
+     {
+      "text": "Нали́чными.",
+      "de": "Bar.",
+      "zahlart": "bar",
+      "weiter": "summe"
+     },
+     {
+      "text": "Ка́ртой, пожа́луйста.",
+      "de": "Mit Karte, bitte.",
+      "zahlart": "karte",
+      "weiter": "summe"
+     }
+    ]
+   },
+   "summe": {
+    "sprecher": "ofitsiant",
+    "text": "С вас {summe}.",
+    "de": "Das macht {summe_de}.",
+    "aktion": "bezahlen",
+    "weiter": "abschied"
+   },
+   "abschied": {
+    "sprecher": "ofitsiant",
+    "text": "Спаси́бо! Счастли́вого пути́!",
+    "de": "Danke! Gute Reise!",
+    "optionen": [
+     {
+      "text": "До свида́ния!",
+      "de": "Auf Wiedersehen!",
+      "ende": true
+     },
+     {
+      "text": "До́брое у́тро!",
+      "de": "Guten Morgen!",
+      "hinweis": "Zum Abschied sagt man „До свида́ния“."
+     }
+    ]
+   }
+  },
+  "zahlarten": true
+ },
+ "durchsagen": {
+  "titel": "МАРШРУТ",
+  "titel_de": "Strecke Moskau – Kasan",
+  "stufe_titel": "Durchsagen im Zug",
+  "spalten": [
+   "Прибы́тие",
+   "№",
+   "Ста́нция",
+   "Стоя́нка",
+   "Примеча́ние"
+  ],
+  "klassen": {
+   "ОПАЗДЫВАЕТ НА 10 МИН": "spaet",
+   "ПО РАСПИСАНИЮ": "los"
+  },
+  "stimme_ersatz": [],
+  "fluege": [
+   {
+    "id": "s1",
+    "nr": "1",
+    "ziel": "ВЛАДИМИР",
+    "zeit": "22:40",
+    "gate": 20,
+    "status": "ПО РАСПИСАНИЮ"
+   },
+   {
+    "id": "s2",
+    "nr": "2",
+    "ziel": "МУРОМ",
+    "zeit": "01:05",
+    "gate": 5,
+    "status": "ПО РАСПИСАНИЮ"
+   },
+   {
+    "id": "s3",
+    "nr": "3",
+    "ziel": "АРЗАМАС",
+    "zeit": "02:50",
+    "gate": 3,
+    "status": "ПО РАСПИСАНИЮ"
+   },
+   {
+    "id": "s4",
+    "nr": "4",
+    "ziel": "СЕРГАЧ",
+    "zeit": "04:05",
+    "gate": 2,
+    "status": "ПО РАСПИСАНИЮ"
+   },
+   {
+    "id": "s5",
+    "nr": "5",
+    "ziel": "КАНАШ",
+    "zeit": "06:55",
+    "gate": 10,
+    "status": "ПО РАСПИСАНИЮ"
+   },
+   {
+    "id": "s6",
+    "nr": "6",
+    "ziel": "КАЗАНЬ",
+    "zeit": "08:35",
+    "gate": "—",
+    "status": "ПО РАСПИСАНИЮ"
+   }
+  ],
+  "ansagen": [
+   {
+    "id": "vladimir",
+    "flug": "s1",
+    "status": {
+     "text": "ПО РАСПИСАНИЮ"
+    },
+    "ru": "Уважа́емые пассажи́ры! Сле́дующая ста́нция — Влади́мир. Стоя́нка — два́дцать мину́т.",
+    "de": "Sehr geehrte Fahrgäste! Die nächste Station ist Wladimir. Der Aufenthalt beträgt zwanzig Minuten.",
+    "fragen": [
+     {
+      "text": "Кака́я сле́дующая ста́нция?",
+      "de": "Welche Station kommt als Nächstes?",
+      "richtig": {
+       "text": "Влади́мир.",
+       "de": "Wladimir."
+      },
+      "falsch": [
+       {
+        "text": "Му́ром.",
+        "hinweis": "Му́ром ist erst der Halt danach. Angesagt war Влади́мир."
+       },
+       {
+        "text": "Каза́нь.",
+        "hinweis": "Каза́нь ist die Endstation, nicht der nächste Halt."
+       }
+      ]
+     },
+     {
+      "text": "Ско́лько мину́т стоя́нка?",
+      "de": "Wie viele Minuten dauert der Aufenthalt?",
+      "richtig": {
+       "text": "Два́дцать мину́т.",
+       "de": "Zwanzig Minuten."
+      },
+      "falsch": [
+       {
+        "text": "Двена́дцать мину́т.",
+        "hinweis": "двена́дцать = zwölf. Angesagt war два́дцать – zwanzig."
+       },
+       {
+        "text": "Два́дцать мину́ты.",
+        "hinweis": "Nach два́дцать steht der Genitiv Plural: два́дцать мину́т."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "murom_opozdanie",
+    "flug": "s2",
+    "status": {
+     "text": "ОПАЗДЫВАЕТ НА 10 МИН",
+     "zeit": "01:15"
+    },
+    "ru": "Внима́ние! По́езд опа́здывает на де́сять мину́т. Прибы́тие в Му́ром — в оди́н час пятна́дцать мину́т.",
+    "de": "Achtung! Der Zug hat zehn Minuten Verspätung. Ankunft in Murom um 1:15 Uhr.",
+    "fragen": [
+     {
+      "text": "На ско́лько мину́т опа́здывает по́езд?",
+      "de": "Um wie viele Minuten hat der Zug Verspätung?",
+      "richtig": {
+       "text": "На де́сять мину́т.",
+       "de": "Zehn Minuten."
+      },
+      "falsch": [
+       {
+        "text": "На пятна́дцать мину́т.",
+        "hinweis": "пятна́дцать = fünfzehn. Das sind die Minuten der neuen Ankunftszeit (1:15). Die Verspätung beträgt де́сять."
+       },
+       {
+        "text": "На де́сять мину́ты.",
+        "hinweis": "Nach де́сять steht der Genitiv Plural: де́сять мину́т."
+       }
+      ]
+     },
+     {
+      "text": "Во ско́лько по́езд прибыва́ет в Му́ром?",
+      "de": "Um wie viel Uhr kommt der Zug in Murom an?",
+      "richtig": {
+       "text": "В оди́н час пятна́дцать мину́т.",
+       "de": "Um 1:15 Uhr."
+      },
+      "falsch": [
+       {
+        "text": "В оди́н час пять мину́т.",
+        "hinweis": "1:05 war die Zeit laut Fahrplan. Wegen der Verspätung kommt der Zug erst um 1:15."
+       },
+       {
+        "text": "В оди́н час пятна́дцать мину́ты.",
+        "hinweis": "Nach пятна́дцать steht der Genitiv Plural: пятна́дцать мину́т."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sanzona",
+    "ru": "Уважа́емые пассажи́ры! Че́рез де́сять мину́т начина́ется санита́рная зо́на. Туале́ты бу́дут закры́ты.",
+    "de": "Sehr geehrte Fahrgäste! In zehn Minuten beginnt die Sanitärzone. Die Toiletten werden geschlossen.",
+    "fragen": [
+     {
+      "text": "Что бу́дет закры́то?",
+      "de": "Was wird geschlossen?",
+      "richtig": {
+       "text": "Туале́ты.",
+       "de": "Die Toiletten."
+      },
+      "falsch": [
+       {
+        "text": "Рестора́н.",
+        "hinweis": "Vom Speisewagen war keine Rede. Geschlossen werden die Toiletten: туале́ты."
+       },
+       {
+        "text": "Окна́.",
+        "hinweis": "Die Fenster bleiben, wie sie sind. Angesagt waren die Toiletten: туале́ты."
+       }
+      ]
+     },
+     {
+      "text": "Че́рез ско́лько мину́т начина́ется санита́рная зо́на?",
+      "de": "In wie vielen Minuten beginnt die Sanitärzone?",
+      "richtig": {
+       "text": "Че́рез де́сять мину́т.",
+       "de": "In zehn Minuten."
+      },
+      "falsch": [
+       {
+        "text": "Че́рез двена́дцать мину́т.",
+        "hinweis": "двена́дцать = zwölf. Angesagt war де́сять – zehn."
+       },
+       {
+        "text": "Де́сять мину́т наза́д.",
+        "hinweis": "наза́д heißt „vor …“ (in der Vergangenheit). Gemeint ist die Zukunft: че́рез де́сять мину́т = in zehn Minuten."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "restoran",
+    "ru": "Уважа́емые пассажи́ры! Ваго́н-рестора́н нахо́дится в шесто́м ваго́не. Он откры́т до двена́дцати часо́в но́чи.",
+    "de": "Sehr geehrte Fahrgäste! Der Speisewagen befindet sich in Wagen sechs. Er ist bis Mitternacht geöffnet.",
+    "fragen": [
+     {
+      "text": "В како́м ваго́не рестора́н?",
+      "de": "In welchem Wagen ist der Speisewagen?",
+      "richtig": {
+       "text": "В шесто́м.",
+       "de": "Im sechsten."
+      },
+      "falsch": [
+       {
+        "text": "В седьмо́м.",
+        "hinweis": "седьмо́й = siebter. Der Speisewagen ist Wagen sechs: шесто́й."
+       },
+       {
+        "text": "В шесто́й.",
+        "hinweis": "ваго́н ist männlich: в шесто́м ваго́не (Präpositiv)."
+       }
+      ]
+     },
+     {
+      "text": "До како́го вре́мени откры́т рестора́н?",
+      "de": "Bis wann ist der Speisewagen geöffnet?",
+      "richtig": {
+       "text": "До двена́дцати часо́в но́чи.",
+       "de": "Bis Mitternacht."
+      },
+      "falsch": [
+       {
+        "text": "До двух часо́в но́чи.",
+        "hinweis": "двух = zwei Uhr. Angesagt war двена́дцати – zwölf Uhr nachts."
+       },
+       {
+        "text": "С двена́дцати часо́в но́чи.",
+        "hinweis": "с heißt „ab / von“, до „bis“. Der Speisewagen ist bis Mitternacht geöffnet: до двена́дцати часо́в."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "arzamas",
+    "flug": "s3",
+    "status": {
+     "text": "ПО РАСПИСАНИЮ"
+    },
+    "ru": "Внима́ние! Сле́дующая ста́нция — Арзама́с. Стоя́нка — три мину́ты.",
+    "de": "Achtung! Die nächste Station ist Arsamas. Der Aufenthalt beträgt drei Minuten.",
+    "fragen": [
+     {
+      "text": "Кака́я сле́дующая ста́нция?",
+      "de": "Welche Station kommt als Nächstes?",
+      "richtig": {
+       "text": "Арзама́с.",
+       "de": "Arsamas."
+      },
+      "falsch": [
+       {
+        "text": "Серга́ч.",
+        "hinweis": "Серга́ч ist erst der Halt danach. Angesagt war Арзама́с."
+       },
+       {
+        "text": "Му́ром.",
+        "hinweis": "Му́ром liegt schon hinter uns. Angesagt war Арзама́с."
+       }
+      ]
+     },
+     {
+      "text": "Ско́лько мину́т стоя́нка?",
+      "de": "Wie viele Minuten dauert der Aufenthalt?",
+      "richtig": {
+       "text": "Три мину́ты.",
+       "de": "Drei Minuten."
+      },
+      "falsch": [
+       {
+        "text": "Три мину́т.",
+        "hinweis": "Nach 2, 3 und 4 steht der Genitiv Singular: три мину́ты."
+       },
+       {
+        "text": "Три́дцать мину́т.",
+        "hinweis": "три́дцать = dreißig. Angesagt war три – drei."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "kanash",
+    "flug": "s5",
+    "ru": "Внима́ние! Стоя́нка в Кана́ше — де́сять мину́т. Мо́жно вы́йти на платфо́рму, но не отходи́те от ваго́на.",
+    "de": "Achtung! Der Aufenthalt in Kanasch dauert zehn Minuten. Sie können auf den Bahnsteig gehen, entfernen Sie sich aber nicht vom Wagen.",
+    "fragen": [
+     {
+      "text": "Где стоя́нка де́сять мину́т?",
+      "de": "Wo hält der Zug zehn Minuten?",
+      "richtig": {
+       "text": "В Кана́ше.",
+       "de": "In Kanasch."
+      },
+      "falsch": [
+       {
+        "text": "В Кана́ш.",
+        "hinweis": "Wo? Präpositiv: в Кана́ше. в Кана́ш würde „nach Kanasch“ heißen."
+       },
+       {
+        "text": "В Серга́че.",
+        "hinweis": "Серга́ч ist eine andere Station. Angesagt war Кана́ш: в Кана́ше."
+       }
+      ]
+     },
+     {
+      "text": "Что мо́жно сде́лать?",
+      "de": "Was darf man tun?",
+      "richtig": {
+       "text": "Вы́йти на платфо́рму.",
+       "de": "Auf den Bahnsteig gehen."
+      },
+      "falsch": [
+       {
+        "text": "Отойти́ от ваго́на.",
+        "hinweis": "Das ist verboten: не отходи́те от ваго́на = entfernen Sie sich nicht vom Wagen."
+       },
+       {
+        "text": "Уе́хать на по́езде.",
+        "hinweis": "Davon war keine Rede – der Zug hält hier nur kurz. Angesagt war: вы́йти на платфо́рму – auf den Bahnsteig gehen."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "otpravlenie",
+    "flug": "s1",
+    "ru": "Уважа́емые пассажи́ры! Че́рез две мину́ты по́езд отпра́вится. Про́сим заня́ть свои́ места́.",
+    "de": "Sehr geehrte Fahrgäste! In zwei Minuten fährt der Zug ab. Wir bitten Sie, Ihre Plätze einzunehmen.",
+    "fragen": [
+     {
+      "text": "Что бу́дет че́рез две мину́ты?",
+      "de": "Was passiert in zwei Minuten?",
+      "richtig": {
+       "text": "По́езд отпра́вится.",
+       "de": "Der Zug fährt ab."
+      },
+      "falsch": [
+       {
+        "text": "По́езд прибу́дет.",
+        "hinweis": "прибу́дет heißt „kommt an“. Angesagt war отпра́вится – fährt ab."
+       },
+       {
+        "text": "По́езд останови́тся.",
+        "hinweis": "останови́тся heißt „hält an“. Angesagt war отпра́вится – fährt ab."
+       }
+      ]
+     },
+     {
+      "text": "Что про́сят сде́лать пассажи́ров?",
+      "de": "Was bittet man die Fahrgäste zu tun?",
+      "richtig": {
+       "text": "Заня́ть свои́ места́.",
+       "de": "Ihre Plätze einzunehmen."
+      },
+      "falsch": [
+       {
+        "text": "Вы́йти из ваго́на.",
+        "hinweis": "Im Gegenteil: Sie sollen im Wagen bleiben und ihre Plätze einnehmen."
+       },
+       {
+        "text": "Закры́ть дверь.",
+        "hinweis": "Von der Tür war keine Rede. Angesagt war: заня́ть свои́ места́."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "veshchi",
+    "flug": "s6",
+    "ru": "Внима́ние! Не забыва́йте свои́ ве́щи. Прове́рьте, пожа́луйста, по́лки и сто́лики.",
+    "de": "Achtung! Vergessen Sie Ihre Sachen nicht. Prüfen Sie bitte die Liegen und Tischchen.",
+    "fragen": [
+     {
+      "text": "Что нельзя́ забыва́ть?",
+      "de": "Was darf man nicht vergessen?",
+      "richtig": {
+       "text": "Свои́ ве́щи.",
+       "de": "Die eigenen Sachen."
+      },
+      "falsch": [
+       {
+        "text": "Свою́ вещь.",
+        "hinweis": "свою́ вещь = die eigene Sache (Einzahl). Angesagt war die Mehrzahl: свои́ ве́щи."
+       },
+       {
+        "text": "Свои́х дете́й.",
+        "hinweis": "свои́х дете́й = die eigenen Kinder. Angesagt waren die Sachen: свои́ ве́щи."
+       }
+      ]
+     },
+     {
+      "text": "Что про́сят прове́рить?",
+      "de": "Was bittet man zu prüfen?",
+      "richtig": {
+       "text": "По́лки и сто́лики.",
+       "de": "Die Liegen und Tischchen."
+      },
+      "falsch": [
+       {
+        "text": "Биле́ты и паспорта́.",
+        "hinweis": "Fahrkarten und Pässe prüft die Schaffnerin beim Einsteigen. Hier sind die Liegen und Tischchen gemeint."
+       },
+       {
+        "text": "Окна́ и две́ри.",
+        "hinweis": "Von Fenstern und Türen war keine Rede. Angesagt: по́лки и сто́лики."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "kurenie",
+    "ru": "Уважа́емые пассажи́ры! В ваго́нах и в та́мбурах кури́ть запрещено́.",
+    "de": "Sehr geehrte Fahrgäste! In den Wagen und in den Vorräumen ist Rauchen verboten.",
+    "fragen": [
+     {
+      "text": "Где нельзя́ кури́ть?",
+      "de": "Wo darf man nicht rauchen?",
+      "richtig": {
+       "text": "В ваго́нах и в та́мбурах.",
+       "de": "In den Wagen und in den Vorräumen."
+      },
+      "falsch": [
+       {
+        "text": "В ваго́нах и в та́мбуры.",
+        "hinweis": "Wo? в + Präpositiv Plural: в та́мбурах."
+       },
+       {
+        "text": "На платфо́рме и на вокза́ле.",
+        "hinweis": "Davon war keine Rede. Angesagt waren die Wagen und die Vorräume: в ваго́нах и в та́мбурах."
+       }
+      ]
+     },
+     {
+      "text": "Что запрещено́?",
+      "de": "Was ist verboten?",
+      "richtig": {
+       "text": "Кури́ть.",
+       "de": "Rauchen."
+      },
+      "falsch": [
+       {
+        "text": "Есть.",
+        "hinweis": "есть = essen. Verboten ist кури́ть – rauchen."
+       },
+       {
+        "text": "Спать.",
+        "hinweis": "спать = schlafen. Verboten ist кури́ть – rauchen."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "budit",
+    "ru": "Уважа́емые пассажи́ры! Проводни́цы разбу́дят вас за час до Каза́ни. Посте́льное бельё ну́жно сдать проводни́це.",
+    "de": "Sehr geehrte Fahrgäste! Die Schaffnerinnen wecken Sie eine Stunde vor Kasan. Die Bettwäsche muss bei der Schaffnerin abgegeben werden.",
+    "fragen": [
+     {
+      "text": "Кто разбу́дит пассажи́ров?",
+      "de": "Wer weckt die Fahrgäste?",
+      "richtig": {
+       "text": "Проводни́цы.",
+       "de": "Die Schaffnerinnen."
+      },
+      "falsch": [
+       {
+        "text": "Официа́нты.",
+        "hinweis": "Die Kellner arbeiten im Speisewagen. Angesagt: проводни́цы."
+       },
+       {
+        "text": "Попу́тчики.",
+        "hinweis": "Die Mitreisenden haben damit nichts zu tun. Angesagt: проводни́цы."
+       }
+      ]
+     },
+     {
+      "text": "Когда́ разбу́дят пассажи́ров?",
+      "de": "Wann werden die Fahrgäste geweckt?",
+      "richtig": {
+       "text": "За час до Каза́ни.",
+       "de": "Eine Stunde vor Kasan."
+      },
+      "falsch": [
+       {
+        "text": "За два часа́ до Каза́ни.",
+        "hinweis": "за два часа́ = zwei Stunden. Angesagt war за час – eine Stunde."
+       },
+       {
+        "text": "За час в Каза́ни.",
+        "hinweis": "„Vor Kasan“ heißt до Каза́ни (до + Genitiv). в Каза́ни = in Kasan."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "chai_razdayut",
+    "ru": "Уважа́емые пассажи́ры седьмо́го ваго́на! Проводни́ца разно́сит чай.",
+    "de": "Sehr geehrte Fahrgäste des siebten Wagens! Die Schaffnerin bringt Tee.",
+    "fragen": [
+     {
+      "text": "Что разно́сит проводни́ца?",
+      "de": "Was bringt die Schaffnerin?",
+      "richtig": {
+       "text": "Чай.",
+       "de": "Tee."
+      },
+      "falsch": [
+       {
+        "text": "Бельё.",
+        "hinweis": "Von Bettwäsche war keine Rede. Angesagt war чай – Tee."
+       },
+       {
+        "text": "Биле́ты.",
+        "hinweis": "Fahrkarten kontrolliert sie beim Einsteigen. Angesagt war чай – Tee."
+       }
+      ]
+     },
+     {
+      "text": "В како́м ваго́не разно́сят чай?",
+      "de": "In welchem Wagen wird Tee gebracht?",
+      "richtig": {
+       "text": "В седьмо́м.",
+       "de": "Im siebten."
+      },
+      "falsch": [
+       {
+        "text": "В шесто́м.",
+        "hinweis": "шесто́й = sechster. Angesagt war седьмо́й – der siebte."
+       },
+       {
+        "text": "В седьмо́й.",
+        "hinweis": "ваго́н ist männlich: в седьмо́м ваго́не (Präpositiv)."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

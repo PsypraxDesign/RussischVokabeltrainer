@@ -42,9 +42,12 @@ app = Flask(__name__, static_folder=None)
 # ---------------------------------------------------------------------------
 # Modul-Pruefung
 # ---------------------------------------------------------------------------
-SCHALTER = {"pass", "gepaeck", "zoll", "fahrkarte", "zug", "theke", "kasse", "unterricht", "anprobe"}   # schalter.js
+SCHALTER = {"pass", "gepaeck", "zoll", "fahrkarte", "zug", "theke", "kasse", "unterricht", "anprobe",
+           "tee", "provodnitsa", "sosedi", "klasse"}   # schalter.js (Zug: tee … klasse)
+AUFTRAEGE = {"platz", "verstauen"}   # auftrag.js: Ziele im Zug antippen
 TAFELN = {"fahrplan", "stundenplan"}   # fahrplan.js: Abfahrtstafel / Stundenplan
-STUFEN = {"entdecken", "hoeren", "dialog", "bezahlen", "wo", "etagen", "aufzug", "einkaufen", "rechnen", "literatur", "wege"} | SCHALTER | TAFELN
+STUFEN = {"entdecken", "hoeren", "dialog", "bezahlen", "wo", "etagen", "aufzug", "einkaufen", "rechnen", "literatur", "wege",
+          "durchsagen"} | SCHALTER | TAFELN | AUFTRAEGE
 
 
 def _pflicht(obj, schluessel, typ, ort, fehler):
@@ -111,6 +114,16 @@ def pruefe_modul(ordner: Path):
             wort_ids.add(w.get("id"))
             if innen and w.get("hotspot") not in ids_im_bild:
                 fehler.append(f"{wo}: Klickflaeche '{w.get('hotspot')}' nicht in der Grafik")
+
+    # Drumherum des 3D-Raums (Boden, Wand, Lampe ...): optional, aber wenn, dann vollstaendig
+    umgebung = inhalt.get("umgebung")
+    if umgebung is not None:
+        if not isinstance(umgebung, list):
+            fehler.append(f"{ort}: 'umgebung' muss eine Liste sein")
+        else:
+            for i, u in enumerate(umgebung):
+                for k in ("id", "ru", "de"):
+                    _pflicht(u, k, str, f"{ort} umgebung[{i}]", fehler)
 
     raeume = inhalt.get("raeume")
     if raeume is not None:
@@ -259,6 +272,76 @@ def pruefe_modul(ordner: Path):
             if len(set(texte)) != len(texte):
                 fehler.append(f"{wo}: zwei Antworten sind gleich")
 
+    if "durchsagen" in stufen:      # durchsage.js: Lautsprecher-Durchsagen am Gate (Flughafen)
+        ds = _pflicht(inhalt, "durchsagen", dict, ort, fehler) or {}
+        flug_ids = {f.get("id") for f in ds.get("fluege", [])}
+        if not ds.get("ansagen"):
+            fehler.append(f"{ort}: durchsagen braucht ansagen")
+        for i, a in enumerate(ds.get("ansagen", [])):
+            wo = f"{ort} durchsagen.ansagen[{i}]"
+            if not (a.get("id") and a.get("ru") and a.get("de") and a.get("fragen")):
+                fehler.append(f"{wo}: braucht id, ru, de und fragen")
+            if a.get("flug") and a["flug"] not in flug_ids:
+                fehler.append(f"{wo}: unbekannter Flug '{a['flug']}'")
+            for j, f in enumerate(a.get("fragen", [])):
+                texte = [f.get("richtig", {}).get("text")] + [x.get("text") for x in f.get("falsch", [])]
+                if not (f.get("text") and isinstance(f.get("richtig"), dict) and f.get("falsch")):
+                    fehler.append(f"{wo}.fragen[{j}]: braucht text, richtig und falsch")
+                elif len(set(texte)) != len(texte):
+                    fehler.append(f"{wo}.fragen[{j}]: zwei Antworten sind gleich")
+
+    if AUFTRAEGE & set(stufen):     # auftrag.js: Platz finden / Gepäck verstauen
+        auftrag = _pflicht(inhalt, "auftrag", dict, ort, fehler) or {}
+        ziele = auftrag.get("ziele")
+        if not isinstance(ziele, dict) or not ziele:
+            fehler.append(f"{ort}: auftrag.ziele fehlt oder ist leer")
+            ziele = {}
+        for zid, z in ziele.items():
+            if not zid.startswith("ziel-") or not (isinstance(z, dict) and z.get("ru") and z.get("de")):
+                fehler.append(f"{ort}: auftrag.ziele['{zid}']: id muss mit 'ziel-' beginnen, ru und de fehlen nicht")
+            elif innen and zid not in ids_im_bild:
+                fehler.append(f"{ort}: Ziel '{zid}' hat keine Klickflaeche im Ersatzbild (grafik.innen)")
+        for s in [x for x in stufen if x in AUFTRAEGE]:
+            block = auftrag.get(s)
+            if not isinstance(block, dict):
+                fehler.append(f"{ort}: auftrag.{s} fehlt")
+                continue
+            for k in ("titel", "text"):
+                _pflicht(block, k, str, f"{ort} auftrag.{s}", fehler)
+            aufgaben = block.get("aufgaben")
+            if not isinstance(aufgaben, list) or not aufgaben:
+                fehler.append(f"{ort}: auftrag.{s}.aufgaben ist leer")
+                continue
+            if not isinstance(block.get("runde", 8), int) or block.get("runde", 8) <= 0:
+                fehler.append(f"{ort}: auftrag.{s}.runde muss eine positive Zahl sein")
+            if block.get("ziel_muster") is not None:
+                try:
+                    muster = re.compile(block["ziel_muster"])
+                    if not any(muster.search(z) for z in ziele):
+                        fehler.append(f"{ort}: auftrag.{s}.ziel_muster trifft kein Ziel")
+                except (re.error, TypeError):
+                    fehler.append(f"{ort}: auftrag.{s}.ziel_muster ist keine gueltige Regex")
+            ids = set()
+            for i, a in enumerate(aufgaben):
+                wo = f"{ort} auftrag.{s}.aufgaben[{i}]"
+                if not isinstance(a, dict):
+                    fehler.append(f"{wo}: kein Objekt")
+                    continue
+                for k in ("id", "ru", "de", "ziel"):
+                    _pflicht(a, k, str, wo, fehler)
+                if a.get("id") in ids:
+                    fehler.append(f"{wo}: id '{a.get('id')}' kommt doppelt vor")
+                ids.add(a.get("id"))
+                if a.get("ziel") and a["ziel"] not in ziele:
+                    fehler.append(f"{wo}: Ziel '{a['ziel']}' steht nicht in auftrag.ziele")
+                for zid in (a.get("falsch") or {}):
+                    if zid.startswith("ziel-") and zid not in ziele:
+                        fehler.append(f"{wo}: falsch['{zid}'] ist kein bekanntes Ziel")
+                if a.get("danach") is not None and not (isinstance(a["danach"], dict) and a["danach"].get("ru") and a["danach"].get("de")):
+                    fehler.append(f"{wo}: danach braucht ru und de")
+                if not a.get("hinweis"):
+                    fehler.append(f"{wo}: 'hinweis' fehlt")
+
     info = {
         "id": name,
         "titel": modul.get("titel"),
@@ -271,6 +354,7 @@ def pruefe_modul(ordner: Path):
         "grafik": grafik,
         "farbe": modul.get("farbe"),
         "breite": modul.get("breite"),
+        "in_stadt": modul.get("in_stadt", True) is not False,     # false: kein Haus in der 3D-Stadt (Zug)
     }
     return info, fehler
 

@@ -8,10 +8,11 @@
     const G = window.Gorod = { bausteine: {}, stand: {}, module: [], inhalte: {} };
     const $ = (sel, root = document) => root.querySelector(sel);
 
-    const STUFEN_TITEL = { entdecken: 'Entdecken', hoeren: 'Hören & Zeigen', dialog: 'Bestellen', bezahlen: 'Bezahlen', wo: 'Wo ist das?', etagen: 'Stockwerke', aufzug: 'Aufzug', pass: 'Passkontrolle', gepaeck: 'Gepäck', zoll: 'Zoll',
+    const STUFEN_TITEL = { entdecken: 'Entdecken', hoeren: 'Hören & Zeigen', dialog: 'Bestellen', bezahlen: 'Bezahlen', wo: 'Wo ist das?', etagen: 'Stockwerke', aufzug: 'Aufzug', pass: 'Passkontrolle', gepaeck: 'Gepäck', zoll: 'Zoll', durchsagen: 'Durchsagen',
         fahrplan: 'Abfahrtstafel', fahrkarte: 'Fahrkarte', zug: 'Im Zug',
         einkaufen: 'Einkaufen', theke: 'Theke', kasse: 'Kasse', stundenplan: 'Stundenplan', unterricht: 'Im Unterricht', anprobe: 'Anprobe',
-        rechnen: 'Mathe', literatur: 'Literatur', wege: 'Gehen & Fahren' };
+        rechnen: 'Mathe', literatur: 'Literatur', wege: 'Gehen & Fahren',
+        platz: 'Platz finden', verstauen: 'Gepäck verstauen', tee: 'Tee bestellen', provodnitsa: 'Schaffnerin', sosedi: 'Mitreisende', klasse: 'Zugklassen' };
     const START_GELD = { 1000: 1, 500: 2, 100: 4, 50: 2, 10: 10 };
     // Noch nicht gebaute Gebäude — als Ausblick auf der Straße
     const BALD = [
@@ -46,14 +47,20 @@
     function wortHtml(wort, [grund, de, form]) {
         const gleich = flachWort(grund) === flachWort(wort);
         const [f, tipp] = formUndTipp(form);
-        return `<div class="gb-kopf"><span class="ru">${G.esc(wort)}</span><span class="gb-titel gb-de">${G.esc(de)}</span></div>
+        // Zuerst und groß die schlichte Übersetzung, darunter klein Grundform und Form
+        return `<div class="gb-kopf"><span class="ru">${G.esc(wort)}</span></div>
+          <div class="gb-ueb">${G.esc(de)}</div>
           <p class="gb-wort">${gleich ? '' : `Grundform <b class="ru">${G.esc(grund)}</b> · `}${G.esc(f)}</p>
           ${tipp ? `<p class="gb-tipp">Tipp: ${G.esc(tipp)}</p>` : ''}`;
     }
     function stelleHtml(t) {
         const woerter = t.text.split(WORT_RE).filter((w, i) => i % 2 && wortEintrag(w));
-        return `<div class="gb-kopf"><span class="ru">${G.esc(t.text)}</span>${t.titel ? `<span class="gb-titel">${G.esc(t.titel)}</span>` : ''}</div>
-          ${G.esc(t.erkl).split('\n').map(z => `<p>${z}</p>`).join('')}
+        // Zuerst und groß die schlichte Übersetzung (Wort für Wort aus dem Wörterbuch), erst darunter die Regel
+        const ueb = woerter.map(w => wortEintrag(w)[1]).join(' · ');
+        return `<div class="gb-kopf"><span class="ru">${G.esc(t.text)}</span></div>
+          ${ueb ? `<div class="gb-ueb">${G.esc(ueb)}</div>` : ''}
+          ${t.titel ? `<div class="gb-regel">Grammatik: ${G.esc(t.titel)}</div>` : ''}
+          <div class="gb-erkl">${G.esc(t.erkl).split('\n').map(z => `<p>${z}</p>`).join('')}</div>
           ${woerter.length ? `<div class="gb-woerter">${woerter.map(w => {
               const [, de, form] = wortEintrag(w);
               return `<span><b class="ru">${G.esc(w)}</b> ${G.esc(de)} <i>${G.esc(formUndTipp(form)[0])}</i></span>`;
@@ -64,13 +71,20 @@
         box.innerHTML = '';
         box.hidden = true;
         let antippbar = false;
+        const zu = () => {
+            if (box._aktiv) box._aktiv.classList.remove('aktiv');
+            box.hidden = true;
+            box._aktiv = null;
+        };
         const umschalten = (el, html, vorlesen) => {
             const offen = el.classList.contains('aktiv');
             if (box._aktiv) box._aktiv.classList.remove('aktiv');   // mehrere Sätze, ein Erklärfeld
-            if (offen) { box.hidden = true; box._aktiv = null; return; }
+            if (offen) { zu(); return; }
             el.classList.add('aktiv');
             box._aktiv = el;
-            box.innerHTML = html;
+            box.innerHTML = `<button type="button" class="gram-zu" title="Erklärung schließen" aria-label="Erklärung schließen">×</button>${html}`;
+            // stopPropagation: Die Zeile im Gespräch spielt sonst den ganzen Satz ab
+            box.querySelector('.gram-zu').addEventListener('click', (e) => { e.stopPropagation(); zu(); el.focus(); });
             box.hidden = false;
             if (sage) sage(vorlesen);
         };
@@ -101,6 +115,16 @@
             ziel.appendChild(s);
         });
         return antippbar;
+    };
+
+    // Hinweis zu einer falschen Antwort: zuerst und hervorgehoben, was die gewählte Antwort schlicht heißt
+    // (wenn sie eine Übersetzung hat), erst darunter die Erklärung
+    // Fehlt der Antwort eine Übersetzung, steht dort Wort für Wort, was das Wörterbuch kennt.
+    G.wortFuerWort = (ru) => String(ru || '').split(WORT_RE).filter((w, i) => i % 2).map(w => { const e = wortEintrag(w); return e ? e[1] : '…'; }).join(' · ');
+    G.hinweisHtml = (text, ru, de) => {
+        const wfw = !de && ru && WORT_RE.test(ru) ? G.wortFuerWort(ru) : '';
+        const ueb = de || (/[^…· ]/.test(wfw) ? wfw : '');
+        return (ueb ? `<div class="hk-ueb"><span class="ru">${G.esc(ru || '')}</span> <b>${G.esc(ueb)}</b>${de ? '' : ' <small>Wort für Wort</small>'}</div>` : '') + `<div class="hk-text">${G.esc(text || '')}</div>`;
     };
 
     // Erklärfeld zu einer Frage schließen (wenn die Frage verdeckt wird)
@@ -263,10 +287,13 @@
     // -----------------------------------------------------------------
     let aufraeumen = null;     // Aufräumen der laufenden Stufe
     let aktuellesModul = null;
+    let aktuelleStufe = null;
+    let raum3d = null;         // begehbarer 3D-Raum des Moduls (raum3d.js), sonst null = gezeichnetes Bild
 
     function ansicht(name) {
-        // Die 3D-Stadt räumt auf, sobald man sie verlässt
+        // Die 3D-Stadt räumt auf, sobald man sie verlässt – ebenso der 3D-Raum eines Moduls
         if (name !== 'stadt3d' && G.beende3D) G.beende3D();
+        if (name !== 'modul' && G.raum3d) { G.raum3d.schliesse(); raum3d = null; }
         document.body.dataset.ansicht = name;
         $('#zur-karte').hidden = name === 'stadt';
         // Wer aus der 3D-Stadt ins Haus ging, kommt dorthin zurück
@@ -376,6 +403,8 @@
     // ---------------- Modul-Ansicht ----------------
     async function zeigeModul(id, stufe, tonWeiter = false) {
         beendeStufe(!tonWeiter);
+        if (G.raum3d) G.raum3d.schliesse();
+        raum3d = null;
         const m = G.module.find(x => x.id === id);
         const inhalt = G.inhalte[id];
         aktuellesModul = m;
@@ -384,7 +413,7 @@
         <section class="modul" style="--akzent:${m.farbe || 'var(--terrakotta)'}">
           <div class="modul-kopf">
             <h1><span class="ru">${m.titel.ru}</span><span class="de">${m.titel.de}</span></h1>
-            <ol class="stufen">${m.stufen.map((s, i) =>
+            <ol class="stufen${m.stufen.length > 8 ? ' viele' : ''}">${m.stufen.map((s, i) =>
                 `<li><button data-stufe="${s}"><span class="nr">${i + 1}</span>${(m.stufen_titel || {})[s] || STUFEN_TITEL[s] || s}</button></li>`).join('')}</ol>
           </div>
           <div class="modul-buehne">
@@ -402,9 +431,26 @@
         svg.dataset.voll = svg.getAttribute('viewBox');
         kreidetafel(inhalt);
         if (inhalt.raeume) raumNamen(svg, inhalt.raeume);
+        // Module mit 3D-Raum: statt des Bildes ein Raum zum Herumlaufen (abschaltbar; das Bild bleibt als Ersatz)
+        if (G.raum3d && G.raum3d.kann(m)) {
+            if (G.raum3d.an(m)) {
+                const r = await G.raum3d.oeffne(m, $('#szene'), inhalt);
+                if (aktuellesModul !== m || !$('#szene')) { if (r) r.ende(); return; }     // inzwischen weggeklickt
+                raum3d = r;
+            } else {
+                const k = document.createElement('button');
+                k.className = 's3-knopf zu-3d';
+                k.textContent = '🧊 3D';
+                k.title = 'Zum begehbaren Raum wechseln';
+                k.addEventListener('click', () => { G.stand.raum3d_aus = false; G.speichern(); G.modulNeu(); });
+                $('#szene').appendChild(k);
+            }
+        }
         document.querySelectorAll('.stufen button').forEach(b => b.addEventListener('click', () => starteStufe(b.dataset.stufe)));
         starteStufe(stufe || m.stufen[0], !tonWeiter);
     }
+    // Modul neu aufbauen und bei der laufenden Stufe bleiben (Wechsel zwischen Bild und 3D-Raum)
+    G.modulNeu = () => { if (aktuellesModul) zeigeModul(aktuellesModul.id, aktuelleStufe); };
 
     // Preise auf die Kreidetafel schreiben — eine Quelle: inhalt.json.
     // inhalt.tafel bestimmt Überschrift und welche Arten draufpassen.
@@ -530,7 +576,7 @@
         const baustein = G.bausteine[stufe];
         document.querySelectorAll('.stufen button').forEach(b => b.classList.toggle('aktiv', b.dataset.stufe === stufe));
         const szene = $('#szene svg');
-        szene.querySelectorAll('.hotspot, .raum').forEach(h => h.classList.remove('gewaehlt', 'richtig', 'falsch', 'tipp', 'aktiv'));
+        szene.querySelectorAll('.hotspot, .raum').forEach(h => h.classList.remove('gewaehlt', 'richtig', 'falsch', 'tipp', 'aktiv', 'ziel-aus'));
         // Jede Stufe beginnt in der Gesamtansicht
         zoomToken++;
         szene.setAttribute('viewBox', szene.dataset.voll);
@@ -539,7 +585,9 @@
         $('#blase').hidden = true;
         $('#blase-gram').hidden = true;
         if (!baustein) { $('#tafel').innerHTML = `<p>Baustein „${G.esc(stufe)}“ fehlt.</p>`; return; }
+        aktuelleStufe = stufe;
         const { ctx, loesen } = erzeugeKontext(m, stufe);
+        if (raum3d) raum3d.stufe(stufe, $('#szene').classList.contains('klickbar'), !!baustein.ziele);
         const eigenes = baustein.start(ctx);
         // Die Stufe räumt ihres auf, der Kern löst den Klick-Empfang im Bild
         aufraeumen = () => { if (typeof eigenes === 'function') eigenes(); loesen(); };
@@ -563,14 +611,23 @@
             zuStufe: (s) => starteStufe(s),
             // Stufenleiste zeigt, wo man gerade ist (z. B. Bezahlen mitten im Dialog)
             stufeMarkieren: (s) => document.querySelectorAll('.stufen button').forEach(b => b.classList.toggle('aktiv', b.dataset.stufe === s)),
+            raum3d,                 // 3D-Raum des Moduls oder null – für Bewegung im Raum (Korb, Kassenband)
             markiere(hsId, klasse, dauer) {
+                if (raum3d) { raum3d.markiere(hsId, klasse, dauer); return; }
                 const el = svg.getElementById ? svg.getElementById(hsId) : svg.querySelector('#' + hsId);
                 if (!el) return;
                 el.classList.add(klasse);
                 if (klasse === 'tipp') tippRahmen(svg, el);
                 if (dauer) setTimeout(() => el.classList.remove(klasse), dauer);
             },
+            // Knopf „Hinführen“: im 3D-Raum hingehen, hinschauen, Pfeil setzen; im Bild Rahmen mit Pfeil
+            fuehreZu(id) {
+                if (raum3d) return raum3d.fuehreZu(id);
+                ctx.markiere(id, 'tipp');
+                return true;
+            },
             entmarkiere(klasse) {
+                if (raum3d) { raum3d.entmarkiere(klasse); return; }
                 svg.querySelectorAll('.' + klasse).forEach(e => e.classList.remove(klasse));
                 if (klasse === 'tipp') svg.querySelectorAll('.tipp-rahmen').forEach(r => r.remove());
             },
@@ -588,8 +645,13 @@
                 G.satz(b.querySelector('.ru'), text, { box: $('#blase-gram'), stimme: figur && figur.stimme });
                 b.hidden = false;
                 b.classList.remove('auf'); void b.offsetWidth; b.classList.add('auf');
+                // Im 3D-Raum hängt die Blase am Kopf der Figur und wandert mit, wenn man sich umschaut
+                if (raum3d) {
+                    const figuren = ((G.inhalte[m.id].reise || G.inhalte[m.id].dialog || {}).figuren) || {};
+                    raum3d.blaseAn(b, Object.keys(figuren).find(k => figuren[k] === figur));
+                }
             },
-            blaseWeg() { $('#blase').hidden = true; $('#blase-gram').hidden = true; },
+            blaseWeg() { $('#blase').hidden = true; $('#blase-gram').hidden = true; if (raum3d) raum3d.blaseWeg(); },
 
             // Räume (Module mit inhalt.raeume): Zoom in ein Zimmer und zurück
             raeume: G.inhalte[m.id].raeume || [],
@@ -604,6 +666,12 @@
                 $('#ganzes').hidden = !id || !ctx.ganzesErlaubt;
                 const r = ctx.raeume.find(x => x.id === id);
                 await zoome(svg, zielAnsicht(svg, r && r.ansicht));
+            },
+            // Auftrags-Stufe: nur diese Ziele (ids) sind aktiv – im Raum und im Ersatzbild
+            zieleSetzen(ids) {
+                const set = new Set(ids);
+                svg.querySelectorAll('.hotspot.ziel').forEach(e => e.classList.toggle('ziel-aus', !set.has(e.id)));
+                if (raum3d) raum3d.zieleSetzen(ids);
             },
             namenZeigen(an) { svg.classList.toggle('namen-an', !!an); },
             raumVon(wort) { return ctx.raeume.find(r => r.id === wort.raum); }
@@ -621,6 +689,8 @@
                 }
             }
             const hs = e.target.closest('.hotspot');
+            if (hs && hs.classList.contains('ziel-aus')) return;
+            if (hs && hs.classList.contains('ziel') !== !!(G.bausteine[stufe] || {}).ziele) return;     // Ziele zählen nur in Auftrags-Stufen, dort sonst nichts
             if (hs && ctx.beiKlick) ctx.beiKlick(hs.id, e);
         };
         const ganzes = () => (ctx.beiGanzes ? ctx.beiGanzes() : ctx.zuRaum(null));
@@ -628,10 +698,17 @@
         $('#ganzes').addEventListener('click', ganzes);
         // Bausteine, in denen man ins Bild tippt, melden sich mit klickbar: true
         szeneBox.classList.toggle('klickbar', stufe === 'entdecken' || stufe === 'hoeren' || !!(G.bausteine[stufe] || {}).klickbar);
+        // Auftrags-Stufen (Baustein-Eigenschaft ziele: true): im Bild zählen nur die Flächen `.hotspot.ziel`
+        szeneBox.classList.toggle('ziele-an', !!(G.bausteine[stufe] || {}).ziele);
+        // Im 3D-Raum meldet der Raum, welche Klickfläche getroffen wurde
+        if (raum3d) raum3d.beiKlick = (hsId, e, auch) => { if (ctx.beiKlick) ctx.beiKlick(hsId, e, auch); };
+        // … und welches Drumherum (Boden, Wand, Lampe …): die Stufe zeigt dazu die Wortkarte
+        if (raum3d) raum3d.beiName = (name, boden) => (ctx.beiName ? ctx.beiName(name, boden) : undefined);
         const loesen = () => {
             svg.removeEventListener('click', klick);
             $('#ganzes').removeEventListener('click', ganzes);
-            ctx.beiKlick = null; ctx.beiRaum = null;
+            ctx.beiKlick = null; ctx.beiRaum = null; ctx.beiName = null;
+            if (raum3d) { raum3d.beiKlick = null; raum3d.beiName = null; }
         };
         return { ctx, loesen };
     }

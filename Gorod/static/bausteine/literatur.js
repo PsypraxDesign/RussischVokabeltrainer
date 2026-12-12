@@ -4,34 +4,67 @@
 // lässt sich antippen – nochmal hören und auf Deutsch sehen. Danach Fragen zum Text.
 //
 // Nutzt aus inhalt.json: literatur { stimme, texte[] }
-// Text:  id, titel, autor, jahr, bild (repka | lukomorye | vorona | parus), hinweis,
+// Text:  id, titel, autor, jahr, bild (prestuplenie | karamazovy | karenina | voina | otcy | geroi | master), hinweis,
 //        zeilen [{ru, de}], fragen [{text, de, zeile?, richtig {text, de}, falsch [{text, hinweis}]}]
 
 (function () {
     // Kleine Zeichnungen fürs Buch (viewBox 0 0 200 200)
     const BILDER = {
-        repka: `<rect y="150" width="200" height="50" fill="#8a5a3a"/>
-            <path d="M100 60 Q70 40 60 70 M100 60 Q100 30 115 45 M100 60 Q130 40 140 70" stroke="#3f8f5f" stroke-width="8" fill="none" stroke-linecap="round"/>
-            <path d="M100 60 Q60 80 65 120 Q70 160 100 175 Q130 160 135 120 Q140 80 100 60Z" fill="#f2d046" stroke="#c9a42c" stroke-width="3"/>
-            <g><circle cx="30" cy="112" r="9" fill="#f2c7a6"/><rect x="22" y="121" width="16" height="28" rx="5" fill="#5d7f96"/></g>
-            <g><circle cx="14" cy="122" r="8" fill="#f2c7a6"/><rect x="7" y="130" width="14" height="20" rx="5" fill="#c8553d"/></g>
-            <g><circle cx="178" cy="138" r="5" fill="#9aa1a7"/><path d="M182 140 Q192 142 196 136" stroke="#9aa1a7" stroke-width="2" fill="none"/></g>`,
-        lukomorye: `<rect width="200" height="200" fill="#dff0f6"/><path d="M0 160 Q50 150 100 162 T200 158 V200 H0Z" fill="#6fa8d6"/>
-            <rect x="92" y="90" width="18" height="90" fill="#7a4a2b"/>
-            <circle cx="100" cy="70" r="46" fill="#4f8f46"/><circle cx="70" cy="88" r="28" fill="#5f9a4e"/><circle cx="132" cy="86" r="30" fill="#5f9a4e"/>
-            <ellipse cx="101" cy="132" rx="22" ry="8" fill="none" stroke="#e2b43c" stroke-width="4" stroke-dasharray="6 3"/>
-            <g fill="#2a2a2a"><ellipse cx="128" cy="126" rx="10" ry="7"/><circle cx="137" cy="118" r="6"/><path d="M134 113 l2 -6 l3 5 M139 113 l3 -5 l1 6"/><path d="M118 126 Q110 118 114 110" stroke="#2a2a2a" stroke-width="3" fill="none"/></g>`,
-        vorona: `<rect width="200" height="200" fill="#e3f0f4"/><rect y="170" width="200" height="30" fill="#8fbf6a"/>
-            <path d="M60 20 L20 120 H100 Z M60 60 L10 170 H110 Z" fill="#2f6b4f"/><rect x="54" y="165" width="12" height="15" fill="#7a4a2b"/>
-            <g><ellipse cx="78" cy="78" rx="14" ry="10" fill="#2a2a2a"/><circle cx="90" cy="70" r="7" fill="#2a2a2a"/><path d="M96 70 L106 73 L96 75Z" fill="#3a3a3a"/>
-            <path d="M101 73 L110 77 L104 81 Z" fill="#f2c14e"/></g>
-            <g><path d="M120 170 Q125 140 150 140 Q172 140 176 160 L176 170Z" fill="#e07b39"/><path d="M172 150 L190 135 L184 156Z" fill="#e07b39"/>
-            <path d="M120 165 Q100 160 96 146" stroke="#e07b39" stroke-width="8" fill="none" stroke-linecap="round"/><circle cx="182" cy="146" r="2" fill="#2a2a2a"/></g>`,
-        parus: `<rect width="200" height="200" fill="#e8eef2"/><circle cx="150" cy="50" r="20" fill="#f6f2e6" opacity="0.9"/>
-            <rect y="120" width="200" height="80" fill="#6fa8d6"/><path d="M0 140 Q25 134 50 140 T100 140 T150 140 T200 140" stroke="#fff" stroke-width="2" fill="none" opacity="0.6"/>
-            <path d="M100 40 L100 118 L60 118 Z" fill="#fbfbfb" stroke="#c9d3d9" stroke-width="2"/><path d="M104 60 L104 118 L132 118 Z" fill="#f3f3f3"/>
-            <path d="M60 120 H140 L128 132 H72 Z" fill="#7a4a2b"/>
-            <rect width="200" height="200" fill="#ffffff" opacity="0.18"/>`
+        // Petersburger Dachkammer: gelbe Wände, schräge Decke, Fenster mit Kuppel, Kerze, Beil an der Wand
+        prestuplenie: `<rect width="200" height="200" fill="#d9c27a"/><path d="M0 0 H200 V40 L0 95 Z" fill="#b89b55"/>
+            <rect x="120" y="58" width="56" height="62" fill="#9fb3c4" stroke="#6b5530" stroke-width="5"/>
+            <path d="M126 120 V104 Q140 92 154 104 V120Z" fill="#5d6f7c"/><path d="M140 80 Q132 90 134 98 H146 Q148 90 140 80Z" fill="#c9a42c"/>
+            <path d="M148 58 V120 M120 89 H176" stroke="#6b5530" stroke-width="3"/>
+            <rect y="160" width="200" height="40" fill="#7a5a36"/><rect x="20" y="128" width="70" height="34" rx="3" fill="#6b4a2b"/><rect x="24" y="118" width="62" height="12" rx="4" fill="#a7a08a"/>
+            <rect x="150" y="140" width="6" height="22" fill="#efe6cc"/><path d="M153 131 q-5 6 0 9 q5 -3 0 -9Z" fill="#f2b33d"/>
+            <g transform="rotate(-20 60 70)"><rect x="57" y="52" width="6" height="52" rx="2" fill="#8a5a3a"/><path d="M52 52 H72 Q76 62 72 70 H63 V52Z" fill="#8f979c"/></g>`,
+        // drei Brüder vor dem Kloster
+        karamazovy: `<rect width="200" height="200" fill="#e9e4d6"/><rect y="160" width="200" height="40" fill="#9db37a"/>
+            <rect x="60" y="70" width="80" height="92" fill="#f4efe2" stroke="#c9bfa6" stroke-width="2"/><rect x="68" y="124" width="20" height="38" rx="10" fill="#7a4a2b"/><rect x="112" y="92" width="12" height="16" rx="6" fill="#9fb3c4"/>
+            <rect x="94" y="44" width="12" height="28" fill="#f4efe2" stroke="#c9bfa6" stroke-width="1.5"/><path d="M100 22 Q86 36 92 46 H108 Q114 36 100 22Z" fill="#3f6fa8"/><path d="M100 8 V22 M95 13 H105" stroke="#c9a42c" stroke-width="2"/>
+            <g><circle cx="30" cy="132" r="9" fill="#f2c7a6"/><rect x="21" y="141" width="18" height="34" rx="6" fill="#a63d3d"/></g>
+            <g><circle cx="170" cy="130" r="9" fill="#f2c7a6"/><rect x="161" y="139" width="18" height="36" rx="6" fill="#3d4f63"/><rect x="164" y="125" width="12" height="3" fill="#2a2a2a"/></g>
+            <g><circle cx="106" cy="138" r="8" fill="#f2c7a6"/><path d="M98 134 Q106 124 114 134Z" fill="#2a2a2a"/><path d="M95 180 L99 147 H113 L117 180Z" fill="#2a2a2a"/></g>`,
+        // Bahnsteig im Schnee, Dampflok, Frau mit rotem Täschchen
+        karenina: `<rect width="200" height="200" fill="#dfe6ec"/><rect y="150" width="200" height="50" fill="#f6f7f9"/><rect y="146" width="200" height="6" fill="#8a9097"/>
+            <g fill="#2f3438"><rect x="70" y="96" width="110" height="46" rx="6"/><rect x="150" y="76" width="30" height="30"/><rect x="82" y="72" width="14" height="26"/>
+            <circle cx="96" cy="146" r="12"/><circle cx="130" cy="146" r="12"/><circle cx="164" cy="146" r="12"/></g>
+            <circle cx="72" cy="119" r="7" fill="#f2d046"/><path d="M89 70 Q80 50 96 44 Q92 30 112 30 Q120 16 140 24" stroke="#fff" stroke-width="12" fill="none" stroke-linecap="round" opacity=".85"/>
+            <g><circle cx="34" cy="104" r="8" fill="#f2c7a6"/><path d="M24 98 Q34 86 44 98Z" fill="#2a2a2a"/><path d="M22 150 L28 114 H40 L46 150Z" fill="#3d3550"/><rect x="42" y="128" width="9" height="8" rx="2" fill="#c8382d"/></g>
+            <g fill="#fff"><circle cx="20" cy="30" r="2"/><circle cx="60" cy="50" r="2"/><circle cx="40" cy="70" r="1.6"/><circle cx="180" cy="40" r="2"/><circle cx="150" cy="60" r="1.6"/></g>`,
+        // Moskau brennt 1812
+        voina: `<rect width="200" height="200" fill="#3b2a2e"/><path d="M0 40 Q40 10 90 30 Q130 0 200 30 V90 H0Z" fill="#6a4a4a" opacity=".7"/>
+            <g fill="#f08a2c"><path d="M14 124 Q20 92 30 108 Q36 84 46 106 Q52 94 58 124Z"/><path d="M116 124 Q124 84 134 106 Q142 76 150 104 Q158 90 166 124Z"/><path d="M62 124 Q70 100 76 112 Q82 98 88 124Z"/></g>
+            <g fill="#f6d046"><path d="M24 124 Q30 104 36 114 Q40 104 46 124Z"/><path d="M128 124 Q134 100 142 112 Q148 100 154 124Z"/></g>
+            <g fill="#2a1e1e"><rect x="0" y="122" width="200" height="78"/><rect x="30" y="98" width="22" height="26"/><path d="M41 74 Q30 88 34 98 H48 Q52 88 41 74Z"/>
+            <rect x="88" y="82" width="26" height="42"/><path d="M101 52 Q86 70 91 82 H111 Q116 70 101 52Z"/><rect x="146" y="102" width="20" height="22"/><path d="M156 82 Q146 94 149 102 H163 Q166 94 156 82Z"/></g>
+            <g fill="#f2b33d"><rect x="22" y="138" width="8" height="10"/><rect x="60" y="142" width="8" height="10"/><rect x="104" y="138" width="8" height="10"/><rect x="160" y="142" width="8" height="10"/></g>`,
+        // Gutshaus, Birke, Frosch
+        otcy: `<rect width="200" height="200" fill="#e3f0f4"/><rect y="140" width="200" height="60" fill="#8fbf6a"/>
+            <rect x="70" y="86" width="100" height="56" fill="#f2e6c9"/><path d="M62 88 L120 58 L178 88Z" fill="#7e9b6e"/>
+            <g fill="#fbfbfb"><rect x="98" y="94" width="6" height="48"/><rect x="112" y="94" width="6" height="48"/><rect x="126" y="94" width="6" height="48"/><rect x="140" y="94" width="6" height="48"/></g>
+            <rect x="80" y="100" width="10" height="14" fill="#6fa8d6"/><rect x="152" y="100" width="10" height="14" fill="#6fa8d6"/>
+            <rect x="30" y="50" width="8" height="96" fill="#f6f6f2"/><g fill="#2a2a2a"><rect x="30" y="70" width="5" height="2"/><rect x="33" y="96" width="5" height="2"/><rect x="30" y="120" width="5" height="2"/></g>
+            <circle cx="34" cy="48" r="22" fill="#9dc46a"/><circle cx="20" cy="66" r="14" fill="#8fbf5a"/><circle cx="48" cy="64" r="14" fill="#8fbf5a"/>
+            <g><ellipse cx="150" cy="178" rx="20" ry="11" fill="#4f9a3e"/><circle cx="141" cy="168" r="5" fill="#4f9a3e"/><circle cx="159" cy="168" r="5" fill="#4f9a3e"/>
+            <circle cx="141" cy="167" r="2.2" fill="#fff"/><circle cx="159" cy="167" r="2.2" fill="#fff"/><circle cx="141" cy="167" r="1" fill="#2a2a2a"/><circle cx="159" cy="167" r="1" fill="#2a2a2a"/>
+            <path d="M143 182 Q150 186 157 182" stroke="#2f6b2a" stroke-width="2" fill="none"/></g>`,
+        // Kaukasus mit Reiter
+        geroi: `<rect width="200" height="200" fill="#f4e3c8"/><circle cx="160" cy="44" r="16" fill="#f6c25a"/>
+            <path d="M0 130 L46 52 L78 104 L112 36 L156 110 L176 80 L200 120 V200 H0Z" fill="#7d8aa3"/>
+            <path d="M46 52 L36 70 L46 66 L56 70Z M112 36 L98 60 L112 54 L126 60Z M176 80 L169 92 L178 89 L184 94Z" fill="#fbfbfb"/>
+            <path d="M0 150 Q60 130 120 148 T200 140 V200 H0Z" fill="#6f9a5a"/>
+            <g fill="#2a2a2a"><path d="M70 168 Q74 154 92 154 Q108 154 112 160 L120 152 L124 156 L116 168 Z"/><rect x="74" y="166" width="4" height="16"/><rect x="84" y="166" width="4" height="16"/><rect x="102" y="166" width="4" height="16"/><rect x="110" y="166" width="4" height="16"/>
+            <rect x="88" y="136" width="10" height="20" rx="3"/><circle cx="93" cy="131" r="6"/><rect x="86" y="124" width="14" height="4"/></g>
+            <path d="M70 160 Q62 164 64 174" stroke="#2a2a2a" stroke-width="4" fill="none"/>`,
+        // Mondnacht über Moskau, schwarzer Kater, fliegende Manuskriptseiten
+        master: `<rect width="200" height="200" fill="#1f2a44"/><circle cx="140" cy="56" r="30" fill="#f6efc9"/><circle cx="150" cy="50" r="5" fill="#e6dcae"/>
+            <g fill="#fff"><circle cx="30" cy="30" r="1.5"/><circle cx="70" cy="18" r="1.2"/><circle cx="96" cy="44" r="1.5"/><circle cx="182" cy="110" r="1.2"/><circle cx="20" cy="80" r="1.2"/></g>
+            <g fill="#141b2e"><rect y="150" width="200" height="50"/><rect x="0" y="128" width="40" height="24"/><rect x="150" y="120" width="50" height="32"/><path d="M64 150 V112 H84 V150Z"/><path d="M74 86 Q62 102 66 112 H82 Q86 102 74 86Z"/></g>
+            <g fill="#0b0b0b"><ellipse cx="118" cy="146" rx="22" ry="16"/><circle cx="134" cy="124" r="13"/><path d="M124 116 L126 102 L133 113Z M136 112 L144 102 L144 117Z"/></g>
+            <path d="M98 150 Q82 146 86 130" stroke="#0b0b0b" stroke-width="6" fill="none" stroke-linecap="round"/>
+            <circle cx="130" cy="122" r="2.6" fill="#f2c14e"/><circle cx="139" cy="122" r="2.6" fill="#f2c14e"/>
+            <g fill="#fbf6ea" stroke="#c9bfa6" stroke-width="1"><rect x="30" y="56" width="18" height="24" transform="rotate(-18 39 68)"/><rect x="52" y="34" width="16" height="22" transform="rotate(14 60 45)"/><rect x="88" y="72" width="16" height="22" transform="rotate(-8 96 83)"/></g>`
     };
 
     Gorod.bausteine.literatur = {
@@ -78,6 +111,7 @@
                     if (token !== liestToken || !laufend) return;
                     zeilen.forEach(x => x.classList.remove('liest'));
                     z.classList.add('da', 'liest');
+                    z.scrollIntoView({ block: 'nearest', behavior: 'smooth' });   // lange Texte: Buchseite scrollt mit
                     await ctx.sage(text.zeilen[z.dataset.n].ru, stimme);
                     await G.pause(350);
                 }
@@ -195,7 +229,7 @@
                 knopf.classList.add('daneben');
                 knopf.disabled = true;
                 rm.className = 'rueckmeldung schlecht';
-                rm.textContent = o.hinweis;
+                rm.innerHTML = Gorod.hinweisHtml(o.hinweis, o.text, o.de);
             }
 
             function ende() {
@@ -211,7 +245,7 @@
                   <div class="ergebnis">
                     <div class="sterne">${G.sterne(sterne)}</div>
                     <p><strong>${richtig} von ${n}</strong> auf Anhieb richtig.</p>
-                    <p class="klein">Gelesen: ${(ctx.stand.literatur_gelesen || []).length} von ${daten.texte.length} Texten.</p>
+                    <p class="klein">Gelesen: ${daten.texte.filter(t => (ctx.stand.literatur_gelesen || []).includes(t.id)).length} von ${daten.texte.length} Texten.</p>
                     <div class="knopf-reihe">
                       <button class="knopf-zweit" id="nochmal-text">↻ Noch einmal</button>
                       <button class="knopf-haupt" id="naechster">Nächster Text <span>→</span></button>

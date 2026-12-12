@@ -14,7 +14,7 @@ zhenskaya (Damenmode im GUM), muzhskaya (Herrenmode im GUM; 31.10. von zwei Agen
   Geldbörse, Zurück-Sperre), `stimmen.js`, `zahlwort.js`, `kern.css`.
 - `static/bausteine/` = Lernformen, von allen Modulen genutzt:
   `entdecken` (Wimmelbild), `hoeren` (Hören & Zeigen), `dialog`, `bezahlen`, `wo`,
-  `etagen`, `aufzug`, `schalter` (Stufen `pass`/`gepaeck`/`zoll` am Flughafen, `fahrkarte`/`zug`
+  `etagen`, `aufzug`, `durchsage` (Lautsprecher-Durchsagen am Flughafen), `schalter` (Stufen `pass`/`gepaeck`/`zoll` am Flughafen, `fahrkarte`/`zug`
   am Bahnhof, `theke`/`kasse` im Supermarkt und in der Mode, `anprobe` in der Herrenmode), `fahrplan` (Abfahrtstafel, auch `stundenplan`), `einkaufen` (Einkaufszettel / Ranzen packen),
   Schalter-Stufe `unterricht`, `rechnen` (Mathe), `literatur` (Buch mit Vorlesen) – alle Schule.
   `wege` (Gehen & Fahren: идти́/ходи́ть/е́хать/е́здить/пойти́ mit bewegter Szene, Inhalt aus `werkzeuge/wege.py`) – Bahnhof.
@@ -35,6 +35,42 @@ zhenskaya (Damenmode im GUM), muzhskaya (Herrenmode im GUM; 31.10. von zwei Agen
   Vor der Kremlmauer das Lenin-Mausoleum mit Geschichtsstunde (Zeitleiste + Quiz, Inhalt in `GESCHICHTE`,
   bestes Ergebnis in `stand.stadt3d.geschichte`). Namenstafeln an den historischen Bauten (`tafelAn`, antippen = vorlesen). Ortsanzeige über `ORTE` (на/в + Präpositiv). Bauplätze und eigens gestaltete Häuser stehen in
   `PLAETZE` / `BAUER`; ein neues Modul bekommt automatisch ein einfaches Haus in seiner Farbe in Kitai-Gorod.
+  Seit 06.12.: Ziegel-, Pflaster- und Fassadenbilder (alle gemalt, keine Bilddateien), Himmelskuppel, Lobnoje Mesto,
+  Kandelaber, Turmuhren mit Moskauer Zeit und eine **Abendstimmung** (Knopf 🌙, `stand.stadt3d.abend`): was abends
+  leuchtet, meldet sich mit `leuchtet(material, nacht, tag)` an; `stimmung(a)` blendet Himmel, Licht und Lichter über.
+  **Bildrate:** Der Rechner des Nutzers hat nur eine GeForce GT 710 – die Stadt läuft dort knapp mit 60 Bildern/s.
+  Deshalb fasst `verschmelze()` am Ende alles Feste je Material zu wenigen Netzen zusammen (≈ 500 statt 1.700
+  Zeichenaufrufe). Folgen für neue Teile: Bewegliches oder einzeln Anklickbares mit `userData.einzeln = true`
+  markieren; einfarbige `mat(farbe)` sind geteilt und dürfen nicht nachträglich verändert werden; keine zusätzlichen
+  Lichtquellen, kein Relief/Glanz je Bildpunkt, keine großen durchsichtigen Flächen – nach Änderungen die Bildzeit
+  ohne Vsync messen (Chrome mit `--disable-gpu-vsync --disable-frame-rate-limit`), alt gegen neu.
+- `static/raum3d.js` = begehbarer 3D-Innenraum für Module (seit 06.12.): ein Modul mit `grafik.raum3d` bekommt statt
+  des SVG-Bildes einen Raum; alle Stufen laufen darin unverändert, das SVG bleibt als Ersatz (Knopf „🖼️ Bild“).
+  Erster Raum: Supermarkt (`module/supermarket/raum3d.js` + `raum3d_moebel.js`, `raum3d_waren.js`; alles gemalt,
+  keine Bilddateien). Vertrag und Regeln in `MODULE.md`, Abschnitt „3D-Raum statt Bild“.
+  Seit 07.12.: **Auskunft** – drei Mitarbeiter im Supermarkt (Zeichen „?“), die man antippt und per Wortauswahl fragt
+  („Извини́те, где …?“); sie antworten mit Richtung (berechnet) und Platz (Texte: Block `auskunft` in
+  `werkzeuge/supermarket_inhalt.py`; die Plätze müssen zur Aufstellung in `raum3d.js` passen).
+  Seit 07.12. auch der **Flughafen** (`module/aeroport/raum3d.js` + `raum3d_dinge.js`): Ankunftshalle mit laufendem
+  Gepäckband, Flugzeug vor dem Fenster, Passkontrolle, Gepäckermittlung, Zoll. Menschen für alle Räume stehen in
+  `static/raum3d_leute.js`. Gepäck zählt beim Hören & Zeigen doppelt (Koffer = чемода́н und бага́ж, `auch` in `k.hotspot`).
+  Seit 08.12.: Im Flughafen ist das ganze **Drumherum** antippbar (18 Wörter in `U` in `werkzeuge/aeroport_inhalt.py`
+  → `inhalt.umgebung`): Wortkarte beim Entdecken, eigener Zähler (`stand.umgebung`). Der Supermarkt hat das noch
+  nicht vollständig (dort nur benannte Ware, ohne Boden/Wand/Decke). Seit 08.12. auch der **Abflugbereich** (`module/aeroport/raum3d_abflug.js`):
+  Gates, Fluggastbrücke, Abflugtafel, Wartende; über die Lautsprecher kommen beim Entdecken von selbst Durchsagen
+  (Gong + Stimme + antippbarer Text, Tafel springt um). Dazu die Stufe **„Durchsagen“** (`static/bausteine/durchsage.js`,
+  Texte und Fragen in `DURCHSAGEN` in `werkzeuge/aeroport_inhalt.py`).
+  Seit 12.12. auch der **Bahnhof** (`module/vokzal/raum3d.js` + `raum3d_bahnsteig.js`, `raum3d_masse.js`): Halle mit
+  Kassen, Abfahrtstafel, Wartesaal und Kiosk, durch das Tor auf den Bahnsteig mit Zug, Schaffnerin, Gleis und Signal;
+  48 antippbare Namen (15 Wörter + 33 Drumherum in `U` in `werkzeuge/vokzal_inhalt.py`), Lautsprecher-Durchsagen beim
+  Entdecken und neue Stufe **„Durchsagen“** (`DURCHSAGEN` im selben Skript, Tafel mit Zug-Spalten über `spalten`/`klassen`).
+  Seit 12.12. dazu das Modul **`poezd` (Zug von innen)**: vom Bahnsteig über den Knopf „Einsteigen“ an der offenen
+  Wagentür (zurück mit „Aussteigen“, `Gorod.ankunft`), auf der gezeichneten Straße ein eigenes Haus, in der 3D-Stadt
+  keins (`in_stadt: false`). Fünf Wagen: 9 Sitzwagen, 8 Platzkart, 7 Kupé (Schaffnerin, Titan, Abteile), 6 Speisewagen,
+  5 СВ (`module/poezd/raum3d.js` + `raum3d_klassen.js`, `raum3d_masse.js`). Zehn Stufen: Entdecken, Hören, **Platz finden**
+  und **Gepäck verstauen** (neuer Baustein `static/bausteine/auftrag.js`: Satz hören, im Zug das richtige Ziel antippen –
+  Klickflächen `k.ziel('ziel-…')`, die nur in diesen Stufen zählen), Tee bestellen, Bettwäsche & Wecken, Mitreisende,
+  Zugklassen (Schalter-Szenen), Speisewagen (`dialog`), Durchsagen im Zug. Inhalte: `werkzeuge/poezd_inhalt.py`.
 - Start: `start_gorod.bat` (App-Fenster per `--app`).
 
 ## Regeln
@@ -42,8 +78,26 @@ zhenskaya (Damenmode im GUM), muzhskaya (Herrenmode im GUM; 31.10. von zwei Agen
   `js/tts.js`, `js/azure-tts.js` unter `/geteilt/` durch.
 - Ton erst nach dem ersten Klick (Autoplay-Sperre): `Stimmen.darfTon()`.
 - Keine Tastatureingabe für Russisch — nur antippen, wählen, (später) sprechen.
+- **Alles ist antippbar und hat einen Namen** (Wunsch des Nutzers, 08.12.2026 – gilt für jede künftige Erweiterung:
+  neuer Raum, neues Gebäude, neue Möbel). In einem 3D-Raum zeigt beim Entdecken jeder Gegenstand und jede Fläche
+  ihre Vokabel: nicht nur die Wörter der Stufen, auch Boden, Wände, Decke, Lampen, Fenster, Türen, Schilder,
+  Abfalleimer, Bänke, Nebenfiguren. Die Wörter stehen als `umgebung` im Inhaltsskript (Genus, Beispielsatz,
+  Hinweis), der Bauplan meldet nur die Flächen (`k.zone('<id>', quader)`, Boden über `boden: '<id>'`). Vor dem
+  Melden per Raster prüfen, dass kein Tipp ins Leere geht. Vorbild: Flughafen. Einzelheiten in `MODULE.md`.
+- **Niemand soll suchen müssen** (Wunsch des Nutzers, 12.12.2026: „es geht um Russisch lernen, nicht um Labyrinth
+  suchen“): Wo man im Raum etwas finden muss, gibt es einen Knopf, der immer zum Ziel führt (`ctx.fuehreZu(id)`:
+  hingehen, hinschauen, Pfeil). Gilt für jede neue Stufe und jeden neuen Raum; nach Änderungen an einem Raum prüfen,
+  dass das Hinführen für jedes Wort und jedes Drumherum ankommt. Einzelheiten in `MODULE.md`.
+- **Übersetzung zuerst** (Wunsch des Nutzers, 12.12.2026): In jeder Erklärung steht die schlichte deutsche Übersetzung
+  am Anfang und hervorgehoben, Regel und Einzelheiten erst darunter und kleiner. Umgesetzt in `kern.js`
+  (`wortHtml`, `stelleHtml`: Kasten `.gb-ueb`; `G.hinweisHtml` für Hinweise zu falschen Antworten – hat die Antwort
+  kein `de`, steht dort Wort für Wort, was das Wörterbuch kennt). Neue Bausteine nutzen dieselben Helfer.
 - Russische Texte mit Betonungszeichen (U+0301); die Sprachausgabe entfernt sie.
 - Personalien/Adressen in Inhalten nur erfunden.
+- Nach jeder Erweiterung (Gebäude, Stufe, Inhalte, Grammatikregeln) prüft ein Sprachlehrer-Agent – erfahrener
+  Didaktiker für Russisch als Fremdsprache – alle Erklärungen im Satzzusammenhang
+  (`node werkzeuge/grammatik_pruefen.js [regel-id]`) und überarbeitet sie, wo nötig: Passt die Erklärung zur
+  Stelle, ist die Regel vollständig, widersprechen sich Regeln oder Module, werden falsche Antworten richtig erklärt?
 - Tests: headless mit puppeteer-core aus `../Vokabeltrainer/node_modules`, gegen
   einen eigenen Testserver (`GOROD_PORT=5090`, `GOROD_DATEN=<scratchpad>`), Screenshots
   ansehen (Design-Loop, siehe frontend-design.md). Den Server des Nutzers nie beenden.

@@ -14,7 +14,7 @@ modul = {
   "satz_hin": "Я иду́ в суперма́ркет.",
   "satz_hin_de": "Ich gehe in den Supermarkt.",
   "stufen": ["entdecken", "hoeren", "einkaufen", "theke", "kasse"],
-  "grafik": {"aussen": "grafik/aussen.svg", "innen": "grafik/innen.svg"},
+  "grafik": {"aussen": "grafik/aussen.svg", "innen": "grafik/innen.svg", "raum3d": "raum3d.js"},
   "farbe": "#3f8f5f",
   "breite": 250
 }
@@ -66,7 +66,14 @@ def zaehlform(ware, n):
     formen, genus, sg, pl, preis, bild = WAREN[ware]
     zahl = ZAHL[n][genus] if isinstance(ZAHL[n], dict) else ZAHL[n]
     form = formen[0] if n == 1 else formen[1] if n <= 4 else formen[2]
-    return {"ware": ware, "menge": n, "text": f"{zahl} {form}", "de": f"{n} {sg if n == 1 else pl}",
+    nom = f"{zahl} {form}"        # für den Kassenbon
+    # Der Zettel ist Objekt von „Купи́ …“: weiblich bei 1 im Akkusativ (одну́ буха́нку хле́ба),
+    # wie beim Ranzenpacken in der Schule. Bei 2–4 und ab 5 gleicht der Akkusativ dem Nominativ.
+    if n == 1 and genus == "f":
+        erstes, *rest = form.split(" ")
+        form = " ".join([erstes[:-1] + "у"] + rest)
+        zahl = "одну́"
+    return {"ware": ware, "menge": n, "text": f"{zahl} {form}", "nom": nom, "de": f"{n} {sg if n == 1 else pl}",
             "bild": bild, "preis": n * preis}
 
 # ------------------------------------------------------------------ Theke
@@ -101,7 +108,7 @@ def einkauf(id, g, liste, theke, schneiden, tasche, kundenkarte, zahlart):
     (t1, m1), (t2, m2) = theke
     f1, p1, z1 = theke_feld(t1, m1, False)
     f2, p2, z2 = theke_feld(t2, m2, True)
-    posten = [{"ru": p["text"], "preis": p["preis"]} for p in liste] + [p1, p2]
+    posten = [{"ru": p.pop("nom"), "preis": p["preis"]} for p in liste] + [p1, p2]
     felder = {
       "theke1": f1, "theke2": f2,
       "schneiden": ({"richtig": {"text": "Да, наре́жьте, пожа́луйста.", "de": "Ja, schneiden Sie es bitte."},
@@ -192,7 +199,53 @@ szenen = {
   }},
 }
 
+# ------------------------------------------------------------------ Auskunft: Mitarbeiter im 3D-Raum nach der Ware fragen
+# Die Antwort besteht aus Richtung (vom Raum berechnet: wo steht das Gesuchte, von der Kundin aus gesehen)
+# und Platz (hier, fest je Wort). Die Plätze müssen zur Aufstellung in module/supermarket/raum3d.js passen.
+OBST = ("В отде́ле «О́вощи и фру́кты», в я́щике внизу́.", "In der Abteilung „Obst und Gemüse“, in der Kiste unten.")
+PLATZ = {
+ "yabloki": OBST, "banany": OBST, "limony": OBST, "pomidory": OBST, "ogurtsy": OBST,
+ "chay": ("В це́нтре за́ла, на по́лке наверху́, над со́ком.", "In der Mitte des Ladens, im Regal oben, über dem Saft."),
+ "sok": ("В це́нтре за́ла, на по́лке внизу́, под ча́ем.", "In der Mitte des Ladens, im Regal unten, unter dem Tee."),
+ "voda": ("В це́нтре за́ла, на по́лке внизу́, под я́йцами.", "In der Mitte des Ladens, im Regal unten, unter den Eiern."),
+ "yaytsa": ("В це́нтре за́ла, на по́лке наверху́, над водо́й.", "In der Mitte des Ladens, im Regal oben, über dem Wasser."),
+ "khleb": ("В це́нтре за́ла, под вы́веской «Хлеб».", "In der Mitte des Ladens, unter dem Schild „Brot“."),
+ "moloko": ("В холоди́льнике, под вы́веской «Молоко́».", "Im Kühlregal, unter dem Schild „Milch“."),
+ "kholodilnik": ("У стены́, напро́тив вхо́да.", "An der Wand, gegenüber vom Eingang."),
+ "polka": ("В це́нтре за́ла.", "In der Mitte des Ladens."),
+ "syr": ("На прила́вке, сле́ва от колбасы́.", "An der Theke, links von der Wurst."),
+ "kolbasa": ("На прила́вке, ме́жду сы́ром и ветчино́й.", "An der Theke, zwischen dem Käse und dem Schinken."),
+ "vetchina": ("На прила́вке, спра́ва от колбасы́.", "An der Theke, rechts von der Wurst."),
+ "vesy": ("На прила́вке, спра́ва от ветчины́.", "An der Theke, rechts vom Schinken."),
+ "prodavshchitsa": ("За прила́вком.", "Hinter der Theke."),
+ "kassa": ("У вы́хода, под вы́веской «Ка́сса».", "Am Ausgang, unter dem Schild „Kasse“."),
+ "kassir": ("За ка́ссой.", "An der Kasse (wörtlich: hinter der Kasse)."),
+ "paket": ("У ка́ссы.", "Bei der Kasse."),
+ "telezhka": ("Ме́жду вхо́дом и вы́ходом.", "Zwischen Eingang und Ausgang."),
+ "korzina": ("У вхо́да и у ка́ссы.", "Am Eingang und bei der Kasse."),
+}
+assert set(PLATZ) == {w[0] for w in W}, "Auskunft: je Wort ein Platz"
+auskunft = {
+  "titel": "Mitarbeiter fragen",
+  "gruss": {"ru": "Здра́вствуйте! Чем могу́ помо́чь?", "de": "Guten Tag! Wie kann ich helfen?"},
+  "frage": {"ru": "Извини́те, где {wort}?", "de": "Entschuldigung, wo {ist} {wort}?"},
+  "dank": {"ru": "Спаси́бо!", "de": "Danke!"},
+  "bitte": {"ru": "Пожа́луйста!", "de": "Bitte!"},
+  "nochmal": {"ru": "Ещё раз", "de": "Antwort noch einmal hören"},
+  "weiter": {"ru": "Друго́й вопро́с", "de": "Nach etwas anderem fragen"},
+  # von der Kundin aus gesehen, die vor dem Mitarbeiter steht
+  "richtung": {
+    "nah": {"ru": "Вот здесь, ря́дом.", "de": "Gleich hier, nebenan."},
+    "vorn": {"ru": "Вон там, пря́мо.", "de": "Dort drüben, geradeaus."},
+    "links": {"ru": "Вон там, сле́ва от вас.", "de": "Dort drüben, links von Ihnen."},
+    "rechts": {"ru": "Вон там, спра́ва от вас.", "de": "Dort drüben, rechts von Ihnen."},
+    "hinten": {"ru": "Там, позади́ вас.", "de": "Dort, hinter Ihnen."},
+  },
+  "orte": {i: {"ru": ru, "de": de} for i, (ru, de) in PLATZ.items()},
+}
+
 inhalt = {
+  "auskunft": auskunft,
   "entdecken_hinweis": "Was gibt es im Supermarkt? Tippe auf die Äpfel, die Milch, die Kasse …",
   "woerter": [dict(id=i, ru=ru, de=de, genus=g, hotspot="hs-" + i, satz=satz, hinweis=h,
                    **({"de_zahl": "sg"} if i == "vesy" else {}), **({"an_der_theke": True} if i in THEKE else {}))

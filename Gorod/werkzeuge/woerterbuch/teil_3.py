@@ -368,7 +368,7 @@ EINTRAEGE = {
     "тянет-потянет": ("тяну́ть", "ziehen", "Verb (uv.), 3. Pers. Sg. Präsens, verdoppelt – zieht und zieht (Märchenformel)"),
     "тянут-потянут": ("тяну́ть", "ziehen", "Verb (uv.), 3. Pers. Pl. Präsens, verdoppelt – ziehen und ziehen (Märchenformel)"),
     # --- у ---
-    "у": ("у", "bei, an", "Präposition + Genitiv – у меня́ = ich habe"),
+    "у": ("у", "bei, an", "Präposition + Genitiv – у меня́ = ich habe; у вхо́да = am Eingang; у стены́ = an der Wand"),
     "удовольствием": ("удово́льствие", "das Vergnügen", "Nomen n, Instrumental Sg. – с удово́льствием = gern"),
     "уж": ("уж", "schon, ja", "Partikel (verstärkend)"),
     "уже": ("уже́", "schon, bereits", "Adverb"),

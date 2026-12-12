@@ -11,11 +11,17 @@
     "hoeren",
     "pass",
     "gepaeck",
-    "zoll"
+    "zoll",
+    "durchsagen"
   ],
   "grafik": {
     "aussen": "grafik/aussen.svg",
-    "innen": "grafik/innen.svg"
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "✈️",
+      "text": "Der Flughafen wird aufgebaut …"
+    }
   },
   "farbe": "#2b6f9e",
   "breite": 250

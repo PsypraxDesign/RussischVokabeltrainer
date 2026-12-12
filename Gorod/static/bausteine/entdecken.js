@@ -3,6 +3,8 @@
 // Nutzt aus inhalt.json: woerter[] mit id, ru, de, genus, hotspot, satz?, hinweis?
 // Mit inhalt.raeume[] (z. B. Wohnhaus): erst ein Zimmer antippen (Zoom), dann
 // die Dinge darin. Fehlt ein Satz, entsteht er aus dem Zimmer: „Крова́ть в спа́льне.“
+// Im 3D-Raum hat auch das Drumherum Namen (Boden, Wand, Lampe … – inhalt.umgebung[] mit id, ru, de, genus?,
+// satz?, hinweis?): Antippen zeigt dieselbe Wortkarte; gezählt wird es neben den Wörtern der Stufen.
 
 (function () {
     const GENUS = { m: 'männlich', f: 'weiblich', n: 'sächlich', pl: 'Plural' };
@@ -15,6 +17,8 @@
             const raeume = ctx.raeume;
             const stand = ctx.stand;
             stand.entdeckt = stand.entdeckt || [];
+            const umgebung = ctx.raum3d ? (ctx.inhalt.umgebung || []) : [];
+            stand.umgebung = stand.umgebung || [];
 
             ctx.tafel.innerHTML = `
               <header class="tafel-kopf">
@@ -27,15 +31,42 @@
                 <div class="perlen" id="perlen">${woerter.map(w => `<i data-id="${w.id}"></i>`).join('')}</div>
                 <span id="zaehler"></span>
               </div>
+              <p class="klein umgebung-zaehler" id="umgebung-zaehler" hidden></p>
+              <button class="hilfe-knopf fehlt-knopf" id="fehlt" title="Führt dich zu etwas, das du noch nicht angetippt hast">🧭 Zeig mir, was noch fehlt</button>
               <button class="knopf-haupt" id="weiter">Weiter: Hören &amp; Zeigen <span>→</span></button>`;
 
             const karte = ctx.tafel.querySelector('#wortkarte');
             const raumZeile = ctx.tafel.querySelector('#raum-zeile');
             ctx.tafel.querySelector('#weiter').addEventListener('click', () => ctx.zuStufe('hoeren'));
 
+            // „Zeig mir, was noch fehlt“: führt reihum zu einem Wort (danach zum Drumherum), das noch nicht angetippt ist
+            let fehltNr = 0;
+            const fehlende = () => woerter.filter(w => !stand.entdeckt.includes(w.id)).map(w => ({ id: w.hotspot, raum: w.raum }))
+                .concat(umgebung.filter(u => !stand.umgebung.includes(u.id)).map(u => ({ id: u.id })));
+            async function zeigeFehlendes() {
+                const liste = fehlende();
+                for (let n = 0; n < liste.length; n++) {
+                    const f = liste[(fehltNr + n) % liste.length];
+                    if (raeume.length && f.raum && ctx.raum !== f.raum) await betrete(f.raum);
+                    if (ctx.fuehreZu(f.id)) {
+                        fehltNr = (fehltNr + n + 1) % liste.length;
+                        ctx.toast('Dort, am goldenen Pfeil – tippe es an.');
+                        return;
+                    }
+                }
+            }
+            ctx.tafel.querySelector('#fehlt').addEventListener('click', (e) => { e.currentTarget.blur(); zeigeFehlendes(); });
+
             function fortschritt() {
+                ctx.tafel.querySelector('#fehlt').hidden = !fehlende().length;
                 ctx.tafel.querySelectorAll('#perlen i').forEach(p => p.classList.toggle('an', stand.entdeckt.includes(p.dataset.id)));
                 ctx.tafel.querySelector('#zaehler').textContent = `${stand.entdeckt.length} von ${woerter.length} entdeckt`;
+                const uz = ctx.tafel.querySelector('#umgebung-zaehler');
+                uz.hidden = !umgebung.length;
+                if (umgebung.length) {
+                    const n = umgebung.filter(u => stand.umgebung.includes(u.id)).length;
+                    uz.textContent = `Dazu das Drumherum – Boden, Wand, Lampen …: ${n} von ${umgebung.length} angetippt`;
+                }
             }
 
             function sprechKnoepfe(wurzel) {
@@ -97,6 +128,7 @@
 
             function zeige(w) {
                 ctx.entmarkiere('gewaehlt');
+                ctx.entmarkiere('tipp');
                 ctx.markiere(w.hotspot, 'gewaehlt');
                 const neu = !stand.entdeckt.includes(w.id);
                 const r = ctx.raumVon(w);
@@ -136,6 +168,37 @@
                 if (w) zeige(w);
             };
 
+            // Drumherum im 3D-Raum: dieselbe Karte, aber ohne Perle. Der Boden wird nur beim ersten Mal
+            // angesagt – man tippt ihn ja bei jedem Schritt an.
+            ctx.beiName = (n, boden) => {
+                const neu = !!n.id && !stand.umgebung.includes(n.id);
+                ctx.entmarkiere('gewaehlt');
+                ctx.entmarkiere('tipp');
+                raumZeile.hidden = true;
+                karte.classList.remove('leer');
+                karte.innerHTML = `
+                  <div class="wk-oben">
+                    ${n.genus ? `<span class="genus g-${n.genus}">${GENUS[n.genus] || ''}</span>` : ''}
+                    <span class="genus g-raum">Drumherum</span>
+                    ${neu ? '<span class="neu">neu</span>' : ''}
+                  </div>
+                  <button class="wk-ru sprich" data-text="${G.esc(n.ru)}">${G.esc(n.ru)}<span class="lautsprecher">🔊</span></button>
+                  <div class="wk-de">${G.esc(n.de)}</div>
+                  ${n.satz ? `<button class="wk-satz sprich" data-text="${G.esc(n.satz)}"><span class="ru"></span><span class="lautsprecher">🔊</span></button>` : ''}
+                  ${n.hinweis ? `<div class="wk-hinweis">💡 ${G.esc(n.hinweis)}</div>` : ''}`;
+                const satzKnopf = karte.querySelector('.wk-satz');
+                if (satzKnopf) G.satz(satzKnopf.querySelector('.ru'), n.satz, { anker: satzKnopf });
+                einblenden();
+                sprechKnoepfe(karte);
+                if (neu || !boden) ctx.sage(n.ru);
+                if (neu) {
+                    stand.umgebung.push(n.id);
+                    ctx.speichern();
+                    fortschritt();
+                }
+                return 'still';
+            };
+
             if (raeume.length) {
                 ctx.beiRaum = (rid) => betrete(rid);
                 ctx.beiGanzes = async () => { uebersicht(); await ctx.zuRaum(null); };
@@ -145,7 +208,7 @@
             }
             fortschritt();
 
-            return () => { ctx.entmarkiere('gewaehlt'); ctx.namenZeigen(false); };
+            return () => { ctx.entmarkiere('gewaehlt'); ctx.entmarkiere('tipp'); ctx.namenZeigen(false); };
         }
     };
 })();

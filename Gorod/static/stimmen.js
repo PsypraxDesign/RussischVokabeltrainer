@@ -42,9 +42,14 @@
         return erzaehler && erzaehler.azure ? erzaehler.name : 'ru-RU-SvetlanaNeural';
     }
 
+    // Läuft gerade eine Ausgabe? (Die Lautsprecher am Flughafen warten, bis Ruhe ist.)
+    let aktiv = null, stillAb = 0;
+    function fertig(t) { if (aktiv === t) { aktiv = null; stillAb = performance.now(); } }
+
     function stop() {
         if (typeof stopAzureSpeech === 'function') stopAzureSpeech();
         speechSynthesis.cancel();
+        if (aktiv) { aktiv = null; stillAb = performance.now(); }
     }
 
     function perBrowser(text, figur) {
@@ -77,6 +82,10 @@
         stop();
         const sauber = bereinigen(text);
         if (!sauber || !darfTon()) return Promise.resolve();
+        const t = aktiv = {};
+        return ausgabe(sauber, figur).then(() => fertig(t));
+    }
+    function ausgabe(sauber, figur) {
         const azureMoeglich = hatAzure() && (figur !== 'erzaehler' || !erzaehler || erzaehler.azure);
         if (!azureMoeglich) return perBrowser(sauber, figur);
         return new Promise(resolve => {
@@ -113,6 +122,8 @@
 
     window.Stimmen = {
         sage, stop, vorabladen, liste, waehlen, laden, darfTon, geschlecht,
+        // ms seit dem Ende der letzten Ausgabe; 0, solange gesprochen wird
+        ruhe: () => (aktiv ? 0 : performance.now() - stillAb),
         get erzaehler() { return erzaehler; },
         set beiStoerung(fn) { beiStoerung = fn; },
         get mitAzure() { return hatAzure(); }

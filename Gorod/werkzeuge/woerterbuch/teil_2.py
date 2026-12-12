@@ -26,7 +26,7 @@ EINTRAEGE = {
     "кого": ("кто", "wen", "Fragepronomen, Akkusativ (auch Genitiv)"),
     "кожаная": ("ко́жаный", "ledern, Leder-", "Adjektiv, f Nominativ Sg."),
     "колбаса": ("колбаса́", "die Wurst", "Nomen f, Nominativ Sg."),
-    "колбасы": ("колбаса́", "die Wurst", "Nomen f, Genitiv Sg. – полкило́ колбасы́"),
+    "колбасы": ("колбаса́", "die Wurst", "Nomen f, Genitiv Sg. – полкило́ колбасы́; сле́ва от колбасы́ = links von der Wurst"),
     "командировка": ("командиро́вка", "die Dienstreise", "Nomen f, Nominativ Sg."),
     "комната": ("ко́мната", "das Zimmer", "Nomen f, Nominativ Sg."),
     "компьютер": ("компью́тер", "der Computer", "Nomen m, Nominativ Sg."),
