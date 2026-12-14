@@ -81,12 +81,12 @@
               info: 'мо́жно = man darf, нельзя́ = man darf nicht – beide mit Infinitiv. Hinter dem Mausoleum liegen an der Kremlmauer Gräber, in der Mauer Urnen, zum Beispiel die von Juri Gagarin.' },
         ],
         quiz: [
-            { ru: 'Что ра́ньше зна́чило сло́во «кра́сный»?', de: 'Was bedeutete das Wort „кра́сный“ früher?', optionen: ['краси́вый', 'большо́й', 'ста́рый'] },
-            { ru: 'Когда́ у́мер Ле́нин?', de: 'Wann starb Lenin?', optionen: ['в 1924 году́', 'в 1917 году́', 'в 1945 году́'] },
-            { ru: 'Из чего́ постро́или мавзоле́й в 1930 году́?', de: 'Woraus baute man 1930 das Mausoleum?', optionen: ['из ка́мня', 'из де́рева', 'из стекла́'],
+            { ru: 'Что ра́ньше зна́чило сло́во «кра́сный»?', de: 'Was bedeutete das Wort „кра́сный“ früher?', optionen: ['краси́вый', 'большо́й', 'ста́рый'], optionen_de: ['schön', 'groß', 'alt'] },
+            { ru: 'Когда́ у́мер Ле́нин?', de: 'Wann starb Lenin?', optionen: ['в 1924 году́', 'в 1917 году́', 'в 1945 году́'], optionen_de: ['im Jahr 1924', 'im Jahr 1917', 'im Jahr 1945'] },
+            { ru: 'Из чего́ постро́или мавзоле́й в 1930 году́?', de: 'Woraus baute man 1930 das Mausoleum?', optionen: ['из ка́мня', 'из де́рева', 'из стекла́'], optionen_de: ['aus Stein', 'aus Holz', 'aus Glas'],
               erkl: 'Das erste Mausoleum von 1924 war aus Holz – из де́рева.' },
-            { ru: 'Что бы́ло на Кра́сной пло́щади 24 ию́ня 1945 го́да?', de: 'Was fand am 24. Juni 1945 auf dem Roten Platz statt?', optionen: ['Пара́д Побе́ды', 'револю́ция', 'конце́рт'] },
-            { ru: 'Что случи́лось в 1991 году́?', de: 'Was geschah 1991?', optionen: ['СССР распа́лся', 'Ле́нин у́мер', 'постро́или ГУМ'] },
+            { ru: 'Что бы́ло на Кра́сной пло́щади 24 ию́ня 1945 го́да?', de: 'Was fand am 24. Juni 1945 auf dem Roten Platz statt?', optionen: ['Пара́д Побе́ды', 'револю́ция', 'конце́рт'], optionen_de: ['die Siegesparade', 'die Revolution', 'ein Konzert'] },
+            { ru: 'Что случи́лось в 1991 году́?', de: 'Was geschah 1991?', optionen: ['СССР распа́лся', 'Ле́нин у́мер', 'постро́или ГУМ'], optionen_de: ['die UdSSR zerfiel', 'Lenin starb', 'man baute das GUM'] },
         ],
     };
     const GRENZE = { x: [-150, 160], z: [-205, 352] };
@@ -1730,7 +1730,7 @@
             const vorbei = () => aus || !metroBox.isConnected;
             const warte = (ms) => G.pause(schnell ? 0 : ms);
             const sprich = (ru, de, max = 6000) => {
-                G.satz(document.getElementById('metro-ru'), ru, { box: document.getElementById('metro-gram') });
+                G.satz(document.getElementById('metro-ru'), ru, { box: document.getElementById('metro-gram'), de });
                 document.getElementById('metro-de').textContent = de;
                 return schnell ? Promise.resolve() : Promise.race([Stimmen.sage(ru), G.pause(max)]);
             };
@@ -1812,7 +1812,7 @@
                 </div>
               </div>`;
             const satz = lektionBox.querySelector('.lektion-satz');
-            G.satz(satz.querySelector('.ru'), k.ru, { anker: satz });
+            G.satz(satz.querySelector('.ru'), k.ru, { anker: satz, de: k.de });
             satz.querySelector('.hilfe-knopf').addEventListener('click', () => Stimmen.sage(k.ru));
             lektionBox.querySelector('.lektion-zu').addEventListener('click', lektionSchliessen);
             lektionBox.querySelectorAll('.lektion-zeit button').forEach(b => b.addEventListener('click', () => lektionKarte(+b.dataset.j)));
@@ -1824,6 +1824,7 @@
         }
         function lektionQuiz(q, punkte) {
             const f = QUIZ[q], richtig = f.optionen[0];
+            const deVon = (o) => (f.optionen_de || [])[f.optionen.indexOf(o)] || G.satzDe(o);   // Übersetzung der gewählten Antwort
             let erster = true;
             lektionBox.innerHTML = `
               <div class="metro-tafel lektion">
@@ -1837,7 +1838,7 @@
                 <div class="lektion-knoepfe"><span></span><button class="knopf-haupt" id="lektion-weiter" hidden>${q < QUIZ.length - 1 ? 'Nächste Frage' : 'Ergebnis'} <span>→</span></button></div>
               </div>`;
             const satz = lektionBox.querySelector('.lektion-satz');
-            G.satz(satz.querySelector('.ru'), f.ru, { anker: satz });
+            G.satz(satz.querySelector('.ru'), f.ru, { anker: satz, de: f.de });
             satz.querySelector('.hilfe-knopf').addEventListener('click', () => Stimmen.sage(f.ru));
             lektionBox.querySelector('.lektion-zu').addEventListener('click', lektionSchliessen);
             const rueck = lektionBox.querySelector('.lektion-rueck'), weiter = document.getElementById('lektion-weiter');
@@ -1848,14 +1849,14 @@
                     b.classList.add('gut');
                     lektionBox.querySelectorAll('.lektion-option').forEach(x => { x.disabled = true; });
                     rueck.hidden = false; rueck.className = 'lektion-rueck gut';
-                    rueck.textContent = `✓ Richtig!${f.erkl ? ' ' + f.erkl : ''}`;
+                    rueck.innerHTML = G.hinweisHtml(`✓ Richtig!${f.erkl ? ' ' + f.erkl : ''}`, b.dataset.o, deVon(b.dataset.o));
                     Stimmen.sage(`Пра́вильно! ${richtig}.`);
                     weiter.hidden = false; weiter.focus();
                 } else {
                     erster = false;
                     b.classList.add('falsch'); b.disabled = true;
                     rueck.hidden = false; rueck.className = 'lektion-rueck falsch';
-                    rueck.textContent = 'Nicht ganz – schau noch einmal in die Zeitleiste oben, dann versuch es nochmal.';
+                    rueck.innerHTML = G.hinweisHtml('Nicht ganz – schau noch einmal in die Zeitleiste oben, dann versuch es nochmal.', b.dataset.o, deVon(b.dataset.o));
                 }
             }));
             weiter.addEventListener('click', () => (q < QUIZ.length - 1 ? lektionQuiz(q + 1, punkte) : lektionEnde(punkte)));

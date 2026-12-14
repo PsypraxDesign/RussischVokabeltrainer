@@ -111,11 +111,11 @@
                 if (wechsel === 0) {
                     satz = 'Спаси́бо! Без сда́чи.';
                     meldung.innerHTML = `✓ Passend bezahlt. <span class="ru"></span>`;
-                    G.satz(meldung.querySelector('.ru'), satz, { box: G.gramBox(meldung) });
+                    G.satz(meldung.querySelector('.ru'), satz, { box: G.gramBox(meldung), de: 'Danke! Passend, ohne Wechselgeld.' });
                 } else {
                     satz = `Спаси́бо! Ва́ша сда́ча — ${Zahlwort.rubel(wechsel)}.`;
                     meldung.innerHTML = `✓ Bezahlt, ${wechsel} ₽ Wechselgeld zurück. <span class="ru"></span>`;
-                    G.satz(meldung.querySelector('.ru'), satz, { box: G.gramBox(meldung) });
+                    G.satz(meldung.querySelector('.ru'), satz, { box: G.gramBox(meldung), de: `Danke! Ihr Wechselgeld: ${wechsel} Rubel.` });
                 }
                 box.querySelector('.kasse').classList.add('bezahlt');
                 await ctx.sage(satz, 'weiblich');
@@ -207,7 +207,7 @@
                 const satz = 'Опла́та прошла́. Спаси́бо!';
                 $('#meldung').className = 'kassen-meldung gut';
                 $('#meldung').innerHTML = `✓ Mit Karte bezahlt. <span class="ru"></span>`;
-                G.satz($('#meldung .ru'), satz, { box: G.gramBox($('#meldung')) });
+                G.satz($('#meldung .ru'), satz, { box: G.gramBox($('#meldung')), de: 'Die Zahlung ist durch. Danke!' });
                 await ctx.sage(satz, 'weiblich');
                 resolve({ karte: true });
             });

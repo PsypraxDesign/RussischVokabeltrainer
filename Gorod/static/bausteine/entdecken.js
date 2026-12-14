@@ -148,7 +148,7 @@
                   ${satz ? `<button class="wk-satz sprich" data-text="${G.esc(satz)}"><span class="ru"></span><span class="lautsprecher">🔊</span></button>` : ''}
                   ${w.hinweis ? `<div class="wk-hinweis">💡 ${G.esc(w.hinweis)}</div>` : ''}`;
                 const satzKnopf = karte.querySelector('.wk-satz');
-                if (satzKnopf) G.satz(satzKnopf.querySelector('.ru'), satz, { anker: satzKnopf });
+                if (satzKnopf) G.satz(satzKnopf.querySelector('.ru'), satz, { anker: satzKnopf, de: w.satz ? (w.satz_de || G.satzDe(w.satz)) : G.woSatzDe(w.de, w.genus, w.de_zahl, r.wo_de) });
                 einblenden();
                 sprechKnoepfe(karte);
                 ctx.sage(w.ru);
@@ -187,7 +187,7 @@
                   ${n.satz ? `<button class="wk-satz sprich" data-text="${G.esc(n.satz)}"><span class="ru"></span><span class="lautsprecher">🔊</span></button>` : ''}
                   ${n.hinweis ? `<div class="wk-hinweis">💡 ${G.esc(n.hinweis)}</div>` : ''}`;
                 const satzKnopf = karte.querySelector('.wk-satz');
-                if (satzKnopf) G.satz(satzKnopf.querySelector('.ru'), n.satz, { anker: satzKnopf });
+                if (satzKnopf) G.satz(satzKnopf.querySelector('.ru'), n.satz, { anker: satzKnopf, de: n.satz_de || G.satzDe(n.satz) });
                 einblenden();
                 sprechKnoepfe(karte);
                 if (neu || !boden) ctx.sage(n.ru);

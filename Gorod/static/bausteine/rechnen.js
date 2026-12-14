@@ -18,6 +18,8 @@
         '+': { ru: 'плюс', f: (a, b) => a + b }, '−': { ru: 'ми́нус', f: (a, b) => a - b },
         '×': { ru: 'умно́жить на', f: (a, b) => a * b }, ':': { ru: 'раздели́ть на', f: (a, b) => a / b }
     };
+    // Deutsch zu jedem Rechensatz – ohne steht im Hinweis zu einer falschen Antwort nur „Wort für Wort“
+    const OPS_DE = { '+': 'plus', '−': 'minus', '×': 'mal', ':': 'geteilt durch' };
     const GEGEN = { '+': '−', '−': '+', '×': ':', ':': '×' };
     const zufall = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
     const gross = (t) => t.charAt(0).toUpperCase() + t.slice(1);
@@ -119,6 +121,7 @@
                 return { op, a, b, c: OPS[op].f(a, b) };
             }
             function satz(a, op, b, c) { return `${gross(Zahlwort.zahlwort(a))} ${OPS[op].ru} ${Zahlwort.zahlwort(b)} – ${Zahlwort.zahlwort(c)}.`; }
+            function satzDe(a, op, b, c) { return `${a} ${OPS_DE[op]} ${b} ist ${c}.`; }
 
             function hoeren() {
                 const r = rechnung();
@@ -128,11 +131,11 @@
                 kandidaten.forEach(x => { if (Number.isInteger(x) && x >= 0 && x !== r.c && andere.size < 3) andere.add(x); });
                 return {
                     art: 'hoeren', sprich: text, frage: '🔊 Hör zu – wie viel ist das?', frage_ru: text,
-                    de: `Wie viel ist ${r.a} ${r.op} ${r.b}?`,
+                    de: `Wie viel ist ${r.a} ${OPS_DE[r.op]} ${r.b}?`,
                     tafel: `? ${r.op} ? = ?`, tafel_danach: `${r.a} ${r.op} ${r.b} = ${r.c}`,
                     optionen: [{ text: String(r.c), ok: true }, ...[...andere].map(x => ({ text: String(x),
-                        hinweis: `Hör noch einmal genau hin: „${ohneBetonung(text)}“` }))],
-                    loesung: satz(r.a, r.op, r.b, r.c), loesung_teile: satzTeile(r.a, r.op, r.b, r.c),
+                        hinweis: `Hör noch einmal genau hin: „${ohneBetonung(text)}“ – Wie viel ist ${r.a} ${r.op} ${r.b}?` }))],
+                    loesung: satz(r.a, r.op, r.b, r.c), loesung_de: satzDe(r.a, r.op, r.b, r.c), loesung_teile: satzTeile(r.a, r.op, r.b, r.c),
                     // erst nach der Antwort zeigen – vorher würde der Text das Hören verraten
                     frage_danach: [stelle('Ско́лько бу́дет', 'skolko_budet'), ` ${Zahlwort.zahlwort(r.a)} `,
                         stelle(OPS[r.op].ru, opSchluessel(r.op)), ` ${Zahlwort.zahlwort(r.b)}?`]
@@ -142,20 +145,21 @@
             function lesen() {
                 const r = rechnung();
                 const richtigerSatz = satz(r.a, r.op, r.b, r.c);
-                const falsch = [{ text: satz(r.a, GEGEN[r.op], r.b, r.c), hinweis: 'плюс = +, ми́нус = −, умно́жить на = ×, раздели́ть на = :' }];
+                const falsch = [{ text: satz(r.a, GEGEN[r.op], r.b, r.c), de: satzDe(r.a, GEGEN[r.op], r.b, r.c), hinweis: 'плюс = +, ми́нус = −, умно́жить на = ×, раздели́ть на = :' }];
                 // Zehner-Falle: во́семь ↔ восемна́дцать
                 const welche = [['a', r.a], ['b', r.b], ['c', r.c]].find(([, n]) => (n >= 2 && n <= 9) || (n >= 12 && n <= 19));
                 if (welche) {
                     const [k, n] = welche, falschN = n < 10 ? n + 10 : n - 10;
                     const w = { ...r, [k]: falschN };
-                    falsch.push({ text: satz(w.a, w.op, w.b, w.c), hinweis: `${Zahlwort.zahlwort(falschN)} = ${falschN}. Auf der Tafel steht ${n}: ${Zahlwort.zahlwort(n)}.` });
+                    falsch.push({ text: satz(w.a, w.op, w.b, w.c), de: satzDe(w.a, w.op, w.b, w.c), hinweis: `${Zahlwort.zahlwort(falschN)} = ${falschN}. Auf der Tafel steht ${n}: ${Zahlwort.zahlwort(n)}.` });
                 }
-                if (falsch.length < 2) falsch.push({ text: satz(r.a, r.op, r.b, r.c + 1), hinweis: `Rechne nach: ${r.a} ${r.op} ${r.b} = ${r.c}.` });
+                if (falsch.length < 2) falsch.push({ text: satz(r.a, r.op, r.b, r.c + 1), de: satzDe(r.a, r.op, r.b, r.c + 1), hinweis: `Rechne nach: ${r.a} ${r.op} ${r.b} = ${r.c}.` });
                 return {
                     art: 'lesen', sprich: 'Прочита́й приме́р.', frage: 'Прочита́й приме́р.', frage_ru: 'Прочита́й приме́р.',
                     de: 'Lies die Rechnung vor.', tafel: `${r.a} ${r.op} ${r.b} = ${r.c}`, tafel_danach: `${r.a} ${r.op} ${r.b} = ${r.c}`,
                     frage_teile: [stelle('Прочита́й', 'prochitai'), ' ', stelle('приме́р', 'primer'), '.'],
-                    optionen: [{ text: richtigerSatz, ok: true }, ...falsch], loesung: richtigerSatz,
+                    optionen: [{ text: richtigerSatz, de: satzDe(r.a, r.op, r.b, r.c), ok: true }, ...falsch], loesung: richtigerSatz,
+                    loesung_de: satzDe(r.a, r.op, r.b, r.c),
                     loesung_teile: satzTeile(r.a, r.op, r.b, r.c)
                 };
             }
@@ -183,11 +187,11 @@
                     frage_teile: zerlege(v.text, fuell, { a, b }, nomen),
                     tafel: 'Зада́ча', bilder: { n1: a, n2: b, op: v.op, bild: nomen.bild }, tafel_danach: `${a} ${v.op} ${b} = ${c}`,
                     optionen: [
-                        { text: `${gross(menge(c, nomen))}.`, ok: true },
-                        { text: `${gross(zahl(c, nomen.g))} ${andereForm}.`, hinweis: `Nach ${zahl(c, nomen.g)} steht ${regel(c)}: ${menge(c, nomen)}.` },
-                        { text: `${gross(menge(zahlFalsch, nomen))}.`, hinweis: `Rechne nach: ${a} ${v.op} ${b} = ${c}.` }
+                        { text: `${gross(menge(c, nomen))}.`, de: `${de(c)}.`, ok: true },
+                        { text: `${gross(zahl(c, nomen.g))} ${andereForm}.`, de: `${de(c)}.`, hinweis: `Nach ${zahl(c, nomen.g)} steht ${regel(c)}: ${menge(c, nomen)}.` },
+                        { text: `${gross(menge(zahlFalsch, nomen))}.`, de: `${de(zahlFalsch)}.`, hinweis: `Rechne nach: ${a} ${v.op} ${b} = ${c}.` }
                     ],
-                    loesung: `${gross(menge(c, nomen))}.`,
+                    loesung: `${gross(menge(c, nomen))}.`, loesung_de: `${de(c)}.`,
                     loesung_teile: [{ text: gross(menge(c, nomen)), titel: 'Zahl + Nomen', erkl: zahlRegel(c, menge(c, nomen), nomen) }, '.']
                 };
             }
@@ -245,7 +249,7 @@
                 fehlversuch = false;
                 kreide(f.tafel);
                 zeigeBilder(f.bilder);
-                const mitStellen = G.grammatikSatz(q('#frage'), f.frage_teile || [f.frage], q('#gram'), (t) => ctx.sage(t, stimme));
+                const mitStellen = G.grammatikSatz(q('#frage'), f.frage_teile || [f.frage], q('#gram'), (t) => ctx.sage(t, stimme), f.art === 'hoeren' ? '' : f.de);
                 q('#gram-tipp').hidden = !mitStellen;
                 q('#uebersetzung').textContent = '';
                 q('#uebersetzen').classList.remove('benutzt');
@@ -276,9 +280,9 @@
                     kreide(f.tafel_danach);
                     rm.className = 'rueckmeldung gut';
                     rm.innerHTML = '✓ <strong id="loesung"></strong><div class="gram-box" id="gram-loesung" hidden></div>';
-                    G.grammatikSatz(q('#loesung'), f.loesung_teile || [f.loesung], q('#gram-loesung'), (t) => ctx.sage(t, stimme));
+                    G.grammatikSatz(q('#loesung'), f.loesung_teile || [f.loesung], q('#gram-loesung'), (t) => ctx.sage(t, stimme), f.loesung_de);
                     if (f.frage_danach) {
-                        G.grammatikSatz(q('#frage'), f.frage_danach, q('#gram'), (t) => ctx.sage(t, stimme));
+                        G.grammatikSatz(q('#frage'), f.frage_danach, q('#gram'), (t) => ctx.sage(t, stimme), f.de);
                         q('#gram-tipp').hidden = false;
                     }
                     ctx.sage(f.loesung, stimme);

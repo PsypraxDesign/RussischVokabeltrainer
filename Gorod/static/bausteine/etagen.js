@@ -89,7 +89,7 @@
 
                 if (a.typ === 'zimmer') {
                     ctx.markiere('raum-' + a.r.id, 'gewaehlt');
-                    G.satz(q('#frage-ru'), t.ru);
+                    G.satz(q('#frage-ru'), t.ru, { de: t.de });
                     q('#frage-de').textContent = 'Das leuchtende Zimmer – welches Stockwerk?';
                     ctx.sage(t.ru);
                     const n = a.r.etage_nr;
@@ -135,7 +135,7 @@
                 const rm = q('#rueckmeldung');
                 rm.className = 'rueckmeldung gut';
                 rm.innerHTML = `✓ <strong></strong><br><span class="klein">${G.esc(satzDe)}</span>`;
-                G.satz(rm.querySelector('strong'), satz, { box: G.gramBox(rm) });
+                G.satz(rm.querySelector('strong'), satz, { box: G.gramBox(rm), de: satzDe });
                 ctx.sage(satz);
                 q('#danach').innerHTML = `<button class="knopf-haupt" id="weiter">${i + 1 < deck.length ? 'Weiter' : 'Ergebnis'} <span>→</span></button>`;
                 q('#weiter').addEventListener('click', () => {
@@ -183,7 +183,7 @@
                 const rm = q('#rueckmeldung');
                 if (r && r.etage_nr === a.n) {
                     q('#tipp-hinweis').hidden = true;
-                    G.satz(q('#frage-ru'), texte(a).ru);
+                    G.satz(q('#frage-ru'), texte(a).ru, { de: texte(a).de });
                     ctx.entmarkiere('tipp');
                     etageLeuchten(a.n, 'richtig', 1500);
                     geloest(a.akk ? `${gross(Z.ordinal(a.n))} эта́ж – ${r.ru} ${wo(a.n)}.` : `${a.wer.ru} ${r.wo}, ${wo(a.n)}.`,
@@ -210,7 +210,7 @@
                     return;
                 }
                 const t = texte(a);
-                G.satz(q('#frage-ru'), t.ru);
+                G.satz(q('#frage-ru'), t.ru, { de: t.de });
                 q('#uebersetzung').textContent = t.de;
                 ctx.svg.classList.remove('ohne-etagen');      // Beschriftung als zusätzliche Hilfe
             });

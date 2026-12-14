@@ -1,5 +1,1597 @@
 {
  "entdecken_hinweis": "Was gibt es in der Herrenabteilung? Tippe auf den Anzug, die Krawatte, den Spiegel …",
+ "naryad": {
+  "titel": "Einkleiden",
+  "text": "Der Verkäufer nennt dir einen Anlass oder das Wetter. Such die passenden Sachen im Laden und tippe sie an – sie erscheinen auf der Schaufensterpuppe. Mit „Гото́во“ prüfst du, ob alles stimmt. Achte auf Ему́ ну́жен/нужна́/ну́жно/нужны́ (bei mehreren Dingen: нужны́) und auf den Akkusativ: wohin? на манеке́н.",
+  "runde": 6,
+  "figur": "m",
+  "puppe_ru": "На манеке́не",
+  "puppe_de": "Auf der Schaufensterpuppe",
+  "teile": {
+   "kostyum": {
+    "art": "anzug",
+    "farbe": "#6d737c",
+    "akk": "се́рый костю́м",
+    "akk_de": "den grauen Anzug"
+   },
+   "pidzhak": {
+    "art": "sakko",
+    "farbe": "#7a4e2d",
+    "akk": "кори́чневый пиджа́к",
+    "akk_de": "das braune Sakko"
+   },
+   "bryuki": {
+    "art": "hose",
+    "farbe": "#26262c",
+    "akk": "чёрные брю́ки",
+    "akk_de": "die schwarze Hose"
+   },
+   "rubashka": {
+    "art": "hemd",
+    "farbe": "#f4f1ea",
+    "akk": "бе́лую руба́шку",
+    "akk_de": "das weiße Hemd"
+   },
+   "sviter": {
+    "art": "pulli",
+    "farbe": "#3f7d4e",
+    "akk": "зелёный сви́тер",
+    "akk_de": "den grünen Pullover"
+   },
+   "dzhinsy": {
+    "art": "jeans",
+    "farbe": "#2b5fa8",
+    "akk": "си́ние джи́нсы",
+    "akk_de": "die blaue Jeans"
+   },
+   "palto": {
+    "art": "mantel",
+    "farbe": "#cdb48c",
+    "akk": "бе́жевое пальто́",
+    "akk_de": "den beigen Mantel"
+   },
+   "kurtka": {
+    "art": "jacke",
+    "farbe": "#3f7d4e",
+    "akk": "зелёную ку́ртку",
+    "akk_de": "die grüne Jacke"
+   },
+   "botinki": {
+    "art": "schuhe",
+    "farbe": "#26262c",
+    "akk": "чёрные боти́нки",
+    "akk_de": "die schwarzen Schuhe"
+   },
+   "galstuk": {
+    "art": "krawatte",
+    "farbe": "#c8302a",
+    "akk": "кра́сный га́лстук",
+    "akk_de": "die rote Krawatte"
+   },
+   "remen": {
+    "art": "guertel",
+    "farbe": "#7a4e2d",
+    "akk": "кори́чневый реме́нь",
+    "akk_de": "den braunen Gürtel"
+   },
+   "noski": {
+    "art": "socken",
+    "farbe": "#26262c",
+    "akk": "чёрные носки́",
+    "akk_de": "die schwarzen Socken"
+   },
+   "shapka": {
+    "art": "muetze",
+    "farbe": "#6d737c",
+    "akk": "се́рую ша́пку",
+    "akk_de": "die graue Mütze"
+   },
+   "sharf": {
+    "art": "schal",
+    "farbe": "#c8302a",
+    "akk": "кра́сный шарф",
+    "akk_de": "den roten Schal"
+   }
+  },
+  "aufgaben": [
+   {
+    "id": "n_rubashka",
+    "ru": "Наде́ньте на манеке́н бе́лую руба́шку и чёрные брю́ки.",
+    "de": "Ziehen Sie der Schaufensterpuppe das weiße Hemd und die schwarze Hose an.",
+    "soll": [
+     [
+      "rubashka"
+     ],
+     [
+      "bryuki"
+     ]
+    ],
+    "hinweis": "Gesucht: Hemd und Hose. Im Akkusativ (wohin? на манеке́н) bekommen weibliche Wörter -у: руба́шка → руба́шку. брю́ки (Plural) und alles Männliche ohne Lebewesen bleibt gleich.",
+    "falsch": {
+     "kostyum": "Das wurde hier nicht verlangt. Gesucht: das weiße Hemd; die schwarze Hose.",
+     "pidzhak": "Das wurde hier nicht verlangt. Gesucht: das weiße Hemd; die schwarze Hose.",
+     "sviter": "Hier ist ein Hemd (руба́шка) verlangt, kein Pullover (сви́тер).",
+     "dzhinsy": "Das wurde hier nicht verlangt. Gesucht: das weiße Hemd; die schwarze Hose.",
+     "palto": "Das wurde hier nicht verlangt. Gesucht: das weiße Hemd; die schwarze Hose.",
+     "kurtka": "Das wurde hier nicht verlangt. Gesucht: das weiße Hemd; die schwarze Hose.",
+     "botinki": "Das wurde hier nicht verlangt. Gesucht: das weiße Hemd; die schwarze Hose.",
+     "galstuk": "Das wurde hier nicht verlangt. Gesucht: das weiße Hemd; die schwarze Hose.",
+     "remen": "Das wurde hier nicht verlangt. Gesucht: das weiße Hemd; die schwarze Hose.",
+     "noski": "Das wurde hier nicht verlangt. Gesucht: das weiße Hemd; die schwarze Hose.",
+     "shapka": "Das wurde hier nicht verlangt. Gesucht: das weiße Hemd; die schwarze Hose.",
+     "sharf": "Das wurde hier nicht verlangt. Gesucht: das weiße Hemd; die schwarze Hose."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не бе́лая руба́шка и чёрные брю́ки.",
+     "de": "Jetzt trägt die Schaufensterpuppe das weiße Hemd und die schwarze Hose."
+    }
+   },
+   {
+    "id": "n_teplo",
+    "ru": "На у́лице тепло́. Наде́ньте на манеке́н руба́шку и джи́нсы.",
+    "de": "Draußen ist es warm. Ziehen Sie der Puppe ein Hemd und eine Jeans an.",
+    "soll": [
+     [
+      "rubashka"
+     ],
+     [
+      "dzhinsy"
+     ]
+    ],
+    "hinweis": "тепло́ = warm. Bei Wärme reichen Hemd und Jeans. руба́шка → руба́шку (Akkusativ), джи́нсы bleibt gleich.",
+    "falsch": {
+     "kostyum": "Das wurde hier nicht verlangt. Gesucht: das weiße Hemd; die blaue Jeans.",
+     "pidzhak": "Das wurde hier nicht verlangt. Gesucht: das weiße Hemd; die blaue Jeans.",
+     "bryuki": "Das wurde hier nicht verlangt. Gesucht: das weiße Hemd; die blaue Jeans.",
+     "sviter": "Bei Wärme (тепло́) zieht man das nicht an.",
+     "palto": "Bei Wärme (тепло́) zieht man das nicht an.",
+     "kurtka": "Bei Wärme (тепло́) zieht man das nicht an.",
+     "botinki": "Das wurde hier nicht verlangt. Gesucht: das weiße Hemd; die blaue Jeans.",
+     "galstuk": "Das wurde hier nicht verlangt. Gesucht: das weiße Hemd; die blaue Jeans.",
+     "remen": "Das wurde hier nicht verlangt. Gesucht: das weiße Hemd; die blaue Jeans.",
+     "noski": "Das wurde hier nicht verlangt. Gesucht: das weiße Hemd; die blaue Jeans.",
+     "shapka": "Bei Wärme (тепло́) zieht man das nicht an.",
+     "sharf": "Bei Wärme (тепло́) zieht man das nicht an."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не бе́лая руба́шка и си́ние джи́нсы.",
+     "de": "Jetzt trägt die Schaufensterpuppe das weiße Hemd und die blaue Jeans."
+    }
+   },
+   {
+    "id": "n_holodno",
+    "ru": "На у́лице хо́лодно. Наде́ньте на манеке́н ша́пку, сви́тер и ку́ртку.",
+    "de": "Draußen ist es kalt. Ziehen Sie der Puppe eine Mütze, einen Pullover und eine Jacke an.",
+    "soll": [
+     [
+      "shapka"
+     ],
+     [
+      "sviter"
+     ],
+     [
+      "kurtka"
+     ]
+    ],
+    "hinweis": "хо́лодно = kalt. Gesucht: Mütze, Pullover und Jacke. Akkusativ: ша́пка → ша́пку, ку́ртка → ку́ртку; сви́тер bleibt gleich.",
+    "falsch": {
+     "kostyum": "Das wurde hier nicht verlangt. Gesucht: die graue Mütze; den grünen Pullover; die grüne Jacke.",
+     "pidzhak": "Das wurde hier nicht verlangt. Gesucht: die graue Mütze; den grünen Pullover; die grüne Jacke.",
+     "bryuki": "Das wurde hier nicht verlangt. Gesucht: die graue Mütze; den grünen Pullover; die grüne Jacke.",
+     "rubashka": "Bei Kälte reicht ein Hemd nicht – verlangt ist ein warmer Pullover (сви́тер).",
+     "dzhinsy": "Das wurde hier nicht verlangt. Gesucht: die graue Mütze; den grünen Pullover; die grüne Jacke.",
+     "palto": "Verlangt ist eine Jacke (ку́ртка), kein Mantel (пальто́).",
+     "botinki": "Das wurde hier nicht verlangt. Gesucht: die graue Mütze; den grünen Pullover; die grüne Jacke.",
+     "galstuk": "Das wurde hier nicht verlangt. Gesucht: die graue Mütze; den grünen Pullover; die grüne Jacke.",
+     "remen": "Das wurde hier nicht verlangt. Gesucht: die graue Mütze; den grünen Pullover; die grüne Jacke.",
+     "noski": "Das wurde hier nicht verlangt. Gesucht: die graue Mütze; den grünen Pullover; die grüne Jacke.",
+     "sharf": "Das wurde hier nicht verlangt. Gesucht: die graue Mütze; den grünen Pullover; die grüne Jacke."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не се́рая ша́пка, зелёный сви́тер и зелёная ку́ртка.",
+     "de": "Jetzt trägt die Schaufensterpuppe die graue Mütze, den grünen Pullover und die grüne Jacke."
+    }
+   },
+   {
+    "id": "n_sharf_palto",
+    "ru": "Хо́лодно. Наде́ньте на манеке́н шарф и пальто́ – и́ли шарф и ку́ртку.",
+    "de": "Es ist kalt. Ziehen Sie der Puppe einen Schal und einen Mantel an – oder einen Schal und eine Jacke.",
+    "soll": [
+     [
+      "sharf"
+     ],
+     [
+      "palto",
+      "kurtka"
+     ]
+    ],
+    "hinweis": "и́ли = oder: Mantel oder Jacke, du hast die Wahl. Den Schal brauchst du in jedem Fall.",
+    "falsch": {
+     "kostyum": "Das wurde hier nicht verlangt. Gesucht: den roten Schal; den beigen Mantel oder die grüne Jacke.",
+     "pidzhak": "Das wurde hier nicht verlangt. Gesucht: den roten Schal; den beigen Mantel oder die grüne Jacke.",
+     "bryuki": "Das wurde hier nicht verlangt. Gesucht: den roten Schal; den beigen Mantel oder die grüne Jacke.",
+     "rubashka": "Das wurde hier nicht verlangt. Gesucht: den roten Schal; den beigen Mantel oder die grüne Jacke.",
+     "sviter": "Das wurde hier nicht verlangt. Gesucht: den roten Schal; den beigen Mantel oder die grüne Jacke.",
+     "dzhinsy": "Das wurde hier nicht verlangt. Gesucht: den roten Schal; den beigen Mantel oder die grüne Jacke.",
+     "botinki": "Das wurde hier nicht verlangt. Gesucht: den roten Schal; den beigen Mantel oder die grüne Jacke.",
+     "galstuk": "Das wurde hier nicht verlangt. Gesucht: den roten Schal; den beigen Mantel oder die grüne Jacke.",
+     "remen": "Das wurde hier nicht verlangt. Gesucht: den roten Schal; den beigen Mantel oder die grüne Jacke.",
+     "noski": "Das wurde hier nicht verlangt. Gesucht: den roten Schal; den beigen Mantel oder die grüne Jacke.",
+     "shapka": "Das wurde hier nicht verlangt. Gesucht: den roten Schal; den beigen Mantel oder die grüne Jacke."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не кра́сный шарф – и тепло́!",
+     "de": "Jetzt trägt die Puppe den roten Schal – und es ist warm!"
+    }
+   },
+   {
+    "id": "n_teatr",
+    "ru": "Ива́н идёт в теа́тр. Ему́ нужны́ костю́м и га́лстук. Ещё ему́ нужны́ боти́нки.",
+    "de": "Iwan geht ins Theater. Er braucht einen Anzug und eine Krawatte. Außerdem braucht er Schuhe.",
+    "soll": [
+     [
+      "kostyum"
+     ],
+     [
+      "galstuk"
+     ],
+     [
+      "botinki"
+     ]
+    ],
+    "hinweis": "Ему́ = ihm (wer etwas braucht, steht im Dativ). Bei mehreren Dingen steht нужны́ (Plural): нужны́ костю́м и га́лстук, нужны́ боти́нки – bei einem einzelnen Ding richtet sich ну́жен/нужна́/ну́жно nach dem Ding (ну́жен костю́м). Im Anzug stecken Sakko und Hose schon drin.",
+    "falsch": {
+     "pidzhak": "Das Sakko steckt schon im Anzug (костю́м = Sakko + Hose) – verlangt war der ganze Anzug.",
+     "bryuki": "Die Hose steckt schon im Anzug (костю́м = Sakko + Hose). Eine einzelne Hose würde den Anzug wieder verdrängen – und verlangt war der ganze Anzug.",
+     "rubashka": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; die rote Krawatte; die schwarzen Schuhe.",
+     "sviter": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; die rote Krawatte; die schwarzen Schuhe.",
+     "dzhinsy": "Jeans passen nicht ins Theater – verlangt ist ein Anzug.",
+     "palto": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; die rote Krawatte; die schwarzen Schuhe.",
+     "kurtka": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; die rote Krawatte; die schwarzen Schuhe.",
+     "remen": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; die rote Krawatte; die schwarzen Schuhe.",
+     "noski": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; die rote Krawatte; die schwarzen Schuhe.",
+     "shapka": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; die rote Krawatte; die schwarzen Schuhe.",
+     "sharf": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; die rote Krawatte; die schwarzen Schuhe."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не се́рый костю́м, кра́сный га́лстук и чёрные боти́нки.",
+     "de": "Jetzt trägt die Schaufensterpuppe den grauen Anzug, die rote Krawatte und die schwarzen Schuhe."
+    }
+   },
+   {
+    "id": "n_sviter_ili",
+    "ru": "Ива́н идёт на рабо́ту. Ему́ ну́жен сви́тер и́ли руба́шка, а ещё ему́ нужны́ брю́ки.",
+    "de": "Iwan geht zur Arbeit. Er braucht einen Pullover oder ein Hemd – und außerdem eine Hose.",
+    "soll": [
+     [
+      "sviter",
+      "rubashka"
+     ],
+     [
+      "bryuki"
+     ]
+    ],
+    "hinweis": "и́ли = oder: Pullover und Hemd gehören beide an den Oberkörper – du brauchst nur eins von beiden. Bei „oder“ bleibt es bei einem Ding: ну́жен сви́тер и́ли руба́шка. Dazu kommt die Hose, und die ist Plural: нужны́ брю́ки.",
+    "falsch": {
+     "kostyum": "Ein ganzer Anzug wurde nicht verlangt – nur Pullover oder Hemd und eine Hose.",
+     "pidzhak": "Ein Sakko wurde nicht verlangt – nur Pullover oder Hemd und eine Hose.",
+     "dzhinsy": "Das wurde hier nicht verlangt. Gesucht: den grünen Pullover oder das weiße Hemd; die schwarze Hose.",
+     "palto": "Das wurde hier nicht verlangt. Gesucht: den grünen Pullover oder das weiße Hemd; die schwarze Hose.",
+     "kurtka": "Das wurde hier nicht verlangt. Gesucht: den grünen Pullover oder das weiße Hemd; die schwarze Hose.",
+     "botinki": "Das wurde hier nicht verlangt. Gesucht: den grünen Pullover oder das weiße Hemd; die schwarze Hose.",
+     "galstuk": "Das wurde hier nicht verlangt. Gesucht: den grünen Pullover oder das weiße Hemd; die schwarze Hose.",
+     "remen": "Das wurde hier nicht verlangt. Gesucht: den grünen Pullover oder das weiße Hemd; die schwarze Hose.",
+     "noski": "Das wurde hier nicht verlangt. Gesucht: den grünen Pullover oder das weiße Hemd; die schwarze Hose.",
+     "shapka": "Das wurde hier nicht verlangt. Gesucht: den grünen Pullover oder das weiße Hemd; die schwarze Hose.",
+     "sharf": "Das wurde hier nicht verlangt. Gesucht: den grünen Pullover oder das weiße Hemd; die schwarze Hose."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не чёрные брю́ки – и Ива́н гото́в!",
+     "de": "Jetzt trägt die Puppe die schwarze Hose – und Iwan ist fertig!"
+    }
+   },
+   {
+    "id": "n_rabota",
+    "ru": "Пётр идёт на рабо́ту. Ему́ нужны́ брю́ки, руба́шка и га́лстук. Ещё ему́ ну́жен пиджа́к.",
+    "de": "Pjotr geht zur Arbeit. Er braucht eine Hose, ein Hemd und eine Krawatte. Außerdem braucht er ein Sakko.",
+    "soll": [
+     [
+      "bryuki"
+     ],
+     [
+      "rubashka"
+     ],
+     [
+      "galstuk"
+     ],
+     [
+      "pidzhak"
+     ]
+    ],
+    "hinweis": "Bei mehreren Dingen steht нужны́ (Plural): нужны́ брю́ки, руба́шка и га́лстук. Ein einzelnes Ding wie das Sakko richtet sich nach sich selbst: ну́жен пиджа́к. Hose, Hemd, Krawatte und Sakko werden einzeln genannt – also kein ganzer Anzug (костю́м).",
+    "falsch": {
+     "kostyum": "Hier werden Hose und Sakko einzeln genannt. Der Anzug (костю́м) enthält beides auf einmal.",
+     "sviter": "Das wurde hier nicht verlangt. Gesucht: die schwarze Hose; das weiße Hemd; die rote Krawatte; das braune Sakko.",
+     "dzhinsy": "Verlangt ist eine Hose (брю́ки), keine Jeans (джи́нсы).",
+     "palto": "Das wurde hier nicht verlangt. Gesucht: die schwarze Hose; das weiße Hemd; die rote Krawatte; das braune Sakko.",
+     "kurtka": "Das wurde hier nicht verlangt. Gesucht: die schwarze Hose; das weiße Hemd; die rote Krawatte; das braune Sakko.",
+     "botinki": "Das wurde hier nicht verlangt. Gesucht: die schwarze Hose; das weiße Hemd; die rote Krawatte; das braune Sakko.",
+     "remen": "Das wurde hier nicht verlangt. Gesucht: die schwarze Hose; das weiße Hemd; die rote Krawatte; das braune Sakko.",
+     "noski": "Das wurde hier nicht verlangt. Gesucht: die schwarze Hose; das weiße Hemd; die rote Krawatte; das braune Sakko.",
+     "shapka": "Das wurde hier nicht verlangt. Gesucht: die schwarze Hose; das weiße Hemd; die rote Krawatte; das braune Sakko.",
+     "sharf": "Das wurde hier nicht verlangt. Gesucht: die schwarze Hose; das weiße Hemd; die rote Krawatte; das braune Sakko."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не чёрные брю́ки, бе́лая руба́шка, кра́сный га́лстук и кори́чневый пиджа́к.",
+     "de": "Jetzt trägt die Schaufensterpuppe die schwarze Hose, das weiße Hemd, die rote Krawatte und das braune Sakko."
+    }
+   },
+   {
+    "id": "n_koncert",
+    "ru": "Ди́ма идёт на конце́рт. Ему́ нужны́ джи́нсы, пиджа́к и руба́шка.",
+    "de": "Dima geht zu einem Konzert. Er braucht eine Jeans, ein Sakko und ein Hemd.",
+    "soll": [
+     [
+      "dzhinsy"
+     ],
+     [
+      "pidzhak"
+     ],
+     [
+      "rubashka"
+     ]
+    ],
+    "hinweis": "Jeans mit Sakko und Hemd – kein Anzug. пиджа́к und джи́нсы bleiben im Akkusativ gleich, руба́шка wird zu руба́шку.",
+    "falsch": {
+     "kostyum": "Ein ganzer Anzug ist es nicht – nur das Sakko (пиджа́к) zu den Jeans.",
+     "bryuki": "Verlangt sind Jeans (джи́нсы), keine Anzughose (брю́ки).",
+     "sviter": "Bei Dima ist es das Hemd (руба́шка), kein Pullover.",
+     "palto": "Das wurde hier nicht verlangt. Gesucht: die blaue Jeans; das braune Sakko; das weiße Hemd.",
+     "kurtka": "Das wurde hier nicht verlangt. Gesucht: die blaue Jeans; das braune Sakko; das weiße Hemd.",
+     "botinki": "Das wurde hier nicht verlangt. Gesucht: die blaue Jeans; das braune Sakko; das weiße Hemd.",
+     "galstuk": "Das wurde hier nicht verlangt. Gesucht: die blaue Jeans; das braune Sakko; das weiße Hemd.",
+     "remen": "Das wurde hier nicht verlangt. Gesucht: die blaue Jeans; das braune Sakko; das weiße Hemd.",
+     "noski": "Das wurde hier nicht verlangt. Gesucht: die blaue Jeans; das braune Sakko; das weiße Hemd.",
+     "shapka": "Das wurde hier nicht verlangt. Gesucht: die blaue Jeans; das braune Sakko; das weiße Hemd.",
+     "sharf": "Das wurde hier nicht verlangt. Gesucht: die blaue Jeans; das braune Sakko; das weiße Hemd."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не си́ние джи́нсы, кори́чневый пиджа́к и бе́лая руба́шка.",
+     "de": "Jetzt trägt die Schaufensterpuppe die blaue Jeans, das braune Sakko und das weiße Hemd."
+    }
+   },
+   {
+    "id": "n_dacha",
+    "ru": "Макси́м е́дет на да́чу. На да́че хо́лодно. Наде́ньте на манеке́н джи́нсы, сви́тер и ку́ртку.",
+    "de": "Maxim fährt auf die Datscha. Dort ist es kalt. Ziehen Sie der Puppe eine Jeans, einen Pullover und eine Jacke an.",
+    "soll": [
+     [
+      "dzhinsy"
+     ],
+     [
+      "sviter"
+     ],
+     [
+      "kurtka"
+     ]
+    ],
+    "hinweis": "на да́чу = wohin? (Akkusativ), на да́че = wo? (Präpositiv): Maxim fährt auf die Datscha – und dort ist es kalt.",
+    "falsch": {
+     "kostyum": "Das wurde hier nicht verlangt. Gesucht: die blaue Jeans; den grünen Pullover; die grüne Jacke.",
+     "pidzhak": "Das wurde hier nicht verlangt. Gesucht: die blaue Jeans; den grünen Pullover; die grüne Jacke.",
+     "bryuki": "Verlangt sind Jeans (джи́нсы), keine Anzughose (брю́ки).",
+     "rubashka": "Das wurde hier nicht verlangt. Gesucht: die blaue Jeans; den grünen Pullover; die grüne Jacke.",
+     "palto": "Verlangt ist eine Jacke (ку́ртка), kein Mantel (пальто́).",
+     "botinki": "Das wurde hier nicht verlangt. Gesucht: die blaue Jeans; den grünen Pullover; die grüne Jacke.",
+     "galstuk": "Das wurde hier nicht verlangt. Gesucht: die blaue Jeans; den grünen Pullover; die grüne Jacke.",
+     "remen": "Das wurde hier nicht verlangt. Gesucht: die blaue Jeans; den grünen Pullover; die grüne Jacke.",
+     "noski": "Das wurde hier nicht verlangt. Gesucht: die blaue Jeans; den grünen Pullover; die grüne Jacke.",
+     "shapka": "Das wurde hier nicht verlangt. Gesucht: die blaue Jeans; den grünen Pullover; die grüne Jacke.",
+     "sharf": "Das wurde hier nicht verlangt. Gesucht: die blaue Jeans; den grünen Pullover; die grüne Jacke."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не си́ние джи́нсы, зелёный сви́тер и зелёная ку́ртка.",
+     "de": "Jetzt trägt die Schaufensterpuppe die blaue Jeans, den grünen Pullover und die grüne Jacke."
+    }
+   },
+   {
+    "id": "n_progulka",
+    "ru": "Серге́й идёт на прогу́лку. На у́лице о́чень хо́лодно. Ему́ нужны́ ша́пка, шарф и пальто́.",
+    "de": "Sergej geht spazieren. Draußen ist es sehr kalt. Er braucht eine Mütze, einen Schal und einen Mantel.",
+    "soll": [
+     [
+      "shapka"
+     ],
+     [
+      "sharf"
+     ],
+     [
+      "palto"
+     ]
+    ],
+    "hinweis": "Mütze, Schal und Mantel. пальто́ ist sächlich und unveränderlich; ша́пка wird im Akkusativ zu ша́пку.",
+    "falsch": {
+     "kostyum": "Das wurde hier nicht verlangt. Gesucht: die graue Mütze; den roten Schal; den beigen Mantel.",
+     "pidzhak": "Das wurde hier nicht verlangt. Gesucht: die graue Mütze; den roten Schal; den beigen Mantel.",
+     "bryuki": "Das wurde hier nicht verlangt. Gesucht: die graue Mütze; den roten Schal; den beigen Mantel.",
+     "rubashka": "Das wurde hier nicht verlangt. Gesucht: die graue Mütze; den roten Schal; den beigen Mantel.",
+     "sviter": "Das wurde hier nicht verlangt. Gesucht: die graue Mütze; den roten Schal; den beigen Mantel.",
+     "dzhinsy": "Das wurde hier nicht verlangt. Gesucht: die graue Mütze; den roten Schal; den beigen Mantel.",
+     "kurtka": "Verlangt ist ein Mantel (пальто́), keine Jacke (ку́ртка).",
+     "botinki": "Das wurde hier nicht verlangt. Gesucht: die graue Mütze; den roten Schal; den beigen Mantel.",
+     "galstuk": "Das wurde hier nicht verlangt. Gesucht: die graue Mütze; den roten Schal; den beigen Mantel.",
+     "remen": "Das wurde hier nicht verlangt. Gesucht: die graue Mütze; den roten Schal; den beigen Mantel.",
+     "noski": "Das wurde hier nicht verlangt. Gesucht: die graue Mütze; den roten Schal; den beigen Mantel."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не се́рая ша́пка, кра́сный шарф и бе́жевое пальто́.",
+     "de": "Jetzt trägt die Schaufensterpuppe die graue Mütze, den roten Schal und den beigen Mantel."
+    }
+   },
+   {
+    "id": "n_svadba",
+    "ru": "Андре́й идёт на сва́дьбу. Ему́ нужны́ костю́м и бе́лая руба́шка. Ещё ему́ нужны́ кра́сный га́лстук и чёрные боти́нки.",
+    "de": "Andrej geht zu einer Hochzeit. Er braucht einen Anzug und ein weißes Hemd. Außerdem braucht er eine rote Krawatte und schwarze Schuhe.",
+    "soll": [
+     [
+      "kostyum"
+     ],
+     [
+      "rubashka"
+     ],
+     [
+      "galstuk"
+     ],
+     [
+      "botinki"
+     ]
+    ],
+    "hinweis": "Anzug, weißes Hemd, rote Krawatte, schwarze Schuhe – mehrere Dinge, also нужны́. Im Anzug stecken Sakko und Hose schon drin; das Hemd trägt man darunter.",
+    "falsch": {
+     "pidzhak": "Das Sakko steckt schon im Anzug (костю́м = Sakko + Hose) – verlangt war der ganze Anzug.",
+     "bryuki": "Die Hose steckt schon im Anzug (костю́м = Sakko + Hose). Eine einzelne Hose würde den Anzug wieder verdrängen – und verlangt war der ganze Anzug.",
+     "sviter": "Zur Hochzeit trägt man keinen Pullover – verlangt ist ein weißes Hemd (руба́шка).",
+     "dzhinsy": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; das weiße Hemd; die rote Krawatte; die schwarzen Schuhe.",
+     "palto": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; das weiße Hemd; die rote Krawatte; die schwarzen Schuhe.",
+     "kurtka": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; das weiße Hemd; die rote Krawatte; die schwarzen Schuhe.",
+     "remen": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; das weiße Hemd; die rote Krawatte; die schwarzen Schuhe.",
+     "noski": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; das weiße Hemd; die rote Krawatte; die schwarzen Schuhe.",
+     "shapka": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; das weiße Hemd; die rote Krawatte; die schwarzen Schuhe.",
+     "sharf": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; das weiße Hemd; die rote Krawatte; die schwarzen Schuhe."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не се́рый костю́м, бе́лая руба́шка, кра́сный га́лстук и чёрные боти́нки.",
+     "de": "Jetzt trägt die Schaufensterpuppe den grauen Anzug, das weiße Hemd, die rote Krawatte und die schwarzen Schuhe."
+    }
+   },
+   {
+    "id": "n_gosti",
+    "ru": "Серге́й идёт в го́сти. Ему́ нужны́ джи́нсы, сви́тер, реме́нь и носки́. Ещё ему́ нужны́ боти́нки.",
+    "de": "Sergej geht zu Besuch. Er braucht eine Jeans, einen Pullover, einen Gürtel und Socken. Außerdem braucht er Schuhe.",
+    "soll": [
+     [
+      "dzhinsy"
+     ],
+     [
+      "sviter"
+     ],
+     [
+      "remen"
+     ],
+     [
+      "noski"
+     ],
+     [
+      "botinki"
+     ]
+    ],
+    "hinweis": "Fünf Teile: Jeans, Pullover, Gürtel, Socken, Schuhe. реме́нь (männlich, kein Lebewesen) bleibt im Akkusativ gleich.",
+    "falsch": {
+     "kostyum": "Zu Besuch trägt Sergej keinen Anzug, sondern Jeans und Pullover.",
+     "pidzhak": "Zu Besuch trägt Sergej kein Sakko, sondern Jeans und Pullover.",
+     "bryuki": "Verlangt sind Jeans (джи́нсы), keine Anzughose (брю́ки).",
+     "rubashka": "Verlangt ist ein Pullover (сви́тер), kein Hemd (руба́шка).",
+     "palto": "Das wurde hier nicht verlangt. Gesucht: die blaue Jeans; den grünen Pullover; den braunen Gürtel; die schwarzen Socken; die schwarzen Schuhe.",
+     "kurtka": "Das wurde hier nicht verlangt. Gesucht: die blaue Jeans; den grünen Pullover; den braunen Gürtel; die schwarzen Socken; die schwarzen Schuhe.",
+     "galstuk": "Das wurde hier nicht verlangt. Gesucht: die blaue Jeans; den grünen Pullover; den braunen Gürtel; die schwarzen Socken; die schwarzen Schuhe.",
+     "shapka": "Das wurde hier nicht verlangt. Gesucht: die blaue Jeans; den grünen Pullover; den braunen Gürtel; die schwarzen Socken; die schwarzen Schuhe.",
+     "sharf": "Das wurde hier nicht verlangt. Gesucht: die blaue Jeans; den grünen Pullover; den braunen Gürtel; die schwarzen Socken; die schwarzen Schuhe."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не си́ние джи́нсы, зелёный сви́тер, кори́чневый реме́нь, чёрные носки́ и чёрные боти́нки.",
+     "de": "Jetzt trägt die Schaufensterpuppe die blaue Jeans, den grünen Pullover, den braunen Gürtel, die schwarzen Socken und die schwarzen Schuhe."
+    }
+   },
+   {
+    "id": "n_svadba_zima",
+    "ru": "Андре́й идёт на сва́дьбу, но на у́лице хо́лодно. Наде́ньте на манеке́н костю́м, бе́лую руба́шку, кра́сный га́лстук, чёрные боти́нки и пальто́.",
+    "de": "Andrej geht zu einer Hochzeit, aber draußen ist es kalt. Ziehen Sie der Puppe einen Anzug, ein weißes Hemd, eine rote Krawatte, schwarze Schuhe und einen Mantel an.",
+    "soll": [
+     [
+      "kostyum"
+     ],
+     [
+      "rubashka"
+     ],
+     [
+      "galstuk"
+     ],
+     [
+      "botinki"
+     ],
+     [
+      "palto"
+     ]
+    ],
+    "hinweis": "Fünf Teile. Der Anzug liegt innen, der Mantel kommt darüber. Schal und Mütze wurden nicht genannt.",
+    "falsch": {
+     "pidzhak": "Das Sakko steckt schon im Anzug (костю́м = Sakko + Hose) – verlangt war der ganze Anzug.",
+     "bryuki": "Die Hose steckt schon im Anzug (костю́м = Sakko + Hose). Eine einzelne Hose würde den Anzug wieder verdrängen – und verlangt war der ganze Anzug.",
+     "sviter": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; das weiße Hemd; die rote Krawatte; die schwarzen Schuhe; den beigen Mantel.",
+     "dzhinsy": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; das weiße Hemd; die rote Krawatte; die schwarzen Schuhe; den beigen Mantel.",
+     "kurtka": "Zum Anzug passt der Mantel (пальто́) – und der ist verlangt, keine Jacke (ку́ртка).",
+     "remen": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; das weiße Hemd; die rote Krawatte; die schwarzen Schuhe; den beigen Mantel.",
+     "noski": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; das weiße Hemd; die rote Krawatte; die schwarzen Schuhe; den beigen Mantel.",
+     "shapka": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; das weiße Hemd; die rote Krawatte; die schwarzen Schuhe; den beigen Mantel.",
+     "sharf": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; das weiße Hemd; die rote Krawatte; die schwarzen Schuhe; den beigen Mantel."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не се́рый костю́м, бе́лая руба́шка, кра́сный га́лстук, чёрные боти́нки и бе́жевое пальто́.",
+     "de": "Jetzt trägt die Schaufensterpuppe den grauen Anzug, das weiße Hemd, die rote Krawatte, die schwarzen Schuhe und den beigen Mantel."
+    }
+   },
+   {
+    "id": "n_zima_rabota",
+    "ru": "Зимо́й о́чень хо́лодно. Пётр идёт на рабо́ту. Наде́ньте на манеке́н костю́м, руба́шку, га́лстук, пальто́, шарф, ша́пку и боти́нки.",
+    "de": "Im Winter ist es sehr kalt. Pjotr geht zur Arbeit. Ziehen Sie der Puppe einen Anzug, ein Hemd, eine Krawatte, einen Mantel, einen Schal, eine Mütze und Schuhe an.",
+    "soll": [
+     [
+      "kostyum"
+     ],
+     [
+      "rubashka"
+     ],
+     [
+      "galstuk"
+     ],
+     [
+      "palto"
+     ],
+     [
+      "sharf"
+     ],
+     [
+      "shapka"
+     ],
+     [
+      "botinki"
+     ]
+    ],
+    "hinweis": "Sieben Teile, Akkusativ: руба́шка → руба́шку, ша́пка → ша́пку; костю́м, га́лстук, шарф, пальто́ und боти́нки bleiben gleich.",
+    "falsch": {
+     "pidzhak": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; das weiße Hemd; die rote Krawatte; den beigen Mantel; den roten Schal; die graue Mütze; die schwarzen Schuhe.",
+     "bryuki": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; das weiße Hemd; die rote Krawatte; den beigen Mantel; den roten Schal; die graue Mütze; die schwarzen Schuhe.",
+     "sviter": "Unter dem Mantel trägt Pjotr das Hemd (руба́шка); ein Pullover wurde nicht genannt.",
+     "dzhinsy": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; das weiße Hemd; die rote Krawatte; den beigen Mantel; den roten Schal; die graue Mütze; die schwarzen Schuhe.",
+     "kurtka": "Zum Anzug trägt man den Mantel (пальто́); verlangt ist ein Mantel, keine Jacke.",
+     "remen": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; das weiße Hemd; die rote Krawatte; den beigen Mantel; den roten Schal; die graue Mütze; die schwarzen Schuhe.",
+     "noski": "Das wurde hier nicht verlangt. Gesucht: den grauen Anzug; das weiße Hemd; die rote Krawatte; den beigen Mantel; den roten Schal; die graue Mütze; die schwarzen Schuhe."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не се́рый костю́м, бе́лая руба́шка, кра́сный га́лстук, бе́жевое пальто́, кра́сный шарф, се́рая ша́пка и чёрные боти́нки.",
+     "de": "Jetzt trägt die Schaufensterpuppe den grauen Anzug, das weiße Hemd, die rote Krawatte, den beigen Mantel, den roten Schal, die graue Mütze und die schwarzen Schuhe."
+    }
+   }
+  ]
+ },
+ "auftrag": {
+  "ziele": {
+   "ziel-veshalka": {
+    "ru": "ве́шалка",
+    "de": "die Kleiderstange"
+   },
+   "ziel-kryuchok": {
+    "ru": "крючо́к",
+    "de": "der Haken"
+   },
+   "ziel-polka": {
+    "ru": "по́лка",
+    "de": "das Holzregal"
+   },
+   "ziel-stol": {
+    "ru": "стол",
+    "de": "der Tisch"
+   },
+   "ziel-stul": {
+    "ru": "стул",
+    "de": "der Stuhl"
+   },
+   "ziel-korobka": {
+    "ru": "коро́бка",
+    "de": "die Schachtel"
+   },
+   "ziel-yashchik": {
+    "ru": "я́щик",
+    "de": "die Schublade"
+   },
+   "ziel-obuv": {
+    "ru": "по́лка для о́буви",
+    "de": "das Schuhregal"
+   },
+   "ziel-pol": {
+    "ru": "пол",
+    "de": "der Boden"
+   },
+   "ziel-stoyka": {
+    "ru": "сто́йка для га́лстуков",
+    "de": "der Krawattenständer"
+   },
+   "ziel-maneken": {
+    "ru": "манеке́н",
+    "de": "die Schaufensterpuppe"
+   }
+  },
+  "poryadok": {
+   "titel": "Aufräumen",
+   "text": "Der Verkäufer räumt auf und bittet dich um Hilfe. Du hast ein Kleidungsstück in der Hand – tippe im Laden auf die Stelle, die er nennt. Achte auf das Verb: пове́сить (hängen), положи́ть (legen), поста́вить (stellen) – und auf на/в + Akkusativ: wohin?",
+   "runde": 8,
+   "ziel_muster": "^ziel-",
+   "aufgaben": [
+    {
+     "id": "o1",
+     "ru": "Пове́сьте пальто́ на ве́шалку.",
+     "de": "Hängen Sie den Mantel an die Kleiderstange.",
+     "ding": {
+      "wort": "palto",
+      "art": "mantel",
+      "farbe": "#cdb48c"
+     },
+     "ziel": "ziel-veshalka",
+     "danach": {
+      "ru": "Пальто́ виси́т на ве́шалке.",
+      "de": "Der Mantel hängt an der Kleiderstange."
+     },
+     "hinweis": "пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т. Gesucht: „на ве́шалку“ = an die Kleiderstange. пальто́: kein Lebewesen – der Akkusativ sieht aus wie der Nominativ. Danach (wo? → Präpositiv): на ве́шалке.",
+     "falsch": {
+      "ziel-kryuchok": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Beides ist zum Aufhängen, aber die ве́шалка ist die lange Stange mit den Mänteln und Jacken, der крючо́к nur der kleine Haken an der Kabine.",
+      "ziel-polka": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-stol": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-stul": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-korobka": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-yashchik": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-obuv": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-pol": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-stoyka": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Die сто́йка для га́лстуков ist der kleine Ständer auf dem Tisch; die ве́шалка ist die große Stange mit den Mänteln.",
+      "ziel-maneken": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т. Die Puppe (манеке́н) trägt Kleidung; die ве́шалка ist die Stange, an der man sie aufhängt."
+     }
+    },
+    {
+     "id": "o2",
+     "ru": "Пове́сьте шарф на крючо́к.",
+     "de": "Hängen Sie den Schal an den Haken.",
+     "ding": {
+      "wort": "sharf",
+      "art": "schal",
+      "farbe": "#c8302a"
+     },
+     "ziel": "ziel-kryuchok",
+     "danach": {
+      "ru": "Шарф виси́т на крючке́.",
+      "de": "Der Schal hängt am Haken."
+     },
+     "hinweis": "пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т. Gesucht: „на крючо́к“ = an den Haken. шарф: kein Lebewesen – der Akkusativ sieht aus wie der Nominativ. Danach (wo? → Präpositiv): на крючке́.",
+     "falsch": {
+      "ziel-veshalka": "Gesucht: „на крючо́к“ = an den Haken (wohin? → Akkusativ). Beides ist zum Aufhängen, aber die ве́шалка ist die lange Stange mit den Mänteln und Jacken, der крючо́к nur der kleine Haken an der Kabine.",
+      "ziel-polka": "Gesucht: „на крючо́к“ = an den Haken (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-stol": "Gesucht: „на крючо́к“ = an den Haken (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-stul": "Gesucht: „на крючо́к“ = an den Haken (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-korobka": "Gesucht: „на крючо́к“ = an den Haken (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-yashchik": "Gesucht: „на крючо́к“ = an den Haken (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-obuv": "Gesucht: „на крючо́к“ = an den Haken (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-pol": "Gesucht: „на крючо́к“ = an den Haken (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-stoyka": "Gesucht: „на крючо́к“ = an den Haken (wohin? → Akkusativ). Der крючо́к hängt an der Kabine; der Ständer für Krawatten steht auf dem Tisch.",
+      "ziel-maneken": "Gesucht: „на крючо́к“ = an den Haken (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т. Der крючо́к ist ein kleiner Haken an der Kabine; der манеке́н ist die Puppe in der Mitte des Ladens."
+     }
+    },
+    {
+     "id": "o3",
+     "ru": "Положи́те сви́тер на по́лку.",
+     "de": "Legen Sie den Pullover auf das Holzregal.",
+     "ding": {
+      "wort": "sviter",
+      "art": "pulli",
+      "farbe": "#3f7d4e"
+     },
+     "ziel": "ziel-polka",
+     "danach": {
+      "ru": "Сви́тер лежи́т на по́лке.",
+      "de": "Der Pullover liegt auf dem Holzregal."
+     },
+     "hinweis": "положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т. Gesucht: „на по́лку“ = auf das Holzregal. сви́тер: kein Lebewesen – der Akkusativ sieht aus wie der Nominativ. Danach (wo? → Präpositiv): на по́лке.",
+     "falsch": {
+      "ziel-veshalka": "Gesucht: „на по́лку“ = auf das Holzregal (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-kryuchok": "Gesucht: „на по́лку“ = auf das Holzregal (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-stol": "Gesucht: „на по́лку“ = auf das Holzregal (wohin? → Akkusativ). Beides ist eine Ablage, aber по́лка ist das Regal an der Wand und стол der Tisch in der Mitte.",
+      "ziel-stul": "Gesucht: „на по́лку“ = auf das Holzregal (wohin? → Akkusativ). по́лка ist das Regal an der Wand, стул der Stuhl bei den Kabinen.",
+      "ziel-korobka": "Gesucht: „на по́лку“ = auf das Holzregal (wohin? → Akkusativ). на + Akkusativ = auf etwas drauf (Regal, Tisch, Stuhl), в + Akkusativ = in etwas hinein (Schachtel, Schublade). Achte auf das Wort nach на/в.",
+      "ziel-yashchik": "Gesucht: „на по́лку“ = auf das Holzregal (wohin? → Akkusativ). на по́лку = auf das Regal (oben drauf), в я́щик = in die Schublade (hinein).",
+      "ziel-obuv": "Gesucht: „на по́лку“ = auf das Holzregal (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т. по́лка ist das große Holzregal an der Wand (Pullover, Hemden, Jeans); по́лка для о́буви ist das Schuhregal – dort stehen die Schuhe.",
+      "ziel-pol": "Gesucht: „на по́лку“ = auf das Holzregal (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-stoyka": "Gesucht: „на по́лку“ = auf das Holzregal (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-maneken": "Gesucht: „на по́лку“ = auf das Holzregal (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т."
+     }
+    },
+    {
+     "id": "o4",
+     "ru": "Положи́те реме́нь на стол.",
+     "de": "Legen Sie den Gürtel auf den Tisch.",
+     "ding": {
+      "wort": "remen",
+      "art": "guertel",
+      "farbe": "#7a4e2d"
+     },
+     "ziel": "ziel-stol",
+     "danach": {
+      "ru": "Реме́нь лежи́т на столе́.",
+      "de": "Der Gürtel liegt auf dem Tisch."
+     },
+     "hinweis": "положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т. Gesucht: „на стол“ = auf den Tisch. реме́нь: kein Lebewesen – der Akkusativ sieht aus wie der Nominativ. Danach (wo? → Präpositiv): на столе́.",
+     "falsch": {
+      "ziel-veshalka": "Gesucht: „на стол“ = auf den Tisch (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-kryuchok": "Gesucht: „на стол“ = auf den Tisch (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-polka": "Gesucht: „на стол“ = auf den Tisch (wohin? → Akkusativ). Beides ist eine Ablage, aber по́лка ist das Regal an der Wand und стол der Tisch in der Mitte.",
+      "ziel-stul": "Gesucht: „на стол“ = auf den Tisch (wohin? → Akkusativ). стол (Tisch) und стул (Stuhl) klingen ähnlich: Der Tisch hat eine große Platte, der Stuhl hat eine Lehne.",
+      "ziel-korobka": "Gesucht: „на стол“ = auf den Tisch (wohin? → Akkusativ). на + Akkusativ = auf etwas drauf (Regal, Tisch, Stuhl), в + Akkusativ = in etwas hinein (Schachtel, Schublade). Achte auf das Wort nach на/в.",
+      "ziel-yashchik": "Gesucht: „на стол“ = auf den Tisch (wohin? → Akkusativ). на + Akkusativ = auf etwas drauf (Regal, Tisch, Stuhl), в + Akkusativ = in etwas hinein (Schachtel, Schublade). Achte auf das Wort nach на/в.",
+      "ziel-obuv": "Gesucht: „на стол“ = auf den Tisch (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-pol": "Gesucht: „на стол“ = auf den Tisch (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-stoyka": "Gesucht: „на стол“ = auf den Tisch (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-maneken": "Gesucht: „на стол“ = auf den Tisch (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т."
+     }
+    },
+    {
+     "id": "o5",
+     "ru": "Положи́те пиджа́к на стул.",
+     "de": "Legen Sie das Sakko auf den Stuhl.",
+     "ding": {
+      "wort": "pidzhak",
+      "art": "sakko",
+      "farbe": "#7a4e2d"
+     },
+     "ziel": "ziel-stul",
+     "danach": {
+      "ru": "Пиджа́к лежи́т на сту́ле.",
+      "de": "Das Sakko liegt auf dem Stuhl."
+     },
+     "hinweis": "положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т. Gesucht: „на стул“ = auf den Stuhl. пиджа́к: kein Lebewesen – der Akkusativ sieht aus wie der Nominativ. Danach (wo? → Präpositiv): на сту́ле.",
+     "falsch": {
+      "ziel-veshalka": "Gesucht: „на стул“ = auf den Stuhl (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-kryuchok": "Gesucht: „на стул“ = auf den Stuhl (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-polka": "Gesucht: „на стул“ = auf den Stuhl (wohin? → Akkusativ). по́лка ist das Regal an der Wand, стул der Stuhl bei den Kabinen.",
+      "ziel-stol": "Gesucht: „на стул“ = auf den Stuhl (wohin? → Akkusativ). стол (Tisch) und стул (Stuhl) klingen ähnlich: Der Tisch hat eine große Platte, der Stuhl hat eine Lehne.",
+      "ziel-korobka": "Gesucht: „на стул“ = auf den Stuhl (wohin? → Akkusativ). на + Akkusativ = auf etwas drauf (Regal, Tisch, Stuhl), в + Akkusativ = in etwas hinein (Schachtel, Schublade). Achte auf das Wort nach на/в.",
+      "ziel-yashchik": "Gesucht: „на стул“ = auf den Stuhl (wohin? → Akkusativ). на + Akkusativ = auf etwas drauf (Regal, Tisch, Stuhl), в + Akkusativ = in etwas hinein (Schachtel, Schublade). Achte auf das Wort nach на/в.",
+      "ziel-obuv": "Gesucht: „на стул“ = auf den Stuhl (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-pol": "Gesucht: „на стул“ = auf den Stuhl (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-stoyka": "Gesucht: „на стул“ = auf den Stuhl (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-maneken": "Gesucht: „на стул“ = auf den Stuhl (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т."
+     }
+    },
+    {
+     "id": "o6",
+     "ru": "Положи́те носки́ в коро́бку.",
+     "de": "Legen Sie die Socken in die Schachtel.",
+     "ding": {
+      "wort": "noski",
+      "art": "socken",
+      "farbe": "#26262c"
+     },
+     "ziel": "ziel-korobka",
+     "danach": {
+      "ru": "Носки́ лежа́т в коро́бке.",
+      "de": "Die Socken liegen in der Schachtel."
+     },
+     "hinweis": "положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т. Gesucht: „в коро́бку“ = in die Schachtel. носки́: Plural ohne Lebewesen – der Akkusativ sieht aus wie der Nominativ. Danach (wo? → Präpositiv): в коро́бке.",
+     "falsch": {
+      "ziel-veshalka": "Gesucht: „в коро́бку“ = in die Schachtel (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-kryuchok": "Gesucht: „в коро́бку“ = in die Schachtel (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-polka": "Gesucht: „в коро́бку“ = in die Schachtel (wohin? → Akkusativ). на + Akkusativ = auf etwas drauf (Regal, Tisch, Stuhl), в + Akkusativ = in etwas hinein (Schachtel, Schublade). Achte auf das Wort nach на/в.",
+      "ziel-stol": "Gesucht: „в коро́бку“ = in die Schachtel (wohin? → Akkusativ). на + Akkusativ = auf etwas drauf (Regal, Tisch, Stuhl), в + Akkusativ = in etwas hinein (Schachtel, Schublade). Achte auf das Wort nach на/в.",
+      "ziel-stul": "Gesucht: „в коро́бку“ = in die Schachtel (wohin? → Akkusativ). на + Akkusativ = auf etwas drauf (Regal, Tisch, Stuhl), в + Akkusativ = in etwas hinein (Schachtel, Schublade). Achte auf das Wort nach на/в.",
+      "ziel-yashchik": "Gesucht: „в коро́бку“ = in die Schachtel (wohin? → Akkusativ). в коро́бку = in die Schachtel (steht auf dem Tisch), в я́щик = in die Schublade (im Regal).",
+      "ziel-obuv": "Gesucht: „в коро́бку“ = in die Schachtel (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-pol": "Gesucht: „в коро́бку“ = in die Schachtel (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-stoyka": "Gesucht: „в коро́бку“ = in die Schachtel (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-maneken": "Gesucht: „в коро́бку“ = in die Schachtel (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т."
+     }
+    },
+    {
+     "id": "o7",
+     "ru": "Положи́те руба́шку в я́щик.",
+     "de": "Legen Sie das Hemd in die Schublade.",
+     "ding": {
+      "wort": "rubashka",
+      "art": "hemd",
+      "farbe": "#f4f1ea"
+     },
+     "ziel": "ziel-yashchik",
+     "danach": {
+      "ru": "Руба́шка лежи́т в я́щике.",
+      "de": "Das Hemd liegt in der Schublade."
+     },
+     "hinweis": "положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т. Gesucht: „в я́щик“ = in die Schublade. руба́шка → руба́шку: weibliche Wörter bekommen im Akkusativ -у statt -а. Danach (wo? → Präpositiv): в я́щике.",
+     "falsch": {
+      "ziel-veshalka": "Gesucht: „в я́щик“ = in die Schublade (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-kryuchok": "Gesucht: „в я́щик“ = in die Schublade (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-polka": "Gesucht: „в я́щик“ = in die Schublade (wohin? → Akkusativ). на по́лку = auf das Regal (oben drauf), в я́щик = in die Schublade (hinein).",
+      "ziel-stol": "Gesucht: „в я́щик“ = in die Schublade (wohin? → Akkusativ). на + Akkusativ = auf etwas drauf (Regal, Tisch, Stuhl), в + Akkusativ = in etwas hinein (Schachtel, Schublade). Achte auf das Wort nach на/в.",
+      "ziel-stul": "Gesucht: „в я́щик“ = in die Schublade (wohin? → Akkusativ). на + Akkusativ = auf etwas drauf (Regal, Tisch, Stuhl), в + Akkusativ = in etwas hinein (Schachtel, Schublade). Achte auf das Wort nach на/в.",
+      "ziel-korobka": "Gesucht: „в я́щик“ = in die Schublade (wohin? → Akkusativ). в коро́бку = in die Schachtel (steht auf dem Tisch), в я́щик = in die Schublade (im Regal).",
+      "ziel-obuv": "Gesucht: „в я́щик“ = in die Schublade (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-pol": "Gesucht: „в я́щик“ = in die Schublade (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-stoyka": "Gesucht: „в я́щик“ = in die Schublade (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-maneken": "Gesucht: „в я́щик“ = in die Schublade (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т."
+     }
+    },
+    {
+     "id": "o8",
+     "ru": "Поста́вьте боти́нки на по́лку для о́буви.",
+     "de": "Stellen Sie die Schuhe auf das Schuhregal.",
+     "ding": {
+      "wort": "botinki",
+      "art": "schuhe",
+      "farbe": "#26262c"
+     },
+     "ziel": "ziel-obuv",
+     "danach": {
+      "ru": "Боти́нки стоя́т на по́лке для о́буви.",
+      "de": "Die Schuhe stehen auf dem Schuhregal."
+     },
+     "hinweis": "поста́вить = stellen: das passt zu Schuhregal und Boden – danach heißt es стои́т/стоя́т. Gesucht: „на по́лку для о́буви“ = auf das Schuhregal. боти́нки: Plural ohne Lebewesen – der Akkusativ sieht aus wie der Nominativ. Danach (wo? → Präpositiv): на по́лке для о́буви.",
+     "falsch": {
+      "ziel-veshalka": "Gesucht: „на по́лку для о́буви“ = auf das Schuhregal (wohin? → Akkusativ). Gesagt wurde поста́вить = stellen: das passt zu Schuhregal und Boden – danach heißt es стои́т/стоя́т.",
+      "ziel-kryuchok": "Gesucht: „на по́лку для о́буви“ = auf das Schuhregal (wohin? → Akkusativ). Gesagt wurde поста́вить = stellen: das passt zu Schuhregal und Boden – danach heißt es стои́т/стоя́т.",
+      "ziel-polka": "Gesucht: „на по́лку для о́буви“ = auf das Schuhregal (wohin? → Akkusativ). Gesagt wurde поста́вить = stellen: das passt zu Schuhregal und Boden – danach heißt es стои́т/стоя́т. по́лка ist das große Holzregal an der Wand (Pullover, Hemden, Jeans); по́лка для о́буви ist das Schuhregal – dort stehen die Schuhe.",
+      "ziel-stol": "Gesucht: „на по́лку для о́буви“ = auf das Schuhregal (wohin? → Akkusativ). Gesagt wurde поста́вить = stellen: das passt zu Schuhregal und Boden – danach heißt es стои́т/стоя́т.",
+      "ziel-stul": "Gesucht: „на по́лку для о́буви“ = auf das Schuhregal (wohin? → Akkusativ). Gesagt wurde поста́вить = stellen: das passt zu Schuhregal und Boden – danach heißt es стои́т/стоя́т.",
+      "ziel-korobka": "Gesucht: „на по́лку для о́буви“ = auf das Schuhregal (wohin? → Akkusativ). Gesagt wurde поста́вить = stellen: das passt zu Schuhregal und Boden – danach heißt es стои́т/стоя́т.",
+      "ziel-yashchik": "Gesucht: „на по́лку для о́буви“ = auf das Schuhregal (wohin? → Akkusativ). Gesagt wurde поста́вить = stellen: das passt zu Schuhregal und Boden – danach heißt es стои́т/стоя́т.",
+      "ziel-pol": "Gesucht: „на по́лку для о́буви“ = auf das Schuhregal (wohin? → Akkusativ). Schuhe können auf dem Boden (пол) stehen oder im Schuhregal – gesagt wurde aber ausdrücklich der andere Ort.",
+      "ziel-stoyka": "Gesucht: „на по́лку для о́буви“ = auf das Schuhregal (wohin? → Akkusativ). Gesagt wurde поста́вить = stellen: das passt zu Schuhregal und Boden – danach heißt es стои́т/стоя́т.",
+      "ziel-maneken": "Gesucht: „на по́лку для о́буви“ = auf das Schuhregal (wohin? → Akkusativ). Gesagt wurde поста́вить = stellen: das passt zu Schuhregal und Boden – danach heißt es стои́т/стоя́т."
+     }
+    },
+    {
+     "id": "o9",
+     "ru": "Поста́вьте боти́нки на пол.",
+     "de": "Stellen Sie die Schuhe auf den Boden.",
+     "ding": {
+      "wort": "botinki",
+      "art": "schuhe",
+      "farbe": "#7a4e2d"
+     },
+     "ziel": "ziel-pol",
+     "danach": {
+      "ru": "Боти́нки стоя́т на полу́.",
+      "de": "Die Schuhe stehen auf dem Boden."
+     },
+     "hinweis": "поста́вить = stellen: das passt zu Schuhregal und Boden – danach heißt es стои́т/стоя́т. Gesucht: „на пол“ = auf den Boden. боти́нки: Plural ohne Lebewesen – der Akkusativ sieht aus wie der Nominativ. Danach (wo? → Präpositiv): на полу́.",
+     "falsch": {
+      "ziel-veshalka": "Gesucht: „на пол“ = auf den Boden (wohin? → Akkusativ). Gesagt wurde поста́вить = stellen: das passt zu Schuhregal und Boden – danach heißt es стои́т/стоя́т.",
+      "ziel-kryuchok": "Gesucht: „на пол“ = auf den Boden (wohin? → Akkusativ). Gesagt wurde поста́вить = stellen: das passt zu Schuhregal und Boden – danach heißt es стои́т/стоя́т.",
+      "ziel-polka": "Gesucht: „на пол“ = auf den Boden (wohin? → Akkusativ). Gesagt wurde поста́вить = stellen: das passt zu Schuhregal und Boden – danach heißt es стои́т/стоя́т.",
+      "ziel-stol": "Gesucht: „на пол“ = auf den Boden (wohin? → Akkusativ). Gesagt wurde поста́вить = stellen: das passt zu Schuhregal und Boden – danach heißt es стои́т/стоя́т.",
+      "ziel-stul": "Gesucht: „на пол“ = auf den Boden (wohin? → Akkusativ). Gesagt wurde поста́вить = stellen: das passt zu Schuhregal und Boden – danach heißt es стои́т/стоя́т.",
+      "ziel-korobka": "Gesucht: „на пол“ = auf den Boden (wohin? → Akkusativ). Gesagt wurde поста́вить = stellen: das passt zu Schuhregal und Boden – danach heißt es стои́т/стоя́т.",
+      "ziel-yashchik": "Gesucht: „на пол“ = auf den Boden (wohin? → Akkusativ). Gesagt wurde поста́вить = stellen: das passt zu Schuhregal und Boden – danach heißt es стои́т/стоя́т.",
+      "ziel-obuv": "Gesucht: „на пол“ = auf den Boden (wohin? → Akkusativ). Schuhe können auf dem Boden (пол) stehen oder im Schuhregal – gesagt wurde aber ausdrücklich der andere Ort.",
+      "ziel-stoyka": "Gesucht: „на пол“ = auf den Boden (wohin? → Akkusativ). Gesagt wurde поста́вить = stellen: das passt zu Schuhregal und Boden – danach heißt es стои́т/стоя́т.",
+      "ziel-maneken": "Gesucht: „на пол“ = auf den Boden (wohin? → Akkusativ). Gesagt wurde поста́вить = stellen: das passt zu Schuhregal und Boden – danach heißt es стои́т/стоя́т."
+     }
+    },
+    {
+     "id": "o10",
+     "ru": "Пове́сьте га́лстук на сто́йку для га́лстуков.",
+     "de": "Hängen Sie die Krawatte an den Krawattenständer.",
+     "ding": {
+      "wort": "galstuk",
+      "art": "krawatte",
+      "farbe": "#c8302a"
+     },
+     "ziel": "ziel-stoyka",
+     "danach": {
+      "ru": "Га́лстук виси́т на сто́йке для га́лстуков.",
+      "de": "Die Krawatte hängt am Krawattenständer."
+     },
+     "hinweis": "пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т. Gesucht: „на сто́йку для га́лстуков“ = an den Krawattenständer. га́лстук: kein Lebewesen – der Akkusativ sieht aus wie der Nominativ. Danach (wo? → Präpositiv): на сто́йке для га́лстуков.",
+     "falsch": {
+      "ziel-veshalka": "Gesucht: „на сто́йку для га́лстуков“ = an den Krawattenständer (wohin? → Akkusativ). Die сто́йка для га́лстуков ist der kleine Ständer auf dem Tisch; die ве́шалка ist die große Stange mit den Mänteln.",
+      "ziel-kryuchok": "Gesucht: „на сто́йку для га́лстуков“ = an den Krawattenständer (wohin? → Akkusativ). Der крючо́к hängt an der Kabine; der Ständer für Krawatten steht auf dem Tisch.",
+      "ziel-polka": "Gesucht: „на сто́йку для га́лстуков“ = an den Krawattenständer (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-stol": "Gesucht: „на сто́йку для га́лстуков“ = an den Krawattenständer (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-stul": "Gesucht: „на сто́йку для га́лстуков“ = an den Krawattenständer (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-korobka": "Gesucht: „на сто́йку для га́лстуков“ = an den Krawattenständer (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-yashchik": "Gesucht: „на сто́йку для га́лстуков“ = an den Krawattenständer (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-obuv": "Gesucht: „на сто́йку для га́лстуков“ = an den Krawattenständer (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-pol": "Gesucht: „на сто́йку для га́лстуков“ = an den Krawattenständer (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-maneken": "Gesucht: „на сто́йку для га́лстуков“ = an den Krawattenständer (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т. Der Krawattenständer steht auf dem Tisch; der манеке́н ist die Puppe mit dem Sakko."
+     }
+    },
+    {
+     "id": "o11",
+     "ru": "Наде́ньте ку́ртку на манеке́н.",
+     "de": "Ziehen Sie der Schaufensterpuppe die Jacke an.",
+     "ding": {
+      "wort": "kurtka",
+      "art": "jacke",
+      "farbe": "#3f7d4e"
+     },
+     "ziel": "ziel-maneken",
+     "danach": {
+      "ru": "Тепе́рь ку́ртка на манеке́не.",
+      "de": "Jetzt ist die Jacke an der Schaufensterpuppe."
+     },
+     "hinweis": "наде́ть = anziehen: Man zieht ein Kleidungsstück (Akkusativ) jemandem oder etwas an – на + Akkusativ, hier auf die Puppe; danach ist die Jacke auf der Puppe (на манеке́не). Gesucht: „на манеке́н“ = auf die Schaufensterpuppe. ку́ртка → ку́ртку: weibliche Wörter bekommen im Akkusativ -у statt -а. Danach (wo? → Präpositiv): на манеке́не = auf der Puppe.",
+     "falsch": {
+      "ziel-veshalka": "Gesucht: „на манеке́н“ = auf die Schaufensterpuppe (wohin? → Akkusativ). Gesagt wurde наде́ть = anziehen: Man zieht ein Kleidungsstück (Akkusativ) jemandem oder etwas an – на + Akkusativ, hier auf die Puppe; danach ist die Jacke auf der Puppe (на манеке́не). Die Puppe (манеке́н) trägt Kleidung; die ве́шалка ist die Stange, an der man sie aufhängt.",
+      "ziel-kryuchok": "Gesucht: „на манеке́н“ = auf die Schaufensterpuppe (wohin? → Akkusativ). Gesagt wurde наде́ть = anziehen: Man zieht ein Kleidungsstück (Akkusativ) jemandem oder etwas an – на + Akkusativ, hier auf die Puppe; danach ist die Jacke auf der Puppe (на манеке́не). Der крючо́к ist ein kleiner Haken an der Kabine; der манеке́н ist die Puppe in der Mitte des Ladens.",
+      "ziel-polka": "Gesucht: „на манеке́н“ = auf die Schaufensterpuppe (wohin? → Akkusativ). Gesagt wurde наде́ть = anziehen: Man zieht ein Kleidungsstück (Akkusativ) jemandem oder etwas an – на + Akkusativ, hier auf die Puppe; danach ist die Jacke auf der Puppe (на манеке́не).",
+      "ziel-stol": "Gesucht: „на манеке́н“ = auf die Schaufensterpuppe (wohin? → Akkusativ). Gesagt wurde наде́ть = anziehen: Man zieht ein Kleidungsstück (Akkusativ) jemandem oder etwas an – на + Akkusativ, hier auf die Puppe; danach ist die Jacke auf der Puppe (на манеке́не).",
+      "ziel-stul": "Gesucht: „на манеке́н“ = auf die Schaufensterpuppe (wohin? → Akkusativ). Gesagt wurde наде́ть = anziehen: Man zieht ein Kleidungsstück (Akkusativ) jemandem oder etwas an – на + Akkusativ, hier auf die Puppe; danach ist die Jacke auf der Puppe (на манеке́не).",
+      "ziel-korobka": "Gesucht: „на манеке́н“ = auf die Schaufensterpuppe (wohin? → Akkusativ). Gesagt wurde наде́ть = anziehen: Man zieht ein Kleidungsstück (Akkusativ) jemandem oder etwas an – на + Akkusativ, hier auf die Puppe; danach ist die Jacke auf der Puppe (на манеке́не).",
+      "ziel-yashchik": "Gesucht: „на манеке́н“ = auf die Schaufensterpuppe (wohin? → Akkusativ). Gesagt wurde наде́ть = anziehen: Man zieht ein Kleidungsstück (Akkusativ) jemandem oder etwas an – на + Akkusativ, hier auf die Puppe; danach ist die Jacke auf der Puppe (на манеке́не).",
+      "ziel-obuv": "Gesucht: „на манеке́н“ = auf die Schaufensterpuppe (wohin? → Akkusativ). Gesagt wurde наде́ть = anziehen: Man zieht ein Kleidungsstück (Akkusativ) jemandem oder etwas an – на + Akkusativ, hier auf die Puppe; danach ist die Jacke auf der Puppe (на манеке́не).",
+      "ziel-pol": "Gesucht: „на манеке́н“ = auf die Schaufensterpuppe (wohin? → Akkusativ). Gesagt wurde наде́ть = anziehen: Man zieht ein Kleidungsstück (Akkusativ) jemandem oder etwas an – на + Akkusativ, hier auf die Puppe; danach ist die Jacke auf der Puppe (на манеке́не).",
+      "ziel-stoyka": "Gesucht: „на манеке́н“ = auf die Schaufensterpuppe (wohin? → Akkusativ). Gesagt wurde наде́ть = anziehen: Man zieht ein Kleidungsstück (Akkusativ) jemandem oder etwas an – на + Akkusativ, hier auf die Puppe; danach ist die Jacke auf der Puppe (на манеке́не). Der Krawattenständer steht auf dem Tisch; der манеке́н ist die Puppe mit dem Sakko."
+     }
+    },
+    {
+     "id": "o12",
+     "ru": "Пове́сьте ку́ртку на ве́шалку.",
+     "de": "Hängen Sie die Jacke an die Kleiderstange.",
+     "ding": {
+      "wort": "kurtka",
+      "art": "jacke",
+      "farbe": "#3f7d4e"
+     },
+     "ziel": "ziel-veshalka",
+     "danach": {
+      "ru": "Ку́ртка виси́т на ве́шалке.",
+      "de": "Die Jacke hängt an der Kleiderstange."
+     },
+     "hinweis": "пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т. Gesucht: „на ве́шалку“ = an die Kleiderstange. ку́ртка → ку́ртку: weibliche Wörter bekommen im Akkusativ -у statt -а. Danach (wo? → Präpositiv): на ве́шалке.",
+     "falsch": {
+      "ziel-kryuchok": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Beides ist zum Aufhängen, aber die ве́шалка ist die lange Stange mit den Mänteln und Jacken, der крючо́к nur der kleine Haken an der Kabine.",
+      "ziel-polka": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-stol": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-stul": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-korobka": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-yashchik": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-obuv": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-pol": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-stoyka": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Die сто́йка для га́лстуков ist der kleine Ständer auf dem Tisch; die ве́шалка ist die große Stange mit den Mänteln.",
+      "ziel-maneken": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т. Die Puppe (манеке́н) trägt Kleidung; die ве́шалка ist die Stange, an der man sie aufhängt."
+     }
+    },
+    {
+     "id": "o13",
+     "ru": "Пове́сьте ша́пку на крючо́к.",
+     "de": "Hängen Sie die Mütze an den Haken.",
+     "ding": {
+      "wort": "shapka",
+      "art": "muetze",
+      "farbe": "#6d737c"
+     },
+     "ziel": "ziel-kryuchok",
+     "danach": {
+      "ru": "Ша́пка виси́т на крючке́.",
+      "de": "Die Mütze hängt am Haken."
+     },
+     "hinweis": "пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т. Gesucht: „на крючо́к“ = an den Haken. ша́пка → ша́пку: weibliche Wörter bekommen im Akkusativ -у statt -а. Danach (wo? → Präpositiv): на крючке́.",
+     "falsch": {
+      "ziel-veshalka": "Gesucht: „на крючо́к“ = an den Haken (wohin? → Akkusativ). Beides ist zum Aufhängen, aber die ве́шалка ist die lange Stange mit den Mänteln und Jacken, der крючо́к nur der kleine Haken an der Kabine.",
+      "ziel-polka": "Gesucht: „на крючо́к“ = an den Haken (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-stol": "Gesucht: „на крючо́к“ = an den Haken (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-stul": "Gesucht: „на крючо́к“ = an den Haken (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-korobka": "Gesucht: „на крючо́к“ = an den Haken (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-yashchik": "Gesucht: „на крючо́к“ = an den Haken (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-obuv": "Gesucht: „на крючо́к“ = an den Haken (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-pol": "Gesucht: „на крючо́к“ = an den Haken (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-stoyka": "Gesucht: „на крючо́к“ = an den Haken (wohin? → Akkusativ). Der крючо́к hängt an der Kabine; der Ständer für Krawatten steht auf dem Tisch.",
+      "ziel-maneken": "Gesucht: „на крючо́к“ = an den Haken (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т. Der крючо́к ist ein kleiner Haken an der Kabine; der манеке́н ist die Puppe in der Mitte des Ladens."
+     }
+    },
+    {
+     "id": "o14",
+     "ru": "Положи́те джи́нсы на по́лку.",
+     "de": "Legen Sie die Jeans auf das Holzregal.",
+     "ding": {
+      "wort": "dzhinsy",
+      "art": "jeans",
+      "farbe": "#2b5fa8"
+     },
+     "ziel": "ziel-polka",
+     "danach": {
+      "ru": "Джи́нсы лежа́т на по́лке.",
+      "de": "Die Jeans liegt auf dem Holzregal."
+     },
+     "hinweis": "положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т. Gesucht: „на по́лку“ = auf das Holzregal. джи́нсы: Plural ohne Lebewesen – der Akkusativ sieht aus wie der Nominativ. Danach (wo? → Präpositiv): на по́лке.",
+     "falsch": {
+      "ziel-veshalka": "Gesucht: „на по́лку“ = auf das Holzregal (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-kryuchok": "Gesucht: „на по́лку“ = auf das Holzregal (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-stol": "Gesucht: „на по́лку“ = auf das Holzregal (wohin? → Akkusativ). Beides ist eine Ablage, aber по́лка ist das Regal an der Wand und стол der Tisch in der Mitte.",
+      "ziel-stul": "Gesucht: „на по́лку“ = auf das Holzregal (wohin? → Akkusativ). по́лка ist das Regal an der Wand, стул der Stuhl bei den Kabinen.",
+      "ziel-korobka": "Gesucht: „на по́лку“ = auf das Holzregal (wohin? → Akkusativ). на + Akkusativ = auf etwas drauf (Regal, Tisch, Stuhl), в + Akkusativ = in etwas hinein (Schachtel, Schublade). Achte auf das Wort nach на/в.",
+      "ziel-yashchik": "Gesucht: „на по́лку“ = auf das Holzregal (wohin? → Akkusativ). на по́лку = auf das Regal (oben drauf), в я́щик = in die Schublade (hinein).",
+      "ziel-obuv": "Gesucht: „на по́лку“ = auf das Holzregal (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т. по́лка ist das große Holzregal an der Wand (Pullover, Hemden, Jeans); по́лка для о́буви ist das Schuhregal – dort stehen die Schuhe.",
+      "ziel-pol": "Gesucht: „на по́лку“ = auf das Holzregal (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-stoyka": "Gesucht: „на по́лку“ = auf das Holzregal (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-maneken": "Gesucht: „на по́лку“ = auf das Holzregal (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т."
+     }
+    },
+    {
+     "id": "o15",
+     "ru": "Положи́те сви́тер на стул.",
+     "de": "Legen Sie den Pullover auf den Stuhl.",
+     "ding": {
+      "wort": "sviter",
+      "art": "pulli",
+      "farbe": "#6d737c"
+     },
+     "ziel": "ziel-stul",
+     "danach": {
+      "ru": "Сви́тер лежи́т на сту́ле.",
+      "de": "Der Pullover liegt auf dem Stuhl."
+     },
+     "hinweis": "положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т. Gesucht: „на стул“ = auf den Stuhl. сви́тер: kein Lebewesen – der Akkusativ sieht aus wie der Nominativ. Danach (wo? → Präpositiv): на сту́ле.",
+     "falsch": {
+      "ziel-veshalka": "Gesucht: „на стул“ = auf den Stuhl (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-kryuchok": "Gesucht: „на стул“ = auf den Stuhl (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-polka": "Gesucht: „на стул“ = auf den Stuhl (wohin? → Akkusativ). по́лка ist das Regal an der Wand, стул der Stuhl bei den Kabinen.",
+      "ziel-stol": "Gesucht: „на стул“ = auf den Stuhl (wohin? → Akkusativ). стол (Tisch) und стул (Stuhl) klingen ähnlich: Der Tisch hat eine große Platte, der Stuhl hat eine Lehne.",
+      "ziel-korobka": "Gesucht: „на стул“ = auf den Stuhl (wohin? → Akkusativ). на + Akkusativ = auf etwas drauf (Regal, Tisch, Stuhl), в + Akkusativ = in etwas hinein (Schachtel, Schublade). Achte auf das Wort nach на/в.",
+      "ziel-yashchik": "Gesucht: „на стул“ = auf den Stuhl (wohin? → Akkusativ). на + Akkusativ = auf etwas drauf (Regal, Tisch, Stuhl), в + Akkusativ = in etwas hinein (Schachtel, Schublade). Achte auf das Wort nach на/в.",
+      "ziel-obuv": "Gesucht: „на стул“ = auf den Stuhl (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-pol": "Gesucht: „на стул“ = auf den Stuhl (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-stoyka": "Gesucht: „на стул“ = auf den Stuhl (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-maneken": "Gesucht: „на стул“ = auf den Stuhl (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т."
+     }
+    },
+    {
+     "id": "o16",
+     "ru": "Положи́те га́лстук в коро́бку.",
+     "de": "Legen Sie die Krawatte in die Schachtel.",
+     "ding": {
+      "wort": "galstuk",
+      "art": "krawatte",
+      "farbe": "#2b5fa8"
+     },
+     "ziel": "ziel-korobka",
+     "danach": {
+      "ru": "Га́лстук лежи́т в коро́бке.",
+      "de": "Die Krawatte liegt in der Schachtel."
+     },
+     "hinweis": "положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т. Gesucht: „в коро́бку“ = in die Schachtel. га́лстук: kein Lebewesen – der Akkusativ sieht aus wie der Nominativ. Danach (wo? → Präpositiv): в коро́бке.",
+     "falsch": {
+      "ziel-veshalka": "Gesucht: „в коро́бку“ = in die Schachtel (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-kryuchok": "Gesucht: „в коро́бку“ = in die Schachtel (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-polka": "Gesucht: „в коро́бку“ = in die Schachtel (wohin? → Akkusativ). на + Akkusativ = auf etwas drauf (Regal, Tisch, Stuhl), в + Akkusativ = in etwas hinein (Schachtel, Schublade). Achte auf das Wort nach на/в.",
+      "ziel-stol": "Gesucht: „в коро́бку“ = in die Schachtel (wohin? → Akkusativ). на + Akkusativ = auf etwas drauf (Regal, Tisch, Stuhl), в + Akkusativ = in etwas hinein (Schachtel, Schublade). Achte auf das Wort nach на/в.",
+      "ziel-stul": "Gesucht: „в коро́бку“ = in die Schachtel (wohin? → Akkusativ). на + Akkusativ = auf etwas drauf (Regal, Tisch, Stuhl), в + Akkusativ = in etwas hinein (Schachtel, Schublade). Achte auf das Wort nach на/в.",
+      "ziel-yashchik": "Gesucht: „в коро́бку“ = in die Schachtel (wohin? → Akkusativ). в коро́бку = in die Schachtel (steht auf dem Tisch), в я́щик = in die Schublade (im Regal).",
+      "ziel-obuv": "Gesucht: „в коро́бку“ = in die Schachtel (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-pol": "Gesucht: „в коро́бку“ = in die Schachtel (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-stoyka": "Gesucht: „в коро́бку“ = in die Schachtel (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-maneken": "Gesucht: „в коро́бку“ = in die Schachtel (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т."
+     }
+    },
+    {
+     "id": "o17",
+     "ru": "Положи́те шарф в я́щик.",
+     "de": "Legen Sie den Schal in die Schublade.",
+     "ding": {
+      "wort": "sharf",
+      "art": "schal",
+      "farbe": "#6d737c"
+     },
+     "ziel": "ziel-yashchik",
+     "danach": {
+      "ru": "Шарф лежи́т в я́щике.",
+      "de": "Der Schal liegt in der Schublade."
+     },
+     "hinweis": "положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т. Gesucht: „в я́щик“ = in die Schublade. шарф: kein Lebewesen – der Akkusativ sieht aus wie der Nominativ. Danach (wo? → Präpositiv): в я́щике.",
+     "falsch": {
+      "ziel-veshalka": "Gesucht: „в я́щик“ = in die Schublade (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-kryuchok": "Gesucht: „в я́щик“ = in die Schublade (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-polka": "Gesucht: „в я́щик“ = in die Schublade (wohin? → Akkusativ). на по́лку = auf das Regal (oben drauf), в я́щик = in die Schublade (hinein).",
+      "ziel-stol": "Gesucht: „в я́щик“ = in die Schublade (wohin? → Akkusativ). на + Akkusativ = auf etwas drauf (Regal, Tisch, Stuhl), в + Akkusativ = in etwas hinein (Schachtel, Schublade). Achte auf das Wort nach на/в.",
+      "ziel-stul": "Gesucht: „в я́щик“ = in die Schublade (wohin? → Akkusativ). на + Akkusativ = auf etwas drauf (Regal, Tisch, Stuhl), в + Akkusativ = in etwas hinein (Schachtel, Schublade). Achte auf das Wort nach на/в.",
+      "ziel-korobka": "Gesucht: „в я́щик“ = in die Schublade (wohin? → Akkusativ). в коро́бку = in die Schachtel (steht auf dem Tisch), в я́щик = in die Schublade (im Regal).",
+      "ziel-obuv": "Gesucht: „в я́щик“ = in die Schublade (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-pol": "Gesucht: „в я́щик“ = in die Schublade (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-stoyka": "Gesucht: „в я́щик“ = in die Schublade (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-maneken": "Gesucht: „в я́щик“ = in die Schublade (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т."
+     }
+    },
+    {
+     "id": "o18",
+     "ru": "Положи́те га́лстук на стол.",
+     "de": "Legen Sie die Krawatte auf den Tisch.",
+     "ding": {
+      "wort": "galstuk",
+      "art": "krawatte",
+      "farbe": "#c8302a"
+     },
+     "ziel": "ziel-stol",
+     "danach": {
+      "ru": "Га́лстук лежи́т на столе́.",
+      "de": "Die Krawatte liegt auf dem Tisch."
+     },
+     "hinweis": "положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т. Gesucht: „на стол“ = auf den Tisch. га́лстук: kein Lebewesen – der Akkusativ sieht aus wie der Nominativ. Danach (wo? → Präpositiv): на столе́.",
+     "falsch": {
+      "ziel-veshalka": "Gesucht: „на стол“ = auf den Tisch (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-kryuchok": "Gesucht: „на стол“ = auf den Tisch (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-polka": "Gesucht: „на стол“ = auf den Tisch (wohin? → Akkusativ). Beides ist eine Ablage, aber по́лка ist das Regal an der Wand und стол der Tisch in der Mitte.",
+      "ziel-stul": "Gesucht: „на стол“ = auf den Tisch (wohin? → Akkusativ). стол (Tisch) und стул (Stuhl) klingen ähnlich: Der Tisch hat eine große Platte, der Stuhl hat eine Lehne.",
+      "ziel-korobka": "Gesucht: „на стол“ = auf den Tisch (wohin? → Akkusativ). на + Akkusativ = auf etwas drauf (Regal, Tisch, Stuhl), в + Akkusativ = in etwas hinein (Schachtel, Schublade). Achte auf das Wort nach на/в.",
+      "ziel-yashchik": "Gesucht: „на стол“ = auf den Tisch (wohin? → Akkusativ). на + Akkusativ = auf etwas drauf (Regal, Tisch, Stuhl), в + Akkusativ = in etwas hinein (Schachtel, Schublade). Achte auf das Wort nach на/в.",
+      "ziel-obuv": "Gesucht: „на стол“ = auf den Tisch (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-pol": "Gesucht: „на стол“ = auf den Tisch (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-stoyka": "Gesucht: „на стол“ = auf den Tisch (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т.",
+      "ziel-maneken": "Gesucht: „на стол“ = auf den Tisch (wohin? → Akkusativ). Gesagt wurde положи́ть = legen: das passt zu Regal, Tisch, Stuhl, Schachtel und Schublade – danach heißt es лежи́т/лежа́т."
+     }
+    },
+    {
+     "id": "o19",
+     "ru": "Пове́сьте костю́м на ве́шалку.",
+     "de": "Hängen Sie den Anzug an die Kleiderstange.",
+     "ding": {
+      "wort": "kostyum",
+      "art": "anzug",
+      "farbe": "#6d737c"
+     },
+     "ziel": "ziel-veshalka",
+     "danach": {
+      "ru": "Костю́м виси́т на ве́шалке.",
+      "de": "Der Anzug hängt an der Kleiderstange."
+     },
+     "hinweis": "пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т. Gesucht: „на ве́шалку“ = an die Kleiderstange. костю́м: kein Lebewesen – der Akkusativ sieht aus wie der Nominativ. Danach (wo? → Präpositiv): на ве́шалке.",
+     "falsch": {
+      "ziel-kryuchok": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Beides ist zum Aufhängen, aber die ве́шалка ist die lange Stange mit den Mänteln und Jacken, der крючо́к nur der kleine Haken an der Kabine.",
+      "ziel-polka": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-stol": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-stul": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-korobka": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-yashchik": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-obuv": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-pol": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т.",
+      "ziel-stoyka": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Die сто́йка для га́лстуков ist der kleine Ständer auf dem Tisch; die ве́шалка ist die große Stange mit den Mänteln.",
+      "ziel-maneken": "Gesucht: „на ве́шалку“ = an die Kleiderstange (wohin? → Akkusativ). Gesagt wurde пове́сить = hängen: das passt zu Kleiderstange, Haken, Krawattenständer und Puppe – danach heißt es виси́т/вися́т. Die Puppe (манеке́н) trägt Kleidung; die ве́шалка ist die Stange, an der man sie aufhängt."
+     }
+    }
+   ]
+  }
+ },
+ "umgebung": [
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Boden",
+   "genus": "m",
+   "satz": "Пол в магази́не чи́стый.",
+   "hinweis": "на полу́ – auf dem Boden (Sonderendung -у)"
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "Сте́ны в магази́не си́ние.",
+   "hinweis": "на стене́ – an der Wand; Mehrzahl: сте́ны"
+  },
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die Lampe",
+   "genus": "f",
+   "satz": "Ла́мпа свети́т над по́лкой."
+  },
+  {
+   "id": "vitrina",
+   "ru": "витри́на",
+   "de": "das Schaufenster, die Vitrine",
+   "genus": "f",
+   "satz": "Вот витри́на.",
+   "hinweis": "в витри́не – im Schaufenster"
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Дверь откры́та.",
+   "hinweis": "weiblich, obwohl auf -ь: э́та дверь"
+  },
+  {
+   "id": "vyveska",
+   "ru": "вы́веска",
+   "de": "das Ladenschild",
+   "genus": "f",
+   "satz": "Над две́рью виси́т вы́веска.",
+   "hinweis": "над две́рью – über der Tür (над + Instrumental)"
+  },
+  {
+   "id": "zanaveska",
+   "ru": "занаве́ска",
+   "de": "der Vorhang (an der Kabine)",
+   "genus": "f",
+   "satz": "Занаве́ска виси́т у приме́рочной.",
+   "hinweis": "Vorhang der Kabine; auch für Gardinen am Fenster"
+  },
+  {
+   "id": "stoyka",
+   "ru": "сто́йка",
+   "de": "der Ständer, die Theke",
+   "genus": "f",
+   "satz": "Га́лстуки вися́т на сто́йке.",
+   "hinweis": "сто́йка для га́лстуков = der Krawattenständer; на сто́йке – am Ständer"
+  },
+  {
+   "id": "stol",
+   "ru": "стол",
+   "de": "der Tisch",
+   "genus": "m",
+   "satz": "Ремни́ лежа́т на столе́.",
+   "hinweis": "на столе́ – auf dem Tisch"
+  },
+  {
+   "id": "kreslo",
+   "ru": "кре́сло",
+   "de": "der Sessel",
+   "genus": "n",
+   "satz": "Кре́сла стоя́т на ковре́.",
+   "hinweis": "Mehrzahl: кре́сла"
+  },
+  {
+   "id": "kovyor",
+   "ru": "ковёр",
+   "de": "der Teppich",
+   "genus": "m",
+   "satz": "На полу́ лежи́т ковёр.",
+   "hinweis": "Genitiv: ковра́ – das ё fällt weg, die Betonung wandert"
+  },
+  {
+   "id": "tsennik",
+   "ru": "це́нник",
+   "de": "das Preisschild",
+   "genus": "m",
+   "satz": "На столе́ стои́т це́нник.",
+   "hinweis": "цена́ = der Preis"
+  },
+  {
+   "id": "tsvetok",
+   "ru": "цвето́к",
+   "de": "die Blume",
+   "genus": "m",
+   "satz": "У окна́ стои́т цвето́к.",
+   "hinweis": "Mehrzahl: цветы́; Genitiv: цветка́"
+  },
+  {
+   "id": "kolonna",
+   "ru": "коло́нна",
+   "de": "die Säule",
+   "genus": "f",
+   "satz": "У коло́нны стои́т кре́сло.",
+   "hinweis": "Mehrzahl: коло́нны"
+  },
+  {
+   "id": "galereya",
+   "ru": "галере́я",
+   "de": "die Galerie",
+   "genus": "f",
+   "satz": "Лю́ди хо́дят по галере́е.",
+   "hinweis": "по галере́е – durch die Galerie (по + Dativ); das GUM hat drei Galerien übereinander"
+  },
+  {
+   "id": "ekran",
+   "ru": "экра́н",
+   "de": "der Bildschirm",
+   "genus": "m",
+   "satz": "На экра́не – цена́.",
+   "hinweis": "на экра́не – auf dem Bildschirm; Mehrzahl: экра́ны"
+  },
+  {
+   "id": "paket_m",
+   "ru": "паке́т",
+   "de": "die Tüte",
+   "genus": "m",
+   "satz": "Костю́м лежи́т в паке́те.",
+   "hinweis": "в паке́те – in der Tüte; Mehrzahl: паке́ты"
+  },
+  {
+   "id": "plakat",
+   "ru": "плака́т",
+   "de": "das Plakat",
+   "genus": "m",
+   "satz": "На стене́ виси́т плака́т.",
+   "hinweis": "Mehrzahl: плака́ты"
+  },
+  {
+   "id": "podium",
+   "ru": "по́диум",
+   "de": "das Podest",
+   "genus": "m",
+   "satz": "Манеке́н стои́т на по́диуме.",
+   "hinweis": "на по́диуме – auf dem Podest"
+  },
+  {
+   "id": "korobka",
+   "ru": "коро́бка",
+   "de": "die Schachtel",
+   "genus": "f",
+   "satz": "Носки́ лежа́т в коро́бке.",
+   "hinweis": "в коро́бке – in der Schachtel"
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "satz": "Часы́ вися́т над ка́ссой.",
+   "hinweis": "nur im Plural: часы́ = eine Uhr; Verb im Plural: вися́т"
+  },
+  {
+   "id": "steklo_kryshi",
+   "ru": "стекля́нная кры́ша",
+   "de": "das Glasdach",
+   "genus": "f",
+   "satz": "Над за́лом стекля́нная кры́ша.",
+   "hinweis": "стекло́ = das Glas, кры́ша = das Dach"
+  },
+  {
+   "id": "kryuchok",
+   "ru": "крючо́к",
+   "de": "der Haken",
+   "genus": "m",
+   "satz": "На крючке́ виси́т шарф.",
+   "hinweis": "на крючке́ – am Haken (das о fällt aus: крючо́к → крючка́)"
+  },
+  {
+   "id": "stul",
+   "ru": "стул",
+   "de": "der Stuhl",
+   "genus": "m",
+   "satz": "Пиджа́к лежи́т на сту́ле.",
+   "hinweis": "на сту́ле – auf dem Stuhl; Mehrzahl: сту́лья"
+  },
+  {
+   "id": "yashchik",
+   "ru": "я́щик",
+   "de": "die Schublade, der Kasten",
+   "genus": "m",
+   "satz": "Шарф лежи́т в я́щике.",
+   "hinweis": "в я́щике – in der Schublade (im Zug: der Kasten unter der Liege)"
+  },
+  {
+   "id": "maneken",
+   "ru": "манеке́н",
+   "de": "die Schaufensterpuppe",
+   "genus": "m",
+   "satz": "Манеке́н стои́т на по́диуме.",
+   "hinweis": "auch die Puppe zum Einkleiden: на манеке́не – an der Puppe"
+  },
+  {
+   "id": "portnoy",
+   "ru": "портно́й",
+   "de": "der Schneider",
+   "genus": "m",
+   "satz": "Портно́й шьёт костю́м.",
+   "hinweis": "eigentlich ein Adjektiv („Schneider-“); weiblich: портни́ха"
+  },
+  {
+   "id": "tkan",
+   "ru": "ткань",
+   "de": "der Stoff",
+   "genus": "f",
+   "satz": "Ткань для костю́ма — се́рая.",
+   "hinweis": "endet auf -ь und ist weiblich: э́та ткань"
+  },
+  {
+   "id": "shveynaya_mashina",
+   "ru": "шве́йная маши́на",
+   "de": "die Nähmaschine",
+   "genus": "f",
+   "satz": "Шве́йная маши́на стои́т на столе́.",
+   "hinweis": "шить = nähen; шве́йный = Näh-"
+  },
+  {
+   "id": "santimetr",
+   "ru": "сантиме́тр",
+   "de": "der Zentimeter",
+   "genus": "m",
+   "satz": "Рост — сто во́семьдесят сантиме́тров.",
+   "hinweis": "1 сантиме́тр, 2–4 сантиме́тра, ab 5 сантиме́тров"
+  },
+  {
+   "id": "nozhnitsy",
+   "ru": "но́жницы",
+   "de": "die Schere",
+   "genus": "pl",
+   "satz": "Но́жницы лежа́т на столе́.",
+   "hinweis": "nur im Plural: но́жницы = eine Schere"
+  },
+  {
+   "id": "nitki",
+   "ru": "ни́тки",
+   "de": "das Garn, die Fäden",
+   "genus": "pl",
+   "satz": "Ни́тки лежа́т у шве́йной маши́ны.",
+   "hinweis": "meist im Plural; Einzahl: ни́тка = ein Faden"
+  },
+  {
+   "id": "byust",
+   "ru": "бюст",
+   "de": "die Schneiderbüste",
+   "genus": "m",
+   "satz": "Бюст стои́т в ателье́.",
+   "hinweis": "ателье́ (n) = das Atelier, unveränderlich: в ателье́"
+  },
+  {
+   "id": "pokupatel",
+   "ru": "покупа́тель",
+   "de": "der Kunde",
+   "genus": "m",
+   "satz": "Покупа́тель смо́трит на га́лстуки.",
+   "hinweis": "Weiblich: покупа́тельница"
+  },
+  {
+   "id": "veshalka",
+   "ru": "ве́шалка",
+   "de": "die Kleiderstange, der Bügel",
+   "genus": "f",
+   "satz": "Костю́мы вися́т на ве́шалке.",
+   "hinweis": "пове́сить пальто́ на ве́шалку – den Mantel aufhängen"
+  },
+  {
+   "id": "polka",
+   "ru": "по́лка",
+   "de": "das Regal, das Brett",
+   "genus": "f",
+   "satz": "Руба́шки лежа́т на по́лке.",
+   "hinweis": "на по́лку (wohin?) – auf das Regal, на по́лке (wo?) – auf dem Regal"
+  },
+  {
+   "id": "polka_obuvi",
+   "ru": "по́лка для о́буви",
+   "de": "das Schuhregal",
+   "genus": "f",
+   "satz": "Боти́нки стоя́т на по́лке для о́буви.",
+   "hinweis": "о́бувь = Schuhwerk (nur Einzahl): по́лка для о́буви – ein Regal für Schuhe"
+  }
+ ],
+ "auskunft": {
+  "titel": "Mitarbeiter fragen",
+  "gruss": {
+   "ru": "Здра́вствуйте! Чем могу́ помо́чь?",
+   "de": "Guten Tag! Wie kann ich helfen?"
+  },
+  "frage": {
+   "ru": "Извини́те, где {wort}?",
+   "de": "Entschuldigung, wo {ist} {wort}?"
+  },
+  "dank": {
+   "ru": "Спаси́бо!",
+   "de": "Danke!"
+  },
+  "bitte": {
+   "ru": "Пожа́луйста!",
+   "de": "Bitte!"
+  },
+  "nochmal": {
+   "ru": "Ещё раз",
+   "de": "Antwort noch einmal hören"
+  },
+  "weiter": {
+   "ru": "Друго́й вопро́с",
+   "de": "Nach etwas anderem fragen"
+  },
+  "richtung": {
+   "nah": {
+    "ru": "Вот здесь, ря́дом.",
+    "de": "Gleich hier, nebenan."
+   },
+   "vorn": {
+    "ru": "Вон там, пря́мо.",
+    "de": "Dort drüben, geradeaus."
+   },
+   "links": {
+    "ru": "Вон там, сле́ва от вас.",
+    "de": "Dort drüben, links von Ihnen."
+   },
+   "rechts": {
+    "ru": "Вон там, спра́ва от вас.",
+    "de": "Dort drüben, rechts von Ihnen."
+   },
+   "hinten": {
+    "ru": "Там, позади́ вас.",
+    "de": "Dort, hinter Ihnen."
+   }
+  },
+  "orte": {
+   "kostyum": {
+    "ru": "У за́дней стены́, сле́ва, ря́дом с приме́рочной.",
+    "de": "An der hinteren Wand, links, neben den Umkleidekabinen."
+   },
+   "bryuki": {
+    "ru": "У за́дней стены́, ря́дом с костю́мами.",
+    "de": "An der hinteren Wand, neben den Anzügen."
+   },
+   "rubashka": {
+    "ru": "На большо́й по́лке у за́дней стены́: наверху́.",
+    "de": "Auf dem großen Regal an der hinteren Wand: ganz oben."
+   },
+   "sviter": {
+    "ru": "На большо́й по́лке у за́дней стены́: посереди́не.",
+    "de": "Auf dem großen Regal an der hinteren Wand: in der Mitte."
+   },
+   "dzhinsy": {
+    "ru": "На большо́й по́лке у за́дней стены́: внизу́.",
+    "de": "Auf dem großen Regal an der hinteren Wand: unten."
+   },
+   "palto": {
+    "ru": "Спра́ва, на ве́шалке в середи́не за́ла.",
+    "de": "Rechts, an der Stange in der Mitte des Ladens."
+   },
+   "kurtka": {
+    "ru": "Там же, на ве́шалке: ря́дом с пальто́.",
+    "de": "Ebenfalls dort, an der Stange: neben den Mänteln."
+   },
+   "botinki": {
+    "ru": "Спра́ва, на по́лке для о́буви о́коло ве́шалки.",
+    "de": "Rechts, auf dem Schuhregal bei der Kleiderstange."
+   },
+   "galstuk": {
+    "ru": "В середи́не за́ла, на столе́, на сто́йке.",
+    "de": "In der Mitte des Ladens, auf dem Tisch, am Ständer."
+   },
+   "remen": {
+    "ru": "На столе́, ря́дом с га́лстуками.",
+    "de": "Auf dem Tisch, neben den Krawatten."
+   },
+   "noski": {
+    "ru": "На столе́, в коро́бке.",
+    "de": "Auf dem Tisch, in der Schachtel."
+   },
+   "sharf": {
+    "ru": "На столе́, ря́дом с ша́пкой.",
+    "de": "Auf dem Tisch, neben der Mütze."
+   },
+   "shapka": {
+    "ru": "На столе́, ря́дом с шарфо́м.",
+    "de": "Auf dem Tisch, neben dem Schal."
+   },
+   "pidzhak": {
+    "ru": "В середи́не за́ла, сле́ва: на манеке́не.",
+    "de": "In der Mitte des Ladens, links: an der Puppe."
+   },
+   "razmer": {
+    "ru": "Над костю́мами, на стене́.",
+    "de": "Über den Anzügen, an der Wand."
+   },
+   "zerkalo": {
+    "ru": "Сле́ва, у приме́рочной.",
+    "de": "Links, bei der Umkleidekabine."
+   },
+   "primerochnaya": {
+    "ru": "Сле́ва, у стены́.",
+    "de": "Links, an der Wand."
+   },
+   "kassa": {
+    "ru": "Спра́ва, у вы́хода.",
+    "de": "Rechts, am Ausgang."
+   }
+  }
+ },
  "woerter": [
   {
    "id": "kostyum",
@@ -206,6 +1798,15 @@
      "seite": "links"
     }
    },
+   "portnoy": {
+    "name": "Портно́й",
+    "stimme": "maennlich",
+    "blase": {
+     "x": 0.935,
+     "y": 0.34,
+     "seite": "links"
+    }
+   },
    "erzaehler": {
     "name": "",
     "stimme": "erzaehler",
@@ -222,9 +1823,9 @@
     "zahlart": "bar",
     "p": {
      "zeigen1": "Вот костю́мы: се́рый, си́ний и чёрный. Како́й вам нра́вится?",
-     "zeigen1_de": "Hier sind die Anzüge: grau, blau und schwarz. Was gefällt Ihnen?",
+     "zeigen1_de": "Hier sind die Anzüge: grau, blau und schwarz. Welcher gefällt Ihnen?",
      "zeigen2": "Вот га́лстуки: кра́сный, си́ний и зелёный. Како́й вам нра́вится?",
-     "zeigen2_de": "Hier sind die Krawatten: rot, blau und grün. Was gefällt Ihnen?",
+     "zeigen2_de": "Hier sind die Krawatten: rot, blau und grün. Welche gefällt Ihnen?",
      "preis1": "Он сто́ит пять ты́сяч девятьсо́т рубле́й.",
      "preis1_de": "Das kostet 5900 Rubel.",
      "anprobe": "Костю́м мо́жно приме́рить. Приме́рочная – сле́ва.",
@@ -232,7 +1833,13 @@
      "akk1": "костю́м",
      "akk1_de": "den Anzug",
      "bringe": "Поня́тно. Сейча́с принесу́ разме́р поме́ньше.",
-     "bringe_de": "Verstehe. Ich bringe Ihnen gleich eine Nummer kleiner."
+     "bringe_de": "Verstehe. Ich bringe Ihnen gleich eine Nummer kleiner.",
+     "stoffe": "се́рая, си́няя и чёрная",
+     "stoffe_de": "grau, blau und schwarz",
+     "frage_mass2": "А обхва́т груди́?",
+     "frage_mass2_de": "Und der Brustumfang?",
+     "termin": "Бу́дет гото́во в пя́тницу.",
+     "termin_de": "Es wird am Freitag fertig sein."
     },
     "zettel": {
      "theke": [
@@ -247,6 +1854,13 @@
      "kasse": [
       "Anzug und Krawatte",
       "Bezahlen: bar"
+     ],
+     "atele": [
+      "Du bestellst: einen Anzug nach Maß",
+      "Stoff: grau",
+      "Maße: Körpergröße 182 cm · Brustumfang 98 cm",
+      "Wunsch: Ärmel 2 cm kürzer",
+      "Frage: Wann ist es fertig? (Antwort: Freitag)"
      ]
     },
     "felder": {
@@ -258,7 +1872,7 @@
       "falsch": [
        {
         "text": "Мне нужна́ костю́м.",
-        "de": "",
+        "de": "Ich brauche einen Anzug.",
         "hinweis": "костю́м ist männlich: ну́жен костю́м. (ну́жен – m, нужна́ – f, ну́жно – n, нужны́ – Pl.)"
        },
        {
@@ -268,7 +1882,7 @@
        },
        {
         "text": "Я ну́жен костю́м.",
-        "de": "",
+        "de": "Ich brauche einen Anzug.",
         "hinweis": "„Ich brauche“ heißt мне ну́жен … (wörtlich: mir ist nötig). Я ну́жен hieße „ich werde gebraucht“."
        }
       ]
@@ -281,12 +1895,12 @@
       "falsch": [
        {
         "text": "Мне нра́вится э́та се́рая костю́м.",
-        "de": "",
+        "de": "Mir gefällt dieser graue Anzug.",
         "hinweis": "костю́м ist männlich: э́тот се́рый костю́м. (э́тот – m, э́та – f, э́то – n, э́ти – Pl.)"
        },
        {
         "text": "Мне нра́вятся э́тот се́рый костю́м.",
-        "de": "",
+        "de": "Mir gefällt dieser graue Anzug.",
         "hinweis": "Ein Stück → Singular: нра́вится. нра́вятся steht nur beim Plural."
        },
        {
@@ -304,17 +1918,17 @@
       "falsch": [
        {
         "text": "Ско́лько сто́ят э́тот костю́м?",
-        "de": "",
+        "de": "Was kostet dieser Anzug?",
         "hinweis": "Ein Stück → сто́ит. сто́ят steht nur beim Plural."
        },
        {
         "text": "Ско́лько сто́ит э́та костю́м?",
-        "de": "",
+        "de": "Was kostet dieser Anzug?",
         "hinweis": "костю́м ist männlich: э́тот костю́м."
        },
        {
         "text": "Ско́лько стои́т э́тот костю́м?",
-        "de": "",
+        "de": "Was kostet dieser Anzug?",
         "hinweis": "Achtung Betonung: стои́т (hinten betont) heißt „steht“. Kosten: сто́ит."
        }
       ]
@@ -327,7 +1941,7 @@
       "falsch": [
        {
         "text": "Да, мне ещё нужна́ га́лстук.",
-        "de": "",
+        "de": "Ja, ich brauche noch eine Krawatte.",
         "hinweis": "га́лстук ist männlich: ну́жен га́лстук. (ну́жен – m, нужна́ – f, ну́жно – n, нужны́ – Pl.)"
        },
        {
@@ -350,12 +1964,12 @@
       "falsch": [
        {
         "text": "Мне нра́вится э́та си́няя га́лстук.",
-        "de": "",
+        "de": "Mir gefällt diese blaue Krawatte.",
         "hinweis": "га́лстук ist männlich: э́тот си́ний га́лстук. (э́тот – m, э́та – f, э́то – n, э́ти – Pl.)"
        },
        {
         "text": "Мне нра́вятся э́тот си́ний га́лстук.",
-        "de": "",
+        "de": "Mir gefällt diese blaue Krawatte.",
         "hinweis": "Ein Stück → Singular: нра́вится. нра́вятся steht nur beim Plural."
        },
        {
@@ -373,7 +1987,7 @@
       "falsch": [
        {
         "text": "У меня́ пятьдеся́т разме́р.",
-        "de": "",
+        "de": "Ich habe Größe 50.",
         "hinweis": "Größen sagt man mit der Ordnungszahl: пятидеся́тый разме́р (wörtlich: die 50. Größe)."
        },
        {
@@ -383,7 +1997,7 @@
        },
        {
         "text": "Я пятидеся́тый разме́р.",
-        "de": "",
+        "de": "Ich habe Größe 50.",
         "hinweis": "„Ich habe Größe …“ heißt: У меня́ пятидеся́тый разме́р."
        }
       ]
@@ -396,7 +2010,7 @@
       "falsch": [
        {
         "text": "Нет, она́ мне велика́.",
-        "de": "",
+        "de": "Nein, er ist mir zu groß.",
         "hinweis": "костю́м ist männlich: он мне вели́к. (вели́к – m, велика́ – f, велико́ – n, велики́ – Pl.)"
        },
        {
@@ -406,7 +2020,7 @@
        },
        {
         "text": "Нет, он мне большо́й.",
-        "de": "",
+        "de": "Nein, er ist für mich groß.",
         "hinweis": "„Zu groß“ ist die Kurzform вели́к. большо́й heißt einfach „groß“."
        }
       ]
@@ -419,13 +2033,161 @@
       "falsch": [
        {
         "text": "Тепе́рь она́ мне как раз!",
-        "de": "",
+        "de": "Jetzt passt er genau!",
         "hinweis": "костю́м ist männlich: он."
        },
        {
         "text": "Тепе́рь он мне мал.",
-        "de": "",
+        "de": "Jetzt ist er mir zu klein.",
         "hinweis": "Laut Zettel passt die zweite Größe genau: как раз."
+       }
+      ]
+     },
+     "wunsch": {
+      "richtig": {
+       "text": "Я хочу́ заказа́ть костю́м.",
+       "de": "Ich möchte einen Anzug bestellen."
+      },
+      "falsch": [
+       {
+        "text": "Мне хочу́ заказа́ть костю́м.",
+        "de": "Ich möchte einen Anzug bestellen.",
+        "hinweis": "„Ich möchte“ heißt я хочу́ – mit я (ich), nicht мне (mir)."
+       },
+       {
+        "text": "Я хо́чет заказа́ть костю́м.",
+        "de": "Ich möchte einen Anzug bestellen.",
+        "hinweis": "хоте́ть: я хочу́, ты хо́чешь, он хо́чет. Zu я gehört хочу́."
+       },
+       {
+        "text": "Я хочу́ заказа́ть ку́ртку.",
+        "de": "Ich möchte eine Jacke bestellen.",
+        "hinweis": "Laut Zettel bestellst du einen Anzug."
+       }
+      ]
+     },
+     "stoff": {
+      "richtig": {
+       "text": "Мне нра́вится се́рая ткань.",
+       "de": "Mir gefällt der graue Stoff."
+      },
+      "falsch": [
+       {
+        "text": "Мне нра́вится се́рый ткань.",
+        "de": "Mir gefällt der graue Stoff.",
+        "hinweis": "ткань (der Stoff) ist weiblich, obwohl es auf -ь endet: се́рая ткань."
+       },
+       {
+        "text": "Мне нра́вятся се́рая ткань.",
+        "de": "Mir gefällt der graue Stoff.",
+        "hinweis": "Ein Stoff → Singular: нра́вится. нра́вятся steht nur beim Plural."
+       },
+       {
+        "text": "Мне нра́вится се́рую ткань.",
+        "de": "Mir gefällt der graue Stoff.",
+        "hinweis": "нра́вится + Nominativ: der Stoff ist das Subjekt (er gefällt mir) – also се́рая ткань, nicht der Akkusativ."
+       },
+       {
+        "text": "Мне нра́вится чёрная ткань.",
+        "de": "Mir gefällt der schwarze Stoff.",
+        "hinweis": "Laut Zettel: grau – се́рая."
+       }
+      ]
+     },
+     "rost": {
+      "richtig": {
+       "text": "Мой рост — сто во́семьдесят два сантиме́тра.",
+       "de": "Meine Körpergröße ist 182 Zentimeter."
+      },
+      "falsch": [
+       {
+        "text": "Мой рост — сто во́семьдесят два сантиме́тров.",
+        "de": "Meine Körpergröße ist 182 Zentimeter.",
+        "hinweis": "Nach der Zahl steht сантиме́тр in der Form, die zur letzten Zahl passt: 1 → сантиме́тр, 2–4 → сантиме́тра, ab 5 → сантиме́тров. Hier: сто во́семьдесят два сантиме́тра."
+       },
+       {
+        "text": "Моя́ рост — сто во́семьдесят два сантиме́тра.",
+        "de": "Meine Körpergröße ist 182 Zentimeter.",
+        "hinweis": "рост ist männlich: мой рост (nicht моя́)."
+       },
+       {
+        "text": "Мой рост — сто во́семьдесят пять сантиме́тров.",
+        "de": "Meine Körpergröße ist 185 Zentimeter.",
+        "hinweis": "Laut Zettel sind es 182 Zentimeter."
+       }
+      ]
+     },
+     "mass2": {
+      "richtig": {
+       "text": "Мой обхва́т груди́ — девяно́сто во́семь сантиме́тров.",
+       "de": "Mein Brustumfang ist 98 Zentimeter."
+      },
+      "falsch": [
+       {
+        "text": "Мой обхва́т груди́ — девяно́сто во́семь сантиме́тра.",
+        "de": "Mein Brustumfang ist 98 Zentimeter.",
+        "hinweis": "Nach der Zahl: 1 → сантиме́тр, 2–4 → сантиме́тра, ab 5 → сантиме́тров. Hier: девяно́сто во́семь сантиме́тров."
+       },
+       {
+        "text": "Моя́ обхва́т груди́ — девяно́сто во́семь сантиме́тров.",
+        "de": "Mein Brustumfang ist 98 Zentimeter.",
+        "hinweis": "Моя́ hieße „meine“ (weiblich). обхва́т = der Umfang (Schneidersprache): обхва́т груди́ = Brustumfang, обхва́т та́лии = Taillenumfang (wörtlich „Umfang der Brust / der Taille“; груди́ und та́лии stehen im Genitiv). обхва́т ist männlich: мой обхва́т."
+       },
+       {
+        "text": "Мой обхва́т груди́ — сто два сантиме́тра.",
+        "de": "Mein Brustumfang ist 102 Zentimeter.",
+        "hinweis": "Laut Zettel sind es 98 Zentimeter. обхва́т = der Umfang (Schneidersprache): обхва́т груди́ = Brustumfang, обхва́т та́лии = Taillenumfang (wörtlich „Umfang der Brust / der Taille“; груди́ und та́лии stehen im Genitiv). обхва́т ist männlich: мой обхва́т."
+       }
+      ]
+     },
+     "aender": {
+      "richtig": {
+       "text": "Сде́лайте рукава́ коро́че на два сантиме́тра.",
+       "de": "Machen Sie die Ärmel um 2 Zentimeter kürzer."
+      },
+      "falsch": [
+       {
+        "text": "Сде́лайте рукава́ длинне́е на два сантиме́тра.",
+        "de": "Machen Sie die Ärmel um 2 Zentimeter länger.",
+        "hinweis": "Laut Zettel: kürzer – коро́че. (коро́че = kürzer, длинне́е = länger)"
+       },
+       {
+        "text": "Сде́лайте рукава́ коро́че на два сантиме́тров.",
+        "de": "Machen Sie die Ärmel um 2 Zentimeter kürzer.",
+        "hinweis": "Nach der Zahl: 1 → сантиме́тр, 2–4 → сантиме́тра, ab 5 → сантиме́тров. Hier: на два сантиме́тра."
+       },
+       {
+        "text": "Сде́лайте рукава́ коро́че за два сантиме́тра.",
+        "de": "Machen Sie die Ärmel um 2 Zentimeter kürzer.",
+        "hinweis": "Den Unterschied („um wie viel?“) sagt man mit на + Akkusativ: на два сантиме́тра. за hieße „für“ oder „innerhalb von“."
+       },
+       {
+        "text": "Сде́лайте рукава́ коро́че на три сантиме́тра.",
+        "de": "Machen Sie die Ärmel um 3 Zentimeter kürzer.",
+        "hinweis": "Laut Zettel sind es 2 Zentimeter."
+       }
+      ]
+     },
+     "termin": {
+      "richtig": {
+       "text": "Хорошо́, я приду́ в пя́тницу.",
+       "de": "Gut, ich komme am Freitag."
+      },
+      "falsch": [
+       {
+        "text": "Хорошо́, я приду́ в пя́тница.",
+        "de": "Gut, ich komme am Freitag.",
+        "hinweis": "Auf когда́? (wann?) folgt в + Akkusativ: пя́тница (weiblich) → в пя́тницу. Hier: в пя́тницу."
+       },
+       {
+        "text": "Хорошо́, я приду́ на пя́тницу.",
+        "de": "Gut, ich komme für Freitag.",
+        "hinweis": "на + Akkusativ heißt „für“ (einen Tag einplanen). Wenn etwas an einem Tag geschieht (wann?), sagt man в + Akkusativ. Hier: в пя́тницу."
+       },
+       {
+        "text": "Хорошо́, я приду́ в понеде́льник.",
+        "de": "Gut, ich komme am Montag.",
+        "hinweis": "Laut Zettel wird es am Freitag fertig: в пя́тницу."
        }
       ]
      }
@@ -440,7 +2202,13 @@
       "preis": 900
      }
     ],
-    "preis": 6800
+    "preis": 6800,
+    "stoff": "#6d737c",
+    "anprobe": {
+     "art": "anzug",
+     "farbe": "#6d737c",
+     "passt": "gross"
+    }
    },
    {
     "id": "k2",
@@ -448,17 +2216,23 @@
     "zahlart": "karte",
     "p": {
      "zeigen1": "Вот ку́ртки: зелёная, чёрная и кори́чневая. Кака́я вам нра́вится?",
-     "zeigen1_de": "Hier sind die Jacken: grün, schwarz und braun. Was gefällt Ihnen?",
+     "zeigen1_de": "Hier sind die Jacken: grün, schwarz und braun. Welche gefällt Ihnen?",
      "zeigen2": "Вот ша́пки: чёрная, се́рая и си́няя. Кака́я вам нра́вится?",
-     "zeigen2_de": "Hier sind die Mützen: schwarz, grau und blau. Was gefällt Ihnen?",
+     "zeigen2_de": "Hier sind die Mützen: schwarz, grau und blau. Welche gefällt Ihnen?",
      "preis1": "Она́ сто́ит три ты́сячи девятьсо́т рубле́й.",
      "preis1_de": "Das kostet 3900 Rubel.",
-     "anprobe": "Ку́ртка мо́жно приме́рить. Приме́рочная – сле́ва.",
+     "anprobe": "Ку́ртку мо́жно приме́рить. Приме́рочная – сле́ва.",
      "anprobe_de": "Die Jacke können Sie anprobieren. Die Umkleidekabine ist links.",
      "akk1": "ку́ртку",
      "akk1_de": "die Jacke",
      "bringe": "Поня́тно. Сейча́с принесу́ разме́р побо́льше.",
-     "bringe_de": "Verstehe. Ich bringe Ihnen gleich eine Nummer größer."
+     "bringe_de": "Verstehe. Ich bringe Ihnen gleich eine Nummer größer.",
+     "stoffe": "чёрная, зелёная и кори́чневая",
+     "stoffe_de": "schwarz, grün und braun",
+     "frage_mass2": "А обхва́т груди́?",
+     "frage_mass2_de": "Und der Brustumfang?",
+     "termin": "Бу́дет гото́во в сре́ду.",
+     "termin_de": "Es wird am Mittwoch fertig sein."
     },
     "zettel": {
      "theke": [
@@ -473,6 +2247,13 @@
      "kasse": [
       "Jacke und Mütze",
       "Bezahlen: mit Karte"
+     ],
+     "atele": [
+      "Du bestellst: eine Jacke nach Maß",
+      "Stoff: grün",
+      "Maße: Körpergröße 176 cm · Brustumfang 104 cm",
+      "Wunsch: Ärmel 3 cm länger",
+      "Frage: Wann ist es fertig? (Antwort: Mittwoch)"
      ]
     },
     "felder": {
@@ -484,7 +2265,7 @@
       "falsch": [
        {
         "text": "Мне ну́жен ку́ртка.",
-        "de": "",
+        "de": "Ich brauche eine Jacke.",
         "hinweis": "ку́ртка ist weiblich: нужна́ ку́ртка. (ну́жен – m, нужна́ – f, ну́жно – n, нужны́ – Pl.)"
        },
        {
@@ -494,7 +2275,7 @@
        },
        {
         "text": "Мне нужны́ ку́ртка.",
-        "de": "",
+        "de": "Ich brauche eine Jacke.",
         "hinweis": "Ein Stück → Singular: нужна́ ку́ртка. нужны́ steht beim Plural."
        }
       ]
@@ -507,12 +2288,12 @@
       "falsch": [
        {
         "text": "Мне нра́вится э́тот кори́чневый ку́ртка.",
-        "de": "",
+        "de": "Mir gefällt diese braune Jacke.",
         "hinweis": "ку́ртка ist weiblich: э́та кори́чневая ку́ртка. (э́тот – m, э́та – f, э́то – n, э́ти – Pl.)"
        },
        {
         "text": "Мне нра́вятся э́та кори́чневая ку́ртка.",
-        "de": "",
+        "de": "Mir gefällt diese braune Jacke.",
         "hinweis": "Ein Stück → Singular: нра́вится. нра́вятся steht nur beim Plural."
        },
        {
@@ -530,17 +2311,17 @@
       "falsch": [
        {
         "text": "Ско́лько сто́ят э́та ку́ртка?",
-        "de": "",
+        "de": "Was kostet diese Jacke?",
         "hinweis": "Ein Stück → сто́ит. сто́ят steht nur beim Plural."
        },
        {
         "text": "Ско́лько сто́ит э́тот ку́ртка?",
-        "de": "",
+        "de": "Was kostet diese Jacke?",
         "hinweis": "ку́ртка ist weiblich: э́та ку́ртка."
        },
        {
         "text": "Ско́лько стои́т э́та ку́ртка?",
-        "de": "",
+        "de": "Was kostet diese Jacke?",
         "hinweis": "Achtung Betonung: стои́т (hinten betont) heißt „steht“. Kosten: сто́ит."
        }
       ]
@@ -553,7 +2334,7 @@
       "falsch": [
        {
         "text": "Да, мне ещё ну́жен ша́пка.",
-        "de": "",
+        "de": "Ja, ich brauche noch eine Mütze.",
         "hinweis": "ша́пка ist weiblich: нужна́ ша́пка. (ну́жен – m, нужна́ – f, ну́жно – n, нужны́ – Pl.)"
        },
        {
@@ -576,12 +2357,12 @@
       "falsch": [
        {
         "text": "Мне нра́вится э́тот се́рый ша́пка.",
-        "de": "",
+        "de": "Mir gefällt diese graue Mütze.",
         "hinweis": "ша́пка ist weiblich: э́та се́рая ша́пка. (э́тот – m, э́та – f, э́то – n, э́ти – Pl.)"
        },
        {
         "text": "Мне нра́вятся э́та се́рая ша́пка.",
-        "de": "",
+        "de": "Mir gefällt diese graue Mütze.",
         "hinweis": "Ein Stück → Singular: нра́вится. нра́вятся steht nur beim Plural."
        },
        {
@@ -599,7 +2380,7 @@
       "falsch": [
        {
         "text": "У меня́ пятьдеся́т два разме́р.",
-        "de": "",
+        "de": "Ich habe Größe 52.",
         "hinweis": "Größen sagt man mit der Ordnungszahl: пятьдеся́т второ́й разме́р (wörtlich: die 52. Größe)."
        },
        {
@@ -609,7 +2390,7 @@
        },
        {
         "text": "Я пятьдеся́т второ́й разме́р.",
-        "de": "",
+        "de": "Ich habe Größe 52.",
         "hinweis": "„Ich habe Größe …“ heißt: У меня́ пятьдеся́т второ́й разме́р."
        }
       ]
@@ -622,7 +2403,7 @@
       "falsch": [
        {
         "text": "Нет, он мне мал.",
-        "de": "",
+        "de": "Nein, sie ist mir zu klein.",
         "hinweis": "ку́ртка ist weiblich: она́ мне мала́. (мал – m, мала́ – f, мало́ – n, малы́ – Pl.)"
        },
        {
@@ -632,7 +2413,7 @@
        },
        {
         "text": "Нет, она́ мне ма́ленькая.",
-        "de": "",
+        "de": "Nein, sie ist für mich klein.",
         "hinweis": "„Zu klein“ ist die Kurzform мала́. ма́ленькая heißt einfach „klein“."
        }
       ]
@@ -645,13 +2426,166 @@
       "falsch": [
        {
         "text": "Тепе́рь он мне как раз!",
-        "de": "",
+        "de": "Jetzt passt sie genau!",
         "hinweis": "ку́ртка ist weiblich: она́."
        },
        {
         "text": "Тепе́рь она́ мне велика́.",
-        "de": "",
+        "de": "Jetzt ist sie mir zu groß.",
         "hinweis": "Laut Zettel passt die zweite Größe genau: как раз."
+       }
+      ]
+     },
+     "wunsch": {
+      "richtig": {
+       "text": "Я хочу́ заказа́ть ку́ртку.",
+       "de": "Ich möchte eine Jacke bestellen."
+      },
+      "falsch": [
+       {
+        "text": "Я хочу́ заказа́ть ку́ртка.",
+        "de": "Ich möchte eine Jacke bestellen.",
+        "hinweis": "ку́ртка ist weiblich: nach заказа́ть (was?) steht der Akkusativ, -а wird zu -у: ку́ртку."
+       },
+       {
+        "text": "Мне хочу́ заказа́ть ку́ртку.",
+        "de": "Ich möchte eine Jacke bestellen.",
+        "hinweis": "„Ich möchte“ heißt я хочу́ – mit я (ich), nicht мне (mir)."
+       },
+       {
+        "text": "Я хо́чет заказа́ть ку́ртку.",
+        "de": "Ich möchte eine Jacke bestellen.",
+        "hinweis": "хоте́ть: я хочу́, ты хо́чешь, он хо́чет. Zu я gehört хочу́."
+       },
+       {
+        "text": "Я хочу́ заказа́ть брю́ки.",
+        "de": "Ich möchte eine Hose bestellen.",
+        "hinweis": "Laut Zettel bestellst du eine Jacke."
+       }
+      ]
+     },
+     "stoff": {
+      "richtig": {
+       "text": "Мне нра́вится зелёная ткань.",
+       "de": "Mir gefällt der grüne Stoff."
+      },
+      "falsch": [
+       {
+        "text": "Мне нра́вится зелёный ткань.",
+        "de": "Mir gefällt der grüne Stoff.",
+        "hinweis": "ткань (der Stoff) ist weiblich, obwohl es auf -ь endet: зелёная ткань."
+       },
+       {
+        "text": "Мне нра́вятся зелёная ткань.",
+        "de": "Mir gefällt der grüne Stoff.",
+        "hinweis": "Ein Stoff → Singular: нра́вится. нра́вятся steht nur beim Plural."
+       },
+       {
+        "text": "Мне нра́вится зелёную ткань.",
+        "de": "Mir gefällt der grüne Stoff.",
+        "hinweis": "нра́вится + Nominativ: der Stoff ist das Subjekt (er gefällt mir) – also зелёная ткань, nicht der Akkusativ."
+       },
+       {
+        "text": "Мне нра́вится чёрная ткань.",
+        "de": "Mir gefällt der schwarze Stoff.",
+        "hinweis": "Laut Zettel: grün – зелёная."
+       }
+      ]
+     },
+     "rost": {
+      "richtig": {
+       "text": "Мой рост — сто се́мьдесят шесть сантиме́тров.",
+       "de": "Meine Körpergröße ist 176 Zentimeter."
+      },
+      "falsch": [
+       {
+        "text": "Мой рост — сто се́мьдесят шесть сантиме́тра.",
+        "de": "Meine Körpergröße ist 176 Zentimeter.",
+        "hinweis": "Nach der Zahl steht сантиме́тр in der Form, die zur letzten Zahl passt: 1 → сантиме́тр, 2–4 → сантиме́тра, ab 5 → сантиме́тров. Hier: сто се́мьдесят шесть сантиме́тров."
+       },
+       {
+        "text": "Моя́ рост — сто се́мьдесят шесть сантиме́тров.",
+        "de": "Meine Körpergröße ist 176 Zentimeter.",
+        "hinweis": "рост ist männlich: мой рост (nicht моя́)."
+       },
+       {
+        "text": "Мой рост — сто се́мьдесят де́вять сантиме́тров.",
+        "de": "Meine Körpergröße ist 179 Zentimeter.",
+        "hinweis": "Laut Zettel sind es 176 Zentimeter."
+       }
+      ]
+     },
+     "mass2": {
+      "richtig": {
+       "text": "Мой обхва́т груди́ — сто четы́ре сантиме́тра.",
+       "de": "Mein Brustumfang ist 104 Zentimeter."
+      },
+      "falsch": [
+       {
+        "text": "Мой обхва́т груди́ — сто четы́ре сантиме́тров.",
+        "de": "Mein Brustumfang ist 104 Zentimeter.",
+        "hinweis": "Nach der Zahl: 1 → сантиме́тр, 2–4 → сантиме́тра, ab 5 → сантиме́тров. Hier: сто четы́ре сантиме́тра."
+       },
+       {
+        "text": "Моя́ обхва́т груди́ — сто четы́ре сантиме́тра.",
+        "de": "Mein Brustumfang ist 104 Zentimeter.",
+        "hinweis": "Моя́ hieße „meine“ (weiblich). обхва́т = der Umfang (Schneidersprache): обхва́т груди́ = Brustumfang, обхва́т та́лии = Taillenumfang (wörtlich „Umfang der Brust / der Taille“; груди́ und та́лии stehen im Genitiv). обхва́т ist männlich: мой обхва́т."
+       },
+       {
+        "text": "Мой обхва́т груди́ — сто во́семь сантиме́тров.",
+        "de": "Mein Brustumfang ist 108 Zentimeter.",
+        "hinweis": "Laut Zettel sind es 104 Zentimeter. обхва́т = der Umfang (Schneidersprache): обхва́т груди́ = Brustumfang, обхва́т та́лии = Taillenumfang (wörtlich „Umfang der Brust / der Taille“; груди́ und та́лии stehen im Genitiv). обхва́т ist männlich: мой обхва́т."
+       }
+      ]
+     },
+     "aender": {
+      "richtig": {
+       "text": "Сде́лайте рукава́ длинне́е на три сантиме́тра.",
+       "de": "Machen Sie die Ärmel um 3 Zentimeter länger."
+      },
+      "falsch": [
+       {
+        "text": "Сде́лайте рукава́ коро́че на три сантиме́тра.",
+        "de": "Machen Sie die Ärmel um 3 Zentimeter kürzer.",
+        "hinweis": "Laut Zettel: länger – длинне́е. (коро́че = kürzer, длинне́е = länger)"
+       },
+       {
+        "text": "Сде́лайте рукава́ длинне́е на три сантиме́тров.",
+        "de": "Machen Sie die Ärmel um 3 Zentimeter länger.",
+        "hinweis": "Nach der Zahl: 1 → сантиме́тр, 2–4 → сантиме́тра, ab 5 → сантиме́тров. Hier: на три сантиме́тра."
+       },
+       {
+        "text": "Сде́лайте рукава́ длинне́е за три сантиме́тра.",
+        "de": "Machen Sie die Ärmel um 3 Zentimeter länger.",
+        "hinweis": "Den Unterschied („um wie viel?“) sagt man mit на + Akkusativ: на два сантиме́тра. за hieße „für“ oder „innerhalb von“."
+       },
+       {
+        "text": "Сде́лайте рукава́ длинне́е на четы́ре сантиме́тра.",
+        "de": "Machen Sie die Ärmel um 4 Zentimeter länger.",
+        "hinweis": "Laut Zettel sind es 3 Zentimeter."
+       }
+      ]
+     },
+     "termin": {
+      "richtig": {
+       "text": "Хорошо́, я приду́ в сре́ду.",
+       "de": "Gut, ich komme am Mittwoch."
+      },
+      "falsch": [
+       {
+        "text": "Хорошо́, я приду́ в среда́.",
+        "de": "Gut, ich komme am Mittwoch.",
+        "hinweis": "в + Akkusativ: среда́ → в сре́ду (-а wird zu -у, die Betonung springt nach vorn). Hier: в сре́ду."
+       },
+       {
+        "text": "Хорошо́, я приду́ на сре́ду.",
+        "de": "Gut, ich komme für Mittwoch.",
+        "hinweis": "на + Akkusativ heißt „für“ (einen Tag einplanen). Wenn etwas an einem Tag geschieht (wann?), sagt man в + Akkusativ. Hier: в сре́ду."
+       },
+       {
+        "text": "Хорошо́, я приду́ в суббо́ту.",
+        "de": "Gut, ich komme am Samstag.",
+        "hinweis": "Laut Zettel wird es am Mittwoch fertig: в сре́ду."
        }
       ]
      }
@@ -666,7 +2600,13 @@
       "preis": 800
      }
     ],
-    "preis": 4700
+    "preis": 4700,
+    "stoff": "#3f7d4e",
+    "anprobe": {
+     "art": "jacke",
+     "farbe": "#7a4e2d",
+     "passt": "klein"
+    }
    },
    {
     "id": "k3",
@@ -674,9 +2614,9 @@
     "zahlart": "bar",
     "p": {
      "zeigen1": "Вот брю́ки: чёрные, се́рые и бе́жевые. Каки́е вам нра́вятся?",
-     "zeigen1_de": "Hier sind die Hosen: schwarz, grau und beige. Was gefällt Ihnen?",
+     "zeigen1_de": "Hier sind die Hosen: schwarz, grau und beige. Welche gefallen Ihnen?",
      "zeigen2": "Вот руба́шки: бе́лая, голуба́я и кра́сная. Кака́я вам нра́вится?",
-     "zeigen2_de": "Hier sind die Hemden: weiß, hellblau und rot. Was gefällt Ihnen?",
+     "zeigen2_de": "Hier sind die Hemden: weiß, hellblau und rot. Welches gefällt Ihnen?",
      "preis1": "Они́ сто́ят две ты́сячи девятьсо́т рубле́й.",
      "preis1_de": "Das kostet 2900 Rubel.",
      "anprobe": "Брю́ки мо́жно приме́рить. Приме́рочная – сле́ва.",
@@ -684,7 +2624,13 @@
      "akk1": "брю́ки",
      "akk1_de": "die Hose",
      "bringe": "Поня́тно. Сейча́с принесу́ разме́р поме́ньше.",
-     "bringe_de": "Verstehe. Ich bringe Ihnen gleich eine Nummer kleiner."
+     "bringe_de": "Verstehe. Ich bringe Ihnen gleich eine Nummer kleiner.",
+     "stoffe": "се́рая, чёрная и си́няя",
+     "stoffe_de": "grau, schwarz und blau",
+     "frage_mass2": "А обхва́т та́лии?",
+     "frage_mass2_de": "Und der Taillenumfang?",
+     "termin": "Бу́дет гото́во во вто́рник.",
+     "termin_de": "Es wird am Dienstag fertig sein."
     },
     "zettel": {
      "theke": [
@@ -699,6 +2645,13 @@
      "kasse": [
       "Hose und Hemd",
       "Bezahlen: bar"
+     ],
+     "atele": [
+      "Du bestellst: eine Hose nach Maß",
+      "Stoff: schwarz",
+      "Maße: Körpergröße 171 cm · Taillenumfang 84 cm",
+      "Wunsch: Hose 5 cm kürzer",
+      "Frage: Wann ist es fertig? (Antwort: Dienstag)"
      ]
     },
     "felder": {
@@ -710,7 +2663,7 @@
       "falsch": [
        {
         "text": "Мне ну́жен брю́ки.",
-        "de": "",
+        "de": "Ich brauche eine Hose.",
         "hinweis": "брю́ки ist Plural: нужны́ брю́ки. (ну́жен – m, нужна́ – f, ну́жно – n, нужны́ – Pl.)"
        },
        {
@@ -720,7 +2673,7 @@
        },
        {
         "text": "Мне нужна́ брю́ки.",
-        "de": "",
+        "de": "Ich brauche eine Hose.",
         "hinweis": "брю́ки ist Plural: нужны́ брю́ки. (ну́жен – m, нужна́ – f, ну́жно – n, нужны́ – Pl.)"
        }
       ]
@@ -733,12 +2686,12 @@
       "falsch": [
        {
         "text": "Мне нра́вится э́ти чёрные брю́ки.",
-        "de": "",
+        "de": "Mir gefällt diese schwarze Hose.",
         "hinweis": "брю́ки ist Plural – also auch das Verb: нра́вятся."
        },
        {
         "text": "Мне нра́вятся э́ти чёрный брю́ки.",
-        "de": "",
+        "de": "Mir gefällt diese schwarze Hose.",
         "hinweis": "Das Adjektiv richtet sich nach брю́ки (Plural): чёрные."
        },
        {
@@ -756,17 +2709,17 @@
       "falsch": [
        {
         "text": "Ско́лько сто́ит э́ти брю́ки?",
-        "de": "",
+        "de": "Was kostet diese Hose?",
         "hinweis": "брю́ки ist Plural: Ско́лько сто́ят …?"
        },
        {
         "text": "Ско́лько сто́ят э́то брю́ки?",
-        "de": "",
+        "de": "Was kostet diese Hose?",
         "hinweis": "Vor einem Plural steht э́ти: э́ти брю́ки."
        },
        {
         "text": "Ско́лько стоя́т э́ти брю́ки?",
-        "de": "",
+        "de": "Was kostet diese Hose?",
         "hinweis": "Achtung Betonung: стоя́т (hinten betont) heißt „sie stehen“. Kosten: сто́ят."
        }
       ]
@@ -779,7 +2732,7 @@
       "falsch": [
        {
         "text": "Да, мне ещё ну́жен руба́шка.",
-        "de": "",
+        "de": "Ja, ich brauche noch ein Hemd.",
         "hinweis": "руба́шка ist weiblich: нужна́ руба́шка. (ну́жен – m, нужна́ – f, ну́жно – n, нужны́ – Pl.)"
        },
        {
@@ -802,12 +2755,12 @@
       "falsch": [
        {
         "text": "Мне нра́вится э́тот бе́лый руба́шка.",
-        "de": "",
+        "de": "Mir gefällt dieses weiße Hemd.",
         "hinweis": "руба́шка ist weiblich: э́та бе́лая руба́шка. (э́тот – m, э́та – f, э́то – n, э́ти – Pl.)"
        },
        {
         "text": "Мне нра́вятся э́та бе́лая руба́шка.",
-        "de": "",
+        "de": "Mir gefällt dieses weiße Hemd.",
         "hinweis": "Ein Stück → Singular: нра́вится. нра́вятся steht nur beim Plural."
        },
        {
@@ -825,7 +2778,7 @@
       "falsch": [
        {
         "text": "У меня́ со́рок во́семь разме́р.",
-        "de": "",
+        "de": "Ich habe Größe 48.",
         "hinweis": "Größen sagt man mit der Ordnungszahl: со́рок восьмо́й разме́р (wörtlich: die 48. Größe)."
        },
        {
@@ -835,7 +2788,7 @@
        },
        {
         "text": "Я со́рок восьмо́й разме́р.",
-        "de": "",
+        "de": "Ich habe Größe 48.",
         "hinweis": "„Ich habe Größe …“ heißt: У меня́ со́рок восьмо́й разме́р."
        }
       ]
@@ -848,7 +2801,7 @@
       "falsch": [
        {
         "text": "Нет, он мне вели́к.",
-        "de": "",
+        "de": "Nein, sie ist mir zu groß.",
         "hinweis": "брю́ки ist Plural: они́ мне велики́. (вели́к – m, велика́ – f, велико́ – n, велики́ – Pl.)"
        },
        {
@@ -858,7 +2811,7 @@
        },
        {
         "text": "Нет, они́ мне больши́е.",
-        "de": "",
+        "de": "Nein, sie ist für mich groß.",
         "hinweis": "„Zu groß“ ist die Kurzform велики́. больши́е heißt einfach „groß“."
        }
       ]
@@ -871,13 +2824,161 @@
       "falsch": [
        {
         "text": "Тепе́рь он мне как раз!",
-        "de": "",
+        "de": "Jetzt passt sie genau!",
         "hinweis": "брю́ки ist Plural: они́."
        },
        {
         "text": "Тепе́рь они́ мне малы́.",
-        "de": "",
+        "de": "Jetzt ist sie mir zu klein.",
         "hinweis": "Laut Zettel passt die zweite Größe genau: как раз."
+       }
+      ]
+     },
+     "wunsch": {
+      "richtig": {
+       "text": "Я хочу́ заказа́ть брю́ки.",
+       "de": "Ich möchte eine Hose bestellen."
+      },
+      "falsch": [
+       {
+        "text": "Мне хочу́ заказа́ть брю́ки.",
+        "de": "Ich möchte eine Hose bestellen.",
+        "hinweis": "„Ich möchte“ heißt я хочу́ – mit я (ich), nicht мне (mir)."
+       },
+       {
+        "text": "Я хо́чет заказа́ть брю́ки.",
+        "de": "Ich möchte eine Hose bestellen.",
+        "hinweis": "хоте́ть: я хочу́, ты хо́чешь, он хо́чет. Zu я gehört хочу́."
+       },
+       {
+        "text": "Я хочу́ заказа́ть пальто́.",
+        "de": "Ich möchte einen Mantel bestellen.",
+        "hinweis": "Laut Zettel bestellst du eine Hose."
+       }
+      ]
+     },
+     "stoff": {
+      "richtig": {
+       "text": "Мне нра́вится чёрная ткань.",
+       "de": "Mir gefällt der schwarze Stoff."
+      },
+      "falsch": [
+       {
+        "text": "Мне нра́вится чёрный ткань.",
+        "de": "Mir gefällt der schwarze Stoff.",
+        "hinweis": "ткань (der Stoff) ist weiblich, obwohl es auf -ь endet: чёрная ткань."
+       },
+       {
+        "text": "Мне нра́вятся чёрная ткань.",
+        "de": "Mir gefällt der schwarze Stoff.",
+        "hinweis": "Ein Stoff → Singular: нра́вится. нра́вятся steht nur beim Plural."
+       },
+       {
+        "text": "Мне нра́вится чёрную ткань.",
+        "de": "Mir gefällt der schwarze Stoff.",
+        "hinweis": "нра́вится + Nominativ: der Stoff ist das Subjekt (er gefällt mir) – also чёрная ткань, nicht der Akkusativ."
+       },
+       {
+        "text": "Мне нра́вится се́рая ткань.",
+        "de": "Mir gefällt der graue Stoff.",
+        "hinweis": "Laut Zettel: schwarz – чёрная."
+       }
+      ]
+     },
+     "rost": {
+      "richtig": {
+       "text": "Мой рост — сто се́мьдесят оди́н сантиме́тр.",
+       "de": "Meine Körpergröße ist 171 Zentimeter."
+      },
+      "falsch": [
+       {
+        "text": "Мой рост — сто се́мьдесят оди́н сантиме́тров.",
+        "de": "Meine Körpergröße ist 171 Zentimeter.",
+        "hinweis": "Nach der Zahl steht сантиме́тр in der Form, die zur letzten Zahl passt: 1 → сантиме́тр, 2–4 → сантиме́тра, ab 5 → сантиме́тров. Hier: сто се́мьдесят оди́н сантиме́тр."
+       },
+       {
+        "text": "Моя́ рост — сто се́мьдесят оди́н сантиме́тр.",
+        "de": "Meine Körpergröße ist 171 Zentimeter.",
+        "hinweis": "рост ist männlich: мой рост (nicht моя́)."
+       },
+       {
+        "text": "Мой рост — сто се́мьдесят четы́ре сантиме́тра.",
+        "de": "Meine Körpergröße ist 174 Zentimeter.",
+        "hinweis": "Laut Zettel sind es 171 Zentimeter."
+       }
+      ]
+     },
+     "mass2": {
+      "richtig": {
+       "text": "Мой обхва́т та́лии — во́семьдесят четы́ре сантиме́тра.",
+       "de": "Mein Taillenumfang ist 84 Zentimeter."
+      },
+      "falsch": [
+       {
+        "text": "Мой обхва́т та́лии — во́семьдесят четы́ре сантиме́тров.",
+        "de": "Mein Taillenumfang ist 84 Zentimeter.",
+        "hinweis": "Nach der Zahl: 1 → сантиме́тр, 2–4 → сантиме́тра, ab 5 → сантиме́тров. Hier: во́семьдесят четы́ре сантиме́тра."
+       },
+       {
+        "text": "Моя́ обхва́т та́лии — во́семьдесят четы́ре сантиме́тра.",
+        "de": "Mein Taillenumfang ist 84 Zentimeter.",
+        "hinweis": "Моя́ hieße „meine“ (weiblich). обхва́т = der Umfang (Schneidersprache): обхва́т груди́ = Brustumfang, обхва́т та́лии = Taillenumfang (wörtlich „Umfang der Brust / der Taille“; груди́ und та́лии stehen im Genitiv). обхва́т ist männlich: мой обхва́т."
+       },
+       {
+        "text": "Мой обхва́т та́лии — во́семьдесят во́семь сантиме́тров.",
+        "de": "Mein Taillenumfang ist 88 Zentimeter.",
+        "hinweis": "Laut Zettel sind es 84 Zentimeter. обхва́т = der Umfang (Schneidersprache): обхва́т груди́ = Brustumfang, обхва́т та́лии = Taillenumfang (wörtlich „Umfang der Brust / der Taille“; груди́ und та́лии stehen im Genitiv). обхва́т ist männlich: мой обхва́т."
+       }
+      ]
+     },
+     "aender": {
+      "richtig": {
+       "text": "Сде́лайте брю́ки коро́че на пять сантиме́тров.",
+       "de": "Machen Sie die Hose um 5 Zentimeter kürzer."
+      },
+      "falsch": [
+       {
+        "text": "Сде́лайте брю́ки длинне́е на пять сантиме́тров.",
+        "de": "Machen Sie die Hose um 5 Zentimeter länger.",
+        "hinweis": "Laut Zettel: kürzer – коро́че. (коро́че = kürzer, длинне́е = länger)"
+       },
+       {
+        "text": "Сде́лайте брю́ки коро́че на пять сантиме́тра.",
+        "de": "Machen Sie die Hose um 5 Zentimeter kürzer.",
+        "hinweis": "Nach der Zahl: 1 → сантиме́тр, 2–4 → сантиме́тра, ab 5 → сантиме́тров. Hier: на пять сантиме́тров."
+       },
+       {
+        "text": "Сде́лайте брю́ки коро́че за пять сантиме́тров.",
+        "de": "Machen Sie die Hose um 5 Zentimeter kürzer.",
+        "hinweis": "Den Unterschied („um wie viel?“) sagt man mit на + Akkusativ: на два сантиме́тра. за hieße „für“ oder „innerhalb von“."
+       },
+       {
+        "text": "Сде́лайте брю́ки коро́че на шесть сантиме́тров.",
+        "de": "Machen Sie die Hose um 6 Zentimeter kürzer.",
+        "hinweis": "Laut Zettel sind es 5 Zentimeter."
+       }
+      ]
+     },
+     "termin": {
+      "richtig": {
+       "text": "Хорошо́, я приду́ во вто́рник.",
+       "de": "Gut, ich komme am Dienstag."
+      },
+      "falsch": [
+       {
+        "text": "Хорошо́, я приду́ в вто́рник.",
+        "de": "Gut, ich komme am Dienstag.",
+        "hinweis": "Vor вт- steht во: во вто́рник (so lässt sich das Wort besser sprechen). Hier: во вто́рник."
+       },
+       {
+        "text": "Хорошо́, я приду́ на вто́рник.",
+        "de": "Gut, ich komme für Dienstag.",
+        "hinweis": "на + Akkusativ heißt „für“ (einen Tag einplanen). Wenn etwas an einem Tag geschieht (wann?), sagt man в + Akkusativ. Hier: во вто́рник."
+       },
+       {
+        "text": "Хорошо́, я приду́ в пя́тницу.",
+        "de": "Gut, ich komme am Freitag.",
+        "hinweis": "Laut Zettel wird es am Dienstag fertig: во вто́рник."
        }
       ]
      }
@@ -892,7 +2993,13 @@
       "preis": 1500
      }
     ],
-    "preis": 4400
+    "preis": 4400,
+    "stoff": "#26262c",
+    "anprobe": {
+     "art": "hose",
+     "farbe": "#26262c",
+     "passt": "gross"
+    }
    },
    {
     "id": "k4",
@@ -900,9 +3007,9 @@
     "zahlart": "bar",
     "p": {
      "zeigen1": "Вот пальто́: чёрное, се́рое и бе́жевое. Како́е вам нра́вится?",
-     "zeigen1_de": "Hier sind die Mäntel: schwarz, grau und beige. Was gefällt Ihnen?",
+     "zeigen1_de": "Hier sind die Mäntel: schwarz, grau und beige. Welcher gefällt Ihnen?",
      "zeigen2": "Вот шарфы́: се́рый, кра́сный и си́ний. Како́й вам нра́вится?",
-     "zeigen2_de": "Hier sind die Schals: grau, rot und blau. Was gefällt Ihnen?",
+     "zeigen2_de": "Hier sind die Schals: grau, rot und blau. Welcher gefällt Ihnen?",
      "preis1": "Оно́ сто́ит пять ты́сяч девятьсо́т рубле́й.",
      "preis1_de": "Das kostet 5900 Rubel.",
      "anprobe": "Пальто́ мо́жно приме́рить. Приме́рочная – сле́ва.",
@@ -910,7 +3017,13 @@
      "akk1": "пальто́",
      "akk1_de": "den Mantel",
      "bringe": "Поня́тно. Сейча́с принесу́ разме́р побо́льше.",
-     "bringe_de": "Verstehe. Ich bringe Ihnen gleich eine Nummer größer."
+     "bringe_de": "Verstehe. Ich bringe Ihnen gleich eine Nummer größer.",
+     "stoffe": "се́рая, бе́жевая и чёрная",
+     "stoffe_de": "grau, beige und schwarz",
+     "frage_mass2": "А обхва́т груди́?",
+     "frage_mass2_de": "Und der Brustumfang?",
+     "termin": "Бу́дет гото́во в четве́рг.",
+     "termin_de": "Es wird am Donnerstag fertig sein."
     },
     "zettel": {
      "theke": [
@@ -925,6 +3038,13 @@
      "kasse": [
       "Mantel und Schal",
       "Bezahlen: bar"
+     ],
+     "atele": [
+      "Du bestellst: einen Mantel nach Maß",
+      "Stoff: beige",
+      "Maße: Körpergröße 190 cm · Brustumfang 102 cm",
+      "Wunsch: Mantel 4 cm länger",
+      "Frage: Wann ist es fertig? (Antwort: Donnerstag)"
      ]
     },
     "felder": {
@@ -936,7 +3056,7 @@
       "falsch": [
        {
         "text": "Мне ну́жен пальто́.",
-        "de": "",
+        "de": "Ich brauche einen Mantel.",
         "hinweis": "пальто́ ist sächlich: ну́жно пальто́. (ну́жен – m, нужна́ – f, ну́жно – n, нужны́ – Pl.)"
        },
        {
@@ -946,7 +3066,7 @@
        },
        {
         "text": "Мне нужны́ пальто́.",
-        "de": "",
+        "de": "Ich brauche einen Mantel.",
         "hinweis": "Ein Stück → Singular: ну́жно пальто́. нужны́ steht beim Plural."
        }
       ]
@@ -959,12 +3079,12 @@
       "falsch": [
        {
         "text": "Мне нра́вится э́тот бе́жевый пальто́.",
-        "de": "",
+        "de": "Mir gefällt dieser beige Mantel.",
         "hinweis": "пальто́ ist sächlich: э́то бе́жевое пальто́. (э́тот – m, э́та – f, э́то – n, э́ти – Pl.)"
        },
        {
         "text": "Мне нра́вятся э́то бе́жевое пальто́.",
-        "de": "",
+        "de": "Mir gefällt dieser beige Mantel.",
         "hinweis": "Ein Stück → Singular: нра́вится. нра́вятся steht nur beim Plural."
        },
        {
@@ -982,17 +3102,17 @@
       "falsch": [
        {
         "text": "Ско́лько сто́ят э́то пальто́?",
-        "de": "",
+        "de": "Was kostet dieser Mantel?",
         "hinweis": "Ein Stück → сто́ит. сто́ят steht nur beim Plural."
        },
        {
         "text": "Ско́лько сто́ит э́тот пальто́?",
-        "de": "",
+        "de": "Was kostet dieser Mantel?",
         "hinweis": "пальто́ ist sächlich: э́то пальто́."
        },
        {
         "text": "Ско́лько стои́т э́то пальто́?",
-        "de": "",
+        "de": "Was kostet dieser Mantel?",
         "hinweis": "Achtung Betonung: стои́т (hinten betont) heißt „steht“. Kosten: сто́ит."
        }
       ]
@@ -1005,7 +3125,7 @@
       "falsch": [
        {
         "text": "Да, мне ещё нужна́ шарф.",
-        "de": "",
+        "de": "Ja, ich brauche noch einen Schal.",
         "hinweis": "шарф ist männlich: ну́жен шарф. (ну́жен – m, нужна́ – f, ну́жно – n, нужны́ – Pl.)"
        },
        {
@@ -1028,12 +3148,12 @@
       "falsch": [
        {
         "text": "Мне нра́вится э́та кра́сная шарф.",
-        "de": "",
+        "de": "Mir gefällt dieser rote Schal.",
         "hinweis": "шарф ist männlich: э́тот кра́сный шарф. (э́тот – m, э́та – f, э́то – n, э́ти – Pl.)"
        },
        {
         "text": "Мне нра́вятся э́тот кра́сный шарф.",
-        "de": "",
+        "de": "Mir gefällt dieser rote Schal.",
         "hinweis": "Ein Stück → Singular: нра́вится. нра́вятся steht nur beim Plural."
        },
        {
@@ -1051,7 +3171,7 @@
       "falsch": [
        {
         "text": "У меня́ пятьдеся́т два разме́р.",
-        "de": "",
+        "de": "Ich habe Größe 52.",
         "hinweis": "Größen sagt man mit der Ordnungszahl: пятьдеся́т второ́й разме́р (wörtlich: die 52. Größe)."
        },
        {
@@ -1061,7 +3181,7 @@
        },
        {
         "text": "Я пятьдеся́т второ́й разме́р.",
-        "de": "",
+        "de": "Ich habe Größe 52.",
         "hinweis": "„Ich habe Größe …“ heißt: У меня́ пятьдеся́т второ́й разме́р."
        }
       ]
@@ -1074,7 +3194,7 @@
       "falsch": [
        {
         "text": "Нет, он мне мал.",
-        "de": "",
+        "de": "Nein, er ist mir zu klein.",
         "hinweis": "пальто́ ist sächlich: оно́ мне мало́. (мал – m, мала́ – f, мало́ – n, малы́ – Pl.)"
        },
        {
@@ -1084,7 +3204,7 @@
        },
        {
         "text": "Нет, оно́ мне ма́ленькое.",
-        "de": "",
+        "de": "Nein, er ist für mich klein.",
         "hinweis": "„Zu klein“ ist die Kurzform мало́. ма́ленькое heißt einfach „klein“."
        }
       ]
@@ -1097,13 +3217,161 @@
       "falsch": [
        {
         "text": "Тепе́рь он мне как раз!",
-        "de": "",
+        "de": "Jetzt passt er genau!",
         "hinweis": "пальто́ ist sächlich: оно́."
        },
        {
         "text": "Тепе́рь оно́ мне велико́.",
-        "de": "",
+        "de": "Jetzt ist er mir zu groß.",
         "hinweis": "Laut Zettel passt die zweite Größe genau: как раз."
+       }
+      ]
+     },
+     "wunsch": {
+      "richtig": {
+       "text": "Я хочу́ заказа́ть пальто́.",
+       "de": "Ich möchte einen Mantel bestellen."
+      },
+      "falsch": [
+       {
+        "text": "Мне хочу́ заказа́ть пальто́.",
+        "de": "Ich möchte einen Mantel bestellen.",
+        "hinweis": "„Ich möchte“ heißt я хочу́ – mit я (ich), nicht мне (mir)."
+       },
+       {
+        "text": "Я хо́чет заказа́ть пальто́.",
+        "de": "Ich möchte einen Mantel bestellen.",
+        "hinweis": "хоте́ть: я хочу́, ты хо́чешь, он хо́чет. Zu я gehört хочу́."
+       },
+       {
+        "text": "Я хочу́ заказа́ть руба́шку.",
+        "de": "Ich möchte ein Hemd bestellen.",
+        "hinweis": "Laut Zettel bestellst du einen Mantel."
+       }
+      ]
+     },
+     "stoff": {
+      "richtig": {
+       "text": "Мне нра́вится бе́жевая ткань.",
+       "de": "Mir gefällt der beige Stoff."
+      },
+      "falsch": [
+       {
+        "text": "Мне нра́вится бе́жевый ткань.",
+        "de": "Mir gefällt der beige Stoff.",
+        "hinweis": "ткань (der Stoff) ist weiblich, obwohl es auf -ь endet: бе́жевая ткань."
+       },
+       {
+        "text": "Мне нра́вятся бе́жевая ткань.",
+        "de": "Mir gefällt der beige Stoff.",
+        "hinweis": "Ein Stoff → Singular: нра́вится. нра́вятся steht nur beim Plural."
+       },
+       {
+        "text": "Мне нра́вится бе́жевую ткань.",
+        "de": "Mir gefällt der beige Stoff.",
+        "hinweis": "нра́вится + Nominativ: der Stoff ist das Subjekt (er gefällt mir) – also бе́жевая ткань, nicht der Akkusativ."
+       },
+       {
+        "text": "Мне нра́вится се́рая ткань.",
+        "de": "Mir gefällt der graue Stoff.",
+        "hinweis": "Laut Zettel: beige – бе́жевая."
+       }
+      ]
+     },
+     "rost": {
+      "richtig": {
+       "text": "Мой рост — сто девяно́сто сантиме́тров.",
+       "de": "Meine Körpergröße ist 190 Zentimeter."
+      },
+      "falsch": [
+       {
+        "text": "Мой рост — сто девяно́сто сантиме́тра.",
+        "de": "Meine Körpergröße ist 190 Zentimeter.",
+        "hinweis": "Nach der Zahl steht сантиме́тр in der Form, die zur letzten Zahl passt: 1 → сантиме́тр, 2–4 → сантиме́тра, ab 5 → сантиме́тров. Hier: сто девяно́сто сантиме́тров."
+       },
+       {
+        "text": "Моя́ рост — сто девяно́сто сантиме́тров.",
+        "de": "Meine Körpergröße ist 190 Zentimeter.",
+        "hinweis": "рост ist männlich: мой рост (nicht моя́)."
+       },
+       {
+        "text": "Мой рост — сто девяно́сто три сантиме́тра.",
+        "de": "Meine Körpergröße ist 193 Zentimeter.",
+        "hinweis": "Laut Zettel sind es 190 Zentimeter."
+       }
+      ]
+     },
+     "mass2": {
+      "richtig": {
+       "text": "Мой обхва́т груди́ — сто два сантиме́тра.",
+       "de": "Mein Brustumfang ist 102 Zentimeter."
+      },
+      "falsch": [
+       {
+        "text": "Мой обхва́т груди́ — сто два сантиме́тров.",
+        "de": "Mein Brustumfang ist 102 Zentimeter.",
+        "hinweis": "Nach der Zahl: 1 → сантиме́тр, 2–4 → сантиме́тра, ab 5 → сантиме́тров. Hier: сто два сантиме́тра."
+       },
+       {
+        "text": "Моя́ обхва́т груди́ — сто два сантиме́тра.",
+        "de": "Mein Brustumfang ist 102 Zentimeter.",
+        "hinweis": "Моя́ hieße „meine“ (weiblich). обхва́т = der Umfang (Schneidersprache): обхва́т груди́ = Brustumfang, обхва́т та́лии = Taillenumfang (wörtlich „Umfang der Brust / der Taille“; груди́ und та́лии stehen im Genitiv). обхва́т ist männlich: мой обхва́т."
+       },
+       {
+        "text": "Мой обхва́т груди́ — сто шесть сантиме́тров.",
+        "de": "Mein Brustumfang ist 106 Zentimeter.",
+        "hinweis": "Laut Zettel sind es 102 Zentimeter. обхва́т = der Umfang (Schneidersprache): обхва́т груди́ = Brustumfang, обхва́т та́лии = Taillenumfang (wörtlich „Umfang der Brust / der Taille“; груди́ und та́лии stehen im Genitiv). обхва́т ist männlich: мой обхва́т."
+       }
+      ]
+     },
+     "aender": {
+      "richtig": {
+       "text": "Сде́лайте пальто́ длинне́е на четы́ре сантиме́тра.",
+       "de": "Machen Sie den Mantel um 4 Zentimeter länger."
+      },
+      "falsch": [
+       {
+        "text": "Сде́лайте пальто́ коро́че на четы́ре сантиме́тра.",
+        "de": "Machen Sie den Mantel um 4 Zentimeter kürzer.",
+        "hinweis": "Laut Zettel: länger – длинне́е. (коро́че = kürzer, длинне́е = länger)"
+       },
+       {
+        "text": "Сде́лайте пальто́ длинне́е на четы́ре сантиме́тров.",
+        "de": "Machen Sie den Mantel um 4 Zentimeter länger.",
+        "hinweis": "Nach der Zahl: 1 → сантиме́тр, 2–4 → сантиме́тра, ab 5 → сантиме́тров. Hier: на четы́ре сантиме́тра."
+       },
+       {
+        "text": "Сде́лайте пальто́ длинне́е за четы́ре сантиме́тра.",
+        "de": "Machen Sie den Mantel um 4 Zentimeter länger.",
+        "hinweis": "Den Unterschied („um wie viel?“) sagt man mit на + Akkusativ: на два сантиме́тра. за hieße „für“ oder „innerhalb von“."
+       },
+       {
+        "text": "Сде́лайте пальто́ длинне́е на пять сантиме́тров.",
+        "de": "Machen Sie den Mantel um 5 Zentimeter länger.",
+        "hinweis": "Laut Zettel sind es 4 Zentimeter."
+       }
+      ]
+     },
+     "termin": {
+      "richtig": {
+       "text": "Хорошо́, я приду́ в четве́рг.",
+       "de": "Gut, ich komme am Donnerstag."
+      },
+      "falsch": [
+       {
+        "text": "Хорошо́, я приду́ в четверге́.",
+        "de": "Gut, ich komme am Donnerstag.",
+        "hinweis": "Auf когда́? (wann?) folgt der Akkusativ, nicht der Präpositiv: в четве́рг (männlich, sieht aus wie der Nominativ). Hier: в четве́рг."
+       },
+       {
+        "text": "Хорошо́, я приду́ на четве́рг.",
+        "de": "Gut, ich komme für Donnerstag.",
+        "hinweis": "на + Akkusativ heißt „für“ (einen Tag einplanen). Wenn etwas an einem Tag geschieht (wann?), sagt man в + Akkusativ. Hier: в четве́рг."
+       },
+       {
+        "text": "Хорошо́, я приду́ во вто́рник.",
+        "de": "Gut, ich komme am Dienstag.",
+        "hinweis": "Laut Zettel wird es am Donnerstag fertig: в четве́рг."
        }
       ]
      }
@@ -1118,7 +3386,13 @@
       "preis": 1100
      }
     ],
-    "preis": 7000
+    "preis": 7000,
+    "stoff": "#cdb48c",
+    "anprobe": {
+     "art": "mantel",
+     "farbe": "#cdb48c",
+     "passt": "klein"
+    }
    },
    {
     "id": "k5",
@@ -1126,9 +3400,9 @@
     "zahlart": "karte",
     "p": {
      "zeigen1": "Вот джи́нсы: си́ние, чёрные и бе́лые. Каки́е вам нра́вятся?",
-     "zeigen1_de": "Hier sind die Jeans: blau, schwarz und weiß. Was gefällt Ihnen?",
+     "zeigen1_de": "Hier sind die Jeans: blau, schwarz und weiß. Welche gefallen Ihnen?",
      "zeigen2": "Вот ремни́: чёрный, кори́чневый и се́рый. Како́й вам нра́вится?",
-     "zeigen2_de": "Hier sind die Gürtel: schwarz, braun und grau. Was gefällt Ihnen?",
+     "zeigen2_de": "Hier sind die Gürtel: schwarz, braun und grau. Welcher gefällt Ihnen?",
      "preis1": "Они́ сто́ят две ты́сячи семьсо́т рубле́й.",
      "preis1_de": "Das kostet 2700 Rubel.",
      "anprobe": "Джи́нсы мо́жно приме́рить. Приме́рочная – сле́ва.",
@@ -1136,7 +3410,13 @@
      "akk1": "джи́нсы",
      "akk1_de": "die Jeans",
      "bringe": "Поня́тно. Сейча́с принесу́ разме́р побо́льше.",
-     "bringe_de": "Verstehe. Ich bringe Ihnen gleich eine Nummer größer."
+     "bringe_de": "Verstehe. Ich bringe Ihnen gleich eine Nummer größer.",
+     "stoffe": "бе́лая, голуба́я и се́рая",
+     "stoffe_de": "weiß, hellblau und grau",
+     "frage_mass2": "А обхва́т груди́?",
+     "frage_mass2_de": "Und der Brustumfang?",
+     "termin": "Бу́дет гото́во в суббо́ту.",
+     "termin_de": "Es wird am Samstag fertig sein."
     },
     "zettel": {
      "theke": [
@@ -1151,6 +3431,13 @@
      "kasse": [
       "Jeans und Gürtel",
       "Bezahlen: mit Karte"
+     ],
+     "atele": [
+      "Du bestellst: ein Hemd nach Maß",
+      "Stoff: hellblau",
+      "Maße: Körpergröße 178 cm · Brustumfang 96 cm",
+      "Wunsch: Hemd 6 cm kürzer",
+      "Frage: Wann ist es fertig? (Antwort: Samstag)"
      ]
     },
     "felder": {
@@ -1162,7 +3449,7 @@
       "falsch": [
        {
         "text": "Мне ну́жен джи́нсы.",
-        "de": "",
+        "de": "Ich brauche eine Jeans.",
         "hinweis": "джи́нсы ist Plural: нужны́ джи́нсы. (ну́жен – m, нужна́ – f, ну́жно – n, нужны́ – Pl.)"
        },
        {
@@ -1172,7 +3459,7 @@
        },
        {
         "text": "Мне нужна́ джи́нсы.",
-        "de": "",
+        "de": "Ich brauche eine Jeans.",
         "hinweis": "джи́нсы ist Plural: нужны́ джи́нсы. (ну́жен – m, нужна́ – f, ну́жно – n, нужны́ – Pl.)"
        }
       ]
@@ -1185,12 +3472,12 @@
       "falsch": [
        {
         "text": "Мне нра́вится э́ти си́ние джи́нсы.",
-        "de": "",
+        "de": "Mir gefällt diese blaue Jeans.",
         "hinweis": "джи́нсы ist Plural – also auch das Verb: нра́вятся."
        },
        {
         "text": "Мне нра́вятся э́ти си́ний джи́нсы.",
-        "de": "",
+        "de": "Mir gefällt diese blaue Jeans.",
         "hinweis": "Das Adjektiv richtet sich nach джи́нсы (Plural): си́ние."
        },
        {
@@ -1208,17 +3495,17 @@
       "falsch": [
        {
         "text": "Ско́лько сто́ит э́ти джи́нсы?",
-        "de": "",
+        "de": "Was kostet diese Jeans?",
         "hinweis": "джи́нсы ist Plural: Ско́лько сто́ят …?"
        },
        {
         "text": "Ско́лько сто́ят э́то джи́нсы?",
-        "de": "",
+        "de": "Was kostet diese Jeans?",
         "hinweis": "Vor einem Plural steht э́ти: э́ти джи́нсы."
        },
        {
         "text": "Ско́лько стоя́т э́ти джи́нсы?",
-        "de": "",
+        "de": "Was kostet diese Jeans?",
         "hinweis": "Achtung Betonung: стоя́т (hinten betont) heißt „sie stehen“. Kosten: сто́ят."
        }
       ]
@@ -1231,7 +3518,7 @@
       "falsch": [
        {
         "text": "Да, мне ещё нужна́ реме́нь.",
-        "de": "",
+        "de": "Ja, ich brauche noch einen Gürtel.",
         "hinweis": "реме́нь ist männlich: ну́жен реме́нь. (ну́жен – m, нужна́ – f, ну́жно – n, нужны́ – Pl.)"
        },
        {
@@ -1254,12 +3541,12 @@
       "falsch": [
        {
         "text": "Мне нра́вится э́та кори́чневая реме́нь.",
-        "de": "",
+        "de": "Mir gefällt dieser braune Gürtel.",
         "hinweis": "реме́нь ist männlich: э́тот кори́чневый реме́нь. (э́тот – m, э́та – f, э́то – n, э́ти – Pl.)"
        },
        {
         "text": "Мне нра́вятся э́тот кори́чневый реме́нь.",
-        "de": "",
+        "de": "Mir gefällt dieser braune Gürtel.",
         "hinweis": "Ein Stück → Singular: нра́вится. нра́вятся steht nur beim Plural."
        },
        {
@@ -1277,7 +3564,7 @@
       "falsch": [
        {
         "text": "У меня́ пятьдеся́т разме́р.",
-        "de": "",
+        "de": "Ich habe Größe 50.",
         "hinweis": "Größen sagt man mit der Ordnungszahl: пятидеся́тый разме́р (wörtlich: die 50. Größe)."
        },
        {
@@ -1287,7 +3574,7 @@
        },
        {
         "text": "Я пятидеся́тый разме́р.",
-        "de": "",
+        "de": "Ich habe Größe 50.",
         "hinweis": "„Ich habe Größe …“ heißt: У меня́ пятидеся́тый разме́р."
        }
       ]
@@ -1300,7 +3587,7 @@
       "falsch": [
        {
         "text": "Нет, он мне мал.",
-        "de": "",
+        "de": "Nein, sie ist mir zu klein.",
         "hinweis": "джи́нсы ist Plural: они́ мне малы́. (мал – m, мала́ – f, мало́ – n, малы́ – Pl.)"
        },
        {
@@ -1310,7 +3597,7 @@
        },
        {
         "text": "Нет, они́ мне ма́ленькие.",
-        "de": "",
+        "de": "Nein, sie ist für mich klein.",
         "hinweis": "„Zu klein“ ist die Kurzform малы́. ма́ленькие heißt einfach „klein“."
        }
       ]
@@ -1323,13 +3610,166 @@
       "falsch": [
        {
         "text": "Тепе́рь он мне как раз!",
-        "de": "",
+        "de": "Jetzt passt sie genau!",
         "hinweis": "джи́нсы ist Plural: они́."
        },
        {
         "text": "Тепе́рь они́ мне велики́.",
-        "de": "",
+        "de": "Jetzt ist sie mir zu groß.",
         "hinweis": "Laut Zettel passt die zweite Größe genau: как раз."
+       }
+      ]
+     },
+     "wunsch": {
+      "richtig": {
+       "text": "Я хочу́ заказа́ть руба́шку.",
+       "de": "Ich möchte ein Hemd bestellen."
+      },
+      "falsch": [
+       {
+        "text": "Я хочу́ заказа́ть руба́шка.",
+        "de": "Ich möchte ein Hemd bestellen.",
+        "hinweis": "руба́шка ist weiblich: nach заказа́ть (was?) steht der Akkusativ, -а wird zu -у: руба́шку."
+       },
+       {
+        "text": "Мне хочу́ заказа́ть руба́шку.",
+        "de": "Ich möchte ein Hemd bestellen.",
+        "hinweis": "„Ich möchte“ heißt я хочу́ – mit я (ich), nicht мне (mir)."
+       },
+       {
+        "text": "Я хо́чет заказа́ть руба́шку.",
+        "de": "Ich möchte ein Hemd bestellen.",
+        "hinweis": "хоте́ть: я хочу́, ты хо́чешь, он хо́чет. Zu я gehört хочу́."
+       },
+       {
+        "text": "Я хочу́ заказа́ть пиджа́к.",
+        "de": "Ich möchte ein Sakko bestellen.",
+        "hinweis": "Laut Zettel bestellst du ein Hemd."
+       }
+      ]
+     },
+     "stoff": {
+      "richtig": {
+       "text": "Мне нра́вится голуба́я ткань.",
+       "de": "Mir gefällt der hellblaue Stoff."
+      },
+      "falsch": [
+       {
+        "text": "Мне нра́вится голубо́й ткань.",
+        "de": "Mir gefällt der hellblaue Stoff.",
+        "hinweis": "ткань (der Stoff) ist weiblich, obwohl es auf -ь endet: голуба́я ткань."
+       },
+       {
+        "text": "Мне нра́вятся голуба́я ткань.",
+        "de": "Mir gefällt der hellblaue Stoff.",
+        "hinweis": "Ein Stoff → Singular: нра́вится. нра́вятся steht nur beim Plural."
+       },
+       {
+        "text": "Мне нра́вится голубу́ю ткань.",
+        "de": "Mir gefällt der hellblaue Stoff.",
+        "hinweis": "нра́вится + Nominativ: der Stoff ist das Subjekt (er gefällt mir) – also голуба́я ткань, nicht der Akkusativ."
+       },
+       {
+        "text": "Мне нра́вится бе́лая ткань.",
+        "de": "Mir gefällt der weiße Stoff.",
+        "hinweis": "Laut Zettel: hellblau – голуба́я."
+       }
+      ]
+     },
+     "rost": {
+      "richtig": {
+       "text": "Мой рост — сто се́мьдесят во́семь сантиме́тров.",
+       "de": "Meine Körpergröße ist 178 Zentimeter."
+      },
+      "falsch": [
+       {
+        "text": "Мой рост — сто се́мьдесят во́семь сантиме́тра.",
+        "de": "Meine Körpergröße ist 178 Zentimeter.",
+        "hinweis": "Nach der Zahl steht сантиме́тр in der Form, die zur letzten Zahl passt: 1 → сантиме́тр, 2–4 → сантиме́тра, ab 5 → сантиме́тров. Hier: сто се́мьдесят во́семь сантиме́тров."
+       },
+       {
+        "text": "Моя́ рост — сто се́мьдесят во́семь сантиме́тров.",
+        "de": "Meine Körpergröße ist 178 Zentimeter.",
+        "hinweis": "рост ist männlich: мой рост (nicht моя́)."
+       },
+       {
+        "text": "Мой рост — сто во́семьдесят оди́н сантиме́тр.",
+        "de": "Meine Körpergröße ist 181 Zentimeter.",
+        "hinweis": "Laut Zettel sind es 178 Zentimeter."
+       }
+      ]
+     },
+     "mass2": {
+      "richtig": {
+       "text": "Мой обхва́т груди́ — девяно́сто шесть сантиме́тров.",
+       "de": "Mein Brustumfang ist 96 Zentimeter."
+      },
+      "falsch": [
+       {
+        "text": "Мой обхва́т груди́ — девяно́сто шесть сантиме́тра.",
+        "de": "Mein Brustumfang ist 96 Zentimeter.",
+        "hinweis": "Nach der Zahl: 1 → сантиме́тр, 2–4 → сантиме́тра, ab 5 → сантиме́тров. Hier: девяно́сто шесть сантиме́тров."
+       },
+       {
+        "text": "Моя́ обхва́т груди́ — девяно́сто шесть сантиме́тров.",
+        "de": "Mein Brustumfang ist 96 Zentimeter.",
+        "hinweis": "Моя́ hieße „meine“ (weiblich). обхва́т = der Umfang (Schneidersprache): обхва́т груди́ = Brustumfang, обхва́т та́лии = Taillenumfang (wörtlich „Umfang der Brust / der Taille“; груди́ und та́лии stehen im Genitiv). обхва́т ist männlich: мой обхва́т."
+       },
+       {
+        "text": "Мой обхва́т груди́ — сто сантиме́тров.",
+        "de": "Mein Brustumfang ist 100 Zentimeter.",
+        "hinweis": "Laut Zettel sind es 96 Zentimeter. обхва́т = der Umfang (Schneidersprache): обхва́т груди́ = Brustumfang, обхва́т та́лии = Taillenumfang (wörtlich „Umfang der Brust / der Taille“; груди́ und та́лии stehen im Genitiv). обхва́т ist männlich: мой обхва́т."
+       }
+      ]
+     },
+     "aender": {
+      "richtig": {
+       "text": "Сде́лайте руба́шку коро́че на шесть сантиме́тров.",
+       "de": "Machen Sie das Hemd um 6 Zentimeter kürzer."
+      },
+      "falsch": [
+       {
+        "text": "Сде́лайте руба́шку длинне́е на шесть сантиме́тров.",
+        "de": "Machen Sie das Hemd um 6 Zentimeter länger.",
+        "hinweis": "Laut Zettel: kürzer – коро́че. (коро́че = kürzer, длинне́е = länger)"
+       },
+       {
+        "text": "Сде́лайте руба́шку коро́че на шесть сантиме́тра.",
+        "de": "Machen Sie das Hemd um 6 Zentimeter kürzer.",
+        "hinweis": "Nach der Zahl: 1 → сантиме́тр, 2–4 → сантиме́тра, ab 5 → сантиме́тров. Hier: на шесть сантиме́тров."
+       },
+       {
+        "text": "Сде́лайте руба́шку коро́че за шесть сантиме́тров.",
+        "de": "Machen Sie das Hemd um 6 Zentimeter kürzer.",
+        "hinweis": "Den Unterschied („um wie viel?“) sagt man mit на + Akkusativ: на два сантиме́тра. за hieße „für“ oder „innerhalb von“."
+       },
+       {
+        "text": "Сде́лайте руба́шку коро́че на семь сантиме́тров.",
+        "de": "Machen Sie das Hemd um 7 Zentimeter kürzer.",
+        "hinweis": "Laut Zettel sind es 6 Zentimeter."
+       }
+      ]
+     },
+     "termin": {
+      "richtig": {
+       "text": "Хорошо́, я приду́ в суббо́ту.",
+       "de": "Gut, ich komme am Samstag."
+      },
+      "falsch": [
+       {
+        "text": "Хорошо́, я приду́ в суббо́та.",
+        "de": "Gut, ich komme am Samstag.",
+        "hinweis": "в + Akkusativ: суббо́та (weiblich) → в суббо́ту. Hier: в суббо́ту."
+       },
+       {
+        "text": "Хорошо́, я приду́ на суббо́ту.",
+        "de": "Gut, ich komme für Samstag.",
+        "hinweis": "на + Akkusativ heißt „für“ (einen Tag einplanen). Wenn etwas an einem Tag geschieht (wann?), sagt man в + Akkusativ. Hier: в суббо́ту."
+       },
+       {
+        "text": "Хорошо́, я приду́ в сре́ду.",
+        "de": "Gut, ich komme am Mittwoch.",
+        "hinweis": "Laut Zettel wird es am Samstag fertig: в суббо́ту."
        }
       ]
      }
@@ -1344,7 +3784,13 @@
       "preis": 1200
      }
     ],
-    "preis": 3900
+    "preis": 3900,
+    "stoff": "#9cc3e2",
+    "anprobe": {
+     "art": "jeans",
+     "farbe": "#2b5fa8",
+     "passt": "klein"
+    }
    },
    {
     "id": "k6",
@@ -1352,9 +3798,9 @@
     "zahlart": "bar",
     "p": {
      "zeigen1": "Вот сви́теры: се́рый, зелёный и кра́сный. Како́й вам нра́вится?",
-     "zeigen1_de": "Hier sind die Pullover: grau, grün und rot. Was gefällt Ihnen?",
+     "zeigen1_de": "Hier sind die Pullover: grau, grün und rot. Welcher gefällt Ihnen?",
      "zeigen2": "Вот руба́шки: бе́лая, голуба́я и се́рая. Кака́я вам нра́вится?",
-     "zeigen2_de": "Hier sind die Hemden: weiß, hellblau und grau. Was gefällt Ihnen?",
+     "zeigen2_de": "Hier sind die Hemden: weiß, hellblau und grau. Welches gefällt Ihnen?",
      "preis1": "Он сто́ит две ты́сячи четы́реста рубле́й.",
      "preis1_de": "Das kostet 2400 Rubel.",
      "anprobe": "Сви́тер мо́жно приме́рить. Приме́рочная – сле́ва.",
@@ -1362,7 +3808,13 @@
      "akk1": "сви́тер",
      "akk1_de": "den Pullover",
      "bringe": "Поня́тно. Сейча́с принесу́ разме́р поме́ньше.",
-     "bringe_de": "Verstehe. Ich bringe Ihnen gleich eine Nummer kleiner."
+     "bringe_de": "Verstehe. Ich bringe Ihnen gleich eine Nummer kleiner.",
+     "stoffe": "се́рая, кори́чневая и си́няя",
+     "stoffe_de": "grau, braun und blau",
+     "frage_mass2": "А обхва́т груди́?",
+     "frage_mass2_de": "Und der Brustumfang?",
+     "termin": "Бу́дет гото́во в понеде́льник.",
+     "termin_de": "Es wird am Montag fertig sein."
     },
     "zettel": {
      "theke": [
@@ -1377,6 +3829,13 @@
      "kasse": [
       "Pullover und Hemd",
       "Bezahlen: bar"
+     ],
+     "atele": [
+      "Du bestellst: ein Sakko nach Maß",
+      "Stoff: braun",
+      "Maße: Körpergröße 185 cm · Brustumfang 100 cm",
+      "Wunsch: Sakko 1 cm länger",
+      "Frage: Wann ist es fertig? (Antwort: Montag)"
      ]
     },
     "felder": {
@@ -1388,7 +3847,7 @@
       "falsch": [
        {
         "text": "Мне нужна́ сви́тер.",
-        "de": "",
+        "de": "Ich brauche einen Pullover.",
         "hinweis": "сви́тер ist männlich: ну́жен сви́тер. (ну́жен – m, нужна́ – f, ну́жно – n, нужны́ – Pl.)"
        },
        {
@@ -1398,7 +3857,7 @@
        },
        {
         "text": "Я ну́жен сви́тер.",
-        "de": "",
+        "de": "Ich brauche einen Pullover.",
         "hinweis": "„Ich brauche“ heißt мне ну́жен … (wörtlich: mir ist nötig). Я ну́жен hieße „ich werde gebraucht“."
        }
       ]
@@ -1411,12 +3870,12 @@
       "falsch": [
        {
         "text": "Мне нра́вится э́та зелёная сви́тер.",
-        "de": "",
+        "de": "Mir gefällt dieser grüne Pullover.",
         "hinweis": "сви́тер ist männlich: э́тот зелёный сви́тер. (э́тот – m, э́та – f, э́то – n, э́ти – Pl.)"
        },
        {
         "text": "Мне нра́вятся э́тот зелёный сви́тер.",
-        "de": "",
+        "de": "Mir gefällt dieser grüne Pullover.",
         "hinweis": "Ein Stück → Singular: нра́вится. нра́вятся steht nur beim Plural."
        },
        {
@@ -1434,17 +3893,17 @@
       "falsch": [
        {
         "text": "Ско́лько сто́ят э́тот сви́тер?",
-        "de": "",
+        "de": "Was kostet dieser Pullover?",
         "hinweis": "Ein Stück → сто́ит. сто́ят steht nur beim Plural."
        },
        {
         "text": "Ско́лько сто́ит э́та сви́тер?",
-        "de": "",
+        "de": "Was kostet dieser Pullover?",
         "hinweis": "сви́тер ist männlich: э́тот сви́тер."
        },
        {
         "text": "Ско́лько стои́т э́тот сви́тер?",
-        "de": "",
+        "de": "Was kostet dieser Pullover?",
         "hinweis": "Achtung Betonung: стои́т (hinten betont) heißt „steht“. Kosten: сто́ит."
        }
       ]
@@ -1457,7 +3916,7 @@
       "falsch": [
        {
         "text": "Да, мне ещё ну́жен руба́шка.",
-        "de": "",
+        "de": "Ja, ich brauche noch ein Hemd.",
         "hinweis": "руба́шка ist weiblich: нужна́ руба́шка. (ну́жен – m, нужна́ – f, ну́жно – n, нужны́ – Pl.)"
        },
        {
@@ -1480,12 +3939,12 @@
       "falsch": [
        {
         "text": "Мне нра́вится э́тот голубо́й руба́шка.",
-        "de": "",
+        "de": "Mir gefällt dieses hellblaue Hemd.",
         "hinweis": "руба́шка ist weiblich: э́та голуба́я руба́шка. (э́тот – m, э́та – f, э́то – n, э́ти – Pl.)"
        },
        {
         "text": "Мне нра́вятся э́та голуба́я руба́шка.",
-        "de": "",
+        "de": "Mir gefällt dieses hellblaue Hemd.",
         "hinweis": "Ein Stück → Singular: нра́вится. нра́вятся steht nur beim Plural."
        },
        {
@@ -1503,7 +3962,7 @@
       "falsch": [
        {
         "text": "У меня́ пятьдеся́т два разме́р.",
-        "de": "",
+        "de": "Ich habe Größe 52.",
         "hinweis": "Größen sagt man mit der Ordnungszahl: пятьдеся́т второ́й разме́р (wörtlich: die 52. Größe)."
        },
        {
@@ -1513,7 +3972,7 @@
        },
        {
         "text": "Я пятьдеся́т второ́й разме́р.",
-        "de": "",
+        "de": "Ich habe Größe 52.",
         "hinweis": "„Ich habe Größe …“ heißt: У меня́ пятьдеся́т второ́й разме́р."
        }
       ]
@@ -1526,7 +3985,7 @@
       "falsch": [
        {
         "text": "Нет, она́ мне велика́.",
-        "de": "",
+        "de": "Nein, er ist mir zu groß.",
         "hinweis": "сви́тер ist männlich: он мне вели́к. (вели́к – m, велика́ – f, велико́ – n, велики́ – Pl.)"
        },
        {
@@ -1536,7 +3995,7 @@
        },
        {
         "text": "Нет, он мне большо́й.",
-        "de": "",
+        "de": "Nein, er ist für mich groß.",
         "hinweis": "„Zu groß“ ist die Kurzform вели́к. большо́й heißt einfach „groß“."
        }
       ]
@@ -1549,13 +4008,161 @@
       "falsch": [
        {
         "text": "Тепе́рь она́ мне как раз!",
-        "de": "",
+        "de": "Jetzt passt er genau!",
         "hinweis": "сви́тер ist männlich: он."
        },
        {
         "text": "Тепе́рь он мне мал.",
-        "de": "",
+        "de": "Jetzt ist er mir zu klein.",
         "hinweis": "Laut Zettel passt die zweite Größe genau: как раз."
+       }
+      ]
+     },
+     "wunsch": {
+      "richtig": {
+       "text": "Я хочу́ заказа́ть пиджа́к.",
+       "de": "Ich möchte ein Sakko bestellen."
+      },
+      "falsch": [
+       {
+        "text": "Мне хочу́ заказа́ть пиджа́к.",
+        "de": "Ich möchte ein Sakko bestellen.",
+        "hinweis": "„Ich möchte“ heißt я хочу́ – mit я (ich), nicht мне (mir)."
+       },
+       {
+        "text": "Я хо́чет заказа́ть пиджа́к.",
+        "de": "Ich möchte ein Sakko bestellen.",
+        "hinweis": "хоте́ть: я хочу́, ты хо́чешь, он хо́чет. Zu я gehört хочу́."
+       },
+       {
+        "text": "Я хочу́ заказа́ть джи́нсы.",
+        "de": "Ich möchte eine Jeans bestellen.",
+        "hinweis": "Laut Zettel bestellst du ein Sakko."
+       }
+      ]
+     },
+     "stoff": {
+      "richtig": {
+       "text": "Мне нра́вится кори́чневая ткань.",
+       "de": "Mir gefällt der braune Stoff."
+      },
+      "falsch": [
+       {
+        "text": "Мне нра́вится кори́чневый ткань.",
+        "de": "Mir gefällt der braune Stoff.",
+        "hinweis": "ткань (der Stoff) ist weiblich, obwohl es auf -ь endet: кори́чневая ткань."
+       },
+       {
+        "text": "Мне нра́вятся кори́чневая ткань.",
+        "de": "Mir gefällt der braune Stoff.",
+        "hinweis": "Ein Stoff → Singular: нра́вится. нра́вятся steht nur beim Plural."
+       },
+       {
+        "text": "Мне нра́вится кори́чневую ткань.",
+        "de": "Mir gefällt der braune Stoff.",
+        "hinweis": "нра́вится + Nominativ: der Stoff ist das Subjekt (er gefällt mir) – also кори́чневая ткань, nicht der Akkusativ."
+       },
+       {
+        "text": "Мне нра́вится се́рая ткань.",
+        "de": "Mir gefällt der graue Stoff.",
+        "hinweis": "Laut Zettel: braun – кори́чневая."
+       }
+      ]
+     },
+     "rost": {
+      "richtig": {
+       "text": "Мой рост — сто во́семьдесят пять сантиме́тров.",
+       "de": "Meine Körpergröße ist 185 Zentimeter."
+      },
+      "falsch": [
+       {
+        "text": "Мой рост — сто во́семьдесят пять сантиме́тра.",
+        "de": "Meine Körpergröße ist 185 Zentimeter.",
+        "hinweis": "Nach der Zahl steht сантиме́тр in der Form, die zur letzten Zahl passt: 1 → сантиме́тр, 2–4 → сантиме́тра, ab 5 → сантиме́тров. Hier: сто во́семьдесят пять сантиме́тров."
+       },
+       {
+        "text": "Моя́ рост — сто во́семьдесят пять сантиме́тров.",
+        "de": "Meine Körpergröße ist 185 Zentimeter.",
+        "hinweis": "рост ist männlich: мой рост (nicht моя́)."
+       },
+       {
+        "text": "Мой рост — сто во́семьдесят во́семь сантиме́тров.",
+        "de": "Meine Körpergröße ist 188 Zentimeter.",
+        "hinweis": "Laut Zettel sind es 185 Zentimeter."
+       }
+      ]
+     },
+     "mass2": {
+      "richtig": {
+       "text": "Мой обхва́т груди́ — сто сантиме́тров.",
+       "de": "Mein Brustumfang ist 100 Zentimeter."
+      },
+      "falsch": [
+       {
+        "text": "Мой обхва́т груди́ — сто сантиме́тра.",
+        "de": "Mein Brustumfang ist 100 Zentimeter.",
+        "hinweis": "Nach der Zahl: 1 → сантиме́тр, 2–4 → сантиме́тра, ab 5 → сантиме́тров. Hier: сто сантиме́тров."
+       },
+       {
+        "text": "Моя́ обхва́т груди́ — сто сантиме́тров.",
+        "de": "Mein Brustumfang ist 100 Zentimeter.",
+        "hinweis": "Моя́ hieße „meine“ (weiblich). обхва́т = der Umfang (Schneidersprache): обхва́т груди́ = Brustumfang, обхва́т та́лии = Taillenumfang (wörtlich „Umfang der Brust / der Taille“; груди́ und та́лии stehen im Genitiv). обхва́т ist männlich: мой обхва́т."
+       },
+       {
+        "text": "Мой обхва́т груди́ — сто четы́ре сантиме́тра.",
+        "de": "Mein Brustumfang ist 104 Zentimeter.",
+        "hinweis": "Laut Zettel sind es 100 Zentimeter. обхва́т = der Umfang (Schneidersprache): обхва́т груди́ = Brustumfang, обхва́т та́лии = Taillenumfang (wörtlich „Umfang der Brust / der Taille“; груди́ und та́лии stehen im Genitiv). обхва́т ist männlich: мой обхва́т."
+       }
+      ]
+     },
+     "aender": {
+      "richtig": {
+       "text": "Сде́лайте пиджа́к длинне́е на оди́н сантиме́тр.",
+       "de": "Machen Sie das Sakko um 1 Zentimeter länger."
+      },
+      "falsch": [
+       {
+        "text": "Сде́лайте пиджа́к коро́че на оди́н сантиме́тр.",
+        "de": "Machen Sie das Sakko um 1 Zentimeter kürzer.",
+        "hinweis": "Laut Zettel: länger – длинне́е. (коро́че = kürzer, длинне́е = länger)"
+       },
+       {
+        "text": "Сде́лайте пиджа́к длинне́е на оди́н сантиме́тров.",
+        "de": "Machen Sie das Sakko um 1 Zentimeter länger.",
+        "hinweis": "Nach der Zahl: 1 → сантиме́тр, 2–4 → сантиме́тра, ab 5 → сантиме́тров. Hier: на оди́н сантиме́тр."
+       },
+       {
+        "text": "Сде́лайте пиджа́к длинне́е за оди́н сантиме́тр.",
+        "de": "Machen Sie das Sakko um 1 Zentimeter länger.",
+        "hinweis": "Den Unterschied („um wie viel?“) sagt man mit на + Akkusativ: на два сантиме́тра. за hieße „für“ oder „innerhalb von“."
+       },
+       {
+        "text": "Сде́лайте пиджа́к длинне́е на два сантиме́тра.",
+        "de": "Machen Sie das Sakko um 2 Zentimeter länger.",
+        "hinweis": "Laut Zettel sind es 1 Zentimeter."
+       }
+      ]
+     },
+     "termin": {
+      "richtig": {
+       "text": "Хорошо́, я приду́ в понеде́льник.",
+       "de": "Gut, ich komme am Montag."
+      },
+      "falsch": [
+       {
+        "text": "Хорошо́, я приду́ в понеде́льнике.",
+        "de": "Gut, ich komme am Montag.",
+        "hinweis": "Auf когда́? (wann?) folgt der Akkusativ, nicht der Präpositiv: в понеде́льник. Hier: в понеде́льник."
+       },
+       {
+        "text": "Хорошо́, я приду́ на понеде́льник.",
+        "de": "Gut, ich komme für Montag.",
+        "hinweis": "на + Akkusativ heißt „für“ (einen Tag einplanen). Wenn etwas an einem Tag geschieht (wann?), sagt man в + Akkusativ. Hier: в понеде́льник."
+       },
+       {
+        "text": "Хорошо́, я приду́ в четве́рг.",
+        "de": "Gut, ich komme am Donnerstag.",
+        "hinweis": "Laut Zettel wird es am Montag fertig: в понеде́льник."
        }
       ]
      }
@@ -1570,7 +4177,13 @@
       "preis": 1500
      }
     ],
-    "preis": 3900
+    "preis": 3900,
+    "stoff": "#7a4e2d",
+    "anprobe": {
+     "art": "pulli",
+     "farbe": "#3f7d4e",
+     "passt": "gross"
+    }
    },
    {
     "id": "k7",
@@ -1588,7 +4201,13 @@
      "akk1": "боти́нки",
      "akk1_de": "die Schuhe",
      "bringe": "Поня́тно. Сейча́с принесу́ разме́р побо́льше.",
-     "bringe_de": "Verstehe. Ich bringe Ihnen gleich eine Nummer größer."
+     "bringe_de": "Verstehe. Ich bringe Ihnen gleich eine Nummer größer.",
+     "stoffe": "чёрная, си́няя и се́рая",
+     "stoffe_de": "schwarz, blau und grau",
+     "frage_mass2": "А обхва́т та́лии?",
+     "frage_mass2_de": "Und der Taillenumfang?",
+     "termin": "Бу́дет гото́во в воскресе́нье.",
+     "termin_de": "Es wird am Sonntag fertig sein."
     },
     "zettel": {
      "theke": [
@@ -1603,6 +4222,13 @@
      "kasse": [
       "Schuhe und Socken",
       "Bezahlen: mit Karte"
+     ],
+     "atele": [
+      "Du bestellst: eine Jeans nach Maß",
+      "Stoff: blau",
+      "Maße: Körpergröße 181 cm · Taillenumfang 82 cm",
+      "Wunsch: Jeans 7 cm kürzer",
+      "Frage: Wann ist es fertig? (Antwort: Sonntag)"
      ]
     },
     "felder": {
@@ -1614,7 +4240,7 @@
       "falsch": [
        {
         "text": "Мне ну́жен боти́нки.",
-        "de": "",
+        "de": "Ich brauche Schuhe.",
         "hinweis": "боти́нки ist Plural: нужны́ боти́нки. (ну́жен – m, нужна́ – f, ну́жно – n, нужны́ – Pl.)"
        },
        {
@@ -1624,7 +4250,7 @@
        },
        {
         "text": "Мне нужна́ боти́нки.",
-        "de": "",
+        "de": "Ich brauche Schuhe.",
         "hinweis": "боти́нки ist Plural: нужны́ боти́нки. (ну́жен – m, нужна́ – f, ну́жно – n, нужны́ – Pl.)"
        }
       ]
@@ -1637,12 +4263,12 @@
       "falsch": [
        {
         "text": "Мне нра́вится э́ти чёрные боти́нки.",
-        "de": "",
+        "de": "Mir gefallen diese schwarzen Schuhe.",
         "hinweis": "боти́нки ist Plural – also auch das Verb: нра́вятся."
        },
        {
         "text": "Мне нра́вятся э́ти чёрный боти́нки.",
-        "de": "",
+        "de": "Mir gefallen diese schwarzen Schuhe.",
         "hinweis": "Das Adjektiv richtet sich nach боти́нки (Plural): чёрные."
        },
        {
@@ -1660,17 +4286,17 @@
       "falsch": [
        {
         "text": "Ско́лько сто́ит э́ти боти́нки?",
-        "de": "",
+        "de": "Was kosten diese Schuhe?",
         "hinweis": "боти́нки ist Plural: Ско́лько сто́ят …?"
        },
        {
         "text": "Ско́лько сто́ят э́то боти́нки?",
-        "de": "",
+        "de": "Was kosten diese Schuhe?",
         "hinweis": "Vor einem Plural steht э́ти: э́ти боти́нки."
        },
        {
         "text": "Ско́лько стоя́т э́ти боти́нки?",
-        "de": "",
+        "de": "Was kosten diese Schuhe?",
         "hinweis": "Achtung Betonung: стоя́т (hinten betont) heißt „sie stehen“. Kosten: сто́ят."
        }
       ]
@@ -1683,7 +4309,7 @@
       "falsch": [
        {
         "text": "Да, мне ещё ну́жен носки́.",
-        "de": "",
+        "de": "Ja, ich brauche noch Socken.",
         "hinweis": "носки́ ist Plural: нужны́ носки́. (ну́жен – m, нужна́ – f, ну́жно – n, нужны́ – Pl.)"
        },
        {
@@ -1706,12 +4332,12 @@
       "falsch": [
        {
         "text": "Мне нра́вится э́ти чёрные носки́.",
-        "de": "",
+        "de": "Mir gefallen diese schwarzen Socken.",
         "hinweis": "носки́ ist Plural – also auch das Verb: нра́вятся."
        },
        {
         "text": "Мне нра́вятся э́ти чёрный носки́.",
-        "de": "",
+        "de": "Mir gefallen diese schwarzen Socken.",
         "hinweis": "Das Adjektiv richtet sich nach носки́ (Plural): чёрные."
        },
        {
@@ -1729,7 +4355,7 @@
       "falsch": [
        {
         "text": "У меня́ со́рок два разме́р.",
-        "de": "",
+        "de": "Ich habe Größe 42.",
         "hinweis": "Größen sagt man mit der Ordnungszahl: со́рок второ́й разме́р (wörtlich: die 42. Größe)."
        },
        {
@@ -1739,7 +4365,7 @@
        },
        {
         "text": "Я со́рок второ́й разме́р.",
-        "de": "",
+        "de": "Ich habe Größe 42.",
         "hinweis": "„Ich habe Größe …“ heißt: У меня́ со́рок второ́й разме́р."
        }
       ]
@@ -1752,7 +4378,7 @@
       "falsch": [
        {
         "text": "Нет, он мне мал.",
-        "de": "",
+        "de": "Nein, sie sind mir zu klein.",
         "hinweis": "боти́нки ist Plural: они́ мне малы́. (мал – m, мала́ – f, мало́ – n, малы́ – Pl.)"
        },
        {
@@ -1762,7 +4388,7 @@
        },
        {
         "text": "Нет, они́ мне ма́ленькие.",
-        "de": "",
+        "de": "Nein, sie sind für mich klein.",
         "hinweis": "„Zu klein“ ist die Kurzform малы́. ма́ленькие heißt einfach „klein“."
        }
       ]
@@ -1775,13 +4401,161 @@
       "falsch": [
        {
         "text": "Тепе́рь он мне как раз!",
-        "de": "",
+        "de": "Jetzt passen sie genau!",
         "hinweis": "боти́нки ist Plural: они́."
        },
        {
         "text": "Тепе́рь они́ мне велики́.",
-        "de": "",
+        "de": "Jetzt sind sie mir zu groß.",
         "hinweis": "Laut Zettel passt die zweite Größe genau: как раз."
+       }
+      ]
+     },
+     "wunsch": {
+      "richtig": {
+       "text": "Я хочу́ заказа́ть джи́нсы.",
+       "de": "Ich möchte eine Jeans bestellen."
+      },
+      "falsch": [
+       {
+        "text": "Мне хочу́ заказа́ть джи́нсы.",
+        "de": "Ich möchte eine Jeans bestellen.",
+        "hinweis": "„Ich möchte“ heißt я хочу́ – mit я (ich), nicht мне (mir)."
+       },
+       {
+        "text": "Я хо́чет заказа́ть джи́нсы.",
+        "de": "Ich möchte eine Jeans bestellen.",
+        "hinweis": "хоте́ть: я хочу́, ты хо́чешь, он хо́чет. Zu я gehört хочу́."
+       },
+       {
+        "text": "Я хочу́ заказа́ть костю́м.",
+        "de": "Ich möchte einen Anzug bestellen.",
+        "hinweis": "Laut Zettel bestellst du eine Jeans."
+       }
+      ]
+     },
+     "stoff": {
+      "richtig": {
+       "text": "Мне нра́вится си́няя ткань.",
+       "de": "Mir gefällt der blaue Stoff."
+      },
+      "falsch": [
+       {
+        "text": "Мне нра́вится си́ний ткань.",
+        "de": "Mir gefällt der blaue Stoff.",
+        "hinweis": "ткань (der Stoff) ist weiblich, obwohl es auf -ь endet: си́няя ткань."
+       },
+       {
+        "text": "Мне нра́вятся си́няя ткань.",
+        "de": "Mir gefällt der blaue Stoff.",
+        "hinweis": "Ein Stoff → Singular: нра́вится. нра́вятся steht nur beim Plural."
+       },
+       {
+        "text": "Мне нра́вится си́нюю ткань.",
+        "de": "Mir gefällt der blaue Stoff.",
+        "hinweis": "нра́вится + Nominativ: der Stoff ist das Subjekt (er gefällt mir) – also си́няя ткань, nicht der Akkusativ."
+       },
+       {
+        "text": "Мне нра́вится чёрная ткань.",
+        "de": "Mir gefällt der schwarze Stoff.",
+        "hinweis": "Laut Zettel: blau – си́няя."
+       }
+      ]
+     },
+     "rost": {
+      "richtig": {
+       "text": "Мой рост — сто во́семьдесят оди́н сантиме́тр.",
+       "de": "Meine Körpergröße ist 181 Zentimeter."
+      },
+      "falsch": [
+       {
+        "text": "Мой рост — сто во́семьдесят оди́н сантиме́тров.",
+        "de": "Meine Körpergröße ist 181 Zentimeter.",
+        "hinweis": "Nach der Zahl steht сантиме́тр in der Form, die zur letzten Zahl passt: 1 → сантиме́тр, 2–4 → сантиме́тра, ab 5 → сантиме́тров. Hier: сто во́семьдесят оди́н сантиме́тр."
+       },
+       {
+        "text": "Моя́ рост — сто во́семьдесят оди́н сантиме́тр.",
+        "de": "Meine Körpergröße ist 181 Zentimeter.",
+        "hinweis": "рост ist männlich: мой рост (nicht моя́)."
+       },
+       {
+        "text": "Мой рост — сто во́семьдесят четы́ре сантиме́тра.",
+        "de": "Meine Körpergröße ist 184 Zentimeter.",
+        "hinweis": "Laut Zettel sind es 181 Zentimeter."
+       }
+      ]
+     },
+     "mass2": {
+      "richtig": {
+       "text": "Мой обхва́т та́лии — во́семьдесят два сантиме́тра.",
+       "de": "Mein Taillenumfang ist 82 Zentimeter."
+      },
+      "falsch": [
+       {
+        "text": "Мой обхва́т та́лии — во́семьдесят два сантиме́тров.",
+        "de": "Mein Taillenumfang ist 82 Zentimeter.",
+        "hinweis": "Nach der Zahl: 1 → сантиме́тр, 2–4 → сантиме́тра, ab 5 → сантиме́тров. Hier: во́семьдесят два сантиме́тра."
+       },
+       {
+        "text": "Моя́ обхва́т та́лии — во́семьдесят два сантиме́тра.",
+        "de": "Mein Taillenumfang ist 82 Zentimeter.",
+        "hinweis": "Моя́ hieße „meine“ (weiblich). обхва́т = der Umfang (Schneidersprache): обхва́т груди́ = Brustumfang, обхва́т та́лии = Taillenumfang (wörtlich „Umfang der Brust / der Taille“; груди́ und та́лии stehen im Genitiv). обхва́т ist männlich: мой обхва́т."
+       },
+       {
+        "text": "Мой обхва́т та́лии — во́семьдесят шесть сантиме́тров.",
+        "de": "Mein Taillenumfang ist 86 Zentimeter.",
+        "hinweis": "Laut Zettel sind es 82 Zentimeter. обхва́т = der Umfang (Schneidersprache): обхва́т груди́ = Brustumfang, обхва́т та́лии = Taillenumfang (wörtlich „Umfang der Brust / der Taille“; груди́ und та́лии stehen im Genitiv). обхва́т ist männlich: мой обхва́т."
+       }
+      ]
+     },
+     "aender": {
+      "richtig": {
+       "text": "Сде́лайте джи́нсы коро́че на семь сантиме́тров.",
+       "de": "Machen Sie die Jeans um 7 Zentimeter kürzer."
+      },
+      "falsch": [
+       {
+        "text": "Сде́лайте джи́нсы длинне́е на семь сантиме́тров.",
+        "de": "Machen Sie die Jeans um 7 Zentimeter länger.",
+        "hinweis": "Laut Zettel: kürzer – коро́че. (коро́че = kürzer, длинне́е = länger)"
+       },
+       {
+        "text": "Сде́лайте джи́нсы коро́че на семь сантиме́тра.",
+        "de": "Machen Sie die Jeans um 7 Zentimeter kürzer.",
+        "hinweis": "Nach der Zahl: 1 → сантиме́тр, 2–4 → сантиме́тра, ab 5 → сантиме́тров. Hier: на семь сантиме́тров."
+       },
+       {
+        "text": "Сде́лайте джи́нсы коро́че за семь сантиме́тров.",
+        "de": "Machen Sie die Jeans um 7 Zentimeter kürzer.",
+        "hinweis": "Den Unterschied („um wie viel?“) sagt man mit на + Akkusativ: на два сантиме́тра. за hieße „für“ oder „innerhalb von“."
+       },
+       {
+        "text": "Сде́лайте джи́нсы коро́че на шесть сантиме́тров.",
+        "de": "Machen Sie die Jeans um 6 Zentimeter kürzer.",
+        "hinweis": "Laut Zettel sind es 7 Zentimeter."
+       }
+      ]
+     },
+     "termin": {
+      "richtig": {
+       "text": "Хорошо́, я приду́ в воскресе́нье.",
+       "de": "Gut, ich komme am Sonntag."
+      },
+      "falsch": [
+       {
+        "text": "Хорошо́, я приду́ на воскресе́нье.",
+        "de": "Gut, ich komme für Sonntag.",
+        "hinweis": "на + Akkusativ heißt „für“ (einen Tag einplanen). Wenn etwas an einem Tag geschieht (wann?), sagt man в + Akkusativ. Hier: в воскресе́нье."
+       },
+       {
+        "text": "Хорошо́, я приду́ в воскресе́ньем.",
+        "de": "Gut, ich komme am Sonntag.",
+        "hinweis": "Auf когда́? (wann?) folgt в + Akkusativ: в воскресе́нье (sächlich, sieht aus wie der Nominativ). Hier: в воскресе́нье."
+       },
+       {
+        "text": "Хорошо́, я приду́ в суббо́ту.",
+        "de": "Gut, ich komme am Samstag.",
+        "hinweis": "Laut Zettel wird es am Sonntag fertig: в воскресе́нье."
        }
       ]
      }
@@ -1796,7 +4570,13 @@
       "preis": 300
      }
     ],
-    "preis": 4200
+    "preis": 4200,
+    "stoff": "#2b5fa8",
+    "anprobe": {
+     "art": "schuhe",
+     "farbe": "#26262c",
+     "passt": "klein"
+    }
    }
   ],
   "szenen": {
@@ -1906,12 +4686,17 @@
       "text": "Вы в приме́рочной и примеря́ете {akk1}.",
       "de": "Sie sind in der Kabine und probieren {akk1_de} an.",
       "pause": 600,
+      "raum": "vorhang_zu",
       "weiter": "wie"
      },
      "wie": {
       "sprecher": "prodavets",
       "text": "Ну как?",
       "de": "Na, wie ist es?",
+      "raum": [
+       "vorhang_auf",
+       "spiegel"
+      ],
       "feld": "passt1",
       "weiter": "bringe"
      },
@@ -1926,12 +4711,17 @@
       "text": "Вы примеря́ете друго́й разме́р.",
       "de": "Sie probieren eine andere Größe an.",
       "pause": 600,
+      "raum": "vorhang_zu",
       "weiter": "jetzt"
      },
      "jetzt": {
       "sprecher": "prodavets",
       "text": "А тепе́рь?",
       "de": "Und jetzt?",
+      "raum": [
+       "vorhang_auf",
+       "spiegel_passt"
+      ],
       "feld": "passt2",
       "weiter": "nehmen"
      },
@@ -1947,7 +4737,7 @@
        },
        {
         "text": "Да, берёте!",
-        "de": "",
+        "de": "Ja, Sie nehmen es!",
         "hinweis": "берёте heißt „Sie nehmen“. Ich nehme: беру́."
        },
        {
@@ -1961,6 +4751,7 @@
       "sprecher": "prodavets",
       "text": "Прекра́сно! Ка́сса – спра́ва.",
       "de": "Wunderbar! Die Kasse ist rechts.",
+      "raum": "spiegel_weg",
       "optionen": [
        {
         "text": "Спаси́бо большо́е!",
@@ -2001,7 +4792,7 @@
        },
        {
         "text": "Да, э́то все.",
-        "de": "",
+        "de": "Ja, das sind alle.",
         "hinweis": "все heißt „alle“ (Leute). „Alles“ ist всё – mit ё."
        },
        {
@@ -2040,7 +4831,7 @@
      "chek": {
       "sprecher": "kassirsha",
       "text": "Вот ваш чек. Носи́те на здоро́вье!",
-      "de": "Hier ist Ihr Kassenbon. Tragen Sie es mit Freude!",
+      "de": "Hier ist Ihr Kassenbon. Viel Freude beim Tragen!",
       "optionen": [
        {
         "text": "Спаси́бо! До свида́ния!",
@@ -2051,6 +4842,102 @@
         "text": "На здоро́вье!",
         "de": "Wohl bekomm’s!",
         "hinweis": "„Носи́те на здоро́вье“ ist ein guter Wunsch – darauf sagt man Спаси́бо."
+       }
+      ]
+     }
+    }
+   },
+   "atele": {
+    "titel": "Maßatelier",
+    "zettel_titel": "Dein Zettel",
+    "geschafft": "Bestellt – zum Termin ist alles fertig!",
+    "start": "hallo",
+    "knoten": {
+     "hallo": {
+      "sprecher": "portnoy",
+      "text": "Здра́вствуйте! Что вы хоти́те заказа́ть?",
+      "de": "Guten Tag! Was möchten Sie bestellen?",
+      "feld": "wunsch",
+      "weiter": "stoff"
+     },
+     "stoff": {
+      "sprecher": "portnoy",
+      "text": "Вот тка́ни: {stoffe}. Кака́я вам нра́вится?",
+      "de": "Hier sind Stoffe: {stoffe_de}. Welcher gefällt Ihnen?",
+      "raum": "stoff",
+      "feld": "stoff",
+      "weiter": "messen"
+     },
+     "messen": {
+      "sprecher": "portnoy",
+      "text": "Хоро́ший вы́бор! Измеря́ем. Како́й у вас рост?",
+      "de": "Gute Wahl! Wir messen. Wie groß sind Sie?",
+      "raum": "massband",
+      "feld": "rost",
+      "weiter": "mass2"
+     },
+     "mass2": {
+      "sprecher": "portnoy",
+      "text": "{frage_mass2}",
+      "de": "{frage_mass2_de}",
+      "feld": "mass2",
+      "weiter": "wunsch2"
+     },
+     "wunsch2": {
+      "sprecher": "portnoy",
+      "text": "Каки́е у вас пожела́ния?",
+      "de": "Welche Wünsche haben Sie?",
+      "feld": "aender",
+      "weiter": "fertig"
+     },
+     "fertig": {
+      "sprecher": "portnoy",
+      "text": "Хорошо́. Всё запи́сано. Что́-нибудь ещё?",
+      "de": "Gut. Alles ist notiert. Noch etwas?",
+      "optionen": [
+       {
+        "text": "Когда́ бу́дет гото́во?",
+        "de": "Wann ist es fertig?",
+        "weiter": "termin"
+       },
+       {
+        "text": "Ско́лько э́то сто́ит?",
+        "de": "Was kostet das?",
+        "hinweis": "Nach dem Preis musst du hier nicht fragen. Laut Zettel möchtest du wissen, wann es fertig ist: Когда́ бу́дет гото́во?"
+       },
+       {
+        "text": "Где бу́дет гото́во?",
+        "de": "Wo ist es fertig?",
+        "hinweis": "где heißt „wo“. „Wann“ heißt когда́: Когда́ бу́дет гото́во?"
+       }
+      ]
+     },
+     "termin": {
+      "sprecher": "portnoy",
+      "text": "{termin}",
+      "de": "{termin_de}",
+      "feld": "termin",
+      "weiter": "ende"
+     },
+     "ende": {
+      "sprecher": "portnoy",
+      "text": "Ждём вас! До свида́ния!",
+      "de": "Wir erwarten Sie! Auf Wiedersehen!",
+      "optionen": [
+       {
+        "text": "Спаси́бо! До свида́ния!",
+        "de": "Danke! Auf Wiedersehen!",
+        "ende": true
+       },
+       {
+        "text": "Здра́вствуйте!",
+        "de": "Guten Tag!",
+        "hinweis": "Zum Abschied sagt man До свида́ния. Здра́вствуйте ist die Begrüßung."
+       },
+       {
+        "text": "Пожа́луйста!",
+        "de": "Bitte!",
+        "hinweis": "Der Schneider hat dir geholfen – du bedankst dich: Спаси́бо!"
        }
       ]
      }

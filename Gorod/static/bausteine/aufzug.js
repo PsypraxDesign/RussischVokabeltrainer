@@ -210,7 +210,7 @@
                     q('#frage-de').textContent = 'Der Aufzug fährt …';
                     await fahre(a.n);
                     if (!laufend) return;
-                    G.satz(q('#frage-ru'), t.ru);
+                    G.satz(q('#frage-ru'), t.ru, { de: t.de });
                     q('#frage-de').textContent = 'Schau auf die Anzeige.';
                     ctx.sage(t.ru);
                     optionen(a, [
@@ -255,7 +255,7 @@
                 const rm = q('#rueckmeldung');
                 rm.className = 'rueckmeldung gut';
                 rm.innerHTML = `✓ <strong></strong><br><span class="klein">${G.esc(satzDe)}</span>`;
-                G.satz(rm.querySelector('strong'), satz, { box: G.gramBox(rm) });
+                G.satz(rm.querySelector('strong'), satz, { box: G.gramBox(rm), de: satzDe });
                 ctx.sage(satz);
                 q('#danach').innerHTML = `<button class="knopf-haupt" id="weiter">${i + 1 < deck.length ? 'Weiter' : 'Ergebnis'} <span>→</span></button>`;
                 q('#weiter').addEventListener('click', () => {
@@ -277,7 +277,7 @@
                     lage.querySelectorAll('.taste').forEach(t => t.classList.remove('tipp'));
                     q('#tasten-hinweis').hidden = true;
                     const t = texte(a);
-                    G.satz(q('#frage-ru'), t.ru);
+                    G.satz(q('#frage-ru'), t.ru, { de: t.de });
                     await fahre(n);
                     if (!laufend) return;
                     taste.classList.remove('leuchtet');
@@ -343,7 +343,7 @@
                 if (a.typ === 'falle') {
                     q('#uebersetzung').innerHTML = 'Tipp: Der deutsche Stock plus eins – das Erdgeschoss ist russisch <strong>пе́рвый эта́ж</strong>.';
                 } else {
-                    G.satz(q('#frage-ru'), t.ru);
+                    G.satz(q('#frage-ru'), t.ru, { de: t.de });
                     q('#uebersetzung').textContent = t.de;
                 }
             });

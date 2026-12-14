@@ -27,6 +27,8 @@ zhenskaya (Damenmode im GUM), muzhskaya (Herrenmode im GUM; 31.10. von zwei Agen
   `static/woerterbuch.json`. Erzeugt von `python werkzeuge/woerterbuch.py` aus `werkzeuge/woerterbuch/teil_*.py`.
   **Nach neuen Inhalten** das Skript laufen lassen: fehlende Wortformen stehen dann mit Beispielsatz in
   `werkzeuge/woerterbuch/offen.txt` – nachtragen (neue Datei `teil_4.py` o. ä.), bis dort nichts mehr steht.
+  Ebenso `python werkzeuge/saetze.py`: deutsche Übersetzung jedes Beispielsatzes der Wortkarten (`werkzeuge/saetze/teil_*.py`
+  → `static/saetze_de.json`, fehlende in `werkzeuge/saetze/offen.txt`); die Grammatik-Erklärung zeigt sie oben.
 - `module/<id>/` = ein Gebäude; Vertrag in `MODULE.md`. Neues Gebäude = neuer Ordner.
 - `static/stadt3d.js` = begehbare 3D-Stadt (three.js 0.170 lokal in `static/vendor/`, MIT), seit 31.10.
   Moskaus Mitte, nur zu Fuß: Roter Platz mit Kreml und Basilius, Café und Supermarkt als Eingänge im GUM,
@@ -71,6 +73,12 @@ zhenskaya (Damenmode im GUM), muzhskaya (Herrenmode im GUM; 31.10. von zwei Agen
   und **Gepäck verstauen** (neuer Baustein `static/bausteine/auftrag.js`: Satz hören, im Zug das richtige Ziel antippen –
   Klickflächen `k.ziel('ziel-…')`, die nur in diesen Stufen zählen), Tee bestellen, Bettwäsche & Wecken, Mitreisende,
   Zugklassen (Schalter-Szenen), Speisewagen (`dialog`), Durchsagen im Zug. Inhalte: `werkzeuge/poezd_inhalt.py`.
+  Seit 12.12. auch die **Damen- und Herrenmode** (`module/zhenskaya/`, `module/muzhskaya/`) als begehbare Läden im GUM mit je acht
+  Stufen. Neu: **„Wer ist das?“** (`kto`, Damen: Person nach der Kleidung finden, в + Präpositiv), **„Aufräumen“** (`poryadok`, Herren:
+  пове́сить/положи́ть/поста́вить, wohin/wo), **„Einkleiden“** (`naryad`, eigener Baustein `static/bausteine/naryad.js` mit Papierpuppe,
+  dazu die Schaufensterpuppe im Raum), **„Umtausch“** (`vozvrat`, Damen) und **„Maßatelier“** (`atele`, Herren) als Gespräche; Anprobe mit
+  Vorhang und Spiegelbild (Knotenfeld `raum` in `schalter.js`). Kleidung, Puppe, Personen, Ladenmöbel: `static/raum3d_mode.js`.
+  Räume prüfen: `node werkzeuge/raum_pruefen.js <modul> --port 5090` (Raster, Hinführen, Zeichenaufrufe; eigener Testserver).
 - Start: `start_gorod.bat` (App-Fenster per `--app`).
 
 ## Regeln
@@ -92,6 +100,10 @@ zhenskaya (Damenmode im GUM), muzhskaya (Herrenmode im GUM; 31.10. von zwei Agen
   am Anfang und hervorgehoben, Regel und Einzelheiten erst darunter und kleiner. Umgesetzt in `kern.js`
   (`wortHtml`, `stelleHtml`: Kasten `.gb-ueb`; `G.hinweisHtml` für Hinweise zu falschen Antworten – hat die Antwort
   kein `de`, steht dort Wort für Wort, was das Wörterbuch kennt). Neue Bausteine nutzen dieselben Helfer.
+  Seit 14.12.: **Jede russische Antwort braucht ein `de`** – auch jede falsche (Bedeutung dessen, was sie sagt; der
+  Fehler steht im `hinweis`), sonst sieht der Nutzer nur die Wortreihe. Prüfen: `node werkzeuge/uebersetzung_pruefen.js`
+  (muss „Alles übersetzt.“ melden; zur Laufzeit erzeugte Antworten wie in `rechnen.js` sieht es nicht). Die Wortkarte
+  zeigt oben groß die Übersetzung des ganzen Satzes (`satzDe`), darunter „Das Wort: …“.
 - Russische Texte mit Betonungszeichen (U+0301); die Sprachausgabe entfernt sie.
 - Personalien/Adressen in Inhalten nur erfunden.
 - Nach jeder Erweiterung (Gebäude, Stufe, Inhalte, Grammatikregeln) prüft ein Sprachlehrer-Agent – erfahrener

@@ -808,7 +808,7 @@
             clearTimeout(redeZeit);
             b.innerHTML = '<span class="ru"></span>';
             b.dataset.de = text.de || '';
-            G.satz(b.querySelector('.ru'), text.ru, { box: blaseGram(), stimme: h.stimme });
+            G.satz(b.querySelector('.ru'), text.ru, { box: blaseGram(), stimme: h.stimme, de: text.de });
             b.hidden = false;
             b.classList.remove('auf'); void b.offsetWidth; b.classList.add('auf');
             blase = { el: b, punkt: h.kopfPunkt };
@@ -1058,7 +1058,7 @@
             tippTest(nx, ny) {
                 zeiger.set(nx, ny); strahl.setFromCamera(zeiger, kamera);
                 const t = treffer(), b = bodenPunkt();
-                if (t && (!b || t.d < b.d)) return { hs: t.f.hs || null, name: t.f.name ? t.f.name.ru : null, d: +t.d.toFixed(2) };
+                if (t && (!b || t.d < b.d)) return { hs: t.f.hs || null, name: t.f.name ? t.f.name.ru : null, frag: t.f.frag !== undefined, d: +t.d.toFixed(2) };
                 const bn = b && bodenName(b.x, b.z);
                 return b ? { boden: bn ? bn.ru : null } : null;
             },

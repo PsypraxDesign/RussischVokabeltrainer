@@ -78,23 +78,23 @@ def zug_fragen():
         fragen.append({"zug": zid, "text": f"Во ско́лько отправля́ется по́езд {akk}?",
           "de": f"Um wie viel Uhr fährt der Zug nach {de} ab?",
           "richtig": {"text": f"В {zeit_ru}.", "de": f"Um {zeit} Uhr."},
-          "falsch": [{"text": f"В {x[4]}.", "hinweis": f"Um {x[3]} fährt der Zug nach {STADT[x[2]][5]}. Schau in die Zeile {tafel}: {zeit}."} for x in nachbarn]})
+          "falsch": [{"text": f"В {x[4]}.", "de": f"Um {x[3]} Uhr.", "hinweis": f"Um {x[3]} fährt der Zug nach {STADT[x[2]][5]}. Schau in die Zeile {tafel}: {zeit}."} for x in nachbarn]})
         # Gleis
         anderes = nachbarn[0][5]
         fragen.append({"zug": zid, "text": f"С како́го пути́ отправля́ется по́езд {akk}?",
           "de": f"Von welchem Gleis fährt der Zug nach {de} ab?",
           "richtig": {"text": f"{gross(vom_gleis(weg))} пути́.", "de": f"Von Gleis {weg}."},
           "falsch": [
-            {"text": f"{gross(vom_gleis(anderes))} пути́.", "hinweis": f"{GLEIS_NOM[anderes]} = Gleis {anderes}. Laut Tafel fährt der Zug nach {de} von Gleis {weg}."},
-            {"text": f"{gross(vom_gleis(weg).split()[0])} {GLEIS_NOM[weg]} путь.", "hinweis": f"Nach с („von“) steht der Genitiv: {vom_gleis(weg)} пути́."},
-            {"text": f"{gross(vom_gleis(weg))} путя́.", "hinweis": "путь ist unregelmäßig: Genitiv пути́, nicht путя́."}]})
+            {"text": f"{gross(vom_gleis(anderes))} пути́.", "de": f"Von Gleis {anderes}.", "hinweis": f"{GLEIS_NOM[anderes]} = Gleis {anderes}. Laut Tafel fährt der Zug nach {de} von Gleis {weg}."},
+            {"text": f"{gross(vom_gleis(weg).split()[0])} {GLEIS_NOM[weg]} путь.", "de": f"Von Gleis {weg}.", "hinweis": f"Nach с („von“) steht der Genitiv: {vom_gleis(weg)} пути́."},
+            {"text": f"{gross(vom_gleis(weg))} путя́.", "de": f"Von Gleis {weg}.", "hinweis": "путь ist unregelmäßig: Genitiv пути́, nicht путя́."}]})
         # Wohin? (bei Со́чи sind alle Formen gleich – dort nicht fragen)
         if st != "sochi":
-            falsch = [{"text": f"{gross(praep)}.", "hinweis": f"{praep} heißt „in {de}“ (wo?). Wohin? в + Akkusativ: {akk}."}]
+            falsch = [{"text": f"{gross(praep)}.", "de": f"In {de}.", "hinweis": f"{praep} heißt „in {de}“ (wo?). Wohin? в + Akkusativ: {akk}."}]
             if nom.endswith("а́"):
-                falsch.append({"text": f"В {nom}.", "hinweis": f"в + Akkusativ: {nom} → {akk}."})
+                falsch.append({"text": f"В {nom}.", "de": f"Nach {de}.", "hinweis": f"в + Akkusativ: {nom} → {akk}."})
             x = nachbarn[1]
-            falsch.append({"text": f"{gross(STADT[x[2]][3])}.", "hinweis": f"Der Zug nach {STADT[x[2]][5]} fährt um {x[3]}. Gefragt war der Zug um {zeit}."})
+            falsch.append({"text": f"{gross(STADT[x[2]][3])}.", "de": f"Nach {STADT[x[2]][5]}.", "hinweis": f"Der Zug nach {STADT[x[2]][5]} fährt um {x[3]}. Gefragt war der Zug um {zeit}."})
             fragen.append({"zug": zid, "text": f"Куда́ идёт по́езд, кото́рый отправля́ется в {zeit_ru}?",
               "de": f"Wohin fährt der Zug, der um {zeit} Uhr abfährt?",
               "richtig": {"text": f"{gross(akk)}.", "de": f"Nach {de}."}, "falsch": falsch})
@@ -105,14 +105,14 @@ def zug_fragen():
               "de": f"Fährt der Zug nach {de} pünktlich?",
               "richtig": {"text": f"Нет, он опа́здывает на {wort}.", "de": f"Nein, er hat {minuten} Minuten Verspätung."},
               "falsch": [
-                {"text": "Да, по расписа́нию.", "hinweis": "Schau in die Spalte Примеча́ние: опа́здывает heißt „hat Verspätung“."},
-                {"text": f"Нет, он опа́здывает на {fehl}.", "hinweis": f"Nach {minuten} steht der Genitiv Plural: {wort}."}]})
+                {"text": "Да, по расписа́нию.", "de": "Ja, pünktlich.", "hinweis": "Schau in die Spalte Примеча́ние: опа́здывает heißt „hat Verspätung“."},
+                {"text": f"Нет, он опа́здывает на {fehl}.", "de": f"Nein, er hat {minuten} Minuten Verspätung.", "hinweis": f"Nach {minuten} steht der Genitiv Plural: {wort}."}]})
         elif zid in ("z1", "z3", "z5"):
             fragen.append({"zug": zid, "text": f"По́езд {akk} опа́здывает?",
               "de": f"Hat der Zug nach {de} Verspätung?",
               "richtig": {"text": "Нет, он идёт по расписа́нию.", "de": "Nein, er fährt pünktlich."},
-              "falsch": [{"text": "Да, на два́дцать мину́т.", "hinweis": f"20 Minuten Verspätung hat der Zug nach Sotschi. Der Zug nach {de} fährt по расписа́нию."},
-                         {"text": "Нет, он идёт по расписа́ние.", "hinweis": "по + Dativ: по расписа́нию."}]})
+              "falsch": [{"text": "Да, на два́дцать мину́т.", "de": "Ja, 20 Minuten Verspätung.", "hinweis": f"20 Minuten Verspätung hat der Zug nach Sotschi. Der Zug nach {de} fährt по расписа́нию."},
+                         {"text": "Нет, он идёт по расписа́ние.", "de": "Nein, er fährt pünktlich.", "hinweis": "по + Dativ: по расписа́нию."}]})
     return fragen
 
 fahrplan = {
@@ -128,14 +128,14 @@ fahrplan = {
 MONAT = {5: ("ма́я", "май", "Mai"), 6: ("ию́ня", "ию́нь", "Juni"), 7: ("ию́ля", "ию́ль", "Juli"),
          8: ("а́вгуста", "а́вгуст", "August"), 9: ("сентября́", "сентя́брь", "September"), 10: ("октября́", "октя́брь", "Oktober")}
 TEE = {
- "zitrone": ("с лимо́ном", "mit Zitrone", [("с лимо́н", "с + Instrumental: лимо́н → с лимо́ном."),
-                                           ("без лимо́ном", "без heißt „ohne“ und verlangt den Genitiv. „Mit“: с лимо́ном.")]),
- "zucker": ("с са́харом", "mit Zucker", [("с са́хар", "с + Instrumental: са́хар → с са́харом."),
-                                          ("без са́хара", "без са́хара heißt „ohne Zucker“. Laut Zettel: mit Zucker – с са́харом.")]),
- "ohne": ("без са́хара", "ohne Zucker", [("без са́харом", "без + Genitiv: без са́хара."),
-                                          ("без са́хар", "без + Genitiv: са́хар → без са́хара.")]),
- "milch": ("с молоко́м", "mit Milch", [("с молоко́", "с + Instrumental: молоко́ → с молоко́м."),
-                                         ("без молока́", "без молока́ heißt „ohne Milch“. Laut Zettel: mit Milch – с молоко́м.")]),
+ "zitrone": ("с лимо́ном", "mit Zitrone", [("с лимо́н", "с + Instrumental: лимо́н → с лимо́ном.", "mit Zitrone"),
+                                           ("без лимо́ном", "без heißt „ohne“ und verlangt den Genitiv. „Mit“: с лимо́ном.", "ohne Zitrone")]),
+ "zucker": ("с са́харом", "mit Zucker", [("с са́хар", "с + Instrumental: са́хар → с са́харом.", "mit Zucker"),
+                                          ("без са́хара", "без са́хара heißt „ohne Zucker“. Laut Zettel: mit Zucker – с са́харом.", "ohne Zucker")]),
+ "ohne": ("без са́хара", "ohne Zucker", [("без са́харом", "без + Genitiv: без са́хара.", "ohne Zucker"),
+                                          ("без са́хар", "без + Genitiv: са́хар → без са́хара.", "ohne Zucker")]),
+ "milch": ("с молоко́м", "mit Milch", [("с молоко́", "с + Instrumental: молоко́ → с молоко́м.", "mit Milch"),
+                                         ("без молока́", "без молока́ heißt „ohne Milch“. Laut Zettel: mit Milch – с молоко́м.", "ohne Milch")]),
 }
 
 def auftrag(id, g, zug, tag, tag_gen, monat, hin_zurueck, kupe, unten, preis_einfach, zahlart, wagen, platz, ankunft, tee):
@@ -151,33 +151,33 @@ def auftrag(id, g, zug, tag, tag_gen, monat, hin_zurueck, kupe, unten, preis_ein
     klasse = ("Купе́", "Abteil") if kupe else ("Плацка́рт", "offener Schlafwagen")
     felder = {
       "ziel": {"richtig": {"text": f"Оди́н биле́т до {gen}, пожа́луйста.", "de": f"Eine Fahrkarte nach {de}, bitte."},
-        "falsch": [{"text": f"Оди́н биле́т до {nom}, пожа́луйста.", "de": "", "hinweis": f"до + Genitiv: {nom} → до {gen}."},
-                   {"text": f"Оди́н биле́т из {gen}, пожа́луйста.", "de": "", "hinweis": f"из {gen} heißt „aus {de}“. Du willst nach {de}: до {gen}."}]},
+        "falsch": [{"text": f"Оди́н биле́т до {nom}, пожа́луйста.", "de": f"Eine Fahrkarte nach {de}, bitte.", "hinweis": f"до + Genitiv: {nom} → до {gen}."},
+                   {"text": f"Оди́н биле́т из {gen}, пожа́луйста.", "de": f"Eine Fahrkarte aus {de}, bitte.", "hinweis": f"из {gen} heißt „aus {de}“. Du willst nach {de}: до {gen}."}]},
       "datum": {"richtig": {"text": f"На {tag_ord} {mon_gen}.", "de": f"Für den {tag_de} {mon_de}."},
-        "falsch": [{"text": f"На {tag_gen} {mon_gen}.", "de": "", "hinweis": f"Mit на steht das Datum im Akkusativ: на {tag_ord} {mon_gen}. Ohne на hieße es {tag_gen} {mon_gen} („am {tag_de} {mon_de}“)."},
-                   {"text": f"На {tag_ord} {mon_nom}.", "de": "", "hinweis": f"Der Monat steht im Genitiv: {mon_gen}, nicht {mon_nom}."}]},
+        "falsch": [{"text": f"На {tag_gen} {mon_gen}.", "de": f"Für den {tag_de} {mon_de}.", "hinweis": f"Mit на steht das Datum im Akkusativ: на {tag_ord} {mon_gen}. Ohne на hieße es {tag_gen} {mon_gen} („am {tag_de} {mon_de}“)."},
+                   {"text": f"На {tag_ord} {mon_nom}.", "de": f"Für den {tag_de} {mon_de}.", "hinweis": f"Der Monat steht im Genitiv: {mon_gen}, nicht {mon_nom}."}]},
       "richtung": ({"richtig": {"text": "Туда́ и обра́тно.", "de": "Hin und zurück."},
         "falsch": [{"text": "В одну́ сто́рону.", "de": "Nur hin.", "hinweis": "в одну́ сто́рону heißt „nur hin“. Laut Zettel: hin und zurück – туда́ и обра́тно."},
                    {"text": "Туда́ и сюда́.", "de": "Hin und her.", "hinweis": "туда́ и сюда́ heißt „hin und her“. Die Rückfahrkarte: туда́ и обра́тно."}]}
         if hin_zurueck else
         {"richtig": {"text": "В одну́ сто́рону.", "de": "Nur hin."},
         "falsch": [{"text": "Туда́ и обра́тно.", "de": "Hin und zurück.", "hinweis": "Das heißt „hin und zurück“. Laut Zettel: nur hin – в одну́ сто́рону."},
-                   {"text": "В оди́н сто́рону.", "de": "", "hinweis": "сторона́ ist weiblich: в одну́ сто́рону."}]}),
+                   {"text": "В оди́н сто́рону.", "de": "Nur hin.", "hinweis": "сторона́ ist weiblich: в одну́ сто́рону."}]}),
       "klasse": {"richtig": {"text": f"{klasse[0]}, пожа́луйста.", "de": f"{klasse[1]}, bitte."},
         "falsch": [({"text": "Плацка́рт, пожа́луйста.", "de": "Offener Schlafwagen, bitte.", "hinweis": "плацка́рт ist der offene Schlafwagen. Laut Zettel: Abteil – купе́."} if kupe else
                     {"text": "Купе́, пожа́луйста.", "de": "Abteil, bitte.", "hinweis": "купе́ ist das Abteil mit Tür. Laut Zettel: offener Schlafwagen – плацка́рт."}),
                    {"text": "Би́знес-класс, пожа́луйста.", "de": "Businessklasse, bitte.", "hinweis": "Die gibt es im Flugzeug. Im Zug wählt man купе́ (Abteil) oder плацка́рт (offener Schlafwagen)."}]},
       "polka": {"richtig": {"text": f"{gross(polka)}, пожа́луйста.", "de": f"{gross(polka_de)}, bitte."},
-        "falsch": [{"text": f"{gross(polka_ander)}, пожа́луйста.", "de": "", "hinweis": f"{polka_ander} heißt {polka_ander_de}. Laut Zettel: {polka_de} – {polka}."},
-                   {"text": f"{gross(polka_m)}, пожа́луйста.", "de": "", "hinweis": f"Gemeint ist ме́сто (sächlich): {polka} ме́сто."}]},
+        "falsch": [{"text": f"{gross(polka_ander)}, пожа́луйста.", "de": f"{gross(polka_ander_de)}, bitte.", "hinweis": f"{polka_ander} heißt {polka_ander_de}. Laut Zettel: {polka_de} – {polka}."},
+                   {"text": f"{gross(polka_m)}, пожа́луйста.", "de": f"{gross(polka_de)}, bitte.", "hinweis": f"Gemeint ist ме́сто (sächlich): {polka} ме́сто."}]},
       "bestaetigen": {"richtig": {"text": f"Да, до {gen}.", "de": f"Ja, bis {de}."},
-        "falsch": [{"text": f"Да, до {nom}.", "de": "", "hinweis": f"до + Genitiv: до {gen}."},
-                   {"text": f"Да, {praep}.", "de": "", "hinweis": f"{praep} heißt „in {de}“ (wo?). Gefragt ist: bis wohin – до {gen}."}]},
+        "falsch": [{"text": f"Да, до {nom}.", "de": f"Ja, bis {de}.", "hinweis": f"до + Genitiv: до {gen}."},
+                   {"text": f"Да, {praep}.", "de": f"Ja, in {de}.", "hinweis": f"{praep} heißt „in {de}“ (wo?). Gefragt ist: bis wohin – до {gen}."}]},
       "mesto_nr": {"richtig": {"text": f"{gross(platz_ru)}.", "de": f"Platz {wagen_platz(platz)}."},
-        "falsch": [{"text": f"{gross(platz_m)}.", "de": "", "hinweis": f"ме́сто ist sächlich: {platz_ru}."},
-                   {"text": f"{gross(platz_falsch)}.", "de": "", "hinweis": f"{platz_falsch} = Platz {platz_falsch_nr}. Auf deiner Fahrkarte steht Platz {wagen_platz(platz)}."}]},
+        "falsch": [{"text": f"{gross(platz_m)}.", "de": f"Platz {wagen_platz(platz)}.", "hinweis": f"ме́сто ist sächlich: {platz_ru}."},
+                   {"text": f"{gross(platz_falsch)}.", "de": f"Platz {platz_falsch_nr}.", "hinweis": f"{platz_falsch} = Platz {platz_falsch_nr}. Auf deiner Fahrkarte steht Platz {wagen_platz(platz)}."}]},
       "tee": {"richtig": {"text": f"Да, {tee_ru}, пожа́луйста.", "de": f"Ja, {tee_de}, bitte."},
-        "falsch": [{"text": f"Да, {t}, пожа́луйста.", "de": "", "hinweis": h} for t, h in tee_falsch]},
+        "falsch": [{"text": f"Да, {t}, пожа́луйста.", "de": f"Ja, {d}, bitte.", "hinweis": h} for t, h, d in tee_falsch]},
     }
     return {
       "id": id, "geschlecht": g, "preis": preis, "zahlart": zahlart,
@@ -258,9 +258,9 @@ szenen = {
    "tee": {"sprecher": "provodnitsa", "text": "Проходи́те. Чай бу́дете?", "de": "Bitte einsteigen. Möchten Sie Tee?", "feld": "tee", "weiter": "frage"},
    "frage": {"sprecher": "erzaehler", "text": "Вы хоти́те знать, когда́ по́езд прие́дет.", "de": "Sie möchten wissen, wann der Zug ankommt.",
      "optionen": [
-       {"text": "Скажи́те, пожа́луйста, когда́ мы прие́дем {akk}?", "de": "Sagen Sie bitte, wann kommen wir an?", "weiter": "ankunft"},
-       {"text": "Скажи́те, пожа́луйста, где мы прие́дем {akk}?", "de": "", "hinweis": "где heißt „wo“. „Wann“ heißt когда́."},
-       {"text": "Скажи́те, пожа́луйста, когда́ мы прие́дем {praep}?", "de": "", "hinweis": "Wohin? Nach прие́хать steht в + Akkusativ: {akk}."}]},
+       {"text": "Скажи́те, пожа́луйста, когда́ мы прие́дем {akk}?", "de": "Sagen Sie bitte, wann wir in {stadt_de} ankommen.", "weiter": "ankunft"},
+       {"text": "Скажи́те, пожа́луйста, где мы прие́дем {akk}?", "de": "Sagen Sie bitte, wo wir in {stadt_de} ankommen.", "hinweis": "где heißt „wo“. „Wann“ heißt когда́."},
+       {"text": "Скажи́те, пожа́луйста, когда́ мы прие́дем {praep}?", "de": "Sagen Sie bitte, wann wir in {stadt_de} ankommen.", "hinweis": "Wohin? Nach прие́хать steht в + Akkusativ: {akk}."}]},
    "ankunft": {"sprecher": "provodnitsa", "text": "{ankunft}", "de": "{ankunft_de}", "weiter": "gute_reise"},
    "gute_reise": {"sprecher": "provodnitsa", "text": "Счастли́вого пути́!", "de": "Gute Reise!",
      "optionen": [
@@ -311,9 +311,37 @@ U = [
  ("golub", "го́лубь", "die Taube", "m", "Го́лубь сиди́т на наве́се.", "endet auf -ь und ist männлich; Mehrzahl: го́луби"),
 ]
 
+# Übersetzung der falschen Antworten der Durchsagen (nach Text; gleicher Text = gleiche Bedeutung)
+FALSCH_DE = {
+ "На по́езд но́мер пять.": "Auf Zug Nummer fünf.", "На по́езд но́мер двух.": "Auf Zug Nummer zwei.",
+ "На пе́рвом путе́.": "Auf dem ersten Gleis.", "В пе́рвом пути́.": "Auf dem ersten Gleis.",
+ "Пять мину́ты.": "Fünf Minuten.", "Пятна́дцать мину́т.": "Fünfzehn Minuten.",
+ "Пассажи́ров.": "Die Fahrgäste.", "Провожа́ющие.": "Die Begleitpersonen.",
+ "С пя́того пути́.": "Von Gleis fünf.", "С девя́того путь.": "Von Gleis neun.", "С девя́того пути́.": "Von Gleis neun.",
+ "С пя́тый пути́.": "Von Gleis fünf.",
+ "На со́рок мину́ты.": "Vierzig Minuten.", "На четы́рнадцать мину́т.": "Vierzehn Minuten.",
+ "До Каза́ни.": "Bis Kasan.", "Из Со́чи.": "Aus Sotschi.",
+ "Он опа́здывает.": "Er hat Verspätung.", "Она́ отменена́.": "Er ist gestrichen.",
+ "Из-за плохо́й пого́ды.": "Wegen schlechten Wetters.", "По техни́ческие причи́ны.": "Aus technischen Gründen.",
+ "Нет, он опа́здывает.": "Nein, er hat Verspätung.", "Да, по расписа́ние.": "Ja, pünktlich.",
+ "В шестна́дцать пятна́дцать.": "Um sechzehn Uhr fünfzehn.", "На шестна́дцать три́дцать.": "Um sechzehn Uhr dreißig.",
+ "На шесто́й путь.": "Auf Gleis sechs.", "На седьмо́м пути́.": "Auf Gleis sieben.",
+ "С хвоста́ по́езда.": "Vom Ende des Zuges an.", "С голова́ по́езда.": "Vom Kopf des Zuges an.",
+ "На второ́м пути́.": "Auf Gleis zwei.", "Со второ́го пути́.": "Von Gleis zwei.",
+ "Подойти́ к кра́ю платфо́рмы.": "Zum Bahnsteigrand hintreten.", "Пойти́ на платфо́рму.": "Auf den Bahnsteig gehen.",
+ "Свою́ вещь.": "Die eigene Sache.", "Свои́х дете́й.": "Die eigenen Kinder.",
+ "Без присмо́тр.": "Ohne Aufsicht.", "Без присмо́тре.": "Ohne Aufsicht.",
+ "В гла́вный зал вокза́ла.": "In die Haupthalle des Bahnhofs.", "В гла́вном за́ла вокза́ла.": "In der Haupthalle des Bahnhofs.",
+ "По вто́рникам.": "Dienstags.", "Круглосу́точные.": "Die rund um die Uhr geöffneten (Adjektiv).",
+ "Граждани́н Соколо́в.": "Herrn Sokolow.", "Гражда́нку Соколо́ву.": "Frau Sokolowa.",
+ "В спра́вочное бюро́.": "In die Auskunft.", "У спра́вочное бюро́.": "An der Auskunft.",
+ "На вокза́ла и в поезда́х.": "Am Bahnhof und in den Zügen.", "На вокза́ле и в по́езд.": "Am Bahnhof und in den Zügen.",
+ "Есть.": "Essen.", "Спать.": "Schlafen.",
+}
+
 def frage(text, de, richtig, richtig_de, *falsch):
     return {"text": text, "de": de, "richtig": {"text": richtig, "de": richtig_de},
-            "falsch": [{"text": t, "hinweis": h} for t, h in falsch]}
+            "falsch": [{"text": t, "de": FALSCH_DE[t], "hinweis": h} for t, h in falsch]}
 
 # Durchsagen am Bahnhof: Stufe „durchsagen“ (static/bausteine/durchsage.js) und Lautsprecher in der 3D-Halle.
 # Die Schlüssel heißen wie beim Flughafen (fluege, gate); gate = Gleisnummer.

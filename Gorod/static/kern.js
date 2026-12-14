@@ -12,7 +12,9 @@
         fahrplan: 'Abfahrtstafel', fahrkarte: 'Fahrkarte', zug: 'Im Zug',
         einkaufen: 'Einkaufen', theke: 'Theke', kasse: 'Kasse', stundenplan: 'Stundenplan', unterricht: 'Im Unterricht', anprobe: 'Anprobe',
         rechnen: 'Mathe', literatur: 'Literatur', wege: 'Gehen & Fahren',
-        platz: 'Platz finden', verstauen: 'Gepäck verstauen', tee: 'Tee bestellen', provodnitsa: 'Schaffnerin', sosedi: 'Mitreisende', klasse: 'Zugklassen' };
+        platz: 'Platz finden', verstauen: 'Gepäck verstauen', tee: 'Tee bestellen', provodnitsa: 'Schaffnerin', sosedi: 'Mitreisende', klasse: 'Zugklassen',
+        naryad: 'Einkleiden', kto: 'Wer ist das?', poryadok: 'Aufräumen', vozvrat: 'Umtausch', atele: 'Maßatelier' };
+    G.STUFEN_TITEL = STUFEN_TITEL;     // auch für Bausteine („Weiter: …“)
     const START_GELD = { 1000: 1, 500: 2, 100: 4, 50: 2, 10: 10 };
     // Noch nicht gebaute Gebäude — als Ausblick auf der Straße
     const BALD = [
@@ -32,6 +34,15 @@
     // Das Verb folgt dem Deutschen: часы́ ist russisch Plural, „die Uhr“ aber nicht
     // (solche Wörter tragen de_zahl: "sg").
     G.woFrageDe = (de, genus, deZahl) => `Wo ${genus === 'pl' && deZahl !== 'sg' ? 'sind' : 'ist'} ${de}?`;
+    // Antwortsatz dazu: „Der Tisch ist im Wohnzimmer.“ (wo_de des Raums: „im Wohnzimmer“)
+    G.woSatzDe = (de, genus, deZahl, woDe) =>
+        `${de.charAt(0).toUpperCase()}${de.slice(1)} ${genus === 'pl' && deZahl !== 'sg' ? 'sind' : 'ist'} ${woDe}.`;
+    // Übersetzung eines ganzen Satzes aus static/saetze_de.json (werkzeuge/saetze.py) – für Sätze, zu denen der
+    // Baustein selbst keine mitgibt (Beispielsätze der Wortkarten). Schlüssel wie dort: ohne Betonung, е statt ё, klein.
+    let saetzeDe = {};
+    G.ladeSaetzeDe = (d) => { saetzeDe = d || {}; };
+    G.satzDe = (ru) => saetzeDe[String(ru || '').replace(/\u0301/g, '').replace(/ё/g, 'е').replace(/Ё/g, 'Е')
+        .toLowerCase().split(/\s+/).filter(Boolean).join(' ')] || '';
     G.sterne = (n) => [0, 1, 2].map(i => `<span class="${i < n ? 'an' : 'aus'}" style="animation-delay:${i * 0.18}s">★</span>`).join('');
 
     // Satz zum Antippen. teile: Text oder { text, titel, erkl } (Grammatik-Stellen aus grammatik.js).
@@ -44,21 +55,32 @@
     // „Form – Merkhilfe“: die Merkhilfe ist ein allgemeines Beispiel und steht in einer eigenen Zeile,
     // damit sie nicht als Aussage über den angetippten Satz gelesen wird
     const formUndTipp = (form) => { const i = form.indexOf(' – '); return i < 0 ? [form, ''] : [form.slice(0, i), form.slice(i + 3)]; };
-    function wortHtml(wort, [grund, de, form]) {
+    // satzDe: Übersetzung des ganzen Satzes, in dem das Wort steht. Wie bei den Grammatik-Stellen steht sie
+    // groß oben – ein einzelnes Wort („Слу́шаю“ = zuhören) sagt allein oft nicht, was die Phrase heißt
+    // („Слу́шаю вас.“ = Was kann ich für Sie tun?). Darunter das Wort, dann klein Grundform und Form.
+    function wortHtml(wort, [grund, de, form], satzDe) {
         const gleich = flachWort(grund) === flachWort(wort);
         const [f, tipp] = formUndTipp(form);
-        // Zuerst und groß die schlichte Übersetzung, darunter klein Grundform und Form
+        const ueb = satzDe
+            ? `<div class="gb-ueb gb-ueb-satz">${G.esc(satzDe)}</div><p class="gb-satz-de">Das Wort: <b>${G.esc(de)}</b></p>`
+            : `<div class="gb-ueb">${G.esc(de)}</div>`;
         return `<div class="gb-kopf"><span class="ru">${G.esc(wort)}</span></div>
-          <div class="gb-ueb">${G.esc(de)}</div>
+          ${ueb}
           <p class="gb-wort">${gleich ? '' : `Grundform <b class="ru">${G.esc(grund)}</b> · `}${G.esc(f)}</p>
           ${tipp ? `<p class="gb-tipp">Tipp: ${G.esc(tipp)}</p>` : ''}`;
     }
-    function stelleHtml(t) {
+    // Zuerst und groß die schlichte Übersetzung, erst darunter die Regel:
+    // die Übersetzung der Stelle (Regel-Feld ueb), sonst die des ganzen Satzes (satzDe vom Baustein).
+    // Die Bedeutungen der einzelnen Wörter stehen unten in der Wortliste – nie aneinandergereiht oben.
+    function stelleHtml(t, satzDe) {
         const woerter = t.text.split(WORT_RE).filter((w, i) => i % 2 && wortEintrag(w));
-        // Zuerst und groß die schlichte Übersetzung (Wort für Wort aus dem Wörterbuch), erst darunter die Regel
-        const ueb = woerter.map(w => wortEintrag(w)[1]).join(' · ');
+        // Übersetzung zuerst: groß der ganze Satz, darunter klein, was die angetippte Stelle heißt (Regel-Feld ueb).
+        // Ohne Satzübersetzung steht die Stelle oben; die Wortbedeutungen stehen nur unten in der Wortliste.
+        const ueb = satzDe
+            ? `<div class="gb-ueb gb-ueb-satz">${G.esc(satzDe)}</div>${t.ueb && t.ueb !== satzDe ? `<p class="gb-satz-de">Die Stelle: <b>${G.esc(t.ueb)}</b></p>` : ''}`
+            : t.ueb ? `<div class="gb-ueb">${G.esc(t.ueb)}</div>` : '';
         return `<div class="gb-kopf"><span class="ru">${G.esc(t.text)}</span></div>
-          ${ueb ? `<div class="gb-ueb">${G.esc(ueb)}</div>` : ''}
+          ${ueb}
           ${t.titel ? `<div class="gb-regel">Grammatik: ${G.esc(t.titel)}</div>` : ''}
           <div class="gb-erkl">${G.esc(t.erkl).split('\n').map(z => `<p>${z}</p>`).join('')}</div>
           ${woerter.length ? `<div class="gb-woerter">${woerter.map(w => {
@@ -66,7 +88,7 @@
               return `<span><b class="ru">${G.esc(w)}</b> ${G.esc(de)} <i>${G.esc(formUndTipp(form)[0])}</i></span>`;
           }).join('')}</div>` : ''}`;
     }
-    G.grammatikSatz = function (ziel, teile, box, sage) {
+    G.grammatikSatz = function (ziel, teile, box, sage, satzDe) {
         ziel.innerHTML = '';
         box.innerHTML = '';
         box.hidden = true;
@@ -97,13 +119,16 @@
             el.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); aktion(); } });
             antippbar = true;
         };
+        // Satzübersetzung auch auf der Wortkarte – außer der „Satz“ ist nur dieses eine Wort (Wortschild beim Entdecken)
+        const ganzerText = teile.map(t => (typeof t === 'string' ? t : t.text)).join('');
+        const nurEinWort = ganzerText.split(WORT_RE).filter((w, i) => i % 2).length < 2;
         const woerterEinfuegen = (text) => text.split(WORT_RE).forEach((teil, i) => {
             const eintrag = i % 2 ? wortEintrag(teil) : null;
             if (!eintrag) { if (teil) ziel.append(teil); return; }
             const w = document.createElement('span');
             w.className = 'wort';
             w.textContent = teil;
-            knopf(w, () => umschalten(w, wortHtml(teil, eintrag), teil), 'Wort erklären');
+            knopf(w, () => umschalten(w, wortHtml(teil, eintrag, nurEinWort ? '' : satzDe), teil), 'Wort erklären');
             ziel.appendChild(w);
         });
         teile.forEach(t => {
@@ -111,7 +136,7 @@
             const s = document.createElement('span');
             s.className = 'gram-stelle';
             s.textContent = t.text;
-            knopf(s, () => umschalten(s, stelleHtml(t), t.text), 'Grammatik erklären');
+            knopf(s, () => umschalten(s, stelleHtml(t, satzDe), t.text), 'Grammatik erklären');
             ziel.appendChild(s);
         });
         return antippbar;
@@ -122,6 +147,7 @@
     // Fehlt der Antwort eine Übersetzung, steht dort Wort für Wort, was das Wörterbuch kennt.
     G.wortFuerWort = (ru) => String(ru || '').split(WORT_RE).filter((w, i) => i % 2).map(w => { const e = wortEintrag(w); return e ? e[1] : '…'; }).join(' · ');
     G.hinweisHtml = (text, ru, de) => {
+        de = de || G.satzDe(ru);      // Satz aus static/saetze_de.json, wenn der Baustein keine Übersetzung mitgibt
         const wfw = !de && ru && WORT_RE.test(ru) ? G.wortFuerWort(ru) : '';
         const ueb = de || (/[^…· ]/.test(wfw) ? wfw : '');
         return (ueb ? `<div class="hk-ueb"><span class="ru">${G.esc(ru || '')}</span> <b>${G.esc(ueb)}</b>${de ? '' : ' <small>Wort für Wort</small>'}</div>` : '') + `<div class="hk-text">${G.esc(text || '')}</div>`;
@@ -167,7 +193,9 @@
 
     // Russischen Satz anzeigen; Stellen mit Erklärung findet static/grammatik.js.
     // box: Erklärfeld – ohne Angabe wird eins direkt hinter `anker` (Standard: el) angelegt.
-    G.satz = function (el, text, { box, anker, stimme } = {}) {
+    // de: deutsche Übersetzung des ganzen Satzes – steht in jeder Grammatik-Erklärung oben, wenn die Regel
+    // keine eigene Übersetzung der Stelle hat. Bausteine geben sie mit, wo sie sie kennen.
+    G.satz = function (el, text, { box, anker, stimme, de } = {}) {
         if (!box) {
             const a = anker || el.closest('.wo-frage') || el;
             const naechstes = a.nextElementSibling;
@@ -175,7 +203,7 @@
             if (!box) { box = document.createElement('div'); box.className = 'gram-box'; a.after(box); }
         }
         const teile = window.Grammatik ? Grammatik.teile(text) : [text];
-        const mitStellen = G.grammatikSatz(el, teile, box, (t) => Stimmen.sage(t, stimme));
+        const mitStellen = G.grammatikSatz(el, teile, box, (t) => Stimmen.sage(t, stimme), de || G.satzDe(text));
         if (mitStellen && !G.stand.wort_tipp) {
             G.stand.wort_tipp = true;
             G.speichern();
@@ -632,7 +660,7 @@
                 if (klasse === 'tipp') svg.querySelectorAll('.tipp-rahmen').forEach(r => r.remove());
             },
             // x/y = Spitze der Blase (Anteil der Bildgröße), z. B. am Kopf der Figur
-            blase(text, de, figur) {
+            blase(text, de, figur, satzDe) {   // de: in der Blase gezeigt; satzDe: nur für die Grammatik-Erklärung
                 const b = $('#blase');
                 const pos = (figur && figur.blase) || { x: 0.5, y: 0.3 };
                 b.style.left = (pos.x * 100) + '%';
@@ -642,7 +670,7 @@
                 b.innerHTML = `<span class="ru"></span>${de ? `<span class="de">${G.esc(de)}</span>` : ''}`;
                 // Wörter und Grammatik der Figur antippbar; die Erklärung erscheint unten im Bild
                 // (in der Blase würde sie nach oben aus dem Bild wachsen)
-                G.satz(b.querySelector('.ru'), text, { box: $('#blase-gram'), stimme: figur && figur.stimme });
+                G.satz(b.querySelector('.ru'), text, { box: $('#blase-gram'), stimme: figur && figur.stimme, de: satzDe || de });
                 b.hidden = false;
                 b.classList.remove('auf'); void b.offsetWidth; b.classList.add('auf');
                 // Im 3D-Raum hängt die Blase am Kopf der Figur und wandert mit, wenn man sich umschaut
@@ -716,6 +744,13 @@
     // -----------------------------------------------------------------
     // Start
     // -----------------------------------------------------------------
+    // Die Titelschrift hat kein passendes Betonungszeichen und setzt es als Lücke neben den Buchstaben
+    // (Modulname, Buchtitel). Überschriften rendern Kern und Bausteine zu verschiedenen Zeiten – darum beobachten.
+    const TITEL = '.modul-kopf h1 .ru, .tafel-kopf h2, .tafel-kopf h3';
+    new MutationObserver(() => document.querySelectorAll(TITEL).forEach(h => {
+        if (h.textContent.includes('́')) G.betonungMalen(h);
+    })).observe(document.getElementById('inhalt') || document.body, { childList: true, subtree: true });
+
     async function start() {
         const [stand, mod] = await Promise.all([
             fetch('/api/spielstand').then(r => r.json()).catch(() => ({})),
@@ -723,7 +758,9 @@
             // Grammatik-Regeln: fehlen sie, gibt es eben keine Stellen zum Antippen
             fetch('/static/grammatik.json').then(r => r.json()).then(d => Grammatik.laden(d)).catch(() => {}),
             // Wörterbuch: fehlt es, sind eben nur die Grammatik-Stellen antippbar
-            fetch('/static/woerterbuch.json').then(r => r.json()).then(d => Grammatik.ladenWoerter(d)).catch(() => {})
+            fetch('/static/woerterbuch.json').then(r => r.json()).then(d => Grammatik.ladenWoerter(d)).catch(() => {}),
+            // Satzübersetzungen: fehlen sie, steht oben in der Erklärung eben nur die Übersetzung der Stelle
+            fetch('/static/saetze_de.json').then(r => r.json()).then(d => G.ladeSaetzeDe(d)).catch(() => {})
         ]);
         if (stand._warnung) { G.toast(stand._warnung, 'fehler'); delete stand._warnung; }
         G.stand = stand || {};

@@ -135,7 +135,7 @@
    "de": "die Stiefel",
    "genus": "pl",
    "hotspot": "hs-sapogi",
-   "satz": "Сапоги́ стоя́т на полу́.",
+   "satz": "Сапоги́ стоя́т на по́диуме.",
    "hinweis": "Singular: сапо́г; ein Paar Stiefel: па́ра сапо́г"
   },
   {
@@ -222,7 +222,7 @@
   {
    "id": "kassir",
    "ru": "касси́р",
-   "de": "die Kassiererin",
+   "de": "der Kassierer, die Kassiererin",
    "genus": "m",
    "hotspot": "hs-kassir",
    "satz": "Касси́р сиди́т за ка́ссой.",
@@ -320,12 +320,21 @@
      "r2_de": "46",
      "akk": "кра́сное пла́тье",
      "akk_de": "das rote Kleid",
+     "idet": "Вам о́чень идёт!",
      "preis_ru": "Оно́ сто́ит две ты́сячи четы́реста рубле́й.",
      "preis_de": "Das rote Kleid kostet 2400 Rubel.",
      "nehmen_de": "es",
      "zub": "Шарф",
      "zub_de": "der Schal",
-     "zub_ist": "Ist"
+     "zub_ist": "Ist",
+     "chek_ru": "Спаси́бо. А что не так?",
+     "chek_de": "Danke. Und was stimmt nicht?",
+     "angebot_ru": "Поня́тно. У нас есть 46-й разме́р. Хоти́те обменя́ть?",
+     "angebot_de": "Verstanden. Wir haben Größe 46. Möchten Sie umtauschen?",
+     "ergebnis_ru": "Вот 46-й разме́р. Пожа́луйста!",
+     "ergebnis_de": "Hier ist Größe 46. Bitte schön!",
+     "voz_akk": "кра́сное пла́тье",
+     "voz_akk_de": "das rote Kleid"
     },
     "zettel": {
      "theke": [
@@ -337,23 +346,28 @@
       "Der Schal ist ein Geschenk für Mama.",
       "Eigene Tasche dabei",
       "Bezahlen: mit Karte"
+     ],
+     "vozvrat": [
+      "Du willst das rote Kleid umtauschen.",
+      "Kassenbon: dabei",
+      "Problem: zu klein – du hättest gern Größe 46"
      ]
     },
     "felder": {
      "suche": {
       "richtig": {
        "text": "Да, пожа́луйста. Я ищу́ кра́сное пла́тье.",
-       "de": "Ja, bitte. Ich suche das rote Kleid."
+       "de": "Ja, bitte. Ich suche ein rotes Kleid."
       },
       "falsch": [
        {
         "text": "Да, пожа́луйста. Я ищу́ кра́сный пла́тье.",
-        "de": "",
+        "de": "Ja, bitte. Ich suche ein rotes Kleid.",
         "hinweis": "пла́тье ist sächlich: кра́сное пла́тье."
        },
        {
         "text": "Да, пожа́луйста. Я ищу́ си́нее пла́тье.",
-        "de": "Ja, bitte. Ich suche das blaue Kleid.",
+        "de": "Ja, bitte. Ich suche ein blaues Kleid.",
         "hinweis": "Laut Zettel suchst du das rote Kleid – кра́сное пла́тье."
        }
       ]
@@ -366,7 +380,7 @@
       "falsch": [
        {
         "text": "У меня́ 44-я разме́р.",
-        "de": "",
+        "de": "Ich habe Größe 44.",
         "hinweis": "разме́р ist männlich: 44-й разме́р – gesprochen со́рок четвёртый разме́р."
        },
        {
@@ -384,7 +398,7 @@
       "falsch": [
        {
         "text": "Нет, она́ мне мала́.",
-        "de": "",
+        "de": "Nein, es ist mir zu klein.",
         "hinweis": "пла́тье ist sächlich: оно́ мне мало́."
        },
        {
@@ -402,12 +416,12 @@
       "falsch": [
        {
         "text": "Да, я оно́ возьму́.",
-        "de": "",
+        "de": "Ja, ich nehme es.",
         "hinweis": "Nach возьму́ steht der Akkusativ: оно́ → его́."
        },
        {
         "text": "Да, я её возьму́.",
-        "de": "",
+        "de": "Ja, ich nehme es.",
         "hinweis": "пла́тье ist sächlich – Akkusativ его́ (wie männlich)."
        }
       ]
@@ -420,7 +434,7 @@
       "falsch": [
        {
         "text": "Нет, спаси́бо, у меня́ есть су́мку.",
-        "de": "",
+        "de": "Nein danke, ich habe eine Tasche.",
         "hinweis": "у меня́ есть … + Nominativ: су́мка."
        },
        {
@@ -438,7 +452,7 @@
       "falsch": [
        {
         "text": "Да, для ма́ма.",
-        "de": "",
+        "de": "Ja, für Mama.",
         "hinweis": "для + Genitiv: ма́ма → ма́мы."
        },
        {
@@ -447,7 +461,88 @@
         "hinweis": "Laut Zettel ist der Schal ein Geschenk für Mama."
        }
       ]
+     },
+     "wunsch": {
+      "richtig": {
+       "text": "Я хочу́ обменя́ть кра́сное пла́тье.",
+       "de": "Ich möchte das rote Kleid umtauschen."
+      },
+      "falsch": [
+       {
+        "text": "Я хочу́ обменя́ть кра́сный пла́тье.",
+        "de": "Ich möchte das rote Kleid umtauschen.",
+        "hinweis": "пла́тье ist sächlich: кра́сное пла́тье."
+       },
+       {
+        "text": "Я хочу́ верну́ть кра́сное пла́тье.",
+        "de": "Ich möchte das rote Kleid zurückgeben.",
+        "hinweis": "Laut Zettel willst du umtauschen: обменя́ть = tauschen. верну́ть hieße „zurückgeben“."
+       }
+      ]
+     },
+     "chek": {
+      "richtig": {
+       "text": "Да, вот чек.",
+       "de": "Ja, hier ist der Kassenbon."
+      },
+      "falsch": [
+       {
+        "text": "Да, вот че́ка.",
+        "de": "Ja, hier ist der Kassenbon.",
+        "hinweis": "Nach вот steht der Nominativ: чек. Die Form че́ка (Genitiv) brauchst du nach нет: у меня́ нет че́ка."
+       },
+       {
+        "text": "К сожале́нию, у меня́ нет че́ка.",
+        "de": "Leider habe ich keinen Kassenbon.",
+        "hinweis": "Laut Zettel hast du den Kassenbon dabei."
+       }
+      ]
+     },
+     "problem": {
+      "richtig": {
+       "text": "Оно́ мне мало́.",
+       "de": "Es ist mir zu klein."
+      },
+      "falsch": [
+       {
+        "text": "Она́ мне мала́.",
+        "de": "Es ist mir zu klein.",
+        "hinweis": "пла́тье ist sächlich: оно́ мне мало́."
+       },
+       {
+        "text": "Оно́ мне велико́.",
+        "de": "Es ist mir zu groß.",
+        "hinweis": "Laut Zettel ist es zu klein: мало́. велико́ heißt „zu groß“."
+       }
+      ]
+     },
+     "entscheidung": {
+      "richtig": {
+       "text": "Да, обменя́йте, пожа́луйста.",
+       "de": "Ja, bitte tauschen Sie um."
+      },
+      "falsch": [
+       {
+        "text": "Да, обменя́ть, пожа́луйста.",
+        "de": "Ja, bitte tauschen Sie um.",
+        "hinweis": "Eine höfliche Bitte steht in der Befehlsform: обменя́йте = „tauschen Sie um“. обменя́ть ist nur die Grundform."
+       },
+       {
+        "text": "Нет, верни́те мне де́ньги.",
+        "de": "Nein, geben Sie mir das Geld zurück.",
+        "hinweis": "Laut Zettel möchtest du umtauschen, nicht das Geld zurück."
+       }
+      ]
      }
+    },
+    "anprobe": {
+     "art": "kleid",
+     "farbe": "#c8302a",
+     "passt": "klein"
+    },
+    "zurueck": {
+     "art": "kleid",
+     "farbe": "#c8302a"
     }
    },
    {
@@ -498,12 +593,21 @@
      "r2_de": "44",
      "akk": "чёрную ю́бку",
      "akk_de": "den schwarzen Rock",
+     "idet": "Вам о́чень идёт!",
      "preis_ru": "Она́ сто́ит ты́сячу шестьсо́т рубле́й.",
      "preis_de": "Der schwarze Rock kostet 1600 Rubel.",
      "nehmen_de": "ihn",
      "zub": "Перча́тки",
      "zub_de": "die Handschuhe",
-     "zub_ist": "Sind"
+     "zub_ist": "Sind",
+     "chek_ru": "Спаси́бо. А что не так?",
+     "chek_de": "Danke. Und was stimmt nicht?",
+     "angebot_ru": "Извини́те! У нас есть така́я же ю́бка. Хоти́те обменя́ть?",
+     "angebot_de": "Entschuldigen Sie! Wir haben genau so einen Rock. Möchten Sie umtauschen?",
+     "ergebnis_ru": "Вот така́я же ю́бка – с пу́говицей!",
+     "ergebnis_de": "Hier ist genau so ein Rock – mit Knopf!",
+     "voz_akk": "чёрную ю́бку",
+     "voz_akk_de": "den schwarzen Rock"
     },
     "zettel": {
      "theke": [
@@ -515,23 +619,28 @@
       "Alles ist für dich selbst.",
       "Keine Tasche dabei",
       "Bezahlen: bar"
+     ],
+     "vozvrat": [
+      "Du willst den schwarzen Rock umtauschen.",
+      "Kassenbon: dabei",
+      "Problem: ein Knopf fehlt – du möchtest denselben Rock"
      ]
     },
     "felder": {
      "suche": {
       "richtig": {
        "text": "Да, пожа́луйста. Я ищу́ чёрную ю́бку.",
-       "de": "Ja, bitte. Ich suche den schwarzen Rock."
+       "de": "Ja, bitte. Ich suche einen schwarzen Rock."
       },
       "falsch": [
        {
         "text": "Да, пожа́луйста. Я ищу́ чёрная ю́бка.",
-        "de": "",
+        "de": "Ja, bitte. Ich suche einen schwarzen Rock.",
         "hinweis": "иска́ть + Akkusativ: чёрная ю́бка → чёрную ю́бку."
        },
        {
         "text": "Да, пожа́луйста. Я ищу́ кра́сную ю́бку.",
-        "de": "Ja, bitte. Ich suche den roten Rock.",
+        "de": "Ja, bitte. Ich suche einen roten Rock.",
         "hinweis": "Laut Zettel suchst du den schwarzen Rock – чёрная ю́бка."
        }
       ]
@@ -544,7 +653,7 @@
       "falsch": [
        {
         "text": "У меня́ 46-я разме́р.",
-        "de": "",
+        "de": "Ich habe Größe 46.",
         "hinweis": "разме́р ist männlich: 46-й разме́р – gesprochen со́рок шесто́й разме́р."
        },
        {
@@ -562,7 +671,7 @@
       "falsch": [
        {
         "text": "Нет, он мне вели́к.",
-        "de": "",
+        "de": "Nein, er ist mir zu groß.",
         "hinweis": "ю́бка ist weiblich: она́ мне велика́."
        },
        {
@@ -580,12 +689,12 @@
       "falsch": [
        {
         "text": "Да, я она́ возьму́.",
-        "de": "",
+        "de": "Ja, ich nehme ihn.",
         "hinweis": "Nach возьму́ steht der Akkusativ: она́ → её."
        },
        {
         "text": "Да, я его́ возьму́.",
-        "de": "",
+        "de": "Ja, ich nehme ihn.",
         "hinweis": "ю́бка ist weiblich – Akkusativ её."
        }
       ]
@@ -598,7 +707,7 @@
       "falsch": [
        {
         "text": "Да, одна́ паке́т, пожа́луйста.",
-        "de": "",
+        "de": "Ja, eine Tüte, bitte.",
         "hinweis": "паке́т ist männlich: оди́н паке́т."
        },
        {
@@ -616,7 +725,7 @@
       "falsch": [
        {
         "text": "Нет, э́то для я.",
-        "de": "",
+        "de": "Nein, das ist für mich.",
         "hinweis": "для + Genitiv: я → меня́."
        },
        {
@@ -625,7 +734,88 @@
         "hinweis": "Laut Zettel sind die Handschuhe für dich selbst."
        }
       ]
+     },
+     "wunsch": {
+      "richtig": {
+       "text": "Я хочу́ обменя́ть чёрную ю́бку.",
+       "de": "Ich möchte den schwarzen Rock umtauschen."
+      },
+      "falsch": [
+       {
+        "text": "Я хочу́ обменя́ть чёрная ю́бка.",
+        "de": "Ich möchte den schwarzen Rock umtauschen.",
+        "hinweis": "Nach обменя́ть steht der Akkusativ: чёрная ю́бка → чёрную ю́бку."
+       },
+       {
+        "text": "Я хочу́ верну́ть чёрную ю́бку.",
+        "de": "Ich möchte den schwarzen Rock zurückgeben.",
+        "hinweis": "Laut Zettel willst du umtauschen: обменя́ть = tauschen. верну́ть hieße „zurückgeben“."
+       }
+      ]
+     },
+     "chek": {
+      "richtig": {
+       "text": "Да, вот чек.",
+       "de": "Ja, hier ist der Kassenbon."
+      },
+      "falsch": [
+       {
+        "text": "Да, вот че́ка.",
+        "de": "Ja, hier ist der Kassenbon.",
+        "hinweis": "Nach вот steht der Nominativ: чек. Die Form че́ка (Genitiv) brauchst du nach нет: у меня́ нет че́ка."
+       },
+       {
+        "text": "К сожале́нию, у меня́ нет че́ка.",
+        "de": "Leider habe ich keinen Kassenbon.",
+        "hinweis": "Laut Zettel hast du den Kassenbon dabei."
+       }
+      ]
+     },
+     "problem": {
+      "richtig": {
+       "text": "На ю́бке нет пу́говицы.",
+       "de": "Am Rock fehlt ein Knopf (wörtlich: am Rock gibt es keinen Knopf)."
+      },
+      "falsch": [
+       {
+        "text": "На ю́бке нет пу́говица.",
+        "de": "Am Rock fehlt ein Knopf.",
+        "hinweis": "нет + Genitiv: пу́говица → пу́говицы."
+       },
+       {
+        "text": "На ю́бке нет мо́лнии.",
+        "de": "Am Rock fehlt der Reißverschluss.",
+        "hinweis": "Laut Zettel fehlt ein Knopf: пу́говица. мо́лния ist der Reißverschluss."
+       }
+      ]
+     },
+     "entscheidung": {
+      "richtig": {
+       "text": "Да, обменя́йте, пожа́луйста.",
+       "de": "Ja, bitte tauschen Sie um."
+      },
+      "falsch": [
+       {
+        "text": "Да, обменя́ть, пожа́луйста.",
+        "de": "Ja, bitte tauschen Sie um.",
+        "hinweis": "Eine höfliche Bitte steht in der Befehlsform: обменя́йте = „tauschen Sie um“. обменя́ть ist nur die Grundform."
+       },
+       {
+        "text": "Нет, верни́те мне де́ньги.",
+        "de": "Nein, geben Sie mir das Geld zurück.",
+        "hinweis": "Laut Zettel möchtest du umtauschen, nicht das Geld zurück."
+       }
+      ]
      }
+    },
+    "anprobe": {
+     "art": "rock",
+     "farbe": "#26262c",
+     "passt": "gross"
+    },
+    "zurueck": {
+     "art": "rock",
+     "farbe": "#26262c"
     }
    },
    {
@@ -676,12 +866,21 @@
      "r2_de": "44",
      "akk": "си́ние брю́ки",
      "akk_de": "die blaue Hose",
+     "idet": "Они́ вам о́чень иду́т!",
      "preis_ru": "Они́ сто́ят ты́сячу девятьсо́т рубле́й.",
      "preis_de": "Die blaue Hose kostet 1900 Rubel.",
      "nehmen_de": "sie",
      "zub": "Перча́тки",
      "zub_de": "die Handschuhe",
-     "zub_ist": "Sind"
+     "zub_ist": "Sind",
+     "chek_ru": "Спаси́бо. А что не так?",
+     "chek_de": "Danke. Und was stimmt nicht?",
+     "angebot_ru": "Поня́тно. Мы мо́жем верну́ть вам де́ньги. Согла́сны?",
+     "angebot_de": "Verstanden. Wir können Ihnen das Geld zurückgeben. Einverstanden?",
+     "ergebnis_ru": "Вот ва́ши де́ньги. Спаси́бо!",
+     "ergebnis_de": "Hier ist Ihr Geld. Danke!",
+     "voz_akk": "си́ние брю́ки",
+     "voz_akk_de": "die blaue Hose"
     },
     "zettel": {
      "theke": [
@@ -693,23 +892,28 @@
       "Die Handschuhe sind ein Geschenk für deine Schwester.",
       "Eigene Tasche dabei",
       "Bezahlen: mit Karte"
+     ],
+     "vozvrat": [
+      "Du willst die blaue Hose zurückgeben.",
+      "Kassenbon: dabei",
+      "Problem: die Farbe gefällt dir nicht – du willst das Geld zurück"
      ]
     },
     "felder": {
      "suche": {
       "richtig": {
        "text": "Да, пожа́луйста. Я ищу́ си́ние брю́ки.",
-       "de": "Ja, bitte. Ich suche die blaue Hose."
+       "de": "Ja, bitte. Ich suche eine blaue Hose."
       },
       "falsch": [
        {
         "text": "Да, пожа́луйста. Я ищу́ си́нюю брю́ки.",
-        "de": "",
+        "de": "Ja, bitte. Ich suche eine blaue Hose.",
         "hinweis": "брю́ки sind Plural: си́ние брю́ки."
        },
        {
         "text": "Да, пожа́луйста. Я ищу́ чёрные брю́ки.",
-        "de": "Ja, bitte. Ich suche die schwarze Hose.",
+        "de": "Ja, bitte. Ich suche eine schwarze Hose.",
         "hinweis": "Laut Zettel suchst du die blaue Hose – си́ние брю́ки."
        }
       ]
@@ -722,7 +926,7 @@
       "falsch": [
        {
         "text": "У меня́ 42-я разме́р.",
-        "de": "",
+        "de": "Ich habe Größe 42.",
         "hinweis": "разме́р ist männlich: 42-й разме́р – gesprochen со́рок второ́й разме́р."
        },
        {
@@ -740,7 +944,7 @@
       "falsch": [
        {
         "text": "Нет, оно́ мне мало́.",
-        "de": "",
+        "de": "Nein, sie ist mir zu klein.",
         "hinweis": "брю́ки sind Plural: они́ мне малы́."
        },
        {
@@ -758,12 +962,12 @@
       "falsch": [
        {
         "text": "Да, я они́ возьму́.",
-        "de": "",
+        "de": "Ja, ich nehme sie.",
         "hinweis": "Nach возьму́ steht der Akkusativ: они́ → их."
        },
        {
         "text": "Да, я его́ возьму́.",
-        "de": "",
+        "de": "Ja, ich nehme sie.",
         "hinweis": "брю́ки sind Plural – Akkusativ их."
        }
       ]
@@ -776,7 +980,7 @@
       "falsch": [
        {
         "text": "Нет, спаси́бо, у меня́ есть су́мку.",
-        "de": "",
+        "de": "Nein danke, ich habe eine Tasche.",
         "hinweis": "у меня́ есть … + Nominativ: су́мка."
        },
        {
@@ -789,12 +993,12 @@
      "podarok": {
       "richtig": {
        "text": "Да, для сестры́.",
-       "de": "Ja, für deine Schwester."
+       "de": "Ja, für meine Schwester."
       },
       "falsch": [
        {
         "text": "Да, для сестра́.",
-        "de": "",
+        "de": "Ja, für meine Schwester.",
         "hinweis": "для + Genitiv: сестра́ → сестры́."
        },
        {
@@ -803,7 +1007,88 @@
         "hinweis": "Laut Zettel sind die Handschuhe ein Geschenk für deine Schwester."
        }
       ]
+     },
+     "wunsch": {
+      "richtig": {
+       "text": "Я хочу́ верну́ть си́ние брю́ки.",
+       "de": "Ich möchte die blaue Hose zurückgeben."
+      },
+      "falsch": [
+       {
+        "text": "Я хочу́ верну́ть си́нюю брю́ки.",
+        "de": "Ich möchte die blaue Hose zurückgeben.",
+        "hinweis": "брю́ки sind Plural: си́ние брю́ки."
+       },
+       {
+        "text": "Я хочу́ обменя́ть си́ние брю́ки.",
+        "de": "Ich möchte die blaue Hose umtauschen.",
+        "hinweis": "Laut Zettel willst du das Geld zurück: верну́ть = zurückgeben. обменя́ть hieße „umtauschen“."
+       }
+      ]
+     },
+     "chek": {
+      "richtig": {
+       "text": "Да, вот чек.",
+       "de": "Ja, hier ist der Kassenbon."
+      },
+      "falsch": [
+       {
+        "text": "Да, вот че́ка.",
+        "de": "Ja, hier ist der Kassenbon.",
+        "hinweis": "Nach вот steht der Nominativ: чек. Die Form че́ка (Genitiv) brauchst du nach нет: у меня́ нет че́ка."
+       },
+       {
+        "text": "К сожале́нию, у меня́ нет че́ка.",
+        "de": "Leider habe ich keinen Kassenbon.",
+        "hinweis": "Laut Zettel hast du den Kassenbon dabei."
+       }
+      ]
+     },
+     "problem": {
+      "richtig": {
+       "text": "Мне не нра́вится цвет.",
+       "de": "Die Farbe gefällt mir nicht."
+      },
+      "falsch": [
+       {
+        "text": "Я не нра́вится цвет.",
+        "de": "Die Farbe gefällt mir nicht.",
+        "hinweis": "нра́виться: Wem gefällt etwas? Russisch sagt „mir gefällt“ – мне нра́вится (Dativ)."
+       },
+       {
+        "text": "Мне не нра́вится разме́р.",
+        "de": "Die Größe gefällt mir nicht.",
+        "hinweis": "Laut Zettel geht es um die Farbe: цвет. разме́р ist die Größe."
+       }
+      ]
+     },
+     "entscheidung": {
+      "richtig": {
+       "text": "Да, верни́те мне де́ньги, пожа́луйста.",
+       "de": "Ja, bitte geben Sie mir das Geld zurück."
+      },
+      "falsch": [
+       {
+        "text": "Да, верни́те меня́ де́ньги, пожа́луйста.",
+        "de": "Ja, bitte geben Sie mir das Geld zurück.",
+        "hinweis": "Wem gibt man das Geld zurück? „Mir“ heißt мне (Dativ), nicht меня́."
+       },
+       {
+        "text": "Да, обменя́йте, пожа́луйста.",
+        "de": "Ja, bitte tauschen Sie um.",
+        "hinweis": "Laut Zettel möchtest du das Geld zurück: верни́те мне де́ньги."
+       }
+      ]
      }
+    },
+    "anprobe": {
+     "art": "hose",
+     "farbe": "#2b5fa8",
+     "passt": "klein"
+    },
+    "zurueck": {
+     "art": "hose",
+     "farbe": "#2b5fa8"
     }
    },
    {
@@ -854,12 +1139,21 @@
      "r2_de": "46",
      "akk": "бе́лый сви́тер",
      "akk_de": "den weißen Pullover",
+     "idet": "Вам о́чень идёт!",
      "preis_ru": "Он сто́ит две ты́сячи сто рубле́й.",
      "preis_de": "Der weiße Pullover kostet 2100 Rubel.",
      "nehmen_de": "ihn",
      "zub": "Шарф",
      "zub_de": "der Schal",
-     "zub_ist": "Ist"
+     "zub_ist": "Ist",
+     "chek_ru": "Без че́ка мы не возвраща́ем де́ньги, но мо́жем обменя́ть. А что не так?",
+     "chek_de": "Ohne Kassenbon geben wir kein Geld zurück, aber wir können umtauschen. Und was stimmt nicht?",
+     "angebot_ru": "Поня́тно. У нас есть 46-й разме́р. Хоти́те обменя́ть?",
+     "angebot_de": "Verstanden. Wir haben Größe 46. Möchten Sie umtauschen?",
+     "ergebnis_ru": "Вот 46-й разме́р. Пожа́луйста!",
+     "ergebnis_de": "Hier ist Größe 46. Bitte schön!",
+     "voz_akk": "бе́лый сви́тер",
+     "voz_akk_de": "den weißen Pullover"
     },
     "zettel": {
      "theke": [
@@ -871,23 +1165,28 @@
       "Der Schal ist ein Geschenk für Oma.",
       "Keine Tasche dabei",
       "Bezahlen: bar"
+     ],
+     "vozvrat": [
+      "Du willst den weißen Pullover umtauschen.",
+      "Kassenbon: nicht dabei",
+      "Problem: zu groß – du hättest gern Größe 46"
      ]
     },
     "felder": {
      "suche": {
       "richtig": {
        "text": "Да, пожа́луйста. Я ищу́ бе́лый сви́тер.",
-       "de": "Ja, bitte. Ich suche den weißen Pullover."
+       "de": "Ja, bitte. Ich suche einen weißen Pullover."
       },
       "falsch": [
        {
         "text": "Да, пожа́луйста. Я ищу́ бе́лое сви́тер.",
-        "de": "",
+        "de": "Ja, bitte. Ich suche einen weißen Pullover.",
         "hinweis": "сви́тер ist männlich: бе́лый сви́тер."
        },
        {
         "text": "Да, пожа́луйста. Я ищу́ кра́сный сви́тер.",
-        "de": "Ja, bitte. Ich suche den roten Pullover.",
+        "de": "Ja, bitte. Ich suche einen roten Pullover.",
         "hinweis": "Laut Zettel suchst du den weißen Pullover – бе́лый сви́тер."
        }
       ]
@@ -900,7 +1199,7 @@
       "falsch": [
        {
         "text": "У меня́ 48-я разме́р.",
-        "de": "",
+        "de": "Ich habe Größe 48.",
         "hinweis": "разме́р ist männlich: 48-й разме́р – gesprochen со́рок восьмо́й разме́р."
        },
        {
@@ -918,7 +1217,7 @@
       "falsch": [
        {
         "text": "Нет, она́ мне велика́.",
-        "de": "",
+        "de": "Nein, er ist mir zu groß.",
         "hinweis": "сви́тер ist männlich: он мне вели́к."
        },
        {
@@ -936,12 +1235,12 @@
       "falsch": [
        {
         "text": "Да, я он возьму́.",
-        "de": "",
+        "de": "Ja, ich nehme ihn.",
         "hinweis": "Nach возьму́ steht der Akkusativ: он → его́."
        },
        {
         "text": "Да, я её возьму́.",
-        "de": "",
+        "de": "Ja, ich nehme ihn.",
         "hinweis": "сви́тер ist männlich – Akkusativ его́."
        }
       ]
@@ -954,7 +1253,7 @@
       "falsch": [
        {
         "text": "Да, одна́ паке́т, пожа́луйста.",
-        "de": "",
+        "de": "Ja, eine Tüte, bitte.",
         "hinweis": "паке́т ist männlich: оди́н паке́т."
        },
        {
@@ -972,7 +1271,7 @@
       "falsch": [
        {
         "text": "Да, для ба́бушка.",
-        "de": "",
+        "de": "Ja, für Oma.",
         "hinweis": "для + Genitiv: ба́бушка → ба́бушки."
        },
        {
@@ -981,7 +1280,88 @@
         "hinweis": "Laut Zettel ist der Schal ein Geschenk für Oma."
        }
       ]
+     },
+     "wunsch": {
+      "richtig": {
+       "text": "Я хочу́ обменя́ть бе́лый сви́тер.",
+       "de": "Ich möchte den weißen Pullover umtauschen."
+      },
+      "falsch": [
+       {
+        "text": "Я хочу́ обменя́ть бе́лое сви́тер.",
+        "de": "Ich möchte den weißen Pullover umtauschen.",
+        "hinweis": "сви́тер ist männlich: бе́лый сви́тер."
+       },
+       {
+        "text": "Я хочу́ верну́ть бе́лый сви́тер.",
+        "de": "Ich möchte den weißen Pullover zurückgeben.",
+        "hinweis": "Laut Zettel willst du umtauschen: обменя́ть = tauschen. верну́ть hieße „zurückgeben“."
+       }
+      ]
+     },
+     "chek": {
+      "richtig": {
+       "text": "К сожале́нию, у меня́ нет че́ка.",
+       "de": "Leider habe ich keinen Kassenbon (wörtlich: bei mir gibt es keinen)."
+      },
+      "falsch": [
+       {
+        "text": "К сожале́нию, у меня́ нет чек.",
+        "de": "Leider habe ich keinen Kassenbon.",
+        "hinweis": "нет + Genitiv: чек → че́ка (у меня́ нет че́ка)."
+       },
+       {
+        "text": "Да, вот чек.",
+        "de": "Ja, hier ist der Kassenbon.",
+        "hinweis": "Laut Zettel hast du keinen Kassenbon dabei."
+       }
+      ]
+     },
+     "problem": {
+      "richtig": {
+       "text": "Он мне вели́к.",
+       "de": "Er ist mir zu groß."
+      },
+      "falsch": [
+       {
+        "text": "Она́ мне велика́.",
+        "de": "Er ist mir zu groß.",
+        "hinweis": "сви́тер ist männlich: он мне вели́к."
+       },
+       {
+        "text": "Он мне мал.",
+        "de": "Er ist mir zu klein.",
+        "hinweis": "Laut Zettel ist er zu groß: вели́к. мал heißt „zu klein“."
+       }
+      ]
+     },
+     "entscheidung": {
+      "richtig": {
+       "text": "Да, обменя́йте, пожа́луйста.",
+       "de": "Ja, bitte tauschen Sie um."
+      },
+      "falsch": [
+       {
+        "text": "Да, обменя́ть, пожа́луйста.",
+        "de": "Ja, bitte tauschen Sie um.",
+        "hinweis": "Eine höfliche Bitte steht in der Befehlsform: обменя́йте = „tauschen Sie um“. обменя́ть ist nur die Grundform."
+       },
+       {
+        "text": "Нет, верни́те мне де́ньги.",
+        "de": "Nein, geben Sie mir das Geld zurück.",
+        "hinweis": "Laut Zettel möchtest du umtauschen, nicht das Geld zurück."
+       }
+      ]
      }
+    },
+    "anprobe": {
+     "art": "pulli",
+     "farbe": "#f4f1ea",
+     "passt": "gross"
+    },
+    "zurueck": {
+     "art": "pulli",
+     "farbe": "#f4f1ea"
     }
    },
    {
@@ -1032,12 +1412,21 @@
      "r2_de": "44",
      "akk": "си́нее пла́тье",
      "akk_de": "das blaue Kleid",
+     "idet": "Вам о́чень идёт!",
      "preis_ru": "Оно́ сто́ит две ты́сячи две́сти рубле́й.",
      "preis_de": "Das blaue Kleid kostet 2200 Rubel.",
      "nehmen_de": "es",
      "zub": "Су́мка",
      "zub_de": "die Handtasche",
-     "zub_ist": "Ist"
+     "zub_ist": "Ist",
+     "chek_ru": "Спаси́бо. А что не так?",
+     "chek_de": "Danke. Und was stimmt nicht?",
+     "angebot_ru": "Поня́тно. У нас есть кра́сное пла́тье. Хоти́те обменя́ть?",
+     "angebot_de": "Verstanden. Wir haben das rote Kleid. Möchten Sie umtauschen?",
+     "ergebnis_ru": "Вот кра́сное пла́тье. Пожа́луйста!",
+     "ergebnis_de": "Hier ist das rote Kleid. Bitte schön!",
+     "voz_akk": "си́нее пла́тье",
+     "voz_akk_de": "das blaue Kleid"
     },
     "zettel": {
      "theke": [
@@ -1049,23 +1438,28 @@
       "Die Handtasche ist ein Geschenk für deine Freundin.",
       "Keine Tasche dabei",
       "Bezahlen: mit Karte"
+     ],
+     "vozvrat": [
+      "Du willst das blaue Kleid umtauschen.",
+      "Kassenbon: dabei",
+      "Problem: du möchtest eine andere Farbe – das rote Kleid"
      ]
     },
     "felder": {
      "suche": {
       "richtig": {
        "text": "Да, пожа́луйста. Я ищу́ си́нее пла́тье.",
-       "de": "Ja, bitte. Ich suche das blaue Kleid."
+       "de": "Ja, bitte. Ich suche ein blaues Kleid."
       },
       "falsch": [
        {
         "text": "Да, пожа́луйста. Я ищу́ си́ний пла́тье.",
-        "de": "",
+        "de": "Ja, bitte. Ich suche ein blaues Kleid.",
         "hinweis": "пла́тье ist sächlich: си́нее пла́тье."
        },
        {
         "text": "Да, пожа́луйста. Я ищу́ кра́сное пла́тье.",
-        "de": "Ja, bitte. Ich suche das rote Kleid.",
+        "de": "Ja, bitte. Ich suche ein rotes Kleid.",
         "hinweis": "Laut Zettel suchst du das blaue Kleid – си́нее пла́тье."
        }
       ]
@@ -1078,7 +1472,7 @@
       "falsch": [
        {
         "text": "У меня́ 46-я разме́р.",
-        "de": "",
+        "de": "Ich habe Größe 46.",
         "hinweis": "разме́р ist männlich: 46-й разме́р – gesprochen со́рок шесто́й разме́р."
        },
        {
@@ -1096,7 +1490,7 @@
       "falsch": [
        {
         "text": "Нет, она́ мне велика́.",
-        "de": "",
+        "de": "Nein, es ist mir zu groß.",
         "hinweis": "пла́тье ist sächlich: оно́ мне велико́."
        },
        {
@@ -1114,12 +1508,12 @@
       "falsch": [
        {
         "text": "Да, я оно́ возьму́.",
-        "de": "",
+        "de": "Ja, ich nehme es.",
         "hinweis": "Nach возьму́ steht der Akkusativ: оно́ → его́."
        },
        {
         "text": "Да, я её возьму́.",
-        "de": "",
+        "de": "Ja, ich nehme es.",
         "hinweis": "пла́тье ist sächlich – Akkusativ его́ (wie männlich)."
        }
       ]
@@ -1132,7 +1526,7 @@
       "falsch": [
        {
         "text": "Да, одна́ паке́т, пожа́луйста.",
-        "de": "",
+        "de": "Ja, eine Tüte, bitte.",
         "hinweis": "паке́т ist männlich: оди́н паке́т."
        },
        {
@@ -1145,12 +1539,12 @@
      "podarok": {
       "richtig": {
        "text": "Да, для подру́ги.",
-       "de": "Ja, für deine Freundin."
+       "de": "Ja, für meine Freundin."
       },
       "falsch": [
        {
         "text": "Да, для подру́га.",
-        "de": "",
+        "de": "Ja, für meine Freundin.",
         "hinweis": "для + Genitiv: подру́га → подру́ги."
        },
        {
@@ -1159,7 +1553,88 @@
         "hinweis": "Laut Zettel ist die Handtasche ein Geschenk für deine Freundin."
        }
       ]
+     },
+     "wunsch": {
+      "richtig": {
+       "text": "Я хочу́ обменя́ть си́нее пла́тье.",
+       "de": "Ich möchte das blaue Kleid umtauschen."
+      },
+      "falsch": [
+       {
+        "text": "Я хочу́ обменя́ть си́ний пла́тье.",
+        "de": "Ich möchte das blaue Kleid umtauschen.",
+        "hinweis": "пла́тье ist sächlich: си́нее пла́тье."
+       },
+       {
+        "text": "Я хочу́ верну́ть си́нее пла́тье.",
+        "de": "Ich möchte das blaue Kleid zurückgeben.",
+        "hinweis": "Laut Zettel willst du umtauschen: обменя́ть = tauschen. верну́ть hieße „zurückgeben“."
+       }
+      ]
+     },
+     "chek": {
+      "richtig": {
+       "text": "Да, вот чек.",
+       "de": "Ja, hier ist der Kassenbon."
+      },
+      "falsch": [
+       {
+        "text": "Да, вот че́ка.",
+        "de": "Ja, hier ist der Kassenbon.",
+        "hinweis": "Nach вот steht der Nominativ: чек. Die Form че́ка (Genitiv) brauchst du nach нет: у меня́ нет че́ка."
+       },
+       {
+        "text": "К сожале́нию, у меня́ нет че́ка.",
+        "de": "Leider habe ich keinen Kassenbon.",
+        "hinweis": "Laut Zettel hast du den Kassenbon dabei."
+       }
+      ]
+     },
+     "problem": {
+      "richtig": {
+       "text": "Я хочу́ друго́й цвет.",
+       "de": "Ich möchte eine andere Farbe."
+      },
+      "falsch": [
+       {
+        "text": "Я хочу́ друго́е цвет.",
+        "de": "Ich möchte eine andere Farbe.",
+        "hinweis": "цвет ist männlich: друго́й цвет."
+       },
+       {
+        "text": "Я хочу́ друго́й разме́р.",
+        "de": "Ich möchte eine andere Größe.",
+        "hinweis": "Laut Zettel geht es um die Farbe: цвет. разме́р ist die Größe."
+       }
+      ]
+     },
+     "entscheidung": {
+      "richtig": {
+       "text": "Да, обменя́йте на кра́сное, пожа́луйста.",
+       "de": "Ja, bitte tauschen Sie es gegen das rote um."
+      },
+      "falsch": [
+       {
+        "text": "Да, обменя́йте на кра́сный, пожа́луйста.",
+        "de": "Ja, bitte tauschen Sie es gegen das rote um.",
+        "hinweis": "пла́тье ist sächlich: кра́сное (nicht кра́сный). Nach на steht hier der Akkusativ; bei sächlich sieht er aus wie der Nominativ."
+       },
+       {
+        "text": "Да, обменя́йте на си́нее, пожа́луйста.",
+        "de": "Ja, bitte tauschen Sie es gegen das blaue um.",
+        "hinweis": "си́нее ist das blaue – das hast du schon. Laut Zettel möchtest du кра́сное."
+       }
+      ]
      }
+    },
+    "anprobe": {
+     "art": "kleid",
+     "farbe": "#2b5fa8",
+     "passt": "gross"
+    },
+    "zurueck": {
+     "art": "kleid",
+     "farbe": "#2b5fa8"
     }
    },
    {
@@ -1210,12 +1685,21 @@
      "r2_de": "46",
      "akk": "кра́сный сви́тер",
      "akk_de": "den roten Pullover",
+     "idet": "Вам о́чень идёт!",
      "preis_ru": "Он сто́ит ты́сячу восемьсо́т рубле́й.",
      "preis_de": "Der rote Pullover kostet 1800 Rubel.",
      "nehmen_de": "ihn",
      "zub": "Перча́тки",
      "zub_de": "die Handschuhe",
-     "zub_ist": "Sind"
+     "zub_ist": "Sind",
+     "chek_ru": "Спаси́бо. А что не так?",
+     "chek_de": "Danke. Und was stimmt nicht?",
+     "angebot_ru": "К сожале́нию, друго́го разме́ра у нас нет. Мо́жем верну́ть де́ньги.",
+     "angebot_de": "Leider haben wir keine andere Größe. Wir können das Geld zurückgeben.",
+     "ergebnis_ru": "Вот ва́ши де́ньги. Извини́те!",
+     "ergebnis_de": "Hier ist Ihr Geld. Entschuldigung!",
+     "voz_akk": "кра́сный сви́тер",
+     "voz_akk_de": "den roten Pullover"
     },
     "zettel": {
      "theke": [
@@ -1227,23 +1711,28 @@
       "Alles ist für dich selbst.",
       "Eigene Tasche dabei",
       "Bezahlen: bar"
+     ],
+     "vozvrat": [
+      "Du willst den roten Pullover umtauschen.",
+      "Kassenbon: dabei",
+      "Problem: zu klein – es gibt keine andere Größe, also das Geld zurück"
      ]
     },
     "felder": {
      "suche": {
       "richtig": {
        "text": "Да, пожа́луйста. Я ищу́ кра́сный сви́тер.",
-       "de": "Ja, bitte. Ich suche den roten Pullover."
+       "de": "Ja, bitte. Ich suche einen roten Pullover."
       },
       "falsch": [
        {
         "text": "Да, пожа́луйста. Я ищу́ кра́сная сви́тер.",
-        "de": "",
+        "de": "Ja, bitte. Ich suche einen roten Pullover.",
         "hinweis": "сви́тер ist männlich: кра́сный сви́тер."
        },
        {
         "text": "Да, пожа́луйста. Я ищу́ бе́лый сви́тер.",
-        "de": "Ja, bitte. Ich suche den weißen Pullover.",
+        "de": "Ja, bitte. Ich suche einen weißen Pullover.",
         "hinweis": "Laut Zettel suchst du den roten Pullover – кра́сный сви́тер."
        }
       ]
@@ -1256,7 +1745,7 @@
       "falsch": [
        {
         "text": "У меня́ 44-я разме́р.",
-        "de": "",
+        "de": "Ich habe Größe 44.",
         "hinweis": "разме́р ist männlich: 44-й разме́р – gesprochen со́рок четвёртый разме́р."
        },
        {
@@ -1274,7 +1763,7 @@
       "falsch": [
        {
         "text": "Нет, она́ мне мала́.",
-        "de": "",
+        "de": "Nein, er ist mir zu klein.",
         "hinweis": "сви́тер ist männlich: он мне мал."
        },
        {
@@ -1292,12 +1781,12 @@
       "falsch": [
        {
         "text": "Да, я он возьму́.",
-        "de": "",
+        "de": "Ja, ich nehme ihn.",
         "hinweis": "Nach возьму́ steht der Akkusativ: он → его́."
        },
        {
         "text": "Да, я её возьму́.",
-        "de": "",
+        "de": "Ja, ich nehme ihn.",
         "hinweis": "сви́тер ist männlich – Akkusativ его́."
        }
       ]
@@ -1310,7 +1799,7 @@
       "falsch": [
        {
         "text": "Нет, спаси́бо, у меня́ есть су́мку.",
-        "de": "",
+        "de": "Nein danke, ich habe eine Tasche.",
         "hinweis": "у меня́ есть … + Nominativ: су́мка."
        },
        {
@@ -1328,7 +1817,7 @@
       "falsch": [
        {
         "text": "Нет, э́то для я.",
-        "de": "",
+        "de": "Nein, das ist für mich.",
         "hinweis": "для + Genitiv: я → меня́."
        },
        {
@@ -1337,7 +1826,88 @@
         "hinweis": "Laut Zettel sind die Handschuhe für dich selbst."
        }
       ]
+     },
+     "wunsch": {
+      "richtig": {
+       "text": "Я хочу́ обменя́ть кра́сный сви́тер.",
+       "de": "Ich möchte den roten Pullover umtauschen."
+      },
+      "falsch": [
+       {
+        "text": "Я хочу́ обменя́ть кра́сная сви́тер.",
+        "de": "Ich möchte den roten Pullover umtauschen.",
+        "hinweis": "сви́тер ist männlich: кра́сный сви́тер."
+       },
+       {
+        "text": "Я хочу́ верну́ть кра́сный сви́тер.",
+        "de": "Ich möchte den roten Pullover zurückgeben.",
+        "hinweis": "Laut Zettel willst du umtauschen: обменя́ть = tauschen. верну́ть hieße „zurückgeben“."
+       }
+      ]
+     },
+     "chek": {
+      "richtig": {
+       "text": "Да, вот чек.",
+       "de": "Ja, hier ist der Kassenbon."
+      },
+      "falsch": [
+       {
+        "text": "Да, вот че́ка.",
+        "de": "Ja, hier ist der Kassenbon.",
+        "hinweis": "Nach вот steht der Nominativ: чек. Die Form че́ка (Genitiv) brauchst du nach нет: у меня́ нет че́ка."
+       },
+       {
+        "text": "К сожале́нию, у меня́ нет че́ка.",
+        "de": "Leider habe ich keinen Kassenbon.",
+        "hinweis": "Laut Zettel hast du den Kassenbon dabei."
+       }
+      ]
+     },
+     "problem": {
+      "richtig": {
+       "text": "Он мне мал.",
+       "de": "Er ist mir zu klein."
+      },
+      "falsch": [
+       {
+        "text": "Она́ мне мала́.",
+        "de": "Er ist mir zu klein.",
+        "hinweis": "сви́тер ist männlich: он мне мал."
+       },
+       {
+        "text": "Он мне вели́к.",
+        "de": "Er ist mir zu groß.",
+        "hinweis": "Laut Zettel ist er zu klein: мал. вели́к heißt „zu groß“."
+       }
+      ]
+     },
+     "entscheidung": {
+      "richtig": {
+       "text": "Хорошо́, верни́те мне де́ньги.",
+       "de": "Gut, geben Sie mir das Geld zurück."
+      },
+      "falsch": [
+       {
+        "text": "Хорошо́, верни́те меня́ де́ньги.",
+        "de": "Gut, geben Sie mir das Geld zurück.",
+        "hinweis": "Wem gibt man das Geld zurück? „Mir“ heißt мне (Dativ), nicht меня́."
+       },
+       {
+        "text": "Хорошо́, обменя́йте, пожа́луйста.",
+        "de": "Gut, tauschen Sie bitte um.",
+        "hinweis": "Es gibt keine andere Größe – umtauschen geht nicht. Das Geld zurück: верни́те мне де́ньги."
+       }
+      ]
      }
+    },
+    "anprobe": {
+     "art": "pulli",
+     "farbe": "#c8302a",
+     "passt": "klein"
+    },
+    "zurueck": {
+     "art": "pulli",
+     "farbe": "#c8302a"
     }
    },
    {
@@ -1388,12 +1958,21 @@
      "r2_de": "44",
      "akk": "кра́сную ю́бку",
      "akk_de": "den roten Rock",
+     "idet": "Вам о́чень идёт!",
      "preis_ru": "Она́ сто́ит ты́сячу пятьсо́т рубле́й.",
      "preis_de": "Der rote Rock kostet 1500 Rubel.",
      "nehmen_de": "ihn",
      "zub": "Шарф",
      "zub_de": "der Schal",
-     "zub_ist": "Ist"
+     "zub_ist": "Ist",
+     "chek_ru": "Спаси́бо. А что не так?",
+     "chek_de": "Danke. Und was stimmt nicht?",
+     "angebot_ru": "Извини́те! Мы мо́жем верну́ть вам де́ньги. Согла́сны?",
+     "angebot_de": "Entschuldigen Sie! Wir können Ihnen das Geld zurückgeben. Einverstanden?",
+     "ergebnis_ru": "Вот ва́ши де́ньги. Извини́те!",
+     "ergebnis_de": "Hier ist Ihr Geld. Entschuldigung!",
+     "voz_akk": "кра́сную ю́бку",
+     "voz_akk_de": "den roten Rock"
     },
     "zettel": {
      "theke": [
@@ -1405,23 +1984,28 @@
       "Der Schal ist ein Geschenk für Mama.",
       "Keine Tasche dabei",
       "Bezahlen: mit Karte"
+     ],
+     "vozvrat": [
+      "Du willst den roten Rock zurückgeben.",
+      "Kassenbon: dabei",
+      "Problem: der Reißverschluss fehlt – du willst das Geld zurück"
      ]
     },
     "felder": {
      "suche": {
       "richtig": {
        "text": "Да, пожа́луйста. Я ищу́ кра́сную ю́бку.",
-       "de": "Ja, bitte. Ich suche den roten Rock."
+       "de": "Ja, bitte. Ich suche einen roten Rock."
       },
       "falsch": [
        {
         "text": "Да, пожа́луйста. Я ищу́ кра́сная ю́бка.",
-        "de": "",
+        "de": "Ja, bitte. Ich suche einen roten Rock.",
         "hinweis": "иска́ть + Akkusativ: кра́сная ю́бка → кра́сную ю́бку."
        },
        {
         "text": "Да, пожа́луйста. Я ищу́ чёрную ю́бку.",
-        "de": "Ja, bitte. Ich suche den schwarzen Rock.",
+        "de": "Ja, bitte. Ich suche einen schwarzen Rock.",
         "hinweis": "Laut Zettel suchst du den roten Rock – кра́сная ю́бка."
        }
       ]
@@ -1434,7 +2018,7 @@
       "falsch": [
        {
         "text": "У меня́ 42-я разме́р.",
-        "de": "",
+        "de": "Ich habe Größe 42.",
         "hinweis": "разме́р ist männlich: 42-й разме́р – gesprochen со́рок второ́й разме́р."
        },
        {
@@ -1452,7 +2036,7 @@
       "falsch": [
        {
         "text": "Нет, он мне мал.",
-        "de": "",
+        "de": "Nein, er ist mir zu klein.",
         "hinweis": "ю́бка ist weiblich: она́ мне мала́."
        },
        {
@@ -1470,12 +2054,12 @@
       "falsch": [
        {
         "text": "Да, я она́ возьму́.",
-        "de": "",
+        "de": "Ja, ich nehme ihn.",
         "hinweis": "Nach возьму́ steht der Akkusativ: она́ → её."
        },
        {
         "text": "Да, я его́ возьму́.",
-        "de": "",
+        "de": "Ja, ich nehme ihn.",
         "hinweis": "ю́бка ist weiblich – Akkusativ её."
        }
       ]
@@ -1488,7 +2072,7 @@
       "falsch": [
        {
         "text": "Да, одна́ паке́т, пожа́луйста.",
-        "de": "",
+        "de": "Ja, eine Tüte, bitte.",
         "hinweis": "паке́т ist männlich: оди́н паке́т."
        },
        {
@@ -1506,7 +2090,7 @@
       "falsch": [
        {
         "text": "Да, для ма́ма.",
-        "de": "",
+        "de": "Ja, für Mama.",
         "hinweis": "для + Genitiv: ма́ма → ма́мы."
        },
        {
@@ -1515,7 +2099,88 @@
         "hinweis": "Laut Zettel ist der Schal ein Geschenk für Mama."
        }
       ]
+     },
+     "wunsch": {
+      "richtig": {
+       "text": "Я хочу́ верну́ть кра́сную ю́бку.",
+       "de": "Ich möchte den roten Rock zurückgeben."
+      },
+      "falsch": [
+       {
+        "text": "Я хочу́ верну́ть кра́сная ю́бка.",
+        "de": "Ich möchte den roten Rock zurückgeben.",
+        "hinweis": "Nach верну́ть steht der Akkusativ: кра́сная ю́бка → кра́сную ю́бку."
+       },
+       {
+        "text": "Я хочу́ обменя́ть кра́сную ю́бку.",
+        "de": "Ich möchte den roten Rock umtauschen.",
+        "hinweis": "Laut Zettel willst du das Geld zurück: верну́ть = zurückgeben. обменя́ть hieße „umtauschen“."
+       }
+      ]
+     },
+     "chek": {
+      "richtig": {
+       "text": "Да, вот чек.",
+       "de": "Ja, hier ist der Kassenbon."
+      },
+      "falsch": [
+       {
+        "text": "Да, вот че́ка.",
+        "de": "Ja, hier ist der Kassenbon.",
+        "hinweis": "Nach вот steht der Nominativ: чек. Die Form че́ка (Genitiv) brauchst du nach нет: у меня́ нет че́ка."
+       },
+       {
+        "text": "К сожале́нию, у меня́ нет че́ка.",
+        "de": "Leider habe ich keinen Kassenbon.",
+        "hinweis": "Laut Zettel hast du den Kassenbon dabei."
+       }
+      ]
+     },
+     "problem": {
+      "richtig": {
+       "text": "На ю́бке нет мо́лнии.",
+       "de": "Am Rock fehlt der Reißverschluss."
+      },
+      "falsch": [
+       {
+        "text": "На ю́бке нет мо́лния.",
+        "de": "Am Rock fehlt der Reißverschluss.",
+        "hinweis": "нет + Genitiv: мо́лния → мо́лнии."
+       },
+       {
+        "text": "На ю́бке нет пу́говицы.",
+        "de": "Am Rock fehlt ein Knopf.",
+        "hinweis": "Laut Zettel fehlt der Reißverschluss: мо́лния. пу́говица ist der Knopf."
+       }
+      ]
+     },
+     "entscheidung": {
+      "richtig": {
+       "text": "Да, верни́те мне де́ньги, пожа́луйста.",
+       "de": "Ja, bitte geben Sie mir das Geld zurück."
+      },
+      "falsch": [
+       {
+        "text": "Да, верни́те меня́ де́ньги, пожа́луйста.",
+        "de": "Ja, bitte geben Sie mir das Geld zurück.",
+        "hinweis": "Wem gibt man das Geld zurück? „Mir“ heißt мне (Dativ), nicht меня́."
+       },
+       {
+        "text": "Да, обменя́йте, пожа́луйста.",
+        "de": "Ja, bitte tauschen Sie um.",
+        "hinweis": "Laut Zettel möchtest du das Geld zurück: верни́те мне де́ньги."
+       }
+      ]
      }
+    },
+    "anprobe": {
+     "art": "rock",
+     "farbe": "#c8302a",
+     "passt": "klein"
+    },
+    "zurueck": {
+     "art": "rock",
+     "farbe": "#c8302a"
     }
    }
   ],
@@ -1572,14 +2237,19 @@
         "de": "Keine Ursache!",
         "hinweis": "„Не за что“ sagt man, wenn sich jemand bei dir bedankt. Hier bedankst du dich: Спаси́бо!"
        }
-      ]
+      ],
+      "raum": "vorhang_zu"
      },
      "spiegel": {
       "sprecher": "erzaehler",
       "text": "Вы примеря́ете {akk} и смо́трите в зе́ркало.",
       "de": "Sie probieren {akk_de} an und schauen in den Spiegel.",
       "pause": 500,
-      "weiter": "kak"
+      "weiter": "kak",
+      "raum": [
+       "vorhang_auf",
+       "spiegel"
+      ]
      },
      "kak": {
       "sprecher": "prodavshchitsa",
@@ -1590,7 +2260,7 @@
      },
      "idet": {
       "sprecher": "prodavshchitsa",
-      "text": "Вот {r2} разме́р. Вам о́чень идёт!",
+      "text": "Вот {r2} разме́р. {idet}",
       "de": "Hier ist Größe {r2_de}. Das steht Ihnen sehr gut!",
       "optionen": [
        {
@@ -1600,7 +2270,7 @@
        },
        {
         "text": "Спаси́бо! Я то́же нра́вится.",
-        "de": "",
+        "de": "Danke! Mir gefällt es auch.",
         "hinweis": "нра́виться: Wem gefällt es? Russisch sagt „mir gefällt“ – мне нра́вится (Dativ)."
        },
        {
@@ -1608,7 +2278,8 @@
         "de": "Bitte!",
         "hinweis": "Auf ein Kompliment antwortet man mit спаси́бо."
        }
-      ]
+      ],
+      "raum": "spiegel_passt"
      },
      "preis": {
       "sprecher": "prodavshchitsa",
@@ -1632,7 +2303,8 @@
         "de": "Bitte!",
         "hinweis": "Пожа́луйста antwortet man auf спаси́бо. Hier bedankst du dich: Спаси́бо!"
        }
-      ]
+      ],
+      "raum": "spiegel_weg"
      }
     }
    },
@@ -1707,7 +2379,1503 @@
       ]
      }
     }
+   },
+   "vozvrat": {
+    "titel": "Umtausch",
+    "zettel_titel": "Dein Zettel",
+    "geschafft": "Erledigt – alles geklärt!",
+    "start": "hallo",
+    "knoten": {
+     "hallo": {
+      "sprecher": "kassir",
+      "text": "Здра́вствуйте! Чем могу́ помо́чь?",
+      "de": "Guten Tag! Wie kann ich Ihnen helfen?",
+      "feld": "wunsch",
+      "weiter": "tresen"
+     },
+     "tresen": {
+      "sprecher": "erzaehler",
+      "text": "Вы кладёте {voz_akk} на прила́вок.",
+      "de": "Sie legen {voz_akk_de} auf den Ladentisch.",
+      "raum": "tresen",
+      "pause": 500,
+      "weiter": "chek"
+     },
+     "chek": {
+      "sprecher": "kassir",
+      "text": "Чек у вас с собо́й?",
+      "de": "Haben Sie den Kassenbon dabei?",
+      "feld": "chek",
+      "weiter": "grund"
+     },
+     "grund": {
+      "sprecher": "kassir",
+      "text": "{chek_ru}",
+      "de": "{chek_de}",
+      "feld": "problem",
+      "weiter": "angebot"
+     },
+     "angebot": {
+      "sprecher": "kassir",
+      "text": "{angebot_ru}",
+      "de": "{angebot_de}",
+      "feld": "entscheidung",
+      "weiter": "ergebnis"
+     },
+     "ergebnis": {
+      "sprecher": "kassir",
+      "text": "{ergebnis_ru}",
+      "de": "{ergebnis_de}",
+      "raum": "tresen_weg",
+      "optionen": [
+       {
+        "text": "Спаси́бо большо́е!",
+        "de": "Vielen Dank!",
+        "weiter": "abschied"
+       },
+       {
+        "text": "Пожа́луйста!",
+        "de": "Bitte!",
+        "hinweis": "Пожа́луйста antwortet man auf спаси́бо. Hier bedankst du dich: Спаси́бо!"
+       }
+      ]
+     },
+     "abschied": {
+      "sprecher": "kassir",
+      "text": "Всего́ до́брого! Приходи́те ещё!",
+      "de": "Alles Gute! Kommen Sie wieder!",
+      "optionen": [
+       {
+        "text": "До свида́ния!",
+        "de": "Auf Wiedersehen!",
+        "ende": true
+       },
+       {
+        "text": "До́брое у́тро!",
+        "de": "Guten Morgen!",
+        "hinweis": "Zum Abschied sagt man „До свида́ния“."
+       }
+      ]
+     }
+    }
    }
+  }
+ },
+ "umgebung": [
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Boden, der Fußboden",
+   "genus": "m",
+   "satz": "Пол из све́тлого ка́мня.",
+   "hinweis": "на полу́ – auf dem Boden (Sonderendung -у, Betonung auf der Endung)"
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "На стене́ виси́т плака́т.",
+   "hinweis": "на стене́ – an der Wand. Mehrzahl: сте́ны"
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (des Raums)",
+   "genus": "m",
+   "satz": "Потоло́к высо́кий.",
+   "hinweis": "на потолке́ – an der Decke (das о fällt aus)"
+  },
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die Lampe",
+   "genus": "f",
+   "satz": "Ла́мпа свети́т над ка́ссой."
+  },
+  {
+   "id": "vitrina",
+   "ru": "витри́на",
+   "de": "das Schaufenster, die Auslage",
+   "genus": "f",
+   "satz": "В витри́не стои́т манеке́н.",
+   "hinweis": "в витри́не – im Schaufenster (die Auslage hinter Glas)"
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Дверь откры́та.",
+   "hinweis": "weiblich, obwohl auf -ь: э́та дверь. Die Tür ist auf: дверь откры́та"
+  },
+  {
+   "id": "vyveska",
+   "ru": "вы́веска",
+   "de": "das Ladenschild",
+   "genus": "f",
+   "satz": "Вы́веска ро́зовая.",
+   "hinweis": "Das Schild über dem Eingang: над вхо́дом"
+  },
+  {
+   "id": "zanaveska",
+   "ru": "занаве́ска",
+   "de": "der Vorhang",
+   "genus": "f",
+   "satz": "Занаве́ска в приме́рочной ро́зовая.",
+   "hinweis": "Hier: der Vorhang der Umkleidekabine; в приме́рочной – in der Kabine"
+  },
+  {
+   "id": "stoyka",
+   "ru": "сто́йка",
+   "de": "der Ständer",
+   "genus": "f",
+   "satz": "Блу́зки вися́т на кру́глой сто́йке.",
+   "hinweis": "вися́т – sie hängen (Mehrzahl). сто́йка = Ständer, Stange; на кру́глой сто́йке – am Rundständer"
+  },
+  {
+   "id": "stol",
+   "ru": "стол",
+   "de": "der Tisch",
+   "genus": "m",
+   "satz": "Су́мки стоя́т на столе́.",
+   "hinweis": "на столе́ – auf dem Tisch (Präpositiv, die Betonung wandert auf die Endung)"
+  },
+  {
+   "id": "kreslo",
+   "ru": "кре́сло",
+   "de": "der Sessel",
+   "genus": "n",
+   "satz": "В кре́сле удо́бно сиде́ть.",
+   "hinweis": "в кре́сле – im Sessel; удо́бно = bequem"
+  },
+  {
+   "id": "kovyor",
+   "ru": "ковёр",
+   "de": "der Teppich",
+   "genus": "m",
+   "satz": "Ковёр мя́гкий.",
+   "hinweis": "Genitiv: ковра́ – das ё fällt weg, die Betonung wandert"
+  },
+  {
+   "id": "tsennik",
+   "ru": "це́нник",
+   "de": "das Preisschild",
+   "genus": "m",
+   "satz": "Це́нник виси́т на ку́ртке.",
+   "hinweis": "це́на = der Preis; на ку́ртке – an der Jacke"
+  },
+  {
+   "id": "tsvetok",
+   "ru": "цвето́к",
+   "de": "die Blume",
+   "genus": "m",
+   "satz": "Цвето́к стои́т в горшке́.",
+   "hinweis": "в горшке́ – im Topf. Mehrzahl: цветы́"
+  },
+  {
+   "id": "kolonna",
+   "ru": "коло́нна",
+   "de": "die Säule",
+   "genus": "f",
+   "satz": "Коло́нна высо́кая.",
+   "hinweis": "у коло́нны – an der Säule"
+  },
+  {
+   "id": "galereya",
+   "ru": "галере́я",
+   "de": "die Galerie",
+   "genus": "f",
+   "satz": "На второ́м этаже́ — галере́я.",
+   "hinweis": "на второ́м этаже́ – im ersten Stock (wörtlich: auf der zweiten Etage)"
+  },
+  {
+   "id": "ekran",
+   "ru": "экра́н",
+   "de": "der Bildschirm",
+   "genus": "m",
+   "satz": "На экра́не — ре́клама.",
+   "hinweis": "на экра́не – auf dem Bildschirm; ре́клама = die Werbung"
+  },
+  {
+   "id": "paket_m",
+   "ru": "паке́т",
+   "de": "die Tüte",
+   "genus": "m",
+   "satz": "Паке́т бума́жный.",
+   "hinweis": "паке́т ist männlich: бума́жный паке́т – eine Papiertüte"
+  },
+  {
+   "id": "konsultant",
+   "ru": "консульта́нт",
+   "de": "der Verkaufsberater",
+   "genus": "m",
+   "satz": "Консульта́нт стои́т у вхо́да.",
+   "hinweis": "Weiblich: консульта́нтка. у вхо́да – am Eingang"
+  },
+  {
+   "id": "plakat",
+   "ru": "плака́т",
+   "de": "das Plakat",
+   "genus": "m",
+   "satz": "На плака́те — мо́дная оде́жда.",
+   "hinweis": "мо́дный = modisch; оде́жда = die Kleidung"
+  },
+  {
+   "id": "podium",
+   "ru": "по́диум",
+   "de": "das Podest, das Podium",
+   "genus": "m",
+   "satz": "Манеке́н стои́т на по́диуме.",
+   "hinweis": "на по́диуме – auf dem Podest"
+  },
+  {
+   "id": "korobka",
+   "ru": "коро́бка",
+   "de": "die Schachtel",
+   "genus": "f",
+   "satz": "В коро́бке лежа́т ту́фли.",
+   "hinweis": "в коро́бке – in der Schachtel"
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "satz": "Часы́ вися́т на стене́.",
+   "hinweis": "Russisch nur Mehrzahl: часы́ вися́т – die Uhr hängt (wörtlich: „die Stunden“)"
+  },
+  {
+   "id": "steklo_kryshi",
+   "ru": "стекля́нная кры́ша",
+   "de": "das Glasdach",
+   "genus": "f",
+   "satz": "Над за́лом — стекля́нная кры́ша.",
+   "hinweis": "над + Instrumental: над за́лом – über dem Raum. кры́ша = das Dach, стекло́ = das Glas"
+  },
+  {
+   "id": "kryuchok",
+   "ru": "крючо́к",
+   "de": "der Haken",
+   "genus": "m",
+   "satz": "Ве́шалка виси́т на крючке́.",
+   "hinweis": "на крючке́ – am Haken (das о fällt aus: крючо́к → крючка́)"
+  },
+  {
+   "id": "pokupatelnitsa",
+   "ru": "покупа́тельница",
+   "de": "die Kundin",
+   "genus": "f",
+   "satz": "Покупа́тельница выбира́ет пла́тье.",
+   "hinweis": "Männlich: покупа́тель. выбира́ть = aussuchen"
+  },
+  {
+   "id": "pokupatel",
+   "ru": "покупа́тель",
+   "de": "der Kunde",
+   "genus": "m",
+   "satz": "Покупа́тель ждёт у вхо́да.",
+   "hinweis": "Weiblich: покупа́тельница. ждать = warten"
+  },
+  {
+   "id": "devochka",
+   "ru": "де́вочка",
+   "de": "das Mädchen",
+   "genus": "f",
+   "satz": "Де́вочка стои́т у по́диума.",
+   "hinweis": "weiblich, obwohl „das Mädchen“ im Deutschen sächlich ist. Der Junge: ма́льчик"
+  },
+  {
+   "id": "shlyapa",
+   "ru": "шля́па",
+   "de": "der Hut",
+   "genus": "f",
+   "satz": "Шля́па о́чень краси́вая.",
+   "hinweis": "шля́па = Hut mit Krempe, ша́пка = Mütze. Beides ist im Russischen weiblich"
+  },
+  {
+   "id": "zhurnal",
+   "ru": "журна́л",
+   "de": "die Zeitschrift",
+   "genus": "m",
+   "satz": "Журна́л лежи́т на столе́.",
+   "hinweis": "журна́л ist männlich; ein Modejournal: журна́л мод"
+  },
+  {
+   "id": "zhyoltoe_plate",
+   "ru": "жёлтое пла́тье",
+   "de": "das gelbe Kleid",
+   "genus": "n",
+   "satz": "Жёлтое пла́тье — на манеке́не.",
+   "hinweis": "Das Kleid der Schaufensterpuppe. Die Endung folgt dem Nomen: жёлт-ое пла́тье (sächlich)"
+  }
+ ],
+ "auskunft": {
+  "titel": "Mitarbeiter fragen",
+  "gruss": {
+   "ru": "Здра́вствуйте! Чем могу́ помо́чь?",
+   "de": "Guten Tag! Wie kann ich helfen?"
+  },
+  "frage": {
+   "ru": "Извини́те, где {wort}?",
+   "de": "Entschuldigung, wo {ist} {wort}?"
+  },
+  "dank": {
+   "ru": "Спаси́бо!",
+   "de": "Danke!"
+  },
+  "bitte": {
+   "ru": "Пожа́луйста!",
+   "de": "Bitte!"
+  },
+  "nochmal": {
+   "ru": "Ещё раз",
+   "de": "Antwort noch einmal hören"
+  },
+  "weiter": {
+   "ru": "Друго́й вопро́с",
+   "de": "Nach etwas anderem fragen"
+  },
+  "richtung": {
+   "nah": {
+    "ru": "Вот здесь, ря́дом.",
+    "de": "Gleich hier, nebenan."
+   },
+   "vorn": {
+    "ru": "Вон там, пря́мо.",
+    "de": "Dort drüben, geradeaus."
+   },
+   "links": {
+    "ru": "Вон там, сле́ва от вас.",
+    "de": "Dort drüben, links von Ihnen."
+   },
+   "rechts": {
+    "ru": "Вон там, спра́ва от вас.",
+    "de": "Dort drüben, rechts von Ihnen."
+   },
+   "hinten": {
+    "ru": "Там, позади́ вас.",
+    "de": "Dort, hinter Ihnen."
+   }
+  },
+  "orte": {
+   "plate_krasnoe": {
+    "ru": "В глубине́ за́ла, на сто́йке с пла́тьями, сле́ва от си́него.",
+    "de": "Hinten im Raum, an der Stange mit den Kleidern, links vom blauen."
+   },
+   "plate_sinee": {
+    "ru": "В глубине́ за́ла, на сто́йке с пла́тьями, спра́ва от кра́сного.",
+    "de": "Hinten im Raum, an der Stange mit den Kleidern, rechts vom roten."
+   },
+   "yubka_chernaya": {
+    "ru": "В глубине́ за́ла, на сто́йке с ю́бками, сле́ва от кра́сной.",
+    "de": "Hinten im Raum, an der Stange mit den Röcken, links vom roten."
+   },
+   "yubka_krasnaya": {
+    "ru": "В глубине́ за́ла, на сто́йке с ю́бками, спра́ва от чёрной.",
+    "de": "Hinten im Raum, an der Stange mit den Röcken, rechts vom schwarzen."
+   },
+   "bryuki_sinie": {
+    "ru": "В глубине́ за́ла, на сто́йке с брю́ками, сле́ва от чёрных.",
+    "de": "Hinten im Raum, an der Stange mit den Hosen, links von den schwarzen."
+   },
+   "bryuki_chernye": {
+    "ru": "В глубине́ за́ла, на сто́йке с брю́ками, спра́ва от си́них.",
+    "de": "Hinten im Raum, an der Stange mit den Hosen, rechts von den blauen."
+   },
+   "sviter_belyy": {
+    "ru": "На по́лке у ле́вой стены́, ря́дом с кра́сным сви́тером.",
+    "de": "Im Regal an der linken Wand, neben dem roten Pullover."
+   },
+   "sviter_krasnyy": {
+    "ru": "На по́лке у ле́вой стены́, ря́дом с бе́лым сви́тером.",
+    "de": "Im Regal an der linken Wand, neben dem weißen Pullover."
+   },
+   "bluzka": {
+    "ru": "На кру́глой сто́йке, в це́нтре за́ла сле́ва.",
+    "de": "Am Rundständer, in der Mitte des Raums links."
+   },
+   "kurtka": {
+    "ru": "У пра́вой стены́, ря́дом с пальто́.",
+    "de": "An der rechten Wand, neben dem Mantel."
+   },
+   "palto": {
+    "ru": "У пра́вой стены́, ря́дом с ку́ртками.",
+    "de": "An der rechten Wand, neben den Jacken."
+   },
+   "sharf": {
+    "ru": "На по́лке у ле́вой стены́, ря́дом с перча́тками.",
+    "de": "Im Regal an der linken Wand, neben den Handschuhen."
+   },
+   "perchatki": {
+    "ru": "На по́лке у ле́вой стены́, ря́дом с ша́рфом.",
+    "de": "Im Regal an der linken Wand, neben dem Schal."
+   },
+   "tufli": {
+    "ru": "На по́диуме спра́ва, ря́дом с сапога́ми.",
+    "de": "Auf dem Podest rechts, neben den Stiefeln."
+   },
+   "sapogi": {
+    "ru": "На по́диуме спра́ва, ря́дом с ту́флями.",
+    "de": "Auf dem Podest rechts, neben den Pumps."
+   },
+   "sumka": {
+    "ru": "На кру́глом столе́ спра́ва, ря́дом с по́диумом.",
+    "de": "Auf dem runden Tisch rechts, neben dem Podest."
+   },
+   "razmer": {
+    "ru": "На стене́, над пла́тьями.",
+    "de": "An der Wand, über den Kleidern."
+   },
+   "primerochnaya": {
+    "ru": "В глубине́ за́ла, у ле́вой стены́.",
+    "de": "Hinten im Raum, an der linken Wand."
+   },
+   "zerkalo": {
+    "ru": "В глубине́ сле́ва, ря́дом с приме́рочными.",
+    "de": "Hinten links, neben den Umkleidekabinen."
+   },
+   "veshalka": {
+    "ru": "На крючке́ у приме́рочных.",
+    "de": "Am Haken bei den Umkleidekabinen."
+   },
+   "maneken": {
+    "ru": "В це́нтре за́ла, на по́диуме.",
+    "de": "In der Mitte des Raums, auf dem Podest."
+   },
+   "polka": {
+    "ru": "У ле́вой стены́, бли́зко ко вхо́ду.",
+    "de": "An der linken Wand, nahe am Eingang."
+   },
+   "kassa": {
+    "ru": "У вы́хода, спра́ва.",
+    "de": "Am Ausgang, rechts."
+   }
+  }
+ },
+ "naryad": {
+  "titel": "Einkleiden",
+  "text": "Du hörst, was die Schaufensterpuppe anziehen soll. Suche die Sachen im Laden und tippe sie an – sie erscheinen auf der Puppe. Wenn alles passt, tippe auf „Гото́во“. Nach наде́ньте steht der Akkusativ: weibliche Wörter ändern sich (ю́бка → ю́бку), die anderen bleiben gleich.",
+  "runde": 6,
+  "figur": "f",
+  "puppe_ru": "На манеке́не",
+  "puppe_de": "Auf der Schaufensterpuppe",
+  "teile": {
+   "plate_krasnoe": {
+    "art": "kleid",
+    "farbe": "#c8302a",
+    "akk": "кра́сное пла́тье",
+    "akk_de": "das rote Kleid"
+   },
+   "plate_sinee": {
+    "art": "kleid",
+    "farbe": "#2b5fa8",
+    "akk": "си́нее пла́тье",
+    "akk_de": "das blaue Kleid"
+   },
+   "yubka_chernaya": {
+    "art": "rock",
+    "farbe": "#26262c",
+    "akk": "чёрную ю́бку",
+    "akk_de": "den schwarzen Rock"
+   },
+   "yubka_krasnaya": {
+    "art": "rock",
+    "farbe": "#c8302a",
+    "akk": "кра́сную ю́бку",
+    "akk_de": "den roten Rock"
+   },
+   "bryuki_sinie": {
+    "art": "hose",
+    "farbe": "#2b5fa8",
+    "akk": "си́ние брю́ки",
+    "akk_de": "die blaue Hose"
+   },
+   "bryuki_chernye": {
+    "art": "hose",
+    "farbe": "#26262c",
+    "akk": "чёрные брю́ки",
+    "akk_de": "die schwarze Hose"
+   },
+   "sviter_belyy": {
+    "art": "pulli",
+    "farbe": "#f4f1ea",
+    "akk": "бе́лый сви́тер",
+    "akk_de": "den weißen Pullover"
+   },
+   "sviter_krasnyy": {
+    "art": "pulli",
+    "farbe": "#c8302a",
+    "akk": "кра́сный сви́тер",
+    "akk_de": "den roten Pullover"
+   },
+   "bluzka": {
+    "art": "bluse",
+    "farbe": "#f4f1ea",
+    "akk": "бе́лую блу́зку",
+    "akk_de": "die weiße Bluse"
+   },
+   "kurtka": {
+    "art": "jacke",
+    "farbe": "#3f7d4e",
+    "akk": "зелёную ку́ртку",
+    "akk_de": "die grüne Jacke"
+   },
+   "palto": {
+    "art": "mantel",
+    "farbe": "#cdb48c",
+    "akk": "бе́жевое пальто́",
+    "akk_de": "den beigen Mantel"
+   },
+   "sharf": {
+    "art": "schal",
+    "farbe": "#2f8f86",
+    "akk": "бирюзо́вый шарф",
+    "akk_de": "den türkisfarbenen Schal"
+   },
+   "perchatki": {
+    "art": "handschuhe",
+    "farbe": "#8d7cc3",
+    "akk": "фиоле́товые перча́тки",
+    "akk_de": "die violetten Handschuhe"
+   },
+   "tufli": {
+    "art": "pumps",
+    "farbe": "#26262c",
+    "akk": "чёрные ту́фли",
+    "akk_de": "die schwarzen Pumps"
+   },
+   "sapogi": {
+    "art": "stiefel",
+    "farbe": "#7a4e2d",
+    "akk": "кори́чневые сапоги́",
+    "akk_de": "die braunen Stiefel"
+   },
+   "sumka": {
+    "art": "tasche",
+    "farbe": "#7a4e2d",
+    "akk": "кори́чневую су́мку",
+    "akk_de": "die braune Handtasche"
+   }
+  },
+  "aufgaben": [
+   {
+    "id": "n01",
+    "ru": "Наде́ньте на манеке́н си́нее пла́тье.",
+    "de": "Ziehen Sie der Schaufensterpuppe das blaue Kleid an.",
+    "soll": [
+     [
+      "plate_sinee"
+     ]
+    ],
+    "hinweis": "Gesucht: das blaue Kleid. Nach наде́ньте steht der Akkusativ. Hier sieht er wie der Nominativ aus (sächlich, männlich unbelebt, Mehrzahl).",
+    "falsch": {
+     "plate_krasnoe": "Falsche Farbe: Das rote Kleid (кра́сное пла́тье). Gesucht: das blaue Kleid – си́нее пла́тье.",
+     "yubka_chernaya": "Der schwarze Rock (чёрная ю́бка) – davon war nicht die Rede. Gesucht: das blaue Kleid – си́нее пла́тье.",
+     "yubka_krasnaya": "Der rote Rock (кра́сная ю́бка) – davon war nicht die Rede. Gesucht: das blaue Kleid – си́нее пла́тье.",
+     "bryuki_sinie": "Die blaue Hose (си́ние брю́ки) – davon war nicht die Rede. Gesucht: das blaue Kleid – си́нее пла́тье.",
+     "bryuki_chernye": "Die schwarze Hose (чёрные брю́ки) – davon war nicht die Rede. Gesucht: das blaue Kleid – си́нее пла́тье.",
+     "sviter_belyy": "Der weiße Pullover (бе́лый сви́тер) – davon war nicht die Rede. Gesucht: das blaue Kleid – си́нее пла́тье.",
+     "sviter_krasnyy": "Der rote Pullover (кра́сный сви́тер) – davon war nicht die Rede. Gesucht: das blaue Kleid – си́нее пла́тье.",
+     "bluzka": "Die weiße Bluse (блу́зка) – davon war nicht die Rede. Gesucht: das blaue Kleid – си́нее пла́тье.",
+     "kurtka": "Die grüne Jacke (ку́ртка) – davon war nicht die Rede. Gesucht: das blaue Kleid – си́нее пла́тье.",
+     "palto": "Der beige Mantel (пальто́) – davon war nicht die Rede. Gesucht: das blaue Kleid – си́нее пла́тье.",
+     "sharf": "Der türkisfarbene Schal (шарф) – davon war nicht die Rede. Gesucht: das blaue Kleid – си́нее пла́тье.",
+     "perchatki": "Die violetten Handschuhe (перча́тки) – davon war nicht die Rede. Gesucht: das blaue Kleid – си́нее пла́тье.",
+     "tufli": "Die schwarzen Pumps (ту́фли) – davon war nicht die Rede. Gesucht: das blaue Kleid – си́нее пла́тье.",
+     "sapogi": "Die braunen Stiefel (сапоги́) – davon war nicht die Rede. Gesucht: das blaue Kleid – си́нее пла́тье.",
+     "sumka": "Die braune Handtasche (су́мка) – davon war nicht die Rede. Gesucht: das blaue Kleid – си́нее пла́тье."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не си́нее пла́тье.",
+     "de": "Jetzt trägt die Schaufensterpuppe das blaue Kleid."
+    }
+   },
+   {
+    "id": "n02",
+    "ru": "Наде́ньте на манеке́н чёрную ю́бку.",
+    "de": "Ziehen Sie der Schaufensterpuppe den schwarzen Rock an.",
+    "soll": [
+     [
+      "yubka_chernaya"
+     ]
+    ],
+    "hinweis": "Gesucht: den schwarzen Rock. Nach наде́ньте steht der Akkusativ. Hier ändern sich nur weibliche Wörter auf -а/-я: чёрная ю́бка → чёрную ю́бку.",
+    "falsch": {
+     "plate_krasnoe": "Das rote Kleid (кра́сное пла́тье) – davon war nicht die Rede. Gesucht: den schwarzen Rock – чёрную ю́бку.",
+     "plate_sinee": "Das blaue Kleid (си́нее пла́тье) – davon war nicht die Rede. Gesucht: den schwarzen Rock – чёрную ю́бку.",
+     "yubka_krasnaya": "Falsche Farbe: Der rote Rock (кра́сная ю́бка). Gesucht: den schwarzen Rock – чёрную ю́бку.",
+     "bryuki_sinie": "Die blaue Hose (си́ние брю́ки) – davon war nicht die Rede. Gesucht: den schwarzen Rock – чёрную ю́бку.",
+     "bryuki_chernye": "Die schwarze Hose (чёрные брю́ки) – davon war nicht die Rede. Gesucht: den schwarzen Rock – чёрную ю́бку.",
+     "sviter_belyy": "Der weiße Pullover (бе́лый сви́тер) – davon war nicht die Rede. Gesucht: den schwarzen Rock – чёрную ю́бку.",
+     "sviter_krasnyy": "Der rote Pullover (кра́сный сви́тер) – davon war nicht die Rede. Gesucht: den schwarzen Rock – чёрную ю́бку.",
+     "bluzka": "Die weiße Bluse (блу́зка) – davon war nicht die Rede. Gesucht: den schwarzen Rock – чёрную ю́бку.",
+     "kurtka": "Die grüne Jacke (ку́ртка) – davon war nicht die Rede. Gesucht: den schwarzen Rock – чёрную ю́бку.",
+     "palto": "Der beige Mantel (пальто́) – davon war nicht die Rede. Gesucht: den schwarzen Rock – чёрную ю́бку.",
+     "sharf": "Der türkisfarbene Schal (шарф) – davon war nicht die Rede. Gesucht: den schwarzen Rock – чёрную ю́бку.",
+     "perchatki": "Die violetten Handschuhe (перча́тки) – davon war nicht die Rede. Gesucht: den schwarzen Rock – чёрную ю́бку.",
+     "tufli": "Die schwarzen Pumps (ту́фли) – davon war nicht die Rede. Gesucht: den schwarzen Rock – чёрную ю́бку.",
+     "sapogi": "Die braunen Stiefel (сапоги́) – davon war nicht die Rede. Gesucht: den schwarzen Rock – чёрную ю́бку.",
+     "sumka": "Die braune Handtasche (су́мка) – davon war nicht die Rede. Gesucht: den schwarzen Rock – чёрную ю́бку."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не чёрная ю́бка.",
+     "de": "Jetzt trägt die Schaufensterpuppe den schwarzen Rock."
+    }
+   },
+   {
+    "id": "n03",
+    "ru": "Наде́ньте на манеке́н кра́сный сви́тер.",
+    "de": "Ziehen Sie der Schaufensterpuppe den roten Pullover an.",
+    "soll": [
+     [
+      "sviter_krasnyy"
+     ]
+    ],
+    "hinweis": "Gesucht: den roten Pullover. Nach наде́ньте steht der Akkusativ. Hier sieht er wie der Nominativ aus (sächlich, männlich unbelebt, Mehrzahl).",
+    "falsch": {
+     "plate_krasnoe": "Das rote Kleid (кра́сное пла́тье) – davon war nicht die Rede. Gesucht: den roten Pullover – кра́сный сви́тер.",
+     "plate_sinee": "Das blaue Kleid (си́нее пла́тье) – davon war nicht die Rede. Gesucht: den roten Pullover – кра́сный сви́тер.",
+     "yubka_chernaya": "Der schwarze Rock (чёрная ю́бка) – davon war nicht die Rede. Gesucht: den roten Pullover – кра́сный сви́тер.",
+     "yubka_krasnaya": "Der rote Rock (кра́сная ю́бка) – davon war nicht die Rede. Gesucht: den roten Pullover – кра́сный сви́тер.",
+     "bryuki_sinie": "Die blaue Hose (си́ние брю́ки) – davon war nicht die Rede. Gesucht: den roten Pullover – кра́сный сви́тер.",
+     "bryuki_chernye": "Die schwarze Hose (чёрные брю́ки) – davon war nicht die Rede. Gesucht: den roten Pullover – кра́сный сви́тер.",
+     "sviter_belyy": "Falsche Farbe: Der weiße Pullover (бе́лый сви́тер). Gesucht: den roten Pullover – кра́сный сви́тер.",
+     "bluzka": "Die weiße Bluse (блу́зка) – davon war nicht die Rede. Gesucht: den roten Pullover – кра́сный сви́тер.",
+     "kurtka": "Die grüne Jacke (ку́ртка) – davon war nicht die Rede. Gesucht: den roten Pullover – кра́сный сви́тер.",
+     "palto": "Der beige Mantel (пальто́) – davon war nicht die Rede. Gesucht: den roten Pullover – кра́сный сви́тер.",
+     "sharf": "Der türkisfarbene Schal (шарф) – davon war nicht die Rede. Gesucht: den roten Pullover – кра́сный сви́тер.",
+     "perchatki": "Die violetten Handschuhe (перча́тки) – davon war nicht die Rede. Gesucht: den roten Pullover – кра́сный сви́тер.",
+     "tufli": "Die schwarzen Pumps (ту́фли) – davon war nicht die Rede. Gesucht: den roten Pullover – кра́сный сви́тер.",
+     "sapogi": "Die braunen Stiefel (сапоги́) – davon war nicht die Rede. Gesucht: den roten Pullover – кра́сный сви́тер.",
+     "sumka": "Die braune Handtasche (су́мка) – davon war nicht die Rede. Gesucht: den roten Pullover – кра́сный сви́тер."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не кра́сный сви́тер.",
+     "de": "Jetzt trägt die Schaufensterpuppe den roten Pullover."
+    }
+   },
+   {
+    "id": "n04",
+    "ru": "Наде́ньте на манеке́н кра́сное пла́тье и чёрные ту́фли.",
+    "de": "Ziehen Sie der Schaufensterpuppe das rote Kleid und die schwarzen Pumps an.",
+    "soll": [
+     [
+      "plate_krasnoe"
+     ],
+     [
+      "tufli"
+     ]
+    ],
+    "hinweis": "Gesucht: das rote Kleid und die schwarzen Pumps. Nach наде́ньте steht der Akkusativ. Hier sieht er wie der Nominativ aus (sächlich, männlich unbelebt, Mehrzahl).",
+    "falsch": {
+     "plate_sinee": "Falsche Farbe: Das blaue Kleid (си́нее пла́тье). Gesucht: das rote Kleid – кра́сное пла́тье.",
+     "yubka_chernaya": "Der schwarze Rock (чёрная ю́бка) – davon war nicht die Rede. Gesucht: das rote Kleid und die schwarzen Pumps – кра́сное пла́тье и чёрные ту́фли.",
+     "yubka_krasnaya": "Der rote Rock (кра́сная ю́бка) – davon war nicht die Rede. Gesucht: das rote Kleid und die schwarzen Pumps – кра́сное пла́тье и чёрные ту́фли.",
+     "bryuki_sinie": "Die blaue Hose (си́ние брю́ки) – davon war nicht die Rede. Gesucht: das rote Kleid und die schwarzen Pumps – кра́сное пла́тье и чёрные ту́фли.",
+     "bryuki_chernye": "Die schwarze Hose (чёрные брю́ки) – davon war nicht die Rede. Gesucht: das rote Kleid und die schwarzen Pumps – кра́сное пла́тье и чёрные ту́фли.",
+     "sviter_belyy": "Der weiße Pullover (бе́лый сви́тер) – davon war nicht die Rede. Gesucht: das rote Kleid und die schwarzen Pumps – кра́сное пла́тье и чёрные ту́фли.",
+     "sviter_krasnyy": "Der rote Pullover (кра́сный сви́тер) – davon war nicht die Rede. Gesucht: das rote Kleid und die schwarzen Pumps – кра́сное пла́тье и чёрные ту́фли.",
+     "bluzka": "Die weiße Bluse (блу́зка) – davon war nicht die Rede. Gesucht: das rote Kleid und die schwarzen Pumps – кра́сное пла́тье и чёрные ту́фли.",
+     "kurtka": "Die grüne Jacke (ку́ртка) – davon war nicht die Rede. Gesucht: das rote Kleid und die schwarzen Pumps – кра́сное пла́тье и чёрные ту́фли.",
+     "palto": "Der beige Mantel (пальто́) – davon war nicht die Rede. Gesucht: das rote Kleid und die schwarzen Pumps – кра́сное пла́тье и чёрные ту́фли.",
+     "sharf": "Der türkisfarbene Schal (шарф) – davon war nicht die Rede. Gesucht: das rote Kleid und die schwarzen Pumps – кра́сное пла́тье и чёрные ту́фли.",
+     "perchatki": "Die violetten Handschuhe (перча́тки) – davon war nicht die Rede. Gesucht: das rote Kleid und die schwarzen Pumps – кра́сное пла́тье и чёрные ту́фли.",
+     "sapogi": "Die braunen Stiefel (сапоги́) – davon war nicht die Rede. Gesucht: das rote Kleid und die schwarzen Pumps – кра́сное пла́тье и чёрные ту́фли.",
+     "sumka": "Die braune Handtasche (су́мка) – davon war nicht die Rede. Gesucht: das rote Kleid und die schwarzen Pumps – кра́сное пла́тье и чёрные ту́фли."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не кра́сное пла́тье и чёрные ту́фли.",
+     "de": "Jetzt trägt die Schaufensterpuppe das rote Kleid und die schwarzen Pumps."
+    }
+   },
+   {
+    "id": "n05",
+    "ru": "Наде́ньте на манеке́н бе́лый сви́тер и чёрную ю́бку.",
+    "de": "Ziehen Sie der Schaufensterpuppe den weißen Pullover und den schwarzen Rock an.",
+    "soll": [
+     [
+      "sviter_belyy"
+     ],
+     [
+      "yubka_chernaya"
+     ]
+    ],
+    "hinweis": "Gesucht: den weißen Pullover und den schwarzen Rock. Nach наде́ньте steht der Akkusativ. Hier ändern sich nur weibliche Wörter auf -а/-я: чёрная ю́бка → чёрную ю́бку.",
+    "falsch": {
+     "plate_krasnoe": "Das rote Kleid (кра́сное пла́тье) – davon war nicht die Rede. Gesucht: den weißen Pullover und den schwarzen Rock – бе́лый сви́тер и чёрную ю́бку.",
+     "plate_sinee": "Das blaue Kleid (си́нее пла́тье) – davon war nicht die Rede. Gesucht: den weißen Pullover und den schwarzen Rock – бе́лый сви́тер и чёрную ю́бку.",
+     "yubka_krasnaya": "Falsche Farbe: Der rote Rock (кра́сная ю́бка). Gesucht: den schwarzen Rock – чёрную ю́бку.",
+     "bryuki_sinie": "Die blaue Hose (си́ние брю́ки) – davon war nicht die Rede. Gesucht: den weißen Pullover und den schwarzen Rock – бе́лый сви́тер и чёрную ю́бку.",
+     "bryuki_chernye": "Die schwarze Hose (чёрные брю́ки) – davon war nicht die Rede. Gesucht: den weißen Pullover und den schwarzen Rock – бе́лый сви́тер и чёрную ю́бку.",
+     "sviter_krasnyy": "Falsche Farbe: Der rote Pullover (кра́сный сви́тер). Gesucht: den weißen Pullover – бе́лый сви́тер.",
+     "bluzka": "Die weiße Bluse (блу́зка) – davon war nicht die Rede. Gesucht: den weißen Pullover und den schwarzen Rock – бе́лый сви́тер и чёрную ю́бку.",
+     "kurtka": "Die grüne Jacke (ку́ртка) – davon war nicht die Rede. Gesucht: den weißen Pullover und den schwarzen Rock – бе́лый сви́тер и чёрную ю́бку.",
+     "palto": "Der beige Mantel (пальто́) – davon war nicht die Rede. Gesucht: den weißen Pullover und den schwarzen Rock – бе́лый сви́тер и чёрную ю́бку.",
+     "sharf": "Der türkisfarbene Schal (шарф) – davon war nicht die Rede. Gesucht: den weißen Pullover und den schwarzen Rock – бе́лый сви́тер и чёрную ю́бку.",
+     "perchatki": "Die violetten Handschuhe (перча́тки) – davon war nicht die Rede. Gesucht: den weißen Pullover und den schwarzen Rock – бе́лый сви́тер и чёрную ю́бку.",
+     "tufli": "Die schwarzen Pumps (ту́фли) – davon war nicht die Rede. Gesucht: den weißen Pullover und den schwarzen Rock – бе́лый сви́тер и чёрную ю́бку.",
+     "sapogi": "Die braunen Stiefel (сапоги́) – davon war nicht die Rede. Gesucht: den weißen Pullover und den schwarzen Rock – бе́лый сви́тер и чёрную ю́бку.",
+     "sumka": "Die braune Handtasche (су́мка) – davon war nicht die Rede. Gesucht: den weißen Pullover und den schwarzen Rock – бе́лый сви́тер и чёрную ю́бку."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не бе́лый сви́тер и чёрная ю́бка.",
+     "de": "Jetzt trägt die Schaufensterpuppe den weißen Pullover und den schwarzen Rock."
+    }
+   },
+   {
+    "id": "n06",
+    "ru": "Наде́ньте на манеке́н бе́лую блу́зку и си́ние брю́ки.",
+    "de": "Ziehen Sie der Schaufensterpuppe die weiße Bluse und die blaue Hose an.",
+    "soll": [
+     [
+      "bluzka"
+     ],
+     [
+      "bryuki_sinie"
+     ]
+    ],
+    "hinweis": "Gesucht: die weiße Bluse und die blaue Hose. Nach наде́ньте steht der Akkusativ. Hier ändern sich nur weibliche Wörter auf -а/-я: бе́лая блу́зка → бе́лую блу́зку.",
+    "falsch": {
+     "plate_krasnoe": "Das rote Kleid (кра́сное пла́тье) – davon war nicht die Rede. Gesucht: die weiße Bluse und die blaue Hose – бе́лую блу́зку и си́ние брю́ки.",
+     "plate_sinee": "Das blaue Kleid (си́нее пла́тье) – davon war nicht die Rede. Gesucht: die weiße Bluse und die blaue Hose – бе́лую блу́зку и си́ние брю́ки.",
+     "yubka_chernaya": "Der schwarze Rock (чёрная ю́бка) – davon war nicht die Rede. Gesucht: die weiße Bluse und die blaue Hose – бе́лую блу́зку и си́ние брю́ки.",
+     "yubka_krasnaya": "Der rote Rock (кра́сная ю́бка) – davon war nicht die Rede. Gesucht: die weiße Bluse und die blaue Hose – бе́лую блу́зку и си́ние брю́ки.",
+     "bryuki_chernye": "Falsche Farbe: Die schwarze Hose (чёрные брю́ки). Gesucht: die blaue Hose – си́ние брю́ки.",
+     "sviter_belyy": "Der weiße Pullover (бе́лый сви́тер) – davon war nicht die Rede. Gesucht: die weiße Bluse und die blaue Hose – бе́лую блу́зку и си́ние брю́ки.",
+     "sviter_krasnyy": "Der rote Pullover (кра́сный сви́тер) – davon war nicht die Rede. Gesucht: die weiße Bluse und die blaue Hose – бе́лую блу́зку и си́ние брю́ки.",
+     "kurtka": "Die grüne Jacke (ку́ртка) – davon war nicht die Rede. Gesucht: die weiße Bluse und die blaue Hose – бе́лую блу́зку и си́ние брю́ки.",
+     "palto": "Der beige Mantel (пальто́) – davon war nicht die Rede. Gesucht: die weiße Bluse und die blaue Hose – бе́лую блу́зку и си́ние брю́ки.",
+     "sharf": "Der türkisfarbene Schal (шарф) – davon war nicht die Rede. Gesucht: die weiße Bluse und die blaue Hose – бе́лую блу́зку и си́ние брю́ки.",
+     "perchatki": "Die violetten Handschuhe (перча́тки) – davon war nicht die Rede. Gesucht: die weiße Bluse und die blaue Hose – бе́лую блу́зку и си́ние брю́ки.",
+     "tufli": "Die schwarzen Pumps (ту́фли) – davon war nicht die Rede. Gesucht: die weiße Bluse und die blaue Hose – бе́лую блу́зку и си́ние брю́ки.",
+     "sapogi": "Die braunen Stiefel (сапоги́) – davon war nicht die Rede. Gesucht: die weiße Bluse und die blaue Hose – бе́лую блу́зку и си́ние брю́ки.",
+     "sumka": "Die braune Handtasche (су́мка) – davon war nicht die Rede. Gesucht: die weiße Bluse und die blaue Hose – бе́лую блу́зку и си́ние брю́ки."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не бе́лая блу́зка и си́ние брю́ки.",
+     "de": "Jetzt trägt die Schaufensterpuppe die weiße Bluse und die blaue Hose."
+    }
+   },
+   {
+    "id": "n07",
+    "ru": "Наде́ньте на манеке́н кра́сную ю́бку и бе́лую блу́зку.",
+    "de": "Ziehen Sie der Schaufensterpuppe den roten Rock und die weiße Bluse an.",
+    "soll": [
+     [
+      "yubka_krasnaya"
+     ],
+     [
+      "bluzka"
+     ]
+    ],
+    "hinweis": "Gesucht: den roten Rock und die weiße Bluse. Nach наде́ньте steht der Akkusativ. Hier ändern sich nur weibliche Wörter auf -а/-я: кра́сная ю́бка → кра́сную ю́бку; бе́лая блу́зка → бе́лую блу́зку.",
+    "falsch": {
+     "plate_krasnoe": "Das rote Kleid (кра́сное пла́тье) – davon war nicht die Rede. Gesucht: den roten Rock und die weiße Bluse – кра́сную ю́бку и бе́лую блу́зку.",
+     "plate_sinee": "Das blaue Kleid (си́нее пла́тье) – davon war nicht die Rede. Gesucht: den roten Rock und die weiße Bluse – кра́сную ю́бку и бе́лую блу́зку.",
+     "yubka_chernaya": "Falsche Farbe: Der schwarze Rock (чёрная ю́бка). Gesucht: den roten Rock – кра́сную ю́бку.",
+     "bryuki_sinie": "Die blaue Hose (си́ние брю́ки) – davon war nicht die Rede. Gesucht: den roten Rock und die weiße Bluse – кра́сную ю́бку и бе́лую блу́зку.",
+     "bryuki_chernye": "Die schwarze Hose (чёрные брю́ки) – davon war nicht die Rede. Gesucht: den roten Rock und die weiße Bluse – кра́сную ю́бку и бе́лую блу́зку.",
+     "sviter_belyy": "Der weiße Pullover (бе́лый сви́тер) – davon war nicht die Rede. Gesucht: den roten Rock und die weiße Bluse – кра́сную ю́бку и бе́лую блу́зку.",
+     "sviter_krasnyy": "Der rote Pullover (кра́сный сви́тер) – davon war nicht die Rede. Gesucht: den roten Rock und die weiße Bluse – кра́сную ю́бку и бе́лую блу́зку.",
+     "kurtka": "Die grüne Jacke (ку́ртка) – davon war nicht die Rede. Gesucht: den roten Rock und die weiße Bluse – кра́сную ю́бку и бе́лую блу́зку.",
+     "palto": "Der beige Mantel (пальто́) – davon war nicht die Rede. Gesucht: den roten Rock und die weiße Bluse – кра́сную ю́бку и бе́лую блу́зку.",
+     "sharf": "Der türkisfarbene Schal (шарф) – davon war nicht die Rede. Gesucht: den roten Rock und die weiße Bluse – кра́сную ю́бку и бе́лую блу́зку.",
+     "perchatki": "Die violetten Handschuhe (перча́тки) – davon war nicht die Rede. Gesucht: den roten Rock und die weiße Bluse – кра́сную ю́бку и бе́лую блу́зку.",
+     "tufli": "Die schwarzen Pumps (ту́фли) – davon war nicht die Rede. Gesucht: den roten Rock und die weiße Bluse – кра́сную ю́бку и бе́лую блу́зку.",
+     "sapogi": "Die braunen Stiefel (сапоги́) – davon war nicht die Rede. Gesucht: den roten Rock und die weiße Bluse – кра́сную ю́бку и бе́лую блу́зку.",
+     "sumka": "Die braune Handtasche (су́мка) – davon war nicht die Rede. Gesucht: den roten Rock und die weiße Bluse – кра́сную ю́бку и бе́лую блу́зку."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не кра́сная ю́бка и бе́лая блу́зка.",
+     "de": "Jetzt trägt die Schaufensterpuppe den roten Rock und die weiße Bluse."
+    }
+   },
+   {
+    "id": "n08",
+    "ru": "Э́то для рабо́ты. Наде́ньте на манеке́н ю́бку и блу́зку.",
+    "de": "Das ist für die Arbeit. Ziehen Sie der Schaufensterpuppe einen Rock und eine Bluse an.",
+    "soll": [
+     [
+      "yubka_chernaya",
+      "yubka_krasnaya"
+     ],
+     [
+      "bluzka"
+     ]
+    ],
+    "hinweis": "Gesucht: einen Rock und eine Bluse. Hier genügt irgendein passendes Teil – die Farbe ist frei. Nach наде́ньте steht der Akkusativ. Hier ändern sich nur weibliche Wörter auf -а/-я: ю́бка → ю́бку; блу́зка → блу́зку.",
+    "falsch": {
+     "plate_krasnoe": "Das rote Kleid (кра́сное пла́тье) – davon war nicht die Rede. Gesucht: einen Rock und eine Bluse – ю́бку и блу́зку.",
+     "plate_sinee": "Das blaue Kleid (си́нее пла́тье) – davon war nicht die Rede. Gesucht: einen Rock und eine Bluse – ю́бку и блу́зку.",
+     "bryuki_sinie": "Die blaue Hose (си́ние брю́ки) – davon war nicht die Rede. Gesucht: einen Rock und eine Bluse – ю́бку и блу́зку.",
+     "bryuki_chernye": "Die schwarze Hose (чёрные брю́ки) – davon war nicht die Rede. Gesucht: einen Rock und eine Bluse – ю́бку и блу́зку.",
+     "sviter_belyy": "Der weiße Pullover (бе́лый сви́тер) – davon war nicht die Rede. Gesucht: einen Rock und eine Bluse – ю́бку и блу́зку.",
+     "sviter_krasnyy": "Der rote Pullover (кра́сный сви́тер) – davon war nicht die Rede. Gesucht: einen Rock und eine Bluse – ю́бку и блу́зку.",
+     "kurtka": "Die grüne Jacke (ку́ртка) – davon war nicht die Rede. Gesucht: einen Rock und eine Bluse – ю́бку и блу́зку.",
+     "palto": "Der beige Mantel (пальто́) – davon war nicht die Rede. Gesucht: einen Rock und eine Bluse – ю́бку и блу́зку.",
+     "sharf": "Der türkisfarbene Schal (шарф) – davon war nicht die Rede. Gesucht: einen Rock und eine Bluse – ю́бку и блу́зку.",
+     "perchatki": "Die violetten Handschuhe (перча́тки) – davon war nicht die Rede. Gesucht: einen Rock und eine Bluse – ю́бку и блу́зку.",
+     "tufli": "Die schwarzen Pumps (ту́фли) – davon war nicht die Rede. Gesucht: einen Rock und eine Bluse – ю́бку и блу́зку.",
+     "sapogi": "Die braunen Stiefel (сапоги́) – davon war nicht die Rede. Gesucht: einen Rock und eine Bluse – ю́бку и блу́зку.",
+     "sumka": "Die braune Handtasche (су́мка) – davon war nicht die Rede. Gesucht: einen Rock und eine Bluse – ю́бку и блу́зку."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не ю́бка и блу́зка.",
+     "de": "Jetzt trägt die Schaufensterpuppe einen Rock und eine Bluse."
+    }
+   },
+   {
+    "id": "n09",
+    "ru": "Э́то для теа́тра. Наде́ньте на манеке́н пла́тье и ту́фли.",
+    "de": "Das ist für das Theater. Ziehen Sie der Schaufensterpuppe ein Kleid und Pumps an.",
+    "soll": [
+     [
+      "plate_krasnoe",
+      "plate_sinee"
+     ],
+     [
+      "tufli"
+     ]
+    ],
+    "hinweis": "Gesucht: ein Kleid und Pumps. Hier genügt irgendein passendes Teil – die Farbe ist frei. Nach наде́ньте steht der Akkusativ. Hier sieht er wie der Nominativ aus (sächlich, männlich unbelebt, Mehrzahl).",
+    "falsch": {
+     "yubka_chernaya": "Der schwarze Rock (чёрная ю́бка) – davon war nicht die Rede. Gesucht: ein Kleid und Pumps – пла́тье и ту́фли.",
+     "yubka_krasnaya": "Der rote Rock (кра́сная ю́бка) – davon war nicht die Rede. Gesucht: ein Kleid und Pumps – пла́тье и ту́фли.",
+     "bryuki_sinie": "Die blaue Hose (си́ние брю́ки) – davon war nicht die Rede. Gesucht: ein Kleid und Pumps – пла́тье и ту́фли.",
+     "bryuki_chernye": "Die schwarze Hose (чёрные брю́ки) – davon war nicht die Rede. Gesucht: ein Kleid und Pumps – пла́тье и ту́фли.",
+     "sviter_belyy": "Der weiße Pullover (бе́лый сви́тер) – davon war nicht die Rede. Gesucht: ein Kleid und Pumps – пла́тье и ту́фли.",
+     "sviter_krasnyy": "Der rote Pullover (кра́сный сви́тер) – davon war nicht die Rede. Gesucht: ein Kleid und Pumps – пла́тье и ту́фли.",
+     "bluzka": "Die weiße Bluse (блу́зка) – davon war nicht die Rede. Gesucht: ein Kleid und Pumps – пла́тье и ту́фли.",
+     "kurtka": "Die grüne Jacke (ку́ртка) – davon war nicht die Rede. Gesucht: ein Kleid und Pumps – пла́тье и ту́фли.",
+     "palto": "Der beige Mantel (пальто́) – davon war nicht die Rede. Gesucht: ein Kleid und Pumps – пла́тье и ту́фли.",
+     "sharf": "Der türkisfarbene Schal (шарф) – davon war nicht die Rede. Gesucht: ein Kleid und Pumps – пла́тье и ту́фли.",
+     "perchatki": "Die violetten Handschuhe (перча́тки) – davon war nicht die Rede. Gesucht: ein Kleid und Pumps – пла́тье и ту́фли.",
+     "sapogi": "Die braunen Stiefel (сапоги́) – davon war nicht die Rede. Gesucht: ein Kleid und Pumps – пла́тье и ту́фли.",
+     "sumka": "Die braune Handtasche (су́мка) – davon war nicht die Rede. Gesucht: ein Kleid und Pumps – пла́тье и ту́фли."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не пла́тье и ту́фли.",
+     "de": "Jetzt trägt die Schaufensterpuppe ein Kleid und Pumps."
+    }
+   },
+   {
+    "id": "n10",
+    "ru": "На у́лице хо́лодно. Наде́ньте на манеке́н ку́ртку и перча́тки.",
+    "de": "Draußen ist es kalt. Ziehen Sie der Schaufensterpuppe eine Jacke und Handschuhe an.",
+    "soll": [
+     [
+      "kurtka"
+     ],
+     [
+      "perchatki"
+     ]
+    ],
+    "hinweis": "Gesucht: eine Jacke und Handschuhe. Nach наде́ньте steht der Akkusativ. Hier ändern sich nur weibliche Wörter auf -а/-я: ку́ртка → ку́ртку.",
+    "falsch": {
+     "plate_krasnoe": "Das rote Kleid (кра́сное пла́тье) – davon war nicht die Rede. Gesucht: eine Jacke und Handschuhe – ку́ртку и перча́тки.",
+     "plate_sinee": "Das blaue Kleid (си́нее пла́тье) – davon war nicht die Rede. Gesucht: eine Jacke und Handschuhe – ку́ртку и перча́тки.",
+     "yubka_chernaya": "Der schwarze Rock (чёрная ю́бка) – davon war nicht die Rede. Gesucht: eine Jacke und Handschuhe – ку́ртку и перча́тки.",
+     "yubka_krasnaya": "Der rote Rock (кра́сная ю́бка) – davon war nicht die Rede. Gesucht: eine Jacke und Handschuhe – ку́ртку и перча́тки.",
+     "bryuki_sinie": "Die blaue Hose (си́ние брю́ки) – davon war nicht die Rede. Gesucht: eine Jacke und Handschuhe – ку́ртку и перча́тки.",
+     "bryuki_chernye": "Die schwarze Hose (чёрные брю́ки) – davon war nicht die Rede. Gesucht: eine Jacke und Handschuhe – ку́ртку и перча́тки.",
+     "sviter_belyy": "Der weiße Pullover (бе́лый сви́тер) – davon war nicht die Rede. Gesucht: eine Jacke und Handschuhe – ку́ртку и перча́тки.",
+     "sviter_krasnyy": "Der rote Pullover (кра́сный сви́тер) – davon war nicht die Rede. Gesucht: eine Jacke und Handschuhe – ку́ртку и перча́тки.",
+     "bluzka": "Die weiße Bluse (блу́зка) – davon war nicht die Rede. Gesucht: eine Jacke und Handschuhe – ку́ртку и перча́тки.",
+     "palto": "Der beige Mantel (пальто́) – davon war nicht die Rede. Gesucht: eine Jacke und Handschuhe – ку́ртку и перча́тки.",
+     "sharf": "Der türkisfarbene Schal (шарф) – davon war nicht die Rede. Gesucht: eine Jacke und Handschuhe – ку́ртку и перча́тки.",
+     "tufli": "Die schwarzen Pumps (ту́фли) – davon war nicht die Rede. Gesucht: eine Jacke und Handschuhe – ку́ртку и перча́тки.",
+     "sapogi": "Die braunen Stiefel (сапоги́) – davon war nicht die Rede. Gesucht: eine Jacke und Handschuhe – ку́ртку и перча́тки.",
+     "sumka": "Die braune Handtasche (су́мка) – davon war nicht die Rede. Gesucht: eine Jacke und Handschuhe – ку́ртку и перча́тки."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не ку́ртка и перча́тки.",
+     "de": "Jetzt trägt die Schaufensterpuppe eine Jacke und Handschuhe."
+    }
+   },
+   {
+    "id": "n11",
+    "ru": "Наде́ньте на манеке́н бе́лую блу́зку, чёрные брю́ки и чёрные ту́фли.",
+    "de": "Ziehen Sie der Schaufensterpuppe die weiße Bluse, die schwarze Hose und die schwarzen Pumps an.",
+    "soll": [
+     [
+      "bluzka"
+     ],
+     [
+      "bryuki_chernye"
+     ],
+     [
+      "tufli"
+     ]
+    ],
+    "hinweis": "Gesucht: die weiße Bluse, die schwarze Hose und die schwarzen Pumps. Nach наде́ньте steht der Akkusativ. Hier ändern sich nur weibliche Wörter auf -а/-я: бе́лая блу́зка → бе́лую блу́зку.",
+    "falsch": {
+     "plate_krasnoe": "Das rote Kleid (кра́сное пла́тье) – davon war nicht die Rede. Gesucht: die weiße Bluse, die schwarze Hose und die schwarzen Pumps – бе́лую блу́зку, чёрные брю́ки и чёрные ту́фли.",
+     "plate_sinee": "Das blaue Kleid (си́нее пла́тье) – davon war nicht die Rede. Gesucht: die weiße Bluse, die schwarze Hose und die schwarzen Pumps – бе́лую блу́зку, чёрные брю́ки и чёрные ту́фли.",
+     "yubka_chernaya": "Der schwarze Rock (чёрная ю́бка) – davon war nicht die Rede. Gesucht: die weiße Bluse, die schwarze Hose und die schwarzen Pumps – бе́лую блу́зку, чёрные брю́ки и чёрные ту́фли.",
+     "yubka_krasnaya": "Der rote Rock (кра́сная ю́бка) – davon war nicht die Rede. Gesucht: die weiße Bluse, die schwarze Hose und die schwarzen Pumps – бе́лую блу́зку, чёрные брю́ки и чёрные ту́фли.",
+     "bryuki_sinie": "Falsche Farbe: Die blaue Hose (си́ние брю́ки). Gesucht: die schwarze Hose – чёрные брю́ки.",
+     "sviter_belyy": "Der weiße Pullover (бе́лый сви́тер) – davon war nicht die Rede. Gesucht: die weiße Bluse, die schwarze Hose und die schwarzen Pumps – бе́лую блу́зку, чёрные брю́ки и чёрные ту́фли.",
+     "sviter_krasnyy": "Der rote Pullover (кра́сный сви́тер) – davon war nicht die Rede. Gesucht: die weiße Bluse, die schwarze Hose und die schwarzen Pumps – бе́лую блу́зку, чёрные брю́ки и чёрные ту́фли.",
+     "kurtka": "Die grüne Jacke (ку́ртка) – davon war nicht die Rede. Gesucht: die weiße Bluse, die schwarze Hose und die schwarzen Pumps – бе́лую блу́зку, чёрные брю́ки и чёрные ту́фли.",
+     "palto": "Der beige Mantel (пальто́) – davon war nicht die Rede. Gesucht: die weiße Bluse, die schwarze Hose und die schwarzen Pumps – бе́лую блу́зку, чёрные брю́ки и чёрные ту́фли.",
+     "sharf": "Der türkisfarbene Schal (шарф) – davon war nicht die Rede. Gesucht: die weiße Bluse, die schwarze Hose und die schwarzen Pumps – бе́лую блу́зку, чёрные брю́ки и чёрные ту́фли.",
+     "perchatki": "Die violetten Handschuhe (перча́тки) – davon war nicht die Rede. Gesucht: die weiße Bluse, die schwarze Hose und die schwarzen Pumps – бе́лую блу́зку, чёрные брю́ки и чёрные ту́фли.",
+     "sapogi": "Die braunen Stiefel (сапоги́) – davon war nicht die Rede. Gesucht: die weiße Bluse, die schwarze Hose und die schwarzen Pumps – бе́лую блу́зку, чёрные брю́ки и чёрные ту́фли.",
+     "sumka": "Die braune Handtasche (су́мка) – davon war nicht die Rede. Gesucht: die weiße Bluse, die schwarze Hose und die schwarzen Pumps – бе́лую блу́зку, чёрные брю́ки и чёрные ту́фли."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не бе́лая блу́зка, чёрные брю́ки и чёрные ту́фли.",
+     "de": "Jetzt trägt die Schaufensterpuppe die weiße Bluse, die schwarze Hose und die schwarzen Pumps."
+    }
+   },
+   {
+    "id": "n12",
+    "ru": "Наде́ньте на манеке́н кра́сный сви́тер, си́ние брю́ки и кори́чневые сапоги́.",
+    "de": "Ziehen Sie der Schaufensterpuppe den roten Pullover, die blaue Hose und die braunen Stiefel an.",
+    "soll": [
+     [
+      "sviter_krasnyy"
+     ],
+     [
+      "bryuki_sinie"
+     ],
+     [
+      "sapogi"
+     ]
+    ],
+    "hinweis": "Gesucht: den roten Pullover, die blaue Hose und die braunen Stiefel. Nach наде́ньте steht der Akkusativ. Hier sieht er wie der Nominativ aus (sächlich, männlich unbelebt, Mehrzahl).",
+    "falsch": {
+     "plate_krasnoe": "Das rote Kleid (кра́сное пла́тье) – davon war nicht die Rede. Gesucht: den roten Pullover, die blaue Hose und die braunen Stiefel – кра́сный сви́тер, си́ние брю́ки и кори́чневые сапоги́.",
+     "plate_sinee": "Das blaue Kleid (си́нее пла́тье) – davon war nicht die Rede. Gesucht: den roten Pullover, die blaue Hose und die braunen Stiefel – кра́сный сви́тер, си́ние брю́ки и кори́чневые сапоги́.",
+     "yubka_chernaya": "Der schwarze Rock (чёрная ю́бка) – davon war nicht die Rede. Gesucht: den roten Pullover, die blaue Hose und die braunen Stiefel – кра́сный сви́тер, си́ние брю́ки и кори́чневые сапоги́.",
+     "yubka_krasnaya": "Der rote Rock (кра́сная ю́бка) – davon war nicht die Rede. Gesucht: den roten Pullover, die blaue Hose und die braunen Stiefel – кра́сный сви́тер, си́ние брю́ки и кори́чневые сапоги́.",
+     "bryuki_chernye": "Falsche Farbe: Die schwarze Hose (чёрные брю́ки). Gesucht: die blaue Hose – си́ние брю́ки.",
+     "sviter_belyy": "Falsche Farbe: Der weiße Pullover (бе́лый сви́тер). Gesucht: den roten Pullover – кра́сный сви́тер.",
+     "bluzka": "Die weiße Bluse (блу́зка) – davon war nicht die Rede. Gesucht: den roten Pullover, die blaue Hose und die braunen Stiefel – кра́сный сви́тер, си́ние брю́ки и кори́чневые сапоги́.",
+     "kurtka": "Die grüne Jacke (ку́ртка) – davon war nicht die Rede. Gesucht: den roten Pullover, die blaue Hose und die braunen Stiefel – кра́сный сви́тер, си́ние брю́ки и кори́чневые сапоги́.",
+     "palto": "Der beige Mantel (пальто́) – davon war nicht die Rede. Gesucht: den roten Pullover, die blaue Hose und die braunen Stiefel – кра́сный сви́тер, си́ние брю́ки и кори́чневые сапоги́.",
+     "sharf": "Der türkisfarbene Schal (шарф) – davon war nicht die Rede. Gesucht: den roten Pullover, die blaue Hose und die braunen Stiefel – кра́сный сви́тер, си́ние брю́ки и кори́чневые сапоги́.",
+     "perchatki": "Die violetten Handschuhe (перча́тки) – davon war nicht die Rede. Gesucht: den roten Pullover, die blaue Hose und die braunen Stiefel – кра́сный сви́тер, си́ние брю́ки и кори́чневые сапоги́.",
+     "tufli": "Die schwarzen Pumps (ту́фли) – davon war nicht die Rede. Gesucht: den roten Pullover, die blaue Hose und die braunen Stiefel – кра́сный сви́тер, си́ние брю́ки и кори́чневые сапоги́.",
+     "sumka": "Die braune Handtasche (су́мка) – davon war nicht die Rede. Gesucht: den roten Pullover, die blaue Hose und die braunen Stiefel – кра́сный сви́тер, си́ние брю́ки и кори́чневые сапоги́."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не кра́сный сви́тер, си́ние брю́ки и кори́чневые сапоги́.",
+     "de": "Jetzt trägt die Schaufensterpuppe den roten Pullover, die blaue Hose und die braunen Stiefel."
+    }
+   },
+   {
+    "id": "n13",
+    "ru": "На у́лице хо́лодно. Наде́ньте на манеке́н пальто́, шарф и перча́тки.",
+    "de": "Draußen ist es kalt. Ziehen Sie der Schaufensterpuppe einen Mantel, einen Schal und Handschuhe an.",
+    "soll": [
+     [
+      "palto"
+     ],
+     [
+      "sharf"
+     ],
+     [
+      "perchatki"
+     ]
+    ],
+    "hinweis": "Gesucht: einen Mantel, einen Schal und Handschuhe. Nach наде́ньте steht der Akkusativ. Hier sieht er wie der Nominativ aus (sächlich, männlich unbelebt, Mehrzahl).",
+    "falsch": {
+     "plate_krasnoe": "Das rote Kleid (кра́сное пла́тье) – davon war nicht die Rede. Gesucht: einen Mantel, einen Schal und Handschuhe – пальто́, шарф и перча́тки.",
+     "plate_sinee": "Das blaue Kleid (си́нее пла́тье) – davon war nicht die Rede. Gesucht: einen Mantel, einen Schal und Handschuhe – пальто́, шарф и перча́тки.",
+     "yubka_chernaya": "Der schwarze Rock (чёрная ю́бка) – davon war nicht die Rede. Gesucht: einen Mantel, einen Schal und Handschuhe – пальто́, шарф и перча́тки.",
+     "yubka_krasnaya": "Der rote Rock (кра́сная ю́бка) – davon war nicht die Rede. Gesucht: einen Mantel, einen Schal und Handschuhe – пальто́, шарф и перча́тки.",
+     "bryuki_sinie": "Die blaue Hose (си́ние брю́ки) – davon war nicht die Rede. Gesucht: einen Mantel, einen Schal und Handschuhe – пальто́, шарф и перча́тки.",
+     "bryuki_chernye": "Die schwarze Hose (чёрные брю́ки) – davon war nicht die Rede. Gesucht: einen Mantel, einen Schal und Handschuhe – пальто́, шарф и перча́тки.",
+     "sviter_belyy": "Der weiße Pullover (бе́лый сви́тер) – davon war nicht die Rede. Gesucht: einen Mantel, einen Schal und Handschuhe – пальто́, шарф и перча́тки.",
+     "sviter_krasnyy": "Der rote Pullover (кра́сный сви́тер) – davon war nicht die Rede. Gesucht: einen Mantel, einen Schal und Handschuhe – пальто́, шарф и перча́тки.",
+     "bluzka": "Die weiße Bluse (блу́зка) – davon war nicht die Rede. Gesucht: einen Mantel, einen Schal und Handschuhe – пальто́, шарф и перча́тки.",
+     "kurtka": "Die grüne Jacke (ку́ртка) – davon war nicht die Rede. Gesucht: einen Mantel, einen Schal und Handschuhe – пальто́, шарф и перча́тки.",
+     "tufli": "Die schwarzen Pumps (ту́фли) – davon war nicht die Rede. Gesucht: einen Mantel, einen Schal und Handschuhe – пальто́, шарф и перча́тки.",
+     "sapogi": "Die braunen Stiefel (сапоги́) – davon war nicht die Rede. Gesucht: einen Mantel, einen Schal und Handschuhe – пальто́, шарф и перча́тки.",
+     "sumka": "Die braune Handtasche (су́мка) – davon war nicht die Rede. Gesucht: einen Mantel, einen Schal und Handschuhe – пальто́, шарф и перча́тки."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не пальто́, шарф и перча́тки.",
+     "de": "Jetzt trägt die Schaufensterpuppe einen Mantel, einen Schal und Handschuhe."
+    }
+   },
+   {
+    "id": "n14",
+    "ru": "На у́лице тепло́. Наде́ньте на манеке́н пла́тье и ту́фли и да́йте ему́ су́мку.",
+    "de": "Draußen ist es warm. Ziehen Sie der Schaufensterpuppe ein Kleid und Pumps an und geben Sie ihr eine Handtasche.",
+    "soll": [
+     [
+      "plate_krasnoe",
+      "plate_sinee"
+     ],
+     [
+      "sumka"
+     ],
+     [
+      "tufli"
+     ]
+    ],
+    "hinweis": "Gesucht: ein Kleid, eine Handtasche und Pumps. Hier genügt irgendein passendes Teil – die Farbe ist frei. Nach наде́ньте steht der Akkusativ. Hier ändern sich nur weibliche Wörter auf -а/-я: су́мка → су́мку. Die Handtasche „zieht man nicht an“: да́йте ему́ су́мку = geben Sie ihm (der Puppe) die Tasche. Wem? im Dativ: ему́ = ihm (манеке́н ist männlich).",
+    "falsch": {
+     "yubka_chernaya": "Der schwarze Rock (чёрная ю́бка) – davon war nicht die Rede. Gesucht: ein Kleid, eine Handtasche und Pumps – пла́тье, су́мку и ту́фли.",
+     "yubka_krasnaya": "Der rote Rock (кра́сная ю́бка) – davon war nicht die Rede. Gesucht: ein Kleid, eine Handtasche und Pumps – пла́тье, су́мку и ту́фли.",
+     "bryuki_sinie": "Die blaue Hose (си́ние брю́ки) – davon war nicht die Rede. Gesucht: ein Kleid, eine Handtasche und Pumps – пла́тье, су́мку и ту́фли.",
+     "bryuki_chernye": "Die schwarze Hose (чёрные брю́ки) – davon war nicht die Rede. Gesucht: ein Kleid, eine Handtasche und Pumps – пла́тье, су́мку и ту́фли.",
+     "sviter_belyy": "Der weiße Pullover (бе́лый сви́тер) – davon war nicht die Rede. Gesucht: ein Kleid, eine Handtasche und Pumps – пла́тье, су́мку и ту́фли.",
+     "sviter_krasnyy": "Der rote Pullover (кра́сный сви́тер) – davon war nicht die Rede. Gesucht: ein Kleid, eine Handtasche und Pumps – пла́тье, су́мку и ту́фли.",
+     "bluzka": "Die weiße Bluse (блу́зка) – davon war nicht die Rede. Gesucht: ein Kleid, eine Handtasche und Pumps – пла́тье, су́мку и ту́фли.",
+     "kurtka": "Die grüne Jacke (ку́ртка) – davon war nicht die Rede. Gesucht: ein Kleid, eine Handtasche und Pumps – пла́тье, су́мку и ту́фли.",
+     "palto": "Der beige Mantel (пальто́) – davon war nicht die Rede. Gesucht: ein Kleid, eine Handtasche und Pumps – пла́тье, су́мку и ту́фли.",
+     "sharf": "Der türkisfarbene Schal (шарф) – davon war nicht die Rede. Gesucht: ein Kleid, eine Handtasche und Pumps – пла́тье, су́мку и ту́фли.",
+     "perchatki": "Die violetten Handschuhe (перча́тки) – davon war nicht die Rede. Gesucht: ein Kleid, eine Handtasche und Pumps – пла́тье, су́мку и ту́фли.",
+     "sapogi": "Die braunen Stiefel (сапоги́) – davon war nicht die Rede. Gesucht: ein Kleid, eine Handtasche und Pumps – пла́тье, су́мку и ту́фли."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не пла́тье и ту́фли, а у манеке́на есть су́мка.",
+     "de": "Jetzt trägt die Schaufensterpuppe ein Kleid und Pumps, und sie hat eine Handtasche."
+    }
+   },
+   {
+    "id": "n15",
+    "ru": "Наде́ньте на манеке́н бе́лую блу́зку, чёрную ю́бку и чёрные ту́фли и да́йте ему́ кори́чневую су́мку.",
+    "de": "Ziehen Sie der Schaufensterpuppe die weiße Bluse, den schwarzen Rock und die schwarzen Pumps an und geben Sie ihr die braune Handtasche.",
+    "soll": [
+     [
+      "bluzka"
+     ],
+     [
+      "yubka_chernaya"
+     ],
+     [
+      "tufli"
+     ],
+     [
+      "sumka"
+     ]
+    ],
+    "hinweis": "Gesucht: die weiße Bluse, den schwarzen Rock, die schwarzen Pumps und die braune Handtasche. Nach наде́ньте steht der Akkusativ. Hier ändern sich nur weibliche Wörter auf -а/-я: бе́лая блу́зка → бе́лую блу́зку; чёрная ю́бка → чёрную ю́бку; кори́чневая су́мка → кори́чневую су́мку. Die Handtasche „zieht man nicht an“: да́йте ему́ су́мку = geben Sie ihm (der Puppe) die Tasche. Wem? im Dativ: ему́ = ihm (манеке́н ist männlich).",
+    "falsch": {
+     "plate_krasnoe": "Das rote Kleid (кра́сное пла́тье) – davon war nicht die Rede. Gesucht: die weiße Bluse, den schwarzen Rock, die schwarzen Pumps und die braune Handtasche – бе́лую блу́зку, чёрную ю́бку, чёрные ту́фли и кори́чневую су́мку.",
+     "plate_sinee": "Das blaue Kleid (си́нее пла́тье) – davon war nicht die Rede. Gesucht: die weiße Bluse, den schwarzen Rock, die schwarzen Pumps und die braune Handtasche – бе́лую блу́зку, чёрную ю́бку, чёрные ту́фли и кори́чневую су́мку.",
+     "yubka_krasnaya": "Falsche Farbe: Der rote Rock (кра́сная ю́бка). Gesucht: den schwarzen Rock – чёрную ю́бку.",
+     "bryuki_sinie": "Die blaue Hose (си́ние брю́ки) – davon war nicht die Rede. Gesucht: die weiße Bluse, den schwarzen Rock, die schwarzen Pumps und die braune Handtasche – бе́лую блу́зку, чёрную ю́бку, чёрные ту́фли и кори́чневую су́мку.",
+     "bryuki_chernye": "Die schwarze Hose (чёрные брю́ки) – davon war nicht die Rede. Gesucht: die weiße Bluse, den schwarzen Rock, die schwarzen Pumps und die braune Handtasche – бе́лую блу́зку, чёрную ю́бку, чёрные ту́фли и кори́чневую су́мку.",
+     "sviter_belyy": "Der weiße Pullover (бе́лый сви́тер) – davon war nicht die Rede. Gesucht: die weiße Bluse, den schwarzen Rock, die schwarzen Pumps und die braune Handtasche – бе́лую блу́зку, чёрную ю́бку, чёрные ту́фли и кори́чневую су́мку.",
+     "sviter_krasnyy": "Der rote Pullover (кра́сный сви́тер) – davon war nicht die Rede. Gesucht: die weiße Bluse, den schwarzen Rock, die schwarzen Pumps und die braune Handtasche – бе́лую блу́зку, чёрную ю́бку, чёрные ту́фли и кори́чневую су́мку.",
+     "kurtka": "Die grüne Jacke (ку́ртка) – davon war nicht die Rede. Gesucht: die weiße Bluse, den schwarzen Rock, die schwarzen Pumps und die braune Handtasche – бе́лую блу́зку, чёрную ю́бку, чёрные ту́фли и кори́чневую су́мку.",
+     "palto": "Der beige Mantel (пальто́) – davon war nicht die Rede. Gesucht: die weiße Bluse, den schwarzen Rock, die schwarzen Pumps und die braune Handtasche – бе́лую блу́зку, чёрную ю́бку, чёрные ту́фли и кори́чневую су́мку.",
+     "sharf": "Der türkisfarbene Schal (шарф) – davon war nicht die Rede. Gesucht: die weiße Bluse, den schwarzen Rock, die schwarzen Pumps und die braune Handtasche – бе́лую блу́зку, чёрную ю́бку, чёрные ту́фли и кори́чневую су́мку.",
+     "perchatki": "Die violetten Handschuhe (перча́тки) – davon war nicht die Rede. Gesucht: die weiße Bluse, den schwarzen Rock, die schwarzen Pumps und die braune Handtasche – бе́лую блу́зку, чёрную ю́бку, чёрные ту́фли и кори́чневую су́мку.",
+     "sapogi": "Die braunen Stiefel (сапоги́) – davon war nicht die Rede. Gesucht: die weiße Bluse, den schwarzen Rock, die schwarzen Pumps und die braune Handtasche – бе́лую блу́зку, чёрную ю́бку, чёрные ту́фли и кори́чневую су́мку."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не бе́лая блу́зка, чёрная ю́бка и чёрные ту́фли, а у манеке́на есть кори́чневая су́мка.",
+     "de": "Jetzt trägt die Schaufensterpuppe die weiße Bluse, den schwarzen Rock und die schwarzen Pumps, und sie hat die braune Handtasche."
+    }
+   },
+   {
+    "id": "n16",
+    "ru": "Наде́ньте на манеке́н зелёную ку́ртку, си́ние брю́ки, кори́чневые сапоги́ и перча́тки.",
+    "de": "Ziehen Sie der Schaufensterpuppe die grüne Jacke, die blaue Hose, die braunen Stiefel und Handschuhe an.",
+    "soll": [
+     [
+      "kurtka"
+     ],
+     [
+      "bryuki_sinie"
+     ],
+     [
+      "sapogi"
+     ],
+     [
+      "perchatki"
+     ]
+    ],
+    "hinweis": "Gesucht: die grüne Jacke, die blaue Hose, die braunen Stiefel und Handschuhe. Nach наде́ньте steht der Akkusativ. Hier ändern sich nur weibliche Wörter auf -а/-я: зелёная ку́ртка → зелёную ку́ртку.",
+    "falsch": {
+     "plate_krasnoe": "Das rote Kleid (кра́сное пла́тье) – davon war nicht die Rede. Gesucht: die grüne Jacke, die blaue Hose, die braunen Stiefel und Handschuhe – зелёную ку́ртку, си́ние брю́ки, кори́чневые сапоги́ и перча́тки.",
+     "plate_sinee": "Das blaue Kleid (си́нее пла́тье) – davon war nicht die Rede. Gesucht: die grüne Jacke, die blaue Hose, die braunen Stiefel und Handschuhe – зелёную ку́ртку, си́ние брю́ки, кори́чневые сапоги́ и перча́тки.",
+     "yubka_chernaya": "Der schwarze Rock (чёрная ю́бка) – davon war nicht die Rede. Gesucht: die grüne Jacke, die blaue Hose, die braunen Stiefel und Handschuhe – зелёную ку́ртку, си́ние брю́ки, кори́чневые сапоги́ и перча́тки.",
+     "yubka_krasnaya": "Der rote Rock (кра́сная ю́бка) – davon war nicht die Rede. Gesucht: die grüne Jacke, die blaue Hose, die braunen Stiefel und Handschuhe – зелёную ку́ртку, си́ние брю́ки, кори́чневые сапоги́ и перча́тки.",
+     "bryuki_chernye": "Falsche Farbe: Die schwarze Hose (чёрные брю́ки). Gesucht: die blaue Hose – си́ние брю́ки.",
+     "sviter_belyy": "Der weiße Pullover (бе́лый сви́тер) – davon war nicht die Rede. Gesucht: die grüne Jacke, die blaue Hose, die braunen Stiefel und Handschuhe – зелёную ку́ртку, си́ние брю́ки, кори́чневые сапоги́ и перча́тки.",
+     "sviter_krasnyy": "Der rote Pullover (кра́сный сви́тер) – davon war nicht die Rede. Gesucht: die grüne Jacke, die blaue Hose, die braunen Stiefel und Handschuhe – зелёную ку́ртку, си́ние брю́ки, кори́чневые сапоги́ и перча́тки.",
+     "bluzka": "Die weiße Bluse (блу́зка) – davon war nicht die Rede. Gesucht: die grüne Jacke, die blaue Hose, die braunen Stiefel und Handschuhe – зелёную ку́ртку, си́ние брю́ки, кори́чневые сапоги́ и перча́тки.",
+     "palto": "Der beige Mantel (пальто́) – davon war nicht die Rede. Gesucht: die grüne Jacke, die blaue Hose, die braunen Stiefel und Handschuhe – зелёную ку́ртку, си́ние брю́ки, кори́чневые сапоги́ и перча́тки.",
+     "sharf": "Der türkisfarbene Schal (шарф) – davon war nicht die Rede. Gesucht: die grüne Jacke, die blaue Hose, die braunen Stiefel und Handschuhe – зелёную ку́ртку, си́ние брю́ки, кори́чневые сапоги́ и перча́тки.",
+     "tufli": "Die schwarzen Pumps (ту́фли) – davon war nicht die Rede. Gesucht: die grüne Jacke, die blaue Hose, die braunen Stiefel und Handschuhe – зелёную ку́ртку, си́ние брю́ки, кори́чневые сапоги́ и перча́тки.",
+     "sumka": "Die braune Handtasche (су́мка) – davon war nicht die Rede. Gesucht: die grüne Jacke, die blaue Hose, die braunen Stiefel und Handschuhe – зелёную ку́ртку, си́ние брю́ки, кори́чневые сапоги́ и перча́тки."
+    },
+    "danach": {
+     "ru": "Тепе́рь на манеке́не зелёная ку́ртка, си́ние брю́ки, кори́чневые сапоги́ и перча́тки.",
+     "de": "Jetzt trägt die Schaufensterpuppe die grüne Jacke, die blaue Hose, die braunen Stiefel und Handschuhe."
+    }
+   }
+  ]
+ },
+ "auftrag": {
+  "ziele": {
+   "ziel-k-anna": {
+    "ru": "А́нна",
+    "de": "Anna, die junge Frau"
+   },
+   "ziel-k-olga": {
+    "ru": "О́льга",
+    "de": "Olga, die Blonde"
+   },
+   "ziel-k-lena": {
+    "ru": "Ле́на",
+    "de": "Lena, die Rothaarige"
+   },
+   "ziel-k-vera": {
+    "ru": "Ве́ра",
+    "de": "Vera, die ältere Frau"
+   },
+   "ziel-k-katya": {
+    "ru": "Ка́тя",
+    "de": "Katja, das Mädchen"
+   },
+   "ziel-k-ivan": {
+    "ru": "Ива́н",
+    "de": "Iwan, der dunkelhaarige Mann"
+   },
+   "ziel-k-petr": {
+    "ru": "Пётр",
+    "de": "Pjotr, der ältere Mann"
+   }
+  },
+  "kto": {
+   "titel": "Wer ist das?",
+   "text": "Hör zu, wen du suchen sollst, und tippe im Laden auf die richtige Person. Achte auf Kleidung und Farben: в + Präpositiv sagt, in welcher Kleidung jemand steckt (в кра́сном пла́тье = im roten Kleid).",
+   "runde": 8,
+   "ziel_muster": "^ziel-k-",
+   "aufgaben": [
+    {
+     "id": "kt01",
+     "ru": "Найди́те же́нщину в кра́сном пла́тье.",
+     "de": "Finden Sie die Frau, die ein rotes Kleid trägt.",
+     "ziel": "ziel-k-anna",
+     "hinweis": "Achte auf Kleidung und Farbe der Person. Nach в steht hier der Präpositiv (in welcher Kleidung?): кра́сное пла́тье → в кра́сном пла́тье. Endungen: männlich und sächlich -ом, weiblich -ой, Mehrzahl -ых.",
+     "falsch": {
+      "ziel-k-olga": "Olga trägt einen blauen Mantel und eine rote Mütze. Gesucht: ein rotes Kleid – в кра́сном пла́тье.",
+      "ziel-k-lena": "Lena trägt einen blauen Mantel und einen weißen Schal. Gesucht: ein rotes Kleid – в кра́сном пла́тье.",
+      "ziel-k-vera": "Vera trägt einen schwarzen Rock und einen grünen Pullover. Gesucht: ein rotes Kleid – в кра́сном пла́тье.",
+      "ziel-k-katya": "Katja trägt ein gelbes Kleid und eine weiße Mütze. Gesucht: ein rotes Kleid – в кра́сном пла́тье.",
+      "ziel-k-ivan": "Iwan trägt eine graue Hose und einen grünen Pullover. Gesucht: ein rotes Kleid – в кра́сном пла́тье.",
+      "ziel-k-petr": "Pjotr trägt einen grauen Anzug und eine rote Krawatte. Gesucht: ein rotes Kleid – в кра́сном пла́тье."
+     },
+     "danach": {
+      "ru": "Да, э́то я! Я в кра́сном пла́тье.",
+      "de": "Ja, das bin ich! Ich trage ein rotes Kleid."
+     }
+    },
+    {
+     "id": "kt02",
+     "ru": "Найди́те мужчи́ну в се́ром костю́ме и кра́сном га́лстуке.",
+     "de": "Finden Sie den Mann, der einen grauen Anzug und eine rote Krawatte trägt.",
+     "ziel": "ziel-k-petr",
+     "hinweis": "Achte auf Kleidung und Farbe der Person. Nach в steht hier der Präpositiv (in welcher Kleidung?): се́рый костю́м → в се́ром костю́ме; кра́сный га́лстук → в кра́сном га́лстуке. Endungen: männlich und sächlich -ом, weiblich -ой, Mehrzahl -ых.",
+     "falsch": {
+      "ziel-k-anna": "Anna trägt ein rotes Kleid und schwarze Schuhe. Gesucht: einen grauen Anzug und eine rote Krawatte – в се́ром костю́ме и кра́сном га́лстуке.",
+      "ziel-k-olga": "Olga trägt einen blauen Mantel und eine rote Mütze. Gesucht: einen grauen Anzug und eine rote Krawatte – в се́ром костю́ме и кра́сном га́лстуке.",
+      "ziel-k-lena": "Lena trägt einen blauen Mantel und einen weißen Schal. Gesucht: einen grauen Anzug und eine rote Krawatte – в се́ром костю́ме и кра́сном га́лстуке.",
+      "ziel-k-vera": "Vera trägt einen schwarzen Rock und einen grünen Pullover. Gesucht: einen grauen Anzug und eine rote Krawatte – в се́ром костю́ме и кра́сном га́лстуке.",
+      "ziel-k-katya": "Katja trägt ein gelbes Kleid und eine weiße Mütze. Gesucht: einen grauen Anzug und eine rote Krawatte – в се́ром костю́ме и кра́сном га́лстуке.",
+      "ziel-k-ivan": "Iwan trägt eine graue Hose und einen grünen Pullover. Gesucht: einen grauen Anzug und eine rote Krawatte – в се́ром костю́ме и кра́сном га́лстуке."
+     },
+     "danach": {
+      "ru": "Да, э́то я! Я в се́ром костю́ме и кра́сном га́лстуке.",
+      "de": "Ja, das bin ich! Ich trage einen grauen Anzug und eine rote Krawatte."
+     }
+    },
+    {
+     "id": "kt03",
+     "ru": "Найди́те де́вочку в жёлтом пла́тье.",
+     "de": "Finden Sie das Mädchen, das ein gelbes Kleid trägt.",
+     "ziel": "ziel-k-katya",
+     "hinweis": "Achte auf Kleidung und Farbe der Person. Nach в steht hier der Präpositiv (in welcher Kleidung?): жёлтое пла́тье → в жёлтом пла́тье. Endungen: männlich und sächlich -ом, weiblich -ой, Mehrzahl -ых.",
+     "falsch": {
+      "ziel-k-anna": "Anna trägt ein rotes Kleid und schwarze Schuhe. Gesucht: ein gelbes Kleid – в жёлтом пла́тье.",
+      "ziel-k-olga": "Olga trägt einen blauen Mantel und eine rote Mütze. Gesucht: ein gelbes Kleid – в жёлтом пла́тье.",
+      "ziel-k-lena": "Lena trägt einen blauen Mantel und einen weißen Schal. Gesucht: ein gelbes Kleid – в жёлтом пла́тье.",
+      "ziel-k-vera": "Vera trägt einen schwarzen Rock und einen grünen Pullover. Gesucht: ein gelbes Kleid – в жёлтом пла́тье.",
+      "ziel-k-ivan": "Iwan trägt eine graue Hose und einen grünen Pullover. Gesucht: ein gelbes Kleid – в жёлтом пла́тье.",
+      "ziel-k-petr": "Pjotr trägt einen grauen Anzug und eine rote Krawatte. Gesucht: ein gelbes Kleid – в жёлтом пла́тье."
+     },
+     "danach": {
+      "ru": "Да, э́то я! Я в жёлтом пла́тье.",
+      "de": "Ja, das bin ich! Ich trage ein gelbes Kleid."
+     }
+    },
+    {
+     "id": "kt04",
+     "ru": "Кто в чёрной ю́бке? Покажи́те.",
+     "de": "Wer trägt einen schwarzen Rock? Zeigen Sie die Person.",
+     "ziel": "ziel-k-vera",
+     "hinweis": "Achte auf Kleidung und Farbe der Person. Nach в steht hier der Präpositiv (in welcher Kleidung?): чёрная ю́бка → в чёрной ю́бке. Endungen: männlich und sächlich -ом, weiblich -ой, Mehrzahl -ых.",
+     "falsch": {
+      "ziel-k-anna": "Anna trägt ein rotes Kleid und schwarze Schuhe. Gesucht: einen schwarzen Rock – в чёрной ю́бке.",
+      "ziel-k-olga": "Olga trägt einen blauen Mantel und eine rote Mütze. Gesucht: einen schwarzen Rock – в чёрной ю́бке.",
+      "ziel-k-lena": "Lena trägt einen blauen Mantel und einen weißen Schal. Gesucht: einen schwarzen Rock – в чёрной ю́бке.",
+      "ziel-k-katya": "Katja trägt ein gelbes Kleid und eine weiße Mütze. Gesucht: einen schwarzen Rock – в чёрной ю́бке.",
+      "ziel-k-ivan": "Iwan trägt eine graue Hose und einen grünen Pullover. Gesucht: einen schwarzen Rock – в чёрной ю́бке.",
+      "ziel-k-petr": "Pjotr trägt einen grauen Anzug und eine rote Krawatte. Gesucht: einen schwarzen Rock – в чёрной ю́бке."
+     },
+     "danach": {
+      "ru": "Да, э́то я! Я в чёрной ю́бке.",
+      "de": "Ja, das bin ich! Ich trage einen schwarzen Rock."
+     }
+    },
+    {
+     "id": "kt05",
+     "ru": "Найди́те же́нщину в си́нем пальто́ и кра́сной ша́пке.",
+     "de": "Finden Sie die Frau, die einen blauen Mantel und eine rote Mütze trägt.",
+     "ziel": "ziel-k-olga",
+     "hinweis": "Achte auf Kleidung und Farbe der Person. Nach в steht hier der Präpositiv (in welcher Kleidung?): си́нее пальто́ → в си́нем пальто́; кра́сная ша́пка → в кра́сной ша́пке. Endungen: männlich und sächlich -ом, weiblich -ой, Mehrzahl -ых. пальто́ ändert sich nie: в си́нем пальто́.",
+     "falsch": {
+      "ziel-k-anna": "Anna trägt ein rotes Kleid und schwarze Schuhe. Gesucht: einen blauen Mantel und eine rote Mütze – в си́нем пальто́ и кра́сной ша́пке.",
+      "ziel-k-lena": "Lena trägt einen blauen Mantel und einen weißen Schal. Ein Teil stimmt (einen blauen Mantel), aber es kommt auf alle Teile an. Gesucht: einen blauen Mantel und eine rote Mütze – в си́нем пальто́ и кра́сной ша́пке.",
+      "ziel-k-vera": "Vera trägt einen schwarzen Rock und einen grünen Pullover. Gesucht: einen blauen Mantel und eine rote Mütze – в си́нем пальто́ и кра́сной ша́пке.",
+      "ziel-k-katya": "Katja trägt ein gelbes Kleid und eine weiße Mütze. Gesucht: einen blauen Mantel und eine rote Mütze – в си́нем пальто́ и кра́сной ша́пке.",
+      "ziel-k-ivan": "Iwan trägt eine graue Hose und einen grünen Pullover. Gesucht: einen blauen Mantel und eine rote Mütze – в си́нем пальто́ и кра́сной ша́пке.",
+      "ziel-k-petr": "Pjotr trägt einen grauen Anzug und eine rote Krawatte. Gesucht: einen blauen Mantel und eine rote Mütze – в си́нем пальто́ и кра́сной ша́пке."
+     },
+     "danach": {
+      "ru": "Да, э́то я! Я в си́нем пальто́ и кра́сной ша́пке.",
+      "de": "Ja, das bin ich! Ich trage einen blauen Mantel und eine rote Mütze."
+     }
+    },
+    {
+     "id": "kt06",
+     "ru": "Найди́те же́нщину в си́нем пальто́ и бе́лом ша́рфе.",
+     "de": "Finden Sie die Frau, die einen blauen Mantel und einen weißen Schal trägt.",
+     "ziel": "ziel-k-lena",
+     "hinweis": "Achte auf Kleidung und Farbe der Person. Nach в steht hier der Präpositiv (in welcher Kleidung?): си́нее пальто́ → в си́нем пальто́; бе́лый шарф → в бе́лом ша́рфе. Endungen: männlich und sächlich -ом, weiblich -ой, Mehrzahl -ых. пальто́ ändert sich nie: в си́нем пальто́.",
+     "falsch": {
+      "ziel-k-anna": "Anna trägt ein rotes Kleid und schwarze Schuhe. Gesucht: einen blauen Mantel und einen weißen Schal – в си́нем пальто́ и бе́лом ша́рфе.",
+      "ziel-k-olga": "Olga trägt einen blauen Mantel und eine rote Mütze. Ein Teil stimmt (einen blauen Mantel), aber es kommt auf alle Teile an. Gesucht: einen blauen Mantel und einen weißen Schal – в си́нем пальто́ и бе́лом ша́рфе.",
+      "ziel-k-vera": "Vera trägt einen schwarzen Rock und einen grünen Pullover. Gesucht: einen blauen Mantel und einen weißen Schal – в си́нем пальто́ и бе́лом ша́рфе.",
+      "ziel-k-katya": "Katja trägt ein gelbes Kleid und eine weiße Mütze. Gesucht: einen blauen Mantel und einen weißen Schal – в си́нем пальто́ и бе́лом ша́рфе.",
+      "ziel-k-ivan": "Iwan trägt eine graue Hose und einen grünen Pullover. Gesucht: einen blauen Mantel und einen weißen Schal – в си́нем пальто́ и бе́лом ша́рфе.",
+      "ziel-k-petr": "Pjotr trägt einen grauen Anzug und eine rote Krawatte. Gesucht: einen blauen Mantel und einen weißen Schal – в си́нем пальто́ и бе́лом ша́рфе."
+     },
+     "danach": {
+      "ru": "Да, э́то я! Я в си́нем пальто́ и бе́лом ша́рфе.",
+      "de": "Ja, das bin ich! Ich trage einen blauen Mantel und einen weißen Schal."
+     }
+    },
+    {
+     "id": "kt07",
+     "ru": "Найди́те мужчи́ну в се́рых брю́ках и зелёном сви́тере.",
+     "de": "Finden Sie den Mann, der eine graue Hose und einen grünen Pullover trägt.",
+     "ziel": "ziel-k-ivan",
+     "hinweis": "Achte auf Kleidung und Farbe der Person. Nach в steht hier der Präpositiv (in welcher Kleidung?): се́рые брю́ки → в се́рых брю́ках; зелёный сви́тер → в зелёном сви́тере. Endungen: männlich und sächlich -ом, weiblich -ой, Mehrzahl -ых.",
+     "falsch": {
+      "ziel-k-anna": "Anna trägt ein rotes Kleid und schwarze Schuhe. Gesucht: eine graue Hose und einen grünen Pullover – в се́рых брю́ках и зелёном сви́тере.",
+      "ziel-k-olga": "Olga trägt einen blauen Mantel und eine rote Mütze. Gesucht: eine graue Hose und einen grünen Pullover – в се́рых брю́ках и зелёном сви́тере.",
+      "ziel-k-lena": "Lena trägt einen blauen Mantel und einen weißen Schal. Gesucht: eine graue Hose und einen grünen Pullover – в се́рых брю́ках и зелёном сви́тере.",
+      "ziel-k-vera": "Vera trägt einen schwarzen Rock und einen grünen Pullover. Ein Teil stimmt (einen grünen Pullover), aber es kommt auf alle Teile an. Gesucht: eine graue Hose und einen grünen Pullover – в се́рых брю́ках и зелёном сви́тере.",
+      "ziel-k-katya": "Katja trägt ein gelbes Kleid und eine weiße Mütze. Gesucht: eine graue Hose und einen grünen Pullover – в се́рых брю́ках и зелёном сви́тере.",
+      "ziel-k-petr": "Pjotr trägt einen grauen Anzug und eine rote Krawatte. Gesucht: eine graue Hose und einen grünen Pullover – в се́рых брю́ках и зелёном сви́тере."
+     },
+     "danach": {
+      "ru": "Да, э́то я! Я в се́рых брю́ках и зелёном сви́тере.",
+      "de": "Ja, das bin ich! Ich trage eine graue Hose und einen grünen Pullover."
+     }
+    },
+    {
+     "id": "kt08",
+     "ru": "Кто в кра́сном пла́тье и чёрных ту́флях? Покажи́те.",
+     "de": "Wer trägt ein rotes Kleid und schwarze Schuhe? Zeigen Sie die Person.",
+     "ziel": "ziel-k-anna",
+     "hinweis": "Achte auf Kleidung und Farbe der Person. Nach в steht hier der Präpositiv (in welcher Kleidung?): кра́сное пла́тье → в кра́сном пла́тье; чёрные ту́фли → в чёрных ту́флях. Endungen: männlich und sächlich -ом, weiblich -ой, Mehrzahl -ых.",
+     "falsch": {
+      "ziel-k-olga": "Olga trägt einen blauen Mantel und eine rote Mütze. Gesucht: ein rotes Kleid und schwarze Schuhe – в кра́сном пла́тье и чёрных ту́флях.",
+      "ziel-k-lena": "Lena trägt einen blauen Mantel und einen weißen Schal. Gesucht: ein rotes Kleid und schwarze Schuhe – в кра́сном пла́тье и чёрных ту́флях.",
+      "ziel-k-vera": "Vera trägt einen schwarzen Rock und einen grünen Pullover. Gesucht: ein rotes Kleid und schwarze Schuhe – в кра́сном пла́тье и чёрных ту́флях.",
+      "ziel-k-katya": "Katja trägt ein gelbes Kleid und eine weiße Mütze. Gesucht: ein rotes Kleid und schwarze Schuhe – в кра́сном пла́тье и чёрных ту́флях.",
+      "ziel-k-ivan": "Iwan trägt eine graue Hose und einen grünen Pullover. Gesucht: ein rotes Kleid und schwarze Schuhe – в кра́сном пла́тье и чёрных ту́флях.",
+      "ziel-k-petr": "Pjotr trägt einen grauen Anzug und eine rote Krawatte. Gesucht: ein rotes Kleid und schwarze Schuhe – в кра́сном пла́тье и чёрных ту́флях."
+     },
+     "danach": {
+      "ru": "Да, э́то я! Я в кра́сном пла́тье и чёрных ту́флях.",
+      "de": "Ja, das bin ich! Ich trage ein rotes Kleid und schwarze Schuhe."
+     }
+    },
+    {
+     "id": "kt09",
+     "ru": "Кто в кра́сной ша́пке? Покажи́те.",
+     "de": "Wer trägt eine rote Mütze? Zeigen Sie die Person.",
+     "ziel": "ziel-k-olga",
+     "hinweis": "Achte auf Kleidung und Farbe der Person. Nach в steht hier der Präpositiv (in welcher Kleidung?): кра́сная ша́пка → в кра́сной ша́пке. Endungen: männlich und sächlich -ом, weiblich -ой, Mehrzahl -ых.",
+     "falsch": {
+      "ziel-k-anna": "Anna trägt ein rotes Kleid und schwarze Schuhe. Gesucht: eine rote Mütze – в кра́сной ша́пке.",
+      "ziel-k-lena": "Lena trägt einen blauen Mantel und einen weißen Schal. Gesucht: eine rote Mütze – в кра́сной ша́пке.",
+      "ziel-k-vera": "Vera trägt einen schwarzen Rock und einen grünen Pullover. Gesucht: eine rote Mütze – в кра́сной ша́пке.",
+      "ziel-k-katya": "Katja trägt ein gelbes Kleid und eine weiße Mütze. Gesucht: eine rote Mütze – в кра́сной ша́пке.",
+      "ziel-k-ivan": "Iwan trägt eine graue Hose und einen grünen Pullover. Gesucht: eine rote Mütze – в кра́сной ша́пке.",
+      "ziel-k-petr": "Pjotr trägt einen grauen Anzug und eine rote Krawatte. Gesucht: eine rote Mütze – в кра́сной ша́пке."
+     },
+     "danach": {
+      "ru": "Да, э́то я! Я в кра́сной ша́пке.",
+      "de": "Ja, das bin ich! Ich trage eine rote Mütze."
+     }
+    },
+    {
+     "id": "kt10",
+     "ru": "Кто в бе́лой ша́пке? Покажи́те.",
+     "de": "Wer trägt eine weiße Mütze? Zeigen Sie die Person.",
+     "ziel": "ziel-k-katya",
+     "hinweis": "Achte auf Kleidung und Farbe der Person. Nach в steht hier der Präpositiv (in welcher Kleidung?): бе́лая ша́пка → в бе́лой ша́пке. Endungen: männlich und sächlich -ом, weiblich -ой, Mehrzahl -ых.",
+     "falsch": {
+      "ziel-k-anna": "Anna trägt ein rotes Kleid und schwarze Schuhe. Gesucht: eine weiße Mütze – в бе́лой ша́пке.",
+      "ziel-k-olga": "Olga trägt einen blauen Mantel und eine rote Mütze. Gesucht: eine weiße Mütze – в бе́лой ша́пке.",
+      "ziel-k-lena": "Lena trägt einen blauen Mantel und einen weißen Schal. Gesucht: eine weiße Mütze – в бе́лой ша́пке.",
+      "ziel-k-vera": "Vera trägt einen schwarzen Rock und einen grünen Pullover. Gesucht: eine weiße Mütze – в бе́лой ша́пке.",
+      "ziel-k-ivan": "Iwan trägt eine graue Hose und einen grünen Pullover. Gesucht: eine weiße Mütze – в бе́лой ша́пке.",
+      "ziel-k-petr": "Pjotr trägt einen grauen Anzug und eine rote Krawatte. Gesucht: eine weiße Mütze – в бе́лой ша́пке."
+     },
+     "danach": {
+      "ru": "Да, э́то я! Я в бе́лой ша́пке.",
+      "de": "Ja, das bin ich! Ich trage eine weiße Mütze."
+     }
+    },
+    {
+     "id": "kt11",
+     "ru": "Найди́те же́нщину. На ней си́нее пальто́ и бе́лый шарф.",
+     "de": "Finden Sie die Frau. Sie trägt einen blauen Mantel und einen weißen Schal.",
+     "ziel": "ziel-k-lena",
+     "hinweis": "На ней / на нём + Nominativ heißt „sie / er trägt …“ (wörtlich: auf ihr / auf ihm ist …). Gesucht: си́нее пальто́; бе́лый шарф. Achte auf Kleidung und Farbe; ней = sie, нём = er (nach на bekommen он/она́ ein н-: на нём, на ней). Die Kleidung steht dabei im Nominativ.",
+     "falsch": {
+      "ziel-k-anna": "Anna trägt ein rotes Kleid und schwarze Schuhe. Gesucht: einen blauen Mantel und einen weißen Schal – си́нее пальто́ и бе́лый шарф.",
+      "ziel-k-olga": "Olga trägt einen blauen Mantel und eine rote Mütze. Ein Teil stimmt (einen blauen Mantel), aber es kommt auf alle Teile an. Gesucht: einen blauen Mantel und einen weißen Schal – си́нее пальто́ и бе́лый шарф.",
+      "ziel-k-vera": "Vera trägt einen schwarzen Rock und einen grünen Pullover. Gesucht: einen blauen Mantel und einen weißen Schal – си́нее пальто́ и бе́лый шарф.",
+      "ziel-k-katya": "Katja trägt ein gelbes Kleid und eine weiße Mütze. Gesucht: einen blauen Mantel und einen weißen Schal – си́нее пальто́ и бе́лый шарф.",
+      "ziel-k-ivan": "Iwan trägt eine graue Hose und einen grünen Pullover. Gesucht: einen blauen Mantel und einen weißen Schal – си́нее пальто́ и бе́лый шарф.",
+      "ziel-k-petr": "Pjotr trägt einen grauen Anzug und eine rote Krawatte. Gesucht: einen blauen Mantel und einen weißen Schal – си́нее пальто́ и бе́лый шарф."
+     },
+     "danach": {
+      "ru": "Да, э́то я! На мне си́нее пальто́ и бе́лый шарф.",
+      "de": "Ja, das bin ich! Ich trage einen blauen Mantel und einen weißen Schal."
+     }
+    },
+    {
+     "id": "kt12",
+     "ru": "Найди́те же́нщину. На ней чёрная ю́бка и зелёный сви́тер.",
+     "de": "Finden Sie die Frau. Sie trägt einen schwarzen Rock und einen grünen Pullover.",
+     "ziel": "ziel-k-vera",
+     "hinweis": "На ней / на нём + Nominativ heißt „sie / er trägt …“ (wörtlich: auf ihr / auf ihm ist …). Gesucht: чёрная ю́бка; зелёный сви́тер. Achte auf Kleidung und Farbe; ней = sie, нём = er (nach на bekommen он/она́ ein н-: на нём, на ней). Die Kleidung steht dabei im Nominativ.",
+     "falsch": {
+      "ziel-k-anna": "Anna trägt ein rotes Kleid und schwarze Schuhe. Gesucht: einen schwarzen Rock und einen grünen Pullover – чёрная ю́бка и зелёный сви́тер.",
+      "ziel-k-olga": "Olga trägt einen blauen Mantel und eine rote Mütze. Gesucht: einen schwarzen Rock und einen grünen Pullover – чёрная ю́бка и зелёный сви́тер.",
+      "ziel-k-lena": "Lena trägt einen blauen Mantel und einen weißen Schal. Gesucht: einen schwarzen Rock und einen grünen Pullover – чёрная ю́бка и зелёный сви́тер.",
+      "ziel-k-katya": "Katja trägt ein gelbes Kleid und eine weiße Mütze. Gesucht: einen schwarzen Rock und einen grünen Pullover – чёрная ю́бка и зелёный сви́тер.",
+      "ziel-k-ivan": "Iwan trägt eine graue Hose und einen grünen Pullover. Ein Teil stimmt (einen grünen Pullover), aber es kommt auf alle Teile an. Gesucht: einen schwarzen Rock und einen grünen Pullover – чёрная ю́бка и зелёный сви́тер.",
+      "ziel-k-petr": "Pjotr trägt einen grauen Anzug und eine rote Krawatte. Gesucht: einen schwarzen Rock und einen grünen Pullover – чёрная ю́бка и зелёный сви́тер."
+     },
+     "danach": {
+      "ru": "Да, э́то я! На мне чёрная ю́бка и зелёный сви́тер.",
+      "de": "Ja, das bin ich! Ich trage einen schwarzen Rock und einen grünen Pullover."
+     }
+    },
+    {
+     "id": "kt13",
+     "ru": "Найди́те мужчи́ну. На нём се́рые брю́ки и зелёный сви́тер.",
+     "de": "Finden Sie den Mann. Er trägt eine graue Hose und einen grünen Pullover.",
+     "ziel": "ziel-k-ivan",
+     "hinweis": "На ней / на нём + Nominativ heißt „sie / er trägt …“ (wörtlich: auf ihr / auf ihm ist …). Gesucht: се́рые брю́ки; зелёный сви́тер. Achte auf Kleidung und Farbe; ней = sie, нём = er (nach на bekommen он/она́ ein н-: на нём, на ней). Die Kleidung steht dabei im Nominativ.",
+     "falsch": {
+      "ziel-k-anna": "Anna trägt ein rotes Kleid und schwarze Schuhe. Gesucht: eine graue Hose und einen grünen Pullover – се́рые брю́ки и зелёный сви́тер.",
+      "ziel-k-olga": "Olga trägt einen blauen Mantel und eine rote Mütze. Gesucht: eine graue Hose und einen grünen Pullover – се́рые брю́ки и зелёный сви́тер.",
+      "ziel-k-lena": "Lena trägt einen blauen Mantel und einen weißen Schal. Gesucht: eine graue Hose und einen grünen Pullover – се́рые брю́ки и зелёный сви́тер.",
+      "ziel-k-vera": "Vera trägt einen schwarzen Rock und einen grünen Pullover. Ein Teil stimmt (einen grünen Pullover), aber es kommt auf alle Teile an. Gesucht: eine graue Hose und einen grünen Pullover – се́рые брю́ки и зелёный сви́тер.",
+      "ziel-k-katya": "Katja trägt ein gelbes Kleid und eine weiße Mütze. Gesucht: eine graue Hose und einen grünen Pullover – се́рые брю́ки и зелёный сви́тер.",
+      "ziel-k-petr": "Pjotr trägt einen grauen Anzug und eine rote Krawatte. Gesucht: eine graue Hose und einen grünen Pullover – се́рые брю́ки и зелёный сви́тер."
+     },
+     "danach": {
+      "ru": "Да, э́то я! На мне се́рые брю́ки и зелёный сви́тер.",
+      "de": "Ja, das bin ich! Ich trage eine graue Hose und einen grünen Pullover."
+     }
+    },
+    {
+     "id": "kt14",
+     "ru": "Кто с кра́сным га́лстуком? Покажи́те.",
+     "de": "Wer trägt eine rote Krawatte? Zeigen Sie die Person.",
+     "ziel": "ziel-k-petr",
+     "hinweis": "с + Instrumental heißt „mit“: кра́сный га́лстук → с кра́сным га́лстуком (mit der roten Krawatte). Achte auf die Farbe und die Endung -ом.",
+     "falsch": {
+      "ziel-k-anna": "Anna trägt ein rotes Kleid und schwarze Schuhe. Gesucht: eine rote Krawatte – с кра́сным га́лстуком.",
+      "ziel-k-olga": "Olga trägt einen blauen Mantel und eine rote Mütze. Gesucht: eine rote Krawatte – с кра́сным га́лстуком.",
+      "ziel-k-lena": "Lena trägt einen blauen Mantel und einen weißen Schal. Gesucht: eine rote Krawatte – с кра́сным га́лстуком.",
+      "ziel-k-vera": "Vera trägt einen schwarzen Rock und einen grünen Pullover. Gesucht: eine rote Krawatte – с кра́сным га́лстуком.",
+      "ziel-k-katya": "Katja trägt ein gelbes Kleid und eine weiße Mütze. Gesucht: eine rote Krawatte – с кра́сным га́лстуком.",
+      "ziel-k-ivan": "Iwan trägt eine graue Hose und einen grünen Pullover. Gesucht: eine rote Krawatte – с кра́сным га́лстуком."
+     },
+     "danach": {
+      "ru": "Да, э́то я! Я с кра́сным га́лстуком.",
+      "de": "Ja, das bin ich! Ich trage eine rote Krawatte."
+     }
+    },
+    {
+     "id": "kt15",
+     "ru": "Найди́те мужчи́ну в се́ром костю́ме с кра́сным га́лстуком.",
+     "de": "Finden Sie den Mann, der einen grauen Anzug und eine rote Krawatte trägt.",
+     "ziel": "ziel-k-petr",
+     "hinweis": "с + Instrumental heißt „mit“: кра́сный га́лстук → с кра́сным га́лстуком (mit der roten Krawatte). Und в се́ром костю́ме = im grauen Anzug. Achte auf die Farbe und die Endung -ом.",
+     "falsch": {
+      "ziel-k-anna": "Anna trägt ein rotes Kleid und schwarze Schuhe. Gesucht: einen grauen Anzug und eine rote Krawatte – в се́ром костю́ме с кра́сным га́лстуком.",
+      "ziel-k-olga": "Olga trägt einen blauen Mantel und eine rote Mütze. Gesucht: einen grauen Anzug und eine rote Krawatte – в се́ром костю́ме с кра́сным га́лстуком.",
+      "ziel-k-lena": "Lena trägt einen blauen Mantel und einen weißen Schal. Gesucht: einen grauen Anzug und eine rote Krawatte – в се́ром костю́ме с кра́сным га́лстуком.",
+      "ziel-k-vera": "Vera trägt einen schwarzen Rock und einen grünen Pullover. Gesucht: einen grauen Anzug und eine rote Krawatte – в се́ром костю́ме с кра́сным га́лстуком.",
+      "ziel-k-katya": "Katja trägt ein gelbes Kleid und eine weiße Mütze. Gesucht: einen grauen Anzug und eine rote Krawatte – в се́ром костю́ме с кра́сным га́лстуком.",
+      "ziel-k-ivan": "Iwan trägt eine graue Hose und einen grünen Pullover. Gesucht: einen grauen Anzug und eine rote Krawatte – в се́ром костю́ме с кра́сным га́лстуком."
+     },
+     "danach": {
+      "ru": "Да, э́то я! Я в се́ром костю́ме с кра́сным га́лстуком.",
+      "de": "Ja, das bin ich! Ich trage einen grauen Anzug und eine rote Krawatte."
+     }
+    },
+    {
+     "id": "kt16",
+     "ru": "Найди́те де́вочку. На ней жёлтое пла́тье и бе́лая ша́пка.",
+     "de": "Finden Sie das Mädchen. Sie trägt ein gelbes Kleid und eine weiße Mütze.",
+     "ziel": "ziel-k-katya",
+     "hinweis": "На ней / на нём + Nominativ heißt „sie / er trägt …“ (wörtlich: auf ihr / auf ihm ist …). Gesucht: жёлтое пла́тье; бе́лая ша́пка. Achte auf Kleidung und Farbe; ней = sie, нём = er (nach на bekommen он/она́ ein н-: на нём, на ней). Die Kleidung steht dabei im Nominativ.",
+     "falsch": {
+      "ziel-k-anna": "Anna trägt ein rotes Kleid und schwarze Schuhe. Gesucht: ein gelbes Kleid und eine weiße Mütze – жёлтое пла́тье и бе́лая ша́пка.",
+      "ziel-k-olga": "Olga trägt einen blauen Mantel und eine rote Mütze. Gesucht: ein gelbes Kleid und eine weiße Mütze – жёлтое пла́тье и бе́лая ша́пка.",
+      "ziel-k-lena": "Lena trägt einen blauen Mantel und einen weißen Schal. Gesucht: ein gelbes Kleid und eine weiße Mütze – жёлтое пла́тье и бе́лая ша́пка.",
+      "ziel-k-vera": "Vera trägt einen schwarzen Rock und einen grünen Pullover. Gesucht: ein gelbes Kleid und eine weiße Mütze – жёлтое пла́тье и бе́лая ша́пка.",
+      "ziel-k-ivan": "Iwan trägt eine graue Hose und einen grünen Pullover. Gesucht: ein gelbes Kleid und eine weiße Mütze – жёлтое пла́тье и бе́лая ша́пка.",
+      "ziel-k-petr": "Pjotr trägt einen grauen Anzug und eine rote Krawatte. Gesucht: ein gelbes Kleid und eine weiße Mütze – жёлтое пла́тье и бе́лая ша́пка."
+     },
+     "danach": {
+      "ru": "Да, э́то я! На мне жёлтое пла́тье и бе́лая ша́пка.",
+      "de": "Ja, das bin ich! Ich trage ein gelbes Kleid und eine weiße Mütze."
+     }
+    },
+    {
+     "id": "kt17",
+     "ru": "Найди́те же́нщину. На ней си́нее пальто́ и кра́сная ша́пка.",
+     "de": "Finden Sie die Frau. Sie trägt einen blauen Mantel und eine rote Mütze.",
+     "ziel": "ziel-k-olga",
+     "hinweis": "На ней / на нём + Nominativ heißt „sie / er trägt …“ (wörtlich: auf ihr / auf ihm ist …). Gesucht: си́нее пальто́; кра́сная ша́пка. Achte auf Kleidung und Farbe; ней = sie, нём = er (nach на bekommen он/она́ ein н-: на нём, на ней). Die Kleidung steht dabei im Nominativ.",
+     "falsch": {
+      "ziel-k-anna": "Anna trägt ein rotes Kleid und schwarze Schuhe. Gesucht: einen blauen Mantel und eine rote Mütze – си́нее пальто́ и кра́сная ша́пка.",
+      "ziel-k-lena": "Lena trägt einen blauen Mantel und einen weißen Schal. Ein Teil stimmt (einen blauen Mantel), aber es kommt auf alle Teile an. Gesucht: einen blauen Mantel und eine rote Mütze – си́нее пальто́ и кра́сная ша́пка.",
+      "ziel-k-vera": "Vera trägt einen schwarzen Rock und einen grünen Pullover. Gesucht: einen blauen Mantel und eine rote Mütze – си́нее пальто́ и кра́сная ша́пка.",
+      "ziel-k-katya": "Katja trägt ein gelbes Kleid und eine weiße Mütze. Gesucht: einen blauen Mantel und eine rote Mütze – си́нее пальто́ и кра́сная ша́пка.",
+      "ziel-k-ivan": "Iwan trägt eine graue Hose und einen grünen Pullover. Gesucht: einen blauen Mantel und eine rote Mütze – си́нее пальто́ и кра́сная ша́пка.",
+      "ziel-k-petr": "Pjotr trägt einen grauen Anzug und eine rote Krawatte. Gesucht: einen blauen Mantel und eine rote Mütze – си́нее пальто́ и кра́сная ша́пка."
+     },
+     "danach": {
+      "ru": "Да, э́то я! На мне си́нее пальто́ и кра́сная ша́пка.",
+      "de": "Ja, das bin ich! Ich trage einen blauen Mantel und eine rote Mütze."
+     }
+    }
+   ]
   }
  }
 }

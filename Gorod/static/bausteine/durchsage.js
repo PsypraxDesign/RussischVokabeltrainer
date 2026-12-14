@@ -99,7 +99,7 @@
             zeige(a, { verdeckt: v = false, stimmeErsatz } = {}) {
                 clearTimeout(wegZeit);
                 jetzt = a; ersatz = stimmeErsatz;
-                G.satz(q('.ru'), a.ru, { box: q('.ds-gram'), stimme: 'weiblich' });
+                G.satz(q('.ru'), a.ru, { box: q('.ds-gram'), stimme: 'weiblich', de: a.de });   // antippbar erst, wenn der Text aufgedeckt ist
                 q('.ds-gram').hidden = true;
                 q('.de').textContent = a.de;
                 verdeckt = v; jetztZeigen = { ru: false, de: false };
@@ -283,7 +283,7 @@
                 if (!laufend || i !== nr) return;
                 q('#nochmal').disabled = false;
                 const f = a.frage;
-                G.satz(q('#frage'), f.text);
+                G.satz(q('#frage'), f.text, { de: f.de });
                 const box = q('#optionen');
                 G.mischen([{ ...f.richtig, ok: true }, ...f.falsch]).forEach((o, n) => {
                     const b = document.createElement('button');
@@ -306,7 +306,7 @@
                     knopf.classList.add('treffer');
                     rm.className = 'rueckmeldung gut';
                     rm.innerHTML = `✓ <strong></strong><br><span class="klein">${G.esc(o.de || '')}</span>`;
-                    G.satz(rm.querySelector('strong'), o.text, { box: G.gramBox(rm) });
+                    G.satz(rm.querySelector('strong'), o.text, { box: G.gramBox(rm), de: o.de });
                     ctx.sage(o.text);
                     // jetzt darf man nachlesen, was gesagt wurde – und die Tafel springt um
                     lautsprecher.aufdecken();

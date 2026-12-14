@@ -21,7 +21,7 @@ module/cafe/
 | `titel` | ja | `{ "ru": "кафе́", "de": "Café" }` |
 | `praeposition` | ja | `в` oder `на` (Я иду́ в/на …) |
 | `satz_hin`, `satz_hin_de` | nein | gesprochen beim Hineingehen |
-| `stufen` | ja | Reihenfolge der Bausteine: `entdecken`, `hoeren`, `dialog`, `bezahlen`, `wo`, `etagen`, `aufzug`, `pass`, `gepaeck`, `zoll`, `fahrplan`, `fahrkarte`, `zug`, `einkaufen`, `theke`, `kasse`, `stundenplan`, `unterricht`, `anprobe`, `rechnen`, `literatur`, `wege`, `durchsagen`, Zug: `platz`, `verstauen`, `tee`, `provodnitsa`, `sosedi`, `klasse` |
+| `stufen` | ja | Reihenfolge der Bausteine: `entdecken`, `hoeren`, `dialog`, `bezahlen`, `wo`, `etagen`, `aufzug`, `pass`, `gepaeck`, `zoll`, `fahrplan`, `fahrkarte`, `zug`, `einkaufen`, `theke`, `kasse`, `stundenplan`, `unterricht`, `anprobe`, `rechnen`, `literatur`, `wege`, `durchsagen`, Zug: `platz`, `verstauen`, `tee`, `provodnitsa`, `sosedi`, `klasse`; Mode: `naryad`, `kto`, `poryadok`, `vozvrat`, `atele` |
 | `grafik` | ja | `{ "aussen": "grafik/aussen.svg", "innen": "grafik/innen.svg" }` |
 | `stufen_titel` | nein | eigene Namen in der Stufenleiste, z. B. `{ "einkaufen": "Ranzen packen" }` |
 | `farbe` | nein | Akzentfarbe des Gebäudes |
@@ -121,6 +121,58 @@ Stufenleiste: Module mit mehr als 8 Stufen (Zug: 10) bekommen die Klasse `.stufe
   Aufgaben zuerst) und „Weiter“. Der Server prüft: `ziele` (id beginnt mit `ziel-`, ru, de, **Klickfläche
   `ziel-…` im Ersatzbild**), je Stufe titel/text/aufgaben, jede Aufgabe id (eindeutig), ru, de, ziel (steht in `ziele`),
   hinweis, `falsch`-Schlüssel mit `ziel-` müssen bekannte Ziele sein.
+- **Mode: `kto`, `poryadok`** (Damen- und Herrenmode, ebenfalls `auftrag.js`, `ziele: true`; Blöcke `auftrag.kto` / `auftrag.poryadok`,
+  Ziele in `auftrag.ziele`, Schema wie `platz`/`verstauen`; Stufennamen „Wer ist das?“ / „Aufräumen“):
+  - `kto` („Найди́те же́нщину в кра́сном пальто́ и чёрной ша́пке.“): eine **Person** antippen, Ziele `ziel-k-<id>`. Ohne
+    `ziel_muster` sind alle `ziel-k-…` aktiv (nicht nur die der Aufgaben, sonst wären falsche Personen nicht antippbar).
+    `danach` = Satz der Person („Да, э́то я!“), `falsch["ziel-k-…"]` erklärt, was die Angetippte trägt. Keine Raum-Aktion.
+    Im Ersatzbild tragen Personen, die es nur in dieser Stufe geben soll, die CSS-Klasse `nur-ziel` (`<g id="ziel-k-vera"
+    class="hotspot ziel nur-ziel">`): außerhalb der Auftrags-Stufen ist `display: none`.
+  - `poryadok` („Пове́сьте пальто́ на ве́шалку.“ – вешать/класть/ставить + Akkusativ: wohin?): einen **Ort** antippen
+    (`ziel-veshalka`, `ziel-polka` …), `danach` „Тепе́рь пальто́ виси́т на ве́шалке.“ (wo? + Präpositiv). `ding` ist hier ein
+    **Objekt** `{ "wort": "<wort-id>", "art": "<ART>", "farbe": "#rrggbb" }` (der Server prüft es). In der Tafel zeigt eine kleine
+    Zeichnung („In deiner Hand“), was man hält; der Raum bekommt `aktion('poryadok', { hand: ding })` zu Beginn jeder Aufgabe,
+    `aktion('poryadok', { ziel, ding })` beim Treffer, `aktion('poryadok', null)` räumt ab. Alle Orte sind aktiv.
+  Bei `kto`/`poryadok` heißt das Ergebnis „auf Anhieb gefunden“ bzw. „… richtig aufgeräumt“; Texte wie „Fahrkarte“ oder
+  „Gepäck“ kommen nicht vor (die Fahrkartenkarte gibt es nur bei `platz`).
+- **Mode: `naryad` – Einkleiden** (Baustein `naryad.js`, `klickbar: true`; Damen und Herren): Man hört „Наде́ньте на манеке́н
+  си́нее пла́тье и чёрные ту́фли.“ (Herren: den Anlass, „Ива́н идёт в теа́тр …“), sucht die Sachen im Raum und tippt sie an; sie
+  erscheinen auf einer gezeichneten **Papierpuppe** in der Tafel (und auf der Schaufensterpuppe im Raum). „Гото́во“ prüft.
+  ```
+  "naryad": {
+    "titel", "text" (deutsche Einleitung), "runde": 6, "figur": "f" | "m",
+    "puppe_ru": "На манеке́не", "puppe_de": "Auf der Schaufensterpuppe",
+    "teile": { "<wort-id>": { "art": "<ART>", "farbe": "#rrggbb", "akk": "си́нее пла́тье", "akk_de": "das blaue Kleid" }, … },
+    "aufgaben": [ { "id", "ru", "de", "soll": [["plate_sinee"], ["tufli","sapogi"]], "hinweis",
+                    "falsch"?: { "<wort-id>": "Erklärung" }, "danach"?: { "ru", "de" } } ]
+  }
+  ```
+  `teile`-Schlüssel sind ids aus `woerter` (angetippt wird deren `hotspot`; Nominativ steht dort). `soll` = Gruppen, aus
+  jeder genau ein Teil; mehrere Einträge einer Gruppe sind Alternativen im **gleichen Slot**; Gruppen einer Aufgabe dürfen
+  sich in den Slots nicht überschneiden (der Server prüft das). ARTEN: `kleid rock hose jeans pulli bluse hemd jacke mantel
+  anzug sakko schal krawatte guertel muetze handschuhe pumps schuhe stiefel tasche socken`. Slots (ein neues Teil im selben Slot
+  ersetzt das alte): kleid → oben+unten; anzug → jacke+unten; rock/hose/jeans → unten; pulli/bluse/hemd → oben; sakko → jacke;
+  mantel/jacke → mantel; schal → hals; krawatte → kragen; guertel → taille; muetze → kopf; handschuhe → haende;
+  pumps/schuhe/stiefel → fuesse; socken → socken; tasche → tasche.
+  Ablauf: Satz (`Gorod.satz`, 🔊), Knöpfe „Übersetzung“, „💡 Tipp“ (beim zweiten Mal Rahmen/Pfeil am nächsten fehlenden Teil), „🧭
+  Hinführen“ (zum nächsten fehlenden Teil) und – nur im 3D-Raum – „👀 Puppe ansehen“. Antippen zieht an (Chip „На манеке́не:
+  …“ mit × zum Ausziehen; nochmaliges Antippen sagt nur an). „Гото́во“: falsche Teile werden einzeln genannt (Name – deutsch, dann
+  `falsch[<id>]` oder ein allgemeiner Satz), Fehlendes beim ersten Mal nur als Anzahl, ab dem zweiten Mal mit Namen. Sterne wie bei
+  `auftrag.js` (auf Anhieb = ohne Fehler und Hilfe), bestes Ergebnis `stand.naryad_bestes`. **Raum:** bei jeder Änderung
+  `aktion('naryad', { teile: [{ id, art, farbe }…], neu: '<wort-id>' | null })` (immer die ganze Liste, am Anfang jeder Aufgabe leer),
+  `aktion('naryad', null)` beim Verlassen, `aktion('naryad_hin')` = Knopf „Puppe ansehen“.
+  Dieselben Kleidungszeichnungen stehen als `Gorod.kleidung` (`puppe`, `symbol`, `ersetze`, `slotsVon`) allen Bausteinen offen.
+- **Mode: `vozvrat` (Umtausch, Damen) und `atele` (Maßatelier, Herren)**: Schalter-Stufen (`schalter.js`, Szenen unter
+  `reise.szenen.<stufe>`). Neu für jeden Knoten: wahlweise `"raum": "<name>"` (Text oder Liste) → sobald der Knoten beginnt, geht
+  `ctx.raum3d.aktion('<name>', { wer: <Reisende(r)>, knoten: '<id>' })` an den Raum (ohne 3D-Raum nichts; Fehler des Raums
+  stören das Gespräch nicht). Namen: `vorhang_zu`, `vorhang_auf`, `spiegel` (Kundin/Kunde steht mit `wer.anprobe` im Spiegel),
+  `spiegel_passt` (dasselbe, jetzt passend), `spiegel_weg`, `massband` (nur atele), `stoff` (Stoffballen `wer.stoff` rollt aus, nur
+  atele), `tresen` (das zurückgebrachte Teil `wer.zurueck` liegt auf dem Kassentisch), `tresen_weg`. Beim Neustart der Szene
+  („Noch einmal“) und beim Verlassen räumen `vorhang_auf`, `spiegel_weg`, `tresen_weg` auf (nur bei Szenen, die `raum` benutzen).
+  Reisende: `anprobe` { `art`, `farbe`, `passt`: `klein` | `gross` }, `zurueck` { `art`, `farbe` }, `stoff` (#rrggbb) – der Server
+  verlangt sie, wo ein Knoten sie braucht. In der Tafel ändert sich dadurch nichts. „Weiter“ am Ende führt zur nächsten
+  Schalter-Stufe des Moduls; nach der letzten beginnt mit `reise.start_stufe` (Damen: `einkaufen`, Herren: `theke`; ohne Angabe die
+  erste Schalter-Stufe) eine neue Reise.
 - `stundenplan` (Stufe `stundenplan`, derselbe Baustein): statt `zuege` gibt es `spalten[]`, `zeilen[]`
   {`id`, `zellen[]`} und `raster` (CSS-Spalten); `stil: "kreide"` schreibt die Tafel mit Kreide.
   Fragen verweisen mit `zeile` auf eine Zeile. `einkaufen_text` passt die Texte des Einkaufs an
@@ -186,6 +238,21 @@ unterstrichen; Antippen zeigt die Erklärung. Antwort-Knöpfe bleiben ohne Stell
 - Prüfen: `node werkzeuge/grammatik_pruefen.js` zeigt je Regel Treffer über alle Module,
   `… pruefen.js <regel-id>` alle Treffer einer Regel mit Erklärung. Nach neuen Inhalten laufen lassen.
 - Ein Modul muss nichts dafür tun. Mathe (`rechnen`) hat zusätzlich eigene, handgeschriebene Stellen.
+- **Übersetzung oben in der Erklärung** (seit 13.12.2026): Zuerst und groß steht die Übersetzung des ganzen Satzes,
+  darunter klein „Die Stelle: …“ aus dem Regel-Feld `ueb` („Вам о́чень идёт“ → „… steht Ihnen sehr gut“), erst danach
+  die Regel. Ohne Satzübersetzung steht `ueb` oben. Die Bedeutungen der einzelnen Wörter stehen nur unten in der
+  Wortliste, **nie aneinandergereiht als Übersetzung** (Rückmeldung des Nutzers: Wortsalat, „begraben unter
+  Grammatikerklärungen“).
+  - Regel: `regel(…, ueb="?ne:… {de.verb} {de.wem} nicht\n… {de.verb} {de.wem} gut", de={"wem": {"вам": "Ihnen", …}})` –
+    es gilt die erste Zeile, die übrig bleibt (`?name:` nur mit, `!name:` nur ohne Gruppe), `{de.name}` übersetzt eine
+    Gruppe über die Tafel. Kein `ueb` ist besser als ein holpriges.
+  - Baustein: `Gorod.satz(el, ru, { de })` gibt die Satzübersetzung mit – **bei jedem Satz**, auch bei Aufgabensätzen
+    (Wunsch des Nutzers: wer eine Stelle antippt, holt sich eine Erklärung, und die beginnt mit der Übersetzung).
+    Sprechblasen bekommen sie als 4. Wert von `ctx.blase(text, de, figur, satzDe)`, auch wenn „immer übersetzen“ aus ist.
+  - Fehlt `de`, schlägt `G.satzDe(ru)` in `static/saetze_de.json` nach. Das erzeugt `python werkzeuge/saetze.py` aus
+    `werkzeuge/saetze/teil_*.py` (`SAETZE = {"Ру́сский.": "Deutsch."}`); es sammelt alle Beispielsätze der Wortkarten
+    (`woerter`/`umgebung`, Feld `satz` ohne `satz_de`) und meldet fehlende in `werkzeuge/saetze/offen.txt`.
+    **Nach neuen Inhalten laufen lassen**, bis offen.txt leer ist – wie beim Wörterbuch.
 
 ## Grafik
 
@@ -229,6 +296,9 @@ begehbaren Raum (three.js). `innen.svg` bleibt Pflicht: es ist der Ersatz ohne W
   den Tipp (so geschehen bei Theke, Regal und Kasse). Nach Änderungen jedes Wort einmal vom Tipp-Standplatz antippen.
 - **Regel für die Ware:** Ein Wort der Stufen steht nur an seiner Klickfläche. Was sonst im Regal steht,
   bekommt einen eigenen Namen (`k.zone`) – sonst tippt man beim Hören „richtig“ und bekommt nichts.
+- **Prüfstand** `werkzeuge/raum_pruefen.js`: öffnet ein Modul headless gegen einen eigenen Testserver (nie 5083), prüft das Raster
+  (kein Tipp ins Leere), alle Wörter und Drumherum auf Hinführen, Zeichenaufrufe/Dreiecke und die Konsole; auch als Baustein für
+  eigene Testskripte (`starte`, `raster`, `hinfuehren`; Kopfkommentar der Datei).
 - **Zweiter Raum: Flughafen** (`module/aeroport/raum3d.js` + `raum3d_dinge.js`, seit 07.12.): Ankunftshalle mit
   Passkontrolle, Gepäckband, Gepäckermittlung, Zoll und Ausgang; draußen das Rollfeld mit dem Flugzeug. Dafür kam ins
   Gerüst:
@@ -311,6 +381,19 @@ begehbaren Raum (three.js). `innen.svg` bleibt Pflicht: es ist der Ersatz ohne W
   (`platz`: nach jeder Aufgabe; `verstauen`: Gepäck bleibt während der Runde stehen, bei neuer Runde und beim Verlassen weg).
   Im Ersatzbild: `<g id="ziel-…" class="hotspot ziel">`; `.hotspot.ziel` ist außerhalb der Auftrags-Stufen nicht
   antippbar und nicht hervorgehoben, in Auftrags-Stufen sind dafür alle anderen `.hotspot` stumm (`.szene.ziele-an`).
+- **Modeläden** (`module/zhenskaya/`, `module/muzhskaya/`, seit 12.12.2026): je `raum3d.js` mit Teilmodulen; Damen hell in
+  Altrosa, Herren mit Nussholz und Maßatelier, beide mit GUM-Galerie vor den Schaufenstern. Kleidung, Schaufensterpuppe, gekleidete
+  Personen, Spiegel und Ladenmöbel kommen aus der **Kleiderkammer `static/raum3d_mode.js`** (`import { mode }`, `const M = mode(k)`;
+  alle Signaturen, Arten, Farben und Kosten im Kopfkommentar). Neue Kleidung oder Möbel dort ergänzen, nicht im Raum nachbauen.
+  Arten und Farben müssen zu `naryad.teile` passen (Papierpuppe in `naryad.js` und 3D-Puppe zeigen dasselbe).
+  - Personen aus `M.person` sind verschmolzen (3 Zeichenaufrufe), `zieheAn` baut sie neu; nur die Puppe blendet Teile weich ein.
+  - Der Spiegel ist ein Trugbild: eine Nische, in der mit `zeige({ art, farbe, passt })` eine Figur steht (zu eng / zu weit / passend).
+  - `kto`: vier der sieben Personen gibt es nur in dieser Stufe; unsichtbare Personen haben keine Klickfläche.
+  - Prüfstand 12./13.12.: Raster je 71.400 Tipps, 0 ins Leere; Hinführen Damen 25 + 31, Herren 20 + 37, alle angekommen; höchstens
+    128 / 135 Aufrufe und 115.000 / 107.000 Dreiecke. Bildzeit auf der GT 710 ohne Vsync (Güte 0, acht Blickrichtungen): beide Läden 5–13 ms,
+    zum Vergleich Bahnhof 5–9 ms, Supermarkt 21–32 ms. Je Raum eine frische Seite; einmal wiederholen – läuft nebenher etwas anderes auf der Karte, sind die
+    Werte doppelt so hoch.
+- `tippTest` meldet Auskunft-Personen mit `frag: true` (sie haben weder `hs` noch `name`).
 - **Einsteigen am Bahnhof** (`module/vokzal/raum3d_bahnsteig.js`): gibt es das Modul `poezd`, erscheint beim Entdecken
   näher als 4 m an der offenen Tür von Wagen 7 (x 1,5, z ≈ −6) der Knopf „🚆 Einsteigen – в ваго́н“ (unten Mitte, Klasse
   `r3-einsteigen`); Klick → `Gorod.oeffneModul('poezd', 'Я сажу́сь в по́езд.', 'Ich steige in den Zug.')`. Der Wechsel

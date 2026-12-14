@@ -54,7 +54,7 @@
                 const f = aktuelles();
                 if (!f || gesperrt) return;
                 hilfe = true;
-                G.satz(ctx.tafel.querySelector('#frage'), `Где ${f.ru}?`);
+                G.satz(ctx.tafel.querySelector('#frage'), `Где ${f.ru}?`, { de: G.woFrageDe(f.de, f.genus, f.deZahl) });
                 ctx.tafel.querySelector('#uebersetzung').textContent = G.woFrageDe(f.de, f.genus, f.deZahl);
                 ctx.tafel.querySelector('#uebersetzen').classList.add('benutzt');
             }
@@ -111,7 +111,7 @@
                     if (fehler === 0 && !hilfe) richtig++;
                     ctx.entmarkiere('tipp');
                     ctx.markiere(zielId, 'richtig', 1300);
-                    G.satz(ctx.tafel.querySelector('#frage'), `Где ${f.ru}?`);
+                    G.satz(ctx.tafel.querySelector('#frage'), `Где ${f.ru}?`, { de: G.woFrageDe(f.de, f.genus, f.deZahl) });
                     rm.className = 'rueckmeldung gut';
                     rm.innerHTML = `✓ <strong>${G.esc(f.ru)}</strong> – ${G.esc(f.de)}`;
                     ctx.sage(f.ru);

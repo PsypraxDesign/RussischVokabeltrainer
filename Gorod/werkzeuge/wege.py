@@ -136,7 +136,7 @@ MUSTER = {
                           falsch=[("A", "los", "fut"), ("A", "mehr", "praet"), ("B", "mehr", "fut")]),
 }
 
-ZUKUNFT = [("За́втра", "Morgen"), ("В суббо́ту", "Am Samstag"), ("Ве́чером", "Heute Abend")]
+ZUKUNFT = [("За́втра", "Morgen"), ("В суббо́ту", "Am Samstag"), ("Ве́чером", "Am Abend")]
 EREIGNIS = [
     ("telefon", lambda p: f"{p['dat']} позвони́ла ма́ма", lambda p: f"{DE['bekam'][p['p']]} {p['de_pron']} einen Anruf von Mama", "Mama anrief"),
     ("regen", lambda p: "начался́ дождь", lambda p: "fing es an zu regnen", "es anfing zu regnen"),
@@ -162,6 +162,28 @@ def bedeutung(art, typ, zeit):
         ("los", "fut"): f"Zukunft, vollendet: wird einmal {hin}",
         ("mehr", "fut"): f"Zukunft: wird regelmäßig {gehen}",
     }[(typ, zeit)] + (" (zu Fuß)" if art == "geh" else " (mit einem Fahrzeug)")
+
+
+def de_form(art, typ, zeit, wer):
+    """Deutsche Übersetzung einer einzelnen Verbform (mit Person und Bewegungsart)."""
+    p = wer["p"]
+    pr = gross(wer["de_pron"])
+    gehen = "gehen" if art == "geh" else "fahren"
+    mode = "zu Fuß" if art == "geh" else "mit Fahrzeug"
+    sein, werden = DE["sein"][p], DE["werden"][p]
+    if zeit == "inf":
+        return gross(f"{gehen} ({'in eine Richtung' if typ == 'eine' else 'hin und her'}, {mode})")
+    if zeit == "praes":
+        return f"{pr} {DE[art][p]} ({'gerade, eine Richtung' if typ == 'eine' else 'regelmäßig, hin und zurück'}, {mode})"
+    if zeit == "praet":
+        if typ == "eine":
+            return f"{pr} {DE['ging' if art == 'geh' else 'fuhr'][p]} (gerade, eine Richtung, {mode})"
+        if typ == "mehr":
+            return f"{pr} {sein} hin und zurück {'gegangen' if art == 'geh' else 'gefahren'} ({mode})"
+        return f"{pr} {sein} {'losgegangen' if art == 'geh' else 'losgefahren'} ({mode}, noch nicht zurück)"
+    if typ == "los":
+        return f"{pr} {werden} {'hingehen' if art == 'geh' else 'hinfahren'} (einmal, {mode})"
+    return f"{pr} {werden} regelmäßig {gehen} (hin und zurück, {mode})"
 
 
 def frage(muster, art, wer, ziel, mittel, mit_mittel, rnd):
@@ -212,7 +234,7 @@ def frage(muster, art, wer, ziel, mittel, mit_mittel, rnd):
         else:
             vor = (f"Где {['был', 'была́', 'бы́ли']['mfp'.index(g)]} {W} вчера́?", f"Wo {war} {Wde} gestern?")
         text = f"Вчера́ {W} … {ru_ziel}{mittel_ru}."
-        de = f"Gestern {war} {Wde} {de_wo} (hin und wieder zurück)."
+        de = f"Gestern {war} {Wde} {de_wo} (hin und zurück{mittel_de})."
         bild["zeit"] = "вчера́"
         lage = f"gefragt ist, wo {Wde} gestern {war}: {wer['de_pron']} {war} {de_wo} und {sein} wieder zurück"
     elif muster == "unterwegs":
@@ -235,7 +257,7 @@ def frage(muster, art, wer, ziel, mittel, mit_mittel, rnd):
         text = f"{zeit_ru} {W} … {ru_ziel}{mittel_ru}."
         de = f"{zeit_de} {geht} {Wde}{mittel_de} {de_wohin}."
         bild.update(zeit=zeit_ru.lower(), geist=True)
-        lage = f"es geht um ein einziges Mal in der Zukunft ({zeit_de.lower()})"
+        lage = f"es geht um ein einziges Mal in der Zukunft ({zeit_de[:1].lower() + zeit_de[1:]})"
     else:   # zukunft_regel
         zeit_ru, zeit_de, tage = HAEUFIG[rnd.choice([h for h in haeufig if h != "oft"])]
         text = f"В сле́дующем году́ {W} … {ru_ziel}{mittel_ru} {zeit_ru}."
@@ -259,7 +281,7 @@ def frage(muster, art, wer, ziel, mittel, mit_mittel, rnd):
             h = f"{f} = {bedeutung(a, typ, zeit)}. Hier: {lage} → {richtig}."
             if a != art:
                 h += " Und: " + ("zu Fuß heißt идти́ / ходи́ть." if art == "geh" else "mit einem Fahrzeug heißt es е́хать / е́здить.")
-        falsch.append({"text": f, "hinweis": h, "m": [a, typ, zeit]})
+        falsch.append({"text": f, "de": de_form(a, typ, zeit, wer), "hinweis": h, "m": [a, typ, zeit]})
 
     texte = [richtig] + [x["text"] for x in falsch]
     assert len(set(texte)) == 4, texte
@@ -270,7 +292,7 @@ def frage(muster, art, wer, ziel, mittel, mit_mittel, rnd):
         **({"vor": {"text": vor[0], "de": vor[1]}} if vor else {}),
         "text": text,
         "de": de,
-        "richtig": {"text": richtig, "satz": satz, "erklaerung": f"{richtig} = {bedeutung(art, m['typ'], m['zeit'])}.",
+        "richtig": {"text": richtig, "de": de_form(art, m["typ"], m["zeit"], wer), "satz": satz, "erklaerung": f"{richtig} = {bedeutung(art, m['typ'], m['zeit'])}.",
                     "m": [art, m["typ"], m["zeit"]]},
         "falsch": falsch,
         "schritt": schritt(muster, art, wer),
@@ -318,7 +340,7 @@ def schritt(muster, art, wer):
         "unterwegs": f"{Wde} {war} gerade mitten auf dem Weg, als etwas passierte.",
         "los": f"{Wde} {sein} {'losgegangen' if art == 'geh' else 'losgefahren'} und noch nicht zurück.",
         "zukunft": f"{Wde} {wird} einmal {'hingehen' if art == 'geh' else 'hinfahren'}.",
-        "zukunft_regel": f"{Wde} {wird} regelmäßig {'hingehen' if art == 'geh' else 'hinfahren'} – immer wieder.",
+        "zukunft_regel": f"{Wde} {wird} regelmäßig {'gehen' if art == 'geh' else 'fahren'} – immer wieder hin und zurück.",
     }
     bildhinweis = {
         "jetzt": "Schau aufs Bild: Die Figur ist unterwegs zum Ziel – nur in eine Richtung, und die Uhr sagt сейча́с (jetzt).",

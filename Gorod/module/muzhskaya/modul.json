@@ -9,18 +9,29 @@
   "stufen": [
     "entdecken",
     "hoeren",
+    "poryadok",
+    "naryad",
     "theke",
     "anprobe",
-    "kasse"
+    "kasse",
+    "atele"
   ],
   "stufen_titel": {
+    "poryadok": "Aufräumen",
+    "naryad": "Einkleiden",
     "theke": "Auswählen",
     "anprobe": "Anprobe",
-    "kasse": "Kasse"
+    "kasse": "Kasse",
+    "atele": "Maßatelier"
   },
   "grafik": {
     "aussen": "grafik/aussen.svg",
-    "innen": "grafik/innen.svg"
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🧥",
+      "text": "Der Herrenausstatter wird eingeräumt …"
+    }
   },
   "farbe": "#2b4a6b",
   "breite": 250

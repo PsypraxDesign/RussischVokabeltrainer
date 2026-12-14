@@ -43,11 +43,23 @@ app = Flask(__name__, static_folder=None)
 # Modul-Pruefung
 # ---------------------------------------------------------------------------
 SCHALTER = {"pass", "gepaeck", "zoll", "fahrkarte", "zug", "theke", "kasse", "unterricht", "anprobe",
-           "tee", "provodnitsa", "sosedi", "klasse"}   # schalter.js (Zug: tee … klasse)
-AUFTRAEGE = {"platz", "verstauen"}   # auftrag.js: Ziele im Zug antippen
+           "tee", "provodnitsa", "sosedi", "klasse",   # schalter.js (Zug: tee … klasse)
+           "vozvrat", "atele"}                         # Mode: Umtausch (Damen), Maßatelier (Herren)
+AUFTRAEGE = {"platz", "verstauen", "kto", "poryadok"}   # auftrag.js: Ziele im Zug / in der Mode antippen
 TAFELN = {"fahrplan", "stundenplan"}   # fahrplan.js: Abfahrtstafel / Stundenplan
 STUFEN = {"entdecken", "hoeren", "dialog", "bezahlen", "wo", "etagen", "aufzug", "einkaufen", "rechnen", "literatur", "wege",
-          "durchsagen"} | SCHALTER | TAFELN | AUFTRAEGE
+          "durchsagen", "naryad"} | SCHALTER | TAFELN | AUFTRAEGE
+
+# Kleidung (naryad.js, static/raum3d_mode.js): Art -> belegte Slots; ein neues Teil verdraengt alles im selben Slot
+KLEIDER_SLOTS = {
+    "kleid": {"oben", "unten"}, "anzug": {"jacke", "unten"}, "rock": {"unten"}, "hose": {"unten"}, "jeans": {"unten"},
+    "pulli": {"oben"}, "bluse": {"oben"}, "hemd": {"oben"}, "sakko": {"jacke"}, "mantel": {"mantel"}, "jacke": {"mantel"},
+    "schal": {"hals"}, "krawatte": {"kragen"}, "guertel": {"taille"}, "muetze": {"kopf"}, "handschuhe": {"haende"},
+    "pumps": {"fuesse"}, "schuhe": {"fuesse"}, "stiefel": {"fuesse"}, "socken": {"socken"}, "tasche": {"tasche"},
+}
+HEX_FARBE = re.compile(r"^#[0-9a-fA-F]{6}$")
+# Aktionen, die ein Schalter-Knoten (`raum`) am 3D-Raum ausloesen darf
+RAUM_AKTIONEN = {"vorhang_zu", "vorhang_auf", "spiegel", "spiegel_passt", "spiegel_weg", "massband", "stoff", "tresen", "tresen_weg"}
 
 
 def _pflicht(obj, schluessel, typ, ort, fehler):
@@ -211,6 +223,23 @@ def pruefe_modul(ordner: Path):
                     for r in reisende:
                         if not isinstance(r.get("preis"), int) or r["preis"] <= 0:
                             fehler.append(f"{wo}: Reisende(r) '{r.get('id')}' braucht 'preis' zum Bezahlen")
+                if k.get("raum") is not None:      # Aktionen am 3D-Raum (Vorhang, Spiegel, Tresen ...)
+                    namen = k["raum"] if isinstance(k["raum"], list) else [k["raum"]]
+                    for n in namen:
+                        if n not in RAUM_AKTIONEN:
+                            fehler.append(f"{wo}: raum '{n}' ist keine bekannte Raum-Aktion")
+                    for r in reisende:
+                        if {"spiegel", "spiegel_passt"} & set(namen):
+                            an = r.get("anprobe")
+                            if not (isinstance(an, dict) and an.get("art") in KLEIDER_SLOTS and HEX_FARBE.match(str(an.get("farbe", "")))
+                                    and an.get("passt") in ("klein", "gross")):
+                                fehler.append(f"{wo}: Reisende(r) '{r.get('id')}' braucht anprobe {{art, farbe, passt: klein|gross}} fuer den Spiegel")
+                        if "tresen" in namen:
+                            zu = r.get("zurueck")
+                            if not (isinstance(zu, dict) and zu.get("art") in KLEIDER_SLOTS and HEX_FARBE.match(str(zu.get("farbe", "")))):
+                                fehler.append(f"{wo}: Reisende(r) '{r.get('id')}' braucht zurueck {{art, farbe}} fuer den Tresen")
+                        if "stoff" in namen and not HEX_FARBE.match(str(r.get("stoff", ""))):
+                            fehler.append(f"{wo}: Reisende(r) '{r.get('id')}' braucht stoff (#rrggbb) fuer den Stoffballen")
 
     if "einkaufen" in stufen:
         reisende = (inhalt.get("reise") or {}).get("reisende") or []
@@ -256,6 +285,74 @@ def pruefe_modul(ordner: Path):
             texte = [(f.get("richtig") or {}).get("text")] + [x.get("text") for x in f.get("falsch", [])]
             if "…" not in f.get("text", "") or not f.get("bild") or len(texte) < 2 or len(set(texte)) != len(texte):
                 fehler.append(f"{ort}: wege.fragen[{i}]: braucht Lücke (…), bild, richtig und verschiedene falsche Antworten")
+
+    if "naryad" in stufen:          # naryad.js: Schaufensterpuppe einkleiden
+        nr = _pflicht(inhalt, "naryad", dict, ort, fehler) or {}
+        wo = f"{ort} naryad"
+        for k in ("titel", "text", "puppe_ru", "puppe_de"):
+            _pflicht(nr, k, str, wo, fehler)
+        if nr.get("figur") not in ("f", "m"):
+            fehler.append(f"{wo}: figur muss f oder m sein")
+        if not isinstance(nr.get("runde", 6), int) or nr.get("runde", 6) <= 0:
+            fehler.append(f"{wo}: runde muss eine positive Zahl sein")
+        teile = nr.get("teile")
+        if not isinstance(teile, dict) or not teile:
+            fehler.append(f"{wo}: teile fehlt oder ist leer")
+            teile = {}
+        for tid, t in teile.items():
+            tw = f"{wo}.teile['{tid}']"
+            if tid not in wort_ids:
+                fehler.append(f"{tw}: kein Wort in woerter")
+            if not isinstance(t, dict):
+                fehler.append(f"{tw}: kein Objekt")
+                continue
+            if t.get("art") not in KLEIDER_SLOTS:
+                fehler.append(f"{tw}: art '{t.get('art')}' unbekannt")
+            if not HEX_FARBE.match(str(t.get("farbe", ""))):
+                fehler.append(f"{tw}: farbe muss #rrggbb sein")
+            for k in ("akk", "akk_de"):
+                if not (isinstance(t.get(k), str) and t[k]):
+                    fehler.append(f"{tw}: '{k}' fehlt")
+        aufgaben = nr.get("aufgaben")
+        if not isinstance(aufgaben, list) or not aufgaben:
+            fehler.append(f"{wo}: aufgaben ist leer")
+            aufgaben = []
+        ids = set()
+        for i, a in enumerate(aufgaben):
+            aw = f"{wo}.aufgaben[{i}]"
+            if not isinstance(a, dict):
+                fehler.append(f"{aw}: kein Objekt")
+                continue
+            for k in ("id", "ru", "de", "hinweis"):
+                _pflicht(a, k, str, aw, fehler)
+            if a.get("id") in ids:
+                fehler.append(f"{aw}: id '{a.get('id')}' kommt doppelt vor")
+            ids.add(a.get("id"))
+            soll = a.get("soll")
+            if not isinstance(soll, list) or not soll or not all(isinstance(g, list) and g for g in soll):
+                fehler.append(f"{aw}: soll braucht eine Liste nichtleerer Gruppen")
+                continue
+            belegt = {}
+            for gi, gruppe in enumerate(soll):
+                slots = None
+                for tid in gruppe:
+                    if tid not in teile:
+                        fehler.append(f"{aw}: soll nennt '{tid}', das nicht in naryad.teile steht")
+                        continue
+                    s = KLEIDER_SLOTS.get(teile[tid].get("art"), set()) if isinstance(teile[tid], dict) else set()
+                    if slots is None:
+                        slots = s
+                    elif s != slots:
+                        fehler.append(f"{aw}: Alternativen in soll[{gi}] liegen nicht im gleichen Slot ('{tid}')")
+                for s in (slots or set()):
+                    if s in belegt and belegt[s] != gi:
+                        fehler.append(f"{aw}: soll[{gi}] und soll[{belegt[s]}] belegen beide den Slot '{s}'")
+                    belegt[s] = gi
+            for tid in (a.get("falsch") or {}):
+                if tid not in teile:
+                    fehler.append(f"{aw}: falsch['{tid}'] steht nicht in naryad.teile")
+            if a.get("danach") is not None and not (isinstance(a["danach"], dict) and a["danach"].get("ru") and a["danach"].get("de")):
+                fehler.append(f"{aw}: danach braucht ru und de")
 
     for tafel in [x for x in stufen if x in TAFELN]:
         fp = _pflicht(inhalt, tafel, dict, ort, fehler) or {}
@@ -341,6 +438,11 @@ def pruefe_modul(ordner: Path):
                     fehler.append(f"{wo}: danach braucht ru und de")
                 if not a.get("hinweis"):
                     fehler.append(f"{wo}: 'hinweis' fehlt")
+                if s == "poryadok":        # das Kleidungsstueck in der Hand: Objekt, nicht Text
+                    d = a.get("ding")
+                    if not (isinstance(d, dict) and d.get("wort") in wort_ids and d.get("art") in KLEIDER_SLOTS
+                            and HEX_FARBE.match(str(d.get("farbe", "")))):
+                        fehler.append(f"{wo}: ding braucht wort (Wort-id), art (Kleidungsart) und farbe (#rrggbb)")
 
     info = {
         "id": name,

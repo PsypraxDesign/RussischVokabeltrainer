@@ -55,7 +55,7 @@ WAREN = {  # Formen (1 / 2–4 / 5+), Genus der Zählform, deutsch Sg/Pl, Preis 
  "chay": (("па́чка ча́я", "па́чки ча́я", "па́чек ча́я"), "f", "Packung Tee", "Packungen Tee", 150, "🍵"),
  "sok": (("паке́т со́ка", "паке́та со́ка", "паке́тов со́ка"), "m", "Packung Saft", "Packungen Saft", 120, "🧃"),
  "voda": (("буты́лка воды́", "буты́лки воды́", "буты́лок воды́"), "f", "Flasche Wasser", "Flaschen Wasser", 60, "💧"),
- "khleb": (("буха́нка хле́ба", "буха́нки хле́ба", "буха́нок хле́ба"), "f", "Brot", "Brote", 55, "🍞"),
+ "khleb": (("буха́нка хле́ба", "буха́нки хле́ба", "буха́нок хле́ба"), "f", "Laib Brot", "Laibe Brot", 55, "🍞"),
  "yaytsa": (("яйцо́", "яйца́", "яи́ц"), "n", "Ei", "Eier", 12, "🥚"),
  "moloko": (("паке́т молока́", "паке́та молока́", "паке́тов молока́"), "m", "Packung Milch", "Packungen Milch", 90, "🥛"),
 }
@@ -89,18 +89,18 @@ def theke_feld(ware, menge, und):
     klein = (lambda t: t) if und else gross
     if menge == 500:
         richtig = f"{vor}{klein('полкило́')} {gen}, пожа́луйста."
-        falsch = [{"text": f"{vor}{klein('полкило́')} {nom}, пожа́луйста.", "de": "", "hinweis": f"Nach Mengenangaben steht der Genitiv: {nom} → {gen}."},
-                  {"text": f"{vor}{klein('килогра́мм')} {gen}, пожа́луйста.", "de": "", "hinweis": "килогра́мм ist ein ganzes Kilo. Laut Zettel: ein halbes – полкило́."}]
+        falsch = [{"text": f"{vor}{klein('полкило́')} {nom}, пожа́луйста.", "de": ("Und " if und else "") + f"ein halbes Kilo {de}, bitte.", "hinweis": f"Nach Mengenangaben steht der Genitiv: {nom} → {gen}."},
+                  {"text": f"{vor}{klein('килогра́мм')} {gen}, пожа́луйста.", "de": ("Und " if und else "") + f"ein Kilo {de}, bitte.", "hinweis": "килогра́мм ist ein ganzes Kilo. Laut Zettel: ein halbes – полкило́."}]
         de_text, zettel = f"ein halbes Kilo {de}", f"ein halbes Kilo {de}"
     else:
         zahl, ziffer = GRAMM[menge]
         richtig = f"{vor}{klein(zahl)} гра́ммов {gen}, пожа́луйста."
-        falsch = [{"text": f"{vor}{klein(zahl)} гра́ммов {nom}, пожа́луйста.", "de": "", "hinweis": f"Nach Mengenangaben steht der Genitiv: {nom} → {gen}."},
-                  {"text": f"{vor}{klein(zahl)} гра́мма {gen}, пожа́луйста.", "de": "", "hinweis": f"Nach {ziffer} steht der Genitiv Plural: гра́ммов."}]
+        falsch = [{"text": f"{vor}{klein(zahl)} гра́ммов {nom}, пожа́луйста.", "de": ("Und " if und else "") + f"{ziffer} Gramm {de}, bitte.", "hinweis": f"Nach Mengenangaben steht der Genitiv: {nom} → {gen}."},
+                  {"text": f"{vor}{klein(zahl)} гра́мма {gen}, пожа́луйста.", "de": ("Und " if und else "") + f"{ziffer} Gramm {de}, bitte.", "hinweis": f"Nach {ziffer} steht der Genitiv Plural: гра́ммов."}]
         de_text, zettel = f"{ziffer} Gramm {de}", f"{ziffer} g {de}"
     preis = round(menge / 1000 * kilo)
     feld = {"richtig": {"text": richtig, "de": ("Und " if und else "") + de_text + ", bitte."}, "falsch": falsch}
-    posten = {"ru": f"{nom}, {'0,5 кг' if menge == 500 else f'{menge} г'}", "preis": preis}
+    posten = {"ru": f"{nom}, {'0,5 кг' if menge == 500 else f'{menge} г'}", "de": f"{de}, {'0,5 kg' if menge == 500 else f'{menge} g'}", "preis": preis}
     return feld, posten, zettel
 
 def einkauf(id, g, liste, theke, schneiden, tasche, kundenkarte, zahlart):
@@ -108,7 +108,7 @@ def einkauf(id, g, liste, theke, schneiden, tasche, kundenkarte, zahlart):
     (t1, m1), (t2, m2) = theke
     f1, p1, z1 = theke_feld(t1, m1, False)
     f2, p2, z2 = theke_feld(t2, m2, True)
-    posten = [{"ru": p.pop("nom"), "preis": p["preis"]} for p in liste] + [p1, p2]
+    posten = [{"ru": p.pop("nom"), "de": p["de"], "preis": p["preis"]} for p in liste] + [p1, p2]
     felder = {
       "theke1": f1, "theke2": f2,
       "schneiden": ({"richtig": {"text": "Да, наре́жьте, пожа́луйста.", "de": "Ja, schneiden Sie es bitte."},
@@ -117,20 +117,20 @@ def einkauf(id, g, liste, theke, schneiden, tasche, kundenkarte, zahlart):
         if schneiden else
         {"richtig": {"text": "Нет, куско́м, пожа́луйста.", "de": "Nein, am Stück, bitte."},
         "falsch": [{"text": "Да, наре́жьте, пожа́луйста.", "de": "Ja, schneiden Sie es bitte.", "hinweis": "Laut Zettel: am Stück – куско́м."},
-                   {"text": "Нет, куски́, пожа́луйста.", "de": "", "hinweis": "„Am Stück“ heißt куско́м – Instrumental von кусо́к."}]}),
+                   {"text": "Нет, куски́, пожа́луйста.", "de": "Nein, Stücke, bitte.", "hinweis": "„Am Stück“ heißt куско́м – Instrumental von кусо́к."}]}),
       "paket": ({"richtig": {"text": "Нет, спаси́бо, у меня́ есть су́мка.", "de": "Nein danke, ich habe eine Tasche."},
-        "falsch": [{"text": "Нет, спаси́бо, у меня́ есть су́мку.", "de": "", "hinweis": "у меня́ есть … + Nominativ: су́мка."},
+        "falsch": [{"text": "Нет, спаси́бо, у меня́ есть су́мку.", "de": "Nein danke, ich habe eine Tasche.", "hinweis": "у меня́ есть … + Nominativ: су́мка."},
                    {"text": "Да, оди́н паке́т, пожа́луйста.", "de": "Ja, eine Tüte, bitte.", "hinweis": "Laut Zettel hast du eine eigene Tasche dabei."}]}
         if tasche else
         {"richtig": {"text": "Да, оди́н паке́т, пожа́луйста.", "de": "Ja, eine Tüte, bitte."},
-        "falsch": [{"text": "Да, одна́ паке́т, пожа́луйста.", "de": "", "hinweis": "паке́т ist männlich: оди́н паке́т."},
+        "falsch": [{"text": "Да, одна́ паке́т, пожа́луйста.", "de": "Ja, eine Tüte, bitte.", "hinweis": "паке́т ist männlich: оди́н паке́т."},
                    {"text": "Нет, спаси́бо, у меня́ есть су́мка.", "de": "Nein danke, ich habe eine Tasche.", "hinweis": "Laut Zettel hast du keine Tasche dabei."}]}),
       "karta": ({"richtig": {"text": "Да, вот она́.", "de": "Ja, hier ist sie."},
-        "falsch": [{"text": "Да, вот он.", "de": "", "hinweis": "ка́рта ist weiblich: вот она́."},
+        "falsch": [{"text": "Да, вот он.", "de": "Ja, hier ist er.", "hinweis": "ка́рта ist weiblich: вот она́."},
                    {"text": "Нет, у меня́ нет ка́рты.", "de": "Nein, ich habe keine Karte.", "hinweis": "Laut Zettel hast du eine Kundenkarte dabei."}]}
         if kundenkarte else
         {"richtig": {"text": "Нет, у меня́ нет ка́рты.", "de": "Nein, ich habe keine Karte."},
-        "falsch": [{"text": "Нет, у меня́ нет ка́рта.", "de": "", "hinweis": "Nach нет steht der Genitiv: у меня́ нет ка́рты."},
+        "falsch": [{"text": "Нет, у меня́ нет ка́рта.", "de": "Nein, ich habe keine Karte.", "hinweis": "Nach нет steht der Genitiv: у меня́ нет ка́рты."},
                    {"text": "Да, вот она́.", "de": "Ja, hier ist sie.", "hinweis": "Laut Zettel hast du keine Kundenkarte."}]}),
     }
     return {

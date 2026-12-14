@@ -1,15 +1,20 @@
-// Baustein „Auftrag“ (Zug: Platz finden, Gepäck verstauen)
+// Baustein „Auftrag“ (Zug: Platz finden, Gepäck verstauen; Mode: Wer ist das?, Aufräumen)
 // Ein russischer Satz wird vorgelesen („Ваш ваго́н – седьмо́й, ме́сто пя́тое.“), man geht durch den Zug
 // und tippt das Ziel an (Liege, Sitz, Gepäckablage, Haken …). Ziele sind Klickflächen mit id „ziel-…“
 // (3D-Raum: k.ziel, Bild: <g class="hotspot ziel">); sie zählen nur in dieser Stufe (ziele: true).
 //
 // Nutzt aus inhalt.json: auftrag { ziele{ <id>: {ru, de} }, <stufe>{ titel, text, runde, aufgaben[] } }
 // Aufgabe: id, ru, de, ziel, karte? { poezd, wagen, mesto, klasse, ziel_ort } (nur platz: Fahrkarte als Hilfe),
-//          ding? (verstauen), danach? { ru, de }, hinweis, falsch? { wagen, seite, hoehe, <ziel-id> }
+//          ding? (verstauen: Text; poryadok: { wort, art, farbe } = das Kleidungsstück in der Hand),
+//          danach? { ru, de }, hinweis, falsch? { wagen, seite, hoehe, <ziel-id> }
+// Damenmode „kto“ (Wer ist das?): eine Person antippen, Ziele ziel-k-<id>, nur diese sind aktiv (ohne ziel_muster).
+// Herrenmode „poryadok“ (Aufräumen): „Пове́сьте пальто́ на ве́шалку.“ – der Ort wird angetippt; in der Tafel zeigt eine
+// kleine Zeichnung (Gorod.kleidung.symbol aus naryad.js), was man in der Hand hält.
 // Falsch getippt: Name des Angetippten + Erklärung. Bei „platz“ erkennt der Baustein aus der id
 // (ziel-m<wagen>-<nr>: ungerade = unten, gerade = oben; Wagen 9 Sitze, Wagen 5 nur unten) selbst, ob der Wagen,
 // die Höhe (richtiges Abteil, aber unten/oben vertauscht) oder die Seite nicht stimmt; falsch[<ziel-id>] geht vor.
-// 3D-Raum: ctx.raum3d.aktion('platz' | 'verstauen', { ziel, ding }) beim Treffer; null räumt ab.
+// 3D-Raum: ctx.raum3d.aktion('platz' | 'verstauen' | 'poryadok', { ziel, ding }) beim Treffer; null räumt ab.
+//          poryadok meldet zu Beginn jeder Aufgabe außerdem { hand: ding }. „kto“ braucht keine Raum-Aktion.
 // Bestes Ergebnis: ctx.stand.auftrag_bestes[<stufe>] (ctx.stand gehört schon zum Modul).
 
 (function () {
@@ -50,10 +55,17 @@
         let deck = [], i = 0, richtig = 0, fehler = 0, hilfe = false, tipps = 0, gesperrt = false, laufend = true, letzte = [];
 
         // Nur die Ziele DIESER Stufe sind aktiv: ziel_muster (Regex) oder, ohne Muster, alle Ziele der Aufgaben samt falsch-Schlüsseln
-        const aktive = S.ziel_muster ? Object.keys(A.ziele || {}).filter(id => new RegExp(S.ziel_muster).test(id))
+        const alleZiele = Object.keys(A.ziele || {});
+        const aktive = S.ziel_muster ? alleZiele.filter(id => new RegExp(S.ziel_muster).test(id))
+            : stufe === 'kto' ? alleZiele.filter(id => /^ziel-k-/.test(id))                // alle Personen, nicht nur die der Aufgaben
+            : stufe === 'poryadok' ? alleZiele.filter(id => !/^ziel-(k-|m\d)/.test(id))    // alle Orte zum Aufräumen
             : [...new Set(S.aufgaben.flatMap(a => [a.ziel, ...Object.keys(a.falsch || {}).filter(k => /^ziel-/.test(k))]))];
         ctx.zieleSetzen(aktive);
-        const aktion = (daten) => { if (ctx.raum3d) { try { ctx.raum3d.aktion(stufe, daten); } catch (e) { /* Raum ohne Aktion */ } } };
+        const aktion = (daten) => { if (ctx.raum3d && stufe !== 'kto') { try { ctx.raum3d.aktion(stufe, daten); } catch (e) { /* Raum ohne Aktion */ } } };
+        const T = {                                                    // Texte, die je Stufe anders heißen
+            ergebnis: stufe === 'poryadok' ? 'auf Anhieb richtig aufgeräumt' : 'auf Anhieb gefunden',
+            hin: stufe === 'kto' ? 'Hingehen und zeigen, wer es ist (zählt als Hilfe)' : 'Hingehen und zeigen, wo es ist (zählt als Hilfe)'
+        };
 
         function mischen() {
             // Aufgaben der letzten Runde kommen zuletzt, damit „Noch eine Runde“ möglichst Neues bringt
@@ -74,6 +86,13 @@
                 </dl></div>`;
         }
 
+        // poryadok: kleine Zeichnung des Kleidungsstücks in der Hand (dieselben Zeichnungen wie bei „Einkleiden“)
+        function handHtml(d) {
+            if (!d || typeof d !== 'object' || !Gorod.kleidung) return '';
+            const figur = S.figur || (ctx.inhalt.naryad && ctx.inhalt.naryad.figur) || 'm';
+            return `<div class="in-der-hand" aria-label="Das hast du in der Hand"><span class="ih-titel">In deiner Hand</span>${Gorod.kleidung.symbol(d.art, d.farbe, figur)}</div>`;
+        }
+
         function aufbauen() {
             ctx.tafel.innerHTML = `
               <header class="tafel-kopf">
@@ -89,7 +108,7 @@
               <div class="auftrag-knoepfe">
                 <button class="hilfe-knopf" id="uebersetzen" title="Satz auf Deutsch zeigen (zählt als Hilfe)"><span class="flagge" aria-hidden="true"></span>Übersetzung</button>
                 <button class="hilfe-knopf" id="tipp" title="Ein Tipp (zählt als Hilfe)">💡 Tipp</button>
-                <button class="hilfe-knopf" id="hinfuehren" title="Hingehen und zeigen, wo es ist (zählt als Hilfe)">🧭 Hinführen</button>
+                <button class="hilfe-knopf" id="hinfuehren" title="${T.hin}">🧭 Hinführen</button>
               </div>
               <div class="uebersetzung" id="uebersetzung"></div>
               <div class="hinweis-karte auftrag-tipp" id="hinweis" hidden></div>
@@ -124,9 +143,10 @@
             fehler = 0; hilfe = false; tipps = 0; gesperrt = false;
             ctx.entmarkiere('tipp'); ctx.entmarkiere('richtig'); ctx.entmarkiere('falsch');
             if (stufe === 'platz') aktion(null);                // der gefundene Platz des Vorgängers leuchtet nicht mehr
-            G.satz(q('#frage'), a.ru, { box: q('#satz-gram') });
+            if (stufe === 'poryadok') aktion({ hand: a.ding });  // das Kleidungsstück liegt in der Hand
+            G.satz(q('#frage'), a.ru, { box: q('#satz-gram'), de: a.de });   // Antippen = Erklärung holen: Übersetzung zuerst
             q('#satz-gram').hidden = true;
-            q('#karte-box').innerHTML = karteHtml(a.karte);
+            q('#karte-box').innerHTML = stufe === 'poryadok' ? handHtml(a.ding) : karteHtml(a.karte);
             q('#uebersetzung').textContent = '';
             q('#uebersetzen').classList.remove('benutzt');
             q('#tipp').classList.remove('benutzt');
@@ -172,7 +192,7 @@
             rm.innerHTML = `<span class="auftrag-wo">✓ ${name ? `<strong>${G.esc(name.ru)}</strong> <span class="de">– ${G.esc(name.de)}</span>` : 'Richtig!'}</span>
                 ${a.danach ? `<div class="auftrag-danach"><span class="ru" id="danach-ru"></span><span class="de">${G.esc(a.danach.de)}</span></div>` : ''}
                 <div class="knopf-reihe auftrag-weiter"><button class="knopf-haupt" id="weiter">${i + 1 >= deck.length ? 'Ergebnis' : 'Weiter'} <span>→</span></button></div>`;
-            if (a.danach) G.satz(rm.querySelector('#danach-ru'), a.danach.ru, { box: G.gramBox(rm) });
+            if (a.danach) G.satz(rm.querySelector('#danach-ru'), a.danach.ru, { box: G.gramBox(rm), de: a.danach.de });
             rm.querySelector('#weiter').addEventListener('click', weiter);
             ctx.sage(a.danach ? a.danach.ru : 'Хорошо́!');
         }
@@ -221,11 +241,11 @@
             q('#balken-fuellung').style.width = '100%';
             q('#rueckmeldung').className = 'rueckmeldung'; q('#rueckmeldung').innerHTML = '';
             const naechste = ctx.modul.stufen[ctx.modul.stufen.indexOf(stufe) + 1];
-            const titel = naechste && ((ctx.modul.stufen_titel || {})[naechste] || naechste);
+            const titel = naechste && ((ctx.modul.stufen_titel || {})[naechste] || (Gorod.STUFEN_TITEL || {})[naechste] || naechste);
             q('#ergebnis').innerHTML = `
               <div class="ergebnis">
                 <div class="sterne">${G.sterne(sterne)}</div>
-                <p><strong>${richtig} von ${n}</strong> auf Anhieb gefunden.</p>
+                <p><strong>${richtig} von ${n}</strong> ${T.ergebnis}.</p>
                 ${bisher && bisher > richtig ? `<p class="klein">Bestes Ergebnis bisher: ${bisher} von ${n}</p>` : ''}
                 <div class="knopf-reihe">
                   <button class="knopf-zweit" id="nochmal-runde">↻ Noch eine Runde</button>
@@ -258,4 +278,6 @@
 
     Gorod.bausteine.platz = { ziele: true, start: auftrag };
     Gorod.bausteine.verstauen = { ziele: true, start: auftrag };
+    Gorod.bausteine.kto = { ziele: true, start: auftrag };
+    Gorod.bausteine.poryadok = { ziele: true, start: auftrag };
 })();

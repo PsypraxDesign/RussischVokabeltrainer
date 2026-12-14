@@ -481,14 +481,17 @@
       "falsch": [
        {
         "text": "На два часо́в.",
+        "de": "Zwei Stunden.",
         "hinweis": "Nach 2, 3, 4 steht der Genitiv Singular: два часа́. часо́в kommt erst ab 5."
        },
        {
         "text": "В два часа́.",
+        "de": "Um zwei Uhr.",
         "hinweis": "в два часа́ heißt „um zwei Uhr“ (Uhrzeit). Eine Verspätung um eine Zeitspanne steht mit на + Akkusativ: на два часа́."
        },
        {
         "text": "На три часа́.",
+        "de": "Drei Stunden.",
         "hinweis": "три = drei. Angesagt war: два часа́ – zwei Stunden."
        }
       ]
@@ -503,10 +506,12 @@
       "falsch": [
        {
         "text": "Рейс в Берли́не.",
+        "de": "Der Flug in Berlin.",
         "hinweis": "в Берли́не heißt „in Berlin“ (wo?). Der Flug geht wohin: в Берли́н (Akkusativ)."
        },
        {
         "text": "Рейс из Берли́на.",
+        "de": "Der Flug aus Berlin.",
         "hinweis": "из Берли́на = aus Berlin. Dieser Flug geht nach Berlin: в Берли́н."
        }
       ]
@@ -532,10 +537,12 @@
       "falsch": [
        {
         "text": "Из-за плоха́я пого́да.",
+        "de": "Wegen schlechten Wetters.",
         "hinweis": "Nach из-за steht der Genitiv: плоха́я пого́да → из-за плохо́й пого́ды."
        },
        {
         "text": "По техни́ческим причи́нам.",
+        "de": "Aus technischen Gründen.",
         "hinweis": "Das hieße „aus technischen Gründen“. Angesagt war: из-за плохо́й пого́ды – wegen schlechten Wetters."
        }
       ]
@@ -550,10 +557,12 @@
       "falsch": [
        {
         "text": "Во Фра́нкфурте.",
+        "de": "In Frankfurt.",
         "hinweis": "во Фра́нкфурте heißt „in Frankfurt“ (wo?). Gefragt ist wohin: во Фра́нкфурт (Akkusativ)."
        },
        {
         "text": "Из Фра́нкфурта.",
+        "de": "Aus Frankfurt.",
         "hinweis": "из Фра́нкфурта = aus Frankfurt. Der Flug geht dorthin: во Фра́нкфурт."
        }
       ]
@@ -579,10 +588,12 @@
       "falsch": [
        {
         "text": "К вы́ходу но́мер шесть.",
+        "de": "Zu Gate Nummer sechs.",
         "hinweis": "шесть = sechs. Angesagt war: пять – fünf."
        },
        {
         "text": "В вы́ход но́мер пять.",
+        "de": "In das Gate Nummer fünf.",
         "hinweis": "„Zum“ Gate gehen heißt к + Dativ: к вы́ходу. в + Akkusativ wäre „hinein“ (в зал, в самолёт)."
        }
       ]
@@ -597,10 +608,12 @@
       "falsch": [
        {
         "text": "Регистра́ция на рейс в Ве́ну.",
+        "de": "Der Check-in für den Flug nach Wien.",
         "hinweis": "регистра́ция ist der Check-in. Angesagt war поса́дка – das Boarding (Einsteigen)."
        },
        {
         "text": "Поса́дка на рейс в Ве́не.",
+        "de": "Das Boarding für den Flug in Wien.",
         "hinweis": "в Ве́не heißt „in Wien“ (wo?). Der Flug geht wohin: в Ве́ну (Akkusativ)."
        }
       ]
@@ -626,10 +639,12 @@
       "falsch": [
        {
         "text": "Регистра́ция на рейс в Мю́нхен.",
+        "de": "Der Check-in für den Flug nach München.",
         "hinweis": "регистра́ция ist der Check-in – angesagt war поса́дка, das Boarding."
        },
        {
         "text": "Поса́дка на рейс в Ве́ну.",
+        "de": "Das Boarding für den Flug nach Wien.",
         "hinweis": "Wien kam in einer anderen Durchsage vor. Diesmal ging es um München: в Мю́нхен."
        }
       ]
@@ -644,10 +659,12 @@
       "falsch": [
        {
         "text": "У вы́ход но́мер три.",
+        "de": "An Gate Nummer drei.",
         "hinweis": "Nach у steht der Genitiv: у вы́хода."
        },
        {
         "text": "У вы́хода но́мер два.",
+        "de": "An Gate Nummer zwei.",
         "hinweis": "два = zwei. Angesagt war: три – drei."
        }
       ]
@@ -674,10 +691,12 @@
       "falsch": [
        {
         "text": "У вы́хода но́мер шесть.",
+        "de": "An Gate Nummer sechs.",
         "hinweis": "Auf der Tafel stand bisher Gate 6 – das ist das alte Gate. Neu ist четы́ре – vier."
        },
        {
         "text": "У вы́ходе но́мер четы́ре.",
+        "de": "An Gate Nummer vier.",
         "hinweis": "у verlangt den Genitiv: у вы́хода – der Präpositiv (вы́ходе) passt nur nach в und на."
        }
       ]
@@ -692,10 +711,12 @@
       "falsch": [
        {
         "text": "Вре́мя вы́лета.",
+        "de": "Die Abflugzeit.",
         "hinweis": "вре́мя вы́лета = die Abflugzeit. Geändert hat sich вы́ход на поса́дку – das Gate."
        },
        {
         "text": "Но́мер ре́йса.",
+        "de": "Die Flugnummer.",
         "hinweis": "Die Flugnummer bleibt GD 528. Geändert hat sich вы́ход на поса́дку – das Gate."
        }
       ]
@@ -713,7 +734,7 @@
     "fragen": [
      {
       "text": "Что случи́лось с ре́йсом в Га́мбург?",
-      "de": "Was ist mit dem Flug nach Hamburg?",
+      "de": "Was ist mit dem Flug nach Hamburg passiert?",
       "richtig": {
        "text": "Он отменён.",
        "de": "Er ist annulliert."
@@ -721,10 +742,12 @@
       "falsch": [
        {
         "text": "Он заде́рживается.",
+        "de": "Er hat Verspätung.",
         "hinweis": "заде́рживается = er hat Verspätung. Angesagt war отменён – annulliert, der Flug fällt aus."
        },
        {
         "text": "Она́ отменена́.",
+        "de": "Sie ist annulliert.",
         "hinweis": "рейс ist männlich: он отменён."
        }
       ]
@@ -739,10 +762,12 @@
       "falsch": [
        {
         "text": "К вы́ходу но́мер оди́н.",
+        "de": "Zu Gate Nummer eins.",
         "hinweis": "Ein Gate wurde nicht genannt – die Fluggäste sollen zum Schalter: к сто́йке авиакомпа́нии."
        },
        {
         "text": "К сто́йка авиакомпа́нии.",
+        "de": "Zum Schalter der Fluggesellschaft.",
         "hinweis": "к verlangt den Dativ: сто́йка → к сто́йке."
        }
       ]
@@ -769,14 +794,17 @@
       "falsch": [
        {
         "text": "На со́рок мину́ты.",
+        "de": "Vierzig Minuten.",
         "hinweis": "Ab 5 (auch nach 40) steht der Genitiv Plural: со́рок мину́т."
        },
        {
         "text": "На четы́рнадцать мину́т.",
+        "de": "Vierzehn Minuten.",
         "hinweis": "четы́рнадцать = vierzehn. Angesagt war со́рок – vierzig."
        },
        {
         "text": "На четы́ре мину́ты.",
+        "de": "Vier Minuten.",
         "hinweis": "четы́ре = vier. Angesagt war со́рок – vierzig."
        }
       ]
@@ -803,10 +831,12 @@
       "falsch": [
        {
         "text": "На одну́ час.",
+        "de": "Eine Stunde.",
         "hinweis": "час ist männlich: оди́н час."
        },
        {
         "text": "На полчаса́.",
+        "de": "Eine halbe Stunde.",
         "hinweis": "полчаса́ = eine halbe Stunde. Angesagt war: оди́н час."
        }
       ]
@@ -821,10 +851,12 @@
       "falsch": [
        {
         "text": "Из-за плохо́й пого́ды.",
+        "de": "Wegen schlechten Wetters.",
         "hinweis": "Das hieße „wegen schlechten Wetters“. Angesagt war: по техни́ческим причи́нам."
        },
        {
         "text": "По техни́ческие причи́ны.",
+        "de": "Aus technischen Gründen.",
         "hinweis": "по + Dativ Plural: по техни́ческим причи́нам."
        }
       ]
@@ -839,7 +871,7 @@
     "fragen": [
      {
       "text": "Кого́ ждут у вы́хода но́мер пять?",
-      "de": "Wer wird an Gate fünf erwartet?",
+      "de": "Wen erwartet man an Gate Nummer fünf?",
       "richtig": {
        "text": "Пассажи́ра Ивано́ва.",
        "de": "Den Fluggast Iwanow."
@@ -847,10 +879,12 @@
       "falsch": [
        {
         "text": "Пассажи́р Ивано́в.",
+        "de": "Der Fluggast Iwanow.",
         "hinweis": "ждать verlangt den Akkusativ (Кого́?). Bei belebten männlichen Wörtern sieht er aus wie der Genitiv: пассажи́ра Ивано́ва."
        },
        {
         "text": "Пассажи́рку Ивано́ву.",
+        "de": "Die Fluggästin Iwanowa.",
         "hinweis": "Gerufen wurde ein Mann: пассажи́р Ивано́в → пассажи́ра Ивано́ва."
        }
       ]
@@ -872,10 +906,12 @@
       "falsch": [
        {
         "text": "О пого́де.",
+        "de": "Um das Wetter.",
         "hinweis": "о пого́де = über das Wetter. Es ging um das Gepäck: о багаже́."
        },
        {
         "text": "О бага́ж.",
+        "de": "Um das Gepäck.",
         "hinweis": "Nach о steht der Präpositiv: бага́ж → о багаже́."
        }
       ]
@@ -897,10 +933,12 @@
       "falsch": [
        {
         "text": "Есть.",
+        "de": "Essen.",
         "hinweis": "есть = essen. Verboten ist куре́ние – das Rauchen: кури́ть."
        },
        {
         "text": "Спать.",
+        "de": "Schlafen.",
         "hinweis": "спать = schlafen. Verboten ist куре́ние – das Rauchen: кури́ть."
        }
       ]
@@ -996,12 +1034,12 @@
       "falsch": [
        {
         "text": "Моя́ фами́лия – Петро́в.",
-        "de": "",
+        "de": "Mein Familienname ist Petrow.",
         "hinweis": "Петро́в ist die männliche Form – als Frau heißt du Петро́ва."
        },
        {
         "text": "Мой фами́лия – Петро́ва.",
-        "de": "",
+        "de": "Mein Familienname ist Petrowa.",
         "hinweis": "фами́лия ist weiblich: моя́ фами́лия."
        }
       ]
@@ -1014,12 +1052,12 @@
       "falsch": [
        {
         "text": "Я зову́т А́нна.",
-        "de": "",
+        "de": "Ich heiße Anna.",
         "hinweis": "Wörtlich „mich nennt man“: меня́ зову́т …"
        },
        {
         "text": "Меня́ зову́т Петро́ва.",
-        "de": "",
+        "de": "Ich heiße Petrowa.",
         "hinweis": "Петро́ва ist dein Familienname – gefragt ist der Vorname."
        }
       ]
@@ -1032,12 +1070,12 @@
       "falsch": [
        {
         "text": "Серге́евич.",
-        "de": "",
+        "de": "Mein Vatersname: Sergejewitsch.",
         "hinweis": "-ович/-евич ist die Form für Männer. Frauen: -овна/-евна – also Серге́евна."
        },
        {
         "text": "Серге́й.",
-        "de": "",
+        "de": "Der Vorname meines Vaters: Sergei.",
         "hinweis": "Серге́й ist der Vorname deines Vaters – dein Vatersname lautet Серге́евна."
        }
       ]
@@ -1050,17 +1088,17 @@
       "falsch": [
        {
         "text": "Двена́дцать ма́рта ты́сяча девятьсо́т во́семьдесят пя́того го́да.",
-        "de": "",
+        "de": "Der 12. März 1985.",
         "hinweis": "Beim Datum steht die Ordnungszahl im Neutrum (wie число́): двена́дцатое, nicht двена́дцать."
        },
        {
         "text": "Двена́дцатое март ты́сяча девятьсо́т во́семьдесят пя́того го́да.",
-        "de": "",
+        "de": "Der 12. März 1985.",
         "hinweis": "Der Monat steht im Genitiv („des …“): ма́рта, nicht март."
        },
        {
         "text": "Тре́тье декабря́ ты́сяча девятьсо́т во́семьдесят пя́того го́да.",
-        "de": "",
+        "de": "Der 3. Dezember 1985.",
         "hinweis": "Das wäre der 3. Dezember – im Pass steht 12.03., also der 12. März. Erst der Tag, dann der Monat."
        }
       ]
@@ -1073,12 +1111,12 @@
       "falsch": [
        {
         "text": "Из Берли́н.",
-        "de": "",
+        "de": "Aus Berlin.",
         "hinweis": "Nach из steht der Genitiv: Берли́н → из Берли́на."
        },
        {
         "text": "В Берли́не.",
-        "de": "",
+        "de": "In Berlin.",
         "hinweis": "в Берли́не heißt „in Berlin“ (wo?). Gefragt ist woher: из Берли́на."
        }
       ]
@@ -1109,12 +1147,12 @@
       "falsch": [
        {
         "text": "Два неде́ли.",
-        "de": "",
+        "de": "Zwei Wochen.",
         "hinweis": "неде́ля ist weiblich: две неде́ли."
        },
        {
         "text": "Две неде́ль.",
-        "de": "",
+        "de": "Zwei Wochen.",
         "hinweis": "Nach 2, 3, 4 steht der Genitiv Singular: две неде́ли."
        }
       ]
@@ -1127,17 +1165,17 @@
       "falsch": [
        {
         "text": "Мой чемода́н пришёл.",
-        "de": "",
+        "de": "Mein Koffer ist angekommen.",
         "hinweis": "пришёл heißt „ist angekommen“ – es fehlt das не: не пришёл."
        },
        {
         "text": "Мой чемода́н не пришла́.",
-        "de": "",
+        "de": "Mein Koffer ist nicht angekommen.",
         "hinweis": "чемода́н ist männlich: мой чемода́н не пришёл."
        },
        {
         "text": "Я потеря́ла па́спорт.",
-        "de": "",
+        "de": "Ich habe meinen Pass verloren.",
         "hinweis": "Das heißt „Ich habe den Pass verloren“ – dein Pass ist doch da."
        }
       ]
@@ -1150,17 +1188,17 @@
       "falsch": [
        {
         "text": "Больша́я кра́сная чемода́н.",
-        "de": "",
+        "de": "Großer roter Koffer.",
         "hinweis": "чемода́н ist männlich: большо́й кра́сный чемода́н."
        },
        {
         "text": "Большо́й си́ний чемода́н.",
-        "de": "",
+        "de": "Großer blauer Koffer.",
         "hinweis": "си́ний heißt blau. Dein Gepäck ist rot: кра́сный."
        },
        {
         "text": "Ма́ленький кра́сный чемода́н.",
-        "de": "",
+        "de": "Kleiner roter Koffer.",
         "hinweis": "ма́ленький heißt klein – schau aufs Bild auf deinem Zettel."
        }
       ]
@@ -1173,12 +1211,12 @@
       "falsch": [
        {
         "text": "В гости́ница «Ко́смос».",
-        "de": "",
+        "de": "Im Hotel „Kosmos“.",
         "hinweis": "Wo? в + Präpositiv: гости́ница → в гости́нице."
        },
        {
         "text": "В гости́ницу «Ко́смос».",
-        "de": "",
+        "de": "Ins Hotel „Kosmos“.",
         "hinweis": "в гости́ницу (Akkusativ) heißt „ins Hotel“ (wohin?). Gefragt ist wo: в гости́нице."
        }
       ]
@@ -1191,12 +1229,12 @@
       "falsch": [
        {
         "text": "Э́то пода́рок для ма́ма.",
-        "de": "",
+        "de": "Das ist ein Geschenk für Mama.",
         "hinweis": "для + Genitiv: ма́ма → для ма́мы."
        },
        {
         "text": "Э́то пода́рок с ма́мой.",
-        "de": "",
+        "de": "Das ist ein Geschenk mit Mama.",
         "hinweis": "с ма́мой heißt „mit Mama“. „Für“ heißt для + Genitiv: для ма́мы."
        }
       ]
@@ -1209,12 +1247,12 @@
       "falsch": [
        {
         "text": "Две́сти е́вров.",
-        "de": "",
+        "de": "200 Euro.",
         "hinweis": "е́вро ist unveränderlich: … е́вро."
        },
        {
         "text": "Два́дцать е́вро.",
-        "de": "",
+        "de": "20 Euro.",
         "hinweis": "два́дцать = 20. Du hast 200 Euro: две́сти."
        }
       ]
@@ -1270,12 +1308,12 @@
       "falsch": [
        {
         "text": "Моя́ фами́лия – Смирно́ва.",
-        "de": "",
+        "de": "Mein Familienname ist Smirnowa.",
         "hinweis": "Смирно́ва ist die weibliche Form – als Mann heißt du Смирно́в."
        },
        {
         "text": "Мой фами́лия – Смирно́в.",
-        "de": "",
+        "de": "Mein Familienname ist Smirnow.",
         "hinweis": "фами́лия ist weiblich: моя́ фами́лия."
        }
       ]
@@ -1288,12 +1326,12 @@
       "falsch": [
        {
         "text": "Я зову́т Дми́трий.",
-        "de": "",
+        "de": "Ich heiße Dmitri.",
         "hinweis": "Wörtlich „mich nennt man“: меня́ зову́т …"
        },
        {
         "text": "Меня́ зову́т Смирно́в.",
-        "de": "",
+        "de": "Ich heiße Smirnow.",
         "hinweis": "Смирно́в ist dein Familienname – gefragt ist der Vorname."
        }
       ]
@@ -1306,12 +1344,12 @@
       "falsch": [
        {
         "text": "Алекса́ндровна.",
-        "de": "",
+        "de": "Mein Vatersname: Alexandrowna.",
         "hinweis": "-овна/-евна ist die Form für Frauen. Männer: -ович/-евич – also Алекса́ндрович."
        },
        {
         "text": "Алекса́ндр.",
-        "de": "",
+        "de": "Der Vorname meines Vaters: Alexander.",
         "hinweis": "Алекса́ндр ist der Vorname deines Vaters – dein Vatersname lautet Алекса́ндрович."
        }
       ]
@@ -1324,17 +1362,17 @@
       "falsch": [
        {
         "text": "Три ноября́ ты́сяча девятьсо́т се́мьдесят девя́того го́да.",
-        "de": "",
+        "de": "Der 3. November 1979.",
         "hinweis": "Beim Datum steht die Ordnungszahl im Neutrum (wie число́): тре́тье, nicht три."
        },
        {
         "text": "Тре́тье ноя́брь ты́сяча девятьсо́т се́мьдесят девя́того го́да.",
-        "de": "",
+        "de": "Der 3. November 1979.",
         "hinweis": "Der Monat steht im Genitiv („des …“): ноября́, nicht ноя́брь."
        },
        {
         "text": "Оди́ннадцатое ма́рта ты́сяча девятьсо́т се́мьдесят девя́того го́да.",
-        "de": "",
+        "de": "Der 11. März 1979.",
         "hinweis": "Das wäre der 11. März – im Pass steht 03.11., also der 3. November. Erst der Tag, dann der Monat."
        }
       ]
@@ -1347,12 +1385,12 @@
       "falsch": [
        {
         "text": "Из Фра́нкфурт.",
-        "de": "",
+        "de": "Aus Frankfurt.",
         "hinweis": "Nach из steht der Genitiv: Фра́нкфурт → из Фра́нкфурта."
        },
        {
         "text": "Во Фра́нкфурте.",
-        "de": "",
+        "de": "In Frankfurt.",
         "hinweis": "во Фра́нкфурте heißt „in Frankfurt“ (wo?). Gefragt ist woher: из Фра́нкфурта."
        }
       ]
@@ -1383,12 +1421,12 @@
       "falsch": [
        {
         "text": "Пять дня.",
-        "de": "",
+        "de": "Fünf Tage.",
         "hinweis": "Ab 5 steht der Genitiv Plural: пять дней."
        },
        {
         "text": "Пять день.",
-        "de": "",
+        "de": "Fünf Tage.",
         "hinweis": "Ab 5 steht der Genitiv Plural: пять дней."
        }
       ]
@@ -1401,17 +1439,17 @@
       "falsch": [
        {
         "text": "Моя́ су́мка пришла́.",
-        "de": "",
+        "de": "Meine Tasche ist angekommen.",
         "hinweis": "пришла́ heißt „ist angekommen“ – es fehlt das не: не пришла́."
        },
        {
         "text": "Моя́ су́мка не пришёл.",
-        "de": "",
+        "de": "Meine Tasche ist nicht angekommen.",
         "hinweis": "су́мка ist weiblich: не пришла́."
        },
        {
         "text": "Я потеря́л па́спорт.",
-        "de": "",
+        "de": "Ich habe meinen Pass verloren.",
         "hinweis": "Das heißt „Ich habe den Pass verloren“ – dein Pass ist doch da."
        }
       ]
@@ -1424,17 +1462,17 @@
       "falsch": [
        {
         "text": "Ма́ленький чёрный су́мка.",
-        "de": "",
+        "de": "Kleine schwarze Tasche.",
         "hinweis": "су́мка ist weiblich: ма́ленькая чёрная су́мка."
        },
        {
         "text": "Ма́ленькая си́няя су́мка.",
-        "de": "",
+        "de": "Kleine blaue Tasche.",
         "hinweis": "си́няя heißt blau. Dein Gepäck ist schwarz: чёрная."
        },
        {
         "text": "Больша́я чёрная су́мка.",
-        "de": "",
+        "de": "Große schwarze Tasche.",
         "hinweis": "больша́я heißt groß – schau aufs Bild auf deinem Zettel."
        }
       ]
@@ -1447,12 +1485,12 @@
       "falsch": [
        {
         "text": "В гости́ница «Метропо́ль».",
-        "de": "",
+        "de": "Im Hotel „Metropol“.",
         "hinweis": "Wo? в + Präpositiv: гости́ница → в гости́нице."
        },
        {
         "text": "В гости́ницу «Метропо́ль».",
-        "de": "",
+        "de": "Ins Hotel „Metropol“.",
         "hinweis": "в гости́ницу (Akkusativ) heißt „ins Hotel“ (wohin?). Gefragt ist wo: в гости́нице."
        }
       ]
@@ -1465,12 +1503,12 @@
       "falsch": [
        {
         "text": "Э́то кни́ги для брат.",
-        "de": "",
+        "de": "Das sind Bücher für meinen Bruder.",
         "hinweis": "для + Genitiv: брат → для бра́та."
        },
        {
         "text": "Э́то кни́ги с бра́том.",
-        "de": "",
+        "de": "Das sind Bücher mit meinem Bruder.",
         "hinweis": "с бра́том heißt „mit meinem Bruder“. „Für“ heißt для + Genitiv: для бра́та."
        }
       ]
@@ -1483,12 +1521,12 @@
       "falsch": [
        {
         "text": "Пятьсо́т е́вров.",
-        "de": "",
+        "de": "500 Euro.",
         "hinweis": "е́вро ist unveränderlich: … е́вро."
        },
        {
         "text": "Пятьдеся́т е́вро.",
-        "de": "",
+        "de": "50 Euro.",
         "hinweis": "пятьдеся́т = 50. Du hast 500 Euro: пятьсо́т."
        }
       ]
@@ -1544,12 +1582,12 @@
       "falsch": [
        {
         "text": "Моя́ фами́лия – Кузнецо́в.",
-        "de": "",
+        "de": "Mein Familienname ist Kusnezow.",
         "hinweis": "Кузнецо́в ist die männliche Form – als Frau heißt du Кузнецо́ва."
        },
        {
         "text": "Мой фами́лия – Кузнецо́ва.",
-        "de": "",
+        "de": "Mein Familienname ist Kusnezowa.",
         "hinweis": "фами́лия ist weiblich: моя́ фами́лия."
        }
       ]
@@ -1562,12 +1600,12 @@
       "falsch": [
        {
         "text": "Я зову́т Еле́на.",
-        "de": "",
+        "de": "Ich heiße Jelena.",
         "hinweis": "Wörtlich „mich nennt man“: меня́ зову́т …"
        },
        {
         "text": "Меня́ зову́т Кузнецо́ва.",
-        "de": "",
+        "de": "Ich heiße Kusnezowa.",
         "hinweis": "Кузнецо́ва ist dein Familienname – gefragt ist der Vorname."
        }
       ]
@@ -1580,12 +1618,12 @@
       "falsch": [
        {
         "text": "Ива́нович.",
-        "de": "",
+        "de": "Mein Vatersname: Iwanowitsch.",
         "hinweis": "-ович/-евич ist die Form für Männer. Frauen: -овна/-евна – also Ива́новна."
        },
        {
         "text": "Ива́н.",
-        "de": "",
+        "de": "Der Vorname meines Vaters: Iwan.",
         "hinweis": "Ива́н ist der Vorname deines Vaters – dein Vatersname lautet Ива́новна."
        }
       ]
@@ -1598,17 +1636,17 @@
       "falsch": [
        {
         "text": "Два́дцать пять ию́ля ты́сяча девятьсо́т девяно́сто второ́го го́да.",
-        "de": "",
+        "de": "Der 25. Juli 1992.",
         "hinweis": "Beim Datum steht die Ordnungszahl im Neutrum (wie число́): два́дцать пя́тое, nicht два́дцать пять."
        },
        {
         "text": "Два́дцать пя́тое ию́ль ты́сяча девятьсо́т девяно́сто второ́го го́да.",
-        "de": "",
+        "de": "Der 25. Juli 1992.",
         "hinweis": "Der Monat steht im Genitiv („des …“): ию́ля, nicht ию́ль."
        },
        {
         "text": "Два́дцать пя́тое ию́ля ты́сяча девятьсо́т девяно́сто второ́й год.",
-        "de": "",
+        "de": "Der 25. Juli 1992.",
         "hinweis": "Auch das Jahr steht im Genitiv: ты́сяча девятьсо́т девяно́сто второ́го го́да."
        }
       ]
@@ -1621,12 +1659,12 @@
       "falsch": [
        {
         "text": "Из Ве́на.",
-        "de": "",
+        "de": "Aus Wien.",
         "hinweis": "Nach из steht der Genitiv: Ве́на → из Ве́ны."
        },
        {
         "text": "В Ве́не.",
-        "de": "",
+        "de": "In Wien.",
         "hinweis": "в Ве́не heißt „in Wien“ (wo?). Gefragt ist woher: из Ве́ны."
        }
       ]
@@ -1657,12 +1695,12 @@
       "falsch": [
        {
         "text": "Одна́ ме́сяц.",
-        "de": "",
+        "de": "Einen Monat.",
         "hinweis": "ме́сяц ist männlich: оди́н ме́сяц."
        },
        {
         "text": "Оди́н ме́сяца.",
-        "de": "",
+        "de": "Einen Monat.",
         "hinweis": "Nach оди́н steht der Nominativ Singular: оди́н ме́сяц."
        }
       ]
@@ -1675,17 +1713,17 @@
       "falsch": [
        {
         "text": "Мой рюкза́к пришёл.",
-        "de": "",
+        "de": "Mein Rucksack ist angekommen.",
         "hinweis": "пришёл heißt „ist angekommen“ – es fehlt das не: не пришёл."
        },
        {
         "text": "Моя́ рюкза́к не пришла́.",
-        "de": "",
+        "de": "Mein Rucksack ist nicht angekommen.",
         "hinweis": "рюкза́к ist männlich: мой рюкза́к не пришёл."
        },
        {
         "text": "Я потеря́ла па́спорт.",
-        "de": "",
+        "de": "Ich habe meinen Pass verloren.",
         "hinweis": "Das heißt „Ich habe den Pass verloren“ – dein Pass ist doch da."
        }
       ]
@@ -1698,17 +1736,17 @@
       "falsch": [
        {
         "text": "Больша́я си́няя рюкза́к.",
-        "de": "",
+        "de": "Großer blauer Rucksack.",
         "hinweis": "рюкза́к ist männlich: большо́й си́ний рюкза́к."
        },
        {
         "text": "Большо́й кра́сный рюкза́к.",
-        "de": "",
+        "de": "Großer roter Rucksack.",
         "hinweis": "кра́сный heißt rot. Dein Gepäck ist blau: си́ний."
        },
        {
         "text": "Ма́ленький си́ний рюкза́к.",
-        "de": "",
+        "de": "Kleiner blauer Rucksack.",
         "hinweis": "ма́ленький heißt klein – schau aufs Bild auf deinem Zettel."
        }
       ]
@@ -1721,12 +1759,12 @@
       "falsch": [
        {
         "text": "У роди́тели.",
-        "de": "",
+        "de": "Bei meinen Eltern.",
         "hinweis": "у + Genitiv: роди́тели → у роди́телей."
        },
        {
         "text": "В роди́телях.",
-        "de": "",
+        "de": "In den Eltern.",
         "hinweis": "„bei jemandem“ heißt у + Genitiv: у роди́телей."
        }
       ]
@@ -1739,12 +1777,12 @@
       "falsch": [
        {
         "text": "Э́то шокола́д для сестра́.",
-        "de": "",
+        "de": "Das ist Schokolade für meine Schwester.",
         "hinweis": "для + Genitiv: сестра́ → для сестры́."
        },
        {
         "text": "Э́то шокола́д с сестро́й.",
-        "de": "",
+        "de": "Das ist Schokolade mit meiner Schwester.",
         "hinweis": "с сестро́й heißt „mit meiner Schwester“. „Für“ heißt для + Genitiv: для сестры́."
        }
       ]
@@ -1757,12 +1795,12 @@
       "falsch": [
        {
         "text": "Три́ста до́ллара.",
-        "de": "",
+        "de": "300 Dollar.",
         "hinweis": "Nach 5 und mehr (auch 300, 700) steht der Genitiv Plural: до́лларов."
        },
        {
         "text": "Три́ста до́ллар.",
-        "de": "",
+        "de": "300 Dollar.",
         "hinweis": "Nach 5 und mehr steht der Genitiv Plural: до́лларов."
        }
       ]
@@ -1818,12 +1856,12 @@
       "falsch": [
        {
         "text": "Моя́ фами́лия – Попо́ва.",
-        "de": "",
+        "de": "Mein Familienname ist Popowa.",
         "hinweis": "Попо́ва ist die weibliche Form – als Mann heißt du Попо́в."
        },
        {
         "text": "Мой фами́лия – Попо́в.",
-        "de": "",
+        "de": "Mein Familienname ist Popow.",
         "hinweis": "фами́лия ist weiblich: моя́ фами́лия."
        }
       ]
@@ -1836,12 +1874,12 @@
       "falsch": [
        {
         "text": "Я зову́т Серге́й.",
-        "de": "",
+        "de": "Ich heiße Sergei.",
         "hinweis": "Wörtlich „mich nennt man“: меня́ зову́т …"
        },
        {
         "text": "Меня́ зову́т Попо́в.",
-        "de": "",
+        "de": "Ich heiße Popow.",
         "hinweis": "Попо́в ist dein Familienname – gefragt ist der Vorname."
        }
       ]
@@ -1854,12 +1892,12 @@
       "falsch": [
        {
         "text": "Никола́евна.",
-        "de": "",
+        "de": "Mein Vatersname: Nikolajewna.",
         "hinweis": "-овна/-евна ist die Form für Frauen. Männer: -ович/-евич – also Никола́евич."
        },
        {
         "text": "Никола́й.",
-        "de": "",
+        "de": "Der Vorname meines Vaters: Nikolaj.",
         "hinweis": "Никола́й ist der Vorname deines Vaters – dein Vatersname lautet Никола́евич."
        }
       ]
@@ -1872,17 +1910,17 @@
       "falsch": [
        {
         "text": "Во́семь января́ ты́сяча девятьсо́т шестьдеся́т восьмо́го го́да.",
-        "de": "",
+        "de": "Der 8. Januar 1968.",
         "hinweis": "Beim Datum steht die Ordnungszahl im Neutrum (wie число́): восьмо́е, nicht во́семь."
        },
        {
         "text": "Восьмо́е янва́рь ты́сяча девятьсо́т шестьдеся́т восьмо́го го́да.",
-        "de": "",
+        "de": "Der 8. Januar 1968.",
         "hinweis": "Der Monat steht im Genitiv („des …“): января́, nicht янва́рь."
        },
        {
         "text": "Пе́рвое а́вгуста ты́сяча девятьсо́т шестьдеся́т восьмо́го го́да.",
-        "de": "",
+        "de": "Der 1. August 1968.",
         "hinweis": "Das wäre der 1. August – im Pass steht 08.01., also der 8. Januar. Erst der Tag, dann der Monat."
        }
       ]
@@ -1895,12 +1933,12 @@
       "falsch": [
        {
         "text": "Из Мю́нхен.",
-        "de": "",
+        "de": "Aus München.",
         "hinweis": "Nach из steht der Genitiv: Мю́нхен → из Мю́нхена."
        },
        {
         "text": "В Мю́нхене.",
-        "de": "",
+        "de": "In München.",
         "hinweis": "в Мю́нхене heißt „in München“ (wo?). Gefragt ist woher: из Мю́нхена."
        }
       ]
@@ -1931,12 +1969,12 @@
       "falsch": [
        {
         "text": "Три дней.",
-        "de": "",
+        "de": "Drei Tage.",
         "hinweis": "Nach 2, 3, 4 steht der Genitiv Singular: три дня."
        },
        {
         "text": "Три день.",
-        "de": "",
+        "de": "Drei Tage.",
         "hinweis": "Nach 2, 3, 4 steht der Genitiv Singular: три дня."
        }
       ]
@@ -1949,17 +1987,17 @@
       "falsch": [
        {
         "text": "Мой чемода́н пришёл.",
-        "de": "",
+        "de": "Mein Koffer ist angekommen.",
         "hinweis": "пришёл heißt „ist angekommen“ – es fehlt das не: не пришёл."
        },
        {
         "text": "Мой чемода́н не пришла́.",
-        "de": "",
+        "de": "Mein Koffer ist nicht angekommen.",
         "hinweis": "чемода́н ist männlich: мой чемода́н не пришёл."
        },
        {
         "text": "Я потеря́л па́спорт.",
-        "de": "",
+        "de": "Ich habe meinen Pass verloren.",
         "hinweis": "Das heißt „Ich habe den Pass verloren“ – dein Pass ist doch da."
        }
       ]
@@ -1972,17 +2010,17 @@
       "falsch": [
        {
         "text": "Больша́я зелёная чемода́н.",
-        "de": "",
+        "de": "Großer grüner Koffer.",
         "hinweis": "чемода́н ist männlich: большо́й зелёный чемода́н."
        },
        {
         "text": "Большо́й си́ний чемода́н.",
-        "de": "",
+        "de": "Großer blauer Koffer.",
         "hinweis": "си́ний heißt blau. Dein Gepäck ist grün: зелёный."
        },
        {
         "text": "Ма́ленький зелёный чемода́н.",
-        "de": "",
+        "de": "Kleiner grüner Koffer.",
         "hinweis": "ма́ленький heißt klein – schau aufs Bild auf deinem Zettel."
        }
       ]
@@ -1995,12 +2033,12 @@
       "falsch": [
        {
         "text": "У друг.",
-        "de": "",
+        "de": "Bei einem Freund.",
         "hinweis": "у + Genitiv: друг → у дру́га."
        },
        {
         "text": "У дру́гу.",
-        "de": "",
+        "de": "Bei einem Freund.",
         "hinweis": "„bei jemandem“ heißt у + Genitiv: у дру́га."
        }
       ]
@@ -2013,12 +2051,12 @@
       "falsch": [
        {
         "text": "Э́то вино́ для друг.",
-        "de": "",
+        "de": "Das ist Wein für einen Freund.",
         "hinweis": "для + Genitiv: друг → для дру́га."
        },
        {
         "text": "Э́то вино́ с дру́гом.",
-        "de": "",
+        "de": "Das ist Wein mit einem Freund.",
         "hinweis": "с дру́гом heißt „mit einem Freund“. „Für“ heißt для + Genitiv: для дру́га."
        }
       ]
@@ -2031,12 +2069,12 @@
       "falsch": [
        {
         "text": "Ты́сяча е́вров.",
-        "de": "",
+        "de": "1000 Euro.",
         "hinweis": "е́вро ist unveränderlich: … е́вро."
        },
        {
         "text": "Сто е́вро.",
-        "de": "",
+        "de": "100 Euro.",
         "hinweis": "сто = 100. Du hast 1000 Euro: ты́сяча."
        }
       ]
@@ -2092,12 +2130,12 @@
       "falsch": [
        {
         "text": "Моя́ фами́лия – Во́лков.",
-        "de": "",
+        "de": "Mein Familienname ist Wolkow.",
         "hinweis": "Во́лков ist die männliche Form – als Frau heißt du Во́лкова."
        },
        {
         "text": "Мой фами́лия – Во́лкова.",
-        "de": "",
+        "de": "Mein Familienname ist Wolkowa.",
         "hinweis": "фами́лия ist weiblich: моя́ фами́лия."
        }
       ]
@@ -2110,12 +2148,12 @@
       "falsch": [
        {
         "text": "Я зову́т О́льга.",
-        "de": "",
+        "de": "Ich heiße Olga.",
         "hinweis": "Wörtlich „mich nennt man“: меня́ зову́т …"
        },
        {
         "text": "Меня́ зову́т Во́лкова.",
-        "de": "",
+        "de": "Ich heiße Wolkowa.",
         "hinweis": "Во́лкова ist dein Familienname – gefragt ist der Vorname."
        }
       ]
@@ -2128,12 +2166,12 @@
       "falsch": [
        {
         "text": "Дми́триевич.",
-        "de": "",
+        "de": "Mein Vatersname: Dmitrijewitsch.",
         "hinweis": "-ович/-евич ist die Form für Männer. Frauen: -овна/-евна – also Дми́триевна."
        },
        {
         "text": "Дми́трий.",
-        "de": "",
+        "de": "Der Vorname meines Vaters: Dmitri.",
         "hinweis": "Дми́трий ist der Vorname deines Vaters – dein Vatersname lautet Дми́триевна."
        }
       ]
@@ -2146,17 +2184,17 @@
       "falsch": [
        {
         "text": "Девятна́дцать сентября́ две ты́сячи пе́рвого го́да.",
-        "de": "",
+        "de": "Der 19. September 2001.",
         "hinweis": "Beim Datum steht die Ordnungszahl im Neutrum (wie число́): девятна́дцатое, nicht девятна́дцать."
        },
        {
         "text": "Девятна́дцатое сентя́брь две ты́сячи пе́рвого го́да.",
-        "de": "",
+        "de": "Der 19. September 2001.",
         "hinweis": "Der Monat steht im Genitiv („des …“): сентября́, nicht сентя́брь."
        },
        {
         "text": "Девятна́дцатое сентября́ две ты́сячи пе́рвый год.",
-        "de": "",
+        "de": "Der 19. September 2001.",
         "hinweis": "Auch das Jahr steht im Genitiv: две ты́сячи пе́рвого го́да."
        }
       ]
@@ -2169,12 +2207,12 @@
       "falsch": [
        {
         "text": "Из Цю́рих.",
-        "de": "",
+        "de": "Aus Zürich.",
         "hinweis": "Nach из steht der Genitiv: Цю́рих → из Цю́риха."
        },
        {
         "text": "В Цю́рихе.",
-        "de": "",
+        "de": "In Zürich.",
         "hinweis": "в Цю́рихе heißt „in Zürich“ (wo?). Gefragt ist woher: из Цю́риха."
        }
       ]
@@ -2205,12 +2243,12 @@
       "falsch": [
        {
         "text": "Две ме́сяца.",
-        "de": "",
+        "de": "Zwei Monate.",
         "hinweis": "ме́сяц ist männlich: два ме́сяца."
        },
        {
         "text": "Два ме́сяцев.",
-        "de": "",
+        "de": "Zwei Monate.",
         "hinweis": "Nach 2, 3, 4 steht der Genitiv Singular: два ме́сяца."
        }
       ]
@@ -2223,17 +2261,17 @@
       "falsch": [
        {
         "text": "Моя́ су́мка пришла́.",
-        "de": "",
+        "de": "Meine Tasche ist angekommen.",
         "hinweis": "пришла́ heißt „ist angekommen“ – es fehlt das не: не пришла́."
        },
        {
         "text": "Моя́ су́мка не пришёл.",
-        "de": "",
+        "de": "Meine Tasche ist nicht angekommen.",
         "hinweis": "су́мка ist weiblich: не пришла́."
        },
        {
         "text": "Я потеря́ла па́спорт.",
-        "de": "",
+        "de": "Ich habe meinen Pass verloren.",
         "hinweis": "Das heißt „Ich habe den Pass verloren“ – dein Pass ist doch da."
        }
       ]
@@ -2246,17 +2284,17 @@
       "falsch": [
        {
         "text": "Большо́й жёлтый су́мка.",
-        "de": "",
+        "de": "Große gelbe Tasche.",
         "hinweis": "су́мка ist weiblich: больша́я жёлтая су́мка."
        },
        {
         "text": "Больша́я си́няя су́мка.",
-        "de": "",
+        "de": "Große blaue Tasche.",
         "hinweis": "си́няя heißt blau. Dein Gepäck ist gelb: жёлтая."
        },
        {
         "text": "Ма́ленькая жёлтая су́мка.",
-        "de": "",
+        "de": "Kleine gelbe Tasche.",
         "hinweis": "ма́ленькая heißt klein – schau aufs Bild auf deinem Zettel."
        }
       ]
@@ -2269,12 +2307,12 @@
       "falsch": [
        {
         "text": "У сестра́.",
-        "de": "",
+        "de": "Bei meiner Schwester.",
         "hinweis": "у + Genitiv: сестра́ → у сестры́."
        },
        {
         "text": "У сестре́.",
-        "de": "",
+        "de": "Bei meiner Schwester.",
         "hinweis": "„bei jemandem“ heißt у + Genitiv: у сестры́."
        }
       ]
@@ -2287,12 +2325,12 @@
       "falsch": [
        {
         "text": "Э́то конфе́ты для ба́бушка.",
-        "de": "",
+        "de": "Das sind Pralinen für Oma.",
         "hinweis": "для + Genitiv: ба́бушка → для ба́бушки."
        },
        {
         "text": "Э́то конфе́ты с ба́бушкой.",
-        "de": "",
+        "de": "Das sind Pralinen mit Oma.",
         "hinweis": "с ба́бушкой heißt „mit Oma“. „Für“ heißt для + Genitiv: для ба́бушки."
        }
       ]
@@ -2305,12 +2343,12 @@
       "falsch": [
        {
         "text": "Четы́реста е́вров.",
-        "de": "",
+        "de": "400 Euro.",
         "hinweis": "е́вро ist unveränderlich: … е́вро."
        },
        {
         "text": "Со́рок е́вро.",
-        "de": "",
+        "de": "40 Euro.",
         "hinweis": "со́рок = 40. Du hast 400 Euro: четы́реста."
        }
       ]
@@ -2366,12 +2404,12 @@
       "falsch": [
        {
         "text": "Моя́ фами́лия – Моро́зова.",
-        "de": "",
+        "de": "Mein Familienname ist Morosowa.",
         "hinweis": "Моро́зова ist die weibliche Form – als Mann heißt du Моро́зов."
        },
        {
         "text": "Мой фами́лия – Моро́зов.",
-        "de": "",
+        "de": "Mein Familienname ist Morosow.",
         "hinweis": "фами́лия ist weiblich: моя́ фами́лия."
        }
       ]
@@ -2384,12 +2422,12 @@
       "falsch": [
        {
         "text": "Я зову́т Алексе́й.",
-        "de": "",
+        "de": "Ich heiße Alexei.",
         "hinweis": "Wörtlich „mich nennt man“: меня́ зову́т …"
        },
        {
         "text": "Меня́ зову́т Моро́зов.",
-        "de": "",
+        "de": "Ich heiße Morosow.",
         "hinweis": "Моро́зов ist dein Familienname – gefragt ist der Vorname."
        }
       ]
@@ -2402,12 +2440,12 @@
       "falsch": [
        {
         "text": "Петро́вна.",
-        "de": "",
+        "de": "Mein Vatersname: Petrowna.",
         "hinweis": "-овна/-евна ist die Form für Frauen. Männer: -ович/-евич – also Петро́вич."
        },
        {
         "text": "Пётр.",
-        "de": "",
+        "de": "Der Vorname meines Vaters: Pjotr.",
         "hinweis": "Пётр ist der Vorname deines Vaters – dein Vatersname lautet Петро́вич."
        }
       ]
@@ -2420,17 +2458,17 @@
       "falsch": [
        {
         "text": "Три́дцать ма́я ты́сяча девятьсо́т девяно́стого го́да.",
-        "de": "",
+        "de": "Der 30. Mai 1990.",
         "hinweis": "Beim Datum steht die Ordnungszahl im Neutrum (wie число́): тридца́тое, nicht три́дцать."
        },
        {
         "text": "Тридца́тое май ты́сяча девятьсо́т девяно́стого го́да.",
-        "de": "",
+        "de": "Der 30. Mai 1990.",
         "hinweis": "Der Monat steht im Genitiv („des …“): ма́я, nicht май."
        },
        {
         "text": "Тридца́тое ма́я ты́сяча девятьсо́т девяно́стый год.",
-        "de": "",
+        "de": "Der 30. Mai 1990.",
         "hinweis": "Auch das Jahr steht im Genitiv: ты́сяча девятьсо́т девяно́стого го́да."
        }
       ]
@@ -2443,12 +2481,12 @@
       "falsch": [
        {
         "text": "Из Га́мбург.",
-        "de": "",
+        "de": "Aus Hamburg.",
         "hinweis": "Nach из steht der Genitiv: Га́мбург → из Га́мбурга."
        },
        {
         "text": "В Га́мбурге.",
-        "de": "",
+        "de": "In Hamburg.",
         "hinweis": "в Га́мбурге heißt „in Hamburg“ (wo?). Gefragt ist woher: из Га́мбурга."
        }
       ]
@@ -2479,12 +2517,12 @@
       "falsch": [
        {
         "text": "Де́сять дня.",
-        "de": "",
+        "de": "Zehn Tage.",
         "hinweis": "Ab 5 steht der Genitiv Plural: де́сять дней."
        },
        {
         "text": "Де́сять день.",
-        "de": "",
+        "de": "Zehn Tage.",
         "hinweis": "Ab 5 steht der Genitiv Plural: де́сять дней."
        }
       ]
@@ -2497,17 +2535,17 @@
       "falsch": [
        {
         "text": "Мой чемода́н пришёл.",
-        "de": "",
+        "de": "Mein Koffer ist angekommen.",
         "hinweis": "пришёл heißt „ist angekommen“ – es fehlt das не: не пришёл."
        },
        {
         "text": "Мой чемода́н не пришла́.",
-        "de": "",
+        "de": "Mein Koffer ist nicht angekommen.",
         "hinweis": "чемода́н ist männlich: мой чемода́н не пришёл."
        },
        {
         "text": "Я потеря́л па́спорт.",
-        "de": "",
+        "de": "Ich habe meinen Pass verloren.",
         "hinweis": "Das heißt „Ich habe den Pass verloren“ – dein Pass ist doch da."
        }
       ]
@@ -2520,17 +2558,17 @@
       "falsch": [
        {
         "text": "Ма́ленькая се́рая чемода́н.",
-        "de": "",
+        "de": "Kleiner grauer Koffer.",
         "hinweis": "чемода́н ist männlich: ма́ленький се́рый чемода́н."
        },
        {
         "text": "Ма́ленький си́ний чемода́н.",
-        "de": "",
+        "de": "Kleiner blauer Koffer.",
         "hinweis": "си́ний heißt blau. Dein Gepäck ist grau: се́рый."
        },
        {
         "text": "Большо́й се́рый чемода́н.",
-        "de": "",
+        "de": "Großer grauer Koffer.",
         "hinweis": "большо́й heißt groß – schau aufs Bild auf deinem Zettel."
        }
       ]
@@ -2543,12 +2581,12 @@
       "falsch": [
        {
         "text": "В гости́ница «Украи́на».",
-        "de": "",
+        "de": "Im Hotel „Ukraina“.",
         "hinweis": "Wo? в + Präpositiv: гости́ница → в гости́нице."
        },
        {
         "text": "В гости́ницу «Украи́на».",
-        "de": "",
+        "de": "Ins Hotel „Ukraina“.",
         "hinweis": "в гости́ницу (Akkusativ) heißt „ins Hotel“ (wohin?). Gefragt ist wo: в гости́нице."
        }
       ]
@@ -2561,12 +2599,12 @@
       "falsch": [
        {
         "text": "Э́то игру́шка для сын.",
-        "de": "",
+        "de": "Das ist ein Spielzeug für meinen Sohn.",
         "hinweis": "для + Genitiv: сын → для сы́на."
        },
        {
         "text": "Э́то игру́шка с сы́ном.",
-        "de": "",
+        "de": "Das ist ein Spielzeug mit meinem Sohn.",
         "hinweis": "с сы́ном heißt „mit meinem Sohn“. „Für“ heißt для + Genitiv: для сы́на."
        }
       ]
@@ -2579,12 +2617,12 @@
       "falsch": [
        {
         "text": "Семьсо́т до́ллара.",
-        "de": "",
+        "de": "700 Dollar.",
         "hinweis": "Nach 5 und mehr (auch 300, 700) steht der Genitiv Plural: до́лларов."
        },
        {
         "text": "Семьсо́т до́ллар.",
-        "de": "",
+        "de": "700 Dollar.",
         "hinweis": "Nach 5 und mehr steht der Genitiv Plural: до́лларов."
        }
       ]
@@ -2611,7 +2649,7 @@
        },
        {
         "text": "Здра́вствуйте! Вот моя́ па́спорт.",
-        "de": "",
+        "de": "Guten Tag! Hier ist mein Pass.",
         "hinweis": "па́спорт ist männlich: мой па́спорт."
        },
        {
@@ -2699,7 +2737,7 @@
      "band": {
       "sprecher": "erzaehler",
       "text": "Вы стои́те у бага́жной ле́нты. Чемода́ны е́дут и е́дут…",
-      "de": "Sie stehen am Gepäckband. Die Koffer fahren und fahren …",
+      "de": "Sie stehen am Gepäckband. Die Koffer rollen und rollen vorbei …",
       "pause": 2200,
       "weiter": "nichtda"
      },
@@ -2729,12 +2767,12 @@
        },
        {
         "text": "Вот она́.",
-        "de": "",
+        "de": "Hier ist sie.",
         "hinweis": "тало́н ist männlich – also вот он."
        },
        {
         "text": "Вот оно́.",
-        "de": "",
+        "de": "Hier ist es.",
         "hinweis": "тало́н ist männlich – also вот он."
        }
       ]
@@ -2812,7 +2850,7 @@
       "optionen": [
        {
         "text": "Хорошо́, вот.",
-        "de": "Gut, bitte.",
+        "de": "Gut, hier.",
         "weiter": "ding"
        },
        {

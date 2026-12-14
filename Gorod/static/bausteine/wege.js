@@ -297,24 +297,24 @@
                          <p>Hier geht es nur um <b>jetzt gerade</b> (сейча́с). Schau im Bild: Läuft die Person, oder sitzt sie in einem Fahrzeug?</p>` },
                 { titel: 'Jetzt oder regelmäßig?', muster: ['jetzt', 'regel'], filter: (o, r) => gleich(o, r, 0, 2), schritt: true,
                   info: `<p>Jedes Bewegungsverb hat ein Paar:</p>
-                         <p><b>идти́ / е́хать</b> = <b>jetzt gerade</b> unterwegs, in eine Richtung. Сейча́с я иду́ в шко́лу.</p>
-                         <p><b>ходи́ть / е́здить</b> = <b>regelmäßig</b>, immer wieder hin und zurück. Я хожу́ в шко́лу ка́ждый день.</p>
-                         <p>Signalwörter für regelmäßig: ка́ждый день, по суббо́там, ча́сто, два ра́за в неде́лю.</p>${PRAESENS}` },
+                         <p><b>идти́ / е́хать</b> = <b>jetzt gerade</b> unterwegs, in eine Richtung. Сейча́с я иду́ в шко́лу. – Ich gehe gerade in die Schule.</p>
+                         <p><b>ходи́ть / е́здить</b> = <b>regelmäßig</b>, immer wieder hin und zurück. Я хожу́ в шко́лу ка́ждый день. – Ich gehe jeden Tag in die Schule.</p>
+                         <p>Signalwörter für regelmäßig: ка́ждый день (jeden Tag), по суббо́там (samstags), ча́сто (oft), два ра́за в неде́лю (zweimal die Woche).</p>${PRAESENS}` },
                 { titel: 'Gegenwart komplett', muster: ['jetzt', 'regel', 'umher'], filter: () => true, schritt: true,
-                  info: `<p>Neu: <b>ohne Ziel umher</b> – auch dafür nimmt man <b>ходи́ть / е́здить</b>: Я люблю́ ходи́ть по па́рку.</p>
+                  info: `<p>Neu: <b>ohne Ziel umher</b> – auch dafür nimmt man <b>ходи́ть / е́здить</b>: Я люблю́ ходи́ть по па́рку. – Ich gehe gern im Park spazieren.</p>
                          <p>Jetzt sind alle vier Formen gemischt. Erst überlegen: Was zeigt das Bild? Dann zu Fuß oder fahren?</p>${PRAESENS}` },
                 { titel: 'Vergangenheit: dort gewesen oder unterwegs?', muster: ['hin_zurueck', 'unterwegs'],
                   filter: (o, r) => gleich(o, r, 0, 2) && o.m[1] !== 'los', schritt: true,
                   info: `<p>In der Vergangenheit bekommt das Verb die Endung <b>-л</b> (er), <b>-ла</b> (sie), <b>-ли</b> (mehrere, auch мы).</p>
-                         <p><b>ходи́л / е́здил</b> = war dort und ist <b>wieder zurück</b>. Die Antwort auf „Где ты был?“: Вчера́ я ходи́л в кино́.</p>
-                         <p><b>шёл / е́хал</b> = war gerade <b>mitten auf dem Weg</b>, als etwas passierte: Когда́ я шёл домо́й, начался́ дождь.</p>
+                         <p><b>ходи́л / е́здил</b> = war dort und ist <b>wieder zurück</b>. Die Antwort auf „Где ты был?“ (Wo warst du?): Вчера́ я ходи́л в кино́. – Gestern war ich im Kino.</p>
+                         <p><b>шёл / е́хал</b> = war gerade <b>mitten auf dem Weg</b>, als etwas passierte: Когда́ я шёл домо́й, начался́ дождь. – Als ich nach Hause ging, fing es an zu regnen.</p>
                          ${VERGANGEN(false)}` },
                 { titel: 'Vergangenheit: losgegangen', muster: ['hin_zurueck', 'unterwegs', 'los'], filter: (o, r) => gleich(o, r, 0, 2), schritt: true,
-                  info: `<p>Neu: <b>пошёл / пое́хал</b> = ist <b>losgegangen</b> und noch nicht zurück. Её нет до́ма. Она́ пошла́ в шко́лу.</p>
+                  info: `<p>Neu: <b>пошёл / пое́хал</b> = ist <b>losgegangen</b> und noch nicht zurück. Её нет до́ма. Она́ пошла́ в шко́лу. – Sie ist nicht zu Hause. Sie ist in die Schule gegangen.</p>
                          <p>Vergleiche: ходи́ла = war dort und ist wieder da. пошла́ = ist jetzt noch weg.</p>${VERGANGEN(true)}` },
                 { titel: 'Zukunft: einmal oder regelmäßig?', muster: ['zukunft', 'zukunft_regel'], filter: (o, r) => gleich(o, r, 0, 2), schritt: true,
-                  info: `<p><b>Einmal</b> (за́втра, в суббо́ту): <b>пойду́ / пое́ду</b>. Das sind Gegenwartsendungen, aber mit по- bedeuten sie Zukunft.</p>
-                         <p><b>Regelmäßig</b> (ка́ждый день, по суббо́там): <b>бу́ду ходи́ть / бу́ду е́здить</b>.</p>${ZUKUNFT}` },
+                  info: `<p><b>Einmal</b> (за́втра = morgen, в суббо́ту = am Samstag): <b>пойду́ / пое́ду</b>. Das sind Gegenwartsendungen, aber mit по- bedeuten sie Zukunft.</p>
+                         <p><b>Regelmäßig</b> (ка́ждый день = jeden Tag, по суббо́там = samstags): <b>бу́ду ходи́ть / бу́ду е́здить</b>.</p>${ZUKUNFT}` },
                 { titel: 'Alles gemischt', muster: null, filter: () => true, schritt: false, runde: 10,
                   info: `<p>Jetzt ist alles gemischt, ohne Zwischenschritt: Gegenwart, Vergangenheit, Zukunft, zu Fuß und fahren.</p>
                          <ul>
@@ -425,7 +425,7 @@
                 szene(f);
                 q('#vor').textContent = f.vor ? `— ${f.vor.text}` : '';
                 delete q('#frage').dataset.geloest;
-                G.satz(q('#frage'), f.text);
+                G.satz(q('#frage'), f.text, { de: f.de });
                 lueckeSetzen(q('#frage'));
                 q('#uebersetzung').textContent = '';
                 q('#uebersetzen').classList.remove('benutzt');
@@ -492,7 +492,7 @@
                     q('#frage').dataset.geloest = '1';
                     rm.className = 'rueckmeldung gut';
                     rm.innerHTML = `✓ <strong></strong><br><span class="klein">${G.esc(f.richtig.erklaerung)}<br>${G.esc(f.de)}</span>`;
-                    G.satz(rm.querySelector('strong'), f.richtig.satz, { box: G.gramBox(rm) });
+                    G.satz(rm.querySelector('strong'), f.richtig.satz, { box: G.gramBox(rm), de: f.de });
                     ctx.sage(f.richtig.satz);
                     q('#danach').innerHTML = `<button class="knopf-haupt" id="weiter">${i + 1 < deck.length ? 'Weiter' : 'Ergebnis'} <span>→</span></button>`;
                     q('#weiter').addEventListener('click', () => {

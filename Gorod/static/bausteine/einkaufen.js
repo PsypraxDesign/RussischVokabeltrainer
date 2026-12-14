@@ -41,7 +41,7 @@
                       <button class="hoer-knopf klein" id="vorlesen" title="Zettel vorlesen">🔊</button>
                     </div>
                     <ul>${wer.liste.map(p => `<li data-ware="${p.ware}">
-                        <button class="ez-ru" data-text="${G.esc(p.text)}">${G.esc(p.text)}</button>
+                        <button class="ez-ru" data-text="${G.esc(p.text)}" data-de="${G.esc(p.de)}">${G.esc(p.text)}</button>
                         <span class="ez-de">${G.esc(p.de)}</span>
                         <span class="ez-stand" data-stand="${p.ware}"></span>
                         <button class="ez-fuehr" data-ware="${p.ware}" title="Hinführen: zeigen, wo das steht (zählt als Hilfe)">🧭</button></li>`).join('')}</ul>
@@ -67,7 +67,7 @@
                 ezBox.className = 'gram-box';
                 ezBox.hidden = true;
                 q('.einkaufszettel ul').after(ezBox);
-                ctx.tafel.querySelectorAll('.ez-ru').forEach(b => G.satz(b, b.dataset.text, { box: ezBox }));
+                ctx.tafel.querySelectorAll('.ez-ru').forEach(b => G.satz(b, b.dataset.text, { box: ezBox, de: b.dataset.de }));
                 q('#ez-uebersetzen').addEventListener('click', () => {
                     if (!uebersetzt) hinweise++;
                     uebersetzt = true;

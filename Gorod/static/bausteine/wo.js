@@ -124,7 +124,7 @@
                     ctx.markiere(w.hotspot, 'richtig', 1400);
                     rm.className = 'rueckmeldung gut';
                     rm.innerHTML = `✓ <strong></strong><br><span class="klein">${G.esc(w.de)} – ${G.esc(r.wo_de)}${r.hinweis ? ' · ' + G.esc(r.hinweis) : ''}</span>`;
-                    G.satz(rm.querySelector('strong'), satz, { box: G.gramBox(rm) });
+                    G.satz(rm.querySelector('strong'), satz, { box: G.gramBox(rm), de: G.woSatzDe(w.de, w.genus, w.de_zahl, r.wo_de) });
                     ctx.sage(satz);
                     ctx.tafel.querySelector('#danach').innerHTML = `<button class="knopf-haupt" id="weiter">${i + 1 < deck.length ? 'Weiter' : 'Ergebnis'} <span>→</span></button>`;
                     ctx.tafel.querySelector('#weiter').addEventListener('click', () => {

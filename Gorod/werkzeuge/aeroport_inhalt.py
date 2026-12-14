@@ -86,6 +86,10 @@ def reisender(id, g, fam, fam_ander, imya, otch, otch_ander, vater, geburt, datu
     beschr_de = (("große " if gep["gross"] else "kleine ") + gross_de_f[gep["farbe"]] + " " + gp["de_kurz"]) if fem else \
                 (("großer " if gep["gross"] else "kleiner ") + gross_de[gep["farbe"]] + " " + gp["de_kurz"])
     mein = "Моя́" if fem else "Мой"
+    mein_de = gp['de'].replace('Ihr', 'Mein')
+    def beschr_von(fk, gf):
+        gg = ("große " if gf else "kleine ") if fem else ("großer " if gf else "kleiner ")
+        return gg + (gross_de_f[fk] if fem else gross_de[fk]) + " " + gp["de_kurz"]
     prishel = "пришла́" if fem else "пришёл"
     potreryal = "потеря́ла" if f else "потеря́л"
     zweck_ru, zweck_de, zweck_zettel = ZWECKE[zweck]
@@ -94,24 +98,24 @@ def reisender(id, g, fam, fam_ander, imya, otch, otch_ander, vater, geburt, datu
       "familie": {
         "richtig": {"text": f"Моя́ фами́лия – {fam}.", "de": f"Mein Familienname ist {fam}."},
         "falsch": [
-          {"text": f"Моя́ фами́лия – {fam_ander}.", "de": "",
+          {"text": f"Моя́ фами́лия – {fam_ander}.", "de": f"Mein Familienname ist {fam_ander}.",
            "hinweis": (f"{fam_ander} ist die männliche Form – als Frau heißt du {fam}." if f
                        else f"{fam_ander} ist die weibliche Form – als Mann heißt du {fam}.")},
-          {"text": f"Мой фами́лия – {fam}.", "de": "", "hinweis": "фами́лия ist weiblich: моя́ фами́лия."},
+          {"text": f"Мой фами́лия – {fam}.", "de": f"Mein Familienname ist {fam}.", "hinweis": "фами́лия ist weiblich: моя́ фами́лия."},
         ]},
       "imya": {
         "richtig": {"text": f"Меня́ зову́т {imya}.", "de": f"Ich heiße {imya}."},
         "falsch": [
-          {"text": f"Я зову́т {imya}.", "de": "", "hinweis": "Wörtlich „mich nennt man“: меня́ зову́т …"},
-          {"text": f"Меня́ зову́т {fam}.", "de": "", "hinweis": f"{fam} ist dein Familienname – gefragt ist der Vorname."},
+          {"text": f"Я зову́т {imya}.", "de": f"Ich heiße {imya}.", "hinweis": "Wörtlich „mich nennt man“: меня́ зову́т …"},
+          {"text": f"Меня́ зову́т {fam}.", "de": f"Ich heiße {fam}.", "hinweis": f"{fam} ist dein Familienname – gefragt ist der Vorname."},
         ]},
       "otchestvo": {
         "richtig": {"text": f"{otch}.", "de": f"Mein Vatersname: {otch}."},
         "falsch": [
-          {"text": f"{otch_ander}.", "de": "",
+          {"text": f"{otch_ander}.", "de": f"Mein Vatersname: {otch_ander}.",
            "hinweis": (f"-ович/-евич ist die Form für Männer. Frauen: -овна/-евна – also {otch}." if f
                        else f"-овна/-евна ist die Form für Frauen. Männer: -ович/-евич – also {otch}.")},
-          {"text": f"{vater}.", "de": "", "hinweis": f"{vater} ist der Vorname deines Vaters – dein Vatersname lautet {otch}."},
+          {"text": f"{vater}.", "de": f"Der Vorname meines Vaters: {vater}.", "hinweis": f"{vater} ist der Vorname deines Vaters – dein Vatersname lautet {otch}."},
         ]},
       "geburt": {
         "richtig": {"text": datum["ru"], "de": datum["de"]},
@@ -119,8 +123,8 @@ def reisender(id, g, fam, fam_ander, imya, otch, otch_ander, vater, geburt, datu
       "herkunft": {
         "richtig": {"text": f"Из {stadt['gen']}.", "de": f"Aus {stadt['de']}."},
         "falsch": [
-          {"text": f"Из {stadt['nom']}.", "de": "", "hinweis": f"Nach из steht der Genitiv: {stadt['nom']} → из {stadt['gen']}."},
-          {"text": f"В {stadt['praep']}.", "de": "", "hinweis": f"в {stadt['praep']} heißt „in {stadt['de']}“ (wo?). Gefragt ist woher: из {stadt['gen']}."},
+          {"text": f"Из {stadt['nom']}.", "de": f"Aus {stadt['de']}.", "hinweis": f"Nach из steht der Genitiv: {stadt['nom']} → из {stadt['gen']}."},
+          {"text": f"В {stadt['praep']}.", "de": f"In {stadt['de']}.", "hinweis": f"в {stadt['praep']} heißt „in {stadt['de']}“ (wo?). Gefragt ist woher: из {stadt['gen']}."},
         ]},
       "zweck": {
         "richtig": {"text": zweck_ru, "de": zweck_de},
@@ -130,20 +134,20 @@ def reisender(id, g, fam, fam_ander, imya, otch, otch_ander, vater, geburt, datu
       "verlust": {
         "richtig": {"text": f"{mein} {gp['ru']} не {prishel}.", "de": f"{gp['de'].replace('Ihr', 'Mein').replace('Ihre', 'Meine')} ist nicht angekommen."},
         "falsch": [
-          {"text": f"{mein} {gp['ru']} {prishel}.", "de": "", "hinweis": f"{prishel} heißt „ist angekommen“ – es fehlt das не: не {prishel}."},
-          ({"text": f"{mein} {gp['ru']} не пришёл.", "de": "", "hinweis": "су́мка ist weiblich: не пришла́."} if fem else
-           {"text": f"{'Моя́' if gep['art'] == 'ryukzak' else mein} {gp['ru']} не пришла́.", "de": "",
+          {"text": f"{mein} {gp['ru']} {prishel}.", "de": f"{mein_de} ist angekommen.", "hinweis": f"{prishel} heißt „ist angekommen“ – es fehlt das не: не {prishel}."},
+          ({"text": f"{mein} {gp['ru']} не пришёл.", "de": f"{mein_de} ist nicht angekommen.", "hinweis": "су́мка ist weiblich: не пришла́."} if fem else
+           {"text": f"{'Моя́' if gep['art'] == 'ryukzak' else mein} {gp['ru']} не пришла́.", "de": f"{mein_de} ist nicht angekommen.",
             "hinweis": f"{gp['ru']} ist männlich: мой {gp['ru']} не пришёл."}),
-          {"text": f"Я {potreryal} па́спорт.", "de": "", "hinweis": "Das heißt „Ich habe den Pass verloren“ – dein Pass ist doch da."},
+          {"text": f"Я {potreryal} па́спорт.", "de": "Ich habe meinen Pass verloren.", "hinweis": "Das heißt „Ich habe den Pass verloren“ – dein Pass ist doch da."},
         ]},
       "aussehen": {
         "richtig": {"text": f"{gross(adj(gr))} {adj(farbe)} {gp['ru']}.", "de": gross(beschr_de) + "."},
         "falsch": [
-          {"text": f"{gross(adj_falsch(gr))} {adj_falsch(farbe)} {gp['ru']}.", "de": "",
+          {"text": f"{gross(adj_falsch(gr))} {adj_falsch(farbe)} {gp['ru']}.", "de": gross(beschr_de) + ".",
            "hinweis": f"{gp['ru']} ist {'weiblich' if fem else 'männlich'}: {adj(gr)} {adj(farbe)} {gp['ru']}."},
-          {"text": f"{gross(adj(gr))} {adj(andere_farbe)} {gp['ru']}.", "de": "",
+          {"text": f"{gross(adj(gr))} {adj(andere_farbe)} {gp['ru']}.", "de": gross(beschr_von("blau" if gep["farbe"] != "blau" else "rot", gep["gross"])) + ".",
            "hinweis": f"{adj(andere_farbe)} heißt {andere_farbe[2]}. Dein Gepäck ist {farbe[2]}: {adj(farbe)}."},
-          {"text": f"{gross(adj(GROESSE[not gep['gross']]))} {adj(farbe)} {gp['ru']}.", "de": "",
+          {"text": f"{gross(adj(GROESSE[not gep['gross']]))} {adj(farbe)} {gp['ru']}.", "de": gross(beschr_von(gep["farbe"], not gep["gross"])) + ".",
            "hinweis": f"{adj(GROESSE[not gep['gross']])} heißt {GROESSE[not gep['gross']][2]} – schau aufs Bild auf deinem Zettel."},
         ]},
       "wohnen": {"richtig": {"text": wohnen[0], "de": wohnen[1]}, "falsch": wohnen[2]},
@@ -170,46 +174,48 @@ def reisender(id, g, fam, fam_ander, imya, otch, otch_ander, vater, geburt, datu
 
 def datum(tag_ord, tag_kard, monat_gen, monat_nom, jahr_gen, jahr_nom, de, tausch=None):
     falsch = [
-      {"text": f"{gross(tag_kard)} {monat_gen} {jahr_gen}.", "de": "",
+      {"text": f"{gross(tag_kard)} {monat_gen} {jahr_gen}.", "de": de,
        "hinweis": f"Beim Datum steht die Ordnungszahl im Neutrum (wie число́): {tag_ord}, nicht {tag_kard}."},
-      {"text": f"{gross(tag_ord)} {monat_nom} {jahr_gen}.", "de": "",
+      {"text": f"{gross(tag_ord)} {monat_nom} {jahr_gen}.", "de": de,
        "hinweis": f"Der Monat steht im Genitiv („des …“): {monat_gen}, nicht {monat_nom}."},
     ]
-    falsch.append(tausch or {"text": f"{gross(tag_ord)} {monat_gen} {jahr_nom}.", "de": "",
+    falsch.append(tausch or {"text": f"{gross(tag_ord)} {monat_gen} {jahr_nom}.", "de": de,
                              "hinweis": f"Auch das Jahr steht im Genitiv: {jahr_gen}."})
+    if falsch[-1].get("_de"):
+        t = falsch[-1]; t["de"] = t["_de"][0].upper() + t["_de"][1:] + " " + de.rstrip(".").split()[-1] + "."; del t["_de"]
     return {"ru": f"{gross(tag_ord)} {monat_gen} {jahr_gen}.", "de": de, "falsch": falsch}
 
 def tausch(text, de, pass_datum, richtig_de):
-    return {"text": text, "de": "", "hinweis": f"Das wäre {de} – im Pass steht {pass_datum}, also {richtig_de}. Erst der Tag, dann der Monat."}
+    return {"text": text, "de": "", "_de": de, "hinweis": f"Das wäre {de} – im Pass steht {pass_datum}, also {richtig_de}. Erst der Tag, dann der Monat."}
 
 def fuer(ru_wem_gen, ru_nom, ru_instr, was_ru, was_de, wem_de, mit_de):
     return (f"Э́то {was_ru} для {ru_wem_gen}.", f"Das ist {was_de} für {wem_de}.", [
-      {"text": f"Э́то {was_ru} для {ru_nom}.", "de": "", "hinweis": f"для + Genitiv: {ru_nom} → для {ru_wem_gen}."},
-      {"text": f"Э́то {was_ru} с {ru_instr}.", "de": "", "hinweis": f"с {ru_instr} heißt „mit {mit_de}“. „Für“ heißt для + Genitiv: для {ru_wem_gen}."},
+      {"text": f"Э́то {was_ru} для {ru_nom}.", "de": f"Das ist {was_de} für {wem_de}.", "hinweis": f"для + Genitiv: {ru_nom} → для {ru_wem_gen}."},
+      {"text": f"Э́то {was_ru} с {ru_instr}.", "de": f"Das ist {was_de} mit {mit_de}.", "hinweis": f"с {ru_instr} heißt „mit {mit_de}“. „Für“ heißt для + Genitiv: для {ru_wem_gen}."},
     ])
 
 def wohnen_hotel(name, name_de):
     return (f"В гости́нице «{name}».", f"Im Hotel „{name_de}“.", [
-      {"text": f"В гости́ница «{name}».", "de": "", "hinweis": "Wo? в + Präpositiv: гости́ница → в гости́нице."},
-      {"text": f"В гости́ницу «{name}».", "de": "", "hinweis": "в гости́ницу (Akkusativ) heißt „ins Hotel“ (wohin?). Gefragt ist wo: в гости́нице."},
+      {"text": f"В гости́ница «{name}».", "de": f"Im Hotel „{name_de}“.", "hinweis": "Wo? в + Präpositiv: гости́ница → в гости́нице."},
+      {"text": f"В гости́ницу «{name}».", "de": f"Ins Hotel „{name_de}“.", "hinweis": "в гости́ницу (Akkusativ) heißt „ins Hotel“ (wohin?). Gefragt ist wo: в гости́нице."},
     ])
 
-def wohnen_bei(gen, nom, falsch2, de):
+def wohnen_bei(gen, nom, falsch2, de, falsch2_de=None):
     return (f"У {gen}.", f"Bei {de}.", [
-      {"text": f"У {nom}.", "de": "", "hinweis": f"у + Genitiv: {nom} → у {gen}."},
-      {"text": falsch2, "de": "", "hinweis": f"„bei jemandem“ heißt у + Genitiv: у {gen}."},
+      {"text": f"У {nom}.", "de": f"Bei {de}.", "hinweis": f"у + Genitiv: {nom} → у {gen}."},
+      {"text": falsch2, "de": falsch2_de or f"Bei {de}.", "hinweis": f"„bei jemandem“ heißt у + Genitiv: у {gen}."},
     ])
 
 def euro(richtig, falsch_zahl, zahl, falsch_zahl_de):
     return (f"{richtig} е́вро.", f"{zahl} Euro.", [
-      {"text": f"{richtig} е́вров.", "de": "", "hinweis": "е́вро ist unveränderlich: … е́вро."},
-      {"text": f"{falsch_zahl} е́вро.", "de": "", "hinweis": f"{falsch_zahl.lower()} = {falsch_zahl_de}. Du hast {zahl} Euro: {richtig.lower()}."},
+      {"text": f"{richtig} е́вров.", "de": f"{zahl} Euro.", "hinweis": "е́вро ist unveränderlich: … е́вро."},
+      {"text": f"{falsch_zahl} е́вро.", "de": f"{falsch_zahl_de} Euro.", "hinweis": f"{falsch_zahl.lower()} = {falsch_zahl_de}. Du hast {zahl} Euro: {richtig.lower()}."},
     ])
 
 def dollar(richtig, zahl):
     return (f"{richtig} до́лларов.", f"{zahl} Dollar.", [
-      {"text": f"{richtig} до́ллара.", "de": "", "hinweis": "Nach 5 und mehr (auch 300, 700) steht der Genitiv Plural: до́лларов."},
-      {"text": f"{richtig} до́ллар.", "de": "", "hinweis": "Nach 5 und mehr steht der Genitiv Plural: до́лларов."},
+      {"text": f"{richtig} до́ллара.", "de": f"{zahl} Dollar.", "hinweis": "Nach 5 und mehr (auch 300, 700) steht der Genitiv Plural: до́лларов."},
+      {"text": f"{richtig} до́ллар.", "de": f"{zahl} Dollar.", "hinweis": "Nach 5 und mehr steht der Genitiv Plural: до́лларов."},
     ])
 
 R = [
@@ -219,8 +225,8 @@ R = [
          tausch("Тре́тье декабря́ ты́сяча девятьсо́т во́семьдесят пя́того го́да.", "der 3. Dezember", "12.03.", "der 12. März")),
    dict(nom="Берли́н", gen="Берли́на", praep="Берли́не", de="Berlin"), "tourismus",
    ("Две неде́ли.", "Zwei Wochen.", [
-     {"text": "Два неде́ли.", "de": "", "hinweis": "неде́ля ist weiblich: две неде́ли."},
-     {"text": "Две неде́ль.", "de": "", "hinweis": "Nach 2, 3, 4 steht der Genitiv Singular: две неде́ли."}]),
+     {"text": "Два неде́ли.", "de": "Zwei Wochen.", "hinweis": "неде́ля ist weiblich: две неде́ли."},
+     {"text": "Две неде́ль.", "de": "Zwei Wochen.", "hinweis": "Nach 2, 3, 4 steht der Genitiv Singular: две неде́ли."}]),
    dict(art="chemodan", farbe="rot", gross=True), wohnen_hotel("Ко́смос", "Kosmos"),
    fuer("ма́мы", "ма́ма", "ма́мой", "пода́рок", "ein Geschenk", "Mama", "Mama"),
    euro("Две́сти", "Два́дцать", 200, "20"),
@@ -232,8 +238,8 @@ R = [
          tausch("Оди́ннадцатое ма́рта ты́сяча девятьсо́т се́мьдесят девя́того го́да.", "der 11. März", "03.11.", "der 3. November")),
    dict(nom="Фра́нкфурт", gen="Фра́нкфурта", praep="Фра́нкфурте", de="Frankfurt"), "dienst",
    ("Пять дней.", "Fünf Tage.", [
-     {"text": "Пять дня.", "de": "", "hinweis": "Ab 5 steht der Genitiv Plural: пять дней."},
-     {"text": "Пять день.", "de": "", "hinweis": "Ab 5 steht der Genitiv Plural: пять дней."}]),
+     {"text": "Пять дня.", "de": "Fünf Tage.", "hinweis": "Ab 5 steht der Genitiv Plural: пять дней."},
+     {"text": "Пять день.", "de": "Fünf Tage.", "hinweis": "Ab 5 steht der Genitiv Plural: пять дней."}]),
    dict(art="sumka", farbe="schwarz", gross=False), wohnen_hotel("Метропо́ль", "Metropol"),
    fuer("бра́та", "брат", "бра́том", "кни́ги", "Bücher", "meinen Bruder", "meinem Bruder"),
    euro("Пятьсо́т", "Пятьдеся́т", 500, "50"),
@@ -244,10 +250,10 @@ R = [
          "ты́сяча девятьсо́т девяно́сто второ́й год", "Der 25. Juli 1992."),
    dict(nom="Ве́на", gen="Ве́ны", praep="Ве́не", de="Wien"), "eltern",
    ("Оди́н ме́сяц.", "Einen Monat.", [
-     {"text": "Одна́ ме́сяц.", "de": "", "hinweis": "ме́сяц ist männlich: оди́н ме́сяц."},
-     {"text": "Оди́н ме́сяца.", "de": "", "hinweis": "Nach оди́н steht der Nominativ Singular: оди́н ме́сяц."}]),
+     {"text": "Одна́ ме́сяц.", "de": "Einen Monat.", "hinweis": "ме́сяц ist männlich: оди́н ме́сяц."},
+     {"text": "Оди́н ме́сяца.", "de": "Einen Monat.", "hinweis": "Nach оди́н steht der Nominativ Singular: оди́н ме́сяц."}]),
    dict(art="ryukzak", farbe="blau", gross=True),
-   wohnen_bei("роди́телей", "роди́тели", "В роди́телях.", "meinen Eltern"),
+   wohnen_bei("роди́телей", "роди́тели", "В роди́телях.", "meinen Eltern", "In den Eltern."),
    fuer("сестры́", "сестра́", "сестро́й", "шокола́д", "Schokolade", "meine Schwester", "meiner Schwester"),
    dollar("Три́ста", 300),
    {"dauer": "einen Monat", "wohnen": "bei deinen Eltern", "ding": "Schokolade für deine Schwester", "geld": "300 Dollar"}),
@@ -258,8 +264,8 @@ R = [
          tausch("Пе́рвое а́вгуста ты́сяча девятьсо́т шестьдеся́т восьмо́го го́да.", "der 1. August", "08.01.", "der 8. Januar")),
    dict(nom="Мю́нхен", gen="Мю́нхена", praep="Мю́нхене", de="München"), "tourismus",
    ("Три дня.", "Drei Tage.", [
-     {"text": "Три дней.", "de": "", "hinweis": "Nach 2, 3, 4 steht der Genitiv Singular: три дня."},
-     {"text": "Три день.", "de": "", "hinweis": "Nach 2, 3, 4 steht der Genitiv Singular: три дня."}]),
+     {"text": "Три дней.", "de": "Drei Tage.", "hinweis": "Nach 2, 3, 4 steht der Genitiv Singular: три дня."},
+     {"text": "Три день.", "de": "Drei Tage.", "hinweis": "Nach 2, 3, 4 steht der Genitiv Singular: три дня."}]),
    dict(art="chemodan", farbe="gruen", gross=True),
    wohnen_bei("дру́га", "друг", "У дру́гу.", "einem Freund"),
    fuer("дру́га", "друг", "дру́гом", "вино́", "Wein", "einen Freund", "einem Freund"),
@@ -271,8 +277,8 @@ R = [
          "две ты́сячи пе́рвый год", "Der 19. September 2001."),
    dict(nom="Цю́рих", gen="Цю́риха", praep="Цю́рихе", de="Zürich"), "studium",
    ("Два ме́сяца.", "Zwei Monate.", [
-     {"text": "Две ме́сяца.", "de": "", "hinweis": "ме́сяц ist männlich: два ме́сяца."},
-     {"text": "Два ме́сяцев.", "de": "", "hinweis": "Nach 2, 3, 4 steht der Genitiv Singular: два ме́сяца."}]),
+     {"text": "Две ме́сяца.", "de": "Zwei Monate.", "hinweis": "ме́сяц ist männlich: два ме́сяца."},
+     {"text": "Два ме́сяцев.", "de": "Zwei Monate.", "hinweis": "Nach 2, 3, 4 steht der Genitiv Singular: два ме́сяца."}]),
    dict(art="sumka", farbe="gelb", gross=True),
    wohnen_bei("сестры́", "сестра́", "У сестре́.", "meiner Schwester"),
    fuer("ба́бушки", "ба́бушка", "ба́бушкой", "конфе́ты", "Pralinen", "Oma", "Oma"),
@@ -284,8 +290,8 @@ R = [
          "ты́сяча девятьсо́т девяно́стый год", "Der 30. Mai 1990."),
    dict(nom="Га́мбург", gen="Га́мбурга", praep="Га́мбурге", de="Hamburg"), "dienst",
    ("Де́сять дней.", "Zehn Tage.", [
-     {"text": "Де́сять дня.", "de": "", "hinweis": "Ab 5 steht der Genitiv Plural: де́сять дней."},
-     {"text": "Де́сять день.", "de": "", "hinweis": "Ab 5 steht der Genitiv Plural: де́сять дней."}]),
+     {"text": "Де́сять дня.", "de": "Zehn Tage.", "hinweis": "Ab 5 steht der Genitiv Plural: де́сять дней."},
+     {"text": "Де́сять день.", "de": "Zehn Tage.", "hinweis": "Ab 5 steht der Genitiv Plural: де́сять дней."}]),
    dict(art="chemodan", farbe="grau", gross=False), wohnen_hotel("Украи́на", "Ukraina"),
    fuer("сы́на", "сын", "сы́ном", "игру́шка", "ein Spielzeug", "meinen Sohn", "meinem Sohn"),
    dollar("Семьсо́т", 700),
@@ -301,7 +307,7 @@ szenen = {
    "dokumente": {"sprecher": "pogranichnik", "text": "Здра́вствуйте! Ва́ши докуме́нты, пожа́луйста.", "de": "Guten Tag! Ihre Dokumente, bitte.",
      "optionen": [
        {"text": "Здра́вствуйте! Вот мой па́спорт.", "de": "Guten Tag! Hier ist mein Pass.", "weiter": "familie"},
-       {"text": "Здра́вствуйте! Вот моя́ па́спорт.", "de": "", "hinweis": "па́спорт ist männlich: мой па́спорт."},
+       {"text": "Здра́вствуйте! Вот моя́ па́спорт.", "de": "Guten Tag! Hier ist mein Pass.", "hinweis": "па́спорт ist männlich: мой па́спорт."},
        {"text": "Здра́вствуйте! Вот мой биле́т в кино́.", "de": "Guten Tag! Hier ist meine Kinokarte.", "hinweis": "биле́т в кино́ ist eine Kinokarte – gefragt sind die Reisedokumente."}]},
    "familie": {"sprecher": "pogranichnik", "text": "Ва́ша фами́лия?", "de": "Ihr Familienname?", "feld": "familie", "weiter": "imya"},
    "imya": {"sprecher": "pogranichnik", "text": "Как вас зову́т?", "de": "Wie heißen Sie (mit Vornamen)?", "feld": "imya", "weiter": "otchestvo"},
@@ -320,15 +326,15 @@ szenen = {
   "geschafft": "Verlustmeldung aufgegeben – das Gepäck wird gebracht.",
   "start": "band",
   "knoten": {
-   "band": {"sprecher": "erzaehler", "text": "Вы стои́те у бага́жной ле́нты. Чемода́ны е́дут и е́дут…", "de": "Sie stehen am Gepäckband. Die Koffer fahren und fahren …",
+   "band": {"sprecher": "erzaehler", "text": "Вы стои́те у бага́жной ле́нты. Чемода́ны е́дут и е́дут…", "de": "Sie stehen am Gepäckband. Die Koffer rollen und rollen vorbei …",
      "pause": 2200, "weiter": "nichtda"},
    "nichtda": {"sprecher": "erzaehler", "text": "Прошёл час. {nichtda}", "de": "Eine Stunde ist vergangen. {nichtda_de}", "pause": 600, "weiter": "schalter"},
    "schalter": {"sprecher": "sotrudnitsa", "text": "Здра́вствуйте! Чем могу́ помо́чь?", "de": "Guten Tag! Wie kann ich helfen?", "feld": "verlust", "weiter": "talon"},
    "talon": {"sprecher": "sotrudnitsa", "text": "Ваш бага́жный тало́н, пожа́луйста.", "de": "Ihren Gepäckschein, bitte.",
      "optionen": [
        {"text": "Вот он.", "de": "Hier ist er.", "weiter": "aussehen"},
-       {"text": "Вот она́.", "de": "", "hinweis": "тало́н ist männlich – also вот он."},
-       {"text": "Вот оно́.", "de": "", "hinweis": "тало́н ist männlich – also вот он."}]},
+       {"text": "Вот она́.", "de": "Hier ist sie.", "hinweis": "тало́н ist männlich – also вот он."},
+       {"text": "Вот оно́.", "de": "Hier ist es.", "hinweis": "тало́н ist männlich – also вот он."}]},
    "aussehen": {"sprecher": "sotrudnitsa", "text": "Как вы́глядит {vash} {gepaeck}?", "de": "Wie sieht {gepaeck_de} aus?", "feld": "aussehen", "weiter": "adresse"},
    "adresse": {"sprecher": "sotrudnitsa", "text": "Мы найдём {gepaeck_akk} и привезём. Где вы бу́дете жить?",
      "de": "Wir finden {gepaeck_de_akk} und bringen {ihn_de} vorbei. Wo werden Sie wohnen?", "feld": "wohnen", "weiter": "dank"},
@@ -350,7 +356,7 @@ szenen = {
        {"text": "Я не курю́.", "de": "Ich rauche nicht.", "hinweis": "„Я не курю́“ heißt „Ich rauche nicht“ – gefragt war, ob du etwas zu verzollen hast."}]},
    "oeffnen": {"sprecher": "tamozhennik", "text": "Откро́йте, пожа́луйста, су́мку.", "de": "Öffnen Sie bitte die Tasche.",
      "optionen": [
-       {"text": "Хорошо́, вот.", "de": "Gut, bitte.", "weiter": "ding"},
+       {"text": "Хорошо́, вот.", "de": "Gut, hier.", "weiter": "ding"},
        {"text": "Нет, спаси́бо.", "de": "Nein, danke.", "hinweis": "Beim Zoll lehnt man nicht ab: Хорошо́, вот."}]},
    "ding": {"sprecher": "tamozhennik", "text": "А что э́то?", "de": "Und was ist das?", "feld": "ding", "weiter": "geld"},
    "geld": {"sprecher": "tamozhennik", "text": "Ско́лько у вас нали́чных?", "de": "Wie viel Bargeld haben Sie?", "feld": "geld", "weiter": "fertig"},
@@ -410,9 +416,50 @@ FLUEGE = [
  ("pek", "GD 857", "ПЕКИН", "15:15", 6),
 ]
 
+FALSCH_DE = {  # deutsche Übersetzung der falschen Antworten in den Durchsagen
+  "На два часо́в.": "Zwei Stunden.",
+  "В два часа́.": "Um zwei Uhr.",
+  "На три часа́.": "Drei Stunden.",
+  "Рейс в Берли́не.": "Der Flug in Berlin.",
+  "Рейс из Берли́на.": "Der Flug aus Berlin.",
+  "Из-за плоха́я пого́да.": "Wegen schlechten Wetters.",
+  "По техни́ческим причи́нам.": "Aus technischen Gründen.",
+  "Во Фра́нкфурте.": "In Frankfurt.",
+  "Из Фра́нкфурта.": "Aus Frankfurt.",
+  "К вы́ходу но́мер шесть.": "Zu Gate Nummer sechs.",
+  "В вы́ход но́мер пять.": "In das Gate Nummer fünf.",
+  "Регистра́ция на рейс в Ве́ну.": "Der Check-in für den Flug nach Wien.",
+  "Поса́дка на рейс в Ве́не.": "Das Boarding für den Flug in Wien.",
+  "Регистра́ция на рейс в Мю́нхен.": "Der Check-in für den Flug nach München.",
+  "Поса́дка на рейс в Ве́ну.": "Das Boarding für den Flug nach Wien.",
+  "У вы́ход но́мер три.": "An Gate Nummer drei.",
+  "У вы́хода но́мер два.": "An Gate Nummer zwei.",
+  "У вы́хода но́мер шесть.": "An Gate Nummer sechs.",
+  "У вы́ходе но́мер четы́ре.": "An Gate Nummer vier.",
+  "Вре́мя вы́лета.": "Die Abflugzeit.",
+  "Но́мер ре́йса.": "Die Flugnummer.",
+  "Он заде́рживается.": "Er hat Verspätung.",
+  "Она́ отменена́.": "Sie ist annulliert.",
+  "К вы́ходу но́мер оди́н.": "Zu Gate Nummer eins.",
+  "К сто́йка авиакомпа́нии.": "Zum Schalter der Fluggesellschaft.",
+  "На со́рок мину́ты.": "Vierzig Minuten.",
+  "На четы́рнадцать мину́т.": "Vierzehn Minuten.",
+  "На четы́ре мину́ты.": "Vier Minuten.",
+  "На одну́ час.": "Eine Stunde.",
+  "На полчаса́.": "Eine halbe Stunde.",
+  "Из-за плохо́й пого́ды.": "Wegen schlechten Wetters.",
+  "По техни́ческие причи́ны.": "Aus technischen Gründen.",
+  "Пассажи́р Ивано́в.": "Der Fluggast Iwanow.",
+  "Пассажи́рку Ивано́ву.": "Die Fluggästin Iwanowa.",
+  "О пого́де.": "Um das Wetter.",
+  "О бага́ж.": "Um das Gepäck.",
+  "Есть.": "Essen.",
+  "Спать.": "Schlafen.",
+}
+
 def frage(text, de, richtig, richtig_de, *falsch):
     return {"text": text, "de": de, "richtig": {"text": richtig, "de": richtig_de},
-            "falsch": [{"text": t, "hinweis": h} for t, h in falsch]}
+            "falsch": [{"text": t, "de": FALSCH_DE[t], "hinweis": h} for t, h in falsch]}
 
 # Durchsage: id, Flug, Russisch, Deutsch, neuer Stand auf der Tafel, Fragen (eine je Runde, zufällig)
 # status: {"text": …, "zeit": neue Zeit, "gate": neues Gate} – alles optional
@@ -493,7 +540,7 @@ DURCHSAGEN = [
   de="Sehr geehrte Fluggäste! Der Flug GD 631 nach Hamburg ist annulliert. Die Fluggäste werden gebeten, zum Schalter der Fluggesellschaft zu kommen.",
   status={"text": "ОТМЕНЁН"},
   fragen=[
-   frage("Что случи́лось с ре́йсом в Га́мбург?", "Was ist mit dem Flug nach Hamburg?",
+   frage("Что случи́лось с ре́йсом в Га́мбург?", "Was ist mit dem Flug nach Hamburg passiert?",
          "Он отменён.", "Er ist annulliert.",
          ("Он заде́рживается.", "заде́рживается = er hat Verspätung. Angesagt war отменён – annulliert, der Flug fällt aus."),
          ("Она́ отменена́.", "рейс ist männlich: он отменён.")),
@@ -531,7 +578,7 @@ DURCHSAGEN = [
   ru="Внима́ние! Пассажи́р Ивано́в, рейс GD 307 в Ве́ну! Вас ждут у вы́хода но́мер пять.",
   de="Achtung! Fluggast Iwanow, Flug GD 307 nach Wien! Sie werden an Gate Nummer fünf erwartet.",
   fragen=[
-   frage("Кого́ ждут у вы́хода но́мер пять?", "Wer wird an Gate fünf erwartet?",
+   frage("Кого́ ждут у вы́хода но́мер пять?", "Wen erwartet man an Gate Nummer fünf?",
          "Пассажи́ра Ивано́ва.", "Den Fluggast Iwanow.",
          ("Пассажи́р Ивано́в.", "ждать verlangt den Akkusativ (Кого́?). Bei belebten männlichen Wörtern sieht er aus wie der Genitiv: пассажи́ра Ивано́ва."),
          ("Пассажи́рку Ивано́ву.", "Gerufen wurde ein Mann: пассажи́р Ивано́в → пассажи́ра Ивано́ва.")),
@@ -587,7 +634,11 @@ NAMEN_DE = {"Петро́ва": "Petrowa", "Смирно́в": "Smirnow", "Ку�
             "Во́лкова": "Wolkowa", "Моро́зов": "Morosow", "А́нна": "Anna", "Дми́трий": "Dmitri", "Еле́на": "Jelena",
             "Серге́й": "Sergei", "О́льга": "Olga", "Алексе́й": "Alexei", "Серге́евна": "Sergejewna",
             "Алекса́ндрович": "Alexandrowitsch", "Ива́новна": "Iwanowna", "Никола́евич": "Nikolajewitsch",
-            "Дми́триевна": "Dmitrijewna", "Петро́вич": "Petrowitsch"}
+            "Дми́триевна": "Dmitrijewna", "Петро́вич": "Petrowitsch",
+            "Петро́в": "Petrow", "Смирно́ва": "Smirnowa", "Кузнецо́в": "Kusnezow", "Попо́ва": "Popowa", "Во́лков": "Wolkow",
+            "Моро́зова": "Morosowa", "Алекса́ндровна": "Alexandrowna", "Ива́нович": "Iwanowitsch", "Никола́евна": "Nikolajewna",
+            "Дми́триевич": "Dmitrijewitsch", "Петро́вна": "Petrowna", "Серге́евич": "Sergejewitsch", "Алекса́ндр": "Alexander",
+            "Ива́н": "Iwan", "Никола́й": "Nikolaj", "Пётр": "Pjotr"}
 ERSATZ = [("В Фра́нкфурте", "Во Фра́нкфурте"), ("в Фра́нкфурте", "во Фра́нкфурте"),
           ("Das ist Bücher", "Das sind Bücher"), ("Das ist Pralinen", "Das sind Pralinen")]
 def nacharbeit(o, schluessel=None):

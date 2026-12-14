@@ -8,7 +8,11 @@
 // Nutzt aus inhalt.json: reise { figuren{}, reisende[], szenen{<stufe>} }
 // Szene:   titel, zettel_titel, start, knoten{}, geschafft (Satz für das Ende), danach { modul, knopf, ru, de }
 // Knoten:  sprecher, text, de, dann optionen[] | feld, weiter?, pause? (ms),
-//          aktion? ("stempel" | "bezahlen" | "drucken" | "scannen" | "klingeln": element wackelt, Glocke)
+//          aktion? ("stempel" | "bezahlen" | "drucken" | "scannen" | "klingeln": element wackelt, Glocke),
+//          raum? (Name oder Liste, nur im 3D-Raum): ctx.raum3d.aktion(<name>, { wer: <Reisende(r)>, knoten: <id> }), sobald der
+//          Knoten beginnt. Mode: vorhang_zu | vorhang_auf | spiegel | spiegel_passt | spiegel_weg | massband | stoff | tresen |
+//          tresen_weg (wer.anprobe, wer.zurueck, wer.stoff). Fehler des Raums stören das Gespräch nie; beim Neustart und
+//          Verlassen räumen vorhang_auf, spiegel_weg, tresen_weg auf (nur wenn die Szene überhaupt `raum` benutzt).
 // Option:  text, de, weiter | ende | hinweis, zahlart? ("bar" | "karte", geprüft gegen reisende[].zahlart)
 // Dokument: reisende[].pass (Reisepass) oder reisende[].bilet (Fahrkarte, mit szene.bilet_drucken
 //          erst nach aktion "drucken" sichtbar). Preis für {summe}: reisende[].preis,
@@ -19,7 +23,8 @@
 
 (function () {
     const SCHALTER_STUFEN = ['pass', 'gepaeck', 'zoll', 'fahrkarte', 'zug', 'theke', 'kasse', 'unterricht', 'anprobe',
-        'tee', 'provodnitsa', 'sosedi', 'klasse'];     // Zug (module/poezd)
+        'tee', 'provodnitsa', 'sosedi', 'klasse',     // Zug (module/poezd)
+        'vozvrat', 'atele'];                           // Mode: Umtausch (Damen), Maßatelier (Herren)
 
     // Eine Reise (ein Pass, ein Fahrauftrag, ein Einkaufszettel) gilt über mehrere Stufen,
     // auch über andere Bausteine (Einkaufen) – deshalb hier für alle.
@@ -71,7 +76,18 @@
         const ersetze = (t) => { const p = platzhalter(); return String(t || '').replace(/\{(\w+)\}/g, (m, k) => (k in p ? p[k] : m)); };
         const ZAHLART_DE = { bar: 'bar', karte: 'mit Karte' };
 
+        // Aktionen am 3D-Raum (Vorhang, Spiegel, Tresen …) – der Raum darf das Gespräch nie stören
+        const nutztRaum = Object.values(szene.knoten || {}).some(k => k.raum);
+        function raumAktion(namen, daten) {
+            if (!ctx.raum3d) return;
+            [].concat(namen || []).forEach(n => {
+                try { Promise.resolve(ctx.raum3d.aktion(n, daten)).catch(() => {}); } catch (e) { /* Raum ohne diese Aktion */ }
+            });
+        }
+        const raumAufraeumen = () => { if (nutztRaum) raumAktion(['vorhang_auf', 'spiegel_weg', 'tresen_weg'], { wer: wer || null, knoten: null }); };
+
         function start(neu) {
+            raumAufraeumen();                          // „Noch einmal“ / neue Reise: der Raum beginnt leer
             wer = reisender(neu);
             hinweise = 0; zahlart = null;
             ctx.tafel.classList.remove('beim-zahlen');
@@ -165,7 +181,7 @@
               <span class="zeile-text"><button class="zeile-ru" title="Nochmal anhören">${G.esc(ru)}</button>${de ? '<button class="zeile-hilfe" title="Auf Deutsch"><span class="flagge" aria-hidden="true"></span></button>' : ''}</span>
               <span class="zeile-de">${G.esc(de || '')}</span>`;
             div.querySelector('.zeile-ru').addEventListener('click', () => ctx.sage(ru, stimmeVon(sprecher)));
-            G.satz(div.querySelector('.zeile-ru'), ru, { anker: div.querySelector('.zeile-text'), stimme: stimmeVon(sprecher) });
+            G.satz(div.querySelector('.zeile-ru'), ru, { anker: div.querySelector('.zeile-text'), stimme: stimmeVon(sprecher), de });
             const hilfe = div.querySelector('.zeile-hilfe');
             if (hilfe) hilfe.addEventListener('click', () => div.classList.toggle('offen'));
             q('#gespraech').appendChild(div);
@@ -186,8 +202,9 @@
             const k = { ...szene.knoten[id], id };
             const text = ersetze(k.text), de = ersetze(k.de);
             q('#antworten').innerHTML = '';
+            if (k.raum) raumAktion(k.raum, { wer, knoten: id });
             zeile(k.sprecher, text, de);
-            ctx.blase(text, ctx.stand.uebersetzung ? de : null, fig[k.sprecher]);
+            ctx.blase(text, ctx.stand.uebersetzung ? de : null, fig[k.sprecher], de);   // letztes de: für die Grammatik-Erklärung
             await ctx.sage(text, stimmeVon(k.sprecher));
             if (!laufend) return;
             if (k.pause) { await G.pause(k.pause); if (!laufend) return; }
@@ -351,7 +368,7 @@
         }
 
         start(false);
-        return () => { laufend = false; ctx.blaseWeg(); ctx.tafel.classList.remove('beim-zahlen'); };
+        return () => { laufend = false; raumAufraeumen(); ctx.blaseWeg(); ctx.tafel.classList.remove('beim-zahlen'); };
     }
 
     SCHALTER_STUFEN.forEach(s => { Gorod.bausteine[s] = { start: schalter }; });

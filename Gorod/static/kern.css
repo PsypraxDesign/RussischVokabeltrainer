@@ -613,6 +613,7 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 3px s
     font-family: var(--schrift-ru); font-size: 14.5px; color: var(--tinte);
 }
 .mk-posten:hover .mk-name { color: var(--malachit); text-decoration: underline dotted; }
+.mk-de { font-family: var(--schrift-ui); font-size: 11px; font-weight: 500; color: var(--grau); margin-left: 3px; }
 .mk-punkte { flex: 1; border-bottom: 1.5px dotted var(--grau-hell); transform: translateY(-3px); }
 .mk-preis { font-family: var(--schrift-ui); font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
 .tafel.beim-zahlen .menue-karte { display: none; }
@@ -1204,6 +1205,7 @@ body[data-ansicht="stadt3d"] { overflow: hidden; }
 .buch-zeile:hover { background: rgba(255, 243, 196, .55); }
 .lit-karte { margin: 0 0 12px; padding: 12px 16px; border-radius: 14px; background: #fff; box-shadow: inset 0 0 0 1.5px var(--grau-hell); }
 .lit-titel { font: 700 22px var(--schrift-ru); color: var(--malachit); }
+.lit-titel-de, .buch-titel-de { display: block; font-size: 13.5px; font-style: italic; color: var(--grau); }
 .lit-autor { font-size: 13.5px; color: var(--grau); margin-bottom: 6px; }
 @media (max-width: 720px) {
     .szene:has(.buch-buehne) { height: 430px; }
@@ -1459,6 +1461,10 @@ body[data-ansicht="stadt3d"] { overflow: hidden; }
 .ez-fuehr.benutzt { background: #fff6dd; border-color: var(--messing); }
 /* Erklärungen: zuerst und groß die schlichte Übersetzung, erst darunter Regel und Einzelheiten (Wunsch 12.12.) */
 .gb-ueb { margin: 6px 0 8px; padding: 7px 12px; border-radius: 10px; background: #e3f1ea; color: var(--malachit); font: 700 19px/1.3 var(--schrift-ui); }
+.gb-ueb-satz { font-size: 17px; }
+.gb-ueb small { display: block; font: 600 11px/1.4 var(--schrift-ui); letter-spacing: .06em; text-transform: uppercase; opacity: .7; }
+.gb-satz-de { margin: -2px 0 8px; font-size: 13px; color: var(--tinte-hell, #6b6158); }
+.gb-satz-de b { font-size: 15.5px; color: var(--malachit); }
 .gb-regel { margin-top: 2px; font-size: 12.5px; font-weight: 700; color: var(--grau); text-transform: none; }
 .gb-erkl { font-size: 13.5px; color: #4d4a44; }
 .hk-ueb { margin: 0 0 6px; padding: 6px 10px; border-radius: 8px; background: #fff; font-size: 17px; line-height: 1.35; }
@@ -1466,3 +1472,63 @@ body[data-ansicht="stadt3d"] { overflow: hidden; }
 .hk-ueb b { color: var(--malachit); }
 .hk-text { font-size: 13.5px; }
 .hk-ueb small { font-size: 11.5px; color: var(--grau); font-weight: 400; margin-left: 4px; }
+
+/* ------------------------------------------------------------------ Mode: Einkleiden, Wer ist das?, Aufräumen (naryad.js, auftrag.js) */
+/* Personen im Ersatzbild, die es nur in der Stufe „Wer ist das?“ gibt (auch alle anderen Auftrags-Stufen zeigen sie) */
+.szene:not(.ziele-an) .nur-ziel { display: none; }
+
+.np-buehne { display: grid; grid-template-columns: 172px minmax(0, 1fr); gap: 14px; align-items: start; margin: 4px 0 6px; }
+.np-puppe {
+    position: relative; padding: 8px 4px 2px; border-radius: 14px;
+    background:
+        radial-gradient(120px 90px at 50% 100%, rgba(214, 164, 70, .18), transparent 70%),
+        repeating-linear-gradient(0deg, transparent 0 21px, rgba(31, 78, 71, .07) 21px 22px),
+        #fffdf8;
+    border: 1.5px solid var(--grau-hell); box-shadow: inset 0 0 0 3px #fffdf8, var(--schatten-1);
+}
+.kl-puppe { display: block; width: 100%; height: auto; filter: drop-shadow(0 0 1px #fff) drop-shadow(0 2px 3px rgba(60, 40, 20, .25)); }
+.kl-symbol { display: block; width: 100%; height: 100%; }
+.kl-teil.kl-neu { animation: kl-an .55s var(--feder) both; transform-box: fill-box; transform-origin: 50% 0; }
+@keyframes kl-an { from { opacity: 0; transform: translateY(-18px) scale(.94); } to { opacity: 1; transform: none; } }
+
+.np-liste { min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.np-kopf { display: flex; flex-direction: column; line-height: 1.25; }
+.np-kopf .ru { font-family: var(--schrift-ru); font-weight: 700; font-size: 18px; color: var(--malachit); }
+.np-kopf small { font-size: 12px; color: var(--grau); }
+.np-chips { display: flex; flex-direction: column; gap: 6px; }
+.np-chip {
+    display: flex; align-items: center; gap: 8px; padding: 5px 6px 5px 8px; border-radius: 12px;
+    background: #fff; border: 1.5px solid var(--grau-hell); box-shadow: var(--schatten-1); animation: rein .3s var(--sanft);
+}
+.np-chip.falsch { border-color: var(--schlecht); background: var(--schlecht-hell); }
+.np-chip.richtig { border-color: var(--gut); background: var(--gut-hell); }
+.np-farbe { flex: none; width: 14px; height: 14px; border-radius: 50%; border: 1.5px solid rgba(0, 0, 0, .3); }
+.np-text { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.2; }
+.np-text .ru { font-family: var(--schrift-ru); font-weight: 700; font-size: 15.5px; overflow-wrap: anywhere; }
+.np-text small { font-size: 11.5px; color: var(--grau); overflow-wrap: anywhere; }
+.np-aus {
+    flex: none; width: 28px; height: 28px; border-radius: 50%; border: 1.5px solid var(--grau-hell); background: var(--papier);
+    font-size: 18px; line-height: 1; cursor: pointer; color: var(--grau);
+}
+.np-aus:hover { border-color: var(--schlecht); color: var(--schlecht); background: var(--schlecht-hell); }
+.np-leer { margin: 0; font-size: 13.5px; color: var(--grau); }
+.np-leer[hidden] { display: none; }
+.np-liste .knopf-haupt { margin-top: 2px; }
+.rueckmeldung.np-info { background: #f3efe4; color: var(--tinte); padding: 9px 12px; animation: rein .3s var(--sanft); }
+.rueckmeldung.np-info .klein { display: block; margin-top: 2px; }
+.np-fehl + .np-fehl { margin-top: 8px; }
+.np-nochmal { display: block; margin-top: 8px; }
+.np-fehl .auftrag-erkl { display: block; margin-top: 2px; font-size: 14px; }
+
+/* Aufräumen: das Kleidungsstück in der Hand */
+.in-der-hand {
+    display: flex; align-items: center; gap: 12px; margin: 0 0 12px; padding: 6px 12px 6px 8px; border-radius: 14px;
+    background: #fffdf8; border: 1.5px dashed var(--messing); width: max-content; max-width: 100%;
+}
+.in-der-hand .kl-symbol { width: 76px; height: 76px; }
+.ih-titel { font: 800 11.5px var(--schrift-ui); letter-spacing: .1em; text-transform: uppercase; color: var(--messing-tief); }
+
+@media (max-width: 460px) {
+    .np-buehne { grid-template-columns: minmax(0, 1fr); }
+    .np-puppe { width: 190px; margin: 0 auto; }
+}

@@ -101,10 +101,10 @@ def plan_fragen():
         falsch = []
         for p2 in (pos - 1, pos + 1):
             if 0 <= p2 < len(PLAN[tid]) and PLAN[tid][p2] != fach:
-                falsch.append({"text": f"{gross(FACH[PLAN[tid][p2]][1])}.", "hinweis": f"Das ist die {p2 + 1}. Stunde am {de}. Gefragt ist die {pos + 1}."})
+                falsch.append({"text": f"{gross(FACH[PLAN[tid][p2]][1])}.", "de": FACH[PLAN[tid][p2]][2] + ".", "hinweis": f"Das ist die {p2 + 1}. Stunde am {de}. Gefragt ist die {pos + 1}."})
         for t2 in TAGE:
             if t2[0] != tid and pos < len(PLAN[t2[0]]) and PLAN[t2[0]][pos] != fach:
-                falsch.append({"text": f"{gross(FACH[PLAN[t2[0]][pos]][1])}.", "hinweis": f"Das ist die {pos + 1}. Stunde am {t2[3]}. Schau in die Zeile {tafel}."})
+                falsch.append({"text": f"{gross(FACH[PLAN[t2[0]][pos]][1])}.", "de": FACH[PLAN[t2[0]][pos]][2] + ".", "hinweis": f"Das ist die {pos + 1}. Stunde am {t2[3]}. Schau in die Zeile {tafel}."})
         fragen.append({"zeile": tid, "text": f"Како́й {ORD_M[pos]} уро́к {akk}?", "de": f"Was ist die {pos + 1}. Stunde am {de}?",
                        "richtig": {"text": richtig, "de": FACH[fach][2] + "."}, "falsch": ohne_doppelte(richtig, falsch)[:2]})
     # B: Wann haben wir …? (nur Fächer, die an genau einem Tag stehen)
@@ -113,8 +113,8 @@ def plan_fragen():
         anderer = TAG["vt"] if tid != "vt" else TAG["pt"]
         fragen.append({"zeile": tid, "text": f"Когда́ у нас {FACH[fach][1]}?", "de": f"Wann haben wir {FACH[fach][2]}?",
           "richtig": {"text": f"{gross(akk)}.", "de": f"Am {de}."},
-          "falsch": [{"text": fehl, "hinweis": fehl_hinweis},
-                     {"text": f"{gross(anderer[2])}.", "hinweis": f"{FACH[fach][2]} steht am {de} im Plan, nicht am {anderer[3]}."}]})
+          "falsch": [{"text": fehl, "de": f"Am {de}.", "hinweis": fehl_hinweis},
+                     {"text": f"{gross(anderer[2])}.", "de": f"Am {anderer[3]}.", "hinweis": f"{FACH[fach][2]} steht am {de} im Plan, nicht am {anderer[3]}."}]})
     # C: Wie viele Stunden?
     for tid, _, akk, de, _ in TAGE:
         n = len(PLAN[tid])
@@ -122,22 +122,22 @@ def plan_fragen():
         andere = 4 if n != 4 else 5
         fragen.append({"zeile": tid, "text": f"Ско́лько уро́ков {akk}?", "de": f"Wie viele Stunden sind am {de}?",
           "richtig": {"text": richtig, "de": f"{n} Stunden."},
-          "falsch": [{"text": fehlform, "hinweis": hinweis},
-                     {"text": ANZAHL[andere][0], "hinweis": f"Zähl nach: am {de} sind es {n} Stunden."}]})
+          "falsch": [{"text": fehlform, "de": f"{n} Stunden.", "hinweis": hinweis},
+                     {"text": ANZAHL[andere][0], "de": f"{andere} Stunden.", "hinweis": f"Zähl nach: am {de} sind es {n} Stunden."}]})
     # D: Die wievielte Stunde?
     for fach, tid in [("muz", "pn"), ("ris", "sr"), ("fiz", "cht")]:
         _, tafel, akk, de, _ = TAG[tid]
         pos = PLAN[tid].index(fach)
         nachbar = pos - 1 if pos > 0 else pos + 1
         fragen.append({"zeile": tid, "text": f"Како́й по счёту уро́к {akk} – {FACH[fach][1]}?", "de": f"Die wievielte Stunde ist am {de} {FACH[fach][2]}?",
-          "richtig": {"text": f"{gross(ORD_M[pos])}.", "de": f"Die {pos + 1}."},
-          "falsch": [{"text": f"{gross(ORD_F[pos])}.", "hinweis": f"уро́к ist männlich: {ORD_M[pos]}."},
-                     {"text": f"{gross(ORD_M[nachbar])}.", "hinweis": f"{ORD_M[nachbar]} = die {nachbar + 1}. Stunde. Zähl in der Zeile {tafel}."}]})
+          "richtig": {"text": f"{gross(ORD_M[pos])}.", "de": f"Die {pos + 1}. Stunde."},
+          "falsch": [{"text": f"{gross(ORD_F[pos])}.", "de": f"Die {pos + 1}. Stunde.", "hinweis": f"уро́к ist männlich: {ORD_M[pos]}."},
+                     {"text": f"{gross(ORD_M[nachbar])}.", "de": f"Die {nachbar + 1}. Stunde.", "hinweis": f"{ORD_M[nachbar]} = die {nachbar + 1}. Stunde. Zähl in der Zeile {tafel}."}]})
     # E: An welchem Tag nur drei Stunden?
     fragen.append({"zeile": "sr", "text": "В како́й день у нас то́лько три уро́ка?", "de": "An welchem Tag haben wir nur drei Stunden?",
       "richtig": {"text": "В сре́ду.", "de": "Am Mittwoch."},
-      "falsch": [{"text": "В среда́.", "hinweis": "в + Akkusativ: среда́ → в сре́ду."},
-                 {"text": "В понеде́льник.", "hinweis": "Am Montag sind es vier Stunden."}]})
+      "falsch": [{"text": "В среда́.", "de": "Am Mittwoch.", "hinweis": "в + Akkusativ: среда́ → в сре́ду."},
+                 {"text": "В понеде́льник.", "de": "Am Montag.", "hinweis": "Am Montag sind es vier Stunden."}]})
     return fragen
 
 stundenplan = {
@@ -170,28 +170,31 @@ def schueler(id, g, name, name_de, alter, geschw, klasse, fach, sachen):
     pron, pron_falsch = ("ему́", "ей") if gesch == "bruder" else ("ей", "ему́")
     wer_ru = "брат" if gesch == "bruder" else "сестра́"
     alter_ru, alter_falsch, alter_hinweis = KLEIN[gesch_alter]
+    gesch_jahre = "1 Jahr alt" if gesch_alter == 1 else f"{gesch_alter} Jahre alt"
     andere_kl = klasse + 1 if klasse < 5 else klasse - 1
     anderes_fach = "mat" if fach != "mat" else "muz"
     liste = [sache(w, n) for w, n in sachen]
     felder = {
       "imya": {"richtig": {"text": f"Меня́ зову́т {name}.", "de": f"Ich heiße {name_de}."},
-        "falsch": [{"text": f"Мне зову́т {name}.", "de": "", "hinweis": "Wörtlich „mich nennt man“: меня́ зову́т (Akkusativ), nicht мне."},
-                   {"text": f"Меня́ зову́т {akkusativ_name(name)}.", "de": "", "hinweis": f"Der Name selbst steht im Nominativ: {name}."}]},
+        "falsch": [{"text": f"Мне зову́т {name}.", "de": f"Ich heiße {name_de}.", "hinweis": "Wörtlich „mich nennt man“: меня́ зову́т (Akkusativ), nicht мне."},
+                   {"text": f"Меня́ зову́т {akkusativ_name(name)}.", "de": f"Ich heiße {name_de}.", "hinweis": f"Der Name selbst steht im Nominativ: {name}."}]},
       "alter": {"richtig": {"text": f"Мне {JAHRE[alter]} лет.", "de": f"Ich bin {alter} Jahre alt."},
-        "falsch": [{"text": f"Мне {JAHRE[alter]} го́да.", "de": "", "hinweis": f"Ab 5 heißt es лет: {JAHRE[alter]} лет."},
-                   {"text": f"Я {JAHRE[alter]} лет.", "de": "", "hinweis": "Das Alter steht mit dem Dativ: мне … лет (wörtlich „mir sind … Jahre“)."}]},
+        "falsch": [{"text": f"Мне {JAHRE[alter]} го́да.", "de": f"Ich bin {alter} Jahre alt.", "hinweis": f"Ab 5 heißt es лет: {JAHRE[alter]} лет."},
+                   {"text": f"Я {JAHRE[alter]} лет.", "de": f"Ich bin {alter} Jahre alt.", "hinweis": "Das Alter steht mit dem Dativ: мне … лет (wörtlich „mir sind … Jahre“)."}]},
       "geschwister": {"richtig": {"text": f"Да, есть {wer_ru}. {gross(pron)} {alter_ru}.",
-                                  "de": f"Ja, ich habe {'einen Bruder' if gesch == 'bruder' else 'eine Schwester'}. {'Er' if gesch == 'bruder' else 'Sie'} ist {gesch_alter}."},
-        "falsch": [{"text": f"Да, есть {wer_ru}. {gross(pron_falsch)} {alter_ru}.", "de": "",
+                                  "de": f"Ja, ich habe {'einen Bruder' if gesch == 'bruder' else 'eine Schwester'}. {'Er' if gesch == 'bruder' else 'Sie'} ist {gesch_jahre}."},
+        "falsch": [{"text": f"Да, есть {wer_ru}. {gross(pron_falsch)} {alter_ru}.",
+                    "de": f"Ja, ich habe {'einen Bruder' if gesch == 'bruder' else 'eine Schwester'}. {'Sie' if gesch == 'bruder' else 'Er'} ist {gesch_jahre}.",
                     "hinweis": (f"Für den Bruder: ему́ (Dativ von он). ей ist weiblich." if gesch == "bruder"
                                 else f"Für die Schwester: ей (Dativ von она́). ему́ ist männlich.")},
-                   {"text": f"Да, есть {wer_ru}. {gross(pron)} {alter_falsch}.", "de": "", "hinweis": alter_hinweis}]},
+                   {"text": f"Да, есть {wer_ru}. {gross(pron)} {alter_falsch}.",
+                    "de": f"Ja, ich habe {'einen Bruder' if gesch == 'bruder' else 'eine Schwester'}. {'Er' if gesch == 'bruder' else 'Sie'} ist {gesch_jahre}.", "hinweis": alter_hinweis}]},
       "klasse": {"richtig": {"text": f"{vo(klasse)} {KLASSE[klasse][0]} кла́ссе.", "de": f"In der {klasse}. Klasse."},
-        "falsch": [{"text": f"{vo(klasse)} {KLASSE[klasse][1]} класс.", "de": "", "hinweis": f"Wo? в + Präpositiv: {vo(klasse).lower()} {KLASSE[klasse][0]} кла́ссе."},
-                   {"text": f"{vo(andere_kl)} {KLASSE[andere_kl][0]} кла́ссе.", "de": "", "hinweis": f"{KLASSE[andere_kl][1]} = Klasse {andere_kl}. Laut Zettel gehst du in die {klasse}."}]},
+        "falsch": [{"text": f"{vo(klasse)} {KLASSE[klasse][1]} класс.", "de": f"In der {klasse}. Klasse.", "hinweis": f"Wo? в + Präpositiv: {vo(klasse).lower()} {KLASSE[klasse][0]} кла́ссе."},
+                   {"text": f"{vo(andere_kl)} {KLASSE[andere_kl][0]} кла́ссе.", "de": f"In der {andere_kl}. Klasse.", "hinweis": f"{KLASSE[andere_kl][1]} = Klasse {andere_kl}. Laut Zettel gehst du in die {klasse}."}]},
       "fach": {"richtig": {"text": f"Мой люби́мый предме́т – {LIEBLING[fach][0]}.", "de": f"Mein Lieblingsfach ist {LIEBLING[fach][1]}."},
-        "falsch": [{"text": f"Моя́ люби́мая предме́т – {LIEBLING[fach][0]}.", "de": "", "hinweis": "предме́т ist männlich: мой люби́мый предме́т."},
-                   {"text": f"Мой люби́мый предме́т – {LIEBLING[anderes_fach][0]}.", "de": "",
+        "falsch": [{"text": f"Моя́ люби́мая предме́т – {LIEBLING[fach][0]}.", "de": f"Mein Lieblingsfach ist {LIEBLING[fach][1]}.", "hinweis": "предме́т ist männlich: мой люби́мый предме́т."},
+                   {"text": f"Мой люби́мый предме́т – {LIEBLING[anderes_fach][0]}.", "de": f"Mein Lieblingsfach ist {LIEBLING[anderes_fach][1]}.",
                     "hinweis": f"{LIEBLING[anderes_fach][0]} heißt {LIEBLING[anderes_fach][1]}. Laut Zettel: {LIEBLING[fach][1]}."}]},
     }
     return {
@@ -201,7 +204,7 @@ def schueler(id, g, name, name_de, alter, geschw, klasse, fach, sachen):
       "p": {"neu": "но́вый учени́к" if g == "m" else "но́вая учени́ца",
             "neu_de": "einen neuen Schüler" if g == "m" else "eine neue Schülerin"},
       "zettel": {"unterricht": [f"Du heißt {name}", f"Du bist {alter} Jahre alt",
-                                f"{'Dein Bruder' if gesch == 'bruder' else 'Deine Schwester'} ist {gesch_alter}",
+                                f"{'Dein Bruder' if gesch == 'bruder' else 'Deine Schwester'} ist {gesch_jahre}",
                                 f"Du gehst in die {klasse}. Klasse", f"Lieblingsfach: {LIEBLING[fach][1]}"]},
       "felder": felder,
     }
@@ -235,7 +238,7 @@ szenen = {
      "optionen": [
        {"text": "Извини́те, на како́й страни́це?", "de": "Entschuldigung, auf welcher Seite?", "weiter": "seite2"},
        {"text": "Что?!", "de": "Was?!", "hinweis": "Das klingt unhöflich. Höflich nachfragen: Извини́те, на како́й страни́це?"},
-       {"text": "Извини́те, на како́м страни́це?", "de": "", "hinweis": "страни́ца ist weiblich: на како́й страни́це."}]},
+       {"text": "Извини́те, на како́м страни́це?", "de": "Entschuldigung, auf welcher Seite?", "hinweis": "страни́ца ist weiblich: на како́й страни́це."}]},
    "seite2": {"sprecher": "uchitelnitsa", "text": "На два́дцать пя́той. Ну, начина́ем!", "de": "Auf der fünfundzwanzigsten. Also, wir fangen an!", "weiter": "glocke"},
    "glocke": {"sprecher": "erzaehler", "text": "Прошло́ со́рок пять мину́т… Звени́т звоно́к!", "de": "45 Minuten sind vergangen … Es klingelt!",
      "aktion": "klingeln", "weiter": "ende"},
@@ -263,10 +266,10 @@ RECHNEN = {
     {"op": "+", "nomen": ["yabloko", "karandash", "myach"], "a": [2, 9], "b": [1, 8],
      "person": {"de": "Mascha", "nom": "Ма́ша", "gen": "Ма́ши", "regel": "Aus -а wird -и: Nach ш steht nie ы (Rechtschreibregel)."},
      "text": "[У Ма́ши|u_gen] [{a}|menge_nom]. [Ма́ма дала́|dala] [ей|ej] [ещё|eshchyo] [{b}|menge_akk]. [Ско́лько {pl}|skolko] [у Ма́ши|u_gen] [тепе́рь|teper]?",
-     "de": "Mascha hat {a_de}. Mama gibt ihr noch {b_de}. Wie viele {pl_de} hat Mascha jetzt?"},
+     "de": "Mascha hat {a_de}. Mama hat ihr noch {b_de} gegeben. Wie viele {pl_de} hat Mascha jetzt?"},
     {"op": "+", "nomen": ["grib"], "a": [3, 10], "b": [2, 9],
      "text": "[В корзи́не|v_prep] [{a}|menge_nom]. [Ми́ша нашёл|nashyol] [в лесу́|v_lesu] [ещё|eshchyo] [{b}|menge_akk]. [Ско́лько {pl}|skolko] в корзи́не?",
-     "de": "Im Korb sind {a_de}. Mischa findet im Wald noch {b_de}. Wie viele {pl_de} sind im Korb?"},
+     "de": "Im Korb sind {a_de}. Mischa hat im Wald noch {b_de} gefunden. Wie viele {pl_de} sind im Korb?"},
     {"op": "−", "nomen": ["yabloko", "pirozhok"], "a": [6, 15], "b": [1, 5],
      "person": {"de": "Oma", "nom": "ба́бушка", "gen": "ба́бушки", "regel": "Aus -а wird -и: Nach к steht nie ы (Rechtschreibregel)."},
      "text": "[У ба́бушки|u_gen] [бы́ло|bylo] [{a}|menge_nom]. [Де́ти съе́ли|syeli] [{b}|menge_akk]. [Ско́лько {pl}|skolko] [оста́лось|ostalos]?",
@@ -336,9 +339,66 @@ RECHNEN = {
 }
 
 # ------------------------------------------------------------------ Literatur (eigene Inhaltsangaben großer Romane)
+FALSCH_DE = {  # deutsche Übersetzung der falschen Antworten (Grammatikfehler erklärt der Hinweis, nicht diese Zeile)
+ "Бога́тый студе́нт.": "Ein reicher Student.",
+ "Следова́тель.": "Ein Ermittler.",
+ "В ма́ленькая ко́мната.": "In einem kleinen Zimmer.",
+ "В большо́й кварти́ре.": "In einer großen Wohnung.",
+ "Топо́р.": "Mit einem Beil.",
+ "Ножо́м.": "Mit einem Messer.",
+ "В Сиби́ри.": "In Sibirien.",
+ "В Петербу́рг.": "Nach Petersburg.",
+ "Сын.": "Söhne.",
+ "Сынове́й.": "Söhne.",
+ "До́брая.": "Gütig.",
+ "Стра́стный.": "Leidenschaftlich.",
+ "Гру́шенька.": "Gruschenka.",
+ "Алёшу.": "Aljoscha.",
+ "Дми́трий.": "Dmitri.",
+ "Ива́н.": "Iwan.",
+ "Несчастли́вые.": "Die unglücklichen.",
+ "Счастли́вая.": "Die glücklichen.",
+ "Ва́жная и холо́дная.": "Einen wichtigen und kalten.",
+ "В вокза́ле.": "Auf dem Bahnhof.",
+ "В теа́тре.": "Im Theater.",
+ "Под по́ездом.": "Unter dem Zug.",
+ "В ре́ку.": "In den Fluss.",
+ "Про́тив Наполео́н.": "Gegen Napoleon.",
+ "Про́тив А́нглии.": "Gegen England.",
+ "Ста́рая и гру́стная.": "Alt und traurig.",
+ "Москву́.": "Moskau.",
+ "Петербу́рг.": "Petersburg.",
+ "На Ната́шу.": "Natascha.",
+ "На А́нне.": "Anna.",
+ "До́ма.": "Zu Hause.",
+ "Во всё.": "An alles.",
+ "В Бо́га.": "An Gott.",
+ "С Па́вел Петро́вич.": "Mit Pawel Petrowitsch.",
+ "С лягу́шками.": "Mit Fröschen.",
+ "В А́нне Одинцо́вой.": "In Anna Odinzowa.",
+ "В Арка́дия.": "In Arkadi.",
+ "В Кавка́зе.": "Im Kaukasus.",
+ "В Москве́.": "In Moskau.",
+ "Ску́чный.": "Langweilig.",
+ "Ве́село.": "Lustig.",
+ "Исто́рии.": "Geschichten.",
+ "Исто́рия.": "Eine Geschichte.",
+ "В дуэ́ли.": "Im Duell.",
+ "На войне́.": "Im Krieg.",
+ "Ма́стер.": "Der Meister.",
+ "Пила́т.": "Pilatus.",
+ "Больша́я и чёрная.": "Groß und schwarz.",
+ "Ма́ленький и бе́лый.": "Klein und weiß.",
+ "Ве́дьма.": "Eine Hexe.",
+ "Писа́тельницей.": "Eine Schriftstellerin.",
+ "Гори́т.": "Brennt.",
+ "Пи́шут.": "Schreiben.",
+}
+
 def frage(text, de, richtig, richtig_de, falsch, zeile=None):
+    # falsch: (Text, Hinweis) oder (Text, Hinweis, de); ohne drittes Element gilt FALSCH_DE
     f = {"text": text, "de": de, "richtig": {"text": richtig, "de": richtig_de},
-         "falsch": [{"text": t, "hinweis": h} for t, h in falsch]}
+         "falsch": [{"text": x[0], "de": x[2] if len(x) > 2 else FALSCH_DE[x[0]], "hinweis": x[1]} for x in falsch]}
     if zeile is not None:
         f["zeile"] = zeile
     return f
@@ -346,7 +406,7 @@ def frage(text, de, richtig, richtig_de, falsch, zeile=None):
 LITERATUR = {
   "stimme": "weiblich",
   "texte": [
-    {"id": "prestuplenie", "titel": "Преступле́ние и наказа́ние", "autor": "Фёдор Достое́вский", "jahr": 1866, "bild": "prestuplenie",
+    {"id": "prestuplenie", "titel": "Преступле́ние и наказа́ние", "titel_de": "Verbrechen und Strafe", "autor": "Фёдор Достое́вский", "jahr": 1866, "bild": "prestuplenie",
      "hinweis": "Dostojewskis Roman über Schuld und Gewissen. Inhalte erzählt man auf Russisch im Präsens – wie hier. преступле́ние = Verbrechen, наказа́ние = Strafe, ка́торга = Zwangsarbeit im Straflager.",
      "zeilen": [
        {"ru": "Родио́н Раско́льников – бе́дный студе́нт в Петербу́рге.", "de": "Rodion Raskolnikow ist ein armer Student in Petersburg."},
@@ -373,7 +433,7 @@ LITERATUR = {
              [("В Сиби́ри.", "Wohin? в + Akkusativ: в Сиби́рь. в Сиби́ри heißt „wo? – in Sibirien“."),
               ("В Петербу́рг.", "In Petersburg spielt der Roman. Am Ende geht es zur Zwangsarbeit nach Sibirien.")], 7),
      ]},
-    {"id": "karamazovy", "titel": "Бра́тья Карама́зовы", "autor": "Фёдор Достое́вский", "jahr": 1880, "bild": "karamazovy",
+    {"id": "karamazovy", "titel": "Бра́тья Карама́зовы", "titel_de": "Die Brüder Karamasow", "autor": "Фёдор Достое́вский", "jahr": 1880, "bild": "karamazovy",
      "hinweis": "Dostojewskis letzter Roman. бра́тья ist der unregelmäßige Plural von брат. Алёша ist die Koseform von Алексе́й.",
      "zeilen": [
        {"ru": "Фёдор Карама́зов – бога́тый и злой стари́к.", "de": "Fjodor Karamasow ist ein reicher und böser alter Mann."},
@@ -400,7 +460,7 @@ LITERATUR = {
              [("Дми́трий.", "Das glauben alle – auch das Gericht. Getötet hat aber Smerdjakow."),
               ("Ива́н.", "Iwan hat nicht selbst getötet. Der Mörder ist der Diener Smerdjakow.")], 7),
      ]},
-    {"id": "karenina", "titel": "А́нна Каре́нина", "autor": "Лев Толсто́й", "jahr": 1877, "bild": "karenina",
+    {"id": "karenina", "titel": "А́нна Каре́нина", "titel_de": "Anna Karenina", "autor": "Лев Толсто́й", "jahr": 1877, "bild": "karenina",
      "hinweis": "Der erste Satz gehört zu den berühmtesten der Weltliteratur. друг дру́га = einander. по-сво́ему = auf seine (eigene) Weise.",
      "zeilen": [
        {"ru": "Все счастли́вые се́мьи похо́жи друг на дру́га, ка́ждая несчастли́вая семья́ несчастли́ва по-сво́ему.",
@@ -419,7 +479,7 @@ LITERATUR = {
               ("Счастли́вая.", "се́мьи ist Plural – das Adjektiv auch: счастли́вые.")], 0),
        frage("Како́й муж у А́нны?", "Was für einen Mann hat Anna?", "Ва́жный и холо́дный.", "Einen wichtigen und kalten.",
              [("Ва́жная и холо́дная.", "муж ist männlich: ва́жный и холо́дный."),
-              ("Молодо́й и весёлый.", "Karenin ist wichtig und kalt: ва́жный и холо́дный.")], 2),
+              ("Молодо́й и весёлый.", "Karenin ist wichtig und kalt: ва́жный и холо́дный.", "Einen jungen und fröhlichen.")], 2),
        frage("Где А́нна встреча́ет Вро́нского?", "Wo begegnet Anna Wronski?", "На вокза́ле.", "Auf dem Bahnhof.",
              [("В вокза́ле.", "Bahnhof steht mit на: на вокза́ле (wie на по́чте, на рабо́те)."),
               ("В теа́тре.", "Sie begegnen sich auf dem Bahnhof in Moskau: на вокза́ле.")], 3),
@@ -427,7 +487,7 @@ LITERATUR = {
              [("Под по́ездом.", "Wohin? под + Akkusativ: под по́езд. под по́ездом heißt „wo? – unter dem Zug“."),
               ("В ре́ку.", "Es ist der Zug: под по́езд. Schon die erste Begegnung war auf dem Bahnhof.")], 7),
      ]},
-    {"id": "voina", "titel": "Война́ и мир", "autor": "Лев Толсто́й", "jahr": 1869, "bild": "voina",
+    {"id": "voina", "titel": "Война́ и мир", "titel_de": "Krieg und Frieden", "autor": "Лев Толсто́й", "jahr": 1869, "bild": "voina",
      "hinweis": "мир heißt „Frieden“ und auch „Welt“. жени́ться на + Präpositiv = (als Mann) heiraten: Пьер же́нится на Ната́ше.",
      "zeilen": [
        {"ru": "Рома́н расска́зывает о войне́ Росси́и про́тив Наполео́на.", "de": "Der Roman erzählt vom Krieg Russlands gegen Napoleon."},
@@ -444,7 +504,7 @@ LITERATUR = {
              [("Про́тив Наполео́н.", "про́тив + Genitiv: Наполео́н → Наполео́на."),
               ("Про́тив А́нглии.", "Der Gegner ist Napoleon mit seinem Frankreich: про́тив Наполео́на.")], 0),
        frage("Кака́я Ната́ша?", "Wie ist Natascha?", "Молода́я и весёлая.", "Jung und fröhlich.",
-             [("Молодо́й и весёлый.", "Ната́ша ist eine Frau: молода́я и весёлая."),
+             [("Молодо́й и весёлый.", "Ната́ша ist eine Frau: молода́я и весёлая.", "Jung und fröhlich."),
               ("Ста́рая и гру́стная.", "Natascha ist jung und fröhlich: молода́я и весёлая.")], 2),
        frage("Что гори́т?", "Was brennt?", "Москва́.", "Moskau.",
              [("Москву́.", "Was brennt? – Das Subjekt steht im Nominativ: Москва́."),
@@ -453,7 +513,7 @@ LITERATUR = {
              [("На Ната́шу.", "жени́ться на + Präpositiv: на Ната́ше. (на + Akkusativ hieße „wohin?“.)"),
               ("На А́нне.", "Anna gehört in einen anderen Roman. Pierre heiratet Natascha: на Ната́ше.")], 7),
      ]},
-    {"id": "otcy", "titel": "Отцы́ и де́ти", "autor": "Ива́н Турге́нев", "jahr": 1862, "bild": "otcy",
+    {"id": "otcy", "titel": "Отцы́ и де́ти", "titel_de": "Väter und Söhne", "autor": "Ива́н Турге́нев", "jahr": 1862, "bild": "otcy",
      "hinweis": "Wörtlich „Väter und Kinder“, auf Deutsch meist „Väter und Söhne“. Mit Basarow machte Turgenjew das Wort нигили́ст (Nihilist) berühmt.",
      "zeilen": [
        {"ru": "Молодо́й Арка́дий Кирса́нов приезжа́ет из Петербу́рга домо́й, в име́ние отца́.", "de": "Der junge Arkadi Kirsanow kommt aus Petersburg nach Hause, auf das Gut seines Vaters."},
@@ -479,13 +539,13 @@ LITERATUR = {
              [("В А́нне Одинцо́вой.", "влюбля́ться в + Akkusativ (in wen?): А́нна Одинцо́ва → в А́нну Одинцо́ву. в А́нне hieße „wo? – in Anna“."),
               ("В Арка́дия.", "Arkadi ist sein Freund. Verliebt ist er in Anna Odinzowa.")], 5),
      ]},
-    {"id": "geroi", "titel": "Геро́й на́шего вре́мени", "autor": "Михаи́л Ле́рмонтов", "jahr": 1840, "bild": "geroi",
+    {"id": "geroi", "titel": "Геро́й на́шего вре́мени", "titel_de": "Ein Held unserer Zeit", "autor": "Михаи́л Ле́рмонтов", "jahr": 1840, "bild": "geroi",
      "hinweis": "Lermontow diente selbst als Offizier im Kaukasus und starb 1841 im Duell – mit 26 Jahren. ему́ ску́чно = ihm ist langweilig (Dativ + Wort auf -о).",
      "zeilen": [
        {"ru": "Григо́рий Печо́рин – молодо́й офице́р. Он слу́жит на Кавка́зе.", "de": "Grigori Petschorin ist ein junger Offizier. Er dient im Kaukasus."},
        {"ru": "Он у́мный и сме́лый, но ему́ всегда́ ску́чно.", "de": "Er ist klug und mutig, aber ihm ist immer langweilig."},
        {"ru": "В рома́не пять исто́рий из жи́зни Печо́рина.", "de": "Der Roman besteht aus fünf Geschichten aus Petschorins Leben."},
-       {"ru": "Печо́рин лю́бит краси́вую Бэ́лу, но ско́ро она́ ему́ надоеда́ет.", "de": "Petschorin liebt die schöne Bela, aber bald wird sie ihm langweilig."},
+       {"ru": "Печо́рин лю́бит краси́вую Бэ́лу, но ско́ро она́ ему́ надоеда́ет.", "de": "Petschorin liebt die schöne Bela, aber bald ist er ihrer überdrüssig."},
        {"ru": "На куро́рте он игра́ет с чу́вствами княжны́ Ме́ри.", "de": "Im Kurort spielt er mit den Gefühlen der Fürstentochter Mary."},
        {"ru": "Он убива́ет Грушни́цкого на дуэ́ли.", "de": "Er tötet Gruschnizki im Duell."},
        {"ru": "Печо́рин нигде́ не нахо́дит сча́стья и умира́ет по доро́ге из Пе́рсии.", "de": "Petschorin findet nirgends Glück und stirbt auf dem Rückweg aus Persien."},
@@ -494,7 +554,7 @@ LITERATUR = {
        frage("Где слу́жит Печо́рин?", "Wo dient Petschorin?", "На Кавка́зе.", "Im Kaukasus.",
              [("В Кавка́зе.", "Kaukasus steht mit на: на Кавка́зе (Gebirge und Regionen oft mit на)."),
               ("В Москве́.", "Petschorin dient im Kaukasus: на Кавка́зе.")], 0),
-       frage("Печо́рину всегда́ …", "Petschorin ist immer …", "Ску́чно.", "Langweilig (ihm ist langweilig).",
+       frage("Печо́рину всегда́ …", "Petschorin ist immer …", "Ску́чно.", "Langweilig.",
              [("Ску́чный.", "Wem ist langweilig? – Dativ + Wort auf -о: ему́ ску́чно. ску́чный hieße „ein langweiliger …“."),
               ("Ве́село.", "Im Gegenteil: Ihm ist immer langweilig – ску́чно.")], 1),
        frage("В рома́не пять …", "Im Roman gibt es fünf …", "Исто́рий.", "Geschichten.",
@@ -504,7 +564,7 @@ LITERATUR = {
              [("В дуэ́ли.", "Duell steht mit на: на дуэ́ли (wie на войне́, на конце́рте)."),
               ("На войне́.", "Es ist kein Krieg, sondern ein Duell: на дуэ́ли.")], 5),
      ]},
-    {"id": "master", "titel": "Ма́стер и Маргари́та", "autor": "Михаи́л Булга́ков", "jahr": "1928–1940", "bild": "master",
+    {"id": "master", "titel": "Ма́стер и Маргари́та", "titel_de": "Der Meister und Margarita", "autor": "Михаи́л Булга́ков", "jahr": "1928–1940", "bild": "master",
      "hinweis": "Bulgakow schrieb den Roman heimlich; gedruckt wurde er erst 1966/67 – gekürzt und lange nach seinem Tod (1940). „Ру́кописи не горя́т“ ist bis heute ein geflügeltes Wort.",
      "zeilen": [
        {"ru": "Одна́жды весно́й в Москву́ приезжа́ет Во́ланд – дья́вол.", "de": "Eines Frühlings kommt Woland nach Moskau – der Teufel."},

@@ -59,7 +59,7 @@
                   <span class="zeile-text"><button class="zeile-ru" title="Nochmal anhören">${G.esc(ru)}</button>${de ? '<button class="zeile-hilfe" title="Auf Deutsch"><span class="flagge" aria-hidden="true"></span></button>' : ''}</span>
                   <span class="zeile-de">${G.esc(de || '')}</span>`;
                 div.querySelector('.zeile-ru').addEventListener('click', () => ctx.sage(ru, stimmeVon(sprecher)));
-                G.satz(div.querySelector('.zeile-ru'), ru, { anker: div.querySelector('.zeile-text'), stimme: stimmeVon(sprecher) });
+                G.satz(div.querySelector('.zeile-ru'), ru, { anker: div.querySelector('.zeile-text'), stimme: stimmeVon(sprecher), de });
                 const hilfeKnopf = div.querySelector('.zeile-hilfe');
                 if (hilfeKnopf) hilfeKnopf.addEventListener('click', () => div.classList.toggle('offen'));
                 q('#gespraech').appendChild(div);
@@ -81,7 +81,7 @@
                 const text = ersetze(k.text), de = ersetze(k.de);
                 q('#antworten').innerHTML = '';
                 zeile(k.sprecher, text, de);
-                ctx.blase(text, ctx.stand.uebersetzung ? de : null, fig[k.sprecher]);
+                ctx.blase(text, ctx.stand.uebersetzung ? de : null, fig[k.sprecher], de);   // letztes de: für die Grammatik-Erklärung
                 await ctx.sage(text, stimmeVon(k.sprecher));
                 if (!laufend) return;
 
@@ -168,7 +168,7 @@
                     if (!posten.length) return '';
                     return `<div class="mk-gruppe"><h4>${G.esc(arten[art].ru)} <small>${G.esc(arten[art].de)}</small></h4>
                       ${posten.map(m => `<button class="mk-posten sprich" data-text="${G.esc(m.ru)}" title="${G.esc(m.de)}">
-                        <span class="mk-name">${G.esc(m.ru)}</span><span class="mk-punkte"></span><span class="mk-preis">${m.preis} ₽</span></button>`).join('')}</div>`;
+                        <span class="mk-name">${G.esc(m.ru)} <small class="mk-de">${G.esc(m.de.replace(/^(ein|eine|einen|einem) /, ''))}</small></span><span class="mk-punkte"></span><span class="mk-preis">${m.preis} ₽</span></button>`).join('')}</div>`;
                 }).join('');
                 return gruppen ? `<details class="menue-karte"><summary><span class="mk-titel">Меню́</span> Speisekarte – antippen zum Anhören</summary><div class="mk-inhalt">${gruppen}</div></details>` : '';
             }

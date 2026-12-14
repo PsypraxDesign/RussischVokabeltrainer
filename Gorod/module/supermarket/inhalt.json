@@ -421,7 +421,7 @@
       "ware": "khleb",
       "menge": 1,
       "text": "одну́ буха́нку хле́ба",
-      "de": "1 Brot",
+      "de": "1 Laib Brot",
       "bild": "🍞",
       "preis": 55
      }
@@ -430,26 +430,32 @@
     "posten": [
      {
       "ru": "три я́блока",
+      "de": "3 Äpfel",
       "preis": 90
      },
      {
       "ru": "два паке́та молока́",
+      "de": "2 Packungen Milch",
       "preis": 180
      },
      {
       "ru": "шесть яи́ц",
+      "de": "6 Eier",
       "preis": 72
      },
      {
       "ru": "одна́ буха́нка хле́ба",
+      "de": "1 Laib Brot",
       "preis": 55
      },
      {
       "ru": "сыр, 200 г",
+      "de": "Käse, 200 g",
       "preis": 240
      },
      {
       "ru": "колбаса́, 0,5 кг",
+      "de": "Wurst, 0,5 kg",
       "preis": 400
      }
     ],
@@ -476,12 +482,12 @@
       "falsch": [
        {
         "text": "Две́сти гра́ммов сыр, пожа́луйста.",
-        "de": "",
+        "de": "200 Gramm Käse, bitte.",
         "hinweis": "Nach Mengenangaben steht der Genitiv: сыр → сы́ра."
        },
        {
         "text": "Две́сти гра́мма сы́ра, пожа́луйста.",
-        "de": "",
+        "de": "200 Gramm Käse, bitte.",
         "hinweis": "Nach 200 steht der Genitiv Plural: гра́ммов."
        }
       ]
@@ -494,12 +500,12 @@
       "falsch": [
        {
         "text": "И полкило́ колбаса́, пожа́луйста.",
-        "de": "",
+        "de": "Und ein halbes Kilo Wurst, bitte.",
         "hinweis": "Nach Mengenangaben steht der Genitiv: колбаса́ → колбасы́."
        },
        {
         "text": "И килогра́мм колбасы́, пожа́луйста.",
-        "de": "",
+        "de": "Und ein Kilo Wurst, bitte.",
         "hinweis": "килогра́мм ist ein ganzes Kilo. Laut Zettel: ein halbes – полкило́."
        }
       ]
@@ -530,7 +536,7 @@
       "falsch": [
        {
         "text": "Да, одна́ паке́т, пожа́луйста.",
-        "de": "",
+        "de": "Ja, eine Tüte, bitte.",
         "hinweis": "паке́т ist männlich: оди́н паке́т."
        },
        {
@@ -548,7 +554,7 @@
       "falsch": [
        {
         "text": "Нет, у меня́ нет ка́рта.",
-        "de": "",
+        "de": "Nein, ich habe keine Karte.",
         "hinweis": "Nach нет steht der Genitiv: у меня́ нет ка́рты."
        },
        {
@@ -602,26 +608,32 @@
     "posten": [
      {
       "ru": "четы́ре бана́на",
+      "de": "4 Bananen",
       "preis": 100
      },
      {
       "ru": "две буты́лки воды́",
+      "de": "2 Flaschen Wasser",
       "preis": 120
      },
      {
       "ru": "одна́ па́чка ча́я",
+      "de": "1 Packung Tee",
       "preis": 150
      },
      {
       "ru": "пять помидо́ров",
+      "de": "5 Tomaten",
       "preis": 200
      },
      {
       "ru": "ветчина́, 300 г",
+      "de": "Schinken, 300 g",
       "preis": 300
      },
      {
       "ru": "сыр, 150 г",
+      "de": "Käse, 150 g",
       "preis": 180
      }
     ],
@@ -648,12 +660,12 @@
       "falsch": [
        {
         "text": "Три́ста гра́ммов ветчина́, пожа́луйста.",
-        "de": "",
+        "de": "300 Gramm Schinken, bitte.",
         "hinweis": "Nach Mengenangaben steht der Genitiv: ветчина́ → ветчины́."
        },
        {
         "text": "Три́ста гра́мма ветчины́, пожа́луйста.",
-        "de": "",
+        "de": "300 Gramm Schinken, bitte.",
         "hinweis": "Nach 300 steht der Genitiv Plural: гра́ммов."
        }
       ]
@@ -666,12 +678,12 @@
       "falsch": [
        {
         "text": "И сто пятьдеся́т гра́ммов сыр, пожа́луйста.",
-        "de": "",
+        "de": "Und 150 Gramm Käse, bitte.",
         "hinweis": "Nach Mengenangaben steht der Genitiv: сыр → сы́ра."
        },
        {
         "text": "И сто пятьдеся́т гра́мма сы́ра, пожа́луйста.",
-        "de": "",
+        "de": "Und 150 Gramm Käse, bitte.",
         "hinweis": "Nach 150 steht der Genitiv Plural: гра́ммов."
        }
       ]
@@ -689,7 +701,7 @@
        },
        {
         "text": "Нет, куски́, пожа́луйста.",
-        "de": "",
+        "de": "Nein, Stücke, bitte.",
         "hinweis": "„Am Stück“ heißt куско́м – Instrumental von кусо́к."
        }
       ]
@@ -702,7 +714,7 @@
       "falsch": [
        {
         "text": "Нет, спаси́бо, у меня́ есть су́мку.",
-        "de": "",
+        "de": "Nein danke, ich habe eine Tasche.",
         "hinweis": "у меня́ есть … + Nominativ: су́мка."
        },
        {
@@ -720,7 +732,7 @@
       "falsch": [
        {
         "text": "Да, вот он.",
-        "de": "",
+        "de": "Ja, hier ist er.",
         "hinweis": "ка́рта ist weiblich: вот она́."
        },
        {
@@ -765,7 +777,7 @@
       "ware": "khleb",
       "menge": 1,
       "text": "одну́ буха́нку хле́ба",
-      "de": "1 Brot",
+      "de": "1 Laib Brot",
       "bild": "🍞",
       "preis": 55
      }
@@ -774,26 +786,32 @@
     "posten": [
      {
       "ru": "два огурца́",
+      "de": "2 Gurken",
       "preis": 70
      },
      {
       "ru": "три лимо́на",
+      "de": "3 Zitronen",
       "preis": 135
      },
      {
       "ru": "два паке́та со́ка",
+      "de": "2 Packungen Saft",
       "preis": 240
      },
      {
       "ru": "одна́ буха́нка хле́ба",
+      "de": "1 Laib Brot",
       "preis": 55
      },
      {
       "ru": "колбаса́, 250 г",
+      "de": "Wurst, 250 g",
       "preis": 200
      },
      {
       "ru": "сыр, 0,5 кг",
+      "de": "Käse, 0,5 kg",
       "preis": 600
      }
     ],
@@ -820,12 +838,12 @@
       "falsch": [
        {
         "text": "Две́сти пятьдеся́т гра́ммов колбаса́, пожа́луйста.",
-        "de": "",
+        "de": "250 Gramm Wurst, bitte.",
         "hinweis": "Nach Mengenangaben steht der Genitiv: колбаса́ → колбасы́."
        },
        {
         "text": "Две́сти пятьдеся́т гра́мма колбасы́, пожа́луйста.",
-        "de": "",
+        "de": "250 Gramm Wurst, bitte.",
         "hinweis": "Nach 250 steht der Genitiv Plural: гра́ммов."
        }
       ]
@@ -838,12 +856,12 @@
       "falsch": [
        {
         "text": "И полкило́ сыр, пожа́луйста.",
-        "de": "",
+        "de": "Und ein halbes Kilo Käse, bitte.",
         "hinweis": "Nach Mengenangaben steht der Genitiv: сыр → сы́ра."
        },
        {
         "text": "И килогра́мм сы́ра, пожа́луйста.",
-        "de": "",
+        "de": "Und ein Kilo Käse, bitte.",
         "hinweis": "килогра́мм ist ein ganzes Kilo. Laut Zettel: ein halbes – полкило́."
        }
       ]
@@ -874,7 +892,7 @@
       "falsch": [
        {
         "text": "Да, одна́ паке́т, пожа́луйста.",
-        "de": "",
+        "de": "Ja, eine Tüte, bitte.",
         "hinweis": "паке́т ist männlich: оди́н паке́т."
        },
        {
@@ -892,7 +910,7 @@
       "falsch": [
        {
         "text": "Да, вот он.",
-        "de": "",
+        "de": "Ja, hier ist er.",
         "hinweis": "ка́рта ist weiblich: вот она́."
        },
        {
@@ -946,26 +964,32 @@
     "posten": [
      {
       "ru": "пять я́блок",
+      "de": "5 Äpfel",
       "preis": 150
      },
      {
       "ru": "оди́н паке́т молока́",
+      "de": "1 Packung Milch",
       "preis": 90
      },
      {
       "ru": "четы́ре яйца́",
+      "de": "4 Eier",
       "preis": 48
      },
      {
       "ru": "одна́ буты́лка воды́",
+      "de": "1 Flasche Wasser",
       "preis": 60
      },
      {
       "ru": "сыр, 300 г",
+      "de": "Käse, 300 g",
       "preis": 360
      },
      {
       "ru": "ветчина́, 0,5 кг",
+      "de": "Schinken, 0,5 kg",
       "preis": 500
      }
     ],
@@ -992,12 +1016,12 @@
       "falsch": [
        {
         "text": "Три́ста гра́ммов сыр, пожа́луйста.",
-        "de": "",
+        "de": "300 Gramm Käse, bitte.",
         "hinweis": "Nach Mengenangaben steht der Genitiv: сыр → сы́ра."
        },
        {
         "text": "Три́ста гра́мма сы́ра, пожа́луйста.",
-        "de": "",
+        "de": "300 Gramm Käse, bitte.",
         "hinweis": "Nach 300 steht der Genitiv Plural: гра́ммов."
        }
       ]
@@ -1010,12 +1034,12 @@
       "falsch": [
        {
         "text": "И полкило́ ветчина́, пожа́луйста.",
-        "de": "",
+        "de": "Und ein halbes Kilo Schinken, bitte.",
         "hinweis": "Nach Mengenangaben steht der Genitiv: ветчина́ → ветчины́."
        },
        {
         "text": "И килогра́мм ветчины́, пожа́луйста.",
-        "de": "",
+        "de": "Und ein Kilo Schinken, bitte.",
         "hinweis": "килогра́мм ist ein ganzes Kilo. Laut Zettel: ein halbes – полкило́."
        }
       ]
@@ -1033,7 +1057,7 @@
        },
        {
         "text": "Нет, куски́, пожа́луйста.",
-        "de": "",
+        "de": "Nein, Stücke, bitte.",
         "hinweis": "„Am Stück“ heißt куско́м – Instrumental von кусо́к."
        }
       ]
@@ -1046,7 +1070,7 @@
       "falsch": [
        {
         "text": "Нет, спаси́бо, у меня́ есть су́мку.",
-        "de": "",
+        "de": "Nein danke, ich habe eine Tasche.",
         "hinweis": "у меня́ есть … + Nominativ: су́мка."
        },
        {
@@ -1064,7 +1088,7 @@
       "falsch": [
        {
         "text": "Нет, у меня́ нет ка́рта.",
-        "de": "",
+        "de": "Nein, ich habe keine Karte.",
         "hinweis": "Nach нет steht der Genitiv: у меня́ нет ка́рты."
        },
        {
@@ -1101,7 +1125,7 @@
       "ware": "khleb",
       "menge": 2,
       "text": "две буха́нки хле́ба",
-      "de": "2 Brote",
+      "de": "2 Laibe Brot",
       "bild": "🍞",
       "preis": 110
      },
@@ -1118,26 +1142,32 @@
     "posten": [
      {
       "ru": "два помидо́ра",
+      "de": "2 Tomaten",
       "preis": 80
      },
      {
       "ru": "три огурца́",
+      "de": "3 Gurken",
       "preis": 105
      },
      {
       "ru": "две буха́нки хле́ба",
+      "de": "2 Laibe Brot",
       "preis": 110
      },
      {
       "ru": "одна́ па́чка ча́я",
+      "de": "1 Packung Tee",
       "preis": 150
      },
      {
       "ru": "ветчина́, 200 г",
+      "de": "Schinken, 200 g",
       "preis": 200
      },
      {
       "ru": "колбаса́, 300 г",
+      "de": "Wurst, 300 g",
       "preis": 240
      }
     ],
@@ -1164,12 +1194,12 @@
       "falsch": [
        {
         "text": "Две́сти гра́ммов ветчина́, пожа́луйста.",
-        "de": "",
+        "de": "200 Gramm Schinken, bitte.",
         "hinweis": "Nach Mengenangaben steht der Genitiv: ветчина́ → ветчины́."
        },
        {
         "text": "Две́сти гра́мма ветчины́, пожа́луйста.",
-        "de": "",
+        "de": "200 Gramm Schinken, bitte.",
         "hinweis": "Nach 200 steht der Genitiv Plural: гра́ммов."
        }
       ]
@@ -1182,12 +1212,12 @@
       "falsch": [
        {
         "text": "И три́ста гра́ммов колбаса́, пожа́луйста.",
-        "de": "",
+        "de": "Und 300 Gramm Wurst, bitte.",
         "hinweis": "Nach Mengenangaben steht der Genitiv: колбаса́ → колбасы́."
        },
        {
         "text": "И три́ста гра́мма колбасы́, пожа́луйста.",
-        "de": "",
+        "de": "Und 300 Gramm Wurst, bitte.",
         "hinweis": "Nach 300 steht der Genitiv Plural: гра́ммов."
        }
       ]
@@ -1218,7 +1248,7 @@
       "falsch": [
        {
         "text": "Да, одна́ паке́т, пожа́луйста.",
-        "de": "",
+        "de": "Ja, eine Tüte, bitte.",
         "hinweis": "паке́т ist männlich: оди́н паке́т."
        },
        {
@@ -1236,7 +1266,7 @@
       "falsch": [
        {
         "text": "Нет, у меня́ нет ка́рта.",
-        "de": "",
+        "de": "Nein, ich habe keine Karte.",
         "hinweis": "Nach нет steht der Genitiv: у меня́ нет ка́рты."
        },
        {
@@ -1290,26 +1320,32 @@
     "posten": [
      {
       "ru": "шесть бана́нов",
+      "de": "6 Bananen",
       "preis": 150
      },
      {
       "ru": "оди́н лимо́н",
+      "de": "1 Zitrone",
       "preis": 45
      },
      {
       "ru": "оди́н паке́т со́ка",
+      "de": "1 Packung Saft",
       "preis": 120
      },
      {
       "ru": "пять яи́ц",
+      "de": "5 Eier",
       "preis": 60
      },
      {
       "ru": "сыр, 150 г",
+      "de": "Käse, 150 g",
       "preis": 180
      },
      {
       "ru": "колбаса́, 0,5 кг",
+      "de": "Wurst, 0,5 kg",
       "preis": 400
      }
     ],
@@ -1336,12 +1372,12 @@
       "falsch": [
        {
         "text": "Сто пятьдеся́т гра́ммов сыр, пожа́луйста.",
-        "de": "",
+        "de": "150 Gramm Käse, bitte.",
         "hinweis": "Nach Mengenangaben steht der Genitiv: сыр → сы́ра."
        },
        {
         "text": "Сто пятьдеся́т гра́мма сы́ра, пожа́луйста.",
-        "de": "",
+        "de": "150 Gramm Käse, bitte.",
         "hinweis": "Nach 150 steht der Genitiv Plural: гра́ммов."
        }
       ]
@@ -1354,12 +1390,12 @@
       "falsch": [
        {
         "text": "И полкило́ колбаса́, пожа́луйста.",
-        "de": "",
+        "de": "Und ein halbes Kilo Wurst, bitte.",
         "hinweis": "Nach Mengenangaben steht der Genitiv: колбаса́ → колбасы́."
        },
        {
         "text": "И килогра́мм колбасы́, пожа́луйста.",
-        "de": "",
+        "de": "Und ein Kilo Wurst, bitte.",
         "hinweis": "килогра́мм ist ein ganzes Kilo. Laut Zettel: ein halbes – полкило́."
        }
       ]
@@ -1390,7 +1426,7 @@
       "falsch": [
        {
         "text": "Нет, спаси́бо, у меня́ есть су́мку.",
-        "de": "",
+        "de": "Nein danke, ich habe eine Tasche.",
         "hinweis": "у меня́ есть … + Nominativ: су́мка."
        },
        {
@@ -1408,7 +1444,7 @@
       "falsch": [
        {
         "text": "Да, вот он.",
-        "de": "",
+        "de": "Ja, hier ist er.",
         "hinweis": "ка́рта ist weiblich: вот она́."
        },
        {

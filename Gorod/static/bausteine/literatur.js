@@ -91,7 +91,7 @@
                   <div class="buch">
                     <div class="buch-seite links"><svg viewBox="0 0 200 200" aria-hidden="true">${BILDER[text.bild] || ''}</svg></div>
                     <div class="buch-seite rechts">
-                      <div class="buch-kopf"><span class="buch-autor">${G.esc(text.autor)}</span><span class="buch-titel">${G.esc(text.titel)}</span></div>
+                      <div class="buch-kopf"><span class="buch-autor">${G.esc(text.autor)}</span><span class="buch-titel">${G.esc(text.titel)}</span>${text.titel_de ? `<span class="buch-titel-de">${G.esc(text.titel_de)}</span>` : ''}</div>
                       <div class="buch-text">${text.zeilen.map((z, n) => `
                         <button class="buch-zeile" data-n="${n}"><span class="ru"></span><span class="de">${G.esc(z.de)}</span></button>`).join('')}</div>
                     </div>
@@ -128,7 +128,7 @@
                     <p>Мари́я Ива́новна liest vor. Tippe auf eine Zeile, um sie noch einmal zu hören und die Übersetzung zu sehen – oder auf ein Wort, um es erklärt zu bekommen.</p>
                   </header>
                   <div class="lit-karte">
-                    <div class="lit-titel">${G.esc(text.titel)}</div>
+                    <div class="lit-titel">${G.esc(text.titel)}</div>${text.titel_de ? `<div class="lit-titel-de">${G.esc(text.titel_de)}</div>` : ''}
                     <div class="lit-autor">${G.esc(text.autor)}${text.jahr ? ` · ${G.esc(String(text.jahr))}` : ''}</div>
                     ${text.hinweis ? `<div class="wk-hinweis">💡 ${G.esc(text.hinweis)}</div>` : ''}
                   </div>
@@ -139,7 +139,7 @@
                   </div>`;
                 // Wörter und Grammatik der Buchzeilen erklärt das Feld rechts in der Tafel
                 const buchBox = q('.buch-gram');
-                buehne.querySelectorAll('.buch-zeile').forEach(b => G.satz(b.querySelector('.ru'), text.zeilen[b.dataset.n].ru, { box: buchBox, stimme }));
+                buehne.querySelectorAll('.buch-zeile').forEach(b => G.satz(b.querySelector('.ru'), text.zeilen[b.dataset.n].ru, { box: buchBox, stimme, de: text.zeilen[b.dataset.n].de }));
                 q('#vorlesen').addEventListener('click', () => vorlesen());
                 q('#zu-fragen').addEventListener('click', () => fragenStart());
                 vorlesen();
@@ -183,7 +183,7 @@
                 if (!f || !laufend) return;
                 fehlversuch = false;
                 buehne.querySelectorAll('.buch-zeile').forEach(x => x.classList.remove('liest'));
-                G.satz(q('#frage'), f.text, { stimme });
+                G.satz(q('#frage'), f.text, { stimme, de: f.de });
                 q('#uebersetzung').textContent = '';
                 q('#uebersetzen').classList.remove('benutzt');
                 q('#rueckmeldung').className = 'rueckmeldung';
@@ -215,7 +215,7 @@
                     }
                     rm.className = 'rueckmeldung gut';
                     rm.innerHTML = `✓ <strong></strong><br><span class="klein">${G.esc(o.de || '')}</span>`;
-                    G.satz(rm.querySelector('strong'), o.text, { box: G.gramBox(rm) });
+                    G.satz(rm.querySelector('strong'), o.text, { box: G.gramBox(rm), de: o.de });
                     ctx.sage(o.text, stimme);
                     q('#danach').innerHTML = `<button class="knopf-haupt" id="weiter">${i + 1 < text.fragen.length ? 'Weiter' : 'Ergebnis'} <span>→</span></button>`;
                     q('#weiter').addEventListener('click', () => {

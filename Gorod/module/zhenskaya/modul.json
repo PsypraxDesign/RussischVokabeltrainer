@@ -9,17 +9,28 @@
   "stufen": [
     "entdecken",
     "hoeren",
+    "kto",
+    "naryad",
     "einkaufen",
     "theke",
-    "kasse"
+    "kasse",
+    "vozvrat"
   ],
   "stufen_titel": {
+    "kto": "Wer ist das?",
+    "naryad": "Einkleiden",
     "einkaufen": "Aussuchen",
-    "theke": "Anprobe"
+    "theke": "Anprobe",
+    "vozvrat": "Umtausch"
   },
   "grafik": {
     "aussen": "grafik/aussen.svg",
-    "innen": "grafik/innen.svg"
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "👗",
+      "text": "Die Damenabteilung wird eingerichtet …"
+    }
   },
   "farbe": "#9b3d6b",
   "breite": 250

@@ -57,18 +57,21 @@
         return '';
     }
 
-    // Vorlage füllen: {0} ganzer Treffer, {1} … / {name} Gruppen, {L} Grundform.
-    // Zeilen mit leerem Platzhalter fallen weg; „?name:“ am Zeilenanfang = nur wenn Gruppe getroffen.
-    function fuellen(vorlage, werte) {
+    // Vorlage füllen: {0} ganzer Treffer, {1} … / {name} Gruppen, {L} Grundform,
+    // {de.name} = Gruppe übersetzt über die Tafel de.name der Regel (ohne Betonung, klein, ё → е).
+    // Zeilen mit leerem Platzhalter fallen weg; „?name:“ am Zeilenanfang = nur wenn Gruppe getroffen,
+    // „!name:“ = nur wenn nicht getroffen (mehrere hintereinander: alle müssen gelten).
+    function fuellen(vorlage, werte, de) {
         return (vorlage || '').split('\n').map(zeile => {
-            const bed = zeile.match(/^\?(\w+):\s?/);
-            if (bed) {
-                if (!werte[bed[1]]) return null;
+            let bed;
+            while ((bed = zeile.match(/^([?!])(\w+):\s?/))) {
+                if (!werte[bed[2]] === (bed[1] === '?')) return null;
                 zeile = zeile.slice(bed[0].length);
             }
             let leer = false;
-            const fertig = zeile.replace(/\{(\w+)\}/g, (_, k) => {
-                const v = werte[k];
+            const fertig = zeile.replace(/\{(de\.)?(\w+)\}/g, (_, uebersetzt, k) => {
+                let v = werte[k];
+                if (uebersetzt) v = v && de && de[k] ? de[k][schluessel(v).trim().replace(/\s+/g, ' ')] : '';
                 if (!v) leer = true;
                 return v || '';
             });
@@ -97,7 +100,9 @@
                 m.indices.forEach((ix, n) => { if (n && ix) werte[n] = text.slice(pos(ix[0]), pos(ix[1])); });
                 Object.entries(m.indices.groups || {}).forEach(([k, ix]) => { if (ix) werte[k] = text.slice(pos(ix[0]), pos(ix[1])); });
                 werte.L = grundform(werte.np);
-                treffer.push({ a, b, text: werte[0], titel: fuellen(r.titel, werte), erkl: fuellen(r.text, werte), regel: r.id });
+                // ueb: schlichte deutsche Übersetzung der Stelle – die erste Zeile der Vorlage, die gilt
+                const ueb = r.ueb ? fuellen(r.ueb, werte, r.de).split('\n')[0] : '';
+                treffer.push({ a, b, text: werte[0], titel: fuellen(r.titel, werte), erkl: fuellen(r.text, werte), ueb, regel: r.id });
             }
         }
         treffer.sort((x, y) => x.a - y.a);
@@ -105,7 +110,7 @@
         let i = 0;
         treffer.forEach(t => {
             if (t.a > i) aus.push(text.slice(i, t.a));
-            aus.push({ text: t.text, titel: t.titel, erkl: t.erkl, regel: t.regel });
+            aus.push({ text: t.text, titel: t.titel, erkl: t.erkl, ueb: t.ueb, regel: t.regel });
             i = t.b;
         });
         if (i < text.length) aus.push(text.slice(i));

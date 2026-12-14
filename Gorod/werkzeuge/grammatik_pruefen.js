@@ -30,11 +30,12 @@ for (const s of saetze) {
 }
 console.log(`${Grammatik.anzahl} Regeln, ${saetze.size} Sätze, davon ${ohne} ohne Stelle\n`);
 if (nurRegel) {
-    (proRegel[nurRegel] || []).forEach(({ t, s }) => console.log(`[${t.text}]  ←  ${s}\n   ${t.erkl.replace(/\n/g, ' ¶ ')}`));
+    (proRegel[nurRegel] || []).forEach(({ t, s }) => console.log(`[${t.text}]  ←  ${s}\n   = ${t.ueb || '(keine eigene Übersetzung – oben steht der ganze Satz)'}\n   ${t.erkl.replace(/\n/g, ' ¶ ')}`));
 } else {
     daten.regeln.forEach(r => {
         const l = proRegel[r.id] || [];
         const beispiele = [...new Set(l.map(x => x.t.text))].slice(0, 8);
-        console.log(`${String(l.length).padStart(4)}  ${r.id.padEnd(18)} ${beispiele.join(' | ')}`);
+        const ohneUeb = r.ueb ? '' : '  [ohne ueb]';
+        console.log(`${String(l.length).padStart(4)}  ${r.id.padEnd(18)} ${beispiele.join(' | ')}${ohneUeb}`);
     });
 }
