@@ -516,6 +516,23 @@ def spielstand_speichern():
     return jsonify({"ok": True})
 
 
+# Ton-Protokoll (Fehlersuche): static/stimmen.js meldet jede Sprachausgabe, jeden Abbruch und jeden
+# Azure-Fehler. Nur russische Lernsätze und Zeitstempel, keine Personendaten. Datei wächst höchstens auf ~1 MB.
+TON_LOG = DATEN / "ton.log"
+
+
+@app.post("/api/tonprotokoll")
+def tonprotokoll():
+    text = request.get_data(as_text=True)[:20000]
+    if text:
+        DATEN.mkdir(exist_ok=True)
+        if TON_LOG.exists() and TON_LOG.stat().st_size > 1_000_000:
+            os.replace(TON_LOG, TON_LOG.with_suffix(".alt.log"))
+        with TON_LOG.open("a", encoding="utf-8") as f:
+            f.write(text.rstrip("\n") + "\n")
+    return ("", 204)
+
+
 # ---------------------------------------------------------------------------
 # Kern und geteilte Dateien
 # ---------------------------------------------------------------------------
