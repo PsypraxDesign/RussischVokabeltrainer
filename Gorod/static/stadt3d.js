@@ -59,36 +59,8 @@
                 { farbe: '#f2c200', nr: 8, stationen: ['Парк Побе́ды', 'Ми́нская', '…', 'Со́лнцево', '…', 'Аэропо́рт Вну́ково'] }],
         },
     };
-    // Lenin-Mausoleum vor der Kremlmauer (unter dem Senatsturm) mit einer kurzen Geschichtsstunde
+    // Lenin-Mausoleum vor der Kremlmauer (unter dem Senatsturm): Eingang zum Modul „mavzoley“ (innen Kino der Geschichte)
     const MAUSOLEUM = { x: -27, z: -5, blick: 'o' };
-    const GESCHICHTE = {
-        karten: [
-            { jahr: 'Name', ru: 'Ра́ньше сло́во «кра́сный» зна́чило «краси́вый».', de: 'Früher bedeutete das Wort „rot“ (кра́сный) „schön“.',
-              info: 'Der Rote Platz ist also eigentlich der „schöne Platz“ – der Name ist viel älter als die Sowjetunion. Heute heißt schön краси́вый.' },
-            { jahr: '1917', ru: 'В 1917 году́ в Росси́и была́ револю́ция.', de: '1917 gab es in Russland eine Revolution.',
-              info: 'In der Oktoberrevolution übernahmen die Bolschewiki unter Wladimir Lenin die Macht. в … году́ = im Jahr …; была́ ist die Vergangenheit von быть – weiblich, weil револю́ция weiblich ist.' },
-            { jahr: '1922', ru: 'В 1922 году́ был со́здан Сове́тский Сою́з — СССР.', de: '1922 wurde die Sowjetunion gegründet – die UdSSR.',
-              info: 'СССР = Сою́з Сове́тских Социалисти́ческих Респу́блик. Moskau wurde ihre Hauptstadt.' },
-            { jahr: '1924', ru: 'Ле́нин у́мер в 1924 году́.', de: 'Lenin starb 1924.',
-              info: 'Er starb am 21. Januar 1924. Sein Leichnam wurde einbalsamiert; noch im selben Jahr stand hier ein Mausoleum aus Holz.' },
-            { jahr: '1930', ru: 'В 1930 году́ постро́или мавзоле́й из ка́мня.', de: '1930 baute man das Mausoleum aus Stein.',
-              info: 'Der Architekt Alexei Schtschussew entwarf die Stufenpyramide aus rotem Granit und dunklem Labradorit. постро́или ohne Subjekt heißt „man baute“; из + Genitiv: из ка́мня = aus Stein.' },
-            { jahr: '1945', ru: '24 ию́ня 1945 го́да на Кра́сной пло́щади был Пара́д Побе́ды.', de: 'Am 24. Juni 1945 fand auf dem Roten Platz die Siegesparade statt.',
-              info: 'Die Staatsführung stand auf der Tribüne des Mausoleums. Soldaten warfen erbeutete deutsche Fahnen vor dem Mausoleum nieder.' },
-            { jahr: '1991', ru: 'В 1991 году́ СССР распа́лся.', de: '1991 zerfiel die UdSSR.',
-              info: 'Aus den Sowjetrepubliken wurden 15 eigene Staaten, darunter Russland. Das Mausoleum blieb – bis heute wird gestritten, ob Lenin begraben werden soll.' },
-            { jahr: 'Heute', ru: 'Сего́дня в мавзоле́й мо́жно войти́ беспла́тно, но фотографи́ровать нельзя́.', de: 'Heute kann man das Mausoleum kostenlos besuchen, aber fotografieren darf man nicht.',
-              info: 'мо́жно = man darf, нельзя́ = man darf nicht – beide mit Infinitiv. Hinter dem Mausoleum liegen an der Kremlmauer Gräber, in der Mauer Urnen, zum Beispiel die von Juri Gagarin.' },
-        ],
-        quiz: [
-            { ru: 'Что ра́ньше зна́чило сло́во «кра́сный»?', de: 'Was bedeutete das Wort „кра́сный“ früher?', optionen: ['краси́вый', 'большо́й', 'ста́рый'], optionen_de: ['schön', 'groß', 'alt'] },
-            { ru: 'Когда́ у́мер Ле́нин?', de: 'Wann starb Lenin?', optionen: ['в 1924 году́', 'в 1917 году́', 'в 1945 году́'], optionen_de: ['im Jahr 1924', 'im Jahr 1917', 'im Jahr 1945'] },
-            { ru: 'Из чего́ постро́или мавзоле́й в 1930 году́?', de: 'Woraus baute man 1930 das Mausoleum?', optionen: ['из ка́мня', 'из де́рева', 'из стекла́'], optionen_de: ['aus Stein', 'aus Holz', 'aus Glas'],
-              erkl: 'Das erste Mausoleum von 1924 war aus Holz – из де́рева.' },
-            { ru: 'Что бы́ло на Кра́сной пло́щади 24 ию́ня 1945 го́да?', de: 'Was fand am 24. Juni 1945 auf dem Roten Platz statt?', optionen: ['Пара́д Побе́ды', 'револю́ция', 'конце́рт'], optionen_de: ['die Siegesparade', 'die Revolution', 'ein Konzert'] },
-            { ru: 'Что случи́лось в 1991 году́?', de: 'Was geschah 1991?', optionen: ['СССР распа́лся', 'Ле́нин у́мер', 'постро́или ГУМ'], optionen_de: ['die UdSSR zerfiel', 'Lenin starb', 'man baute das GUM'] },
-        ],
-    };
     const GRENZE = { x: [-150, 160], z: [-205, 352] };
     const DREH = { s: 0, n: Math.PI, o: Math.PI / 2, w: -Math.PI / 2 };
     const KREML = { ost: -38, nord: -130, sued: 144, west: -240 };
@@ -994,7 +966,13 @@
         [-3.6, -1.2, 1.2, 3.6].forEach(x => [-2.6, 2.6].forEach(z => g.add(zylinder(0.22, 2.2, 8, dunkel, x, y, z))));
         g.add(kiste(10, 0.6, 7.4, rot, 0, y + 2.2, 0));
         const inschrift = schild('ЛЕНИН', 7, 1.5, '#1d1a1c', '#a23a2e'); inschrift.position.set(0, 4.8, 7.27); g.add(inschrift);
-        g.add(kiste(2.6, 2.6, 0.2, dunkel, 0, 0, 9.02));
+        // Portal: Rahmen aus Labradorit, offene Bronzetüren, dahinter warmes Licht – man sieht, dass es hineingeht
+        const bronze = mat(0x8a6234), innen = leuchtet(mat(0xffc27a, { emissive: 0xff9a3c }), 1.3, 0.55);
+        g.add(kiste(3.6, 0.45, 0.5, dunkel, 0, 2.55, 9.1), kiste(0.5, 2.6, 0.5, dunkel, -1.55, 0, 9.1), kiste(0.5, 2.6, 0.5, dunkel, 1.55, 0, 9.1));
+        g.add(kiste(2.6, 2.55, 0.08, innen, 0, 0, 9.02), kiste(3.6, 0.16, 1.1, grau, 0, 0, 9.6));
+        [-1, 1].forEach(sx => {
+            const fluegel = kiste(1.2, 2.45, 0.1, bronze, 0, 0, 0); fluegel.position.x = sx * 1.28; fluegel.position.z = 9.75; fluegel.rotation.y = Math.PI / 2 - sx * 0.22; g.add(fluegel);
+        });
         // Tribünen links und rechts, dahinter Silbertannen an der Mauer
         [-1, 1].forEach(sx => {
             for (let j = 0; j < 4; j++) g.add(kiste(16, 0.8 * (4 - j), 2.2, grau, sx * 21, 0, -3 + j * 2.2));
@@ -1044,7 +1022,7 @@
               <span><kbd>A</kbd> <kbd>D</kbd> <kbd>←</kbd> <kbd>→</kbd> drehen · <kbd>Shift</kbd> rennen</span>
               <span>Maus ziehen: umschauen (nach unten ziehen = hochschauen) · Mausrad: näher/weiter</span>
               <span><strong>Hineingehen:</strong> aufs Haus klicken, durch die Tür laufen oder <kbd>Enter</kbd></span>
-              <span>Café, Supermarkt, Damen- und Herrenmode sind im GUM · 🚇 Metro zu Bahnhof und Flughafen · 📜 Geschichtsstunde am Mausoleum</span>
+              <span>Café, Supermarkt, Damen- und Herrenmode sind im GUM · 🚇 Metro zu Bahnhof und Flughafen · 🎞️ Geschichtskino im Mausoleum</span>
               <span class="klein">Goldene Ringe zeigen die Türen. · 🌙 oben rechts: der Platz am Abend, mit Lichtern.</span>
             </div>
             <div class="s3-tuer" id="s3-tuer" hidden></div>
@@ -1053,7 +1031,6 @@
             </div>
             <canvas class="s3-karte" id="s3-karte" width="168" height="288"></canvas>
             <div class="s3-metro" id="s3-metro" hidden></div>
-            <div class="s3-metro" id="s3-lektion" hidden></div>
           </section>`;
         const buehne = document.getElementById('stadt3d');
         const kopf = document.querySelector('.kopf');
@@ -1348,7 +1325,7 @@
         });
         const metroZiele = G.module.filter(m => METRO_ZIELE[m.id]);
         if (metroZiele.length) stelle(METRO, metroEingang(), { metro: true, titel: { ru: 'метро́', de: 'Metro · Bahnhöfe & Flughafen' }, farbe: '#d52b1e' });
-        stelle(MAUSOLEUM, mausoleum(), { lektion: true, titel: { ru: 'мавзоле́й Ле́нина', de: 'Lenin-Mausoleum · Geschichtsstunde' }, farbe: '#7a2620' });
+        stelle(MAUSOLEUM, mausoleum(), { m: G.module.find(m => m.id === 'mavzoley'), titel: { ru: 'мавзоле́й Ле́нина', de: 'Lenin-Mausoleum · Kino der Geschichte' }, farbe: '#7a2620' });
 
         // Brunnen vor der Universität
         szene.add(kiste(30, 0.8, 10, granit, 34, 0, 281));
@@ -1644,7 +1621,7 @@
             if (!h) { G.toast('Hier ist keine Tür. Geh zu einem goldenen Ring – oder klick auf ein Haus.'); return; }
             if (tritt || pause) return;
             if (h.metro) { metroOeffnen(); return; }
-            if (h.lektion) { lektionOeffnen(); return; }
+            if (!h.m) { G.toast('Hier ist gerade geschlossen – starte den Город-Server neu, dann geht die Tür auf.'); return; }
             tritt = true;
             speichern();
             buehne.classList.add('blende');
@@ -1776,117 +1753,6 @@
             G.oeffneModul(id, z.satz, z.satzDe);
         }
 
-        // ---------------- Geschichtsstunde am Mausoleum ----------------
-        // Zeitleiste mit je einem einfachen Satz (antippbare Grammatik, vorgelesen), danach ein kurzes Quiz.
-        // In GESCHICHTE.quiz steht die richtige Antwort jeweils zuerst; angezeigt wird gemischt.
-        const lektionBox = document.getElementById('s3-lektion');
-        const KARTEN = GESCHICHTE.karten, QUIZ = GESCHICHTE.quiz;
-        const lektionKopf = (de) => `
-            <div class="metro-kopf"><span class="lektion-symbol">📜</span>
-              <div><span class="ru">Уро́к исто́рии</span><span class="de">${de}</span></div>
-              <button class="s3-knopf lektion-zu" title="Zurück auf den Roten Platz">✕</button></div>`;
-        function lektionSchliessen() {
-            Stimmen.stop();
-            lektionBox.hidden = true; lektionBox.innerHTML = ''; pause = false;
-        }
-        function lektionOeffnen() {
-            pause = true; tasten.clear(); speichern();
-            lektionBox.hidden = false;
-            lektionKarte(0);
-        }
-        function lektionKarte(i) {
-            const k = KARTEN[i];
-            lektionBox.innerHTML = `
-              <div class="metro-tafel lektion">
-                ${lektionKopf(`Geschichtsstunde am Lenin-Mausoleum · ${i + 1} von ${KARTEN.length}`)}
-                <div class="lektion-zeit">${KARTEN.map((x, j) => `<button class="${j === i ? 'an' : j < i ? 'war' : ''}" data-j="${j}">${x.jahr}</button>`).join('')}</div>
-                <div class="lektion-karte">
-                  <div class="lektion-jahr">${k.jahr === 'Name' ? 'Кра́сная пло́щадь' : k.jahr === 'Heute' ? 'Сего́дня' : k.jahr}</div>
-                  <div class="lektion-satz"><span class="ru"></span><button class="hilfe-knopf" title="Nochmal hören">🔊</button></div>
-                  <div class="lektion-de">${k.de}</div>
-                  <p class="lektion-info">${k.info}</p>
-                </div>
-                <div class="lektion-knoepfe">
-                  <button class="knopf-zweit" data-geh="${i - 1}" ${i ? '' : 'disabled'}>← Zurück</button>
-                  <button class="knopf-haupt" data-geh="${i + 1}">${i < KARTEN.length - 1 ? 'Weiter' : 'Zum Quiz'} <span>→</span></button>
-                </div>
-              </div>`;
-            const satz = lektionBox.querySelector('.lektion-satz');
-            G.satz(satz.querySelector('.ru'), k.ru, { anker: satz, de: k.de });
-            satz.querySelector('.hilfe-knopf').addEventListener('click', () => Stimmen.sage(k.ru));
-            lektionBox.querySelector('.lektion-zu').addEventListener('click', lektionSchliessen);
-            lektionBox.querySelectorAll('.lektion-zeit button').forEach(b => b.addEventListener('click', () => lektionKarte(+b.dataset.j)));
-            lektionBox.querySelectorAll('[data-geh]').forEach(b => b.addEventListener('click', () => {
-                const j = +b.dataset.geh;
-                if (j >= KARTEN.length) lektionQuiz(0, 0); else lektionKarte(j);
-            }));
-            Stimmen.sage(k.ru);
-        }
-        function lektionQuiz(q, punkte) {
-            const f = QUIZ[q], richtig = f.optionen[0];
-            const deVon = (o) => (f.optionen_de || [])[f.optionen.indexOf(o)] || G.satzDe(o);   // Übersetzung der gewählten Antwort
-            let erster = true;
-            lektionBox.innerHTML = `
-              <div class="metro-tafel lektion">
-                ${lektionKopf(`Quiz · Frage ${q + 1} von ${QUIZ.length}`)}
-                <div class="lektion-karte">
-                  <div class="lektion-satz"><span class="ru"></span><button class="hilfe-knopf" title="Nochmal hören">🔊</button></div>
-                  <div class="lektion-de">${f.de}</div>
-                  <div class="lektion-optionen">${G.mischen([...f.optionen]).map(o => `<button class="lektion-option" data-o="${G.esc(o)}">${G.esc(o)}</button>`).join('')}</div>
-                  <div class="lektion-rueck" hidden></div>
-                </div>
-                <div class="lektion-knoepfe"><span></span><button class="knopf-haupt" id="lektion-weiter" hidden>${q < QUIZ.length - 1 ? 'Nächste Frage' : 'Ergebnis'} <span>→</span></button></div>
-              </div>`;
-            const satz = lektionBox.querySelector('.lektion-satz');
-            G.satz(satz.querySelector('.ru'), f.ru, { anker: satz, de: f.de });
-            satz.querySelector('.hilfe-knopf').addEventListener('click', () => Stimmen.sage(f.ru));
-            lektionBox.querySelector('.lektion-zu').addEventListener('click', lektionSchliessen);
-            const rueck = lektionBox.querySelector('.lektion-rueck'), weiter = document.getElementById('lektion-weiter');
-            lektionBox.querySelectorAll('.lektion-option').forEach(b => b.addEventListener('click', () => {
-                if (b.disabled) return;
-                if (b.dataset.o === richtig) {
-                    if (erster) punkte++;
-                    b.classList.add('gut');
-                    lektionBox.querySelectorAll('.lektion-option').forEach(x => { x.disabled = true; });
-                    rueck.hidden = false; rueck.className = 'lektion-rueck gut';
-                    rueck.innerHTML = G.hinweisHtml(`✓ Richtig!${f.erkl ? ' ' + f.erkl : ''}`, b.dataset.o, deVon(b.dataset.o));
-                    Stimmen.sage(`Пра́вильно! ${richtig}.`);
-                    weiter.hidden = false; weiter.focus();
-                } else {
-                    erster = false;
-                    b.classList.add('falsch'); b.disabled = true;
-                    rueck.hidden = false; rueck.className = 'lektion-rueck falsch';
-                    rueck.innerHTML = G.hinweisHtml('Nicht ganz – schau noch einmal in die Zeitleiste oben, dann versuch es nochmal.', b.dataset.o, deVon(b.dataset.o));
-                }
-            }));
-            weiter.addEventListener('click', () => (q < QUIZ.length - 1 ? lektionQuiz(q + 1, punkte) : lektionEnde(punkte)));
-            Stimmen.sage(f.ru);
-        }
-        function lektionEnde(punkte) {
-            const n = QUIZ.length, sterne = punkte === n ? 3 : punkte >= n - 1 ? 2 : 1;
-            const alt = st.geschichte || {};
-            st.geschichte = { beste: Math.max(alt.beste || 0, punkte), von: n };
-            speichern();
-            const lob = sterne === 3 ? 'Отли́чно!' : sterne === 2 ? 'Хорошо́!' : 'Непло́хо!';
-            lektionBox.innerHTML = `
-              <div class="metro-tafel lektion">
-                ${lektionKopf('Geschichtsstunde geschafft')}
-                <div class="lektion-karte lektion-ende">
-                  <div class="sterne">${G.sterne(sterne)}</div>
-                  <div class="lektion-jahr">${lob}</div>
-                  <div class="lektion-de">${punkte} von ${n} Fragen beim ersten Versuch richtig${st.geschichte.beste > punkte ? ` · Bestes Ergebnis: ${st.geschichte.beste} von ${n}` : ''}.</div>
-                </div>
-                <div class="lektion-knoepfe">
-                  <button class="knopf-zweit" id="lektion-nochmal">↻ Nochmal lesen</button>
-                  <button class="knopf-haupt" id="lektion-platz">Zurück auf den Platz <span>→</span></button>
-                </div>
-              </div>`;
-            Stimmen.sage(lob);
-            lektionBox.querySelector('.lektion-zu').addEventListener('click', lektionSchliessen);
-            document.getElementById('lektion-nochmal').addEventListener('click', () => lektionKarte(0));
-            document.getElementById('lektion-platz').addEventListener('click', lektionSchliessen);
-        }
-
         // ---------------- Bild für Bild ----------------
         function groesse() {
             const r = buehne.getBoundingClientRect();
@@ -1983,7 +1849,7 @@
                 letzteTuer = tuer;
                 tuerBox.hidden = !tuer;
                 if (tuer) {
-                    tuerBox.innerHTML = `<span class="ru">${G.esc(tuer.titel.ru)}</span><span class="de">${G.esc(tuer.titel.de)}</span><span class="los">${tuer.metro ? '⏎ Hinunter zur Metro' : tuer.lektion ? '⏎ Geschichtsstunde' : '⏎ Hineingehen'}</span>`;
+                    tuerBox.innerHTML = `<span class="ru">${G.esc(tuer.titel.ru)}</span><span class="de">${G.esc(tuer.titel.de)}</span><span class="los">${tuer.metro ? '⏎ Hinunter zur Metro' : '⏎ Hineingehen'}</span>`;
                     Stimmen.sage(`Э́то ${tuer.titel.ru}.`);
                 }
             }

@@ -1050,6 +1050,12 @@
             korb(inhaltKorb, liste) { if (plan.korb) { plan.korb(inhaltKorb, liste); fordere(); } },
             aktion(name, daten) { return plan.aktion ? plan.aktion(name, daten) : undefined; },
             geheZu,
+            // Wartet, bis der Weg zu Ende ist (oder der Nutzer selbst steuert); nach `hoechstens` Sekunden steht man einfach dort
+            async angekommen(ort, hoechstens = 7) {
+                const bis = performance.now() + hoechstens * 1000;
+                while (!aus && weg && performance.now() < bis) await new Promise(r => setTimeout(r, 60));
+                if (!aus && weg && ort) geheZu(ort, true);
+            },
             fuehreZu,
             // für Tests und Messungen
             info: () => ({ aufrufe: renderer.info.render.calls, dreiecke: renderer.info.render.triangles, guete, x: s.x, z: s.z, dreh: s.dreh, neig: s.neig }),

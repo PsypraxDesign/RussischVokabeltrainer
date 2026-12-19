@@ -1,0 +1,32 @@
+# Film „Die Taufe der Rus“ (988) – Texte; die Bilder dazu: module/mavzoley/filme/kreshchenie.js (gleiche Szenen-ids)
+FILM = dict(
+  id="kreshchenie", jahr="988", ru="Креще́ние Руси́", de="Die Taufe der Rus",
+  szenen=[
+    dict(id="perun", jahr="vor 988", ru="Ра́ньше славя́не ве́рили в Перу́на. Перу́н — бог гро́ма.",
+         de="Früher glaubten die Slawen an Perun. Perun ist der Gott des Donners.",
+         info="Die Ostslawen verehrten viele Götter der Natur. Perun, der Gott von Donner und Blitz, war der Gott des Fürsten und seiner Krieger. Die Chronik erzählt, Fürst Wladimir habe in Kiew hölzerne Götterbilder aufstellen lassen, Perun mit silbernem Kopf und goldenem Schnurrbart. Ра́ньше heißt „früher“, ве́рить в + Akkusativ „an etwas glauben“."),
+    dict(id="vybor", jahr="987", ru="Ле́топись расска́зывает: князь Влади́мир выбира́л ве́ру.",
+         de="Die Chronik erzählt: Fürst Wladimir wählte einen Glauben.",
+         info="Nach der Chronik kamen Gesandte des Islams, des Judentums, des lateinischen Christentums und des byzantinischen Christentums zu Wladimir. Die Gesandten, die in Konstantinopel den Gottesdienst erlebt hatten, berichteten, sie hätten nicht gewusst, ob sie im Himmel oder auf der Erde seien. Das ist eine Erzählung, kein Protokoll: Politik spielte eine große Rolle, denn Wladimir heiratete auch eine Schwester des byzantinischen Kaisers. выбира́л steht im „dauernden“ Aspekt: er war beim Auswählen – er prüfte."),
+    dict(id="kreshchenie", jahr="988", ru="В 988 году́ жи́тели Ки́ева крести́лись в Днепре́.",
+         de="Im Jahr 988 ließen sich die Einwohner Kiews im Dnepr taufen.",
+         info="So berichtet die Chronik von der Massentaufe in Kiew. Das Jahr 988 ist das traditionelle Datum (manche Forscher nennen 987 oder 989). Die Götterbilder wurden zerstört; nicht alle Menschen waren freiwillig dabei, und in manchen Gegenden, etwa in Nowgorod, gab es Widerstand. Die Taufe band die Rus an das orthodoxe Christentum von Byzanz. крести́ться heißt „sich taufen lassen“ (-ся = an sich selbst)."),
+    dict(id="sofiya", jahr="1037", ru="Яросла́в Му́дрый постро́ил в Ки́еве большо́й собо́р.",
+         de="Jaroslaw der Weise baute in Kiew eine große Kathedrale.",
+         info="Gemeint ist die Sophienkathedrale (Софи́йский собо́р), nach der Chronik 1037 begonnen (manche Forscher datieren früher) und innen mit Mosaiken und Fresken geschmückt; sie steht noch heute. Schon Wladimir hatte um 990 in Kiew die erste Steinkirche der Rus bauen lassen (die Zehntkirche, Десяти́нная це́рковь). Jaroslaw ließ auch Gesetze aufschreiben und Bücher übersetzen, daher „der Weise“. Eine Zeichnung zeigt ihn mit dem Modell der Kirche – so malte man Stifter auf Ikonen."),
+    dict(id="bukvy", jahr="11. Jh.", ru="Мона́хи писа́ли кни́ги кири́ллицей.",
+         de="Die Mönche schrieben Bücher in kyrillischer Schrift.",
+         info="Mit dem Christentum kamen die Kirchenbücher und die kirchenslawische Schriftsprache in die Rus. Die Brüder Kyrill und Method hatten im 9. Jahrhundert für die Slawen eine erste Schrift (die Glagoliza) entwickelt; ihre Schüler schufen später im Bulgarischen Reich, nach griechischem Vorbild, das kyrillische Alphabet, das du heute noch liest. Die ersten Buchstaben hießen аз, бу́ки, ве́ди – daher „Alphabet“ auf Russisch: а́збука. кири́ллицей steht im Instrumental: „mit der Kyrilliza, in Kyrilliza“."),
+  ],
+  fragen=[
+    dict(ru="В како́м году́ киевля́не крести́лись в Днепре́?", de="In welchem Jahr ließen sich die Kiewer im Dnepr taufen?", richtig=("в 988 году́", "im Jahr 988"),
+         falsch=[("в 862 году́", "im Jahr 862", "862 kam nach der Chronik Rjurik nach Nowgorod – das war der Beginn der Rus-Geschichte, nicht die Taufe."),
+                 ("в 1237 году́", "im Jahr 1237", "1237 griffen die Mongolen die Rus an – das ist eine viel spätere Geschichte.")]),
+    dict(ru="Кто тако́й Перу́н?", de="Wer ist Perun?", richtig=("бог гро́ма", "der Gott des Donners"),
+         falsch=[("князь Ки́ева", "ein Fürst von Kiew", "Der Fürst von Kiew hieß Wladimir; Perun war einer der alten Götter."),
+                 ("мона́х", "ein Mönch", "Die Mönche schrieben Bücher, nachdem die Rus getauft war; Perun gehört zur Zeit davor.")]),
+    dict(ru="Что де́лали мона́хи?", de="Was taten die Mönche?", richtig=("писа́ли кни́ги", "Sie schrieben Bücher."),
+         falsch=[("стро́или корабли́", "Sie bauten Schiffe.", "Im Film schreiben die Mönche; Schiffe bauten die Händler und Krieger der Rus."),
+                 ("продава́ли мех", "Sie verkauften Pelze.", "Pelze verkauften die Händler auf dem Markt (siehe Film über die Kiewer Rus).")]),
+  ],
+)

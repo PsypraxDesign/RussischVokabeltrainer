@@ -1130,44 +1130,6 @@ body[data-ansicht="stadt3d"] { overflow: hidden; }
     .metro-tunnel.faehrt .metro-wand, .metro-tunnel.faehrt .metro-zug { animation: none; }
 }
 
-/* Geschichtsstunde am Lenin-Mausoleum: Zeitleiste, Satzkarte, Quiz */
-.metro-tafel.lektion { width: min(680px, 100%); }
-.lektion-symbol { flex: none; width: 52px; height: 52px; display: grid; place-items: center; border-radius: 50%; background: #7a2620; font-size: 26px; }
-.lektion .metro-kopf > div { flex: 1; min-width: 0; }
-.lektion-zu { flex: none; padding: 8px 12px; }
-.lektion-zeit { display: flex; gap: 4px; overflow-x: auto; padding-bottom: 2px; }
-.lektion-zeit button {
-    flex: 1 0 auto; padding: 7px 10px; border: 0; border-radius: 10px; cursor: pointer;
-    background: var(--grau-hell); color: var(--tinte); font: 700 13px var(--schrift-ui); position: relative;
-}
-.lektion-zeit button.war { background: #e9cfc9; color: #7a2620; }
-.lektion-zeit button.an { background: #7a2620; color: #fff; }
-.lektion-karte { display: flex; flex-direction: column; gap: 8px; padding: 16px 18px; border-radius: 16px; background: #fff; box-shadow: inset 0 0 0 1.5px var(--grau-hell); animation: rein .35s var(--feder); }
-.lektion-jahr { font: 700 30px var(--schrift-ru); color: #7a2620; line-height: 1.1; }
-.lektion-satz { display: flex; align-items: flex-start; gap: 10px; }
-.lektion-satz .ru { flex: 1; font: 700 21px/1.4 var(--schrift-ru); color: var(--malachit); }
-.lektion-de { font-size: 15px; color: var(--tinte); }
-.lektion-info { margin: 4px 0 0; padding-top: 8px; border-top: 1px dashed var(--grau-hell); font-size: 14px; line-height: 1.5; color: var(--grau); }
-.lektion-knoepfe { display: flex; justify-content: space-between; gap: 10px; }
-.lektion-optionen { display: grid; gap: 8px; margin-top: 6px; }
-.lektion-option {
-    padding: 12px 16px; border: 2px solid var(--grau-hell); border-radius: 12px; background: var(--papier); cursor: pointer;
-    text-align: left; font: 700 18px var(--schrift-ru); color: var(--tinte); transition: transform .2s var(--feder), border-color .2s;
-}
-.lektion-option:hover:not(:disabled) { transform: translateY(-1px); border-color: #7a2620; }
-.lektion-option.gut { border-color: #3f8f5f; background: #e6f3ea; color: #24603c; }
-.lektion-option.falsch { border-color: #c8553d; background: #fbe9e5; color: #9b3a28; text-decoration: line-through; }
-.lektion-option:disabled { cursor: default; }
-.lektion-rueck { padding: 10px 14px; border-radius: 12px; font-size: 14.5px; }
-.lektion-rueck.gut { background: #e6f3ea; color: #24603c; }
-.lektion-rueck.falsch { background: #fbe9e5; color: #9b3a28; }
-.lektion-rueck[hidden] { display: none; }
-.lektion-ende { align-items: center; text-align: center; padding: 26px 18px; }
-@media (max-width: 720px) {
-    .lektion-satz .ru { font-size: 18px; }
-    .lektion-jahr { font-size: 24px; }
-}
-
 /* Mathe: Kreidetafel mit Aufgabe und Bildern */
 .rechen-tafel { display: flex; flex-direction: column; align-items: center; min-height: 58%; }
 .rechen-tafel .at-kopf { align-self: stretch; }
@@ -1531,4 +1493,90 @@ body[data-ansicht="stadt3d"] { overflow: hidden; }
 @media (max-width: 460px) {
     .np-buehne { grid-template-columns: minmax(0, 1fr); }
     .np-puppe { width: 190px; margin: 0 auto; }
+}
+
+/* ------------------------------------------------------------------ Kino (Lenin-Mausoleum, bausteine/kino.js) */
+/* Programm: Zeitleiste wie ein Filmstreifen, rechts Sterne */
+.tafel-kopf.kn-kopf { display: block; }
+.kn-kopf .kn-jahr { display: block; font: 800 34px/1 var(--schrift-titel); color: var(--akzent); margin-bottom: 4px; }
+.kn-start { background: var(--akzent); box-shadow: 0 3px 0 rgba(0, 0, 0, .35); justify-content: flex-start; }
+.kn-start:hover, .kn-start:active { box-shadow: 0 3px 0 rgba(0, 0, 0, .35); }
+.kn-dreieck { font-size: 14px; }
+.kn-start-text { font-weight: 700; text-align: left; }
+.kn-start-text .ru { font: 700 17px var(--schrift-ru); }
+.kn-programm { list-style: none; margin: 14px 0 0; padding: 2px 4px 2px 0; max-height: min(52vh, 560px); overflow-y: auto; position: relative; }
+.kn-programm button {
+    display: grid; grid-template-columns: 58px minmax(0, 1fr) auto; align-items: center; gap: 10px; width: 100%; cursor: pointer;
+    padding: 7px 10px 7px 0; border: 0; background: none; text-align: left; border-radius: 10px; color: var(--tinte);
+}
+.kn-programm button:hover { background: var(--creme); }
+.kn-programm .kn-jahr { position: relative; align-self: stretch; display: grid; align-items: center; padding-right: 13px; justify-items: end; font: 700 14.5px var(--schrift-titel); color: var(--grau); }
+.kn-programm .kn-jahr::before { content: ''; position: absolute; right: 2px; top: -7px; bottom: -7px; width: 2px; background: var(--grau-hell); }
+.kn-programm .kn-jahr::after { content: ''; position: absolute; right: -2px; top: 50%; width: 10px; height: 10px; margin-top: -5px; border-radius: 50%; background: var(--papier); box-shadow: inset 0 0 0 2px var(--grau); }
+.kn-programm li:first-child .kn-jahr::before { top: 50%; } .kn-programm li:last-child .kn-jahr::before { bottom: 50%; }
+.kn-programm .gesehen .kn-jahr::after { background: var(--messing); box-shadow: none; }
+.kn-programm .naechster .kn-jahr { color: var(--akzent); }
+.kn-programm .naechster .kn-jahr::after { background: var(--akzent); box-shadow: 0 0 0 4px rgba(122, 38, 32, .16); }
+.kn-titel .ru { display: block; font: 700 16px/1.25 var(--schrift-ru); }
+.kn-titel .de { display: block; font-size: 12.5px; color: var(--grau); }
+.kn-stand { font-size: 12px; color: var(--grau); letter-spacing: 1px; }
+.gesehen .kn-stand { color: var(--messing-tief); }
+.kn-zaehler { margin-top: 10px; font-size: 13px; color: var(--grau); text-align: right; }
+/* Während des Films */
+.kn-info { padding: 14px 16px; border-radius: 14px; background: #fff; box-shadow: inset 0 0 0 1px var(--grau-hell); min-height: 128px; }
+.kn-info.rein { animation: rein .4s var(--sanft); }
+.kn-info p { margin: 6px 0 0; font-size: 15px; line-height: 1.5; }
+.kn-info-kopf { display: flex; align-items: baseline; gap: 10px; font-size: 13px; color: var(--grau); }
+.kn-info-kopf b { font: 800 20px var(--schrift-titel); color: var(--akzent); }
+.kn-szenen { list-style: none; counter-reset: sz; margin: 14px 0 0; padding: 0; }
+.kn-szenen button { display: flex; gap: 10px; width: 100%; padding: 6px 8px; border: 0; background: none; border-radius: 9px; cursor: pointer; text-align: left; color: var(--grau); }
+.kn-szenen button::before { counter-increment: sz; content: counter(sz); flex: none; width: 21px; height: 21px; display: grid; place-items: center; border-radius: 6px; background: var(--grau-hell); font: 700 12px var(--schrift-ui); color: var(--tinte); }
+.kn-szenen .ru { font: 400 15px/1.4 var(--schrift-ru); }
+.kn-szenen button:hover { background: var(--creme); }
+.kn-szenen .war button::before { background: #e9cfc9; }
+.kn-szenen .jetzt button { color: var(--tinte); }
+.kn-szenen .jetzt button::before { background: var(--akzent); color: #fff; }
+.kn-szenen .jetzt .ru { font-weight: 700; }
+.kn-optionen { grid-template-columns: 1fr; }
+.kn-optionen .antwort { text-align: left; }
+.kn-ok-de { font-size: 16px; }
+/* Leinwand ohne 3D-Raum und als großes Bild */
+.kn-flaeche { position: absolute; inset: 0; z-index: 4; background: #0c0908; display: grid; align-items: start; }
+.kn-flaeche[hidden], .kn-voll[hidden] { display: none; }
+.kn-flaeche canvas { display: block; width: 100%; height: auto; }
+.kn-voll { position: fixed; inset: 0; z-index: 60; background: #060404; display: grid; place-items: center; }
+.kn-voll canvas { display: block; max-width: 100vw; max-height: 100vh; width: min(100vw, calc(100vh * 16 / 9)); height: auto; }
+body.kino-gross { overflow: hidden; }
+/* Untertitelband */
+.kn-band { position: absolute; z-index: 6; left: 12px; right: 12px; bottom: 10px; display: flex; flex-direction: column; align-items: center; gap: 8px; color: #fff; }
+.kn-band[hidden], .kn-text[hidden], .kn-text [hidden] { display: none; }
+.kn-text { max-width: min(860px, 96%); padding: 8px 20px 10px; border-radius: 10px; background: rgba(8, 6, 6, .78); text-align: center; }
+.kn-text.auf { animation: ds-rein .3s var(--sanft); }
+.kn-text .ru { display: block; font: 700 22px/1.35 var(--schrift-ru); }
+.kn-text .de { display: block; font: 600 15.5px/1.4 var(--schrift-ui); color: #f0cf86; }
+.kn-text .ru[hidden] + .de { font-size: 19px; }
+.kn-text .wort:hover, .kn-text .wort.aktiv, .kn-text .gram-stelle:hover, .kn-text .gram-stelle.aktiv { color: var(--tinte); }
+.kn-leiste { display: flex; align-items: center; gap: 5px; width: min(860px, 100%); padding: 5px; border-radius: 12px; background: rgba(8, 6, 6, .78); }
+.kn-leiste button { flex: none; min-width: 34px; height: 34px; padding: 0 9px; border: 0; border-radius: 9px; background: rgba(255, 255, 255, .1); color: #fff; font: 700 12.5px var(--schrift-ui); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 5px; }
+.kn-leiste button:hover { background: rgba(255, 255, 255, .24); }
+.kn-leiste button:focus-visible { outline: 2px solid #f0cf86; outline-offset: 1px; }
+.kn-leiste .kn-pause { min-width: 44px; background: #a5352a; font-size: 14px; }
+.kn-leiste .kn-pause.an { background: #f0cf86; color: #1c1210; }
+.kn-leiste .kn-sprache { color: #c9c0b6; }
+.kn-leiste .kn-sprache .flagge { margin-right: 2px; opacity: .5; }
+.kn-leiste .kn-sprache.an { background: #f0cf86; color: #1c1210; } .kn-leiste .kn-sprache.an .flagge { opacity: 1; }
+.kn-lauf { flex: 1; min-width: 30px; display: flex; gap: 4px; margin: 0 8px; }
+.kn-lauf i { flex: 1; height: 4px; border-radius: 2px; background: rgba(255, 255, 255, .22); overflow: hidden; }
+.kn-lauf b { display: block; height: 100%; background: #f0cf86; transform-origin: 0 50%; transform: scaleX(0); }
+.kn-gram { width: min(860px, 100%); max-height: 300px; overflow: auto; margin: 0; text-align: left; color: var(--tinte); }
+.kn-voll .kn-band { bottom: 22px; }
+.kn-voll .kn-text .ru { font-size: clamp(24px, 2.3vw, 36px); }
+.kn-voll .kn-text .de { font-size: clamp(17px, 1.5vw, 23px); }
+.kn-voll .kn-text { max-width: min(1200px, 92%); }
+/* Solange der Film läuft, stören Pfeile, Orte und Schilder im Saal */
+.kino-laeuft .r3-steuer, .kino-laeuft .r3-orte, .kino-laeuft .r3-schilder, .kino-laeuft .r3-knoepfe, .kino-laeuft .r3-hilfe, .kino-laeuft .zu-3d { visibility: hidden; }
+@media (max-width: 720px) {
+    .kn-text .ru { font-size: 17px; } .kn-text .de { font-size: 13.5px; }
+    .kn-sprache, .kn-wort { font-size: 0 !important; } .kn-lauf { display: none; } .kn-leiste { justify-content: space-between; }
+    .kn-programm { max-height: none; }
 }

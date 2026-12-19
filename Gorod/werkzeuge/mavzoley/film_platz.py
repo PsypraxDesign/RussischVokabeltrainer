@@ -1,0 +1,33 @@
+# Bonusfilm: der Rote Platz und das Mausoleum selbst (bis 12/2026 die „Geschichtsstunde“ auf dem Platz)
+FILM = dict(
+  id="platz", jahr="★", ru="Кра́сная пло́щадь и мавзоле́й", de="Der Rote Platz und das Mausoleum",
+  szenen=[
+    dict(id="name", ru="Ра́ньше сло́во «кра́сный» зна́чило «краси́вый».", de="Früher bedeutete das Wort „rot“ (кра́сный) „schön“.",
+         info="Der Rote Platz ist also eigentlich der „schöne Platz“ – der Name ist viel älter als die Sowjetunion. Heute heißt schön краси́вый."),
+    dict(id="holz", jahr="1924", ru="Ле́нин у́мер в 1924 году́. На пло́щади постро́или мавзоле́й из де́рева.",
+         de="Lenin starb 1924. Auf dem Platz baute man ein Mausoleum aus Holz.",
+         info="Lenin starb am 21. Januar 1924. Sein Leichnam wurde einbalsamiert – gegen den Wunsch seiner Frau Nadeschda Krupskaja. постро́или ohne Subjekt heißt „man baute“."),
+    dict(id="stein", jahr="1930", ru="В 1930 году́ постро́или но́вый мавзоле́й из ка́мня.", de="1930 baute man ein neues Mausoleum aus Stein.",
+         info="Der Architekt Alexej Schtschussew entwarf die Stufenpyramide aus rotem Granit und dunklem Labradorit. из + Genitiv nennt das Material: из де́рева, из ка́мня."),
+    dict(id="parad", jahr="1945", ru="24 ию́ня 1945 го́да на Кра́сной пло́щади был Пара́д Побе́ды.", de="Am 24. Juni 1945 fand auf dem Roten Platz die Siegesparade statt.",
+         info="Es regnete. Die Staatsführung stand auf der Tribüne des Mausoleums, Soldaten warfen davor erbeutete deutsche Fahnen nieder."),
+    dict(id="flagge", jahr="1991", ru="В 1991 году́ СССР распа́лся, но мавзоле́й оста́лся.", de="1991 zerfiel die UdSSR, aber das Mausoleum blieb.",
+         info="Über dem Kreml wehte nun die weiß-blau-rote Fahne. Bis heute wird gestritten, ob man Lenin begraben soll."),
+    dict(id="heute", jahr="Heute", ru="Сего́дня вход в мавзоле́й беспла́тный, но фотографи́ровать там нельзя́.", de="Heute ist der Eintritt ins Mausoleum kostenlos, aber fotografieren darf man dort nicht.",
+         info="нельзя́ + Infinitiv = man darf nicht. Das Gebäude wird restauriert und ist deshalb nicht immer geöffnet. Dahinter, an der Kremlmauer, liegen Gräber und Urnen, zum Beispiel die von Juri Gagarin."),
+  ],
+  fragen=[
+    dict(ru="Что ра́ньше зна́чило сло́во «кра́сный»?", de="Was bedeutete das Wort „кра́сный“ früher?", richtig=("краси́вый", "schön"),
+         falsch=[("большо́й", "groß", "Der Platz ist groß, aber das bedeutete das Wort nie. Denk an ein Wort, das fast gleich klingt."),
+                 ("ста́рый", "alt", "Alt ist der Platz wirklich, aber кра́сный hatte eine andere Bedeutung – sie klingt ganz ähnlich.")]),
+    dict(ru="Когда́ у́мер Ле́нин?", de="Wann starb Lenin?", richtig=("в 1924 году́", "im Jahr 1924"),
+         falsch=[("в 1917 году́", "im Jahr 1917", "1917 war die Revolution – da kam Lenin an die Macht."),
+                 ("в 1945 году́", "im Jahr 1945", "1945 war die Siegesparade auf dem Roten Platz.")]),
+    dict(ru="Из чего́ постро́или мавзоле́й в 1930 году́?", de="Woraus baute man 1930 das Mausoleum?", richtig=("из ка́мня", "aus Stein"),
+         falsch=[("из де́рева", "aus Holz", "Aus Holz war das erste Mausoleum von 1924."),
+                 ("из стекла́", "aus Glas", "Aus Glas ist nur der Sarkophag im Inneren.")]),
+    dict(ru="Что бы́ло на Кра́сной пло́щади 24 ию́ня 1945 го́да?", de="Was fand am 24. Juni 1945 auf dem Roten Platz statt?", richtig=("Пара́д Побе́ды", "die Siegesparade"),
+         falsch=[("револю́ция", "die Revolution", "Die Revolution war 1917, vor allem in Petrograd (Sankt Petersburg)."),
+                 ("конце́рт", "ein Konzert", "Konzerte gibt es dort heute manchmal – 1945 feierte man das Ende des Krieges.")]),
+  ],
+)

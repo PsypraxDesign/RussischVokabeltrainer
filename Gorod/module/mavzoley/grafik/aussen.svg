@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 320" role="img" aria-label="Das Lenin-Mausoleum, Stufenpyramide aus rotem Granit und schwarzem Labradorit">
+  <defs>
+    <linearGradient id="mav-rot" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a23a2c"/><stop offset=".55" stop-color="#8b2d25"/><stop offset="1" stop-color="#5e1c18"/></linearGradient>
+    <linearGradient id="mav-rotd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a2620"/><stop offset="1" stop-color="#5a1a16"/></linearGradient>
+    <linearGradient id="mav-schwarz" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a2f3c"/><stop offset=".5" stop-color="#14171f"/><stop offset="1" stop-color="#252a38"/></linearGradient>
+    <linearGradient id="mav-stufe" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b4513f"/><stop offset="1" stop-color="#8b2d25"/></linearGradient>
+    <linearGradient id="mav-dach" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8c1b4"/><stop offset="1" stop-color="#9c9588"/></linearGradient>
+  </defs>
+  <!-- Kremlmauer-Hintergrund im Schatten -->
+  <rect x="0" y="236" width="270" height="84" fill="#6a2a20" opacity=".35"/>
+  <!-- Sockel und Stufen -->
+  <rect x="14" y="278" width="242" height="22" fill="#4a1612"/>
+  <path d="M14 278 H256 V294 H14 Z" fill="url(#mav-rotd)"/>
+  <!-- unterer Block mit schwarzem Band -->
+  <rect x="24" y="214" width="222" height="66" fill="url(#mav-rot)"/>
+  <rect x="24" y="214" width="222" height="8" fill="url(#mav-stufe)"/>
+  <rect x="24" y="228" width="222" height="14" fill="url(#mav-schwarz)"/>
+  <path d="M24 245 H246" stroke="#b9965a" stroke-width="1"/>
+  <!-- zweite Stufe -->
+  <rect x="48" y="170" width="174" height="46" fill="url(#mav-rot)"/>
+  <rect x="48" y="170" width="174" height="6" fill="url(#mav-stufe)"/>
+  <rect x="48" y="188" width="174" height="10" fill="url(#mav-schwarz)"/>
+  <!-- dritte Stufe -->
+  <rect x="72" y="132" width="126" height="40" fill="url(#mav-rot)"/>
+  <rect x="72" y="132" width="126" height="6" fill="url(#mav-stufe)"/>
+  <rect x="72" y="148" width="126" height="9" fill="url(#mav-schwarz)"/>
+  <!-- vierte Stufe -->
+  <rect x="96" y="100" width="78" height="34" fill="url(#mav-rot)"/>
+  <rect x="96" y="100" width="78" height="6" fill="url(#mav-stufe)"/>
+  <rect x="96" y="114" width="78" height="8" fill="url(#mav-schwarz)"/>
+  <!-- Tribüne oben: Säulenreihe und Dach -->
+  <rect x="86" y="64" width="98" height="38" fill="#20232c"/>
+  <g fill="#b7b0a2">
+    <rect x="92" y="70" width="6" height="30"/><rect x="106" y="70" width="6" height="30"/><rect x="120" y="70" width="6" height="30"/><rect x="134" y="70" width="6" height="30"/>
+    <rect x="148" y="70" width="6" height="30"/><rect x="162" y="70" width="6" height="30"/><rect x="176" y="70" width="6" height="30"/>
+  </g>
+  <rect x="82" y="58" width="106" height="9" fill="url(#mav-dach)"/>
+  <rect x="82" y="66" width="106" height="2" fill="#6e675a"/>
+  <!-- Aufschrift ЛЕНИН auf dem schwarzen Band -->
+  <rect x="86" y="214" width="98" height="30" fill="#0e1016" stroke="#b9965a" stroke-width="1.5"/>
+  <text x="135" y="236" text-anchor="middle" font-family="'PT Serif', Georgia, serif" font-size="22" font-weight="700" letter-spacing="3" fill="#e8d6a8">ЛЕНИН</text>
+  <!-- Eingang: Bronzetür in dunklem Portal -->
+  <rect x="116" y="250" width="38" height="46" fill="#0e1016"/>
+  <rect x="120" y="254" width="30" height="42" fill="#5a3d22"/>
+  <path d="M135 254 V296" stroke="#c19a4a" stroke-width="1.5"/>
+  <rect x="124" y="260" width="9" height="14" fill="#3d2c17"/><rect x="137" y="260" width="9" height="14" fill="#3d2c17"/>
+  <rect x="124" y="278" width="9" height="14" fill="#3d2c17"/><rect x="137" y="278" width="9" height="14" fill="#3d2c17"/>
+  <!-- zwei Wachposten am Eingang -->
+  <g fill="#59634f"><rect x="100" y="270" width="8" height="26" rx="2"/><rect x="162" y="270" width="8" height="26" rx="2"/></g>
+  <g fill="#dcae8a"><circle cx="104" cy="267" r="3.4"/><circle cx="166" cy="267" r="3.4"/></g>
+  <g fill="#a8191d"><rect x="101" y="263" width="6" height="1.8"/><rect x="163" y="263" width="6" height="1.8"/></g>
+  <!-- Pflaster -->
+  <rect x="0" y="298" width="270" height="22" fill="#9a8a78"/>
+  <g stroke="#6e5f50" stroke-width=".8" opacity=".6"><path d="M0 306 H270 M0 314 H270"/><path d="M20 298 V320 M60 298 V320 M100 298 V320 M140 298 V320 M180 298 V320 M220 298 V320 M260 298 V320"/></g>
+</svg>

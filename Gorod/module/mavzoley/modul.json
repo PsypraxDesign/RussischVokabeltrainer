@@ -1,0 +1,31 @@
+{
+  "titel": {
+    "ru": "мавзоле́й Ле́нина",
+    "de": "Lenin-Mausoleum"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в мавзоле́й.",
+  "satz_hin_de": "Ich gehe ins Mausoleum.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "kino"
+  ],
+  "stufen_titel": {
+    "entdecken": "Entdecken",
+    "hoeren": "Hören & Zeigen",
+    "kino": "Kino: Geschichte Russlands"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🎞️",
+      "text": "Der Filmvorführer legt die Rolle ein …"
+    }
+  },
+  "in_stadt": false,
+  "farbe": "#7a2620",
+  "breite": 270
+}

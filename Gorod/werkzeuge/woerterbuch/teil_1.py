@@ -491,7 +491,7 @@ EINTRAEGE = {
     "истории": ("исто́рия", "die Geschichte", "Nomen f, Genitiv Sg. – уро́к исто́рии = Geschichtsstunde"),
     "исторический": ("истори́ческий", "historisch, Geschichts-", "Adjektiv, m Nominativ Sg."),
     "история": ("исто́рия", "die Geschichte", "Nomen f, Nominativ Sg."),
-    "итого": ("ито́го", "insgesamt, Summe", "Adverb"),
+    "итого": ("итого́", "insgesamt, Summe", "Adverb"),
     "их": ("они́", "sie; ihrer; ihr", "Personalpronomen, Genitiv (auch Akkusativ) – их нет = sie sind nicht da; auch: их = ihr (Possessiv)"),
     "ищет": ("иска́ть", "suchen", "Verb (uv.), 3. Pers. Sg. Präsens"),
     "ищу": ("иска́ть", "suchen", "Verb (uv.), 1. Pers. Sg. Präsens – ск wird zu щ"),

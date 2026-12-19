@@ -34,8 +34,7 @@ zhenskaya (Damenmode im GUM), muzhskaya (Herrenmode im GUM; 31.10. von zwei Agen
   Moskaus Mitte, nur zu Fuß: Roter Platz mit Kreml und Basilius, Café und Supermarkt als Eingänge im GUM,
   Brücke nach Samoskworetschje (Wohnhaus, Schule), Universität (MGU) auf den Sperlingsbergen. Bahnhof und
   Flughafen stehen nicht in der Stadt: die Metro «Охо́тный Ряд» fährt hin (`METRO_ZIELE`, Fahrt mit Ansagen).
-  Vor der Kremlmauer das Lenin-Mausoleum mit Geschichtsstunde (Zeitleiste + Quiz, Inhalt in `GESCHICHTE`,
-  bestes Ergebnis in `stand.stadt3d.geschichte`). Namenstafeln an den historischen Bauten (`tafelAn`, antippen = vorlesen). Ortsanzeige über `ORTE` (на/в + Präpositiv). Bauplätze und eigens gestaltete Häuser stehen in
+  Vor der Kremlmauer das Lenin-Mausoleum: Eingang zum Modul `mavzoley` (Kino der Geschichte, s. u.). Namenstafeln an den historischen Bauten (`tafelAn`, antippen = vorlesen). Ortsanzeige über `ORTE` (на/в + Präpositiv). Bauplätze und eigens gestaltete Häuser stehen in
   `PLAETZE` / `BAUER`; ein neues Modul bekommt automatisch ein einfaches Haus in seiner Farbe in Kitai-Gorod.
   Seit 06.12.: Ziegel-, Pflaster- und Fassadenbilder (alle gemalt, keine Bilddateien), Himmelskuppel, Lobnoje Mesto,
   Kandelaber, Turmuhren mit Moskauer Zeit und eine **Abendstimmung** (Knopf 🌙, `stand.stadt3d.abend`): was abends
@@ -78,6 +77,10 @@ zhenskaya (Damenmode im GUM), muzhskaya (Herrenmode im GUM; 31.10. von zwei Agen
   пове́сить/положи́ть/поста́вить, wohin/wo), **„Einkleiden“** (`naryad`, eigener Baustein `static/bausteine/naryad.js` mit Papierpuppe,
   dazu die Schaufensterpuppe im Raum), **„Umtausch“** (`vozvrat`, Damen) und **„Maßatelier“** (`atele`, Herren) als Gespräche; Anprobe mit
   Vorhang und Spiegelbild (Knotenfeld `raum` in `schalter.js`). Kleidung, Puppe, Personen, Ladenmöbel: `static/raum3d_mode.js`.
+  Seit 19.12. das **Lenin-Mausoleum von innen** (`module/mavzoley/`, `in_stadt: false`, Eingang am Mausoleum der 3D-Stadt): Vestibül, Trauerhalle,
+  Kinosaal. Stufe **„Kino“** (`static/bausteine/kino.js`): 17 gemalte, bewegte Kurzfilme von der Kiewer Rus bis heute mit Sprecher, Untertiteln
+  Русский/Deutsch (antippbar) und Fragen. Texte `werkzeuge/mavzoley/film_<id>.py`, Bilder `module/mavzoley/filme/<id>.js` (Auftrag für neue Filme:
+  `filme/LIESMICH.md`), erzeugen mit `python werkzeuge/mavzoley_inhalt.py`, ansehen mit `node werkzeuge/film_bilder.js <id> --ziel <ordner>`, Löcher suchen mit `node werkzeuge/film_raender.js <id>`.
   Räume prüfen: `node werkzeuge/raum_pruefen.js <modul> --port 5090` (Raster, Hinführen, Zeichenaufrufe; eigener Testserver).
 - Start: `start_gorod.bat` (App-Fenster per `--app`).
 

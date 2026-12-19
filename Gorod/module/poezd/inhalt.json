@@ -46,7 +46,7 @@
    "ru": "ла́мпа",
    "de": "die Lampe",
    "genus": "f",
-   "satz": "Ла́мпа свети́т над по́лкой."
+   "satz": "Ла́мпа све́тит над по́лкой."
   },
   {
    "id": "koridor",
@@ -1767,7 +1767,7 @@
      "preis": 4200
     },
     "p": {
-     "temp_antwort": "Да, сейча́с включу́ кондицио́нер.",
+     "temp_antwort": "Да, сейча́с включу́ кондиционе́р.",
      "temp_antwort_de": "Ja, ich schalte die Klimaanlage gleich ein.",
      "tausch": "Мне тру́дно ла́зить наве́рх. Мо́жно поменя́ться места́ми? У меня́ ве́рхнее.",
      "tausch_de": "Mir fällt das Klettern nach oben schwer. Können wir die Plätze tauschen? Ich habe oben.",
@@ -1902,19 +1902,19 @@
      },
      "temperatur": {
       "richtig": {
-       "text": "Мне о́чень жа́рко. Мо́жно включи́ть кондицио́нер?",
+       "text": "Мне о́чень жа́рко. Мо́жно включи́ть кондиционе́р?",
        "de": "Mir ist sehr heiß. Kann man die Klimaanlage einschalten?"
       },
       "falsch": [
        {
-        "text": "Мне о́чень хо́лодно. Мо́жно включи́ть кондицио́нер?",
+        "text": "Мне о́чень хо́лодно. Мо́жно включи́ть кондиционе́р?",
         "de": "Mir ist sehr kalt. Kann man die Klimaanlage einschalten?",
         "hinweis": "хо́лодно heißt „kalt“. Dir ist heiß: жа́рко."
        },
        {
-        "text": "Мне о́чень жа́рко. Мо́жно включи́ть кондицио́нера?",
+        "text": "Мне о́чень жа́рко. Мо́жно включи́ть кондиционе́ра?",
         "de": "Mir ist sehr heiß. Kann man die Klimaanlage einschalten?",
-        "hinweis": "включи́ть + Akkusativ: кондицио́нер (unbelebt: Akkusativ = Nominativ)."
+        "hinweis": "включи́ть + Akkusativ: кондиционе́р (unbelebt: Akkusativ = Nominativ)."
        }
       ]
      },
@@ -2200,19 +2200,19 @@
      },
      "herkunft": {
       "richtig": {
-       "text": "Я из Гамбу́рга.",
+       "text": "Я из Га́мбурга.",
        "de": "Ich komme aus Hamburg."
       },
       "falsch": [
        {
-        "text": "Я в Гамбу́рге.",
+        "text": "Я в Га́мбурге.",
         "de": "Ich bin in Hamburg.",
-        "hinweis": "в … heißt „in … (wo?)“. Die Herkunft nennt man mit из + Genitiv: из Гамбу́рга."
+        "hinweis": "в … heißt „in … (wo?)“. Die Herkunft nennt man mit из + Genitiv: из Га́мбурга."
        },
        {
-        "text": "Я из Гамбу́рг.",
+        "text": "Я из Га́мбург.",
         "de": "Ich komme aus Hamburg.",
-        "hinweis": "из + Genitiv: Гамбу́рг → из Гамбу́рга."
+        "hinweis": "из + Genitiv: Га́мбург → из Га́мбурга."
        }
       ]
      },
@@ -2327,7 +2327,7 @@
      "preis": 2600
     },
     "p": {
-     "temp_antwort": "Да, сейча́с включу́ кондицио́нер.",
+     "temp_antwort": "Да, сейча́с включу́ кондиционе́р.",
      "temp_antwort_de": "Ja, ich schalte die Klimaanlage gleich ein.",
      "tausch": "Мне тру́дно ла́зить наве́рх. Мо́жно поменя́ться места́ми? У меня́ ве́рхнее.",
      "tausch_de": "Mir fällt das Klettern nach oben schwer. Können wir die Plätze tauschen? Ich habe oben.",
@@ -2462,37 +2462,37 @@
      },
      "temperatur": {
       "richtig": {
-       "text": "Мне о́чень жа́рко. Мо́жно включи́ть кондицио́нер?",
+       "text": "Мне о́чень жа́рко. Мо́жно включи́ть кондиционе́р?",
        "de": "Mir ist sehr heiß. Kann man die Klimaanlage einschalten?"
       },
       "falsch": [
        {
-        "text": "Мне о́чень хо́лодно. Мо́жно включи́ть кондицио́нер?",
+        "text": "Мне о́чень хо́лодно. Мо́жно включи́ть кондиционе́р?",
         "de": "Mir ist sehr kalt. Kann man die Klimaanlage einschalten?",
         "hinweis": "хо́лодно heißt „kalt“. Dir ist heiß: жа́рко."
        },
        {
-        "text": "Мне о́чень жа́рко. Мо́жно включи́ть кондицио́нера?",
+        "text": "Мне о́чень жа́рко. Мо́жно включи́ть кондиционе́ра?",
         "de": "Mir ist sehr heiß. Kann man die Klimaanlage einschalten?",
-        "hinweis": "включи́ть + Akkusativ: кондицио́нер (unbelebt: Akkusativ = Nominativ)."
+        "hinweis": "включи́ть + Akkusativ: кондиционе́р (unbelebt: Akkusativ = Nominativ)."
        }
       ]
      },
      "herkunft": {
       "richtig": {
-       "text": "Я из Ко́льна.",
+       "text": "Я из Кёльна.",
        "de": "Ich komme aus Köln."
       },
       "falsch": [
        {
-        "text": "Я в Ко́льне.",
+        "text": "Я в Кёльне.",
         "de": "Ich bin in Köln.",
-        "hinweis": "в … heißt „in … (wo?)“. Die Herkunft nennt man mit из + Genitiv: из Ко́льна."
+        "hinweis": "в … heißt „in … (wo?)“. Die Herkunft nennt man mit из + Genitiv: из Кёльна."
        },
        {
-        "text": "Я из Кольн.",
+        "text": "Я из Кёльн.",
         "de": "Ich komme aus Köln.",
-        "hinweis": "из + Genitiv: Кольн → из Ко́льна."
+        "hinweis": "из + Genitiv: Кёльн → из Кёльна."
        }
       ]
      },
@@ -2887,7 +2887,7 @@
      "preis": 4200
     },
     "p": {
-     "temp_antwort": "Да, сейча́с включу́ кондицио́нер.",
+     "temp_antwort": "Да, сейча́с включу́ кондиционе́р.",
      "temp_antwort_de": "Ja, ich schalte die Klimaanlage gleich ein.",
      "tausch": "Мне тру́дно ла́зить наве́рх. Мо́жно поменя́ться места́ми? У меня́ ве́рхнее.",
      "tausch_de": "Mir fällt das Klettern nach oben schwer. Können wir die Plätze tauschen? Ich habe oben.",
@@ -3022,19 +3022,19 @@
      },
      "temperatur": {
       "richtig": {
-       "text": "Мне о́чень жа́рко. Мо́жно включи́ть кондицио́нер?",
+       "text": "Мне о́чень жа́рко. Мо́жно включи́ть кондиционе́р?",
        "de": "Mir ist sehr heiß. Kann man die Klimaanlage einschalten?"
       },
       "falsch": [
        {
-        "text": "Мне о́чень хо́лодно. Мо́жно включи́ть кондицио́нер?",
+        "text": "Мне о́чень хо́лодно. Мо́жно включи́ть кондиционе́р?",
         "de": "Mir ist sehr kalt. Kann man die Klimaanlage einschalten?",
         "hinweis": "хо́лодно heißt „kalt“. Dir ist heiß: жа́рко."
        },
        {
-        "text": "Мне о́чень жа́рко. Мо́жно включи́ть кондицио́нера?",
+        "text": "Мне о́чень жа́рко. Мо́жно включи́ть кондиционе́ра?",
         "de": "Mir ist sehr heiß. Kann man die Klimaanlage einschalten?",
-        "hinweis": "включи́ть + Akkusativ: кондицио́нер (unbelebt: Akkusativ = Nominativ)."
+        "hinweis": "включи́ть + Akkusativ: кондиционе́р (unbelebt: Akkusativ = Nominativ)."
        }
       ]
      },
@@ -3506,7 +3506,7 @@
      },
      "frei": {
       "sprecher": "provodnitsa",
-      "text": "Свобо́дные места́ есть. Но э́то до́роже.",
+      "text": "Свобо́дные места́ есть. Но э́то доро́же.",
       "de": "Es gibt freie Plätze. Aber das ist teurer.",
       "weiter": "frage"
      },
@@ -3525,7 +3525,7 @@
      },
      "preis": {
       "sprecher": "erzaehler",
-      "text": "Вы хоти́те узна́ть цену́.",
+      "text": "Вы хоти́те узна́ть це́ну.",
       "de": "Sie möchten den Preis wissen.",
       "optionen": [
        {
@@ -4362,9 +4362,9 @@
         "hinweis": "прибу́дет heißt „kommt an“. Angesagt war отпра́вится – fährt ab."
        },
        {
-        "text": "По́езд останови́тся.",
+        "text": "По́езд остано́вится.",
         "de": "Der Zug hält an.",
-        "hinweis": "останови́тся heißt „hält an“. Angesagt war отпра́вится – fährt ab."
+        "hinweis": "остано́вится heißt „hält an“. Angesagt war отпра́вится – fährt ab."
        }
       ]
      },

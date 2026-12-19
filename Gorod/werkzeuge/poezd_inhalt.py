@@ -59,7 +59,7 @@ U = [
  ("potolok", "потоло́к", "die Decke (des Raums)", "m", "На потолке́ ла́мпа.", "на потолке́ – an der Decke (das о fällt aus)"),
  ("okno", "окно́", "das Fenster", "n", "Я смотрю́ в окно́.", "в окно́ – zum Fenster hinaus (Akkusativ); у окна́ – am Fenster. Mehrzahl: о́кна"),
  ("dver", "дверь", "die Tür", "f", "Дверь купе́ закры́та.", "weiblich, obwohl auf -ь: э́та дверь; в плацка́рте нет двере́й – im Platzkartenwagen gibt es keine Türen"),
- ("lampa", "ла́мпа", "die Lampe", "f", "Ла́мпа свети́т над по́лкой.", None),
+ ("lampa", "ла́мпа", "die Lampe", "f", "Ла́мпа све́тит над по́лкой.", None),
  ("koridor", "коридо́р", "der Gang (im Wagen)", "m", "Коридо́р в ваго́не у́зкий.", "в коридо́ре – im Gang; so heißt der lange Seitengang des Wagens"),
  ("tambur", "та́мбур", "der Vorraum (Tambur)", "m", "В та́мбуре о́чень хо́лодно.", "der Raum am Wagenende bei der Außentür; в та́мбуре – im Vorraum"),
  ("perekhod", "перехо́д", "der Übergang (zwischen den Wagen)", "m", "Перехо́д ведёт в друго́й ваго́н.", "Durch den Übergang geht man von Wagen zu Wagen"),
@@ -108,7 +108,7 @@ FALSCH_DE = {
  "До двух часо́в но́чи.": "Bis zwei Uhr nachts.", "С двена́дцати часо́в но́чи.": "Ab zwölf Uhr nachts.",
  "Серга́ч.": "Sergatsch.", "Три мину́т.": "Drei Minuten.", "Три́дцать мину́т.": "Dreißig Minuten.",
  "В Кана́ш.": "In Kanasch.", "В Серга́че.": "In Sergatsch.", "Отойти́ от ваго́на.": "Sich vom Wagen entfernen.",
- "Уе́хать на по́езде.": "Mit dem Zug wegfahren.", "По́езд прибу́дет.": "Der Zug kommt an.", "По́езд останови́тся.": "Der Zug hält an.",
+ "Уе́хать на по́езде.": "Mit dem Zug wegfahren.", "По́езд прибу́дет.": "Der Zug kommt an.", "По́езд остано́вится.": "Der Zug hält an.",
  "Вы́йти из ваго́на.": "Aus dem Wagen aussteigen.", "Закры́ть дверь.": "Die Tür schließen.",
  "Свою́ вещь.": "Die eigene Sache.", "Свои́х дете́й.": "Die eigenen Kinder.", "Биле́ты и паспорта́.": "Fahrkarten und Pässe.",
  "Окна́ и две́ри.": "Fenster und Türen.", "В ваго́нах и в та́мбуры.": "In den Wagen und in den Vorräumen.",
@@ -458,7 +458,7 @@ WECKEN = {
              ("в семь часа́", "um sieben Uhr", "Nach семь steht часо́в (Genitiv Plural); часа́ steht nur nach 2, 3 und 4.")]),
 }
 STADT = {"berlin": ("Берли́н", "Берли́на", "Berlin", "Берли́не"), "muenchen": ("Мю́нхен", "Мю́нхена", "München", "Мю́нхене"),
-         "hamburg": ("Гамбу́рг", "Гамбу́рга", "Hamburg", "Гамбу́рге"), "koeln": ("Кольн", "Ко́льна", "Köln", "Ко́льне"),
+         "hamburg": ("Га́мбург", "Га́мбурга", "Hamburg", "Га́мбурге"), "koeln": ("Кёльн", "Кёльна", "Köln", "Кёльне"),
          "frankfurt": ("Фра́нкфурт", "Фра́нкфурта", "Frankfurt", "Фра́нкфурте"), "leipzig": ("Ле́йпциг", "Ле́йпцига", "Leipzig", "Ле́йпциге")}
 ZWECK = {"dienst": ("командиро́вку", "auf Dienstreise"), "urlaub": ("о́тпуск", "in den Urlaub")}
 
@@ -568,10 +568,10 @@ def reisender(r):
         temp_antwort = ("Коне́чно! Вот, возьми́те одея́ло.", "Natürlich! Hier, nehmen Sie eine Decke.")
         temp_zettel = "Dir ist kalt – du möchtest eine zweite Decke"
     else:
-        felder["temperatur"] = {"richtig": {"text": "Мне о́чень жа́рко. Мо́жно включи́ть кондицио́нер?", "de": "Mir ist sehr heiß. Kann man die Klimaanlage einschalten?"},
-          "falsch": [{"text": "Мне о́чень хо́лодно. Мо́жно включи́ть кондицио́нер?", "de": "Mir ist sehr kalt. Kann man die Klimaanlage einschalten?", "hinweis": "хо́лодно heißt „kalt“. Dir ist heiß: жа́рко."},
-                     {"text": "Мне о́чень жа́рко. Мо́жно включи́ть кондицио́нера?", "de": "Mir ist sehr heiß. Kann man die Klimaanlage einschalten?", "hinweis": "включи́ть + Akkusativ: кондицио́нер (unbelebt: Akkusativ = Nominativ)."}]}
-        temp_antwort = ("Да, сейча́с включу́ кондицио́нер.", "Ja, ich schalte die Klimaanlage gleich ein.")
+        felder["temperatur"] = {"richtig": {"text": "Мне о́чень жа́рко. Мо́жно включи́ть кондиционе́р?", "de": "Mir ist sehr heiß. Kann man die Klimaanlage einschalten?"},
+          "falsch": [{"text": "Мне о́чень хо́лодно. Мо́жно включи́ть кондиционе́р?", "de": "Mir ist sehr kalt. Kann man die Klimaanlage einschalten?", "hinweis": "хо́лодно heißt „kalt“. Dir ist heiß: жа́рко."},
+                     {"text": "Мне о́чень жа́рко. Мо́жно включи́ть кондиционе́ра?", "de": "Mir ist sehr heiß. Kann man die Klimaanlage einschalten?", "hinweis": "включи́ть + Akkusativ: кондиционе́р (unbelebt: Akkusativ = Nominativ)."}]}
+        temp_antwort = ("Да, сейча́с включу́ кондиционе́р.", "Ja, ich schalte die Klimaanlage gleich ein.")
         temp_zettel = "Dir ist heiß – du fragst nach der Klimaanlage"
     # --- Mitreisende
     felder["herkunft"] = {"richtig": {"text": f"Я из {st_gen}.", "de": f"Ich komme aus {st_de}."},
@@ -734,10 +734,10 @@ szenen = {
   "start": "slushayu",
   "knoten": {
    "slushayu": {"sprecher": "provodnitsa", "text": "Здра́вствуйте! Слу́шаю вас.", "de": "Guten Tag! Was kann ich für Sie tun?", "feld": "bitte", "weiter": "frei"},
-   "frei": {"sprecher": "provodnitsa", "text": "Свобо́дные места́ есть. Но э́то до́роже.", "de": "Es gibt freie Plätze. Aber das ist teurer.", "weiter": "frage"},
+   "frei": {"sprecher": "provodnitsa", "text": "Свобо́дные места́ есть. Но э́то доро́же.", "de": "Es gibt freie Plätze. Aber das ist teurer.", "weiter": "frage"},
    "frage": {"sprecher": "erzaehler", "text": "Вы хоти́те узна́ть, чем отлича́ются ваго́ны.", "de": "Sie möchten wissen, wodurch sich die Wagen unterscheiden.", "feld": "unterschied", "weiter": "erklaerung"},
    "erklaerung": {"sprecher": "provodnitsa", "text": "{erklaerung}", "de": "{erklaerung_de}", "weiter": "preis"},
-   "preis": {"sprecher": "erzaehler", "text": "Вы хоти́те узна́ть цену́.", "de": "Sie möchten den Preis wissen.",
+   "preis": {"sprecher": "erzaehler", "text": "Вы хоти́те узна́ть це́ну.", "de": "Sie möchten den Preis wissen.",
      "optionen": [
        {"text": "Ско́лько сто́ит допла́та?", "de": "Wie viel kostet die Zuzahlung?", "weiter": "zahlart"},
        {"text": "Ско́лько сто́ит допла́ту?", "de": "Wie viel kostet die Zuzahlung?", "hinweis": "допла́та ist das Subjekt (was kostet?) und steht im Nominativ: допла́та."},
@@ -864,7 +864,7 @@ DURCHSAGEN = [
    frage("Что бу́дет че́рез две мину́ты?", "Was passiert in zwei Minuten?",
          "По́езд отпра́вится.", "Der Zug fährt ab.",
          ("По́езд прибу́дет.", "прибу́дет heißt „kommt an“. Angesagt war отпра́вится – fährt ab."),
-         ("По́езд останови́тся.", "останови́тся heißt „hält an“. Angesagt war отпра́вится – fährt ab.")),
+         ("По́езд остано́вится.", "остано́вится heißt „hält an“. Angesagt war отпра́вится – fährt ab.")),
    frage("Что про́сят сде́лать пассажи́ров?", "Was bittet man die Fahrgäste zu tun?",
          "Заня́ть свои́ места́.", "Ihre Plätze einnehmen.",
          ("Вы́йти из ваго́на.", "Im Gegenteil: Sie sollen im Wagen bleiben und ihre Plätze einnehmen."),

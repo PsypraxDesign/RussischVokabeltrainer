@@ -2,6 +2,7 @@
 // Läuft NUR gegen einen eigenen Testserver (nie gegen den des Nutzers auf 5083):
 //   PowerShell:  $env:GOROD_PORT='5090'; $env:GOROD_DATEN='<scratchpad>\daten'; python server.py
 //   node werkzeuge/raum_pruefen.js <modul> --port 5090 [--bilder <ordner>] [--fein]
+//   Schneller: gleichzeitig „--teil 0“ (nur Raster) und „--teil 1/3“, „--teil 2/3“, „--teil 3/3“ (nur Hinführen, je ein Drittel)
 // Als Baustein für eigene Testskripte:
 //   const { starte } = require('…/werkzeuge/raum_pruefen.js');
 //   const t = await starte({ port: 5090 }); await t.oeffne('zhenskaya', 'hoeren'); await t.bild('C:/…/x.png'); await t.zu();
@@ -96,6 +97,7 @@ async function hinfuehren(t, ids, start) {
     for (const { id, ru } of ids) {
         await t.stelle(start);
         const ok = await t.page.evaluate((i) => Gorod.raum3d.offen().fuehreZu(i), id);
+        await t.page.evaluate(() => Gorod.raum3d.offen().angekommen(null, 20));      // Weg zu Ende (headless unter Last dauert er lange)
         await t.ruhig();
         const da = ok && await t.page.evaluate((i, ru) => {
             const r = Gorod.raum3d.offen();
@@ -128,10 +130,13 @@ if (require.main === module) (async () => {
             stand.push(await t.info());
             if (ordner) await t.bild(path.join(ordner, `${modul}_ort${i + 1}.png`));
         }
-        const r = await raster(t, stand, { fein: a.includes('--fein') });
-        console.log(`Raster: ${r.tipps} Tipps, ${r.leer} ins Leere; höchstens ${r.aufrufe} Aufrufe / ${r.dreiecke} Dreiecke`);
-        if (r.leer) console.log(r.stellen.map(s => JSON.stringify(s)).join('\n'));
+        const teil = wert('--teil', ''), [nr, von] = teil.split('/').map(Number);
+        const r = teil && teil !== '0' ? null : await raster(t, stand, { fein: a.includes('--fein') });
+        if (r) console.log(`Raster: ${r.tipps} Tipps, ${r.leer} ins Leere; höchstens ${r.aufrufe} Aufrufe / ${r.dreiecke} Dreiecke`);
+        if (r && r.leer) console.log(r.stellen.map(s => JSON.stringify(s)).join('\n'));
         const inh = await t.page.evaluate((m) => { const i = Gorod.inhalte[m]; return { w: i.woerter.map(x => ({ id: x.hotspot })), u: (i.umgebung || []).map(x => ({ id: x.id, ru: x.ru })) }; }, modul);
+        if (teil === '0') inh.w = inh.u = [];
+        if (von) { inh.w = inh.w.filter((x, i) => i % von === nr - 1); inh.u = inh.u.filter((x, i) => i % von === nr - 1); }
         const s1 = await hinfuehren(t, inh.w, stand[0]), s2 = await hinfuehren(t, inh.u, stand[0]);
         console.log(`Hinführen: Wörter ${inh.w.length - s1.length}/${inh.w.length}${s1.length ? ' – fehlt: ' + s1 : ''}; Drumherum ${inh.u.length - s2.length}/${inh.u.length}${s2.length ? ' – fehlt: ' + s2 : ''}`);
         console.log(t.fehler.length ? 'Konsole:\n' + [...new Set(t.fehler)].join('\n') : 'Konsole: sauber');

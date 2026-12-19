@@ -225,6 +225,15 @@ Stufenleiste: Module mit mehr als 8 Stufen (Zug: 10) bekommen die Klasse `.stufe
   Ab Schritt 2 kommt vor der Verbwahl ein Zwischenschritt „Was zeigt das Bild?“ (`schritt` {frage, texte, bildhinweis, merke}).
   Sterne je Schritt: `stand.wege_stufen`, zuletzt gewählter Schritt: `stand.wege_stufe`.
 
+- `kino` (Stufe „Kino“, Baustein `kino.js`, Lenin-Mausoleum): `titel`/`titel_de`, `filme[]` mit `id`, `jahr` (auch „Сего́дня“ oder „★“), `ru`/`de`,
+  `szenen[]` (`id`, `ru`, `de`, `jahr?`, `info?` = deutscher Hintergrund für die Tafel) und `fragen[]` (`text`, `de`, `erkl?`, `richtig {text, de}`,
+  `falsch[] {text, de, hinweis}`). Zu jedem Film gehört `module/<id>/filme/<film>.js` mit gleichen Szenen-ids: `export default { id, plakat: { szene, t },
+  szenen: { <id>(c, t) } }` – gemalt auf 1024 × 576 Punkten, ohne Zufall und ohne Gedächtnis (gleiche Zeit → gleiches Bild). Werkzeuge in
+  `filme/pinsel.js`, Auftrag für neue Filme in `filme/LIESMICH.md`, Reihenfolge in `filme/index.js` **und** `REIHE` in `werkzeuge/mavzoley_inhalt.py`.
+  Texte je Film: `werkzeuge/mavzoley/film_<id>.py`. Ansehen und Malzeit messen: `node werkzeuge/film_bilder.js <film> --ziel <ordner>`.
+  Eine Szene steht, bis der Sprecher fertig ist (mindestens die Lesezeit). Wort im Untertitel antippen hält an. Untertitel-Wahl: `G.stand.kino_untertitel`;
+  Ergebnis je Film: `stand.kino.<film> {gesehen, sterne}`.
+
 ## Grammatik zum Antippen (alle Gebäude)
 
 Jeder russische Satz, den ein Baustein anzeigt (Fragen, Lösungssätze, Gesprächszeilen,
@@ -394,6 +403,14 @@ begehbaren Raum (three.js). `innen.svg` bleibt Pflicht: es ist der Ersatz ohne W
     zum Vergleich Bahnhof 5–9 ms, Supermarkt 21–32 ms. Je Raum eine frische Seite; einmal wiederholen – läuft nebenher etwas anderes auf der Karte, sind die
     Werte doppelt so hoch.
 - `tippTest` meldet Auskunft-Personen mit `frag: true` (sie haben weder `hs` noch `name`).
+- **Lenin-Mausoleum** (`module/mavzoley/raum3d.js` + `raum3d_vorraum.js` Vestibül und Trauerhalle, `raum3d_kino.js` Kinosaal,
+  `raum3d_bau.js` Bauhelfer, `raum3d_stoffe.js` gemalte Oberflächen, `raum3d_masse.js` Maße; seit 19.12.): drei Säle hintereinander
+  nach Norden (−z). 15 Wörter, 27 Drumherum (`werkzeuge/mavzoley/raum.py`), 17 Filmplakate als Ziele `ziel-film-<id>`.
+  Für den Baustein `kino`: `aktion('leinwand', canvas | null)`, `aktion('bild')` (Canvas neu hochladen), `aktion('saal', { dunkel })`,
+  `aktion('gesehen', [ids])`, `aktion('platz')` → Standplatz vor der Leinwand. `raum.angekommen(ort)` (in `static/raum3d.js`)
+  wartet, bis der Weg dorthin zu Ende ist – erst dann beginnt der Film.
+  Prüfstand 19.12.: Raster 61.200 Tipps, 0 ins Leere; Hinführen 15/15 Wörter, 27/27 Drumherum; höchstens 124 Aufrufe / 41.000 Dreiecke;
+  auf der GT 710 60 Bilder/s, auch mit laufendem Film.
 - **Einsteigen am Bahnhof** (`module/vokzal/raum3d_bahnsteig.js`): gibt es das Modul `poezd`, erscheint beim Entdecken
   näher als 4 m an der offenen Tür von Wagen 7 (x 1,5, z ≈ −6) der Knopf „🚆 Einsteigen – в ваго́н“ (unten Mitte, Klasse
   `r3-einsteigen`); Klick → `Gorod.oeffneModul('poezd', 'Я сажу́сь в по́езд.', 'Ich steige in den Zug.')`. Der Wechsel

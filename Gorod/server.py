@@ -48,7 +48,7 @@ SCHALTER = {"pass", "gepaeck", "zoll", "fahrkarte", "zug", "theke", "kasse", "un
 AUFTRAEGE = {"platz", "verstauen", "kto", "poryadok"}   # auftrag.js: Ziele im Zug / in der Mode antippen
 TAFELN = {"fahrplan", "stundenplan"}   # fahrplan.js: Abfahrtstafel / Stundenplan
 STUFEN = {"entdecken", "hoeren", "dialog", "bezahlen", "wo", "etagen", "aufzug", "einkaufen", "rechnen", "literatur", "wege",
-          "durchsagen", "naryad"} | SCHALTER | TAFELN | AUFTRAEGE
+          "durchsagen", "naryad", "kino"} | SCHALTER | TAFELN | AUFTRAEGE
 
 # Kleidung (naryad.js, static/raum3d_mode.js): Art -> belegte Slots; ein neues Teil verdraengt alles im selben Slot
 KLEIDER_SLOTS = {
@@ -386,6 +386,22 @@ def pruefe_modul(ordner: Path):
                     fehler.append(f"{wo}.fragen[{j}]: braucht text, richtig und falsch")
                 elif len(set(texte)) != len(texte):
                     fehler.append(f"{wo}.fragen[{j}]: zwei Antworten sind gleich")
+
+    if "kino" in stufen:            # kino.js: Filme mit Untertiteln (Mausoleum); Bilder in filme/<id>.js
+        kino = _pflicht(inhalt, "kino", dict, ort, fehler) or {}
+        if not kino.get("filme"):
+            fehler.append(f"{ort}: kino braucht filme")
+        for i, f in enumerate(kino.get("filme", [])):
+            wo = f"{ort} kino.filme[{i}]"
+            for k in ("id", "jahr", "ru", "de"):
+                _pflicht(f, k, str, wo, fehler)
+            if not (ordner / "filme" / f"{f.get('id')}.js").exists():
+                fehler.append(f"{wo}: filme/{f.get('id')}.js fehlt")
+            if not f.get("szenen") or any(not (s.get("id") and s.get("ru") and s.get("de")) for s in f["szenen"]):
+                fehler.append(f"{wo}: braucht szenen mit id, ru und de")
+            for j, q in enumerate(f.get("fragen", [])):
+                if not (q.get("text") and q.get("de") and isinstance(q.get("richtig"), dict) and q.get("falsch")):
+                    fehler.append(f"{wo}.fragen[{j}]: braucht text, de, richtig und falsch")
 
     if AUFTRAEGE & set(stufen):     # auftrag.js: Platz finden / Gepäck verstauen
         auftrag = _pflicht(inhalt, "auftrag", dict, ort, fehler) or {}

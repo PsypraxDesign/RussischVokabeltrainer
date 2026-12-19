@@ -123,7 +123,7 @@ EINTRAEGE = {
     "кресле": ("кре́сло", "der Sessel", "Nomen n, Präpositiv Sg. – в кре́сле = im Sessel (в + Präpositiv: wo?)"),
     "крыша": ("кры́ша", "das Dach", "Nomen f, Nominativ Sg."),
     "мод": ("мо́да", "die Mode", "Nomen f, Genitiv Pl. – журна́л мод = ein Modejournal (wörtlich: Zeitschrift der Moden)"),
-    "реклама": ("ре́клама", "die Werbung", "Nomen f, Nominativ Sg."),
+    "реклама": ("рекла́ма", "die Werbung", "Nomen f, Nominativ Sg."),
     "шляпа": ("шля́па", "der Hut", "Nomen f, Nominativ Sg."),
     "цена": ("цена́", "der Preis", "Nomen f, Nominativ Sg."),
     "ценник": ("це́нник", "das Preisschild", "Nomen m, Nominativ Sg."),

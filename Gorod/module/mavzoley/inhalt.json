@@ -1,0 +1,2322 @@
+{
+ "entdecken_hinweis": "Du bist im Mausoleum. Tippe auf den Sarkophag, die Wache, die Leinwand …",
+ "woerter": [
+  {
+   "id": "sarkofag",
+   "ru": "саркофа́г",
+   "de": "der Sarkophag",
+   "genus": "m",
+   "satz": "Саркофа́г стои́т в це́нтре за́ла.",
+   "satz_de": "Der Sarkophag steht in der Mitte der Halle.",
+   "hotspot": "hs-sarkofag",
+   "hinweis": "в це́нтре – in der Mitte (wo? → Präpositiv: це́нтр → в це́нтре)"
+  },
+  {
+   "id": "chasovoy",
+   "ru": "часово́й",
+   "de": "der Wachsoldat, die Wache",
+   "genus": "m",
+   "satz": "Часово́й стои́т о́чень споко́йно.",
+   "satz_de": "Der Wachsoldat steht ganz ruhig.",
+   "hotspot": "hs-chasovoy",
+   "hinweis": "Endet auf -о́й wie ein Adjektiv, ist aber ein Nomen: часово́й, часово́го …"
+  },
+  {
+   "id": "granit",
+   "ru": "грани́т",
+   "de": "der Granit",
+   "genus": "m",
+   "satz": "Сте́ны в вестибю́ле – из се́рого грани́та.",
+   "satz_de": "Die Wände im Vestibül sind aus grauem Granit.",
+   "hotspot": "hs-granit",
+   "hinweis": "из + Genitiv: из грани́та – aus Granit"
+  },
+  {
+   "id": "gerb",
+   "ru": "герб",
+   "de": "das Wappen",
+   "genus": "m",
+   "satz": "Над вхо́дом виси́т большо́й герб.",
+   "satz_de": "Über dem Eingang hängt ein großes Wappen.",
+   "hotspot": "hs-gerb",
+   "hinweis": "над + Instrumental: над вхо́дом – über dem Eingang"
+  },
+  {
+   "id": "zal",
+   "ru": "зал",
+   "de": "der Saal, die Halle",
+   "genus": "m",
+   "satz": "Э́то тра́урный зал.",
+   "satz_de": "Das ist die Trauerhalle.",
+   "hotspot": "hs-zal",
+   "hinweis": "в за́ле – im Saal (wo? → Präpositiv; die Betonung bleibt auf за́-); Mehrzahl: за́лы"
+  },
+  {
+   "id": "ekran",
+   "ru": "экра́н",
+   "de": "die Leinwand, der Bildschirm",
+   "genus": "m",
+   "satz": "Экра́н в киноза́ле о́чень большо́й.",
+   "satz_de": "Die Leinwand im Kinosaal ist sehr groß.",
+   "hotspot": "hs-ekran",
+   "hinweis": "в киноза́ле – im Kinosaal (wo? → Präpositiv auf -е)"
+  },
+  {
+   "id": "kinoproektor",
+   "ru": "кинопрое́ктор",
+   "de": "der Filmprojektor",
+   "genus": "m",
+   "satz": "Кинопрое́ктор стои́т в кинобу́дке.",
+   "satz_de": "Der Filmprojektor steht in der Vorführkabine.",
+   "hotspot": "hs-kinoproektor",
+   "hinweis": "Zusammengesetzt aus кино́ (Kino) und прое́ктор (Projektor)"
+  },
+  {
+   "id": "zanaves",
+   "ru": "за́навес",
+   "de": "der Vorhang (im Theater, im Kino)",
+   "genus": "m",
+   "satz": "Кра́сный за́навес сейча́с закры́т.",
+   "satz_de": "Der rote Vorhang ist jetzt zu.",
+   "hotspot": "hs-zanaves",
+   "hinweis": "Für Vorhänge am Fenster sagt man што́ры; за́навес ist der Bühnenvorhang"
+  },
+  {
+   "id": "kreslo",
+   "ru": "кре́сло",
+   "de": "der Sessel, der Kinosessel",
+   "genus": "n",
+   "satz": "Моё кре́сло – в пе́рвом ряду́.",
+   "satz_de": "Mein Sessel ist in der ersten Reihe.",
+   "hotspot": "hs-kreslo",
+   "hinweis": "в ряду́ – in der Reihe (wo? → Präpositiv mit Sonderendung -у́ statt -е)"
+  },
+  {
+   "id": "plakat",
+   "ru": "плака́т",
+   "de": "das Plakat",
+   "genus": "m",
+   "satz": "На стене́ виси́т плака́т к фи́льму.",
+   "satz_de": "An der Wand hängt ein Filmplakat.",
+   "hotspot": "hs-plakat",
+   "hinweis": "на стене́ – an der Wand (wo? → Präpositiv); к фи́льму – zu einem Film (к + Dativ)"
+  },
+  {
+   "id": "vkhod",
+   "ru": "вход",
+   "de": "der Eingang",
+   "genus": "m",
+   "satz": "Вход в киноза́л – напра́во.",
+   "satz_de": "Der Eingang zum Kinosaal ist rechts.",
+   "hotspot": "hs-vkhod",
+   "hinweis": "вход в + Akkusativ: der Eingang in …"
+  },
+  {
+   "id": "vykhod",
+   "ru": "вы́ход",
+   "de": "der Ausgang",
+   "genus": "m",
+   "satz": "Вы́ход на Кра́сную пло́щадь – нале́во.",
+   "satz_de": "Der Ausgang zum Roten Platz ist links.",
+   "hotspot": "hs-vykhod",
+   "hinweis": "на Кра́сную пло́щадь – auf den Roten Platz (wohin? на + Akkusativ)"
+  },
+  {
+   "id": "zvezda",
+   "ru": "звезда́",
+   "de": "der Stern",
+   "genus": "f",
+   "satz": "На потолке́ – больша́я кра́сная звезда́.",
+   "satz_de": "An der Decke ist ein großer roter Stern.",
+   "hotspot": "hs-zvezda",
+   "hinweis": "на потолке́ – an der Decke (das о fällt aus: потоло́к → потолке́)"
+  },
+  {
+   "id": "znamya",
+   "ru": "зна́мя",
+   "de": "die Fahne, das Banner",
+   "genus": "n",
+   "satz": "Кра́сное зна́мя виси́т на стене́.",
+   "satz_de": "Die rote Fahne hängt an der Wand.",
+   "hotspot": "hs-znamya",
+   "hinweis": "Sächlich, obwohl es nicht auf -о/-е endet: э́то зна́мя; Mehrzahl: знамёна"
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Бро́нзовая дверь о́чень тяжёлая.",
+   "satz_de": "Die Bronzetür ist sehr schwer.",
+   "hotspot": "hs-dver",
+   "hinweis": "weiblich, obwohl auf -ь: э́та дверь"
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Boden, der Fußboden",
+   "genus": "m",
+   "satz": "Пол в за́ле чёрный и блестя́щий.",
+   "satz_de": "Der Boden in der Halle ist schwarz und glänzend.",
+   "hinweis": "на полу́ – auf dem Boden (Sonderendung -у́)"
+  },
+  {
+   "id": "kovyor",
+   "ru": "ковёр",
+   "de": "der Teppich",
+   "genus": "m",
+   "satz": "В киноза́ле на полу́ – кра́сный ковёр.",
+   "satz_de": "Im Kinosaal liegt ein roter Teppich auf dem Boden.",
+   "hinweis": "Das ё ist immer betont; Mehrzahl: ковры́"
+  },
+  {
+   "id": "scena",
+   "ru": "сце́на",
+   "de": "die Bühne",
+   "genus": "f",
+   "satz": "Пе́ред экра́ном – ма́ленькая сце́на.",
+   "satz_de": "Vor der Leinwand ist eine kleine Bühne.",
+   "hinweis": "на сце́не – auf der Bühne"
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "Стена́ высо́кая и холо́дная.",
+   "satz_de": "Die Wand ist hoch und kalt.",
+   "hinweis": "на стене́ – an der Wand; Mehrzahl: сте́ны"
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke",
+   "genus": "m",
+   "satz": "Потоло́к похо́ж на ступе́нчатую пирами́ду.",
+   "satz_de": "Die Decke sieht aus wie eine Stufenpyramide.",
+   "hinweis": "на потолке́ – an der Decke (das о fällt aus)"
+  },
+  {
+   "id": "lyustra",
+   "ru": "лю́стра",
+   "de": "der Kronleuchter, die Hängeleuchte",
+   "genus": "f",
+   "satz": "Под потолко́м виси́т больша́я лю́стра.",
+   "satz_de": "Unter der Decke hängt ein großer Kronleuchter.",
+   "hinweis": "под + Instrumental: под потолко́м – unter der Decke"
+  },
+  {
+   "id": "svetilnik",
+   "ru": "свети́льник",
+   "de": "die Leuchte, die Lampe",
+   "genus": "m",
+   "satz": "Тёплые свети́льники освеща́ют зал.",
+   "satz_de": "Warme Leuchten erhellen die Halle.",
+   "hinweis": "Mehrzahl: свети́льники"
+  },
+  {
+   "id": "bra",
+   "ru": "бра",
+   "de": "die Wandleuchte",
+   "genus": "n",
+   "satz": "Бра на стене́ све́тят мя́гким све́том.",
+   "satz_de": "Die Wandleuchten an der Wand geben weiches Licht.",
+   "hinweis": "Unveränderlich: ein бра, два бра, мно́го бра"
+  },
+  {
+   "id": "pilyastra",
+   "ru": "пиля́стра",
+   "de": "der Wandpfeiler",
+   "genus": "f",
+   "satz": "Ме́жду плака́тами – золоты́е пиля́стры.",
+   "satz_de": "Zwischen den Plakaten stehen goldene Wandpfeiler.",
+   "hinweis": "ме́жду + Instrumental: ме́жду плака́тами – zwischen den Plakaten"
+  },
+  {
+   "id": "luchi",
+   "ru": "лучи́",
+   "de": "die Strahlen",
+   "genus": "pl",
+   "satz": "Над за́навесом – золоты́е лучи́.",
+   "satz_de": "Über dem Vorhang sind goldene Strahlen.",
+   "hinweis": "Mehrzahl von луч (der Strahl); над + Instrumental"
+  },
+  {
+   "id": "postament",
+   "ru": "постаме́нт",
+   "de": "der Sockel",
+   "genus": "m",
+   "satz": "Саркофа́г стои́т на чёрном постаме́нте.",
+   "satz_de": "Der Sarkophag steht auf einem schwarzen Sockel.",
+   "hinweis": "на + Präpositiv: wo? – на постаме́нте"
+  },
+  {
+   "id": "steklo",
+   "ru": "стекло́",
+   "de": "das Glas",
+   "genus": "n",
+   "satz": "Саркофа́г закры́т стекло́м.",
+   "satz_de": "Der Sarkophag ist mit Glas abgedeckt.",
+   "hinweis": "стекло́м – womit? → Instrumental (Endung -ом); Mehrzahl: стёкла – das ё ist betont"
+  },
+  {
+   "id": "venok",
+   "ru": "вено́к",
+   "de": "der Kranz",
+   "genus": "m",
+   "satz": "У саркофа́га лежи́т вено́к.",
+   "satz_de": "Neben dem Sarkophag liegt ein Kranz.",
+   "hinweis": "Das о fällt aus: вено́к → венка́"
+  },
+  {
+   "id": "tsvety",
+   "ru": "цветы́",
+   "de": "die Blumen",
+   "genus": "pl",
+   "satz": "Кра́сные цветы́ стоя́т у постаме́нта.",
+   "satz_de": "Rote Blumen stehen am Sockel.",
+   "hinweis": "Einzahl: цвето́к (die Blume); у + Genitiv: у постаме́нта – am Sockel"
+  },
+  {
+   "id": "verevka",
+   "ru": "верёвка",
+   "de": "das Seil, die Schnur",
+   "genus": "f",
+   "satz": "Верёвка кра́сная и мя́гкая.",
+   "satz_de": "Das Seil ist rot und weich.",
+   "hinweis": "Das ё ist betont"
+  },
+  {
+   "id": "stoyka",
+   "ru": "сто́йка",
+   "de": "der Absperrpfosten",
+   "genus": "f",
+   "satz": "Ме́жду сто́йками натя́нута верёвка.",
+   "satz_de": "Zwischen den Pfosten ist ein Seil gespannt.",
+   "hinweis": "Mehrzahl: сто́йки; ме́жду + Instrumental"
+  },
+  {
+   "id": "nadpis",
+   "ru": "на́дпись",
+   "de": "die Inschrift",
+   "genus": "f",
+   "satz": "На постаме́нте – на́дпись.",
+   "satz_de": "Auf dem Sockel steht eine Inschrift.",
+   "hinweis": "weiblich auf -ь: э́та на́дпись"
+  },
+  {
+   "id": "vintovka",
+   "ru": "винто́вка",
+   "de": "das Gewehr",
+   "genus": "f",
+   "satz": "У часово́го в рука́х винто́вка.",
+   "satz_de": "Der Wachsoldat hat ein Gewehr in den Händen.",
+   "hinweis": "в рука́х – in den Händen (Präpositiv Plural)"
+  },
+  {
+   "id": "arka",
+   "ru": "а́рка",
+   "de": "der Bogen, der Durchgang",
+   "genus": "f",
+   "satz": "Че́рез а́рку мо́жно пройти́ в зал.",
+   "satz_de": "Durch den Bogen kann man in die Halle gehen.",
+   "hinweis": "че́рез + Akkusativ: durch"
+  },
+  {
+   "id": "portyera",
+   "ru": "портье́ра",
+   "de": "die Portiere (Türvorhang)",
+   "genus": "f",
+   "satz": "Кра́сная портье́ра виси́т в две́ри.",
+   "satz_de": "Ein roter Türvorhang hängt in der Tür.",
+   "hinweis": "в две́ри – in der Tür (Präpositiv von дверь)"
+  },
+  {
+   "id": "ruchka",
+   "ru": "ру́чка",
+   "de": "der Türgriff",
+   "genus": "f",
+   "satz": "Бро́нзовая ру́чка блести́т.",
+   "satz_de": "Der Bronzegriff glänzt.",
+   "hinweis": "ру́чка heißt auch „Stift“ und „kleine Hand“"
+  },
+  {
+   "id": "porog",
+   "ru": "поро́г",
+   "de": "die Schwelle",
+   "genus": "m",
+   "satz": "На поро́ге лежи́т бе́лый мра́мор.",
+   "satz_de": "Auf der Schwelle liegt weißer Marmor.",
+   "hinweis": "на поро́ге – auf der Schwelle"
+  },
+  {
+   "id": "mramor",
+   "ru": "мра́мор",
+   "de": "der Marmor",
+   "genus": "m",
+   "satz": "Порта́л сде́лан из бе́лого мра́мора.",
+   "satz_de": "Das Portal ist aus weißem Marmor gemacht.",
+   "hinweis": "из + Genitiv: из мра́мора – aus Marmor"
+  },
+  {
+   "id": "ploshchad",
+   "ru": "пло́щадь",
+   "de": "der Platz",
+   "genus": "f",
+   "satz": "За две́рью – Кра́сная пло́щадь.",
+   "satz_de": "Hinter der Tür liegt der Rote Platz.",
+   "hinweis": "за две́рью – hinter der Tür (Instrumental); weiblich auf -ь"
+  },
+  {
+   "id": "kinobudka",
+   "ru": "кинобу́дка",
+   "de": "die Vorführkabine",
+   "genus": "f",
+   "satz": "Кинобу́дка нахо́дится над вхо́дом.",
+   "satz_de": "Die Vorführkabine ist über dem Eingang.",
+   "hinweis": "над + Instrumental: над вхо́дом – über dem Eingang"
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "В кинобу́дке есть небольшо́е окно́.",
+   "satz_de": "In der Vorführkabine gibt es ein kleines Fenster.",
+   "hinweis": "Mehrzahl: о́кна – die Betonung wandert nach vorn"
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка",
+   "de": "das Schild, die Messingtafel",
+   "genus": "f",
+   "satz": "Под плака́том – ме́дная табли́чка.",
+   "satz_de": "Unter dem Plakat ist ein Messingschild.",
+   "hinweis": "под + Instrumental: под плака́том – unter dem Plakat"
+  }
+ ],
+ "kino": {
+  "titel": "Кинотеа́тр исто́рии",
+  "titel_de": "Kino der Geschichte",
+  "filme": [
+   {
+    "id": "rus",
+    "jahr": "862",
+    "ru": "Ки́евская Русь",
+    "de": "Die Kiewer Rus",
+    "szenen": [
+     {
+      "id": "reka",
+      "jahr": "9. Jh.",
+      "ru": "По ре́кам плыву́т ладьи́.",
+      "de": "Auf den Flüssen fahren Boote.",
+      "info": "Im Osten Europas gab es kaum Straßen, aber große Flüsse. Die Händler und Krieger der Rus fuhren in Holzbooten, auf Russisch ладья́ (heute auch das Wort für die Schachfigur „Turm“). Fast jede frühe Stadt der Rus liegt an einem Fluss."
+     },
+     {
+      "id": "put",
+      "jahr": "9.–11. Jh.",
+      "ru": "Э́то путь «из варя́г в гре́ки». Он идёт по Днепру́.",
+      "de": "Das ist der Weg „von den Warägern zu den Griechen“. Er führt über den Dnepr.",
+      "info": "So nennt die Chronik die Wasserstraße von der Ostsee bis nach Konstantinopel, der Hauptstadt von Byzanz: von Nowgorod nach Süden, über den Dnepr, durch Kiew und das Schwarze Meer. Варя́ги sind die Waräger (Skandinavier), гре́ки die „Griechen“, also die Byzantiner. Grammatik: Er „geht“ (идёт) über den Fluss – по Днепру́ steht mit Dativ."
+     },
+     {
+      "id": "rurik",
+      "jahr": "862",
+      "ru": "Ле́топись расска́зывает: в 862 году́ Рю́рик пришёл в Но́вгород.",
+      "de": "Die Chronik erzählt: Im Jahr 862 kam Rjurik nach Nowgorod.",
+      "info": "Das ist die Überlieferung der „Nestorchronik“, aufgeschrieben erst im 12. Jahrhundert. Ob Rjurik eine historische Person war und wie er kam, ist unter Historikern umstritten. Sicher ist: Skandinavier spielten im 9. Jahrhundert eine Rolle in der frühen Rus. Wort des Tages: ле́топись (Chronik) – von ле́то – heute „Sommer“, in alter Zeit „Jahr“."
+     },
+     {
+      "id": "oleg",
+      "jahr": "882",
+      "ru": "В 882 году́ князь Оле́г взял Ки́ев. Ки́ев стал столи́цей.",
+      "de": "Im Jahr 882 nahm Fürst Oleg Kiew ein. Kiew wurde die Hauptstadt.",
+      "info": "Nach der Chronik (von dort stammt auch das Jahr 882) vereinte Oleg Nowgorod und Kiew; Kiew am hohen Dneprufer wurde der Mittelpunkt des Reiches. князь ist der Fürst. Grammatik: стал столи́цей – nach стать (werden) steht der Instrumental: „wurde Hauptstadt“."
+     },
+     {
+      "id": "torg",
+      "jahr": "10. Jh.",
+      "ru": "На ры́нке продаю́т мех, мёд и воск.",
+      "de": "Auf dem Markt verkauft man Pelz, Honig und Wachs.",
+      "info": "Das waren die wichtigsten Waren der Rus. Wachs brauchte man für Kerzen, Pelze waren in Byzanz begehrt. Gehandelt wurden auch Menschen: Sklaven gehörten zum Handel der Zeit. продаю́т (man verkauft) – die unpersönliche „man“-Form ist im Russischen die 3. Person Plural."
+     },
+     {
+      "id": "nasledie",
+      "jahr": "heute",
+      "ru": "Русь — о́бщее насле́дие Белару́си, Росси́и и Украи́ны.",
+      "de": "Die Rus ist das gemeinsame Erbe von Belarus, Russland und der Ukraine.",
+      "info": "Die Ostslawen der Kiewer Rus sind die gemeinsamen Vorfahren der heutigen Belarussen, Russen und Ukrainer. Alle drei Länder berufen sich auf dieses Erbe. насле́дие heißt „Erbe“ – wörtlich: das, was man „nach“ jemandem bekommt. Die Rus selbst zerfiel im 12./13. Jahrhundert in viele Fürstentümer."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Кто взял Ки́ев в 882 году́?",
+      "de": "Wer nahm Kiew im Jahr 882 ein?",
+      "richtig": {
+       "text": "Оле́г",
+       "de": "Oleg"
+      },
+      "falsch": [
+       {
+        "text": "Рю́рик",
+        "de": "Rjurik",
+        "hinweis": "Rjurik kam nach der Chronik 862 nach Nowgorod, nicht nach Kiew."
+       },
+       {
+        "text": "Баты́й",
+        "de": "Batu",
+        "hinweis": "Batu (Batu Khan) kam erst 1237 mit den Mongolen – das ist eine spätere Geschichte."
+       }
+      ]
+     },
+     {
+      "text": "Куда́ ведёт путь «из варя́г в гре́ки»?",
+      "de": "Wohin führt der Weg „von den Warägern zu den Griechen“?",
+      "richtig": {
+       "text": "в Константино́поль",
+       "de": "nach Konstantinopel"
+      },
+      "falsch": [
+       {
+        "text": "в Москву́",
+        "de": "nach Moskau",
+        "hinweis": "Moskau wird erst im 12. Jahrhundert erwähnt; die Wasserstraße führt nach Süden, zu den „Griechen“."
+       },
+       {
+        "text": "в Берли́н",
+        "de": "nach Berlin",
+        "hinweis": "Der Weg führt nach Süden über den Dnepr, nicht nach Westen."
+       }
+      ]
+     },
+     {
+      "text": "Что продаю́т на ры́нке?",
+      "de": "Was verkauft man auf dem Markt?",
+      "richtig": {
+       "text": "мех, мёд и воск",
+       "de": "Pelz, Honig und Wachs"
+      },
+      "falsch": [
+       {
+        "text": "чай и са́хар",
+        "de": "Tee und Zucker",
+        "hinweis": "Tee und Zucker kamen erst viel später nach Russland."
+       },
+       {
+        "text": "маши́ны и телеви́зоры",
+        "de": "Autos und Fernseher",
+        "hinweis": "Das ist die Welt von heute; im Film wird mit Pelz, Honig und Wachs gehandelt."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "kreshchenie",
+    "jahr": "988",
+    "ru": "Креще́ние Руси́",
+    "de": "Die Taufe der Rus",
+    "szenen": [
+     {
+      "id": "perun",
+      "jahr": "vor 988",
+      "ru": "Ра́ньше славя́не ве́рили в Перу́на. Перу́н — бог гро́ма.",
+      "de": "Früher glaubten die Slawen an Perun. Perun ist der Gott des Donners.",
+      "info": "Die Ostslawen verehrten viele Götter der Natur. Perun, der Gott von Donner und Blitz, war der Gott des Fürsten und seiner Krieger. Die Chronik erzählt, Fürst Wladimir habe in Kiew hölzerne Götterbilder aufstellen lassen, Perun mit silbernem Kopf und goldenem Schnurrbart. Ра́ньше heißt „früher“, ве́рить в + Akkusativ „an etwas glauben“."
+     },
+     {
+      "id": "vybor",
+      "jahr": "987",
+      "ru": "Ле́топись расска́зывает: князь Влади́мир выбира́л ве́ру.",
+      "de": "Die Chronik erzählt: Fürst Wladimir wählte einen Glauben.",
+      "info": "Nach der Chronik kamen Gesandte des Islams, des Judentums, des lateinischen Christentums und des byzantinischen Christentums zu Wladimir. Die Gesandten, die in Konstantinopel den Gottesdienst erlebt hatten, berichteten, sie hätten nicht gewusst, ob sie im Himmel oder auf der Erde seien. Das ist eine Erzählung, kein Protokoll: Politik spielte eine große Rolle, denn Wladimir heiratete auch eine Schwester des byzantinischen Kaisers. выбира́л steht im „dauernden“ Aspekt: er war beim Auswählen – er prüfte."
+     },
+     {
+      "id": "kreshchenie",
+      "jahr": "988",
+      "ru": "В 988 году́ жи́тели Ки́ева крести́лись в Днепре́.",
+      "de": "Im Jahr 988 ließen sich die Einwohner Kiews im Dnepr taufen.",
+      "info": "So berichtet die Chronik von der Massentaufe in Kiew. Das Jahr 988 ist das traditionelle Datum (manche Forscher nennen 987 oder 989). Die Götterbilder wurden zerstört; nicht alle Menschen waren freiwillig dabei, und in manchen Gegenden, etwa in Nowgorod, gab es Widerstand. Die Taufe band die Rus an das orthodoxe Christentum von Byzanz. крести́ться heißt „sich taufen lassen“ (-ся = an sich selbst)."
+     },
+     {
+      "id": "sofiya",
+      "jahr": "1037",
+      "ru": "Яросла́в Му́дрый постро́ил в Ки́еве большо́й собо́р.",
+      "de": "Jaroslaw der Weise baute in Kiew eine große Kathedrale.",
+      "info": "Gemeint ist die Sophienkathedrale (Софи́йский собо́р), nach der Chronik 1037 begonnen (manche Forscher datieren früher) und innen mit Mosaiken und Fresken geschmückt; sie steht noch heute. Schon Wladimir hatte um 990 in Kiew die erste Steinkirche der Rus bauen lassen (die Zehntkirche, Десяти́нная це́рковь). Jaroslaw ließ auch Gesetze aufschreiben und Bücher übersetzen, daher „der Weise“. Eine Zeichnung zeigt ihn mit dem Modell der Kirche – so malte man Stifter auf Ikonen."
+     },
+     {
+      "id": "bukvy",
+      "jahr": "11. Jh.",
+      "ru": "Мона́хи писа́ли кни́ги кири́ллицей.",
+      "de": "Die Mönche schrieben Bücher in kyrillischer Schrift.",
+      "info": "Mit dem Christentum kamen die Kirchenbücher und die kirchenslawische Schriftsprache in die Rus. Die Brüder Kyrill und Method hatten im 9. Jahrhundert für die Slawen eine erste Schrift (die Glagoliza) entwickelt; ihre Schüler schufen später im Bulgarischen Reich, nach griechischem Vorbild, das kyrillische Alphabet, das du heute noch liest. Die ersten Buchstaben hießen аз, бу́ки, ве́ди – daher „Alphabet“ auf Russisch: а́збука. кири́ллицей steht im Instrumental: „mit der Kyrilliza, in Kyrilliza“."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "В како́м году́ киевля́не крести́лись в Днепре́?",
+      "de": "In welchem Jahr ließen sich die Kiewer im Dnepr taufen?",
+      "richtig": {
+       "text": "в 988 году́",
+       "de": "im Jahr 988"
+      },
+      "falsch": [
+       {
+        "text": "в 862 году́",
+        "de": "im Jahr 862",
+        "hinweis": "862 kam nach der Chronik Rjurik nach Nowgorod – das war der Beginn der Rus-Geschichte, nicht die Taufe."
+       },
+       {
+        "text": "в 1237 году́",
+        "de": "im Jahr 1237",
+        "hinweis": "1237 griffen die Mongolen die Rus an – das ist eine viel spätere Geschichte."
+       }
+      ]
+     },
+     {
+      "text": "Кто тако́й Перу́н?",
+      "de": "Wer ist Perun?",
+      "richtig": {
+       "text": "бог гро́ма",
+       "de": "der Gott des Donners"
+      },
+      "falsch": [
+       {
+        "text": "князь Ки́ева",
+        "de": "ein Fürst von Kiew",
+        "hinweis": "Der Fürst von Kiew hieß Wladimir; Perun war einer der alten Götter."
+       },
+       {
+        "text": "мона́х",
+        "de": "ein Mönch",
+        "hinweis": "Die Mönche schrieben Bücher, nachdem die Rus getauft war; Perun gehört zur Zeit davor."
+       }
+      ]
+     },
+     {
+      "text": "Что де́лали мона́хи?",
+      "de": "Was taten die Mönche?",
+      "richtig": {
+       "text": "писа́ли кни́ги",
+       "de": "Sie schrieben Bücher."
+      },
+      "falsch": [
+       {
+        "text": "стро́или корабли́",
+        "de": "Sie bauten Schiffe.",
+        "hinweis": "Im Film schreiben die Mönche; Schiffe bauten die Händler und Krieger der Rus."
+       },
+       {
+        "text": "продава́ли мех",
+        "de": "Sie verkauften Pelze.",
+        "hinweis": "Pelze verkauften die Händler auf dem Markt (siehe Film über die Kiewer Rus)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "mongoly",
+    "jahr": "1237",
+    "ru": "Монго́льское наше́ствие",
+    "de": "Der Mongolensturm",
+    "szenen": [
+     {
+      "id": "step",
+      "jahr": "1237",
+      "ru": "В 1237 году́ из сте́пи пришли́ монго́лы. Их хан — Баты́й.",
+      "de": "Im Jahr 1237 kamen die Mongolen aus der Steppe. Ihr Khan war Batu.",
+      "info": "Batu war ein Enkel Dschingis Khans und führte das große Reiterheer nach Westen. Die Mongolen kämpften zu Pferd, schnell und in guter Ordnung. степь (die Steppe) ist weiblich, daher „из сте́пи“ (aus der Steppe). Das Wort наше́ствие im Filmtitel heißt „Einfall, Invasion“."
+     },
+     {
+      "id": "ryazan",
+      "jahr": "1237–1240",
+      "ru": "Зимо́й они́ сожгли́ Ряза́нь, а в 1240 году́ — Ки́ев.",
+      "de": "Im Winter brannten sie Rjasan nieder, und im Jahr 1240 Kiew.",
+      "info": "Rjasan fiel im Dezember 1237. Viele Städte der Rus wurden geplündert und niedergebrannt, viele Menschen starben oder wurden verschleppt. Kiew fiel im Dezember 1240; seine Sophienkathedrale blieb erhalten. Der Film zeigt kein Gemetzel, nur das Feuer – die Wirklichkeit war weit grausamer. сожгли́ kommt von сжечь, „verbrennen“."
+     },
+     {
+      "id": "nevsky",
+      "jahr": "1242",
+      "ru": "В 1242 году́ Алекса́ндр Не́вский победи́л ры́царей на Чудско́м о́зере.",
+      "de": "Im Jahr 1242 besiegte Alexander Newski die Ritter auf dem Peipussee.",
+      "info": "Alexander, Fürst von Nowgorod, schlug Ritter des Livländischen Ordens aus dem Westen auf dem zugefrorenen Peipussee („Schlacht auf dem Eis“). Die Mongolen waren das nicht. Gegen die Horde wählte Alexander einen anderen Weg: Er zahlte Tribut und suchte Frieden. Historiker streiten, wie groß die Schlacht war; dass das Eis unter den Rittern brach, ist wohl eine spätere Legende."
+     },
+     {
+      "id": "dan",
+      "jahr": "1240–1480",
+      "ru": "Ру́сские князья́ плати́ли дань Золото́й Орде́.",
+      "de": "Die russischen Fürsten zahlten der Goldenen Horde Tribut.",
+      "info": "Die Goldene Horde hieß der Mongolenstaat im Westen. Rund 240 Jahre mussten die Fürsten der Rus dem Khan Tribut zahlen und sich von ihm ihre Herrschaft bestätigen lassen (ярлы́к). Die Kirche behielt ihre Selbstständigkeit. Moskau wurde mächtig, weil seine Fürsten den Tribut für den Khan einsammelten. Grammatik: плати́ть дань Орде́ – wem zahlen? Dativ (Орде́)."
+     },
+     {
+      "id": "kulikovo",
+      "jahr": "1380",
+      "ru": "В 1380 году́ Дми́трий Донско́й победи́л на Кулико́вом по́ле.",
+      "de": "Im Jahr 1380 siegte Dmitri Donskoi auf dem Kulikowo-Feld.",
+      "info": "Der Moskauer Großfürst Dmitri schlug am Don das Heer des Heerführers Mamai; daher sein Beiname Донско́й, „der vom Don“. Der Sieg war ein großes Zeichen: Die Horde war nicht unbesiegbar. Die Abhängigkeit endete aber noch nicht – schon 1382 brannte Khan Tochtamysch Moskau nieder. на Кулико́вом по́ле: на + Präpositiv antwortet auf „wo?“ – auf dem Kulikowo-Feld."
+     },
+     {
+      "id": "ugra",
+      "jahr": "1480",
+      "ru": "В 1480 году́ Ива́н Тре́тий стоя́л с а́рмией у реки́ Угры́. Орда́ ушла́.",
+      "de": "Im Jahr 1480 stand Iwan III. mit seiner Armee am Fluss Ugra. Die Horde zog ab.",
+      "info": "Iwan III. zahlte keinen Tribut mehr. Khan Achmat zog heran, aber an der Ugra kam es zu keiner Schlacht: Die Heere standen sich wochenlang gegenüber, im November zog die Horde ab. Dieses „Stehen an der Ugra“ gilt als Ende der Herrschaft der Horde über die Rus (das Wort и́го heißt „Joch“). Moskau war nun das Zentrum eines wachsenden Reiches."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Кто победи́л ры́царей на Чудско́м о́зере?",
+      "de": "Wer besiegte die Ritter auf dem Peipussee?",
+      "richtig": {
+       "text": "Алекса́ндр Не́вский",
+       "de": "Alexander Newski"
+      },
+      "falsch": [
+       {
+        "text": "Дми́трий Донско́й",
+        "de": "Dmitri Donskoi",
+        "hinweis": "Dmitri Donskoi siegte erst 1380 auf dem Kulikowo-Feld, über das Heer der Horde."
+       },
+       {
+        "text": "Баты́й",
+        "de": "Batu",
+        "hinweis": "Batu war der Khan der Mongolen; die Ritter schlug Alexander Newski."
+       }
+      ]
+     },
+     {
+      "text": "Что сде́лала Орда́ в 1480 году́?",
+      "de": "Was tat die Horde im Jahr 1480?",
+      "richtig": {
+       "text": "Она́ ушла́.",
+       "de": "Sie zog ab."
+      },
+      "falsch": [
+       {
+        "text": "Она́ взяла́ Москву́.",
+        "de": "Sie nahm Moskau ein.",
+        "hinweis": "Moskau nahm Khan Tochtamysch 1382 ein; 1480 gab es an der Ugra keine Schlacht."
+       },
+       {
+        "text": "Она́ победи́ла Ива́на Тре́тьего.",
+        "de": "Sie besiegte Iwan III.",
+        "hinweis": "Im Film stehen die Heere am Fluss, dann zieht die Horde ab – ohne Schlacht."
+       }
+      ]
+     },
+     {
+      "text": "Кому́ плати́ли дань ру́сские князья́?",
+      "de": "Wem zahlten die russischen Fürsten Tribut?",
+      "richtig": {
+       "text": "Золото́й Орде́",
+       "de": "der Goldenen Horde"
+      },
+      "falsch": [
+       {
+        "text": "Византи́и",
+        "de": "Byzanz",
+        "hinweis": "Mit Byzanz trieb die Rus Handel; Tribut zahlte sie der Horde."
+       },
+       {
+        "text": "ры́царям",
+        "de": "den Rittern",
+        "hinweis": "Die Ritter schlug Newski 1242 auf dem Eis; den Tribut bekam der Khan."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "groznyy",
+    "jahr": "1547",
+    "ru": "Ива́н Гро́зный",
+    "de": "Iwan der Schreckliche",
+    "szenen": [
+     {
+      "id": "sammeln",
+      "jahr": "15.–16. Jh.",
+      "ru": "Москва́ собира́ла ру́сские зе́мли.",
+      "de": "Moskau sammelte die russischen Länder.",
+      "info": "Vom 15. bis ins 16. Jahrhundert brachte Moskau Twer, Nowgorod und viele andere Fürstentümer unter seine Herrschaft; man spricht vom „Sammeln der Länder“ (собира́ние земе́ль). Das geschah oft mit Gewalt. Unter Iwan IV. wuchs das Reich nach Osten und Südosten bis an die Wolga und das Kaspische Meer."
+     },
+     {
+      "id": "krone",
+      "jahr": "1547",
+      "ru": "В 1547 году́ Ива́н Четвёртый стал царём.",
+      "de": "Im Jahr 1547 wurde Iwan IV. zum Zaren.",
+      "info": "Der 16-jährige Großfürst ließ sich als Erster zum Zaren krönen, in der Mariä-Entschlafens-Kathedrale des Kreml; Metropolit Makarios setzte ihm die Krone auf. царь kommt von „Caesar“. Der Beiname Гро́зный hängt mit гроза́ („Gewitter“) zusammen und bedeutet eher „der Gestrenge, Furchteinflößende“ als „der Schreckliche“. стал царём: nach стать („werden“) steht der Instrumental."
+     },
+     {
+      "id": "kazan",
+      "jahr": "1552",
+      "ru": "В 1552 году́ ру́сские взя́ли Каза́нь.",
+      "de": "Im Jahr 1552 nahmen die Russen Kasan ein.",
+      "info": "Kasan war die Hauptstadt eines tatarischen Khanats an der Wolga. Mit der Eroberung kam die Wolga unter russische Herrschaft; sie war mit großer Gewalt verbunden, viele Einwohner kamen um. 1556 folgte Astrachan. Seitdem lebten Tataren und andere muslimische Völker im Reich, das so zum Vielvölkerstaat wurde."
+     },
+     {
+      "id": "sobor",
+      "jahr": "1555–1561",
+      "ru": "В Москве́ постро́или собо́р Васи́лия Блаже́нного.",
+      "de": "In Moskau baute man die Basilius-Kathedrale.",
+      "info": "Die bunte Kirche am Roten Platz entstand zur Erinnerung an den Sieg bei Kasan; ihr eigentlicher Name ist Покро́вский собо́р (Mariä-Schutz-Kathedrale). Der „selige Basilius“ (юро́дивый, ein „Narr in Christo“) ist in einer Seitenkapelle begraben. Die Geschichte, der Zar habe die Baumeister blenden lassen, ist eine Legende ohne Beleg. постро́или ohne Subjekt: „man baute“."
+     },
+     {
+      "id": "opritschnina",
+      "jahr": "1565–1572",
+      "ru": "Чёрные вса́дники е́здили по стране́. Лю́ди боя́лись.",
+      "de": "Schwarze Reiter ritten durch das Land. Die Menschen hatten Angst.",
+      "info": "1565 schuf Iwan die Опри́чнина: ein Sonderbereich mit eigener Truppe, den Опри́чники in schwarzer Kleidung (Hundekopf und Besen am Sattel: den Zaren „bewachen“ und Verrat „ausfegen“). Sie überfielen Bojaren, Klöster und Städte; in Nowgorod starben 1570 Tausende. Der Film zeigt nur die Angst, nicht das Töten. е́здили (immer wieder unterwegs sein) – ein Verb der Bewegung."
+     },
+     {
+      "id": "nachfolger",
+      "jahr": "1581",
+      "ru": "В 1581 году́ у́мер ста́рший сын царя́. Дина́стия Рю́риковичей ко́нчилась по́зже.",
+      "de": "Im Jahr 1581 starb der älteste Sohn des Zaren. Die Dynastie der Rjurikiden endete später.",
+      "info": "Der Thronfolger Iwan starb im November 1581; nach der Überlieferung nach einem Streit mit dem Vater, der ihn schlug – Historiker diskutieren die Umstände. Iwan IV. starb 1584, sein kränklicher Sohn Fjodor starb 1598 ohne Thronerben: Mit ihm endete die Dynastie, die seit Rjurik (862) herrschte. Danach kam die „Zeit der Wirren“ (Сму́та)."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Кем стал Ива́н Четвёртый в 1547 году́?",
+      "de": "Was wurde Iwan IV. im Jahr 1547?",
+      "richtig": {
+       "text": "царём",
+       "de": "Zar"
+      },
+      "falsch": [
+       {
+        "text": "ха́ном",
+        "de": "Khan",
+        "hinweis": "Khan nannte man die Herrscher der Mongolen und Tataren; Iwan wurde Zar."
+       },
+       {
+        "text": "мона́хом",
+        "de": "Mönch",
+        "hinweis": "Mönche schrieben Bücher; Iwan ließ sich zum Zaren krönen."
+       }
+      ]
+     },
+     {
+      "text": "Что взя́ли ру́сские в 1552 году́?",
+      "de": "Was nahmen die Russen im Jahr 1552 ein?",
+      "richtig": {
+       "text": "Каза́нь",
+       "de": "Kasan"
+      },
+      "falsch": [
+       {
+        "text": "Ки́ев",
+        "de": "Kiew",
+        "hinweis": "Kiew nahmen 1240 die Mongolen ein."
+       },
+       {
+        "text": "Ряза́нь",
+        "de": "Rjasan",
+        "hinweis": "Rjasan brannten die Mongolen 1237 nieder."
+       }
+      ]
+     },
+     {
+      "text": "Кто е́здил по стране́ в 1560-х года́х?",
+      "de": "Wer ritt in den 1560er Jahren durch das Land?",
+      "richtig": {
+       "text": "чёрные вса́дники",
+       "de": "die schwarzen Reiter"
+      },
+      "falsch": [
+       {
+        "text": "ры́цари",
+        "de": "die Ritter",
+        "hinweis": "Ritter kamen 1242 auf dem Peipussee vor, nicht in Iwans Zeit."
+       },
+       {
+        "text": "мона́хи",
+        "de": "die Mönche",
+        "hinweis": "Die Mönche saßen im Kloster und schrieben Bücher."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "smuta",
+    "jahr": "1613",
+    "ru": "Сму́та и пе́рвый Рома́нов",
+    "de": "Die Zeit der Wirren und der erste Romanow",
+    "szenen": [
+     {
+      "id": "zar",
+      "jahr": "1598",
+      "ru": "В 1598 году́ у́мер царь Фёдор. У него́ не́ было сы́на.",
+      "de": "Im Jahr 1598 starb Zar Fjodor. Er hatte keinen Sohn.",
+      "info": "Seine einzige Tochter war schon als Kleinkind gestorben. Mit Fjodor endete die alte Dynastie der Rjurikiden, die seit Rjurik (862) geherrscht hatte. Das Wort „царь“ ist der Titel des Herrschers: Zar."
+     },
+     {
+      "id": "golod",
+      "jahr": "1601",
+      "ru": "Три го́да был го́лод. У люде́й не́ было хле́ба.",
+      "de": "Drei Jahre lang herrschte Hunger. Die Menschen hatten kein Brot.",
+      "info": "Von 1601 bis 1603 vernichteten Kälte und Regen die Ernte, und sehr viele Menschen starben. „Го́лод“ heißt Hunger, Hungersnot."
+     },
+     {
+      "id": "samozvanets",
+      "jahr": "1605",
+      "ru": "Пото́м пришёл челове́к и сказа́л: «Я сын Ива́на Гро́зного!»",
+      "de": "Dann kam ein Mann und sagte: „Ich bin der Sohn Iwans des Schrecklichen!“",
+      "info": "Der Mann war ein Betrüger, der sich als den früh gestorbenen Zarewitsch Dmitri ausgab: der „Лжедими́трий“ (falsche Dmitri). Mit polnischer Hilfe wurde er 1605 Zar und 1606 getötet; später folgte ein zweiter Falscher Dmitri."
+     },
+     {
+      "id": "polaki",
+      "jahr": "1610",
+      "ru": "В Москве́ бы́ли по́льские солда́ты. Они́ жи́ли в Кремле́.",
+      "de": "In Moskau waren polnische Soldaten. Sie wohnten im Kreml.",
+      "info": "Ein Teil der Bojaren ließ 1610 polnische Truppen in die Stadt; sie blieben bis 1612. Das Land hatte keinen Zaren und war in großer Not. Polen-Litauen war damals eine Großmacht: Manche von ihnen wollten den polnischen Prinzen Władysław als Zaren, und auch Schweden griff ein. Die Wirren waren also auch ein Machtkampf zwischen Staaten."
+     },
+     {
+      "id": "minin",
+      "jahr": "1612",
+      "ru": "Ми́нин и Пожа́рский собра́ли а́рмию. В 1612 году́ они́ освободи́ли Москву́.",
+      "de": "Minin und Poscharski stellten ein Heer auf. Im Jahr 1612 befreiten sie Moskau.",
+      "info": "Kosma Minin war ein Kaufmann aus Nischni Nowgorod, Fürst Dmitri Poscharski ein Heerführer. Das Volk gab Geld und Schmuck für das Heer. „Освободи́ть“ heißt befreien."
+     },
+     {
+      "id": "romanov",
+      "jahr": "1613",
+      "ru": "В 1613 году́ царём стал Михаи́л Рома́нов. Ему́ бы́ло шестна́дцать лет.",
+      "de": "Im Jahr 1613 wurde Michail Romanow Zar. Er war sechzehn Jahre alt.",
+      "info": "Eine Versammlung aus allen Ständen wählte ihn. Seine Familie, die Romanows, herrschte danach über 300 Jahre, bis 1917."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Что случи́лось в 1598 году́?",
+      "de": "Was geschah im Jahr 1598?",
+      "richtig": {
+       "text": "У́мер царь Фёдор",
+       "de": "Zar Fjodor starb"
+      },
+      "falsch": [
+       {
+        "text": "Начался́ го́лод",
+        "de": "Eine Hungersnot begann",
+        "hinweis": "Der Hunger kam erst ab 1601, also nach dem Tod des Zaren."
+       },
+       {
+        "text": "Рома́нов стал царём",
+        "de": "Ein Romanow wurde Zar",
+        "hinweis": "Das geschah erst 1613, nach der Zeit der Wirren."
+       }
+      ]
+     },
+     {
+      "text": "Кто освободи́л Москву́ в 1612 году́?",
+      "de": "Wer befreite Moskau im Jahr 1612?",
+      "richtig": {
+       "text": "Ми́нин и Пожа́рский",
+       "de": "Minin und Poscharski"
+      },
+      "falsch": [
+       {
+        "text": "По́льские солда́ты",
+        "de": "Die polnischen Soldaten",
+        "hinweis": "Sie hatten Moskau besetzt; sie wurden vertrieben."
+       },
+       {
+        "text": "Ива́н Гро́зный",
+        "de": "Iwan der Schreckliche",
+        "hinweis": "Iwan der Schreckliche starb schon 1584; er war der Vater des Zaren Fjodor."
+       }
+      ]
+     },
+     {
+      "text": "Ско́лько лет бы́ло Михаи́лу Рома́нову?",
+      "de": "Wie alt war Michail Romanow?",
+      "richtig": {
+       "text": "Шестна́дцать",
+       "de": "Sechzehn"
+      },
+      "falsch": [
+       {
+        "text": "Со́рок",
+        "de": "Vierzig",
+        "hinweis": "So alt war er nicht: Er war fast noch ein Junge."
+       },
+       {
+        "text": "Шесть",
+        "de": "Sechs",
+        "hinweis": "„Шесть“ ist 6, „шестна́дцать“ ist 16."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pyotr",
+    "jahr": "1703",
+    "ru": "Пётр Пе́рвый",
+    "de": "Peter der Große",
+    "szenen": [
+     {
+      "id": "gollandiya",
+      "jahr": "1697",
+      "ru": "В 1697 году́ царь Пётр пое́хал в Голла́ндию. Там он сам стро́ил корабли́.",
+      "de": "Im Jahr 1697 reiste Zar Peter nach Holland. Dort baute er selbst Schiffe.",
+      "info": "Peter reiste mit einer großen Gesandtschaft durch Westeuropa und arbeitete in Holland als Zimmermann auf einer Werft. Er wollte vom Westen lernen, vor allem den Schiffbau."
+     },
+     {
+      "id": "borody",
+      "jahr": "1698",
+      "ru": "Пётр сам отре́зал боя́рам бо́роды. Кто хоте́л носи́ть бо́роду, до́лжен был плати́ть нало́г.",
+      "de": "Peter schnitt den Bojaren eigenhändig die Bärte ab. Wer einen Bart tragen wollte, musste Steuern zahlen.",
+      "info": "Der Bart galt als altrussisch, Peter wollte den westlichen Stil. Die Bartsteuer kam 1705. „Боя́ре“ waren hohe Adlige."
+     },
+     {
+      "id": "peterburg",
+      "jahr": "1703",
+      "ru": "В 1703 году́ Пётр основа́л го́род на боло́те. Мно́гие рабо́чие там у́мерли.",
+      "de": "Im Jahr 1703 gründete Peter eine Stadt im Sumpf. Viele Arbeiter starben dort.",
+      "info": "Sankt Petersburg entstand an der Newa auf sumpfigem Land, das Russland kurz zuvor von Schweden erobert hatte. Zehntausende Arbeiter, viele davon zwangsverpflichtet, bauten die Stadt unter härtesten Bedingungen; viele starben an Krankheit und Erschöpfung."
+     },
+     {
+      "id": "poltava",
+      "jahr": "1709",
+      "ru": "В 1709 году́ ру́сские победи́ли шве́дов под Полта́вой.",
+      "de": "Im Jahr 1709 besiegten die Russen die Schweden bei Poltawa.",
+      "info": "Im Nordischen Krieg (1700–1721) kämpfte Russland gegen Schweden um den Zugang zur Ostsee. Bei Poltawa in der Ukraine schlug Peter das Heer König Karls XII.; danach war Russland die stärkste Macht im Norden."
+     },
+     {
+      "id": "stolitsa",
+      "jahr": "1712",
+      "ru": "С 1712 го́да Петербу́рг был столи́цей Росси́и. Го́род стал «окно́м в Евро́пу».",
+      "de": "Seit 1712 war Petersburg die Hauptstadt Russlands. Die Stadt wurde zum „Fenster nach Europa“.",
+      "info": "Seit 1712 saß der Hof in Petersburg statt in Moskau. „Окно́“ (Fenster) ist ein Bild: Über die Ostsee kamen Handel, Waren und neue Ideen ins Land."
+     },
+     {
+      "id": "imperator",
+      "jahr": "1721",
+      "ru": "В 1721 году́ Пётр стал импера́тором. Росси́я ста́ла импе́рией.",
+      "de": "Im Jahr 1721 wurde Peter Kaiser. Russland wurde ein Kaiserreich.",
+      "info": "Nach dem Frieden von Nystad mit Schweden (1721) nannte der Senat Peter „Vater des Vaterlandes“ und Kaiser. Vorher hieß der Herrscher „царь“."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Что де́лал Пётр в Голла́ндии?",
+      "de": "Was machte Peter in Holland?",
+      "richtig": {
+       "text": "Стро́ил корабли́",
+       "de": "Er baute Schiffe"
+      },
+      "falsch": [
+       {
+        "text": "Воева́л со шве́дами",
+        "de": "Er kämpfte gegen die Schweden",
+        "hinweis": "Den Krieg gegen Schweden führte er später, ab 1700."
+       },
+       {
+        "text": "Жил в Кремле́",
+        "de": "Er wohnte im Kreml",
+        "hinweis": "Er war ja nach Westeuropa gereist, weit weg vom Kreml."
+       }
+      ]
+     },
+     {
+      "text": "Когда́ ру́сские победи́ли шве́дов под Полта́вой?",
+      "de": "Wann besiegten die Russen die Schweden bei Poltawa?",
+      "richtig": {
+       "text": "В 1709 году́",
+       "de": "Im Jahr 1709"
+      },
+      "falsch": [
+       {
+        "text": "В 1703 году́",
+        "de": "Im Jahr 1703",
+        "hinweis": "1703 gründete Peter Petersburg."
+       },
+       {
+        "text": "В 1721 году́",
+        "de": "Im Jahr 1721",
+        "hinweis": "1721 wurde Peter Kaiser."
+       }
+      ]
+     },
+     {
+      "text": "Кем Пётр стал в 1721 году́?",
+      "de": "Was wurde Peter im Jahr 1721?",
+      "richtig": {
+       "text": "Импера́тором",
+       "de": "Kaiser"
+      },
+      "falsch": [
+       {
+        "text": "Царём",
+        "de": "Zar",
+        "hinweis": "Zar war Peter schon seit seiner Kindheit; 1721 kam der Kaisertitel dazu."
+       },
+       {
+        "text": "Патриа́рхом",
+        "de": "Patriarch",
+        "hinweis": "Der Patriarch ist das Oberhaupt der Kirche, kein Herrscher."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ekaterina",
+    "jahr": "1762",
+    "ru": "Екатери́на Вели́кая",
+    "de": "Katharina die Große",
+    "szenen": [
+     {
+      "id": "printsessa",
+      "jahr": "1744",
+      "ru": "Софи́я была́ неме́цкой принце́ссой. В 1744 году́ она́ прие́хала в Росси́ю.",
+      "de": "Sophie war eine deutsche Prinzessin. Im Jahr 1744 kam sie nach Russland.",
+      "info": "Sophie von Anhalt-Zerbst wurde 1729 in Stettin geboren. In Russland nahm sie den orthodoxen Glauben und den russischen Namen Jekaterina (deutsch Katharina) an und heiratete 1745 den Thronfolger Peter."
+     },
+     {
+      "id": "perevorot",
+      "jahr": "1762",
+      "ru": "В 1762 году́ солда́ты помогли́ Екатери́не. Она́ ста́ла императри́цей.",
+      "de": "Im Jahr 1762 halfen die Soldaten Katharina. Sie wurde Kaiserin.",
+      "info": "Die Garderegimenter stürzten ihren Mann, Kaiser Peter III.; er starb wenige Tage später in Haft, unter nie ganz geklärten Umständen. Katharina trug bei dem Putsch eine Gardeuniform."
+     },
+     {
+      "id": "voltaire",
+      "jahr": "1763",
+      "ru": "Она́ писа́ла пи́сьма Вольте́ру и собира́ла карти́ны.",
+      "de": "Sie schrieb Briefe an Voltaire und sammelte Gemälde.",
+      "info": "Mit dem französischen Philosophen Voltaire stand sie jahrelang im Briefwechsel. Ihre Gemälde bildeten den Grundstock der Eremitage in Petersburg, heute eines der großen Museen der Welt. Sie verstand sich als „aufgeklärte“ Herrscherin."
+     },
+     {
+      "id": "kolonisty",
+      "jahr": "1763",
+      "ru": "В 1763 году́ она́ пригласи́ла не́мцев на Во́лгу. Они́ получи́ли зе́млю.",
+      "de": "Im Jahr 1763 lud sie Deutsche an die Wolga ein. Sie bekamen Land.",
+      "info": "Ihr Manifest warb um Siedler mit Land, Steuervorteilen und Religionsfreiheit. Tausende deutsche Familien kamen; die „Wolgadeutschen“ lebten dort bis zu ihrer Deportation im Jahr 1941."
+     },
+     {
+      "id": "pugachev",
+      "jahr": "1773",
+      "ru": "В 1773 году́ Пугачёв повёл крепостны́х на войну́. Но они́ проигра́ли.",
+      "de": "Im Jahr 1773 führte Pugatschow Leibeigene in den Krieg. Aber sie verloren.",
+      "info": "„Крепостны́е“ waren Bauern, die dem Gutsherrn gehörten und mit dem Land verkauft werden konnten. Der Aufstand (1773–1775) wurde niedergeschlagen, Pugatschow hingerichtet. Die Leibeigenschaft blieb und wurde unter Katharina sogar härter."
+     },
+     {
+      "id": "rossiya",
+      "jahr": "1783",
+      "ru": "Росси́я ста́ла бо́льше. Она́ взяла́ Крым и часть По́льши.",
+      "de": "Russland wurde größer. Es nahm die Krim und einen Teil Polens.",
+      "info": "1783 wurde das Krim-Khanat eingegliedert; zwischen 1772 und 1795 teilten Russland, Preußen und Österreich Polen unter sich auf, bis der polnische Staat von der Karte verschwand. Die Krim war ein Khanat der Krimtataren unter osmanischem Schutz gewesen; viele Krimtataren verloren ihr Land oder wanderten aus. Die Adelsrepublik Polen-Litauen, einst eine Großmacht, war durch inneren Streit geschwächt; nach der dritten Teilung 1795 gab es bis 1918 keinen polnischen Staat. Für viele Völker bedeutete das den Verlust ihrer Selbstständigkeit."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Отку́да прие́хала Екатери́на в 1744 году́?",
+      "de": "Woher kam Katharina im Jahr 1744?",
+      "richtig": {
+       "text": "Из Герма́нии",
+       "de": "Aus Deutschland"
+      },
+      "falsch": [
+       {
+        "text": "Из Фра́нции",
+        "de": "Aus Frankreich",
+        "hinweis": "Mit Frankreich verband sie nur der Briefwechsel mit Voltaire."
+       },
+       {
+        "text": "Из Росси́и",
+        "de": "Aus Russland",
+        "hinweis": "Sie reiste ja erst damals nach Russland."
+       }
+      ]
+     },
+     {
+      "text": "Кому́ она́ писа́ла пи́сьма?",
+      "de": "An wen schrieb sie Briefe?",
+      "richtig": {
+       "text": "Вольте́ру",
+       "de": "An Voltaire"
+      },
+      "falsch": [
+       {
+        "text": "Пугачёву",
+        "de": "An Pugatschow",
+        "hinweis": "Pugatschow war ihr Gegner im Aufstand."
+       },
+       {
+        "text": "Петру́ Пе́рвому",
+        "de": "An Peter den Großen",
+        "hinweis": "Peter der Große starb 1725, lange vor ihrer Zeit."
+       }
+      ]
+     },
+     {
+      "text": "Куда́ Екатери́на пригласи́ла не́мцев?",
+      "de": "Wohin lud Katharina die Deutschen ein?",
+      "richtig": {
+       "text": "На Во́лгу",
+       "de": "An die Wolga"
+      },
+      "falsch": [
+       {
+        "text": "В Крым",
+        "de": "Auf die Krim",
+        "hinweis": "Die Krim kam erst 1783 zu Russland."
+       },
+       {
+        "text": "В Петербу́рг",
+        "de": "Nach Petersburg",
+        "hinweis": "Die Siedler bekamen Ackerland, keine Wohnungen in der Stadt."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "voyna1812",
+    "jahr": "1812",
+    "ru": "Война́ с Наполео́ном",
+    "de": "Der Krieg gegen Napoleon",
+    "szenen": [
+     {
+      "id": "armiya",
+      "jahr": "1812",
+      "ru": "В ию́не 1812 го́да Наполео́н перешёл грани́цу Росси́и. С ним шла огро́мная а́рмия.",
+      "de": "Im Juni 1812 überschritt Napoleon die Grenze Russlands. Mit ihm zog ein riesiges Heer.",
+      "info": "Die „Große Armee“ zählte mehr als eine halbe Million Mann aus vielen Ländern; auch Deutsche, Polen und Italiener marschierten mit. Napoleon wollte Zar Alexander I. zwingen, sich ihm zu fügen."
+     },
+     {
+      "id": "borodino",
+      "jahr": "1812",
+      "ru": "Под Бородино́м была́ огро́мная би́тва. Ты́сячи солда́т поги́бли с обе́их сторо́н.",
+      "de": "Bei Borodino fand eine riesige Schlacht statt. Tausende Soldaten starben auf beiden Seiten.",
+      "info": "Am 7. September 1812 standen sich die Heere unter Kutusow und Napoleon gegenüber. Es war einer der blutigsten Tage der Napoleonischen Kriege; beide Seiten verloren zusammen weit über 60.000 Mann. Keiner siegte klar, doch die Russen gaben danach Moskau auf."
+     },
+     {
+      "id": "moskva",
+      "jahr": "1812",
+      "ru": "Наполео́н вошёл в пусто́й го́род. Москва́ загоре́лась.",
+      "de": "Napoleon zog in die leere Stadt ein. Moskau begann zu brennen.",
+      "info": "Die meisten Einwohner waren geflohen, die russische Armee hatte die Stadt geräumt. Wer das Feuer legte, ist bis heute umstritten. Napoleon fand weder Frieden noch Vorräte."
+     },
+     {
+      "id": "otstuplenie",
+      "jahr": "1812",
+      "ru": "Францу́зы шли наза́д по снегу́. Мно́гие у́мерли от хо́лода и го́лода.",
+      "de": "Die Franzosen zogen durch den Schnee zurück. Viele starben an Kälte und Hunger.",
+      "info": "Nach einem Monat in Moskau trat Napoleon im Oktober den Rückzug an. Winter, Hunger, Krankheit und Angriffe russischer Partisanen und Kosaken zerrieben das Heer. „Хо́лод“ heißt Kälte."
+     },
+     {
+      "id": "berezina",
+      "jahr": "1812",
+      "ru": "У реки́ Березины́ францу́зы потеря́ли ещё мно́го люде́й. Домо́й верну́лись немно́гие.",
+      "de": "An der Beresina verloren die Franzosen noch viele Menschen. Nur wenige kehrten heim.",
+      "info": "Im November 1812 retteten sich Reste der Großen Armee über eilig gebaute Brücken über die Beresina (im heutigen Belarus). Von mehr als einer halben Million Soldaten kam nur ein Bruchteil zurück. Im Deutschen ist „Beresina“ seither ein Wort für eine Katastrophe."
+     },
+     {
+      "id": "parizh",
+      "jahr": "1814",
+      "ru": "В 1814 году́ ру́сские солда́ты вошли́ в Пари́ж. Наполео́н проигра́л войну́.",
+      "de": "Im Jahr 1814 zogen russische Soldaten in Paris ein. Napoleon verlor den Krieg.",
+      "info": "Die Russen verfolgten die geschlagene Armee bis nach Frankreich und nahmen im März 1814 gemeinsam mit Preußen und Österreichern Paris ein. In Russland heißt der Krieg von 1812 „Оте́чественная война́“. Leo Tolstoi erzählt davon in seinem Roman „Война́ и мир“."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Когда́ Наполео́н перешёл грани́цу Росси́и?",
+      "de": "Wann überschritt Napoleon die Grenze Russlands?",
+      "richtig": {
+       "text": "В 1812 году́",
+       "de": "Im Jahr 1812"
+      },
+      "falsch": [
+       {
+        "text": "В 1814 году́",
+        "de": "Im Jahr 1814",
+        "hinweis": "1814 zogen die Russen in Paris ein."
+       },
+       {
+        "text": "В 1613 году́",
+        "de": "Im Jahr 1613",
+        "hinweis": "1613 wurde Michail Romanow Zar, fast 200 Jahre früher."
+       }
+      ]
+     },
+     {
+      "text": "Где была́ огро́мная би́тва?",
+      "de": "Wo fand die riesige Schlacht statt?",
+      "richtig": {
+       "text": "Под Бородино́м",
+       "de": "Bei Borodino"
+      },
+      "falsch": [
+       {
+        "text": "Под Полта́вой",
+        "de": "Bei Poltawa",
+        "hinweis": "Bei Poltawa besiegte Peter der Große 1709 die Schweden."
+       },
+       {
+        "text": "У реки́ Березины́",
+        "de": "An der Beresina",
+        "hinweis": "Dort retteten sich die Franzosen erst im November auf dem Rückzug."
+       }
+      ]
+     },
+     {
+      "text": "Что случи́лось, когда́ Наполео́н вошёл в Москву́?",
+      "de": "Was geschah, als Napoleon in Moskau einzog?",
+      "richtig": {
+       "text": "Москва́ загоре́лась",
+       "de": "Moskau begann zu brennen"
+      },
+      "falsch": [
+       {
+        "text": "Была́ би́тва",
+        "de": "Es gab eine Schlacht",
+        "hinweis": "Die Schlacht war vorher, bei Borodino; die Stadt war leer."
+       },
+       {
+        "text": "Царь пришёл в го́род",
+        "de": "Der Zar kam in die Stadt",
+        "hinweis": "Alexander I. war nicht in Moskau; Napoleon fand die Stadt leer."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "krepostnoe",
+    "jahr": "1861",
+    "ru": "Отме́на крепостно́го пра́ва",
+    "de": "Das Ende der Leibeigenschaft",
+    "szenen": [
+     {
+      "id": "pole",
+      "jahr": "vor 1861",
+      "ru": "Крепостны́е рабо́тали на по́ле. Земля́ принадлежа́ла поме́щику.",
+      "de": "Die Leibeigenen arbeiteten auf dem Feld. Das Land gehörte dem Gutsherrn.",
+      "info": "Leibeigene (крепостны́е) waren an das Land und an ihren Gutsherrn (поме́щик) gebunden. Sie arbeiteten für ihn, durften ohne seine Erlaubnis nicht wegziehen und konnten sogar verkauft werden. Um 1850 war mehr als ein Drittel der Menschen in Russland leibeigen. Das Wort hängt mit крепи́ть = festmachen, binden zusammen."
+     },
+     {
+      "id": "dekabristy",
+      "jahr": "1825",
+      "ru": "В 1825 году́ офице́ры вы́шли на пло́щадь. Царь Никола́й I подави́л восста́ние.",
+      "de": "Im Jahr 1825 gingen Offiziere auf den Platz. Zar Nikolaus I. schlug den Aufstand nieder.",
+      "info": "Die Dekabristen (декабри́сты, von дека́брь = Dezember) waren junge Offiziere. Sie wollten eine Verfassung und das Ende der Leibeigenschaft. Am 14. Dezember 1825 standen sie mit rund 3000 Soldaten auf dem Senatsplatz in Sankt Petersburg, um das Reiterstandbild Peters des Großen. Der Aufstand wurde noch am selben Tag niedergeschlagen: Fünf Anführer wurden gehängt, viele andere nach Sibirien verbannt. Wort: восста́ние = Aufstand."
+     },
+     {
+      "id": "manifest",
+      "jahr": "1861",
+      "ru": "В 1861 году́ царь Алекса́ндр II дал крестья́нам свобо́ду. Но за зе́млю они́ до́лго плати́ли.",
+      "de": "Im Jahr 1861 gab Zar Alexander II. den Bauern die Freiheit. Aber für das Land zahlten sie lange.",
+      "info": "Im Frühjahr 1861 wurde das Manifest in den Kirchen verlesen: Mehr als 20 Millionen Menschen waren nicht mehr Eigentum ihres Gutsherrn. Das Land aber mussten sie ihm über Jahrzehnte abkaufen (Ablösezahlungen); erst 1907 wurden sie ganz gestrichen. Viele Bauern blieben deshalb arm und verschuldet. Alexander II. heißt in Russland Царь-Освободи́тель, „Zar-Befreier“."
+     },
+     {
+      "id": "attentat",
+      "jahr": "1881",
+      "ru": "В 1881 году́ террори́сты бро́сили бо́мбу в царя́. Алекса́ндр II у́мер.",
+      "de": "Im Jahr 1881 warfen Terroristen eine Bombe auf den Zaren. Alexander II. starb.",
+      "info": "Die Gruppe „Наро́дная во́ля“ (Volkswille) hatte den Zaren schon lange gejagt; am Katharinenkanal in Sankt Petersburg gelang ihr der Anschlag, Alexander II. starb am selben Tag. Sein Sohn Alexander III. nahm viele Reformen zurück. An der Stelle steht heute die Erlöserkirche auf dem Blut."
+     },
+     {
+      "id": "doroga",
+      "jahr": "1891",
+      "ru": "В 1891 году́ на́чали стро́ить Транссиби́рскую желе́зную доро́гу. Росли́ фа́брики и города́.",
+      "de": "Im Jahr 1891 begann man, die Transsibirische Eisenbahn zu bauen. Fabriken und Städte wuchsen.",
+      "info": "Die Transsib verbindet Moskau mit dem Pazifik bei Wladiwostok, heute rund 9300 Kilometer. Gebaut haben sie Zehntausende Arbeiter, oft unter harten Bedingungen; die ganze Strecke war erst 1916 fertig. Mit Eisenbahn und Fabriken wuchsen Städte und eine Arbeiterschaft, die später in der Revolution eine große Rolle spielte. Wort: желе́зная доро́га = Eisenbahn."
+     },
+     {
+      "id": "knigi",
+      "jahr": "19. Jh.",
+      "ru": "Толсто́й, Достое́вский и Че́хов писа́ли вели́кие кни́ги. Их чита́ют во всём ми́ре.",
+      "de": "Tolstoi, Dostojewski und Tschechow schrieben große Bücher. Man liest sie auf der ganzen Welt.",
+      "info": "Lew Tolstoi schrieb „Война́ и мир“ (Krieg und Frieden, 1869) und „А́нна Каре́нина“ (1877). Fjodor Dostojewski schrieb „Преступле́ние и наказа́ние“ (Schuld und Sühne, 1866) und „Бра́тья Карама́зовы“ (1880). Anton Tschechow schrieb Erzählungen und Theaterstücke, zuletzt „Вишнёвый сад“ (Der Kirschgarten, 1904)."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Когда́ царь Алекса́ндр II дал крестья́нам свобо́ду?",
+      "de": "Wann gab Zar Alexander II. den Bauern die Freiheit?",
+      "richtig": {
+       "text": "в 1861 году́",
+       "de": "im Jahr 1861"
+      },
+      "falsch": [
+       {
+        "text": "в 1825 году́",
+        "de": "im Jahr 1825",
+        "hinweis": "1825 standen Offiziere auf dem Senatsplatz, die Dekabristen. Die Leibeigenschaft blieb damals bestehen."
+       },
+       {
+        "text": "в 1881 году́",
+        "de": "im Jahr 1881",
+        "hinweis": "1881 wurde Alexander II. selbst von Terroristen getötet, zwanzig Jahre nach der Reform."
+       }
+      ]
+     },
+     {
+      "text": "Что крестья́нам на́до бы́ло де́лать по́сле 1861 го́да?",
+      "de": "Was mussten die Bauern nach 1861 tun?",
+      "richtig": {
+       "text": "Плати́ть за зе́млю.",
+       "de": "Für das Land zahlen."
+      },
+      "falsch": [
+       {
+        "text": "Получи́ть зе́млю беспла́тно.",
+        "de": "Das Land umsonst bekommen.",
+        "hinweis": "Nein: Sie mussten das Land über viele Jahre abkaufen."
+       },
+       {
+        "text": "Стать поме́щиками.",
+        "de": "Gutsherren werden.",
+        "hinweis": "Nein: Die Gutsherren behielten einen großen Teil des Landes, die Bauern blieben meist arm."
+       }
+      ]
+     },
+     {
+      "text": "Что случи́лось в 1881 году́?",
+      "de": "Was geschah im Jahr 1881?",
+      "richtig": {
+       "text": "Террори́сты уби́ли царя́.",
+       "de": "Terroristen töteten den Zaren."
+      },
+      "falsch": [
+       {
+        "text": "На́чали стро́ить Транссиби́р.",
+        "de": "Man begann, die Transsib zu bauen.",
+        "hinweis": "Der Bau begann erst zehn Jahre später, 1891."
+       },
+       {
+        "text": "Офице́ры вы́шли на пло́щадь.",
+        "de": "Offiziere gingen auf den Platz.",
+        "hinweis": "Das war 1825, der Aufstand der Dekabristen."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "revolyutsiya",
+    "jahr": "1917",
+    "ru": "Револю́ция",
+    "de": "Die Revolution",
+    "szenen": [
+     {
+      "id": "krovavoe",
+      "jahr": "1905",
+      "ru": "В 1905 году́ рабо́чие пошли́ к царю́ с про́сьбой. Солда́ты стреля́ли в люде́й.",
+      "de": "Im Jahr 1905 gingen Arbeiter mit einer Bitte zum Zaren. Soldaten schossen auf die Menschen.",
+      "info": "An einem Sonntag im Januar 1905 zogen Zehntausende Arbeiter mit dem Priester Georgi Gapon zum Winterpalast in Sankt Petersburg. Sie wollten dem Zaren eine Bitte übergeben: bessere Löhne, kürzere Arbeitszeit, Rechte. Soldaten schossen in die Menge. Die Zahl der Toten ist umstritten, offiziell etwa 130, nach Schätzungen mehrere hundert. Der „Blutsonntag“ erschütterte das Vertrauen in den Zaren; es folgte die Revolution von 1905."
+     },
+     {
+      "id": "krieg",
+      "jahr": "1914",
+      "ru": "В 1914 году́ начала́сь пе́рвая мирова́я война́. Миллио́ны солда́т пошли́ на фронт.",
+      "de": "Im Jahr 1914 begann der Erste Weltkrieg. Millionen Soldaten gingen an die Front.",
+      "info": "Russland kämpfte gegen Deutschland und Österreich-Ungarn. Das Heer war schlecht ausgerüstet, es gab große Niederlagen. Fast zwei Millionen russische Soldaten starben; in den Städten wurden Brot und Brennholz knapp. Wort: фронт = Front."
+     },
+     {
+      "id": "fevral",
+      "jahr": "1917",
+      "ru": "В феврале́ 1917 го́да же́нщины в Петрогра́де тре́бовали хле́ба. Царь Никола́й II отказа́лся от вла́сти.",
+      "de": "Im Februar 1917 forderten die Frauen in Petrograd Brot. Zar Nikolaus II. verzichtete auf die Macht.",
+      "info": "Petrograd hieß Sankt Petersburg seit 1914. Zuerst streikten Arbeiterinnen, dann Hunderttausende; die Soldaten schossen nicht mehr auf die Menge. Wenige Tage später dankte der Zar ab, nach über 300 Jahren Herrschaft der Romanows. Nach dem damals in Russland geltenden Kalender war es noch Februar, nach unserem schon März; darum sagt man „Februarrevolution“. Wort: власть = Macht."
+     },
+     {
+      "id": "aurora",
+      "jahr": "1917",
+      "ru": "В октябре́ 1917 го́да большевики́ с Ле́ниным взя́ли власть. Кре́йсер «Авро́ра» стоя́л на Неве́.",
+      "de": "Im Oktober 1917 ergriffen die Bolschewiki mit Lenin die Macht. Der Kreuzer „Aurora“ lag auf der Newa.",
+      "info": "Eine Provisorische Regierung (zuletzt unter Alexander Kerenski) hatte seit dem Februar regiert, aber den Krieg nicht beendet. Die Bolschewiki (von большинство́ = Mehrheit) unter Wladimir Lenin stürzten sie. Nach unserem Kalender war es der 7. November; darum „Oktoberrevolution“. Der Kreuzer „Авро́ра“ lag in Petrograd; ein Schuss von ihm gilt als Signal des Aufstands. Heute ist er ein Museumsschiff in Sankt Petersburg."
+     },
+     {
+      "id": "zimniy",
+      "jahr": "1917",
+      "ru": "Но́чью они́ взя́ли Зи́мний дворе́ц. Штурм был небольши́м, поги́бло ма́ло люде́й.",
+      "de": "Nachts nahmen sie den Winterpalast. Der Sturm war klein, es starben wenige Menschen.",
+      "info": "Das große Bild vom wilden Sturm stammt aus dem Film „Октя́брь“ von Sergej Eisenstein (1928). In Wirklichkeit drangen Rotgardisten und Soldaten fast ohne Widerstand ein und nahmen die Minister der Provisorischen Regierung fest. Es gab nur wenige Tote. Die Folgen waren dagegen riesig: Es kam der Bürgerkrieg. Wort: штурм = Sturm, Angriff."
+     },
+     {
+      "id": "semya",
+      "jahr": "1918",
+      "ru": "В 1918 году́ большевики́ уби́ли в Екатеринбу́рге бы́вшего царя́ и его́ семью́.",
+      "de": "Im Jahr 1918 töteten die Bolschewiki in Jekaterinburg den früheren Zaren und seine Familie.",
+      "info": "In der Nacht zum 17. Juli 1918 wurden im Keller eines Hauses in Jekaterinburg Nikolaus II., seine Frau Alexandra und die fünf Kinder erschossen: Olga, Tatjana, Maria, Anastasia und Alexej. Die Kinder waren zwischen 13 und 22 Jahre alt. Mit ihnen starben vier Bedienstete. Der Befehl kam wohl aus der Führung der Bolschewiki; ein schriftlicher Beleg fehlt, die genauen Umstände werden bis heute diskutiert. Wort: семья́ = Familie."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Когда́ царь Никола́й II отказа́лся от вла́сти?",
+      "de": "Wann verzichtete Zar Nikolaus II. auf die Macht?",
+      "richtig": {
+       "text": "в феврале́ 1917 го́да",
+       "de": "im Februar 1917"
+      },
+      "falsch": [
+       {
+        "text": "в 1905 году́",
+        "de": "im Jahr 1905",
+        "hinweis": "1905 schossen Soldaten auf Arbeiter, aber der Zar blieb im Amt."
+       },
+       {
+        "text": "в октябре́ 1917 го́да",
+        "de": "im Oktober 1917",
+        "hinweis": "Im Oktober 1917 war der Zar schon weg; da ergriffen die Bolschewiki die Macht."
+       }
+      ]
+     },
+     {
+      "text": "Кто взял власть в октябре́ 1917 го́да?",
+      "de": "Wer ergriff im Oktober 1917 die Macht?",
+      "richtig": {
+       "text": "Большевики́ с Ле́ниным.",
+       "de": "Die Bolschewiki mit Lenin."
+      },
+      "falsch": [
+       {
+        "text": "Же́нщины в Петрогра́де.",
+        "de": "Die Frauen in Petrograd.",
+        "hinweis": "Die Frauen forderten im Februar Brot; die Macht ergriffen sie nicht."
+       },
+       {
+        "text": "Царь Никола́й II.",
+        "de": "Zar Nikolaus II.",
+        "hinweis": "Er hatte schon im Februar auf die Macht verzichtet."
+       }
+      ]
+     },
+     {
+      "text": "Каки́м был штурм Зи́мнего дворца́?",
+      "de": "Wie war der Sturm auf den Winterpalast?",
+      "richtig": {
+       "text": "Небольши́м.",
+       "de": "Klein."
+      },
+      "falsch": [
+       {
+        "text": "Огро́мным.",
+        "de": "Riesig.",
+        "hinweis": "So zeigt es der Film „Oktober“ von 1928; in Wirklichkeit gab es kaum Kämpfe."
+       },
+       {
+        "text": "До́лгим.",
+        "de": "Lang.",
+        "hinweis": "Nein: Es war eine einzige Nacht, und es gab kaum Kämpfe."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sssr",
+    "jahr": "1922",
+    "ru": "Рожде́ние СССР",
+    "de": "Die Geburt der UdSSR",
+    "szenen": [
+     {
+      "id": "moskva",
+      "jahr": "1918",
+      "ru": "В 1918 году́ Москва́ опя́ть ста́ла столи́цей. Прави́тельство перее́хало в Кремль.",
+      "de": "Im Jahr 1918 wurde Moskau wieder Hauptstadt. Die Regierung zog in den Kreml.",
+      "info": "Seit Peter dem Großen war Sankt Petersburg Hauptstadt. Im März 1918 verlegten die Bolschewiki die Regierung nach Moskau, weil Petrograd zu nah an der Front gegen Deutschland lag. Lenin lebte und arbeitete im Kreml. Wort: столи́ца = Hauptstadt."
+     },
+     {
+      "id": "voyna",
+      "jahr": "1918",
+      "ru": "С 1918 го́да кра́сные воева́ли с бе́лыми. Ру́сские стреля́ли в ру́сских.",
+      "de": "Seit 1918 kämpften die Roten gegen die Weißen. Russen schossen auf Russen.",
+      "info": "Im Bürgerkrieg von 1918 bis 1922 kämpften die Rote Armee der Bolschewiki und die Weißen, eine bunte Mischung aus Offizieren, Zarenanhängern und Gegnern der Bolschewiki. Dazu kamen Bauernheere und ausländische Truppen. Mehrere Millionen Menschen starben, durch Kämpfe, Terror auf beiden Seiten, Hunger und Seuchen; Schätzungen reichen von etwa 7 bis 12 Millionen. Wort: гражда́нская война́ = Bürgerkrieg."
+     },
+     {
+      "id": "nep",
+      "jahr": "1921",
+      "ru": "В 1921 году́ был го́лод. Тогда́ Ле́нин разреши́л ча́стную торго́влю.",
+      "de": "Im Jahr 1921 gab es Hunger. Damals erlaubte Lenin den Privathandel.",
+      "info": "Krieg, Dürre und Zwangsabgaben führten 1921/22 an Wolga und Ural zu einer Hungersnot mit rund fünf Millionen Toten. Hilfe kam auch aus dem Ausland, zum Beispiel organisiert von Fridtjof Nansen. Lenin hatte schon im März 1921, nach Bauernaufständen und dem Matrosenaufstand von Kronstadt, die „Neue Ökonomische Politik“ eingeführt (нэп): Kleine Betriebe, Händler und Bauern durften wieder verkaufen, die Wirtschaft erholte sich. Wort: торго́вля = Handel."
+     },
+     {
+      "id": "sssr",
+      "jahr": "1922",
+      "ru": "В конце́ 1922 го́да четы́ре респу́блики объедини́лись. Так появи́лся СССР.",
+      "de": "Ende 1922 schlossen sich vier Republiken zusammen. So entstand die UdSSR.",
+      "info": "Am 30. Dezember 1922 gründeten Russland, die Ukraine, Belarus und Transkaukasien (Georgien, Armenien, Aserbaidschan) die Sowjetunion, russisch Сою́з Сове́тских Социалисти́ческих Респу́блик, kurz СССР. Auf dem Papier waren die Republiken gleichberechtigt; in Wirklichkeit entschied die Kommunistische Partei in Moskau. Später kamen weitere Republiken dazu, am Ende waren es fünfzehn. Wort: сове́т = Rat."
+     },
+     {
+      "id": "lenin",
+      "jahr": "1924",
+      "ru": "В январе́ 1924 го́да Ле́нин у́мер. Его́ те́ло положи́ли в мавзоле́й на Кра́сной пло́щади.",
+      "de": "Im Januar 1924 starb Lenin. Sein Körper wurde in ein Mausoleum auf dem Roten Platz gelegt.",
+      "info": "Lenin starb am 21. Januar 1924 mit 53 Jahren, nach mehreren Schlaganfällen. Hunderttausende nahmen Abschied. Zuerst wurde ein Mausoleum aus Holz gebaut, seit 1930 steht das Mausoleum aus Stein. Lenins Witwe Nadeschda Krupskaja war gegen die Zurschaustellung. Wort: те́ло = Körper, Leichnam."
+     },
+     {
+      "id": "kampf",
+      "jahr": "1924",
+      "ru": "Ста́лин и Тро́цкий боро́лись за власть. Ста́лин победи́л.",
+      "de": "Stalin und Trotzki kämpften um die Macht. Stalin gewann.",
+      "info": "Stalin war seit 1922 Generalsekretär der Partei; Leo Trotzki hatte als Kriegskommissar die Rote Armee aufgebaut und im Bürgerkrieg geführt. Lenin hatte kurz vor seinem Tod gewarnt, Stalin sei zu grob und habe zu viel Macht. Trotzki wurde 1927 aus der Partei ausgeschlossen, 1929 des Landes verwiesen und 1940 im Exil in Mexiko auf Stalins Befehl ermordet. Wort: власть = Macht."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Кто воева́л в гражда́нской войне́?",
+      "de": "Wer kämpfte im Bürgerkrieg?",
+      "richtig": {
+       "text": "Кра́сные и бе́лые.",
+       "de": "Die Roten und die Weißen."
+      },
+      "falsch": [
+       {
+        "text": "Росси́я и Герма́ния.",
+        "de": "Russland und Deutschland.",
+        "hinweis": "Das war der Erste Weltkrieg. Im Bürgerkrieg kämpften Russen gegen Russen."
+       },
+       {
+        "text": "Ру́сские и францу́зы.",
+        "de": "Russen und Franzosen.",
+        "hinweis": "Das war 1812 unter Napoleon."
+       }
+      ]
+     },
+     {
+      "text": "Ско́лько респу́блик объедини́лось в 1922 году́?",
+      "de": "Wie viele Republiken schlossen sich 1922 zusammen?",
+      "richtig": {
+       "text": "Четы́ре.",
+       "de": "Vier."
+      },
+      "falsch": [
+       {
+        "text": "Две.",
+        "de": "Zwei.",
+        "hinweis": "Es waren vier: Russland, die Ukraine, Belarus und Transkaukasien."
+       },
+       {
+        "text": "Пятна́дцать.",
+        "de": "Fünfzehn.",
+        "hinweis": "Fünfzehn Republiken hatte die Sowjetunion erst viel später."
+       }
+      ]
+     },
+     {
+      "text": "Что разреши́л Ле́нин в 1921 году́?",
+      "de": "Was erlaubte Lenin im Jahr 1921?",
+      "richtig": {
+       "text": "Ча́стную торго́влю.",
+       "de": "Privathandel."
+      },
+      "falsch": [
+       {
+        "text": "Воева́ть с Герма́нией.",
+        "de": "Krieg gegen Deutschland führen.",
+        "hinweis": "Der Krieg gegen Deutschland war schon 1918 zu Ende."
+       },
+       {
+        "text": "Откры́ть грани́цы.",
+        "de": "Die Grenzen öffnen.",
+        "hinweis": "Nein, die Grenzen blieben geschlossen. Erlaubt wurde der Handel im Land."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "stalin",
+    "jahr": "1937",
+    "ru": "Ста́лин и терро́р",
+    "de": "Stalin und der Terror",
+    "szenen": [
+     {
+      "id": "plan",
+      "jahr": "1929",
+      "ru": "Ста́лин объяви́л пятиле́тний план. Росли́ заво́ды, ша́хты и но́вые города́.",
+      "de": "Stalin verkündete einen Fünfjahrplan. Fabriken, Bergwerke und neue Städte wuchsen.",
+      "info": "Ab 1928 wollte Stalin das Land in wenigen Jahren zur Industriemacht machen. Riesige Werke entstanden, zum Beispiel in Magnitogorsk. Der Preis war hoch: Gearbeitet wurde in Kälte und Not, viele Bauten errichteten auch Häftlinge. Wort: пятиле́тка = Fünfjahrplan."
+     },
+     {
+      "id": "kolkhoz",
+      "jahr": "1930",
+      "ru": "Крестья́н заста́вили отда́ть зе́млю и скот в колхо́зы. Мно́гих сосла́ли в Сиби́рь.",
+      "de": "Die Bauern wurden gezwungen, Land und Vieh in die Kolchosen zu geben. Viele wurden nach Sibirien verbannt.",
+      "info": "Bei der Zwangskollektivierung mussten die Bauern ihr Land, ihr Vieh und ihr Gerät in Kollektivwirtschaften (колхо́з) einbringen. Wer sich wehrte oder als reicher Bauer galt („Kulak“, кула́к), wurde enteignet. Rund 1,8 Millionen Menschen wurden 1930 und 1931 in den Norden und nach Sibirien verschleppt. Wort: скот = Vieh."
+     },
+     {
+      "id": "golod",
+      "jahr": "1932",
+      "ru": "Был стра́шный го́лод. На Украи́не, в Казахста́не и на Во́лге у́мерли миллио́ны люде́й.",
+      "de": "Es gab eine furchtbare Hungersnot. In der Ukraine, in Kasachstan und an der Wolga starben Millionen Menschen.",
+      "info": "1932 und 1933 starben Millionen Menschen an Hunger, nachdem der Staat den Dörfern das Getreide abgenommen hatte; Getreide wurde sogar ins Ausland verkauft. In der Ukraine heißt die Hungersnot Голодомо́р („Tod durch Hunger“). Schätzungen nennen dort etwa 3,5 bis 5 Millionen Tote. In Kasachstan starben rund 1,5 Millionen Menschen, mehr als ein Drittel der Kasachen. Viele Staaten, auch der Deutsche Bundestag (2022), sprechen von einem Völkermord; Historiker streiten darüber, ob er sich gezielt gegen die Ukrainer richtete. Wort: го́лод = Hunger."
+     },
+     {
+      "id": "terror",
+      "jahr": "1937",
+      "ru": "В 1937 году́ начался́ Большо́й терро́р. Но́чью чёрные маши́ны увози́ли люде́й.",
+      "de": "Im Jahr 1937 begann der Große Terror. Nachts holten schwarze Autos Menschen ab.",
+      "info": "Die Geheimpolizei NKWD holte Menschen nachts aus ihren Wohnungen. Die Vorwürfe („Spion“, „Volksfeind“) waren erfunden, die Geständnisse oft durch Folter erzwungen. Betroffen waren Arbeiter, Bauern, Ingenieure, Offiziere, Parteifunktionäre, Dichter, Priester. Im Volksmund hießen die Wagen „чёрные во́роны“, schwarze Raben. Wort: терро́р = Terror."
+     },
+     {
+      "id": "gulag",
+      "jahr": "1938",
+      "ru": "В 1937 и 1938 года́х расстреля́ли о́коло 700 ты́сяч челове́к. Миллио́ны отпра́вили в лагеря́.",
+      "de": "In den Jahren 1937 und 1938 wurden rund 700.000 Menschen erschossen. Millionen schickte man in Lager.",
+      "info": "In nur zwei Jahren wurden etwa 1,6 Millionen Menschen verhaftet und rund 700.000 erschossen. Der ГУЛА́Г (Hauptverwaltung der Lager) war das Lagersystem der Sowjetunion: Zwischen 1930 und 1953 gingen rund 18 Millionen Menschen durch die Lager, über eine Million starben dort an Hunger, Kälte, Krankheit und Zwangsarbeit. Wort: ла́герь = Lager."
+     },
+     {
+      "id": "pamyat",
+      "jahr": "heute",
+      "ru": "Сего́дня лю́ди по́мнят жертв: Мандельшта́ма, Мейерхо́льда, Флоре́нского и мно́гих други́х.",
+      "de": "Heute erinnern sich die Menschen an die Opfer: Mandelstam, Meyerhold, Florenski und viele andere.",
+      "info": "Der Dichter Ossip Mandelstam starb Ende 1938 in einem Durchgangslager, der Regisseur Wsewolod Meyerhold wurde 1940 erschossen, der Priester und Gelehrte Pawel Florenski 1937. Auf dem Lubjanka-Platz in Moskau steht seit 1990 der Solowezki-Stein, ein Findling von den Solowezki-Inseln, wo eines der ersten Lager lag. Jedes Jahr am 29. Oktober lesen dort Menschen Namen von Opfern vor, und viele legen rote Nelken nieder. Seit 2014 hängen an Häusern kleine Tafeln „Letzte Adresse“ (После́дний а́дрес) mit Name, Beruf und Lebensdaten eines Opfers. Die Organisation Memorial, die dieses Gedenken wesentlich trug, wurde Ende 2021 in Russland gerichtlich aufgelöst. Wort: же́ртва = Opfer."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Что случи́лось в 1932 и 1933 года́х?",
+      "de": "Was geschah in den Jahren 1932 und 1933?",
+      "richtig": {
+       "text": "Был стра́шный го́лод.",
+       "de": "Es gab eine furchtbare Hungersnot."
+      },
+      "falsch": [
+       {
+        "text": "Начала́сь война́ с Герма́нией.",
+        "de": "Der Krieg gegen Deutschland begann.",
+        "hinweis": "Der Krieg begann erst 1941."
+       },
+       {
+        "text": "Постро́или мавзоле́й.",
+        "de": "Man baute das Mausoleum.",
+        "hinweis": "Das erste Mausoleum entstand schon 1924."
+       }
+      ]
+     },
+     {
+      "text": "Что де́лали чёрные маши́ны но́чью в 1937 году́?",
+      "de": "Was taten die schwarzen Autos nachts im Jahr 1937?",
+      "richtig": {
+       "text": "Они́ увози́ли люде́й.",
+       "de": "Sie holten Menschen ab."
+      },
+      "falsch": [
+       {
+        "text": "Они́ вози́ли рабо́чих на заво́ды.",
+        "de": "Sie fuhren Arbeiter zu den Fabriken.",
+        "hinweis": "Nein: Nachts holten sie Menschen aus ihren Wohnungen ab."
+       },
+       {
+        "text": "Они́ везли́ солда́т на войну́.",
+        "de": "Sie fuhren Soldaten in den Krieg.",
+        "hinweis": "Der Krieg kam erst 1941; 1937 waren die Autos der Geheimpolizei unterwegs."
+       }
+      ]
+     },
+     {
+      "text": "Ско́лько челове́к расстреля́ли в 1937 и 1938 года́х?",
+      "de": "Wie viele Menschen wurden 1937 und 1938 erschossen?",
+      "richtig": {
+       "text": "О́коло 700 ты́сяч.",
+       "de": "Rund 700.000."
+      },
+      "falsch": [
+       {
+        "text": "О́коло семисо́т.",
+        "de": "Rund siebenhundert.",
+        "hinweis": "Es waren tausendmal so viele: Hunderttausende."
+       },
+       {
+        "text": "О́коло семи́ миллио́нов.",
+        "de": "Rund sieben Millionen.",
+        "hinweis": "So viele wurden nicht erschossen. Millionen betraf es in den Lagern."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "voyna1941",
+    "jahr": "1941",
+    "ru": "Вели́кая Оте́чественная война́",
+    "de": "Der Krieg 1941–1945",
+    "szenen": [
+     {
+      "id": "pakt",
+      "jahr": "1939",
+      "ru": "В 1939 году́ Ги́тлер и Ста́лин заключи́ли догово́р.",
+      "de": "1939 schlossen Hitler und Stalin einen Vertrag.",
+      "info": "Im Hitler-Stalin-Pakt vom 23. August 1939 versprachen beide Seiten, einander nicht anzugreifen; unterschrieben haben ihn die Außenminister Ribbentrop und Molotow. In einem geheimen Zusatzprotokoll teilten sie Osteuropa in Einflussgebiete auf: Polen, das Baltikum, Bessarabien. Eine Woche später überfiel Deutschland Polen, am 17. September marschierte die Rote Armee von Osten ein. Wort: догово́р = Vertrag."
+     },
+     {
+      "id": "ueberfall",
+      "jahr": "1941",
+      "ru": "22 ию́ня 1941 го́да Герма́ния напа́ла на Сове́тский Сою́з.",
+      "de": "Am 22. Juni 1941 überfiel Deutschland die Sowjetunion.",
+      "info": "Ohne Kriegserklärung griffen am frühen Morgen mehr als drei Millionen deutsche Soldaten an, auf einer Front von der Ostsee bis zum Schwarzen Meer. Stalin hatte viele Warnungen vor dem Angriff nicht beachtet; in den ersten Monaten starben oder gerieten Millionen Rotarmisten in Gefangenschaft. Deutschland führte den Krieg als Vernichtungskrieg, auch gegen die Zivilbevölkerung. In Russland heißt dieser Krieg „Вели́кая Оте́чественная война́“ (Großer Vaterländischer Krieg). Wort: напа́ла = überfiel."
+     },
+     {
+      "id": "blokada",
+      "jahr": "1941",
+      "ru": "Блока́да Ленингра́да дли́лась 872 дня. Лю́ди получа́ли 125 грамм хле́ба в день.",
+      "de": "Die Blockade Leningrads dauerte 872 Tage. Die Menschen bekamen 125 Gramm Brot am Tag.",
+      "info": "Vom September 1941 bis zum Januar 1944 hielt die deutsche Armee die Stadt eingeschlossen. Im Hungerwinter 1941/42 gab es für viele nur 125 Gramm Brot am Tag, dazu Wasser und Kälte. Die Schätzungen der Toten reichen von gut 600.000 bis über eine Million; die meisten starben an Hunger. Im Radio schlug Tag und Nacht ein Metronom: Solange es tickte, lebte die Stadt. Über das Eis des Ladogasees fuhren Lastwagen und Schlitten, die „Straße des Lebens“."
+     },
+     {
+      "id": "stalingrad",
+      "jahr": "1943",
+      "ru": "В Сталингра́де Кра́сная а́рмия окружи́ла неме́цкую а́рмию.",
+      "de": "Bei Stalingrad umzingelte die Rote Armee die deutsche Armee.",
+      "info": "Die Schlacht um Stalingrad (heute Wolgograd) dauerte von Sommer 1942 bis Februar 1943. Die Rote Armee schloss die deutsche 6. Armee ein; am 2. Februar 1943 kapitulierte sie. Beide Seiten verloren Hunderttausende, dazu starben viele Zivilisten. Stalingrad gilt als Wendepunkt des Krieges. Wort: окружи́ть = umzingeln, einkreisen."
+     },
+     {
+      "id": "berlin",
+      "jahr": "1945",
+      "ru": "В Берли́не война́ ко́нчилась. 9 ма́я — День Побе́ды.",
+      "de": "In Berlin endete der Krieg. Der 9. Mai ist der Tag des Sieges.",
+      "info": "Ende April 1945 kämpfte sich die Rote Armee durch Berlin; am 30. April wurde die Fahne auf dem Reichstag gehisst, Hitler nahm sich das Leben. Die deutsche Kapitulation wurde am späten Abend des 8. Mai unterzeichnet, in Moskau war es da schon der 9. Mai. Darum feiert Russland den Tag des Sieges am 9. Mai, in Deutschland und Westeuropa endet der Krieg am 8. Mai."
+     },
+     {
+      "id": "pamyat",
+      "jahr": "1945",
+      "ru": "Поги́бло о́коло 27 миллио́нов челове́к. Лю́ди по́мнят их.",
+      "de": "Etwa 27 Millionen Menschen starben. Die Menschen erinnern sich an sie.",
+      "info": "Die Sowjetunion verlor im Krieg etwa 27 Millionen Menschen, Soldaten und Zivilisten: Russen, Ukrainer, Belarussen, Juden und viele andere Völker. Allein aus Belarus und der Ukraine stammt ein großer Teil der Toten. Millionen starben in Gefangenschaft, bei Hunger und Besatzung; die Juden Europas wurden ermordet. An der Kremlmauer brennt seit 1967 das Ewige Feuer („Ве́чный ого́нь“) am Grab des Unbekannten Soldaten; am 9. Mai legen Menschen dort Blumen nieder und zünden Kerzen an."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Ско́лько дней дли́лась блока́да Ленингра́да?",
+      "de": "Wie viele Tage dauerte die Blockade Leningrads?",
+      "richtig": {
+       "text": "872 дня",
+       "de": "872 Tage"
+      },
+      "falsch": [
+       {
+        "text": "125 дней",
+        "de": "125 Tage",
+        "hinweis": "125 ist die Zahl der Gramm Brot am Tag, nicht die Dauer der Blockade."
+       },
+       {
+        "text": "365 дней",
+        "de": "365 Tage",
+        "hinweis": "Das wäre ein Jahr. Die Blockade dauerte fast zweieinhalb Jahre, von 1941 bis 1944."
+       }
+      ]
+     },
+     {
+      "text": "Когда́ Герма́ния напа́ла на Сове́тский Сою́з?",
+      "de": "Wann überfiel Deutschland die Sowjetunion?",
+      "richtig": {
+       "text": "22 ию́ня 1941 го́да",
+       "de": "am 22. Juni 1941"
+      },
+      "falsch": [
+       {
+        "text": "9 ма́я 1945 го́да",
+        "de": "am 9. Mai 1945",
+        "hinweis": "Das ist der Tag des Sieges, das Kriegsende."
+       },
+       {
+        "text": "в 1939 году́",
+        "de": "im Jahr 1939",
+        "hinweis": "1939 schlossen Hitler und Stalin den Vertrag; der Überfall kam zwei Jahre später."
+       }
+      ]
+     },
+     {
+      "text": "Ско́лько челове́к поги́бло в Сове́тском Сою́зе?",
+      "de": "Wie viele Menschen starben in der Sowjetunion?",
+      "richtig": {
+       "text": "о́коло 27 миллио́нов",
+       "de": "etwa 27 Millionen"
+      },
+      "falsch": [
+       {
+        "text": "о́коло 27 ты́сяч",
+        "de": "etwa 27 Tausend",
+        "hinweis": "Es waren Millionen, nicht Tausende."
+       },
+       {
+        "text": "о́коло 872 челове́к",
+        "de": "etwa 872 Menschen",
+        "hinweis": "872 ist die Zahl der Tage der Blockade Leningrads, nicht der Toten."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "kosmos",
+    "jahr": "1961",
+    "ru": "Челове́к в ко́смосе",
+    "de": "Der Mensch im Weltall",
+    "szenen": [
+     {
+      "id": "otepel",
+      "jahr": "1953",
+      "ru": "Ста́лин у́мер в 1953 году́. Пото́м пришла́ о́ттепель.",
+      "de": "Stalin starb 1953. Dann kam das Tauwetter.",
+      "info": "Nach Stalins Tod 1953 wurde Nikita Chruschtschow Parteichef. 1956 verurteilte er in einer Geheimrede Stalins Verbrechen; viele Gefangene kamen aus den Lagern frei, Bücher, Filme und Gedichte wurden freier. Diese Zeit nennt man „о́ттепель“ (Tauwetter) – wie im Frühling, wenn das Eis bricht."
+     },
+     {
+      "id": "sputnik",
+      "jahr": "1957",
+      "ru": "В 1957 году́ в ко́смос полете́л пе́рвый спу́тник.",
+      "de": "1957 flog der erste Satellit ins Weltall.",
+      "info": "Sputnik 1 startete am 4. Oktober 1957: eine glänzende Kugel von 58 Zentimetern, die drei Wochen lang „бип-бип“ funkte; Funkamateure in aller Welt konnten es hören. Im Westen war der Schock groß – es begann der Wettlauf ins All im Kalten Krieg zwischen der Sowjetunion und den USA. 1962 brachte die Kubakrise die Welt an den Rand eines Atomkriegs. Wort: спу́тник = eigentlich „Weggefährte“."
+     },
+     {
+      "id": "start",
+      "jahr": "1961",
+      "ru": "12 апре́ля 1961 го́да Ю́рий Гага́рин полете́л в ко́смос. Он сказа́л: «Пое́хали!»",
+      "de": "Am 12. April 1961 flog Juri Gagarin ins Weltall. Er sagte: „Los geht's!“",
+      "info": "Gagarin, 27 Jahre alt, Sohn einer Kolchosfamilie (der Vater war Zimmermann), startete mit der Rakete Wostok vom Weltraumbahnhof Baikonur in Kasachstan. „Пое́хали!“ (etwa „Los geht's!“) wurde zum berühmten Ausruf. Er war der erste Mensch im Weltall."
+     },
+     {
+      "id": "orbit",
+      "jahr": "1961",
+      "ru": "Он лете́л 108 мину́т. Он уви́дел Зе́млю из ко́смоса.",
+      "de": "Er flog 108 Minuten. Er sah die Erde aus dem Weltall.",
+      "info": "Gagarin umkreiste die Erde einmal; der ganze Flug dauerte 108 Minuten. Er beschrieb den Blick auf den blauen Planeten. Die Landung ging nicht in der Kapsel: Er sprang in einigen Kilometern Höhe aus ihr und kam am Fallschirm herunter – das wurde damals verschwiegen. Wort: уви́дел = sah (einmal, mit Ergebnis)."
+     },
+     {
+      "id": "tereshkova",
+      "jahr": "1963",
+      "ru": "В 1963 году́ в ко́смос полете́ла Валенти́на Терешко́ва — пе́рвая же́нщина.",
+      "de": "1963 flog Walentina Tereschkowa ins Weltall – die erste Frau.",
+      "info": "Wostok 6 startete am 16. Juni 1963; Tereschkowa umkreiste die Erde fast drei Tage lang, 48-mal. Sie hatte als Arbeiterin in einer Textilfabrik gearbeitet und war Fallschirmspringerin. Die nächste Frau im All flog erst 1982. Wort: же́нщина = Frau."
+     },
+     {
+      "id": "alltag",
+      "jahr": "1960-е",
+      "ru": "Миллио́ны семе́й получи́ли но́вые кварти́ры. Их называ́ют хрущёвками.",
+      "de": "Millionen Familien bekamen neue Wohnungen. Man nennt sie Chruschtschowkas.",
+      "info": "Unter Chruschtschow wurden ab Mitte der 1950er Jahre Millionen billiger Plattenbauten mit fünf Stockwerken gebaut. Viele Familien zogen aus Gemeinschaftswohnungen („коммуна́лки“) in eine eigene kleine Wohnung mit Küche und Bad. Man nennt diese Häuser bis heute „хрущёвки“."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Кто был пе́рвым челове́ком в ко́смосе?",
+      "de": "Wer war der erste Mensch im Weltall?",
+      "richtig": {
+       "text": "Ю́рий Гага́рин",
+       "de": "Juri Gagarin"
+      },
+      "falsch": [
+       {
+        "text": "Валенти́на Терешко́ва",
+        "de": "Walentina Tereschkowa",
+        "hinweis": "Sie war die erste Frau im Weltall, 1963 – zwei Jahre nach Gagarin."
+       },
+       {
+        "text": "Ники́та Хрущёв",
+        "de": "Nikita Chruschtschow",
+        "hinweis": "Chruschtschow war Parteichef der Sowjetunion, kein Kosmonaut."
+       }
+      ]
+     },
+     {
+      "text": "Когда́ полете́л в ко́смос пе́рвый спу́тник?",
+      "de": "Wann flog der erste Satellit ins Weltall?",
+      "richtig": {
+       "text": "в 1957 году́",
+       "de": "im Jahr 1957"
+      },
+      "falsch": [
+       {
+        "text": "в 1961 году́",
+        "de": "im Jahr 1961",
+        "hinweis": "1961 flog Gagarin, vier Jahre nach dem Sputnik."
+       },
+       {
+        "text": "в 1953 году́",
+        "de": "im Jahr 1953",
+        "hinweis": "1953 starb Stalin; das war vor dem Tauwetter."
+       }
+      ]
+     },
+     {
+      "text": "Ско́лько мину́т лете́л Гага́рин?",
+      "de": "Wie viele Minuten flog Gagarin?",
+      "richtig": {
+       "text": "108 мину́т",
+       "de": "108 Minuten"
+      },
+      "falsch": [
+       {
+        "text": "12 мину́т",
+        "de": "12 Minuten",
+        "hinweis": "Der 12. April ist das Datum des Flugs, nicht seine Dauer."
+       },
+       {
+        "text": "60 мину́т",
+        "de": "60 Minuten",
+        "hinweis": "Es war fast zwei Stunden: 108 Minuten."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "perestroyka",
+    "jahr": "1991",
+    "ru": "Перестро́йка и коне́ц СССР",
+    "de": "Perestroika und das Ende der UdSSR",
+    "szenen": [
+     {
+      "id": "polki",
+      "jahr": "1980-е",
+      "ru": "В магази́нах бы́ли пусты́е по́лки. Лю́ди стоя́ли в о́череди.",
+      "de": "In den Geschäften waren die Regale leer. Die Leute standen Schlange.",
+      "info": "In der Planwirtschaft legte der Staat fest, was hergestellt wird und was es kostet. Vieles gab es kaum: gute Schuhe, Wurst, Zucker, später fast alles. Man stand oft stundenlang an und trug immer ein Einkaufsnetz bei sich, die „аво́ська“ (von „аво́сь“ = „vielleicht klappt es“). Wort: о́чередь = Warteschlange."
+     },
+     {
+      "id": "glasnost",
+      "jahr": "1985",
+      "ru": "В 1985 году́ Горбачёв на́чал перестро́йку и гла́сность.",
+      "de": "1985 begann Gorbatschow die Perestroika und die Glasnost.",
+      "info": "Michail Gorbatschow wurde 1985 Generalsekretär der Partei. „Перестро́йка“ heißt „Umbau“: Wirtschaft und Staat sollten erneuert werden. „Гла́сность“ heißt „Offenheit“: Zeitungen, Bücher und Filme durften nun über Fehler und über Stalins Verbrechen berichten. Die Reformen weckten große Hoffnungen, lösten aber die Probleme der Wirtschaft zunächst nicht."
+     },
+     {
+      "id": "tschernobyl",
+      "jahr": "1986",
+      "ru": "В 1986 году́ в Черно́быле случи́лась ава́рия. Лю́ди уе́хали из го́рода.",
+      "de": "1986 geschah in Tschernobyl ein Unglück. Die Menschen verließen die Stadt.",
+      "info": "Am 26. April 1986 explodierte Block 4 des Atomkraftwerks Tschernobyl in der Ukraine, damals Teil der Sowjetunion. Die nahe Stadt Prypjat wurde erst am nächsten Tag geräumt; eine radioaktive Wolke zog bis nach Westeuropa; am stärksten verstrahlt wurden Teile von Belarus, der Ukraine und Russlands. Hunderttausende Helfer arbeiteten am Reaktor, viele wurden krank. Dass der Unfall zunächst verschwiegen wurde, erschütterte das Vertrauen in den Staat. Wort: ава́рия = Unfall, Havarie."
+     },
+     {
+      "id": "mauer",
+      "jahr": "1989",
+      "ru": "В 1989 году́ сове́тские солда́ты верну́лись из Афганиста́на. Па́ла Берли́нская стена́.",
+      "de": "1989 kehrten die sowjetischen Soldaten aus Afghanistan zurück. Die Berliner Mauer fiel.",
+      "info": "Die Sowjetunion war im Dezember 1979 in Afghanistan einmarschiert; der Krieg dauerte bis 1989: Rund 15.000 sowjetische Soldaten und sehr viele Afghanen starben. Im Februar 1989 zogen die letzten Truppen ab. Am 9. November 1989 fiel die Berliner Mauer; Gorbatschow schickte keine Panzer, und fast überall in Osteuropa endeten die kommunistischen Regierungen. Wort: стена́ = Mauer, Wand."
+     },
+     {
+      "id": "putsch",
+      "jahr": "1991",
+      "ru": "В а́вгусте 1991 го́да та́нки стоя́ли на у́лицах Москвы́. Е́льцин стоя́л на та́нке.",
+      "de": "Im August 1991 standen Panzer auf den Straßen Moskaus. Jelzin stand auf einem Panzer.",
+      "info": "Vom 19. bis 21. August 1991 versuchten Hardliner aus Regierung und Armee, Gorbatschow zu entmachten („путч“). Zehntausende Moskauer stellten sich vor das Weiße Haus, den Sitz der russischen Regierung. Boris Jelzin, Präsident Russlands, rief von einem Panzer zum Widerstand auf. Drei Menschen starben; nach drei Tagen scheiterte der Putsch."
+     },
+     {
+      "id": "flagge",
+      "jahr": "1991",
+      "ru": "25 декабря́ 1991 го́да над Кремлём спусти́ли кра́сный флаг. Вме́сто СССР появи́лось 15 стран.",
+      "de": "Am 25. Dezember 1991 wurde über dem Kreml die rote Fahne eingeholt. Anstelle der UdSSR entstanden 15 Länder.",
+      "info": "Schon am 8. Dezember hatten die Präsidenten Russlands, der Ukraine und Belarus in Belowesch erklärt, die Sowjetunion bestehe nicht mehr. Gorbatschow trat am 25. Dezember 1991 als Präsident der Sowjetunion zurück. Am Abend wurde über dem Kreml die rote Fahne eingeholt und die russische Trikolore gehisst; am 26. Dezember stellte der Oberste Sowjet die Union offiziell ein. Aus der UdSSR wurden 15 unabhängige Staaten, darunter Russland, die Ukraine, Belarus, Kasachstan, Georgien und die baltischen Länder Estland, Lettland und Litauen."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Кто на́чал перестро́йку?",
+      "de": "Wer begann die Perestroika?",
+      "richtig": {
+       "text": "Горбачёв",
+       "de": "Gorbatschow"
+      },
+      "falsch": [
+       {
+        "text": "Е́льцин",
+        "de": "Jelzin",
+        "hinweis": "Jelzin stand 1991 auf dem Panzer. Die Perestroika begann Gorbatschow schon 1985."
+       },
+       {
+        "text": "Хрущёв",
+        "de": "Chruschtschow",
+        "hinweis": "Chruschtschow regierte in den 1950er und 60er Jahren, zur Zeit des Tauwetters."
+       }
+      ]
+     },
+     {
+      "text": "В како́м году́ в Черно́быле случи́лась ава́рия?",
+      "de": "In welchem Jahr geschah das Unglück in Tschernobyl?",
+      "richtig": {
+       "text": "в 1986 году́",
+       "de": "im Jahr 1986"
+      },
+      "falsch": [
+       {
+        "text": "в 1989 году́",
+        "de": "im Jahr 1989",
+        "hinweis": "1989 fiel die Berliner Mauer."
+       },
+       {
+        "text": "в 1991 году́",
+        "de": "im Jahr 1991",
+        "hinweis": "1991 war der Putsch, und im Dezember endete die Sowjetunion."
+       }
+      ]
+     },
+     {
+      "text": "Ско́лько незави́симых стран появи́лось по́сле СССР?",
+      "de": "Wie viele unabhängige Länder entstanden nach der UdSSR?",
+      "richtig": {
+       "text": "15 стран",
+       "de": "15 Länder"
+      },
+      "falsch": [
+       {
+        "text": "5 стран",
+        "de": "5 Länder",
+        "hinweis": "Es waren 15, darunter Russland, die Ukraine und Belarus."
+       },
+       {
+        "text": "125 стран",
+        "de": "125 Länder",
+        "hinweis": "So viele Länder gibt es nicht auf dem Gebiet der früheren UdSSR; es waren 15."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "rossiya",
+    "jahr": "Сего́дня",
+    "ru": "Росси́я сего́дня",
+    "de": "Russland heute",
+    "szenen": [
+     {
+      "id": "devyanostye",
+      "jahr": "1990-е",
+      "ru": "В 1990-е го́ды жить бы́ло тру́дно. Лю́ди продава́ли ве́щи на у́лице.",
+      "de": "In den 1990er Jahren war das Leben schwer. Die Leute verkauften ihre Sachen auf der Straße.",
+      "info": "Nach dem Ende der Sowjetunion stiegen die Preise stark, Löhne kamen oft Monate zu spät, viele verloren ihre Ersparnisse. Rentner und Lehrer verkauften Hab und Gut am Straßenrand. Zugleich gab es neue Freiheiten: Reisen, freie Zeitungen, Parteien, Kioske und Läden mit allem. Wenige wurden sehr reich. In Tschetschenien führte Russland 1994–96 und ab 1999 Krieg, in dem Zehntausende Menschen starben. Wort: ве́щи = Sachen, Dinge."
+     },
+     {
+      "id": "putin",
+      "jahr": "2000",
+      "ru": "В 2000 году́ Влади́мир Пу́тин стал президе́нтом. Эконо́мика росла́, но свобо́ды ста́ло ме́ньше.",
+      "de": "2000 wurde Wladimir Putin Präsident. Die Wirtschaft wuchs, aber es gab weniger Freiheit.",
+      "info": "Putin blieb Präsident bis 2008, war dann bis 2012 Ministerpräsident (Dmitri Medwedew war Präsident) und ist seit 2012 wieder Präsident; eine Verfassungsänderung 2020 erlaubt ihm, weiter zu regieren. Hohe Öl- und Gaspreise ließen Wirtschaft und Einkommen lange wachsen. Zugleich wurden unabhängige Fernsehsender und Zeitungen geschlossen oder übernommen, Proteste eingeschränkt und Oppositionelle verfolgt: Boris Nemzow wurde 2015 nahe dem Kreml erschossen, Alexej Nawalny starb 2024 in Haft."
+     },
+     {
+      "id": "ukraina",
+      "jahr": "2022",
+      "ru": "В 2014 году́ Росси́я заняла́ Крым. 24 февраля́ 2022 го́да она́ напа́ла на Украи́ну.",
+      "de": "2014 besetzte Russland die Krim. Am 24. Februar 2022 überfiel es die Ukraine.",
+      "info": "Die Krim gehört völkerrechtlich zur Ukraine. Russlands Besetzung und Annexion 2014 verstößt gegen das Völkerrecht; die UN-Generalversammlung erklärte das Referendum dort für ungültig. Im selben Jahr begann der Krieg im Donbas. Am 24. Februar 2022 griff Russland die ganze Ukraine an, auch die Hauptstadt Kiew. Russland nennt es „militärische Spezialoperation“, tatsächlich ist es ein Angriffskrieg gegen einen Nachbarstaat. Wort: напа́сть = angreifen, überfallen."
+     },
+     {
+      "id": "flucht",
+      "jahr": "2022",
+      "ru": "Начала́сь больша́я война́. Мно́го люде́й поги́бло, миллио́ны бежа́ли из свои́х домо́в.",
+      "de": "Ein großer Krieg begann. Viele Menschen starben, Millionen flohen aus ihren Häusern.",
+      "info": "Städte wie Mariupol, Charkiw und Butscha wurden schwer getroffen. Viele Tausend Zivilisten und sehr viele Soldaten beider Seiten starben; die UNO hatte bis Ende Oktober 2026 fast 18.000 getötete Zivilisten bestätigt, die wirkliche Zahl liegt höher. Millionen Ukrainer, vor allem Frauen und Kinder, verließen das Land, viele weitere flohen innerhalb der Ukraine. Wort: бежа́ть = fliehen, rennen."
+     },
+     {
+      "id": "wegzug",
+      "jahr": "2022",
+      "ru": "Мно́гие лю́ди уе́хали из Росси́и. Проти́вников войны́ сажа́ют в тюрьму́.",
+      "de": "Viele Menschen verließen Russland. Kriegsgegner werden ins Gefängnis gesteckt.",
+      "info": "Seit 2022 haben Hunderttausende Russland verlassen, viele nach Georgien, Armenien, in die Türkei, nach Kasachstan oder in die EU. Ein Gesetz stellt „Falschinformationen“ über die Armee unter Strafe; wer öffentlich gegen den Krieg spricht, kann zu langer Haft verurteilt werden, und bei Protesten wurden Tausende festgenommen. Ein weißes Blatt Papier wurde zum Zeichen des stillen Protests. Wort: проти́вник = Gegner."
+     },
+     {
+      "id": "most",
+      "jahr": "Сего́дня",
+      "ru": "Но язы́к и кни́ги остаю́тся. Лю́ди говоря́т друг с дру́гом.",
+      "de": "Aber Sprache und Bücher bleiben. Menschen sprechen weiter miteinander.",
+      "info": "Die russische Sprache gehört nicht dem Staat: Sie wird von Menschen in vielen Ländern gesprochen, von Russen, Ukrainern, Belarussen, Georgiern und vielen anderen. Tolstoi, Tschechow und Achmatowa kann jeder lesen. Wer Russisch lernt, kann mit Menschen sprechen, auch mit denen, die gegen den Krieg sind. Dieser Film erzählt nur, was gesichert ist; wie es weitergeht, ist offen."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Что сде́лала Росси́я 24 февраля́ 2022 го́да?",
+      "de": "Was tat Russland am 24. Februar 2022?",
+      "richtig": {
+       "text": "Она́ напа́ла на Украи́ну.",
+       "de": "Es überfiel die Ukraine."
+      },
+      "falsch": [
+       {
+        "text": "Она́ подписа́ла догово́р.",
+        "de": "Es unterschrieb einen Vertrag.",
+        "hinweis": "Einen Vertrag schlossen 1939 Hitler und Stalin. Am 24. Februar 2022 begann der Angriff auf die Ukraine."
+       },
+       {
+        "text": "Она́ ушла́ из Кры́ма.",
+        "de": "Es zog sich von der Krim zurück.",
+        "hinweis": "Im Gegenteil: Die Krim hatte Russland 2014 besetzt."
+       }
+      ]
+     },
+     {
+      "text": "Кто стал президе́нтом Росси́и в 2000 году́?",
+      "de": "Wer wurde im Jahr 2000 Präsident Russlands?",
+      "richtig": {
+       "text": "Влади́мир Пу́тин",
+       "de": "Wladimir Putin"
+      },
+      "falsch": [
+       {
+        "text": "Бори́с Е́льцин",
+        "de": "Boris Jelzin",
+        "hinweis": "Jelzin war Präsident von 1991 bis Ende 1999."
+       },
+       {
+        "text": "Михаи́л Горбачёв",
+        "de": "Michail Gorbatschow",
+        "hinweis": "Gorbatschow führte die Sowjetunion bis 1991, nicht Russland im Jahr 2000."
+       }
+      ]
+     },
+     {
+      "text": "Что Росси́я заняла́ в 2014 году́?",
+      "de": "Was besetzte Russland im Jahr 2014?",
+      "richtig": {
+       "text": "Крым",
+       "de": "die Krim"
+      },
+      "falsch": [
+       {
+        "text": "Берли́н",
+        "de": "Berlin",
+        "hinweis": "Berlin eroberte die Rote Armee 1945, im Zweiten Weltkrieg."
+       },
+       {
+        "text": "Афганиста́н",
+        "de": "Afghanistan",
+        "hinweis": "In Afghanistan war die Sowjetunion von 1979 bis 1989."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "platz",
+    "jahr": "★",
+    "ru": "Кра́сная пло́щадь и мавзоле́й",
+    "de": "Der Rote Platz und das Mausoleum",
+    "szenen": [
+     {
+      "id": "name",
+      "ru": "Ра́ньше сло́во «кра́сный» зна́чило «краси́вый».",
+      "de": "Früher bedeutete das Wort „rot“ (кра́сный) „schön“.",
+      "info": "Der Rote Platz ist also eigentlich der „schöne Platz“ – der Name ist viel älter als die Sowjetunion. Heute heißt schön краси́вый."
+     },
+     {
+      "id": "holz",
+      "jahr": "1924",
+      "ru": "Ле́нин у́мер в 1924 году́. На пло́щади постро́или мавзоле́й из де́рева.",
+      "de": "Lenin starb 1924. Auf dem Platz baute man ein Mausoleum aus Holz.",
+      "info": "Lenin starb am 21. Januar 1924. Sein Leichnam wurde einbalsamiert – gegen den Wunsch seiner Frau Nadeschda Krupskaja. постро́или ohne Subjekt heißt „man baute“."
+     },
+     {
+      "id": "stein",
+      "jahr": "1930",
+      "ru": "В 1930 году́ постро́или но́вый мавзоле́й из ка́мня.",
+      "de": "1930 baute man ein neues Mausoleum aus Stein.",
+      "info": "Der Architekt Alexej Schtschussew entwarf die Stufenpyramide aus rotem Granit und dunklem Labradorit. из + Genitiv nennt das Material: из де́рева, из ка́мня."
+     },
+     {
+      "id": "parad",
+      "jahr": "1945",
+      "ru": "24 ию́ня 1945 го́да на Кра́сной пло́щади был Пара́д Побе́ды.",
+      "de": "Am 24. Juni 1945 fand auf dem Roten Platz die Siegesparade statt.",
+      "info": "Es regnete. Die Staatsführung stand auf der Tribüne des Mausoleums, Soldaten warfen davor erbeutete deutsche Fahnen nieder."
+     },
+     {
+      "id": "flagge",
+      "jahr": "1991",
+      "ru": "В 1991 году́ СССР распа́лся, но мавзоле́й оста́лся.",
+      "de": "1991 zerfiel die UdSSR, aber das Mausoleum blieb.",
+      "info": "Über dem Kreml wehte nun die weiß-blau-rote Fahne. Bis heute wird gestritten, ob man Lenin begraben soll."
+     },
+     {
+      "id": "heute",
+      "jahr": "Heute",
+      "ru": "Сего́дня вход в мавзоле́й беспла́тный, но фотографи́ровать там нельзя́.",
+      "de": "Heute ist der Eintritt ins Mausoleum kostenlos, aber fotografieren darf man dort nicht.",
+      "info": "нельзя́ + Infinitiv = man darf nicht. Das Gebäude wird restauriert und ist deshalb nicht immer geöffnet. Dahinter, an der Kremlmauer, liegen Gräber und Urnen, zum Beispiel die von Juri Gagarin."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Что ра́ньше зна́чило сло́во «кра́сный»?",
+      "de": "Was bedeutete das Wort „кра́сный“ früher?",
+      "richtig": {
+       "text": "краси́вый",
+       "de": "schön"
+      },
+      "falsch": [
+       {
+        "text": "большо́й",
+        "de": "groß",
+        "hinweis": "Der Platz ist groß, aber das bedeutete das Wort nie. Denk an ein Wort, das fast gleich klingt."
+       },
+       {
+        "text": "ста́рый",
+        "de": "alt",
+        "hinweis": "Alt ist der Platz wirklich, aber кра́сный hatte eine andere Bedeutung – sie klingt ganz ähnlich."
+       }
+      ]
+     },
+     {
+      "text": "Когда́ у́мер Ле́нин?",
+      "de": "Wann starb Lenin?",
+      "richtig": {
+       "text": "в 1924 году́",
+       "de": "im Jahr 1924"
+      },
+      "falsch": [
+       {
+        "text": "в 1917 году́",
+        "de": "im Jahr 1917",
+        "hinweis": "1917 war die Revolution – da kam Lenin an die Macht."
+       },
+       {
+        "text": "в 1945 году́",
+        "de": "im Jahr 1945",
+        "hinweis": "1945 war die Siegesparade auf dem Roten Platz."
+       }
+      ]
+     },
+     {
+      "text": "Из чего́ постро́или мавзоле́й в 1930 году́?",
+      "de": "Woraus baute man 1930 das Mausoleum?",
+      "richtig": {
+       "text": "из ка́мня",
+       "de": "aus Stein"
+      },
+      "falsch": [
+       {
+        "text": "из де́рева",
+        "de": "aus Holz",
+        "hinweis": "Aus Holz war das erste Mausoleum von 1924."
+       },
+       {
+        "text": "из стекла́",
+        "de": "aus Glas",
+        "hinweis": "Aus Glas ist nur der Sarkophag im Inneren."
+       }
+      ]
+     },
+     {
+      "text": "Что бы́ло на Кра́сной пло́щади 24 ию́ня 1945 го́да?",
+      "de": "Was fand am 24. Juni 1945 auf dem Roten Platz statt?",
+      "richtig": {
+       "text": "Пара́д Побе́ды",
+       "de": "die Siegesparade"
+      },
+      "falsch": [
+       {
+        "text": "револю́ция",
+        "de": "die Revolution",
+        "hinweis": "Die Revolution war 1917, vor allem in Petrograd (Sankt Petersburg)."
+       },
+       {
+        "text": "конце́рт",
+        "de": "ein Konzert",
+        "hinweis": "Konzerte gibt es dort heute manchmal – 1945 feierte man das Ende des Krieges."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

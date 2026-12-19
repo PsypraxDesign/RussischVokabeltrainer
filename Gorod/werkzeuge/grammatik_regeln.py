@@ -25,13 +25,16 @@ def wahl(*woerter):
 
 W = r"[\p{L}-]+"
 # Pronomen mit Adjektiv-Endung (чего́, его́ …) sind kein Adjektiv vor einem Nomen („Из чего́ постро́или“)
-KEIN_ADJ = r"(?!(?:чего|кого|него|его|ничего|никого|всего|чему|кому|нему|ему|чем|кем|нем|ней|ей|им|ним|них|их|всем|всех)(?![\p{L}]))"
+KEIN_ADJ = r"(?!(?:мавзолей|музей|чего|кого|него|его|ничего|никого|всего|чему|кому|нему|ему|чем|кем|нем|ней|ей|им|ним|них|их|всем|всех)(?![\p{L}]))"
 ADJ = (rf"(?:{KEIN_ADJ}[\p{{L}}]+(?:ый|ий|ой|ая|яя|ое|ее|ые|ие|ого|его|ому|ему|ым|им|ом|ем|ую|юю|ей|ых|их|ыми|ими)"
        r"|одну|одном|одной|одного|ту|тот|ту|эту|этот|этой|этом|том|той)")
 ADJP = rf"(?:{ADJ}\s+)?"
 ADJP2 = rf"(?:{ADJ}\s+){{0,2}}"     # bis zu zwei Adjektive: на Большо́м Москворе́цком мосту́
 # Adverbien sind kein Nomen („в мавзоле́й мо́жно“)
-KEIN_NOMEN_ADV = r"(?!(?:можно|нельзя|надо|нужно|тоже|очень|уже|еще|сейчас|здесь|там|тут|мало|много|он|она|оно|они|и|или|но)(?![\p{L}]))"
+# Vergangenheitsformen, die nie ein Nomen sind („Александр Невский победил“)
+VERBEN_NIE_NOMEN = ("победил|победила|победили|построил|построила|построили|стоял|стояла|стояли|собрали|умерли|погибли|работали|"
+                     "воевали|стреляли|писали|жили|потеряли|проиграли|получили|освободили|сожгли|росли|шли|плыли")
+KEIN_NOMEN_ADV = r"(?!(?:можно|нельзя|надо|нужно|тоже|очень|уже|еще|сейчас|здесь|там|тут|мало|много|он|она|оно|они|и|или|но|не|висит|висят|лежит|лежат|стоит|стоят|сидит|сидят|взяли|взял|взяла|был|была|было|были|ушла|ушли|ушёл|пришёл|пришли|пришла|стал|стала|стали|спустили|" + VERBEN_NIE_NOMEN + r")(?![\p{L}]))"
 
 
 def np(endung=""):
@@ -72,7 +75,7 @@ MONAT_G = wahl("января", "февраля", "марта", "апреля", "
                "ноября", "декабря")
 
 LOC2 = wahl("саду", "лесу", "шкафу", "аэропорту", "полу", "краю", "углу", "мосту", "году", "снегу", "берегу",
-            "носу", "рту", "порту", "бою")
+            "носу", "рту", "порту", "бою", "ряду")
 SUBST_ADJ = wahl("ванной", "столовой", "гостиной", "прихожей", "детской", "мастерской", "учительской", "кладовой", "примерочной",
                  "набережной")
 # Faustregel zum Geschlecht – für Possessiv und Adjektiv, damit falsche Antworten („Мой фами́лия“) nicht bestätigt werden
@@ -470,6 +473,10 @@ regel("jahr_p_ziffern", r"(?:в|во)\s+(?<j>\d{3,4})\s+году", "в + Jahr (P
       "Im Jahr …: в + Präpositiv, год wird zu году́. Beim Lesen wird nur die letzte Zahl als Ordnungszahl gebeugt, "
       "davor stehen Grundzahlen – z. B. в 1924 году́ = в ты́сяча девятьсо́т два́дцать четвёртом году́ = im Jahr 1924.",
       ueb="im Jahr {j}")
+regel("jahre_p_ziffern", r"(?:в|во)\s+(?<j>\d{3,4})(?:-х|\s+и\s+(?<j2>\d{3,4}))\s+годах", "в + Jahre (Präpositiv Plural)",
+      "In den Jahren …: в + Präpositiv Plural, год wird zu года́х: в 1937 и 1938 года́х = in den Jahren 1937 und 1938. "
+      "Bei Jahrzehnten hängt man -х an die Zahl: в 1560-х года́х = in den 1560er Jahren.",
+      ueb="?j2:in den Jahren {j} und {j2}\nin den {j}er Jahren")
 regel("datum_jahr", r"(?<d>\d{1,2})\s+(?<m>января|февраля|марта|апреля|мая|июня|июля|августа|сентября|октября|ноября|декабря)\s+(?<j>\d{3,4})\s+года",
       "Datum mit Jahr",
       "Den Tag liest man als Ordnungszahl, Monat und Jahr stehen im Genitiv. „Am …“ steht ohne Präposition, auch der Tag im Genitiv: "
@@ -595,7 +602,7 @@ regel("praep_u", rf"(?<prae>в|во|на)\s+(?<np>{ADJP2}{LOC2})", "Präpositiv 
                 "в следующем году": "im nächsten Jahr", "в лесу": "im Wald", "в шкафу": "im Schrank",
                 "в аэропорту": "am Flughafen", "на мосту": "auf der Brücke", "в краю": "im Land", "в углу": "in der Ecke",
                 "на берегу": "am Ufer", "в снегу": "im Schnee", "в порту": "im Hafen", "на краю": "am Rand",
-                "на носу": "auf der Nase", "в рту": "im Mund"}})
+                "на носу": "auf der Nase", "в рту": "im Mund", "в ряду": "in der Reihe", "в первом ряду": "in der ersten Reihe"}})
 regel("subst_adj", rf"(?<prae>в|во|на)\s+(?<np>{ADJP}{SUBST_ADJ})", "Nomen wie ein Adjektiv",
       "ва́нная, гости́ная, столо́вая, прихо́жая, де́тская, приме́рочная (Umkleidekabine), на́бережная (Uferstraße) sind eigentlich Adjektive (ко́мната, Zimmer, bzw. у́лица, Straße, ist mitgedacht). "
       "Darum Präpositiv wie bei Adjektiven: в ва́нной, в гости́ной, на на́бережной (wo?).\nHier: {L}",
@@ -633,6 +640,11 @@ regel("pod_akk", r"под\s+" + np(r"(?:[бвгджзклнпрстфхцчшщ]
       "Zum Vergleich „wo?“ – под + Instrumental: под столо́м, под по́ездом.\nHier: {L}")
 
 # Beispiele je Präposition – in der Erklärung zu на stehen nur Beispiele mit на, zu в nur mit в
+regel("vo_vsem", r"во\s+всем\s+(?<np>мире)", "во всём ми́ре",
+      "во всём ми́ре = in der ganzen Welt. всё (весь) steht hier im Präpositiv: во всём (m/n), во всей (f). Auf die Frage „wo?“ hat мир die Endung -е.\n"
+      "Das во statt в steht vor в/ф + Konsonant und vor vielen Wörtern mit всё.",
+      ueb="in der ganzen Welt")
+
 PRAEP = {
     "в": {"de": "in",
           "praep": "Endung meist -е (в Москве́, в кла́ссе), bei weiblichen Wörtern auf -ь und bei -ия/-ие: -и (в тетра́ди, в Росси́и), im Plural -ах/-ях (в магази́нах).",
@@ -707,7 +719,7 @@ regel("po_dat", rf"по\s+{np()}", "по + Dativ",
       "по mit dem Dativ: entlang, durch, herum, gemäß: по го́роду (durch die Stadt), по ле́нте (auf dem Band entlang), по телетра́пу (über die Fluggastbrücke), по расписа́нию (laut Fahrplan). Auch der Grund: по техни́ческим причи́нам = aus technischen Gründen (Amtsdeutsch: „laut / aufgrund von“).\n"
       "Dativ-Endungen: männlich/sächlich -у/-ю, weiblich -е/-и, Plural -ам/-ям.\nHier: {L}")
 regel("k_dat", rf"(?:к|ко)\s+{np()}", "к + Dativ = zu",
-      "к mit dem Dativ = zu (jemandem), hin zu: к ма́ме, к вра́чу, к две́ри; auf Durchsagen: пройди́те к вы́ходу (gehen Sie zum Gate), подойти́ к сто́йке (zum Schalter kommen).\n"
+      "к mit dem Dativ = zu (jemandem), hin zu: к ма́ме, к врачу́, к две́ри; auf Durchsagen: пройди́те к вы́ходу (gehen Sie zum Gate), подойти́ к сто́йке (zum Schalter kommen).\n"
       "Nicht verwechseln: в + Akkusativ = hinein (в зал), к + Dativ = auf etwas / jemanden zu.\nHier: {L}")
 regel("za_instr", rf"за\s+(?:(?<pron>ним|ними)|{np('(?:ом|ем|ой|ей|ью|ами|ями)')})", "за + Instrumental (wo?)",
       "за mit dem Instrumental = hinter / an (wo?): за стекло́м (hinter der Scheibe), за жёлтой ли́нией (hinter der gelben Linie), за па́ртой (am Pult), за окно́м (draußen vor dem Fenster), за ка́ссой (an der Kasse).\n"
@@ -931,6 +943,10 @@ regel("tyanet", wahl("тянет-потянет", "тянут-потянут"), 
       "Präsens von тяну́ть (ziehen): он тя́нет, они́ тя́нут. Das Märchen erzählt hier lebhaft in der Gegenwart, obwohl es Vergangenes ist.\n"
       "Die Doppelung mit по- malt die Mühe aus: „ziehen und ziehen“.",
       ueb="{de.0}", de={"0": {"тянет-потянет": "zieht und zieht", "тянут-потянут": "ziehen und ziehen"}})
+regel("ne_bylo", rf"не\s+было\s+(?<np>{ADJP}{KEIN_NOMEN_ADV}{W})", "не́ было + Genitiv",
+      "„Es gab kein … / … war nicht da“: Das Fehlende steht nach не́ было im Genitiv: нет хле́ба (jetzt) → не́ было хле́ба (damals).\n"
+      "Das Verb bleibt immer бы́ло (sächlich), auch bei weiblichen oder männlichen Wörtern, und das не ist betont: не́ было сы́на, не́ было еды́.\n"
+      "Mit у ist es „haben“: У него́ не́ было сы́на = Er hatte keinen Sohn.\nHier: {L}")
 regel("bylo", wahl("было", "был", "была", "были"), "Vergangenheit von быть",
       "быть (sein): был (m), была́ (f), бы́ло (n), бы́ли (Pl). Im Präsens fällt „sein“ meist weg.\n"
       "Mit у: у меня́ бы́ло … = ich hatte … Bei Mengenangaben steht meist бы́ло.",
@@ -978,7 +994,7 @@ regel("imperativ", wahl("дайте", "дай", "покажите", "покаж�
                 "приходите": "Kommen Sie", "заходите": "Kommen Sie vorbei", "проверьте": "Prüfen Sie …",
                 "пройдите": "Gehen Sie (weiter)", "подойдите": "Kommen Sie heran", "встаньте": "Stehen Sie auf",
                 "встань": "Steh auf", "сядьте": "Setzen Sie sich", "сядь": "Setz dich"}})
-regel("refl", r"[\p{L}]{3,}(?:ся|сь)(?<!(?:вся|ось|гусь|лось|рысь|высь|подпись|рукопись|здесь|весь|смесь|взвесь))", "Reflexives Verb (-ся/-сь)",
+regel("refl", r"[\p{L}]{3,}(?:ся|сь)(?<!(?:вся|ось|гусь|лось|рысь|высь|подпись|рукопись|здесь|весь|смесь|взвесь|надпись|летопись|запись|роспись|опись))", "Reflexives Verb (-ся/-сь)",
       "-ся (nach Konsonant) bzw. -сь (nach Vokal) ist das russische „sich“. Oft hat das deutsche Verb kein „sich“: учи́ться (lernen), начина́ться (anfangen), находи́ться (sich befinden).\n"
       "Es kann auch passivisch klingen: Объявля́ется поса́дка = das Boarding wird ausgerufen; рейс заде́рживается = der Flug verspätet sich (wird aufgehalten).")
 
@@ -996,7 +1012,8 @@ regel("familienname_f", r"(?!(?:Раскольникова|Карамазова)
 KEINWORT = r"(?!(?:и|или|а|но|в|во|на|с|со|по|из|до|у|к|за|о|не|это|как|что|мало|много|нет|тоже|очень|можно|нельзя|надо|нужно)(?![\p{L}]))"
 # Kurzformen als Aussage („Приме́рочная свобо́дна“) sind kein Nomen hinter dem Adjektiv
 KEIN_KURZ = (r"(?!(?:свободен|свободна|свободно|свободны|занят|занята|занято|заняты|открыт|открыта|открыто|открыты|закрыт|закрыта|"
-             r"закрыто|закрыты|готов|готова|готово|готовы|пуст|пуста|пусто|пусты|нужен|нужна|нужно|нужны)(?![\p{L}]))")
+             r"закрыто|закрыты|готов|готова|готово|готовы|пуст|пуста|пусто|пусты|нужен|нужна|нужно|нужны|там|здесь|тут|"
+             r"стал|стала|стали|был|была|было|были|ушла|ушли|ушёл|пришёл|пришли|пришла|взял|взяла|взяли|" + VERBEN_NIE_NOMEN + r")(?![\p{L}]))")
 ADJ_ENDUNG = r"(?:ый|ий|ой|ая|яя|ое|ее|ые|ие|ую|юю|ого|его|ом|ем|ым|им|ых|их)"
 regel("demonstrativ", rf"(?<dem>этот|эта|эти|этого|этой|этом|эту|этим|этих)\s+(?<np>(?:[\p{{L}}]+{ADJ_ENDUNG}\s+)?{KEINWORT}[\p{{L}}-]{{2,}})"
                       rf"|это\s+[\p{{L}}]+(?:ое|ее)\s+{KEINWORT}[\p{{L}}-]{{2,}}"
@@ -1008,7 +1025,7 @@ ADJ_M_TEXT = ("Das Adjektiv richtet sich nach dem Nomen. Männliche Endung: -ы�
               "Weiblich: -ая/-яя, sächlich: -ое/-ее, Plural: -ые/-ие.\n" + GESCHLECHT)
 regel("adj_m", r"(?:(?!(?:дмитрий|василий|геннадий|евгений|григорий|аркадий|анатолий|виталий|юрий)(?![\p{L}]))[\p{L}]+(?:ый|ий)\s+)+" + KEINWORT + KEIN_KURZ + r"[\p{L}-]{2,}",
       "Adjektiv: männliche Endung", ADJ_M_TEXT)
-regel("adj_m_oj", r"(?:(?!(?:зимо\u0301й|весно\u0301й)(?![\p{L}\u0301]))[\p{L}\u0301]+о\u0301й\s+)+(?!(?:и|или|а|но|в|на|с|не|о\u0301чень|то\u0301же|уже\u0301|ещё|так|совсе\u0301м)(?![\p{L}\u0301]))[\p{L}\u0301-]{2,}", "Adjektiv: männliche Endung", ADJ_M_TEXT, betont=True)
+regel("adj_m_oj", r"(?:(?!(?:зимо\u0301й|весно\u0301й)(?![\p{L}\u0301]))[\p{L}\u0301]+о\u0301й\s+)+(?!(?:и|или|а|но|в|на|с|не|о\u0301чень|то\u0301же|уже\u0301|ещё|так|совсе\u0301м|победи\u0301л|победи\u0301ли|постро\u0301ил|постро\u0301или)(?![\p{L}\u0301]))[\p{L}\u0301-]{2,}", "Adjektiv: männliche Endung", ADJ_M_TEXT, betont=True)
 regel("adj_f", r"(?:[\p{L}]+(?:ая|яя)\s+)+" + KEINWORT + KEIN_KURZ + r"[\p{L}-]{2,}", "Adjektiv: weibliche Endung",
       "Das Adjektiv richtet sich nach dem Nomen. Weibliche Endung: -ая/-яя – sie passt nur zu weiblichen Nomen: больша́я су́мка, си́няя ку́ртка.\n"
       "Männlich: -ый/-ий/-о́й, sächlich: -ое/-ее, Plural: -ые/-ие. Als Objekt (Akkusativ) wird -ая zu -ую: Я ищу́ чёрную ю́бку.\n" + GESCHLECHT)
@@ -1167,7 +1184,7 @@ regel("unbestimmt_pers", wahl("просят", "продают"), "„man“ = 3.
       ueb="{de.0}", de={"0": {"просят": "man bittet", "продают": "man verkauft"}})
 
 
-regel("praedikativ", r"(?<np>" + KEINWORT + r"(?!(?:очень|тоже|так|совсем|мне|тебе|вам|ему|ей|нам|им)(?![\p{L}]))[\p{L}-]{2,})\s+(?:(?<wem>мне|тебе|вам|ему|ей|нам|им)\s+)?(?:очень\s+)?(?!(?:дмитрий|василий|геннадий|евгений|григорий|аркадий|анатолий|виталий|юрий|покой)(?![\p{L}]))(?<adj>[\p{L}]+(?:ый|ий|ой|ая|яя|ое|ее|ые|ие))(?=\s*[.!?]|$)", "Adjektiv als Aussage",
+regel("praedikativ", r"(?<np>" + KEINWORT + r"(?!(?:очень|тоже|так|совсем|мне|тебе|вам|ему|ей|нам|им)(?![\p{L}]))(?![\p{L}-]*(?:ой|ую|юю|ого|его|ому|ему|ыми|ими|ых|их)(?![\p{L}]))[\p{L}-]{2,})\s+(?:(?<wem>мне|тебе|вам|ему|ей|нам|им)\s+)?(?:очень\s+)?(?!(?:дмитрий|василий|геннадий|евгений|григорий|аркадий|анатолий|виталий|юрий|покой|невский|донской|достоевский|толстой|грозный|мудрый|великая|великий|первый|принцессой|[\p{L}]*(?:ани|яни|ени|ти)е)(?![\p{L}]))(?<adj>[\p{L}]+(?:ый|ий|ой|ая|яя|ое|ее|ые|ие))(?=\s*[.!?]|$)", "Adjektiv als Aussage",
       "Nomen + Adjektiv ohne „ist“: Стол кру́глый = Der Tisch ist rund. Im Präsens fällt „sein“ weg.\n"
       "Das Adjektiv richtet sich trotzdem nach dem Nomen: стол кру́глый (m), ку́ртка тёплая (f), окно́ большо́е (n), бана́ны жёлтые (Pl).\n"
       "?wem: {wem} (Dativ) = für mich/dich …: Он мне большо́й = Er ist mir (zu) groß. Genauer sagt man mit der Kurzform: Он мне вели́к.\n"
