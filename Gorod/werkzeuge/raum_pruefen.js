@@ -12,8 +12,28 @@ const path = require('path');
 const puppeteer = require(path.join(__dirname, '..', '..', 'Vokabeltrainer', 'node_modules', 'puppeteer-core'));
 const CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 
+// Nur ein Prüflauf zur Zeit (schwache Grafikkarte → sonst falsche Meldungen): Sperrordner mit der PID des Inhabers
+const fs = require('fs'), os = require('os'), SPERRE = path.join(os.tmpdir(), 'gorod_pruefstand');
+async function sperre(max = 1500000) {
+    const start = Date.now();
+    for (let gesagt = false; ; gesagt = true) {
+        try { fs.mkdirSync(SPERRE); fs.writeFileSync(path.join(SPERRE, 'pid'), String(process.pid)); break; } catch (e) { if (e.code !== 'EEXIST') throw e; }
+        let pid = 0, lebt = true;
+        try { pid = +fs.readFileSync(path.join(SPERRE, 'pid'), 'utf8'); } catch (e) { /* wird gerade angelegt */ }
+        if (pid) { try { process.kill(pid, 0); } catch (e) { lebt = e.code === 'EPERM'; } }
+        if (!lebt) { fs.rmSync(SPERRE, { recursive: true, force: true }); continue; }
+        if (Date.now() - start > max) throw new Error('Prüfstand seit langem belegt (PID ' + pid + ')');
+        if (!gesagt) console.log('warte auf den Prüfstand (PID ' + pid + ') …');
+        await new Promise(r => setTimeout(r, 500 + Math.random() * 500));
+    }
+    const frei = () => { try { if (+fs.readFileSync(path.join(SPERRE, 'pid'), 'utf8') === process.pid) fs.rmSync(SPERRE, { recursive: true, force: true }); } catch (e) { /* schon frei */ } };
+    process.on('exit', frei);
+    return frei;
+}
+
 async function starte({ port = 5090, breite = 1440, hoehe = 900, args = [] } = {}) {
     if (+port === 5083) throw new Error('5083 ist der Server des Nutzers – eigenen Testserver starten');
+    const frei = await sperre();
     const browser = await puppeteer.launch({
         executablePath: CHROME, headless: 'new',
         args: ['--ignore-gpu-blocklist', '--enable-gpu', '--mute-audio', '--no-first-run', ...args],
@@ -42,7 +62,10 @@ async function starte({ port = 5090, breite = 1440, hoehe = 900, args = [] } = {
         // drei: false = gezeichnetes Ersatzbild
         async oeffne(modul, stufe, { drei = true } = {}) {
             await page.evaluate((m, d) => { Gorod.stand.raum3d_aus = !d; Gorod.oeffneModul(m); }, modul, drei);
-            await page.waitForFunction((d) => document.querySelector('.stufen button.aktiv') && (!d || Gorod.raum3d.offen()), { timeout: 60000 }, drei);
+            // fertig, wenn die Stufe läuft; startet der Raum nicht (Toast „3D konnte nicht starten“), sofort mit dem Grund abbrechen
+            const wie = await (await page.waitForFunction((d) => (document.querySelector('.stufen button.aktiv') && (!d || Gorod.raum3d.offen()) ? 'da'
+                : d && /3D konnte nicht starten/.test(document.body.textContent) ? 'kaputt' : false), { timeout: 45000 }, drei)).jsonValue();
+            if (wie === 'kaputt') throw new Error('3D startet nicht:\n' + [...new Set(fehler)].slice(0, 8).join('\n'));
             await t.pause(400);
             if (stufe) await t.stufe(stufe);
         },
@@ -66,7 +89,7 @@ async function starte({ port = 5090, breite = 1440, hoehe = 900, args = [] } = {
             const r = await page.evaluate(() => { const b = document.querySelector('.r3 canvas').getBoundingClientRect(); return [b.left, b.top, b.width, b.height]; });
             await page.mouse.click(r[0] + (nx + 1) / 2 * r[2], r[1] + (1 - ny) / 2 * r[3]);
         },
-        zu: () => browser.close(),
+        zu: async () => { await browser.close(); frei(); },
     };
     return t;
 }

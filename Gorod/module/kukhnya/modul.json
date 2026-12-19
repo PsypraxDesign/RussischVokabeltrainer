@@ -1,0 +1,43 @@
+{
+  "titel": {
+    "ru": "ку́хня",
+    "de": "Küche"
+  },
+  "praeposition": "на",
+  "satz_hin": "Я иду́ на ку́хню.",
+  "satz_hin_de": "Ich gehe in die Küche.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "produkty",
+    "kochen",
+    "zeiten",
+    "vkus",
+    "zdorovye",
+    "stol",
+    "obed"
+  ],
+  "stufen_titel": {
+    "kochen": "Mit Wera kochen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🍲",
+      "text": "Wera bindet die Schürze um …"
+    }
+  },
+  "in_stadt": false,
+  "nebenan": [
+    {
+      "id": "dom",
+      "zeichen": "🏠",
+      "ru": "Домо́й",
+      "de": "zurück ins Haus"
+    }
+  ],
+  "farbe": "#2c5f9e",
+  "breite": 270
+}

@@ -42,7 +42,7 @@ def texte():
     for p in js:
         for zeile in open(p, encoding="utf-8"):
             if re.search("[А-Яа-яЁё]", zeile) and "А-Я" not in zeile:      # Regex-Zeichenklassen sind keine Wörter
-                yield zeile.strip()
+                yield zeile.strip().replace("\\u0301", "\u0301")      # Betonung im Code als Escape geschrieben
 
 
 def formen():

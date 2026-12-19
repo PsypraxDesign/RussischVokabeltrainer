@@ -1,0 +1,192 @@
+/* Küchenuhr (Baustein zeiten.js): Wanduhr, Küchenwecker, Übersicht, Aufgaben. Kürzel: zt- */
+
+/* ---------- Übersicht ---------- */
+.zt-gruss { display: flex; align-items: center; gap: 12px; padding: 4px 2px 12px; }
+.zt-gruss .fp-frage { font-size: 19px; }
+.zt-avatar {
+    flex: none; width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center;
+    font: 700 24px/1 var(--schrift-ru); color: #fff; background:
+        radial-gradient(circle at 30% 28%, #5b8fd6, var(--gzhel) 60%, #1d437a);
+    box-shadow: 0 0 0 3px var(--papier), 0 0 0 4.5px var(--gzhel), var(--schatten-1);
+}
+.zt-kapitel { display: grid; gap: 9px; margin-top: 4px; }
+.zt-kachel {
+    display: grid; grid-template-columns: 58px 1fr auto; align-items: center; gap: 12px; text-align: left; cursor: pointer;
+    padding: 10px 14px 10px 10px; border-radius: 16px; background: #fff; border: 1.5px solid var(--grau-hell);
+    box-shadow: var(--schatten-1); font: inherit; color: var(--tinte);
+    transition: transform .18s var(--sanft), border-color .2s, box-shadow .2s;
+    animation: rein .45s var(--sanft) backwards;
+}
+.zt-kachel:nth-child(2) { animation-delay: .04s; } .zt-kachel:nth-child(3) { animation-delay: .08s; }
+.zt-kachel:nth-child(4) { animation-delay: .12s; } .zt-kachel:nth-child(5) { animation-delay: .16s; }
+.zt-kachel:nth-child(6) { animation-delay: .2s; } .zt-kachel:nth-child(7) { animation-delay: .24s; }
+.zt-kachel:hover { transform: translateY(-2px); border-color: var(--malachit); box-shadow: var(--schatten-2); }
+.zt-kachel:active { transform: translateY(1px); }
+.zt-kachel .zt-bild { width: 58px; height: 58px; display: grid; place-items: center; border-radius: 14px; background: var(--creme); }
+.zt-kachel .zt-bild svg { width: 46px; height: 46px; display: block; }
+.zt-kachel .zt-text { display: grid; gap: 1px; min-width: 0; }
+.zt-kachel .zt-text b { font: 800 15.5px/1.25 var(--schrift-ui); }
+.zt-kachel .zt-text .ru { font-family: var(--schrift-ru); font-size: 15px; color: var(--gzhel); font-weight: 700; }
+.zt-kachel .zt-text small { color: var(--grau); font-size: 12.5px; line-height: 1.35; }
+.zt-kachel .zt-sterne { font-size: 17px; letter-spacing: 1px; white-space: nowrap; }
+.zt-kachel.merk { background: #fff9ea; border-style: dashed; }
+.zt-summe { margin: 12px 2px 0; color: var(--grau); font-size: 13.5px; text-align: center; }
+
+/* ---------- Kopf einer Runde ---------- */
+.zt-kopf { align-items: center; }
+.zt-kopf .zt-zurueck { padding: 6px 12px; font-size: 13.5px; }
+.zt-kopf h2 { font-size: 24px; flex: 1; min-width: 0; }
+.zt-aufgabe { margin-top: 12px; }
+.zt-aufgabe.rein { animation: rein .35s var(--sanft); }
+.zt-danach { margin-top: 12px; }
+.zt-danach .knopf-haupt { width: 100%; }
+
+/* ---------- Uhr ---------- */
+.zt-uhr { width: 210px; max-width: 100%; margin: 0 auto; position: relative; }
+.zt-uhr.klein { width: 118px; margin: 0; }
+.zt-uhr svg { display: block; width: 100%; height: auto; filter: drop-shadow(0 10px 14px rgba(42, 33, 28, .28)); touch-action: none; user-select: none; }
+.zt-uhr .zeiger { transform-origin: 100px 100px; transition: transform .8s cubic-bezier(.3, 1.35, .5, 1); }
+.zt-uhr.zieht .zeiger, .zt-uhr.sprung .zeiger { transition: none; }
+.zt-uhr .hand { fill: var(--tinte); }
+.zt-uhr .zh .hand { filter: drop-shadow(1px 1.5px 1px rgba(0, 0, 0, .25)); }
+.zt-uhr .griff { fill: transparent; stroke: none; }
+.zt-uhr.anfassbar .griff { fill: var(--terrakotta); stroke: #fff; stroke-width: 1.4; }
+.zt-uhr.anfassbar svg { cursor: grab; }
+.zt-uhr.anfassbar.zieht svg { cursor: grabbing; }
+.zt-uhr.anfassbar:not(.zieht):not(.gesperrt) .griff { animation: ztPuls 1.8s ease-in-out infinite; transform-origin: 100px 30px; transform-box: view-box; }
+.zt-uhr.gesperrt svg { cursor: default; }
+.zt-uhr .zahl { font: 700 17px var(--schrift-ru); fill: var(--tinte); }
+.zt-uhr.klein .zahl { font-size: 24px; }
+.zt-uhr .stunde { stroke: var(--gzhel); stroke-width: 2.6; stroke-linecap: round; }
+.zt-uhr .minute { stroke: #6b5f55; stroke-width: .8; }
+.zt-uhr .tropfen { fill: var(--gzhel); }
+@keyframes ztPuls { 0%, 100% { opacity: 1; } 50% { opacity: .55; } }
+
+.zt-wand { display: flex; justify-content: center; padding: 4px 0 2px; }
+.zt-paar { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; }
+.zt-paar .zt-pfeil { font-size: 28px; color: var(--gzhel); }
+.zt-wand.klein { padding: 0; }
+
+/* ---------- Wecker ---------- */
+.zt-wecker { width: 256px; max-width: 100%; margin: 0 auto; position: relative; }
+.zt-wecker svg { display: block; width: 100%; height: auto; touch-action: none; user-select: none; overflow: visible; filter: drop-shadow(0 8px 10px rgba(42, 33, 28, .2)); }
+.zt-wecker .zeiger { transform-origin: 120px 140px; transition: transform .6s cubic-bezier(.3, 1.3, .5, 1); }
+.zt-wecker.zieht .zeiger, .zt-wecker.sprung .zeiger { transition: none; }
+.zt-wecker .griff { fill: var(--terrakotta); stroke: #fff; stroke-width: 1.6; }
+.zt-wecker svg { cursor: grab; }
+.zt-wecker.zieht svg { cursor: grabbing; }
+.zt-wecker.gesperrt svg { cursor: default; }
+.zt-wecker:not(.zieht):not(.gesperrt) .griff { animation: ztPuls 1.8s ease-in-out infinite; }
+.zt-wecker .zahl { font: 700 14.5px var(--schrift-ru); fill: var(--tinte); }
+.zt-wecker .stunde { stroke: var(--tinte); stroke-width: 2.2; stroke-linecap: round; }
+.zt-wecker .minute { stroke: #6b5f55; stroke-width: .8; }
+.zt-wecker .keil { fill: rgba(200, 85, 61, .3); stroke: rgba(200, 85, 61, .8); stroke-width: 1; }
+.zt-wecker .wellen path { fill: none; stroke: var(--terrakotta); stroke-width: 4; stroke-linecap: round; opacity: 0; }
+.zt-wecker .hammer { transform-origin: 120px 56px; }
+.zt-wecker .koerper { transform-origin: 120px 252px; }
+.zt-wecker .zt-dzinn {
+    position: absolute; left: 50%; top: -4px; transform: translateX(-50%) rotate(-3deg); opacity: 0; pointer-events: none;
+    font: 700 24px var(--schrift-hand); color: var(--terrakotta-tief); white-space: nowrap;
+}
+.zt-wecker.klingelt .koerper { animation: ztSchuettel .08s linear infinite alternate; }
+.zt-wecker.klingelt .hammer { animation: ztHammer .08s linear infinite alternate; }
+.zt-wecker.klingelt .wellen path { animation: ztWelle .5s ease-out infinite; }
+.zt-wecker.klingelt .wellen path:nth-child(even) { animation-delay: .22s; }
+.zt-wecker.klingelt .zt-dzinn { opacity: 1; animation: ztDzinn .5s ease-in-out infinite alternate; }
+@keyframes ztSchuettel { from { transform: rotate(-2.4deg) translateX(-1px); } to { transform: rotate(2.4deg) translateX(1px); } }
+@keyframes ztHammer { from { transform: rotate(-38deg); } to { transform: rotate(38deg); } }
+@keyframes ztWelle { from { opacity: .95; } to { opacity: 0; } }
+@keyframes ztDzinn { from { transform: translateX(-50%) rotate(-5deg) scale(1); } to { transform: translateX(-50%) rotate(2deg) scale(1.1); } }
+
+.zt-buehne { display: grid; justify-items: center; gap: 6px; padding: 14px 10px 10px; border-radius: 18px; background:
+    linear-gradient(#f7efdd, #efe3c8); box-shadow: inset 0 0 0 1.5px var(--grau-hell), var(--schatten-1); }
+.zt-ziffer { font: 600 15px var(--schrift-ui); color: var(--grau); text-align: center; }
+.zt-ziffer b { font: 800 30px/1 var(--schrift-ui); color: var(--tinte); margin-right: 3px; letter-spacing: -.02em; }
+.zt-widget.wackeln { animation: wackeln .4s; }
+.zt-regler { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 10px 0 2px; }
+.zt-gruppe { display: flex; align-items: center; gap: 6px; }
+.zt-gruppe > span { font: 700 12.5px var(--schrift-ui); color: var(--grau); text-transform: uppercase; letter-spacing: .05em; margin-right: 2px; }
+.zt-pm {
+    min-width: 48px; height: 40px; padding: 0 10px; border-radius: 12px; cursor: pointer; font: 800 16px var(--schrift-ui);
+    background: #fff; color: var(--malachit); border: 1.5px solid var(--grau-hell); box-shadow: 0 2px 0 var(--grau-hell);
+    transition: transform .12s, border-color .15s;
+}
+.zt-pm:hover:not(:disabled) { border-color: var(--malachit); }
+.zt-pm:active:not(:disabled) { transform: translateY(2px); box-shadow: none; }
+.zt-pm:disabled { opacity: .4; cursor: default; }
+.zt-anweisung { margin: 10px 2px 8px; color: var(--grau); font-size: 13.5px; text-align: center; }
+.zt-aktionen { display: flex; gap: 10px; justify-content: center; margin: 4px 0 6px; flex-wrap: wrap; }
+.zt-aktionen .knopf-haupt { flex: 1 1 180px; }
+.zt-aktionen [hidden] { display: none; }
+
+/* ---------- Fragen ---------- */
+.zt-vorspann:empty { display: none; }
+.zt-vorspann { margin-bottom: 8px; }
+.zt-hoer { color: var(--grau); font-weight: 600; font-family: var(--schrift-ui); font-size: 17px; }
+.zt-gericht { display: flex; align-items: center; justify-content: center; gap: 14px; padding: 6px; }
+.zt-speise { width: 84px; height: 84px; flex: none; }
+.zt-speise svg { width: 100%; height: 100%; display: block; filter: drop-shadow(0 5px 6px rgba(42, 33, 28, .2)); }
+.zt-speise.klein { width: 40px; height: 40px; }
+.zt-chip { padding: 8px 14px; border-radius: 99px; background: var(--malachit); color: var(--papier); font: 800 18px var(--schrift-ui); box-shadow: 0 3px 0 var(--malachit-tief); }
+.zt-loesung { font-family: var(--schrift-ru); }
+.zt-de { margin: 8px 0 6px; padding: 7px 12px; border-radius: 10px; background: #e3f1ea; color: var(--malachit); font: 700 16px/1.3 var(--schrift-ui); }
+.zt-merke { margin-top: 8px; font-size: 14px; line-height: 1.5; color: var(--tinte); }
+.zt-merke small { color: var(--grau); }
+.zt-merke .ru { font-family: var(--schrift-ru); }
+.zt-regel { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 8px; }
+.zt-rchip { padding: 6px 4px; border-radius: 10px; text-align: center; background: #fff; border: 1.5px solid var(--grau-hell); opacity: .6; }
+.zt-rchip b { display: block; font-size: 16px; }
+.zt-rchip small { display: block; color: var(--grau); font-size: 11px; line-height: 1.25; }
+.zt-rchip.an { opacity: 1; border-color: var(--gut); background: var(--gut-hell); animation: ztPop .45s var(--feder); }
+@keyframes ztPop { from { transform: scale(.85); } to { transform: scale(1); } }
+
+/* ---------- Zeitleiste: до / по́сле ---------- */
+.zt-leiste { display: flex; align-items: center; gap: 0; padding: 8px 4px 2px; }
+.zt-ereignis { flex: none; display: flex; align-items: center; gap: 7px; padding: 7px 11px; border-radius: 12px; background: #fff; border: 1.5px solid var(--gzhel); font: 700 14px var(--schrift-ui); color: var(--tinte); }
+.zt-linie { flex: 1; height: 3px; min-width: 18px; background: repeating-linear-gradient(90deg, var(--gzhel) 0 8px, transparent 8px 13px); position: relative; }
+.zt-linie::after { content: ''; position: absolute; right: -2px; top: -5px; border: solid var(--gzhel); border-width: 0 3px 3px 0; padding: 4px; transform: rotate(-45deg); }
+.zt-punkt { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--terrakotta); color: #fff; font: 800 12.5px var(--schrift-ui); flex: none; }
+.zt-leiste-text { margin: 4px 2px 8px; color: var(--grau); font-size: 13px; }
+
+/* ---------- Zeitstrahl: снача́ла – пото́м … ---------- */
+.zt-strahl { position: relative; margin: 6px 0 10px; padding-left: 4px; }
+.zt-strahl::before { content: ''; position: absolute; left: 15px; top: 14px; bottom: 14px; width: 3px; background: repeating-linear-gradient(180deg, var(--gzhel) 0 8px, transparent 8px 13px); }
+.zt-slot { position: relative; display: flex; align-items: flex-start; gap: 10px; min-height: 46px; padding: 6px 0; }
+.zt-slot .zt-punkt { width: 24px; height: 24px; background: var(--grau-hell); color: var(--grau); position: relative; z-index: 1; margin-top: 2px; transition: background .3s, color .3s, transform .3s var(--feder); }
+.zt-slot.voll .zt-punkt { background: var(--terrakotta); color: #fff; transform: scale(1.12); }
+.zt-slottext { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; padding: 6px 10px; border-radius: 12px; border: 1.5px dashed var(--grau-hell); }
+.zt-slot.voll .zt-slottext { border: 1.5px solid var(--gut); background: var(--gut-hell); animation: ztPop .45s var(--feder); }
+.zt-marke { font-family: var(--schrift-ru); color: var(--gzhel); font-size: 17px; }
+.zt-slot:not(.voll) .zt-marke { color: var(--grau); }
+.zt-satz { font-family: var(--schrift-ru); font-size: 17px; }
+.zt-karten { display: grid; gap: 7px; }
+.zt-karte {
+    display: flex; flex-direction: column; align-items: flex-start; text-align: left; cursor: pointer; padding: 9px 14px; border-radius: 13px;
+    background: #fff; border: 1.5px solid var(--grau-hell); font: inherit; color: var(--tinte);
+    transition: transform .15s var(--sanft), border-color .2s, opacity .3s;
+}
+.zt-karte:hover:not(:disabled) { border-color: var(--malachit); transform: translateY(-1px); }
+.zt-karte .ru { font: 700 17.5px var(--schrift-ru); }
+.zt-karte small { color: var(--grau); font-size: 12.5px; }
+.zt-karte.weg { opacity: 0; transform: scale(.9); pointer-events: none; height: 0; padding: 0; margin: -3.5px 0; border-width: 0; overflow: hidden; transition: all .35s var(--sanft); }
+.zt-karte.wackeln { animation: wackeln .4s; border-color: var(--schlecht); }
+
+/* ---------- Merkkarte ---------- */
+.zt-merk { display: grid; gap: 7px; margin-top: 8px; }
+.zt-zeile { display: grid; grid-template-columns: 44px 1fr auto; align-items: center; gap: 10px; padding: 7px 12px 7px 8px; border-radius: 14px; background: #fff; border: 1.5px solid var(--grau-hell); cursor: pointer; transition: transform .15s, border-color .2s, background .3s; }
+.zt-zeile:hover { border-color: var(--messing); transform: translateX(2px); }
+.zt-zeile.liest { background: #fff6dd; border-color: var(--messing); }
+.zt-zeile .zt-speise.klein { width: 44px; height: 44px; }
+.zt-zeile-text { display: grid; min-width: 0; }
+.zt-zeile-text b { font: 800 13.5px var(--schrift-ui); }
+.zt-zeile-text .ru { font-family: var(--schrift-ru); font-size: 15.5px; line-height: 1.3; }
+.zt-zeit { font: 800 13px var(--schrift-ui); color: var(--malachit); background: var(--malachit-hell); padding: 4px 9px; border-radius: 99px; white-space: nowrap; }
+
+@media (prefers-reduced-motion: reduce) {
+    .zt-uhr .zeiger, .zt-wecker .zeiger { transition: none !important; }
+    .zt-wecker.klingelt .koerper, .zt-wecker.klingelt .hammer, .zt-wecker.klingelt .zt-dzinn { animation: none !important; }
+    .zt-wecker.klingelt .wellen path { animation: none !important; opacity: .9; }
+    .zt-uhr.anfassbar .griff, .zt-wecker .griff, .zt-kachel, .zt-aufgabe.rein { animation: none !important; }
+}
+
+.zt-ru-de { font: 600 13px/1.3 var(--schrift-ui); color: var(--malachit); }

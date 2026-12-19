@@ -3,7 +3,7 @@
 Plan (Claude-Doc): https://claude.ai/artifact/HqsuTV5UJEyAuCahCwgMrF
 Stand 29.10.2026: Gebäude cafe, dom (Villa), vysotka (seit 31.10. als Lomonossow-Universität, „университе́т“;
 innen weiter Treppenhaus/Aufzug), aeroport (Flughafen), vokzal (Bahnhof), supermarket (Supermarkt), shkola (Schule),
-zhenskaya (Damenmode im GUM), muzhskaya (Herrenmode im GUM; 31.10. von zwei Agenten gebaut).
+zhenskaya (Damenmode im GUM), muzhskaya (Herrenmode im GUM; 31.10. von zwei Agenten gebaut), kukhnya (Küche, 19.12.).
 
 @../../PSYCHO_TEST_PROGRAMMIERUNG/_shared/frontend-design.md
 
@@ -81,6 +81,10 @@ zhenskaya (Damenmode im GUM), muzhskaya (Herrenmode im GUM; 31.10. von zwei Agen
   Kinosaal. Stufe **„Kino“** (`static/bausteine/kino.js`): 17 gemalte, bewegte Kurzfilme von der Kiewer Rus bis heute mit Sprecher, Untertiteln
   Русский/Deutsch (antippbar) und Fragen. Texte `werkzeuge/mavzoley/film_<id>.py`, Bilder `module/mavzoley/filme/<id>.js` (Auftrag für neue Filme:
   `filme/LIESMICH.md`), erzeugen mit `python werkzeuge/mavzoley_inhalt.py`, ansehen mit `node werkzeuge/film_bilder.js <id> --ziel <ordner>`, Löcher suchen mit `node werkzeuge/film_raender.js <id>`.
+  Seit 19.12. die **Küche** (`module/kukhnya/`, `in_stadt: false`, Eingang: Knopf „На ку́хню“ im Wohnhaus, `nebenan` in `modul.json`): Hausfrau Wera, neun Stufen – Entdecken, Hören,
+  Zutaten holen, **Mit Wera kochen** (12 Gerichte: zuschauen oder mitkochen), Küchenuhr (Zeiten), Wie schmeckt das?, Gesund essen (Ernährungslehre), Tisch decken,
+  Gäste zum Essen. Inhalte `werkzeuge/kukhnya/*.py` → `python werkzeuge/kukhnya_inhalt.py`; Einzelheiten in `MODULE.md`.
+  **Wohnhaus in 3D und Fernseher:** angefangen, liegt in `..\Gorod_Haus_Baustelle\` (dort `LIESMICH.md` lesen).
   Räume prüfen: `node werkzeuge/raum_pruefen.js <modul> --port 5090` (Raster, Hinführen, Zeichenaufrufe; eigener Testserver).
 - Start: `start_gorod.bat` (App-Fenster per `--app`).
 

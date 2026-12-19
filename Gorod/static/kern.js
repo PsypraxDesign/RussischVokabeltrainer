@@ -13,7 +13,8 @@
         einkaufen: 'Einkaufen', theke: 'Theke', kasse: 'Kasse', stundenplan: 'Stundenplan', unterricht: 'Im Unterricht', anprobe: 'Anprobe',
         rechnen: 'Mathe', literatur: 'Literatur', wege: 'Gehen & Fahren',
         platz: 'Platz finden', verstauen: 'Gepäck verstauen', tee: 'Tee bestellen', provodnitsa: 'Schaffnerin', sosedi: 'Mitreisende', klasse: 'Zugklassen',
-        naryad: 'Einkleiden', kto: 'Wer ist das?', poryadok: 'Aufräumen', vozvrat: 'Umtausch', atele: 'Maßatelier' };
+        naryad: 'Einkleiden', kto: 'Wer ist das?', poryadok: 'Aufräumen', vozvrat: 'Umtausch', atele: 'Maßatelier',
+        televizor: 'Fernsehen', produkty: 'Zutaten holen', kochen: 'Mit Wera kochen', zeiten: 'Küchenuhr', vkus: 'Wie schmeckt das?', zdorovye: 'Gesund essen', stol: 'Tisch decken', obed: 'Gäste zum Essen' };
     G.STUFEN_TITEL = STUFEN_TITEL;     // auch für Bausteine („Weiter: …“)
     const START_GELD = { 1000: 1, 500: 2, 100: 4, 50: 2, 10: 10 };
     // Noch nicht gebaute Gebäude — als Ausblick auf der Straße
@@ -437,10 +438,13 @@
         const inhalt = G.inhalte[id];
         aktuellesModul = m;
         ansicht('modul');
+        // Tür nach nebenan (modul.json: nebenan [{ id, zeichen, ru, de }]): Wohnhaus ↔ Küche
+        const nebenan = (m.nebenan || []).filter(n => G.module.some(x => x.id === n.id)).map(n =>
+            `<button type="button" class="nebenan" data-nebenan="${n.id}">${n.zeichen} <span class="ru">${n.ru}</span><span class="de">${n.de}</span></button>`).join('');
         $('#inhalt').innerHTML = `
         <section class="modul" style="--akzent:${m.farbe || 'var(--terrakotta)'}">
           <div class="modul-kopf">
-            <h1><span class="ru">${m.titel.ru}</span><span class="de">${m.titel.de}</span></h1>
+            <h1><span class="ru">${m.titel.ru}</span><span class="de">${m.titel.de}</span></h1>${nebenan}
             <ol class="stufen${m.stufen.length > 8 ? ' viele' : ''}">${m.stufen.map((s, i) =>
                 `<li><button data-stufe="${s}"><span class="nr">${i + 1}</span>${(m.stufen_titel || {})[s] || STUFEN_TITEL[s] || s}</button></li>`).join('')}</ol>
           </div>
@@ -453,6 +457,7 @@
             <aside class="tafel" id="tafel"></aside>
           </div>
         </section>`;
+        document.querySelectorAll('[data-nebenan]').forEach(k => k.addEventListener('click', () => G.oeffneModul(k.dataset.nebenan)));
         const svgText = await fetch(`/module/${id}/${m.grafik.innen}`).then(r => r.text());
         $('#szene').insertAdjacentHTML('afterbegin', svgText);
         const svg = $('#szene svg');

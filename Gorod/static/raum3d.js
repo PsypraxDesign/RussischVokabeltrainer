@@ -937,7 +937,7 @@
         function schritt(jetzt) {
             laufId = requestAnimationFrame(schritt);
             const roh = (jetzt - letzte) / 1000;
-            const dt = Math.min(roh, 0.05);
+            const dt = Math.max(0, Math.min(roh, 0.05));     // der erste Schritt nach dem Aufbau kann negativ sein (Bildzeit liegt vor „letzte“)
             letzte = jetzt; zeit += dt;
             let bewegt = false;
 
@@ -958,7 +958,7 @@
                 const dx = p.x - s.x, dz = p.z - s.z, l = Math.hypot(dx, dz);
                 const tempo = 3.1 * dt;
                 const letzter = weg.punkte.length === 1;
-                if (l <= tempo) {
+                if (l <= tempo || l < 1e-6) {          // schon da: nie durch 0 teilen (sonst Standplatz NaN, leeres Bild)
                     s.x = p.x; s.z = p.z; weg.punkte.shift();
                     if (!weg.punkte.length) { if (weg.dreh !== undefined) blickZiel = { dreh: weg.dreh, neig: weg.neig }; weg = null; }
                 } else {

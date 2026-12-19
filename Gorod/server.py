@@ -27,7 +27,7 @@ SPIELSTAND = DATEN / "spielstand.json"
 
 # Stimmen und Schluessel kommen aus dem Vokabeltrainer — nur diese Dateien,
 # damit es Azure-Modul und Schluessel weiterhin nur einmal gibt.
-VOKABELTRAINER = BASIS.parent / "Vokabeltrainer"
+VOKABELTRAINER = Path(os.environ.get("GOROD_VOKABELTRAINER", BASIS.parent / "Vokabeltrainer"))
 GETEILT = {
     "api-key.js": VOKABELTRAINER / "api-key.js",
     "tts.js": VOKABELTRAINER / "js" / "tts.js",
@@ -44,11 +44,11 @@ app = Flask(__name__, static_folder=None)
 # ---------------------------------------------------------------------------
 SCHALTER = {"pass", "gepaeck", "zoll", "fahrkarte", "zug", "theke", "kasse", "unterricht", "anprobe",
            "tee", "provodnitsa", "sosedi", "klasse",   # schalter.js (Zug: tee … klasse)
-           "vozvrat", "atele"}                         # Mode: Umtausch (Damen), Maßatelier (Herren)
-AUFTRAEGE = {"platz", "verstauen", "kto", "poryadok"}   # auftrag.js: Ziele im Zug / in der Mode antippen
+           "vozvrat", "atele", "obed"}                         # Mode: Umtausch (Damen), Maßatelier (Herren)
+AUFTRAEGE = {"platz", "verstauen", "kto", "poryadok", "produkty", "stol"}   # auftrag.js: Ziele im Zug / in der Mode antippen
 TAFELN = {"fahrplan", "stundenplan"}   # fahrplan.js: Abfahrtstafel / Stundenplan
 STUFEN = {"entdecken", "hoeren", "dialog", "bezahlen", "wo", "etagen", "aufzug", "einkaufen", "rechnen", "literatur", "wege",
-          "durchsagen", "naryad", "kino"} | SCHALTER | TAFELN | AUFTRAEGE
+          "durchsagen", "naryad", "kino", "kochen", "zeiten", "vkus", "zdorovye", "televizor"} | SCHALTER | TAFELN | AUFTRAEGE
 
 # Kleidung (naryad.js, static/raum3d_mode.js): Art -> belegte Slots; ein neues Teil verdraengt alles im selben Slot
 KLEIDER_SLOTS = {
@@ -387,7 +387,7 @@ def pruefe_modul(ordner: Path):
                 elif len(set(texte)) != len(texte):
                     fehler.append(f"{wo}.fragen[{j}]: zwei Antworten sind gleich")
 
-    if "kino" in stufen:            # kino.js: Filme mit Untertiteln (Mausoleum); Bilder in filme/<id>.js
+    if {"kino", "televizor"} & set(stufen):     # kino.js: Filme mit Untertiteln (Mausoleum), Fernsehen (Wohnhaus); Bilder in filme/<id>.js
         kino = _pflicht(inhalt, "kino", dict, ort, fehler) or {}
         if not kino.get("filme"):
             fehler.append(f"{ort}: kino braucht filme")
@@ -460,6 +460,19 @@ def pruefe_modul(ordner: Path):
                             and HEX_FARBE.match(str(d.get("farbe", "")))):
                         fehler.append(f"{wo}: ding braucht wort (Wort-id), art (Kleidungsart) und farbe (#rrggbb)")
 
+    if "kochen" in stufen:          # kochen.js: Gerichte mit Schritten
+        for i, g in enumerate((_pflicht(inhalt, "kochen", dict, ort, fehler) or {}).get("gerichte") or [{}]):
+            wo = f"{ort} kochen.gerichte[{i}]"
+            for k in ("id", "ru", "de"):
+                _pflicht(g, k, str, wo, fehler)
+            for z in g.get("zutaten", []):
+                if z.get("id") not in wort_ids:
+                    fehler.append(f"{wo}: Zutat '{z.get('id')}' ist kein Wort")
+            if not g.get("schritte") or any(not (s.get("ru") and s.get("de") and isinstance(s.get("aktion"), dict)) for s in g["schritte"]):
+                fehler.append(f"{wo}: braucht schritte mit ru, de und aktion")
+    for s in {"zeiten", "vkus", "zdorovye"} & set(stufen):      # Inhalt prüft werkzeuge/kukhnya/<teil>.py
+        _pflicht(inhalt, s, dict, ort, fehler)
+
     info = {
         "id": name,
         "titel": modul.get("titel"),
@@ -473,6 +486,7 @@ def pruefe_modul(ordner: Path):
         "farbe": modul.get("farbe"),
         "breite": modul.get("breite"),
         "in_stadt": modul.get("in_stadt", True) is not False,     # false: kein Haus in der 3D-Stadt (Zug)
+        "nebenan": modul.get("nebenan") or [],                    # Knöpfe neben dem Titel (Wohnhaus ↔ Küche)
     }
     return info, fehler
 

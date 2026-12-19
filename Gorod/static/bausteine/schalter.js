@@ -13,6 +13,8 @@
 //          Knoten beginnt. Mode: vorhang_zu | vorhang_auf | spiegel | spiegel_passt | spiegel_weg | massband | stoff | tresen |
 //          tresen_weg (wer.anprobe, wer.zurueck, wer.stoff). Fehler des Raums stören das Gespräch nie; beim Neustart und
 //          Verlassen räumen vorhang_auf, spiegel_weg, tresen_weg auf (nur wenn die Szene überhaupt `raum` benutzt).
+//          gaeste? ([id, …], Küche „obed“): wer gerade am Tisch sitzt – ctx.raum3d.aktion('gaeste', { da: [ids] }); im gezeichneten Bild
+//          blendet der Baustein die Gruppen #gast-<id> ein und aus. Beim Start und beim Verlassen sitzt niemand mehr da.
 // Option:  text, de, weiter | ende | hinweis, zahlart? ("bar" | "karte", geprüft gegen reisende[].zahlart)
 // Dokument: reisende[].pass (Reisepass) oder reisende[].bilet (Fahrkarte, mit szene.bilet_drucken
 //          erst nach aktion "drucken" sichtbar). Preis für {summe}: reisende[].preis,
@@ -24,7 +26,8 @@
 (function () {
     const SCHALTER_STUFEN = ['pass', 'gepaeck', 'zoll', 'fahrkarte', 'zug', 'theke', 'kasse', 'unterricht', 'anprobe',
         'tee', 'provodnitsa', 'sosedi', 'klasse',     // Zug (module/poezd)
-        'vozvrat', 'atele'];                           // Mode: Umtausch (Damen), Maßatelier (Herren)
+        'vozvrat', 'atele',                            // Mode: Umtausch (Damen), Maßatelier (Herren)
+        'obed'];                                       // Küche: Gäste zum Essen
 
     // Eine Reise (ein Pass, ein Fahrauftrag, ein Einkaufszettel) gilt über mehrere Stufen,
     // auch über andere Bausteine (Einkaufen) – deshalb hier für alle.
@@ -86,8 +89,22 @@
         }
         const raumAufraeumen = () => { if (nutztRaum) raumAktion(['vorhang_auf', 'spiegel_weg', 'tresen_weg'], { wer: wer || null, knoten: null }); };
 
+        // Gäste am Tisch (Küche): 3D-Raum und gezeichnetes Bild
+        const nutztGaeste = Object.values(szene.knoten || {}).some(k => k.gaeste);
+        function gaesteSetzen(ids) {
+            ids = ids || [];
+            if (ctx.raum3d) { try { Promise.resolve(ctx.raum3d.aktion('gaeste', { da: ids })).catch(() => {}); } catch (e) { /* Raum ohne Gäste */ } }
+            if (ctx.svg && ctx.svg.getElementById) {
+                ['ded', 'natasha', 'sasha'].forEach(g => {
+                    const el = ctx.svg.getElementById('gast-' + g);
+                    if (el) { if (ids.includes(g)) el.removeAttribute('display'); else el.setAttribute('display', 'none'); }
+                });
+            }
+        }
+
         function start(neu) {
             raumAufraeumen();                          // „Noch einmal“ / neue Reise: der Raum beginnt leer
+            if (nutztGaeste) gaesteSetzen([]);
             wer = reisender(neu);
             hinweise = 0; zahlart = null;
             ctx.tafel.classList.remove('beim-zahlen');
@@ -203,6 +220,7 @@
             const text = ersetze(k.text), de = ersetze(k.de);
             q('#antworten').innerHTML = '';
             if (k.raum) raumAktion(k.raum, { wer, knoten: id });
+            if (k.gaeste) gaesteSetzen(k.gaeste);
             zeile(k.sprecher, text, de);
             ctx.blase(text, ctx.stand.uebersetzung ? de : null, fig[k.sprecher], de);   // letztes de: für die Grammatik-Erklärung
             await ctx.sage(text, stimmeVon(k.sprecher));
@@ -368,7 +386,7 @@
         }
 
         start(false);
-        return () => { laufend = false; raumAufraeumen(); ctx.blaseWeg(); ctx.tafel.classList.remove('beim-zahlen'); };
+        return () => { laufend = false; raumAufraeumen(); if (nutztGaeste) gaesteSetzen([]); ctx.blaseWeg(); ctx.tafel.classList.remove('beim-zahlen'); };
     }
 
     SCHALTER_STUFEN.forEach(s => { Gorod.bausteine[s] = { start: schalter }; });

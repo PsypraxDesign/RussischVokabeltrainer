@@ -21,12 +21,13 @@ module/cafe/
 | `titel` | ja | `{ "ru": "кафе́", "de": "Café" }` |
 | `praeposition` | ja | `в` oder `на` (Я иду́ в/на …) |
 | `satz_hin`, `satz_hin_de` | nein | gesprochen beim Hineingehen |
-| `stufen` | ja | Reihenfolge der Bausteine: `entdecken`, `hoeren`, `dialog`, `bezahlen`, `wo`, `etagen`, `aufzug`, `pass`, `gepaeck`, `zoll`, `fahrplan`, `fahrkarte`, `zug`, `einkaufen`, `theke`, `kasse`, `stundenplan`, `unterricht`, `anprobe`, `rechnen`, `literatur`, `wege`, `durchsagen`, Zug: `platz`, `verstauen`, `tee`, `provodnitsa`, `sosedi`, `klasse`; Mode: `naryad`, `kto`, `poryadok`, `vozvrat`, `atele` |
+| `stufen` | ja | Reihenfolge der Bausteine: `entdecken`, `hoeren`, `dialog`, `bezahlen`, `wo`, `etagen`, `aufzug`, `pass`, `gepaeck`, `zoll`, `fahrplan`, `fahrkarte`, `zug`, `einkaufen`, `theke`, `kasse`, `stundenplan`, `unterricht`, `anprobe`, `rechnen`, `literatur`, `wege`, `durchsagen`, Zug: `platz`, `verstauen`, `tee`, `provodnitsa`, `sosedi`, `klasse`; Mode: `naryad`, `kto`, `poryadok`, `vozvrat`, `atele`; Küche: `produkty`, `kochen`, `zeiten`, `vkus`, `zdorovye`, `stol`, `obed` |
 | `grafik` | ja | `{ "aussen": "grafik/aussen.svg", "innen": "grafik/innen.svg" }` |
 | `stufen_titel` | nein | eigene Namen in der Stufenleiste, z. B. `{ "einkaufen": "Ranzen packen" }` |
 | `farbe` | nein | Akzentfarbe des Gebäudes |
 | `breite` | nein | Breite der Fassade auf der Straße in px (Standard 215) |
 | `in_stadt` | nein | `false`: kein Haus in der 3D-Stadt (nicht in `FREIE_PLAETZE`, kein Metro-Ziel) – das Modul steht nur auf der gezeichneten Straße und wird von anderen Modulen aus geöffnet (`Gorod.oeffneModul(id, satz, satzDe)`, z. B. Zug vom Bahnsteig). Der Server reicht das Feld durch. |
+| `nebenan` | nein | `[{ "id": "kukhnya", "zeichen": "🍲", "ru": "На ку́хню", "de": "mit Wera kochen" }]`: Knöpfe neben dem Titel, die in ein anderes Modul führen (Wohnhaus ↔ Küche) |
 
 Stufenleiste: Module mit mehr als 8 Stufen (Zug: 10) bekommen die Klasse `.stufen.viele` – die Leiste bricht um und wird enger.
 
@@ -225,6 +226,18 @@ Stufenleiste: Module mit mehr als 8 Stufen (Zug: 10) bekommen die Klasse `.stufe
   Ab Schritt 2 kommt vor der Verbwahl ein Zwischenschritt „Was zeigt das Bild?“ (`schritt` {frage, texte, bildhinweis, merke}).
   Sterne je Schritt: `stand.wege_stufen`, zuletzt gewählter Schritt: `stand.wege_stufe`.
 
+- **Küche** (`module/kukhnya/`, Inhalte aus `werkzeuge/kukhnya_inhalt.py` + `werkzeuge/kukhnya/*.py`, **nie im JSON ändern**). Köchin heißt Ве́ра, deutsch **Wera**.
+  - `produkty` (Zutaten holen) und `stol` (Tisch decken): Baustein `auftrag.js`, Blöcke `auftrag.produkty` / `auftrag.stol`, Ziele `ziel-z-<wort>` bzw.
+    `ziel-t-<ort>`; `dann?` = zweiter Teil „… и пото́м …“. Raum: `aktion('zeig', { id })`, `aktion('tisch', { ziel, ding })`.
+  - `kochen` (Baustein `kochen.js`): `gerichte[]` mit `zutaten`, `geraete`, `schritte[]` (`ru`, `de`, `aktion {tat, was, in, min?}`, `frage?`, `info?`), Nährwerten,
+    Beschreibung und Herkunft (`rezepte_1.py`, `rezepte_2.py`). „Zuschauen“ oder „Mitkochen“; nach jedem Satz hält Wera an, bis man „Weiter“ tippt (auch vor dem Wecker). Zeitfragen: Die deutsche Übersetzung lässt die Zahl aus (…).
+  - `zeiten` (Küchenuhr, `zeiten.js`), `vkus` (Geschmack, `vkus.js`, enthält auch `Gorod.kuche` und `Gorod.wahlrunde`), `zdorovye` (Ernährung, `zdorovye.js`),
+    `obed` (Gäste zum Essen, `schalter.js`, Knotenfeld `gaeste: [id…]`). Kochzeiten müssen in Rezepten und `zeiten.py` gleich sein.
+  - Bilder aller Speisen und Geräte: `Gorod.speise(id)` (`speisenbilder.js`); 3D-Modelle `module/kukhnya/speisen3d.js`.
+  - Raum `module/kukhnya/kueche_*.js`: `baueKueche(k, { imHaus })`; weitere Aktionen `kochen`, `gericht`, `servieren`, `gaeste`, `uhr {h, m}`, `wecker {min, klingelt}`,
+    `koechin {laune}`, `platz {fuer}`. Ohne 3D zeichnen die Bausteine alles über das Bild.
+    In `stol` liegt ein Grundgedeck (Teller, Glas, Serviette), auf das sich die Sätze beziehen; in `obed` ist für jeden anwesenden Gast gedeckt.
+    `kueche_sammler.js` fasst einfarbige Teile zu einem Netz zusammen; Modelle mit Bild (Speisen, Etiketten) behalten ihr Material – sonst werden sie weiß.
 - `kino` (Stufe „Kino“, Baustein `kino.js`, Lenin-Mausoleum): `titel`/`titel_de`, `filme[]` mit `id`, `jahr` (auch „Сего́дня“ oder „★“), `ru`/`de`,
   `szenen[]` (`id`, `ru`, `de`, `jahr?`, `info?` = deutscher Hintergrund für die Tafel) und `fragen[]` (`text`, `de`, `erkl?`, `richtig {text, de}`,
   `falsch[] {text, de, hinweis}`). Zu jedem Film gehört `module/<id>/filme/<film>.js` mit gleichen Szenen-ids: `export default { id, plakat: { szene, t },
@@ -420,6 +433,7 @@ begehbaren Raum (three.js). `innen.svg` bleibt Pflicht: es ist der Ersatz ohne W
   Besucher). Der Supermarkt nutzt dieselbe Datei.
 - Wer ein Wort der Stufen in der Hand hält oder vor sich hat (Bordkarte der Passagierin), verdeckt mit dessen
   Klickfläche die eigene Mitte: den Tipp-Standplatz der Figur so legen, dass man an dem Ding vorbeischaut.
+- Räume auch beim **zweiten** Öffnen ansehen (Gebäude verlassen, wieder hinein) und **mit Bildschirmfoto**, nicht nur per Raster: Das Raster bemerkt weder ein leeres Bild noch fehlende Farben.
 - Bildrate: Festes wird am Ende je Material verschmolzen; Bewegliches mit `userData.einzeln = true`
   markieren, Massenware über `k.instanzen`. Keine weiteren Lichtquellen. Messen wie bei der Stadt
   (Chrome ohne Vsync, frische Seite je Messung).
