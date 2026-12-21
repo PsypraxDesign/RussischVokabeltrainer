@@ -21,7 +21,7 @@ module/cafe/
 | `titel` | ja | `{ "ru": "кафе́", "de": "Café" }` |
 | `praeposition` | ja | `в` oder `на` (Я иду́ в/на …) |
 | `satz_hin`, `satz_hin_de` | nein | gesprochen beim Hineingehen |
-| `stufen` | ja | Reihenfolge der Bausteine: `entdecken`, `hoeren`, `dialog`, `bezahlen`, `wo`, `etagen`, `aufzug`, `pass`, `gepaeck`, `zoll`, `fahrplan`, `fahrkarte`, `zug`, `einkaufen`, `theke`, `kasse`, `stundenplan`, `unterricht`, `anprobe`, `rechnen`, `literatur`, `wege`, `durchsagen`, Zug: `platz`, `verstauen`, `tee`, `provodnitsa`, `sosedi`, `klasse`; Mode: `naryad`, `kto`, `poryadok`, `vozvrat`, `atele`; Küche: `produkty`, `kochen`, `zeiten`, `vkus`, `zdorovye`, `stol`, `obed` |
+| `stufen` | ja | Reihenfolge der Bausteine: `entdecken`, `hoeren`, `dialog`, `bezahlen`, `wo`, `etagen`, `aufzug`, `pass`, `gepaeck`, `zoll`, `fahrplan`, `fahrkarte`, `zug`, `einkaufen`, `theke`, `kasse`, `stundenplan`, `unterricht`, `anprobe`, `rechnen`, `literatur`, `wege`, `durchsagen`, Zug: `platz`, `verstauen`, `tee`, `provodnitsa`, `sosedi`, `klasse`; Mode: `naryad`, `kto`, `poryadok`, `vozvrat`, `atele`; Küche: `produkty`, `kochen`, `zeiten`, `vkus`, `zdorovye`, `stol`, `obed`; Bad: `utro` (Morgenroutine, auftrag.js, Ziele `ziel-u-<wort>`, Inhalt `werkzeuge/vannaya/utro.py`) |
 | `grafik` | ja | `{ "aussen": "grafik/aussen.svg", "innen": "grafik/innen.svg" }` |
 | `stufen_titel` | nein | eigene Namen in der Stufenleiste, z. B. `{ "einkaufen": "Ranzen packen" }` |
 | `farbe` | nein | Akzentfarbe des Gebäudes |
@@ -213,6 +213,11 @@ Stufenleiste: Module mit mehr als 8 Stufen (Zug: 10) bekommen die Klasse `.stufe
 - `literatur` (Baustein `literatur.js`): `texte[]` {`id`, `titel`, `autor`, `jahr`, `bild`
   (prestuplenie/karamazovy/karenina/voina/otcy/geroi/master), `hinweis`, `zeilen` [{ru, de}], `fragen` [{text, de, zeile, richtig, falsch}]}.
   Nur gemeinfreie Texte oder eigene Inhaltsangaben verwenden.
+- `kasus` (Baustein `kasus.js` + `kasus.css`, Stufe „Fälle am Bahnhof“): {`titel`, `schritte[]` {`id`, `titel`, `info` (HTML der
+  Regelkarte), `runde`?}, `aufgaben[]` {`schritt`, `text` (Lücke …), `de`, `vor`? {`text`, `de`}, `anzeige`? {`art`: `tafel`|`ticket`|`uhr`|`schild`, …},
+  `richtig` {`text`, `de`, `satz`, `erklaerung`}, `falsch` [{`text`, `de`, `hinweis`}]}}. Schritt `alles` mischt alle. Die Erklärung beginnt mit dem
+  Fall („Genitiv, denn: woher?“) – der Baustein liest daraus den Fall, der in der Fall-Leiste aufleuchtet. Eine Durchsage (`vor`), die die
+  Lösung enthält, lässt das Skript weg. Erzeugt von `werkzeuge/vokzal_kasus.py`; der Server prüft Lücke, Schritt und `de` jeder falschen Antwort.
 - `wege` (Baustein `wege.js`, Stufe „Gehen & Fahren“ – Verben der Bewegung): `fragen[]` {`muster`
   (`jetzt`, `regel`, `umher`, `hin_zurueck`, `unterwegs`, `los`, `zukunft`, `zukunft_regel`), `bild` {`art` geh/fahr,
   `mittel` fuss/bus/auto/metro/zug, `ziel` {`icon` haus/stadt/meer/datscha/park, `schild`, `farbe`}, `zeit` (Schild oben),
@@ -271,6 +276,8 @@ unterstrichen; Antippen zeigt die Erklärung. Antwort-Knöpfe bleiben ohne Stell
   - Baustein: `Gorod.satz(el, ru, { de })` gibt die Satzübersetzung mit – **bei jedem Satz**, auch bei Aufgabensätzen
     (Wunsch des Nutzers: wer eine Stelle antippt, holt sich eine Erklärung, und die beginnt mit der Übersetzung).
     Sprechblasen bekommen sie als 4. Wert von `ctx.blase(text, de, figur, satzDe)`, auch wenn „immer übersetzen“ aus ist.
+    Jede Sprechblase hat rechts einen Knopf 🔊 (`G.blaseHoeren`, seit 20.12.): liest den ganzen Satz der Figur mit ihrer Stimme noch einmal
+    (Wort antippen liest nur das Wort). Gilt für `ctx.blase` und die Auskunft im Raum; eigene Blasen (Küche) haben eigene 🔊-Knöpfe.
   - Fehlt `de`, schlägt `G.satzDe(ru)` in `static/saetze_de.json` nach. Das erzeugt `python werkzeuge/saetze.py` aus
     `werkzeuge/saetze/teil_*.py` (`SAETZE = {"Ру́сский.": "Deutsch."}`); es sammelt alle Beispielsätze der Wortkarten
     (`woerter`/`umgebung`, Feld `satz` ohne `satz_de`) und meldet fehlende in `werkzeuge/saetze/offen.txt`.
@@ -332,6 +339,11 @@ begehbaren Raum (three.js). `innen.svg` bleibt Pflicht: es ist der Ersatz ohne W
     `k.bewege` – sonst zählte die Güte-Regelung jedes Bild mit. Zeitgeber in `ende()` des Bauplans beenden.
   - Rückgabe `sprecherOrte: { <figur-id>: ort }` – spricht diese Figur und steht man weiter als 1,5 m weg, geht man
     hin (Stufe „Gepäck“: erst am Band, dann zum Schalter). `orteHilfe` – Text der Hilfe zu den Knöpfen oben.
+  - `modul.json`: `grafik.klang = { datei, laut, titel }` – Hintergrundgeräusch (`static/klang.js`, auch beim gezeichneten Bild): läuft über alle
+    Stufen durch, wird leise, wenn eine Stimme spricht, Knopf neben dem Titel (`stand.klang_aus`). Nahtlose Schleife aus einer Aufnahme:
+    `python werkzeuge/klang_schleife.py <quelle> <ziel.ogg> --von 3 --bis 82`. Vorbild: `module/poezd/klang/fahrt.ogg`.
+    Mehrere Spuren (`spuren`), einzelne Ereignisse mit Pausen (`pause`, Datei mit `--einmal` erzeugen) und Geräusche nur in einem Teil des Raums
+    (`bereich`): Kopf von `static/klang.js`, Vorbild `module/vokzal/modul.json`.
   - `modul.json`: `grafik.raum3d_laden = { zeichen, text }` – was beim Aufbau des Raums zu lesen ist.
 - **Abflugbereich am Flughafen** (`module/aeroport/raum3d_abflug.js`, seit 08.12.): westlich der Passkontrolle, durch
   eine Öffnung in der Trennwand (x = −14). Gates 5 und 6 mit Schalter und Anzeigesäule, Glasfront mit Glastür und
@@ -354,6 +366,9 @@ begehbaren Raum (three.js). `innen.svg` bleibt Pflicht: es ist der Ersatz ohne W
   antippbar bleibt. Ein Wort mit Flächen in beiden Teilen (Bank, Fahrgast, ВОКЗАЛ-Schild): die zuerst gemeldete Fläche
   trägt den Tipp-Pfeil, der zuletzt angegebene Standplatz gilt – auf dem Bahnsteig deshalb keinen Standplatz angeben.
   Prüfstand 12.12.: Raster 60.840 Tipps, 0 ins Leere; 15 von 15 Wörtern vom Standplatz getroffen; höchstens 121 Aufrufe / 46.000 Dreiecke.
+  **Bahnhof aus Blender** (seit 20.12.): drei Modelle `halle`, `bahnsteig`, `zug` in `module/vokzal/modell/`, gebaut in `werkzeuge/bahnhof_blender/`
+  (`LIESMICH.md`), gebacken mit `zug_blender/backen.py`. `raum3d*.js` melden nur Klickflächen, Wege, Menschen, Schilder, Himmel. Der Hallenboden
+  spiegelt über das Rundumbild mit Kasten (`spiegelungen(augen, { weit, kasten })`), ohne den Raum ein zweites Mal zu zeichnen.
 - **Zug von innen** (`module/poezd/raum3d.js` Wagen 7 Kupé und 6 Speisewagen, `raum3d_klassen.js` Wagen 9 Sitzwagen,
   8 Platzkart, 5 СВ, `raum3d_masse.js`; seit 12.12.): ein langer Raum entlang x, fünf Wagen mit Übergängen, Landschaft
   zieht hinter den Fenstern vorbei (eigener Zeitgeber, `k.fordere(1)`). 20 Wörter, 43 Drumherum, 56 Ziele (50 Plätze
@@ -361,6 +376,16 @@ begehbaren Raum (three.js). `innen.svg` bleibt Pflicht: es ist der Ersatz ohne W
   `aktion('platz', { ziel })` eine Marke über dem Platz. Aus dem Zug zurück: `Gorod.ankunft = 'bahnsteig'` vor
   `oeffneModul('vokzal')` – der Bahnhof startet dann vor der Wagentür.
   Prüfstand 12.12.: Raster 107.640 Tipps, 0 ins Leere; 20/20 Wörter, 56/56 Ziele; höchstens ~130 Aufrufe / 38.000 Dreiecke.
+  **Optik aus Blender** (seit 20.12.): Alles Feste (Wände, Möbel, Kleinkram, Spiegelungen) steckt mit vorab gerechnetem Licht in
+  `module/poezd/modell/wagen5…9.zug` + `_licht.webp`; gebaut und gebacken in `werkzeuge/zug_blender/` (`LIESMICH.md`). Der Bauplan meldet
+  nur Klickflächen und Wege und stellt Bewegliches hin. Dafür hat `static/raum3d.js` zwei neue, freiwillige Stellen: `export async function
+  vorab()` (läuft vor `baue`, lädt Dateien) und `fertig()` im Rückgabewert (nach dem Aufbau, hier: Spiegelbilder aufnehmen). Laden und
+  Aufstellen: `static/raum3d_modell.js`. Wagen, die mehr als 26 m weit weg sind, werden ausgeblendet. Fehlt eine Modelldatei, startet der
+  3D-Raum nicht und das gezeichnete Bild springt ein.
+  Prüfstand 20.12.: Raster 71.400 Tipps, 0 ins Leere; Hinführen 20/20 Wörter, 46/46 Drumherum, 56/56 Ziele; höchstens ~160 Aufrufe / 203.000 Dreiecke;
+  Bildzeit ohne Vsync auf der GT 710 2,0–5,2 ms (vorher 2,0–4,3).
+  Toilette in Wagen 7 (seit 20.12.): offene Tür, begehbarer Raum mit WC (`hs-tualet`), Waschbecken, Seife, Papier, Spiegel.
+  Beim Hören & Zeigen zählt ein Wort hinter einer `stena`-Fläche nicht mehr (früher bis 1 m dahinter: Hinführen blieb vor der falschen Wand stehen).
   Beim Prüfen beachten: Liegt ein Wort/Ziel schon im Bild, dreht der Tipp nicht hin (nur Pfeil) – „Bildmitte trifft“
   ist dann kein gültiges Kriterium, „im Bild antippbar“ schon.
 - **Hinführen – niemand soll suchen müssen** (Wunsch des Nutzers, 12.12.): `raum.fuehreZu(id)` / `ctx.fuehreZu(id)` geht

@@ -1,7 +1,7 @@
 // Baustein „Durchsagen“ (Flughafen, Abflugbereich am Gate)
 // Ein Gong, dann spricht die Ansagerin eine typische Durchsage: Verspätung, Boarding beginnt, Boarding endet,
 // Gate-Wechsel, Annullierung, Ausruf eines Fluggasts, Gepäck nicht unbeaufsichtigt lassen …
-// Der Text bleibt zuerst verdeckt – man hört zu und beantwortet die Frage. „Text zeigen“ zählt als Hilfe.
+// Der Text bleibt zuerst verdeckt – man hört zu und beantwortet die Frage. „Text zeigen“ zählt nicht als Hilfe, „Durchsage auf Deutsch“ schon.
 // Ist die Frage gelöst, erscheint der Text (Wörter und Grammatik antippbar) und die Abflugtafel springt um:
 // im 3D-Raum die Tafel über den Sitzreihen (ctx.raum3d.aktion('tafel', …)), ohne 3D eine Tafel über dem Bild.
 //
@@ -77,7 +77,7 @@
         let jetzt = null, ersatz = null, wegZeit = 0;
         // Was das Band zeigt: Russisch und/oder Deutsch – gemerkt im Spielstand, ab Werk beides.
         // Verdeckt (Stufe „Durchsagen“ vor der Antwort) gilt die Wahl nicht: dort zeigt ein Schalter den Text nur
-        // für diese Durchsage und zählt als Hilfe (beiHilfe).
+        // für diese Durchsage; nur der deutsche zählt als Hilfe (beiHilfe).
         const wahl = () => {
             const w = G.stand.durchsage_anzeige;
             return { ru: !w || w.ru !== false, de: !w || w.de !== false };
@@ -214,7 +214,7 @@
                     <div><div class="fp-frage" id="frage"></div></div>
                   </div>
                   <div class="hilfe-zeile">
-                    <button class="hilfe-knopf" id="text-zeigen" title="Text der Durchsage zeigen (zählt als Hilfe)">📝 Text zeigen</button>
+                    <button class="hilfe-knopf" id="text-zeigen" title="Text der Durchsage zeigen">📝 Text zeigen</button>
                     <button class="hilfe-knopf" id="durchsage-de" title="Die Durchsage auf Deutsch (zählt als Hilfe)"><span class="flagge" aria-hidden="true"></span>Durchsage auf Deutsch</button>
                     <button class="hilfe-knopf" id="uebersetzen" title="Frage auf Deutsch (zählt als Hilfe)"><span class="flagge" aria-hidden="true"></span>Frage auf Deutsch</button>
                     <span class="uebersetzung" id="uebersetzung"></span>
@@ -230,11 +230,11 @@
                     await Stimmen.sage(G.durchsage.fuerStimme(a.ru, ersatz), 'weiblich');
                     lautsprecher.spricht(false);
                 });
-                // „Text zeigen“ / „Durchsage auf Deutsch“ – und die Schalter im Band – zählen vor der Antwort als Hilfe
+                // „Durchsage auf Deutsch“ (und der Deutsch-Schalter im Band) zählt vor der Antwort als Hilfe; der russische Text nicht (Wunsch des Nutzers)
                 const KNOPF = { ru: '#text-zeigen', de: '#durchsage-de' };
                 lautsprecher.beiHilfe = (sprache) => {
                     if (!deck[i]) return;
-                    fehlversuch = true;
+                    if (sprache === 'de') fehlversuch = true;
                     q(KNOPF[sprache]).classList.add('benutzt');
                 };
                 Object.entries(KNOPF).forEach(([sprache, sel]) => q(sel).addEventListener('click', () => {

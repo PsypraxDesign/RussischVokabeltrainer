@@ -1,0 +1,36 @@
+# Film „Alexander Newski“ (1240–1242) – Texte; die Bilder dazu: module/mavzoley/filme/nevskiy.js (gleiche Szenen-ids)
+# Quellenlage: Nowgoroder Erste Chronik (russisch), Livländische Reimchronik (deutsch); Zahlen der Toten weichen stark ab → keine genannt.
+FILM = dict(
+  id="nevskiy", jahr="1240–1242", ru="Алекса́ндр Не́вский", de="Alexander Newski",
+  szenen=[
+    dict(id="neva", jahr="1240", ru="В 1240 году́ шве́ды вошли́ в Неву́. Алекса́ндр их победи́л.",
+         de="Im Jahr 1240 fuhren die Schweden in die Newa. Alexander besiegte sie.",
+         info="Alexander, Sohn des Fürsten Jaroslaw, war damals Fürst von Nowgorod und etwa zwanzig Jahre alt. Die Schlacht an der Newa ist in der Nowgoroder Chronik bezeugt. Der Beiname „Newski“ („der von der Newa“) ist erst in späteren Quellen zu finden. Неву́ ist die Akkusativform von Нева́ – man fährt „в Неву́“."),
+    dict(id="pskov", jahr="1240", ru="Ры́цари из Ливо́нии взя́ли Псков.",
+         de="Ritter aus Livland nahmen Pskow ein.",
+         info="Die Ritter gehörten zum Livländischen Orden, einem Zweig des Deutschen Ordens im heutigen Lettland und Estland. Pskow, die Nachbarstadt von Nowgorod, ging 1240 an sie verloren – laut Chronik mit Hilfe von Pskower Adligen, die sich mit dem Orden verständigten. Livland (Ливо́ния) liegt im Baltikum."),
+    dict(id="vozvrat", jahr="1242", ru="Новгоро́дцы попроси́ли Алекса́ндра верну́ться. Он освободи́л Псков.",
+         de="Die Nowgoroder baten Alexander, zurückzukehren. Er befreite Pskow.",
+         info="Alexander hatte sich mit den Nowgoroder Adligen zerstritten und die Stadt verlassen. Als die Gefahr wuchs, riefen sie ihn zurück. Sein Heer bestand aus Nowgorodern und Männern aus Susdal, die sein Bruder Andrei schickte. Nach der Befreiung Pskows zog er gegen den Orden weiter."),
+    dict(id="led", jahr="1242", ru="Весно́й 1242 го́да ру́сские и ры́цари вста́ли на льду́ Чудско́го о́зера. Би́тва была́ тяжёлая. Ры́цари отступи́ли.",
+         de="Im Frühjahr 1242 standen die Russen und die Ritter auf dem Eis des Peipussees. Die Schlacht war schwer. Die Ritter zogen sich zurück.",
+         info="Gegen Alexander standen Ritter des Ordens, Truppen des Bischofs von Dorpat und Esten. Die Chronik nennt sie „die Deutschen und die Tschuden“. Wie viele Menschen starben, geben die Quellen sehr unterschiedlich an; die Nowgoroder Chronik und die deutsche Reimchronik widersprechen sich. Dass Ritter durchs Eis brachen, steht nicht in den ältesten Quellen. Wo genau die „Schlacht auf dem Eis“ stattfand, ist unklar."),
+    dict(id="orda", jahr="1263", ru="Алекса́ндр е́здил к хану́ в Орду́. В 1263 году́ он у́мер.",
+         de="Alexander reiste zum Khan in die Horde. Im Jahr 1263 starb er.",
+         info="Gegen die Mongolen kämpfte Alexander nicht. Er reiste mehrmals zum Khan der Goldenen Horde und hielt so Überfälle von Nowgorod fern; Kritiker sagen, er habe sich damit der Horde gebeugt. Er starb auf der Rückreise. Die orthodoxe Kirche erklärte ihn später zum Heiligen."),
+    dict(id="kino", jahr="1938", ru="В 1938 году́ Эйзенште́йн снял фильм об Алекса́ндре Не́вском. Му́зыку написа́л Проко́фьев.",
+         de="Im Jahr 1938 drehte Eisenstein einen Film über Alexander Newski. Die Musik schrieb Prokofjew.",
+         info="Der Film entstand unter Stalin und zeigt die Ritter als Feinde Russlands – auch im Blick auf Hitler-Deutschland. Das Bild, wie Ritter im Eis versinken, hat der Film berühmt gemacht. Nach dem deutsch-sowjetischen Pakt 1939 wurde er zurückgezogen, 1941 kam er wieder in die Kinos. Wer „Newski“ sagt, denkt oft an diese Bilder und nicht an die Chroniken."),
+  ],
+  fragen=[
+    dict(ru="Где была́ би́тва в 1242 году́?", de="Wo war die Schlacht im Jahr 1242?", richtig=("на Чудско́м о́зере", "auf dem Peipussee"),
+         falsch=[("на Неве́", "an der Newa", "An der Newa schlug Alexander schon 1240 die Schweden."),
+                 ("на Кулико́вом по́ле", "auf dem Kulikowo-Feld", "Dort siegte Dmitri Donskoi erst 1380 über das Heer der Horde.")]),
+    dict(ru="Кого́ победи́л Алекса́ндр на Неве́?", de="Wen besiegte Alexander an der Newa?", richtig=("шве́дов", "die Schweden"),
+         falsch=[("ры́царей", "die Ritter", "Die Ritter aus Livland besiegte er erst 1242 auf dem Peipussee."),
+                 ("монго́лов", "die Mongolen", "Gegen die Mongolen kämpfte er nicht; er reiste zum Khan in die Horde.")]),
+    dict(ru="Кто снял фильм об Алекса́ндре Не́вском?", de="Wer drehte den Film über Alexander Newski?", richtig=("Эйзенште́йн", "Eisenstein"),
+         falsch=[("Проко́фьев", "Prokofjew", "Prokofjew schrieb die Musik zum Film, gedreht hat er ihn nicht."),
+                 ("Бондарчу́к", "Bondartschuk", "Bondartschuk drehte viel später „Krieg und Frieden“.")]),
+  ],
+)

@@ -13046,6 +13046,4017 @@
    }
   ]
  },
+ "kasus": {
+  "titel": "Fälle am Bahnhof",
+  "schritte": [
+   {
+    "id": "richtung",
+    "titel": "Von … nach",
+    "info": "<p>Wer reist, fragt: <b>wohin?</b> – <b>woher?</b> – <b>von … bis?</b></p><table><tr><th>Frage</th><th>Wendung</th><th>Fall</th></tr><tr><td>wohin?</td><td><b>в Москву́ · на вокза́л</b><br><span>nach Moskau · zum Bahnhof</span></td><td>Akkusativ</td></tr><tr><td>woher?</td><td><b>из Москвы́ · с вокза́ла</b><br><span>aus Moskau · vom Bahnhof</span></td><td>Genitiv</td></tr><tr><td>von … bis</td><td><b>от Москвы́ до Каза́ни</b><br><span>von Moskau bis Kasan</span></td><td>Genitiv</td></tr><tr><td>wo?</td><td><b>в Москве́ · на вокза́ле</b><br><span>in Moskau · am Bahnhof</span></td><td>Präpositiv</td></tr></table><p>Paare: <b>в → из</b>, <b>на → с</b>. Ein на-Wort (вокза́л, платфо́рма, ста́нция) nimmt für „woher?“ immer <b>с</b>.</p>"
+   },
+   {
+    "id": "gleis",
+    "titel": "Gleis und Bahnsteig",
+    "info": "<p>Ein Zug kommt <b>auf</b> ein Gleis, steht <b>auf</b> dem Gleis und fährt <b>von</b> ihm ab.</p><table><tr><th>Frage</th><th>Wendung</th><th>Fall</th></tr><tr><td>wohin?</td><td><b>прибыва́ет на тре́тий путь</b><br><span>kommt auf Gleis 3 an</span></td><td>Akkusativ</td></tr><tr><td>wo?</td><td><b>стои́т на тре́тьем пути́</b><br><span>steht auf Gleis 3</span></td><td>Präpositiv</td></tr><tr><td>woher?</td><td><b>отправля́ется с тре́тьего пути́</b><br><span>fährt von Gleis 3 ab</span></td><td>Genitiv</td></tr></table><p><b>путь</b> ist unregelmäßig: Genitiv, Dativ, Präpositiv = <b>пути́</b> (nicht путя́, nicht путе́). Vor вт- wird с zu <b>со</b>: со второ́го пути́.</p><p>Bahnsteig (weiblich): на пе́рвую платфо́рму · на пе́рвой платфо́рме · с пе́рвой платфо́рмы.</p>"
+   },
+   {
+    "id": "zeit",
+    "titel": "Uhrzeit",
+    "info": "<table><tr><th>Frage</th><th>Wendung</th><th>Fall</th></tr><tr><td>um … Uhr</td><td><b>в де́вять со́рок · в три часа́</b><br><span>um 9:40 · um 3 Uhr</span></td><td>Akkusativ</td></tr><tr><td>in … (Zeitspanne)</td><td><b>че́рез пять мину́т</b><br><span>in fünf Minuten</span></td><td>Akkusativ</td></tr><tr><td>von … bis</td><td><b>с восьми́ до девяти́</b><br><span>von 8 bis 9</span></td><td>Genitiv</td></tr><tr><td>bis zu …</td><td><b>до отправле́ния</b><br><span>bis zur Abfahrt</span></td><td>Genitiv</td></tr></table><p>Nach Zahlen: <b>1</b> час · мину́ту – <b>2, 3, 4</b> часа́ · мину́ты (две!) – <b>ab 5</b> часо́в · мину́т. Bei 21, 22 … zählt die letzte Ziffer; 11 bis 19 gehen wie ab 5.</p>"
+   },
+   {
+    "id": "spaet",
+    "titel": "Verspätung",
+    "info": "<table><tr><th>Frage</th><th>Wendung</th><th>Fall</th></tr><tr><td>um wie viel?</td><td><b>опа́здывает на два́дцать мину́т</b><br><span>hat 20 Minuten Verspätung</span></td><td>Akkusativ</td></tr><tr><td>mit was?</td><td><b>с опозда́нием на час</b><br><span>mit einer Stunde Verspätung</span></td><td>Instrumental</td></tr><tr><td>ohne was?</td><td><b>без опозда́ния</b><br><span>ohne Verspätung</span></td><td>Genitiv</td></tr><tr><td>gemäß</td><td><b>по расписа́нию</b><br><span>nach Fahrplan, pünktlich</span></td><td>Dativ</td></tr><tr><td>verpassen</td><td><b>опозда́ть на по́езд</b><br><span>den Zug verpassen</span></td><td>Akkusativ</td></tr></table><p>Vorsicht: <b>че́рез</b> два́дцать мину́т = „in 20 Minuten“ – das ist keine Verspätung.</p>"
+   },
+   {
+    "id": "wagen",
+    "titel": "Wagen und Platz",
+    "info": "<table><tr><th>Frage</th><th>Wendung</th><th>Fall</th></tr><tr><td>wo?</td><td><b>в пя́том ваго́не · на ни́жней по́лке</b><br><span>im 5. Wagen · auf dem unteren Bett</span></td><td>Präpositiv</td></tr><tr><td>wohin?</td><td><b>в пя́тый ваго́н · на ве́рхнюю по́лку</b><br><span>in den 5. Wagen · auf die obere Ablage</span></td><td>Akkusativ</td></tr><tr><td>Nummer</td><td><b>ваго́н но́мер пять</b><br><span>Wagen Nummer 5</span></td><td>Nominativ</td></tr></table><p><b>купе́</b> (Abteil) ändert sich nie – den Fall zeigt nur die Zahl davor: в тре́тьем купе́.</p>"
+   },
+   {
+    "id": "kasse",
+    "titel": "An der Kasse",
+    "info": "<table><tr><th>Frage</th><th>Wendung</th><th>Fall</th></tr><tr><td>bis wohin?</td><td><b>биле́т до Каза́ни</b><br><span>Fahrkarte nach Kasan</span></td><td>Genitiv</td></tr><tr><td>für wann?</td><td><b>биле́т на за́втра · на пя́тое ма́я</b><br><span>für morgen · für den 5. Mai</span></td><td>Akkusativ</td></tr><tr><td>an welchem Tag?</td><td><b>пя́того ма́я</b><br><span>am 5. Mai</span></td><td>Genitiv</td></tr><tr><td>wie viele?</td><td><b>два биле́та · пять биле́тов</b><br><span>zwei · fünf Fahrkarten</span></td><td>Genitiv</td></tr><tr><td>womit?</td><td><b>ка́ртой · нали́чными</b><br><span>mit Karte · bar</span></td><td>Instrumental</td></tr></table>"
+   },
+   {
+    "id": "alles",
+    "titel": "Alles gemischt",
+    "runde": 10,
+    "info": "<p>Jetzt kommt alles durcheinander. Erst fragen: <b>wohin? wo? woher? wann? womit?</b> – dann den Fall wählen.</p>"
+   }
+  ],
+  "aufgaben": [
+   {
+    "schritt": "richtung",
+    "text": "Я е́ду …",
+    "de": "Ich fahre nach Moskau.",
+    "richtig": {
+     "text": "в Москву́.",
+     "de": "nach Moskau",
+     "satz": "Я е́ду в Москву́.",
+     "erklaerung": "Akkusativ, denn: wohin? в + Akkusativ. Москва́ → в Москву́ (weiblich auf -а → -у)."
+    },
+    "falsch": [
+     {
+      "text": "в Москве́.",
+      "de": "in Moskau (wo?)",
+      "hinweis": "в Москве́ heißt „in Moskau“ – dort sein (wo? Präpositiv). Wer hinfährt, braucht wohin? → в + Akkusativ: в Москву́."
+     },
+     {
+      "text": "из Москвы́.",
+      "de": "aus Moskau",
+      "hinweis": "из + Genitiv heißt „aus“ (woher?). Gefragt ist das Ziel: в Москву́."
+     },
+     {
+      "text": "Москва́.",
+      "de": "Moskau (ohne „nach“)",
+      "hinweis": "Ohne Präposition fehlt das „nach“. Wohin? → в + Akkusativ: в Москву́."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "По́езд … прибыва́ет на второ́й путь.",
+    "de": "Der Zug aus Moskau kommt auf Gleis 2 an.",
+    "richtig": {
+     "text": "из Москвы́",
+     "de": "aus Moskau",
+     "satz": "По́езд из Москвы́ прибыва́ет на второ́й путь.",
+     "erklaerung": "Genitiv, denn: woher? из + Genitiv. Москва́ → из Москвы́ (weiblich auf -а → -ы)."
+    },
+    "falsch": [
+     {
+      "text": "из Москва́",
+      "de": "aus Moskau",
+      "hinweis": "Nach из steht immer der Genitiv: Москва́ → из Москвы́."
+     },
+     {
+      "text": "в Москву́",
+      "de": "nach Moskau",
+      "hinweis": "в Москву́ heißt „nach Moskau“ (wohin?). Der Zug kommt aber aus Moskau: из Москвы́."
+     },
+     {
+      "text": "с Москвы́",
+      "de": "von Moskau",
+      "hinweis": "Städte sind в-Wörter (в Москву́). Gegenstück zu в ist из: из Москвы́."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "Я е́ду …",
+    "de": "Ich fahre nach Kasan.",
+    "richtig": {
+     "text": "в Каза́нь.",
+     "de": "nach Kasan",
+     "satz": "Я е́ду в Каза́нь.",
+     "erklaerung": "Akkusativ, denn: wohin? в + Akkusativ. Каза́нь → в Каза́нь (weiblich auf -ь: bleibt gleich)."
+    },
+    "falsch": [
+     {
+      "text": "в Каза́ни.",
+      "de": "in Kasan (wo?)",
+      "hinweis": "в Каза́ни heißt „in Kasan“ – dort sein (wo? Präpositiv). Wer hinfährt, braucht wohin? → в + Akkusativ: в Каза́нь."
+     },
+     {
+      "text": "из Каза́ни.",
+      "de": "aus Kasan",
+      "hinweis": "из + Genitiv heißt „aus“ (woher?). Gefragt ist das Ziel: в Каза́нь."
+     },
+     {
+      "text": "Каза́нь.",
+      "de": "Kasan (ohne „nach“)",
+      "hinweis": "Ohne Präposition fehlt das „nach“. Wohin? → в + Akkusativ: в Каза́нь."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "По́езд … прибыва́ет на второ́й путь.",
+    "de": "Der Zug aus Kasan kommt auf Gleis 2 an.",
+    "richtig": {
+     "text": "из Каза́ни",
+     "de": "aus Kasan",
+     "satz": "По́езд из Каза́ни прибыва́ет на второ́й путь.",
+     "erklaerung": "Genitiv, denn: woher? из + Genitiv. Каза́нь → из Каза́ни (weiblich auf -ь → -и)."
+    },
+    "falsch": [
+     {
+      "text": "из Каза́нь",
+      "de": "aus Kasan",
+      "hinweis": "Nach из steht immer der Genitiv: Каза́нь → из Каза́ни."
+     },
+     {
+      "text": "в Каза́нь",
+      "de": "nach Kasan",
+      "hinweis": "в Каза́нь heißt „nach Kasan“ (wohin?). Der Zug kommt aber aus Kasan: из Каза́ни."
+     },
+     {
+      "text": "с Каза́ни",
+      "de": "von Kasan",
+      "hinweis": "Städte sind в-Wörter (в Каза́нь). Gegenstück zu в ist из: из Каза́ни."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "Ско́лько часо́в е́хать от Москвы́ …?",
+    "de": "Wie viele Stunden fährt man von Moskau bis Kasan?",
+    "richtig": {
+     "text": "до Каза́ни",
+     "de": "bis Kasan",
+     "satz": "Ско́лько часо́в е́хать от Москвы́ до Каза́ни?",
+     "erklaerung": "Genitiv, denn: bis wohin? до + Genitiv. от … до … = von … bis … – beide mit Genitiv: от Москвы́ до Каза́ни."
+    },
+    "falsch": [
+     {
+      "text": "до Каза́нь",
+      "de": "bis Kasan",
+      "hinweis": "Nach до steht immer der Genitiv: до Каза́ни."
+     },
+     {
+      "text": "из Каза́ни",
+      "de": "aus Kasan",
+      "hinweis": "из + Genitiv heißt „aus“ (woher?). Gefragt ist das Ende der Strecke: от Москвы́ до Каза́ни."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "Я е́ду …",
+    "de": "Ich fahre nach Jaroslawl.",
+    "richtig": {
+     "text": "в Яросла́вль.",
+     "de": "nach Jaroslawl",
+     "satz": "Я е́ду в Яросла́вль.",
+     "erklaerung": "Akkusativ, denn: wohin? в + Akkusativ. Яросла́вль → в Яросла́вль (männliche Sache: bleibt gleich)."
+    },
+    "falsch": [
+     {
+      "text": "в Яросла́вле.",
+      "de": "in Jaroslawl (wo?)",
+      "hinweis": "в Яросла́вле heißt „in Jaroslawl“ – dort sein (wo? Präpositiv). Wer hinfährt, braucht wohin? → в + Akkusativ: в Яросла́вль."
+     },
+     {
+      "text": "из Яросла́вля.",
+      "de": "aus Jaroslawl",
+      "hinweis": "из + Genitiv heißt „aus“ (woher?). Gefragt ist das Ziel: в Яросла́вль."
+     },
+     {
+      "text": "Яросла́вль.",
+      "de": "Jaroslawl (ohne „nach“)",
+      "hinweis": "Ohne Präposition fehlt das „nach“. Wohin? → в + Akkusativ: в Яросла́вль."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "По́езд … прибыва́ет на второ́й путь.",
+    "de": "Der Zug aus Jaroslawl kommt auf Gleis 2 an.",
+    "richtig": {
+     "text": "из Яросла́вля",
+     "de": "aus Jaroslawl",
+     "satz": "По́езд из Яросла́вля прибыва́ет на второ́й путь.",
+     "erklaerung": "Genitiv, denn: woher? из + Genitiv. Яросла́вль → из Яросла́вля (männlich auf -ь → -я)."
+    },
+    "falsch": [
+     {
+      "text": "из Яросла́вль",
+      "de": "aus Jaroslawl",
+      "hinweis": "Nach из steht immer der Genitiv: Яросла́вль → из Яросла́вля."
+     },
+     {
+      "text": "в Яросла́вль",
+      "de": "nach Jaroslawl",
+      "hinweis": "в Яросла́вль heißt „nach Jaroslawl“ (wohin?). Der Zug kommt aber aus Jaroslawl: из Яросла́вля."
+     },
+     {
+      "text": "с Яросла́вля",
+      "de": "von Jaroslawl",
+      "hinweis": "Städte sind в-Wörter (в Яросла́вль). Gegenstück zu в ist из: из Яросла́вля."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "Ско́лько часо́в е́хать от Москвы́ …?",
+    "de": "Wie viele Stunden fährt man von Moskau bis Jaroslawl?",
+    "richtig": {
+     "text": "до Яросла́вля",
+     "de": "bis Jaroslawl",
+     "satz": "Ско́лько часо́в е́хать от Москвы́ до Яросла́вля?",
+     "erklaerung": "Genitiv, denn: bis wohin? до + Genitiv. от … до … = von … bis … – beide mit Genitiv: от Москвы́ до Яросла́вля."
+    },
+    "falsch": [
+     {
+      "text": "до Яросла́вль",
+      "de": "bis Jaroslawl",
+      "hinweis": "Nach до steht immer der Genitiv: до Яросла́вля."
+     },
+     {
+      "text": "из Яросла́вля",
+      "de": "aus Jaroslawl",
+      "hinweis": "из + Genitiv heißt „aus“ (woher?). Gefragt ist das Ende der Strecke: от Москвы́ до Яросла́вля."
+     },
+     {
+      "text": "до Яросла́вле",
+      "de": "bis Jaroslawl",
+      "hinweis": "Яросла́вле ist Präpositiv. Nach до steht der Genitiv: до Яросла́вля."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "Я е́ду …",
+    "de": "Ich fahre nach St. Petersburg.",
+    "richtig": {
+     "text": "в Санкт-Петербу́рг.",
+     "de": "nach St. Petersburg",
+     "satz": "Я е́ду в Санкт-Петербу́рг.",
+     "erklaerung": "Akkusativ, denn: wohin? в + Akkusativ. Санкт-Петербу́рг → в Санкт-Петербу́рг (männliche Sache: bleibt gleich)."
+    },
+    "falsch": [
+     {
+      "text": "в Санкт-Петербу́рге.",
+      "de": "in St. Petersburg (wo?)",
+      "hinweis": "в Санкт-Петербу́рге heißt „in St. Petersburg“ – dort sein (wo? Präpositiv). Wer hinfährt, braucht wohin? → в + Akkusativ: в Санкт-Петербу́рг."
+     },
+     {
+      "text": "из Санкт-Петербу́рга.",
+      "de": "aus St. Petersburg",
+      "hinweis": "из + Genitiv heißt „aus“ (woher?). Gefragt ist das Ziel: в Санкт-Петербу́рг."
+     },
+     {
+      "text": "Санкт-Петербу́рг.",
+      "de": "St. Petersburg (ohne „nach“)",
+      "hinweis": "Ohne Präposition fehlt das „nach“. Wohin? → в + Akkusativ: в Санкт-Петербу́рг."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "По́езд … прибыва́ет на второ́й путь.",
+    "de": "Der Zug aus St. Petersburg kommt auf Gleis 2 an.",
+    "richtig": {
+     "text": "из Санкт-Петербу́рга",
+     "de": "aus St. Petersburg",
+     "satz": "По́езд из Санкт-Петербу́рга прибыва́ет на второ́й путь.",
+     "erklaerung": "Genitiv, denn: woher? из + Genitiv. Санкт-Петербу́рг → из Санкт-Петербу́рга (männlich: + -а)."
+    },
+    "falsch": [
+     {
+      "text": "из Санкт-Петербу́рг",
+      "de": "aus St. Petersburg",
+      "hinweis": "Nach из steht immer der Genitiv: Санкт-Петербу́рг → из Санкт-Петербу́рга."
+     },
+     {
+      "text": "в Санкт-Петербу́рг",
+      "de": "nach St. Petersburg",
+      "hinweis": "в Санкт-Петербу́рг heißt „nach St. Petersburg“ (wohin?). Der Zug kommt aber aus St. Petersburg: из Санкт-Петербу́рга."
+     },
+     {
+      "text": "с Санкт-Петербу́рга",
+      "de": "von St. Petersburg",
+      "hinweis": "Städte sind в-Wörter (в Санкт-Петербу́рг). Gegenstück zu в ist из: из Санкт-Петербу́рга."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "Ско́лько часо́в е́хать от Москвы́ …?",
+    "de": "Wie viele Stunden fährt man von Moskau bis St. Petersburg?",
+    "richtig": {
+     "text": "до Санкт-Петербу́рга",
+     "de": "bis St. Petersburg",
+     "satz": "Ско́лько часо́в е́хать от Москвы́ до Санкт-Петербу́рга?",
+     "erklaerung": "Genitiv, denn: bis wohin? до + Genitiv. от … до … = von … bis … – beide mit Genitiv: от Москвы́ до Санкт-Петербу́рга."
+    },
+    "falsch": [
+     {
+      "text": "до Санкт-Петербу́рг",
+      "de": "bis St. Petersburg",
+      "hinweis": "Nach до steht immer der Genitiv: до Санкт-Петербу́рга."
+     },
+     {
+      "text": "из Санкт-Петербу́рга",
+      "de": "aus St. Petersburg",
+      "hinweis": "из + Genitiv heißt „aus“ (woher?). Gefragt ist das Ende der Strecke: от Москвы́ до Санкт-Петербу́рга."
+     },
+     {
+      "text": "до Санкт-Петербу́рге",
+      "de": "bis St. Petersburg",
+      "hinweis": "Санкт-Петербу́рге ist Präpositiv. Nach до steht der Genitiv: до Санкт-Петербу́рга."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "Я е́ду …",
+    "de": "Ich fahre nach Jekaterinburg.",
+    "richtig": {
+     "text": "в Екатеринбу́рг.",
+     "de": "nach Jekaterinburg",
+     "satz": "Я е́ду в Екатеринбу́рг.",
+     "erklaerung": "Akkusativ, denn: wohin? в + Akkusativ. Екатеринбу́рг → в Екатеринбу́рг (männliche Sache: bleibt gleich)."
+    },
+    "falsch": [
+     {
+      "text": "в Екатеринбу́рге.",
+      "de": "in Jekaterinburg (wo?)",
+      "hinweis": "в Екатеринбу́рге heißt „in Jekaterinburg“ – dort sein (wo? Präpositiv). Wer hinfährt, braucht wohin? → в + Akkusativ: в Екатеринбу́рг."
+     },
+     {
+      "text": "из Екатеринбу́рга.",
+      "de": "aus Jekaterinburg",
+      "hinweis": "из + Genitiv heißt „aus“ (woher?). Gefragt ist das Ziel: в Екатеринбу́рг."
+     },
+     {
+      "text": "Екатеринбу́рг.",
+      "de": "Jekaterinburg (ohne „nach“)",
+      "hinweis": "Ohne Präposition fehlt das „nach“. Wohin? → в + Akkusativ: в Екатеринбу́рг."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "По́езд … прибыва́ет на второ́й путь.",
+    "de": "Der Zug aus Jekaterinburg kommt auf Gleis 2 an.",
+    "richtig": {
+     "text": "из Екатеринбу́рга",
+     "de": "aus Jekaterinburg",
+     "satz": "По́езд из Екатеринбу́рга прибыва́ет на второ́й путь.",
+     "erklaerung": "Genitiv, denn: woher? из + Genitiv. Екатеринбу́рг → из Екатеринбу́рга (männlich: + -а)."
+    },
+    "falsch": [
+     {
+      "text": "из Екатеринбу́рг",
+      "de": "aus Jekaterinburg",
+      "hinweis": "Nach из steht immer der Genitiv: Екатеринбу́рг → из Екатеринбу́рга."
+     },
+     {
+      "text": "в Екатеринбу́рг",
+      "de": "nach Jekaterinburg",
+      "hinweis": "в Екатеринбу́рг heißt „nach Jekaterinburg“ (wohin?). Der Zug kommt aber aus Jekaterinburg: из Екатеринбу́рга."
+     },
+     {
+      "text": "с Екатеринбу́рга",
+      "de": "von Jekaterinburg",
+      "hinweis": "Städte sind в-Wörter (в Екатеринбу́рг). Gegenstück zu в ist из: из Екатеринбу́рга."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "Ско́лько часо́в е́хать от Москвы́ …?",
+    "de": "Wie viele Stunden fährt man von Moskau bis Jekaterinburg?",
+    "richtig": {
+     "text": "до Екатеринбу́рга",
+     "de": "bis Jekaterinburg",
+     "satz": "Ско́лько часо́в е́хать от Москвы́ до Екатеринбу́рга?",
+     "erklaerung": "Genitiv, denn: bis wohin? до + Genitiv. от … до … = von … bis … – beide mit Genitiv: от Москвы́ до Екатеринбу́рга."
+    },
+    "falsch": [
+     {
+      "text": "до Екатеринбу́рг",
+      "de": "bis Jekaterinburg",
+      "hinweis": "Nach до steht immer der Genitiv: до Екатеринбу́рга."
+     },
+     {
+      "text": "из Екатеринбу́рга",
+      "de": "aus Jekaterinburg",
+      "hinweis": "из + Genitiv heißt „aus“ (woher?). Gefragt ist das Ende der Strecke: от Москвы́ до Екатеринбу́рга."
+     },
+     {
+      "text": "до Екатеринбу́рге",
+      "de": "bis Jekaterinburg",
+      "hinweis": "Екатеринбу́рге ist Präpositiv. Nach до steht der Genitiv: до Екатеринбу́рга."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "Я е́ду …",
+    "de": "Ich fahre nach Twer.",
+    "richtig": {
+     "text": "в Тверь.",
+     "de": "nach Twer",
+     "satz": "Я е́ду в Тверь.",
+     "erklaerung": "Akkusativ, denn: wohin? в + Akkusativ. Тверь → в Тверь (weiblich auf -ь: bleibt gleich)."
+    },
+    "falsch": [
+     {
+      "text": "в Твери́.",
+      "de": "in Twer (wo?)",
+      "hinweis": "в Твери́ heißt „in Twer“ – dort sein (wo? Präpositiv). Wer hinfährt, braucht wohin? → в + Akkusativ: в Тверь."
+     },
+     {
+      "text": "из Твери́.",
+      "de": "aus Twer",
+      "hinweis": "из + Genitiv heißt „aus“ (woher?). Gefragt ist das Ziel: в Тверь."
+     },
+     {
+      "text": "Тверь.",
+      "de": "Twer (ohne „nach“)",
+      "hinweis": "Ohne Präposition fehlt das „nach“. Wohin? → в + Akkusativ: в Тверь."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "По́езд … прибыва́ет на второ́й путь.",
+    "de": "Der Zug aus Twer kommt auf Gleis 2 an.",
+    "richtig": {
+     "text": "из Твери́",
+     "de": "aus Twer",
+     "satz": "По́езд из Твери́ прибыва́ет на второ́й путь.",
+     "erklaerung": "Genitiv, denn: woher? из + Genitiv. Тверь → из Твери́ (weiblich auf -ь → -и)."
+    },
+    "falsch": [
+     {
+      "text": "из Тверь",
+      "de": "aus Twer",
+      "hinweis": "Nach из steht immer der Genitiv: Тверь → из Твери́."
+     },
+     {
+      "text": "в Тверь",
+      "de": "nach Twer",
+      "hinweis": "в Тверь heißt „nach Twer“ (wohin?). Der Zug kommt aber aus Twer: из Твери́."
+     },
+     {
+      "text": "с Твери́",
+      "de": "von Twer",
+      "hinweis": "Städte sind в-Wörter (в Тверь). Gegenstück zu в ist из: из Твери́."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "Ско́лько часо́в е́хать от Москвы́ …?",
+    "de": "Wie viele Stunden fährt man von Moskau bis Twer?",
+    "richtig": {
+     "text": "до Твери́",
+     "de": "bis Twer",
+     "satz": "Ско́лько часо́в е́хать от Москвы́ до Твери́?",
+     "erklaerung": "Genitiv, denn: bis wohin? до + Genitiv. от … до … = von … bis … – beide mit Genitiv: от Москвы́ до Твери́."
+    },
+    "falsch": [
+     {
+      "text": "до Тверь",
+      "de": "bis Twer",
+      "hinweis": "Nach до steht immer der Genitiv: до Твери́."
+     },
+     {
+      "text": "из Твери́",
+      "de": "aus Twer",
+      "hinweis": "из + Genitiv heißt „aus“ (woher?). Gefragt ist das Ende der Strecke: от Москвы́ до Твери́."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "Я е́ду …",
+    "de": "Ich fahre nach Samara.",
+    "richtig": {
+     "text": "в Сама́ру.",
+     "de": "nach Samara",
+     "satz": "Я е́ду в Сама́ру.",
+     "erklaerung": "Akkusativ, denn: wohin? в + Akkusativ. Сама́ра → в Сама́ру (weiblich auf -а → -у)."
+    },
+    "falsch": [
+     {
+      "text": "в Сама́ре.",
+      "de": "in Samara (wo?)",
+      "hinweis": "в Сама́ре heißt „in Samara“ – dort sein (wo? Präpositiv). Wer hinfährt, braucht wohin? → в + Akkusativ: в Сама́ру."
+     },
+     {
+      "text": "из Сама́ры.",
+      "de": "aus Samara",
+      "hinweis": "из + Genitiv heißt „aus“ (woher?). Gefragt ist das Ziel: в Сама́ру."
+     },
+     {
+      "text": "Сама́ра.",
+      "de": "Samara (ohne „nach“)",
+      "hinweis": "Ohne Präposition fehlt das „nach“. Wohin? → в + Akkusativ: в Сама́ру."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "По́езд … прибыва́ет на второ́й путь.",
+    "de": "Der Zug aus Samara kommt auf Gleis 2 an.",
+    "richtig": {
+     "text": "из Сама́ры",
+     "de": "aus Samara",
+     "satz": "По́езд из Сама́ры прибыва́ет на второ́й путь.",
+     "erklaerung": "Genitiv, denn: woher? из + Genitiv. Сама́ра → из Сама́ры (weiblich auf -а → -ы)."
+    },
+    "falsch": [
+     {
+      "text": "из Сама́ра",
+      "de": "aus Samara",
+      "hinweis": "Nach из steht immer der Genitiv: Сама́ра → из Сама́ры."
+     },
+     {
+      "text": "в Сама́ру",
+      "de": "nach Samara",
+      "hinweis": "в Сама́ру heißt „nach Samara“ (wohin?). Der Zug kommt aber aus Samara: из Сама́ры."
+     },
+     {
+      "text": "с Сама́ры",
+      "de": "von Samara",
+      "hinweis": "Städte sind в-Wörter (в Сама́ру). Gegenstück zu в ist из: из Сама́ры."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "Ско́лько часо́в е́хать от Москвы́ …?",
+    "de": "Wie viele Stunden fährt man von Moskau bis Samara?",
+    "richtig": {
+     "text": "до Сама́ры",
+     "de": "bis Samara",
+     "satz": "Ско́лько часо́в е́хать от Москвы́ до Сама́ры?",
+     "erklaerung": "Genitiv, denn: bis wohin? до + Genitiv. от … до … = von … bis … – beide mit Genitiv: от Москвы́ до Сама́ры."
+    },
+    "falsch": [
+     {
+      "text": "до Сама́ра",
+      "de": "bis Samara",
+      "hinweis": "Nach до steht immer der Genitiv: до Сама́ры."
+     },
+     {
+      "text": "из Сама́ры",
+      "de": "aus Samara",
+      "hinweis": "из + Genitiv heißt „aus“ (woher?). Gefragt ist das Ende der Strecke: от Москвы́ до Сама́ры."
+     },
+     {
+      "text": "до Сама́ре",
+      "de": "bis Samara",
+      "hinweis": "Сама́ре ist Präpositiv. Nach до steht der Genitiv: до Сама́ры."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "Я е́ду …",
+    "de": "Ich fahre nach Berlin.",
+    "richtig": {
+     "text": "в Берли́н.",
+     "de": "nach Berlin",
+     "satz": "Я е́ду в Берли́н.",
+     "erklaerung": "Akkusativ, denn: wohin? в + Akkusativ. Берли́н → в Берли́н (männliche Sache: bleibt gleich)."
+    },
+    "falsch": [
+     {
+      "text": "в Берли́не.",
+      "de": "in Berlin (wo?)",
+      "hinweis": "в Берли́не heißt „in Berlin“ – dort sein (wo? Präpositiv). Wer hinfährt, braucht wohin? → в + Akkusativ: в Берли́н."
+     },
+     {
+      "text": "из Берли́на.",
+      "de": "aus Berlin",
+      "hinweis": "из + Genitiv heißt „aus“ (woher?). Gefragt ist das Ziel: в Берли́н."
+     },
+     {
+      "text": "Берли́н.",
+      "de": "Berlin (ohne „nach“)",
+      "hinweis": "Ohne Präposition fehlt das „nach“. Wohin? → в + Akkusativ: в Берли́н."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "По́езд … прибыва́ет на второ́й путь.",
+    "de": "Der Zug aus Berlin kommt auf Gleis 2 an.",
+    "richtig": {
+     "text": "из Берли́на",
+     "de": "aus Berlin",
+     "satz": "По́езд из Берли́на прибыва́ет на второ́й путь.",
+     "erklaerung": "Genitiv, denn: woher? из + Genitiv. Берли́н → из Берли́на (männlich: + -а)."
+    },
+    "falsch": [
+     {
+      "text": "из Берли́н",
+      "de": "aus Berlin",
+      "hinweis": "Nach из steht immer der Genitiv: Берли́н → из Берли́на."
+     },
+     {
+      "text": "в Берли́н",
+      "de": "nach Berlin",
+      "hinweis": "в Берли́н heißt „nach Berlin“ (wohin?). Der Zug kommt aber aus Berlin: из Берли́на."
+     },
+     {
+      "text": "с Берли́на",
+      "de": "von Berlin",
+      "hinweis": "Städte sind в-Wörter (в Берли́н). Gegenstück zu в ist из: из Берли́на."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "Мы е́дем … домо́й.",
+    "de": "Wir fahren vom Bahnhof nach Hause.",
+    "richtig": {
+     "text": "с вокза́ла",
+     "de": "vom Bahnhof",
+     "satz": "Мы е́дем с вокза́ла домо́й.",
+     "erklaerung": "Genitiv, denn: woher? вокза́л ist ein на-Wort (hin: на вокза́л). Das Gegenstück zu на ist с: с + Genitiv – с вокза́ла."
+    },
+    "falsch": [
+     {
+      "text": "из вокза́ла",
+      "de": "vom Bahnhof",
+      "hinweis": "из passt zu в-Wörtern (в Москву́ → из Москвы́). вокза́л ist ein на-Wort: на → с, also с вокза́ла."
+     },
+     {
+      "text": "на вокза́ле",
+      "de": "am Bahnhof",
+      "hinweis": "на вокза́ле heißt „wo?“ (Präpositiv). Gefragt ist woher? → с + Genitiv: с вокза́ла."
+     },
+     {
+      "text": "на вокза́л",
+      "de": "zum Bahnhof",
+      "hinweis": "на вокза́л heißt „wohin?“ (Akkusativ). Wir fahren aber weg: woher? → с вокза́ла."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "Мы е́дем … домо́й.",
+    "de": "Wir fahren vom Bahnsteig nach Hause.",
+    "richtig": {
+     "text": "с платфо́рмы",
+     "de": "vom Bahnsteig",
+     "satz": "Мы е́дем с платфо́рмы домо́й.",
+     "erklaerung": "Genitiv, denn: woher? платфо́рма ist ein на-Wort (hin: на платфо́рму). Das Gegenstück zu на ist с: с + Genitiv – с платфо́рмы."
+    },
+    "falsch": [
+     {
+      "text": "из платфо́рмы",
+      "de": "vom Bahnsteig",
+      "hinweis": "из passt zu в-Wörtern (в Москву́ → из Москвы́). платфо́рма ist ein на-Wort: на → с, also с платфо́рмы."
+     },
+     {
+      "text": "на платфо́рме",
+      "de": "auf dem Bahnsteig",
+      "hinweis": "на платфо́рме heißt „wo?“ (Präpositiv). Gefragt ist woher? → с + Genitiv: с платфо́рмы."
+     },
+     {
+      "text": "на платфо́рму",
+      "de": "auf den Bahnsteig",
+      "hinweis": "на платфо́рму heißt „wohin?“ (Akkusativ). Wir fahren aber weg: woher? → с платфо́рмы."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "Мы е́дем … домо́й.",
+    "de": "Wir fahren von der Station nach Hause.",
+    "richtig": {
+     "text": "со ста́нции",
+     "de": "von der Station",
+     "satz": "Мы е́дем со ста́нции домо́й.",
+     "erklaerung": "Genitiv, denn: woher? ста́нция ist ein на-Wort (hin: на ста́нцию). Das Gegenstück zu на ist с: с + Genitiv – со ста́нции. Vor ст- wird с zu со."
+    },
+    "falsch": [
+     {
+      "text": "из ста́нции",
+      "de": "von der Station",
+      "hinweis": "из passt zu в-Wörtern (в Москву́ → из Москвы́). ста́нция ist ein на-Wort: на → с, also со ста́нции."
+     },
+     {
+      "text": "на ста́нции",
+      "de": "an der Station",
+      "hinweis": "на ста́нции heißt „wo?“ (Präpositiv). Gefragt ist woher? → с + Genitiv: со ста́нции."
+     },
+     {
+      "text": "на ста́нцию",
+      "de": "zur Station",
+      "hinweis": "на ста́нцию heißt „wohin?“ (Akkusativ). Wir fahren aber weg: woher? → со ста́нции."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "Пассажи́ры выхо́дят …",
+    "de": "Die Fahrgäste steigen aus dem Wagen aus.",
+    "richtig": {
+     "text": "из ваго́на.",
+     "de": "aus dem Wagen",
+     "satz": "Пассажи́ры выхо́дят из ваго́на.",
+     "erklaerung": "Genitiv, denn: woher? ваго́н ist ein в-Wort (в ваго́н – hinein). Das Gegenstück zu в ist из: из + Genitiv – ваго́н → из ваго́на."
+    },
+    "falsch": [
+     {
+      "text": "на ваго́н.",
+      "de": "auf den Wagen",
+      "hinweis": "на ваго́н heißt „auf den Wagen (hinauf)“. Wer aussteigt, kommt aus dem Wagen heraus: из ваго́на."
+     },
+     {
+      "text": "из ваго́н.",
+      "de": "aus dem Wagen",
+      "hinweis": "Nach из steht der Genitiv: ваго́н → из ваго́на."
+     },
+     {
+      "text": "в ваго́не.",
+      "de": "im Wagen",
+      "hinweis": "в ваго́не heißt „im Wagen“ (wo?). Wer aussteigt, kommt heraus: из ваго́на."
+     }
+    ]
+   },
+   {
+    "schritt": "richtung",
+    "text": "Пассажи́ры садя́тся …",
+    "de": "Die Fahrgäste steigen in den Zug ein.",
+    "richtig": {
+     "text": "в по́езд.",
+     "de": "in den Zug",
+     "satz": "Пассажи́ры садя́тся в по́езд.",
+     "erklaerung": "Akkusativ, denn: wohin? сади́ться в + Akkusativ = einsteigen. по́езд ist eine Sache und bleibt im Akkusativ gleich: в по́езд. (Auch сесть на по́езд ist üblich – hier üben wir в.)"
+    },
+    "falsch": [
+     {
+      "text": "в по́езде.",
+      "de": "im Zug",
+      "hinweis": "в по́езде heißt „im Zug“ (wo?). Einsteigen ist hinein, wohin? → в по́езд."
+     },
+     {
+      "text": "с по́езда.",
+      "de": "vom Zug (herunter)",
+      "hinweis": "с по́езда heißt „vom Zug herunter“ – das ist aussteigen (сойти́ с по́езда). Einsteigen: в по́езд."
+     },
+     {
+      "text": "из по́езда.",
+      "de": "aus dem Zug",
+      "hinweis": "из по́езда heißt „aus dem Zug“ – das ist aussteigen. Einsteigen: в по́езд."
+     }
+    ]
+   },
+   {
+    "schritt": "gleis",
+    "text": "По́езд прибыва́ет …",
+    "de": "Der Zug kommt auf Gleis 1 an.",
+    "richtig": {
+     "text": "на пе́рвый путь.",
+     "de": "auf Gleis 1",
+     "satz": "По́езд прибыва́ет на пе́рвый путь.",
+     "erklaerung": "Akkusativ, denn: wohin? прибыва́ть на + Akkusativ – der Zug fährt auf das Gleis. путь ist eine männliche Sache: Akkusativ = Nominativ, на пе́рвый путь."
+    },
+    "falsch": [
+     {
+      "text": "на пе́рвом пути́.",
+      "de": "auf Gleis 1 (wo?)",
+      "hinweis": "на пе́рвом пути́ heißt „auf Gleis 1“, wo er steht (Präpositiv). Ankommen ist eine Bewegung: wohin? → на пе́рвый путь."
+     },
+     {
+      "text": "с пе́рвого пути́.",
+      "de": "von Gleis 1",
+      "hinweis": "с пе́рвого пути́ heißt „von Gleis 1“ – so fährt ein Zug ab (отправля́ется). Ankommen: на пе́рвый путь."
+     },
+     {
+      "text": "на пе́рвый пути́.",
+      "de": "auf Gleis 1",
+      "hinweis": "Der Akkusativ von путь ist путь (wie der Nominativ): на пе́рвый путь."
+     }
+    ],
+    "anzeige": {
+     "art": "tafel",
+     "zeit": "08:15",
+     "nr": "002",
+     "ziel": "МОСКВА",
+     "weg": 1,
+     "status": "ПО РАСПИСАНИЮ"
+    }
+   },
+   {
+    "schritt": "gleis",
+    "text": "По́езд стои́т …",
+    "de": "Der Zug steht auf Gleis 1.",
+    "richtig": {
+     "text": "на пе́рвом пути́.",
+     "de": "auf Gleis 1",
+     "satz": "По́езд стои́т на пе́рвом пути́.",
+     "erklaerung": "Präpositiv, denn: wo? стоя́ть на + Präpositiv. путь ist unregelmäßig: Präpositiv пути́ (nicht путе́); die Ordnungszahl endet auf -ом/-ем: на пе́рвом пути́."
+    },
+    "falsch": [
+     {
+      "text": "на пе́рвый путь.",
+      "de": "auf Gleis 1 (wohin?)",
+      "hinweis": "на пе́рвый путь antwortet auf wohin? (Akkusativ). Der Zug steht schon: wo? → на пе́рвом пути́."
+     },
+     {
+      "text": "на пе́рвом путе́.",
+      "de": "auf Gleis 1",
+      "hinweis": "путь ist unregelmäßig: Präpositiv пути́, nicht путе́ – на пе́рвом пути́."
+     },
+     {
+      "text": "с пе́рвого пути́.",
+      "de": "von Gleis 1",
+      "hinweis": "с + Genitiv heißt „von … ab“. Stehen: wo? → на пе́рвом пути́."
+     }
+    ]
+   },
+   {
+    "schritt": "gleis",
+    "text": "По́езд отправля́ется …",
+    "de": "Der Zug fährt von Gleis 1 ab.",
+    "richtig": {
+     "text": "с пе́рвого пути́.",
+     "de": "von Gleis 1",
+     "satz": "По́езд отправля́ется с пе́рвого пути́.",
+     "erklaerung": "Genitiv, denn: woher? отправля́ться с + Genitiv – der Zug fährt vom Gleis weg. путь ist unregelmäßig: Genitiv пути́. Die Ordnungszahl bekommt die Genitivendung (-ого, bei тре́тий: -ьего): пе́рвого."
+    },
+    "falsch": [
+     {
+      "text": "с пе́рвый путь.",
+      "de": "von Gleis 1",
+      "hinweis": "Nach с („von“) steht der Genitiv: с пе́рвого пути́."
+     },
+     {
+      "text": "на пе́рвом пути́.",
+      "de": "auf Gleis 1",
+      "hinweis": "на пе́рвом пути́ heißt „auf Gleis 1“ (wo?). Abfahren = woher? → с пе́рвого пути́."
+     },
+     {
+      "text": "с пе́рвого путя́.",
+      "de": "von Gleis 1",
+      "hinweis": "путь ist unregelmäßig: Genitiv пути́, nicht путя́."
+     }
+    ],
+    "anzeige": {
+     "art": "tafel",
+     "zeit": "08:15",
+     "nr": "002",
+     "ziel": "МОСКВА",
+     "weg": 1,
+     "status": "ПО РАСПИСАНИЮ"
+    }
+   },
+   {
+    "schritt": "gleis",
+    "text": "По́езд прибыва́ет …",
+    "de": "Der Zug kommt auf Gleis 2 an.",
+    "richtig": {
+     "text": "на второ́й путь.",
+     "de": "auf Gleis 2",
+     "satz": "По́езд прибыва́ет на второ́й путь.",
+     "erklaerung": "Akkusativ, denn: wohin? прибыва́ть на + Akkusativ – der Zug fährt auf das Gleis. путь ist eine männliche Sache: Akkusativ = Nominativ, на второ́й путь."
+    },
+    "falsch": [
+     {
+      "text": "на второ́м пути́.",
+      "de": "auf Gleis 2 (wo?)",
+      "hinweis": "на второ́м пути́ heißt „auf Gleis 2“, wo er steht (Präpositiv). Ankommen ist eine Bewegung: wohin? → на второ́й путь."
+     },
+     {
+      "text": "со второ́го пути́.",
+      "de": "von Gleis 2",
+      "hinweis": "со второ́го пути́ heißt „von Gleis 2“ – so fährt ein Zug ab (отправля́ется). Ankommen: на второ́й путь."
+     },
+     {
+      "text": "на второ́й пути́.",
+      "de": "auf Gleis 2",
+      "hinweis": "Der Akkusativ von путь ist путь (wie der Nominativ): на второ́й путь."
+     }
+    ],
+    "anzeige": {
+     "art": "tafel",
+     "zeit": "09:40",
+     "nr": "018",
+     "ziel": "С.-ПЕТЕРБУРГ",
+     "weg": 2,
+     "status": "ПО РАСПИСАНИЮ"
+    }
+   },
+   {
+    "schritt": "gleis",
+    "text": "По́езд стои́т …",
+    "de": "Der Zug steht auf Gleis 2.",
+    "richtig": {
+     "text": "на второ́м пути́.",
+     "de": "auf Gleis 2",
+     "satz": "По́езд стои́т на второ́м пути́.",
+     "erklaerung": "Präpositiv, denn: wo? стоя́ть на + Präpositiv. путь ist unregelmäßig: Präpositiv пути́ (nicht путе́); die Ordnungszahl endet auf -ом/-ем: на второ́м пути́."
+    },
+    "falsch": [
+     {
+      "text": "на второ́й путь.",
+      "de": "auf Gleis 2 (wohin?)",
+      "hinweis": "на второ́й путь antwortet auf wohin? (Akkusativ). Der Zug steht schon: wo? → на второ́м пути́."
+     },
+     {
+      "text": "на второ́м путе́.",
+      "de": "auf Gleis 2",
+      "hinweis": "путь ist unregelmäßig: Präpositiv пути́, nicht путе́ – на второ́м пути́."
+     },
+     {
+      "text": "со второ́го пути́.",
+      "de": "von Gleis 2",
+      "hinweis": "со + Genitiv heißt „von … ab“. Stehen: wo? → на второ́м пути́."
+     }
+    ]
+   },
+   {
+    "schritt": "gleis",
+    "text": "По́езд отправля́ется …",
+    "de": "Der Zug fährt von Gleis 2 ab.",
+    "richtig": {
+     "text": "со второ́го пути́.",
+     "de": "von Gleis 2",
+     "satz": "По́езд отправля́ется со второ́го пути́.",
+     "erklaerung": "Genitiv, denn: woher? отправля́ться с + Genitiv – der Zug fährt vom Gleis weg. путь ist unregelmäßig: Genitiv пути́. Vor вт- wird с zu со: со второ́го пути́."
+    },
+    "falsch": [
+     {
+      "text": "со второ́й путь.",
+      "de": "von Gleis 2",
+      "hinweis": "Nach с („von“) steht der Genitiv: со второ́го пути́."
+     },
+     {
+      "text": "на второ́м пути́.",
+      "de": "auf Gleis 2",
+      "hinweis": "на второ́м пути́ heißt „auf Gleis 2“ (wo?). Abfahren = woher? → со второ́го пути́."
+     },
+     {
+      "text": "со второ́го путя́.",
+      "de": "von Gleis 2",
+      "hinweis": "путь ist unregelmäßig: Genitiv пути́, nicht путя́."
+     }
+    ],
+    "anzeige": {
+     "art": "tafel",
+     "zeit": "09:40",
+     "nr": "018",
+     "ziel": "С.-ПЕТЕРБУРГ",
+     "weg": 2,
+     "status": "ПО РАСПИСАНИЮ"
+    }
+   },
+   {
+    "schritt": "gleis",
+    "text": "По́езд прибыва́ет …",
+    "de": "Der Zug kommt auf Gleis 3 an.",
+    "richtig": {
+     "text": "на тре́тий путь.",
+     "de": "auf Gleis 3",
+     "satz": "По́езд прибыва́ет на тре́тий путь.",
+     "erklaerung": "Akkusativ, denn: wohin? прибыва́ть на + Akkusativ – der Zug fährt auf das Gleis. путь ist eine männliche Sache: Akkusativ = Nominativ, на тре́тий путь."
+    },
+    "falsch": [
+     {
+      "text": "на тре́тьем пути́.",
+      "de": "auf Gleis 3 (wo?)",
+      "hinweis": "на тре́тьем пути́ heißt „auf Gleis 3“, wo er steht (Präpositiv). Ankommen ist eine Bewegung: wohin? → на тре́тий путь."
+     },
+     {
+      "text": "с тре́тьего пути́.",
+      "de": "von Gleis 3",
+      "hinweis": "с тре́тьего пути́ heißt „von Gleis 3“ – so fährt ein Zug ab (отправля́ется). Ankommen: на тре́тий путь."
+     },
+     {
+      "text": "на тре́тий пути́.",
+      "de": "auf Gleis 3",
+      "hinweis": "Der Akkusativ von путь ist путь (wie der Nominativ): на тре́тий путь."
+     }
+    ],
+    "anzeige": {
+     "art": "tafel",
+     "zeit": "10:25",
+     "nr": "102",
+     "ziel": "КАЗАНЬ",
+     "weg": 3,
+     "status": "ПО РАСПИСАНИЮ"
+    }
+   },
+   {
+    "schritt": "gleis",
+    "text": "По́езд стои́т …",
+    "de": "Der Zug steht auf Gleis 3.",
+    "richtig": {
+     "text": "на тре́тьем пути́.",
+     "de": "auf Gleis 3",
+     "satz": "По́езд стои́т на тре́тьем пути́.",
+     "erklaerung": "Präpositiv, denn: wo? стоя́ть на + Präpositiv. путь ist unregelmäßig: Präpositiv пути́ (nicht путе́); die Ordnungszahl endet auf -ом/-ем: на тре́тьем пути́."
+    },
+    "falsch": [
+     {
+      "text": "на тре́тий путь.",
+      "de": "auf Gleis 3 (wohin?)",
+      "hinweis": "на тре́тий путь antwortet auf wohin? (Akkusativ). Der Zug steht schon: wo? → на тре́тьем пути́."
+     },
+     {
+      "text": "на тре́тьем путе́.",
+      "de": "auf Gleis 3",
+      "hinweis": "путь ist unregelmäßig: Präpositiv пути́, nicht путе́ – на тре́тьем пути́."
+     },
+     {
+      "text": "с тре́тьего пути́.",
+      "de": "von Gleis 3",
+      "hinweis": "с + Genitiv heißt „von … ab“. Stehen: wo? → на тре́тьем пути́."
+     }
+    ]
+   },
+   {
+    "schritt": "gleis",
+    "text": "По́езд отправля́ется …",
+    "de": "Der Zug fährt von Gleis 3 ab.",
+    "richtig": {
+     "text": "с тре́тьего пути́.",
+     "de": "von Gleis 3",
+     "satz": "По́езд отправля́ется с тре́тьего пути́.",
+     "erklaerung": "Genitiv, denn: woher? отправля́ться с + Genitiv – der Zug fährt vom Gleis weg. путь ist unregelmäßig: Genitiv пути́. Die Ordnungszahl bekommt die Genitivendung (-ого, bei тре́тий: -ьего): тре́тьего."
+    },
+    "falsch": [
+     {
+      "text": "с тре́тий путь.",
+      "de": "von Gleis 3",
+      "hinweis": "Nach с („von“) steht der Genitiv: с тре́тьего пути́."
+     },
+     {
+      "text": "на тре́тьем пути́.",
+      "de": "auf Gleis 3",
+      "hinweis": "на тре́тьем пути́ heißt „auf Gleis 3“ (wo?). Abfahren = woher? → с тре́тьего пути́."
+     },
+     {
+      "text": "с тре́тьего путя́.",
+      "de": "von Gleis 3",
+      "hinweis": "путь ist unregelmäßig: Genitiv пути́, nicht путя́."
+     }
+    ],
+    "anzeige": {
+     "art": "tafel",
+     "zeit": "10:25",
+     "nr": "102",
+     "ziel": "КАЗАНЬ",
+     "weg": 3,
+     "status": "ПО РАСПИСАНИЮ"
+    }
+   },
+   {
+    "schritt": "gleis",
+    "text": "По́езд прибыва́ет …",
+    "de": "Der Zug kommt auf Gleis 4 an.",
+    "richtig": {
+     "text": "на четвёртый путь.",
+     "de": "auf Gleis 4",
+     "satz": "По́езд прибыва́ет на четвёртый путь.",
+     "erklaerung": "Akkusativ, denn: wohin? прибыва́ть на + Akkusativ – der Zug fährt auf das Gleis. путь ist eine männliche Sache: Akkusativ = Nominativ, на четвёртый путь."
+    },
+    "falsch": [
+     {
+      "text": "на четвёртом пути́.",
+      "de": "auf Gleis 4 (wo?)",
+      "hinweis": "на четвёртом пути́ heißt „auf Gleis 4“, wo er steht (Präpositiv). Ankommen ist eine Bewegung: wohin? → на четвёртый путь."
+     },
+     {
+      "text": "с четвёртого пути́.",
+      "de": "von Gleis 4",
+      "hinweis": "с четвёртого пути́ heißt „von Gleis 4“ – so fährt ein Zug ab (отправля́ется). Ankommen: на четвёртый путь."
+     },
+     {
+      "text": "на четвёртый пути́.",
+      "de": "auf Gleis 4",
+      "hinweis": "Der Akkusativ von путь ist путь (wie der Nominativ): на четвёртый путь."
+     }
+    ],
+    "anzeige": {
+     "art": "tafel",
+     "zeit": "12:50",
+     "nr": "058",
+     "ziel": "СОЧИ",
+     "weg": 4,
+     "status": "ПО РАСПИСАНИЮ"
+    }
+   },
+   {
+    "schritt": "gleis",
+    "text": "По́езд стои́т …",
+    "de": "Der Zug steht auf Gleis 4.",
+    "richtig": {
+     "text": "на четвёртом пути́.",
+     "de": "auf Gleis 4",
+     "satz": "По́езд стои́т на четвёртом пути́.",
+     "erklaerung": "Präpositiv, denn: wo? стоя́ть на + Präpositiv. путь ist unregelmäßig: Präpositiv пути́ (nicht путе́); die Ordnungszahl endet auf -ом/-ем: на четвёртом пути́."
+    },
+    "falsch": [
+     {
+      "text": "на четвёртый путь.",
+      "de": "auf Gleis 4 (wohin?)",
+      "hinweis": "на четвёртый путь antwortet auf wohin? (Akkusativ). Der Zug steht schon: wo? → на четвёртом пути́."
+     },
+     {
+      "text": "на четвёртом путе́.",
+      "de": "auf Gleis 4",
+      "hinweis": "путь ist unregelmäßig: Präpositiv пути́, nicht путе́ – на четвёртом пути́."
+     },
+     {
+      "text": "с четвёртого пути́.",
+      "de": "von Gleis 4",
+      "hinweis": "с + Genitiv heißt „von … ab“. Stehen: wo? → на четвёртом пути́."
+     }
+    ]
+   },
+   {
+    "schritt": "gleis",
+    "text": "По́езд отправля́ется …",
+    "de": "Der Zug fährt von Gleis 4 ab.",
+    "richtig": {
+     "text": "с четвёртого пути́.",
+     "de": "von Gleis 4",
+     "satz": "По́езд отправля́ется с четвёртого пути́.",
+     "erklaerung": "Genitiv, denn: woher? отправля́ться с + Genitiv – der Zug fährt vom Gleis weg. путь ist unregelmäßig: Genitiv пути́. Die Ordnungszahl bekommt die Genitivendung (-ого, bei тре́тий: -ьего): четвёртого."
+    },
+    "falsch": [
+     {
+      "text": "с четвёртый путь.",
+      "de": "von Gleis 4",
+      "hinweis": "Nach с („von“) steht der Genitiv: с четвёртого пути́."
+     },
+     {
+      "text": "на четвёртом пути́.",
+      "de": "auf Gleis 4",
+      "hinweis": "на четвёртом пути́ heißt „auf Gleis 4“ (wo?). Abfahren = woher? → с четвёртого пути́."
+     },
+     {
+      "text": "с четвёртого путя́.",
+      "de": "von Gleis 4",
+      "hinweis": "путь ist unregelmäßig: Genitiv пути́, nicht путя́."
+     }
+    ],
+    "anzeige": {
+     "art": "tafel",
+     "zeit": "12:50",
+     "nr": "058",
+     "ziel": "СОЧИ",
+     "weg": 4,
+     "status": "ПО РАСПИСАНИЮ"
+    }
+   },
+   {
+    "schritt": "gleis",
+    "text": "По́езд прибыва́ет …",
+    "de": "Der Zug kommt auf Gleis 5 an.",
+    "richtig": {
+     "text": "на пя́тый путь.",
+     "de": "auf Gleis 5",
+     "satz": "По́езд прибыва́ет на пя́тый путь.",
+     "erklaerung": "Akkusativ, denn: wohin? прибыва́ть на + Akkusativ – der Zug fährt auf das Gleis. путь ist eine männliche Sache: Akkusativ = Nominativ, на пя́тый путь."
+    },
+    "falsch": [
+     {
+      "text": "на пя́том пути́.",
+      "de": "auf Gleis 5 (wo?)",
+      "hinweis": "на пя́том пути́ heißt „auf Gleis 5“, wo er steht (Präpositiv). Ankommen ist eine Bewegung: wohin? → на пя́тый путь."
+     },
+     {
+      "text": "с пя́того пути́.",
+      "de": "von Gleis 5",
+      "hinweis": "с пя́того пути́ heißt „von Gleis 5“ – so fährt ein Zug ab (отправля́ется). Ankommen: на пя́тый путь."
+     },
+     {
+      "text": "на пя́тый пути́.",
+      "de": "auf Gleis 5",
+      "hinweis": "Der Akkusativ von путь ist путь (wie der Nominativ): на пя́тый путь."
+     }
+    ],
+    "anzeige": {
+     "art": "tafel",
+     "zeit": "14:05",
+     "nr": "064",
+     "ziel": "Н. НОВГОРОД",
+     "weg": 5,
+     "status": "ПО РАСПИСАНИЮ"
+    }
+   },
+   {
+    "schritt": "gleis",
+    "text": "По́езд стои́т …",
+    "de": "Der Zug steht auf Gleis 5.",
+    "richtig": {
+     "text": "на пя́том пути́.",
+     "de": "auf Gleis 5",
+     "satz": "По́езд стои́т на пя́том пути́.",
+     "erklaerung": "Präpositiv, denn: wo? стоя́ть на + Präpositiv. путь ist unregelmäßig: Präpositiv пути́ (nicht путе́); die Ordnungszahl endet auf -ом/-ем: на пя́том пути́."
+    },
+    "falsch": [
+     {
+      "text": "на пя́тый путь.",
+      "de": "auf Gleis 5 (wohin?)",
+      "hinweis": "на пя́тый путь antwortet auf wohin? (Akkusativ). Der Zug steht schon: wo? → на пя́том пути́."
+     },
+     {
+      "text": "на пя́том путе́.",
+      "de": "auf Gleis 5",
+      "hinweis": "путь ist unregelmäßig: Präpositiv пути́, nicht путе́ – на пя́том пути́."
+     },
+     {
+      "text": "с пя́того пути́.",
+      "de": "von Gleis 5",
+      "hinweis": "с + Genitiv heißt „von … ab“. Stehen: wo? → на пя́том пути́."
+     }
+    ]
+   },
+   {
+    "schritt": "gleis",
+    "text": "По́езд отправля́ется …",
+    "de": "Der Zug fährt von Gleis 5 ab.",
+    "richtig": {
+     "text": "с пя́того пути́.",
+     "de": "von Gleis 5",
+     "satz": "По́езд отправля́ется с пя́того пути́.",
+     "erklaerung": "Genitiv, denn: woher? отправля́ться с + Genitiv – der Zug fährt vom Gleis weg. путь ist unregelmäßig: Genitiv пути́. Die Ordnungszahl bekommt die Genitivendung (-ого, bei тре́тий: -ьего): пя́того."
+    },
+    "falsch": [
+     {
+      "text": "с пя́тый путь.",
+      "de": "von Gleis 5",
+      "hinweis": "Nach с („von“) steht der Genitiv: с пя́того пути́."
+     },
+     {
+      "text": "на пя́том пути́.",
+      "de": "auf Gleis 5",
+      "hinweis": "на пя́том пути́ heißt „auf Gleis 5“ (wo?). Abfahren = woher? → с пя́того пути́."
+     },
+     {
+      "text": "с пя́того путя́.",
+      "de": "von Gleis 5",
+      "hinweis": "путь ist unregelmäßig: Genitiv пути́, nicht путя́."
+     }
+    ],
+    "anzeige": {
+     "art": "tafel",
+     "zeit": "14:05",
+     "nr": "064",
+     "ziel": "Н. НОВГОРОД",
+     "weg": 5,
+     "status": "ПО РАСПИСАНИЮ"
+    }
+   },
+   {
+    "schritt": "gleis",
+    "text": "По́езд прибыва́ет …",
+    "de": "Der Zug kommt auf Gleis 6 an.",
+    "richtig": {
+     "text": "на шесто́й путь.",
+     "de": "auf Gleis 6",
+     "satz": "По́езд прибыва́ет на шесто́й путь.",
+     "erklaerung": "Akkusativ, denn: wohin? прибыва́ть на + Akkusativ – der Zug fährt auf das Gleis. путь ist eine männliche Sache: Akkusativ = Nominativ, на шесто́й путь."
+    },
+    "falsch": [
+     {
+      "text": "на шесто́м пути́.",
+      "de": "auf Gleis 6 (wo?)",
+      "hinweis": "на шесто́м пути́ heißt „auf Gleis 6“, wo er steht (Präpositiv). Ankommen ist eine Bewegung: wohin? → на шесто́й путь."
+     },
+     {
+      "text": "с шесто́го пути́.",
+      "de": "von Gleis 6",
+      "hinweis": "с шесто́го пути́ heißt „von Gleis 6“ – so fährt ein Zug ab (отправля́ется). Ankommen: на шесто́й путь."
+     },
+     {
+      "text": "на шесто́й пути́.",
+      "de": "auf Gleis 6",
+      "hinweis": "Der Akkusativ von путь ist путь (wie der Nominativ): на шесто́й путь."
+     }
+    ],
+    "anzeige": {
+     "art": "tafel",
+     "zeit": "16:30",
+     "nr": "076",
+     "ziel": "ЯРОСЛАВЛЬ",
+     "weg": 6,
+     "status": "ПО РАСПИСАНИЮ"
+    }
+   },
+   {
+    "schritt": "gleis",
+    "text": "По́езд стои́т …",
+    "de": "Der Zug steht auf Gleis 6.",
+    "richtig": {
+     "text": "на шесто́м пути́.",
+     "de": "auf Gleis 6",
+     "satz": "По́езд стои́т на шесто́м пути́.",
+     "erklaerung": "Präpositiv, denn: wo? стоя́ть на + Präpositiv. путь ist unregelmäßig: Präpositiv пути́ (nicht путе́); die Ordnungszahl endet auf -ом/-ем: на шесто́м пути́."
+    },
+    "falsch": [
+     {
+      "text": "на шесто́й путь.",
+      "de": "auf Gleis 6 (wohin?)",
+      "hinweis": "на шесто́й путь antwortet auf wohin? (Akkusativ). Der Zug steht schon: wo? → на шесто́м пути́."
+     },
+     {
+      "text": "на шесто́м путе́.",
+      "de": "auf Gleis 6",
+      "hinweis": "путь ist unregelmäßig: Präpositiv пути́, nicht путе́ – на шесто́м пути́."
+     },
+     {
+      "text": "с шесто́го пути́.",
+      "de": "von Gleis 6",
+      "hinweis": "с + Genitiv heißt „von … ab“. Stehen: wo? → на шесто́м пути́."
+     }
+    ]
+   },
+   {
+    "schritt": "gleis",
+    "text": "По́езд отправля́ется …",
+    "de": "Der Zug fährt von Gleis 6 ab.",
+    "richtig": {
+     "text": "с шесто́го пути́.",
+     "de": "von Gleis 6",
+     "satz": "По́езд отправля́ется с шесто́го пути́.",
+     "erklaerung": "Genitiv, denn: woher? отправля́ться с + Genitiv – der Zug fährt vom Gleis weg. путь ist unregelmäßig: Genitiv пути́. Die Ordnungszahl bekommt die Genitivendung (-ого, bei тре́тий: -ьего): шесто́го."
+    },
+    "falsch": [
+     {
+      "text": "с шесто́й путь.",
+      "de": "von Gleis 6",
+      "hinweis": "Nach с („von“) steht der Genitiv: с шесто́го пути́."
+     },
+     {
+      "text": "на шесто́м пути́.",
+      "de": "auf Gleis 6",
+      "hinweis": "на шесто́м пути́ heißt „auf Gleis 6“ (wo?). Abfahren = woher? → с шесто́го пути́."
+     },
+     {
+      "text": "с шесто́го путя́.",
+      "de": "von Gleis 6",
+      "hinweis": "путь ist unregelmäßig: Genitiv пути́, nicht путя́."
+     }
+    ],
+    "anzeige": {
+     "art": "tafel",
+     "zeit": "16:30",
+     "nr": "076",
+     "ziel": "ЯРОСЛАВЛЬ",
+     "weg": 6,
+     "status": "ПО РАСПИСАНИЮ"
+    }
+   },
+   {
+    "schritt": "gleis",
+    "text": "По́езд прибыва́ет …",
+    "de": "Der Zug kommt auf Gleis 7 an.",
+    "richtig": {
+     "text": "на седьмо́й путь.",
+     "de": "auf Gleis 7",
+     "satz": "По́езд прибыва́ет на седьмо́й путь.",
+     "erklaerung": "Akkusativ, denn: wohin? прибыва́ть на + Akkusativ – der Zug fährt auf das Gleis. путь ist eine männliche Sache: Akkusativ = Nominativ, на седьмо́й путь."
+    },
+    "falsch": [
+     {
+      "text": "на седьмо́м пути́.",
+      "de": "auf Gleis 7 (wo?)",
+      "hinweis": "на седьмо́м пути́ heißt „auf Gleis 7“, wo er steht (Präpositiv). Ankommen ist eine Bewegung: wohin? → на седьмо́й путь."
+     },
+     {
+      "text": "с седьмо́го пути́.",
+      "de": "von Gleis 7",
+      "hinweis": "с седьмо́го пути́ heißt „von Gleis 7“ – so fährt ein Zug ab (отправля́ется). Ankommen: на седьмо́й путь."
+     },
+     {
+      "text": "на седьмо́й пути́.",
+      "de": "auf Gleis 7",
+      "hinweis": "Der Akkusativ von путь ist путь (wie der Nominativ): на седьмо́й путь."
+     }
+    ],
+    "anzeige": {
+     "art": "tafel",
+     "zeit": "18:45",
+     "nr": "001",
+     "ziel": "ВЛАДИВОСТОК",
+     "weg": 7,
+     "status": "ПО РАСПИСАНИЮ"
+    }
+   },
+   {
+    "schritt": "gleis",
+    "text": "По́езд стои́т …",
+    "de": "Der Zug steht auf Gleis 7.",
+    "richtig": {
+     "text": "на седьмо́м пути́.",
+     "de": "auf Gleis 7",
+     "satz": "По́езд стои́т на седьмо́м пути́.",
+     "erklaerung": "Präpositiv, denn: wo? стоя́ть на + Präpositiv. путь ist unregelmäßig: Präpositiv пути́ (nicht путе́); die Ordnungszahl endet auf -ом/-ем: на седьмо́м пути́."
+    },
+    "falsch": [
+     {
+      "text": "на седьмо́й путь.",
+      "de": "auf Gleis 7 (wohin?)",
+      "hinweis": "на седьмо́й путь antwortet auf wohin? (Akkusativ). Der Zug steht schon: wo? → на седьмо́м пути́."
+     },
+     {
+      "text": "на седьмо́м путе́.",
+      "de": "auf Gleis 7",
+      "hinweis": "путь ist unregelmäßig: Präpositiv пути́, nicht путе́ – на седьмо́м пути́."
+     },
+     {
+      "text": "с седьмо́го пути́.",
+      "de": "von Gleis 7",
+      "hinweis": "с + Genitiv heißt „von … ab“. Stehen: wo? → на седьмо́м пути́."
+     }
+    ]
+   },
+   {
+    "schritt": "gleis",
+    "text": "По́езд отправля́ется …",
+    "de": "Der Zug fährt von Gleis 7 ab.",
+    "richtig": {
+     "text": "с седьмо́го пути́.",
+     "de": "von Gleis 7",
+     "satz": "По́езд отправля́ется с седьмо́го пути́.",
+     "erklaerung": "Genitiv, denn: woher? отправля́ться с + Genitiv – der Zug fährt vom Gleis weg. путь ist unregelmäßig: Genitiv пути́. Die Ordnungszahl bekommt die Genitivendung (-ого, bei тре́тий: -ьего): седьмо́го."
+    },
+    "falsch": [
+     {
+      "text": "с седьмо́й путь.",
+      "de": "von Gleis 7",
+      "hinweis": "Nach с („von“) steht der Genitiv: с седьмо́го пути́."
+     },
+     {
+      "text": "на седьмо́м пути́.",
+      "de": "auf Gleis 7",
+      "hinweis": "на седьмо́м пути́ heißt „auf Gleis 7“ (wo?). Abfahren = woher? → с седьмо́го пути́."
+     },
+     {
+      "text": "с седьмо́го путя́.",
+      "de": "von Gleis 7",
+      "hinweis": "путь ist unregelmäßig: Genitiv пути́, nicht путя́."
+     }
+    ],
+    "anzeige": {
+     "art": "tafel",
+     "zeit": "18:45",
+     "nr": "001",
+     "ziel": "ВЛАДИВОСТОК",
+     "weg": 7,
+     "status": "ПО РАСПИСАНИЮ"
+    }
+   },
+   {
+    "schritt": "gleis",
+    "text": "По́езд прибыва́ет …",
+    "de": "Der Zug kommt auf Gleis 8 an.",
+    "richtig": {
+     "text": "на восьмо́й путь.",
+     "de": "auf Gleis 8",
+     "satz": "По́езд прибыва́ет на восьмо́й путь.",
+     "erklaerung": "Akkusativ, denn: wohin? прибыва́ть на + Akkusativ – der Zug fährt auf das Gleis. путь ist eine männliche Sache: Akkusativ = Nominativ, на восьмо́й путь."
+    },
+    "falsch": [
+     {
+      "text": "на восьмо́м пути́.",
+      "de": "auf Gleis 8 (wo?)",
+      "hinweis": "на восьмо́м пути́ heißt „auf Gleis 8“, wo er steht (Präpositiv). Ankommen ist eine Bewegung: wohin? → на восьмо́й путь."
+     },
+     {
+      "text": "с восьмо́го пути́.",
+      "de": "von Gleis 8",
+      "hinweis": "с восьмо́го пути́ heißt „von Gleis 8“ – so fährt ein Zug ab (отправля́ется). Ankommen: на восьмо́й путь."
+     },
+     {
+      "text": "на восьмо́й пути́.",
+      "de": "auf Gleis 8",
+      "hinweis": "Der Akkusativ von путь ist путь (wie der Nominativ): на восьмо́й путь."
+     }
+    ],
+    "anzeige": {
+     "art": "tafel",
+     "zeit": "21:10",
+     "nr": "090",
+     "ziel": "ЕКАТЕРИНБУРГ",
+     "weg": 8,
+     "status": "ПО РАСПИСАНИЮ"
+    }
+   },
+   {
+    "schritt": "gleis",
+    "text": "По́езд стои́т …",
+    "de": "Der Zug steht auf Gleis 8.",
+    "richtig": {
+     "text": "на восьмо́м пути́.",
+     "de": "auf Gleis 8",
+     "satz": "По́езд стои́т на восьмо́м пути́.",
+     "erklaerung": "Präpositiv, denn: wo? стоя́ть на + Präpositiv. путь ist unregelmäßig: Präpositiv пути́ (nicht путе́); die Ordnungszahl endet auf -ом/-ем: на восьмо́м пути́."
+    },
+    "falsch": [
+     {
+      "text": "на восьмо́й путь.",
+      "de": "auf Gleis 8 (wohin?)",
+      "hinweis": "на восьмо́й путь antwortet auf wohin? (Akkusativ). Der Zug steht schon: wo? → на восьмо́м пути́."
+     },
+     {
+      "text": "на восьмо́м путе́.",
+      "de": "auf Gleis 8",
+      "hinweis": "путь ist unregelmäßig: Präpositiv пути́, nicht путе́ – на восьмо́м пути́."
+     },
+     {
+      "text": "с восьмо́го пути́.",
+      "de": "von Gleis 8",
+      "hinweis": "с + Genitiv heißt „von … ab“. Stehen: wo? → на восьмо́м пути́."
+     }
+    ]
+   },
+   {
+    "schritt": "gleis",
+    "text": "По́езд отправля́ется …",
+    "de": "Der Zug fährt von Gleis 8 ab.",
+    "richtig": {
+     "text": "с восьмо́го пути́.",
+     "de": "von Gleis 8",
+     "satz": "По́езд отправля́ется с восьмо́го пути́.",
+     "erklaerung": "Genitiv, denn: woher? отправля́ться с + Genitiv – der Zug fährt vom Gleis weg. путь ist unregelmäßig: Genitiv пути́. Die Ordnungszahl bekommt die Genitivendung (-ого, bei тре́тий: -ьего): восьмо́го."
+    },
+    "falsch": [
+     {
+      "text": "с восьмо́й путь.",
+      "de": "von Gleis 8",
+      "hinweis": "Nach с („von“) steht der Genitiv: с восьмо́го пути́."
+     },
+     {
+      "text": "на восьмо́м пути́.",
+      "de": "auf Gleis 8",
+      "hinweis": "на восьмо́м пути́ heißt „auf Gleis 8“ (wo?). Abfahren = woher? → с восьмо́го пути́."
+     },
+     {
+      "text": "с восьмо́го путя́.",
+      "de": "von Gleis 8",
+      "hinweis": "путь ist unregelmäßig: Genitiv пути́, nicht путя́."
+     }
+    ],
+    "anzeige": {
+     "art": "tafel",
+     "zeit": "21:10",
+     "nr": "090",
+     "ziel": "ЕКАТЕРИНБУРГ",
+     "weg": 8,
+     "status": "ПО РАСПИСАНИЮ"
+    }
+   },
+   {
+    "schritt": "gleis",
+    "text": "Пройди́те, пожа́луйста, …",
+    "de": "Gehen Sie bitte auf Bahnsteig 1.",
+    "richtig": {
+     "text": "на пе́рвую платфо́рму.",
+     "de": "auf Bahnsteig 1",
+     "satz": "Пройди́те, пожа́луйста, на пе́рвую платфо́рму.",
+     "erklaerung": "Akkusativ, denn: wohin? на + Akkusativ. платфо́рма ist weiblich: пе́рвая → пе́рвую, -а → -у: на пе́рвую платфо́рму."
+    },
+    "falsch": [
+     {
+      "text": "на пе́рвой платфо́рме.",
+      "de": "auf Bahnsteig 1 (wo?)",
+      "hinweis": "на пе́рвой платфо́рме heißt „auf dem Bahnsteig“ (wo?). Hingehen: wohin? → на пе́рвую платфо́рму."
+     },
+     {
+      "text": "на пе́рвая платфо́рма.",
+      "de": "auf Bahnsteig 1",
+      "hinweis": "Nach на steht hier der Akkusativ: пе́рвая платфо́рма → на пе́рвую платфо́рму."
+     },
+     {
+      "text": "с пе́рвой платфо́рмы.",
+      "de": "von Bahnsteig 1",
+      "hinweis": "с + Genitiv heißt „von … weg“. Gefragt ist wohin?: на пе́рвую платфо́рму."
+     }
+    ],
+    "vor": {
+     "text": "Внима́ние! Начина́ется поса́дка на по́езд.",
+     "de": "Achtung! Das Einsteigen auf den Zug beginnt."
+    }
+   },
+   {
+    "schritt": "gleis",
+    "text": "Мы ждём по́езд …",
+    "de": "Wir warten auf Bahnsteig 1 auf den Zug.",
+    "richtig": {
+     "text": "на пе́рвой платфо́рме.",
+     "de": "auf Bahnsteig 1",
+     "satz": "Мы ждём по́езд на пе́рвой платфо́рме.",
+     "erklaerung": "Präpositiv, denn: wo? на + Präpositiv. Weiblich: пе́рвая → пе́рвой, -а → -е: на пе́рвой платфо́рме."
+    },
+    "falsch": [
+     {
+      "text": "на пе́рвую платфо́рму.",
+      "de": "auf Bahnsteig 1 (wohin?)",
+      "hinweis": "на пе́рвую платфо́рму heißt „auf den Bahnsteig“ (wohin?). Warten tut man an einem Ort: wo? → на пе́рвой платфо́рме."
+     },
+     {
+      "text": "на пе́рвой платфо́рмы.",
+      "de": "auf Bahnsteig 1",
+      "hinweis": "платфо́рмы ist Genitiv. Nach на (wo?) steht der Präpositiv: на пе́рвой платфо́рме."
+     },
+     {
+      "text": "в пе́рвой платфо́рме.",
+      "de": "im Bahnsteig 1",
+      "hinweis": "платфо́рма ist ein на-Wort (man steht darauf): на пе́рвой платфо́рме."
+     }
+    ]
+   },
+   {
+    "schritt": "gleis",
+    "text": "Пройди́те, пожа́луйста, …",
+    "de": "Gehen Sie bitte auf Bahnsteig 2.",
+    "richtig": {
+     "text": "на втору́ю платфо́рму.",
+     "de": "auf Bahnsteig 2",
+     "satz": "Пройди́те, пожа́луйста, на втору́ю платфо́рму.",
+     "erklaerung": "Akkusativ, denn: wohin? на + Akkusativ. платфо́рма ist weiblich: втора́я → втору́ю, -а → -у: на втору́ю платфо́рму."
+    },
+    "falsch": [
+     {
+      "text": "на второ́й платфо́рме.",
+      "de": "auf Bahnsteig 2 (wo?)",
+      "hinweis": "на второ́й платфо́рме heißt „auf dem Bahnsteig“ (wo?). Hingehen: wohin? → на втору́ю платфо́рму."
+     },
+     {
+      "text": "на втора́я платфо́рма.",
+      "de": "auf Bahnsteig 2",
+      "hinweis": "Nach на steht hier der Akkusativ: втора́я платфо́рма → на втору́ю платфо́рму."
+     },
+     {
+      "text": "с второ́й платфо́рмы.",
+      "de": "von Bahnsteig 2",
+      "hinweis": "с + Genitiv heißt „von … weg“. Gefragt ist wohin?: на втору́ю платфо́рму."
+     }
+    ],
+    "vor": {
+     "text": "Внима́ние! Начина́ется поса́дка на по́езд.",
+     "de": "Achtung! Das Einsteigen auf den Zug beginnt."
+    }
+   },
+   {
+    "schritt": "gleis",
+    "text": "Мы ждём по́езд …",
+    "de": "Wir warten auf Bahnsteig 2 auf den Zug.",
+    "richtig": {
+     "text": "на второ́й платфо́рме.",
+     "de": "auf Bahnsteig 2",
+     "satz": "Мы ждём по́езд на второ́й платфо́рме.",
+     "erklaerung": "Präpositiv, denn: wo? на + Präpositiv. Weiblich: втора́я → второ́й, -а → -е: на второ́й платфо́рме."
+    },
+    "falsch": [
+     {
+      "text": "на втору́ю платфо́рму.",
+      "de": "auf Bahnsteig 2 (wohin?)",
+      "hinweis": "на втору́ю платфо́рму heißt „auf den Bahnsteig“ (wohin?). Warten tut man an einem Ort: wo? → на второ́й платфо́рме."
+     },
+     {
+      "text": "на второ́й платфо́рмы.",
+      "de": "auf Bahnsteig 2",
+      "hinweis": "платфо́рмы ist Genitiv. Nach на (wo?) steht der Präpositiv: на второ́й платфо́рме."
+     },
+     {
+      "text": "в второ́й платфо́рме.",
+      "de": "im Bahnsteig 2",
+      "hinweis": "платфо́рма ist ein на-Wort (man steht darauf): на второ́й платфо́рме."
+     }
+    ]
+   },
+   {
+    "schritt": "gleis",
+    "text": "Пройди́те, пожа́луйста, …",
+    "de": "Gehen Sie bitte auf Bahnsteig 3.",
+    "richtig": {
+     "text": "на тре́тью платфо́рму.",
+     "de": "auf Bahnsteig 3",
+     "satz": "Пройди́те, пожа́луйста, на тре́тью платфо́рму.",
+     "erklaerung": "Akkusativ, denn: wohin? на + Akkusativ. платфо́рма ist weiblich: тре́тья → тре́тью, -а → -у: на тре́тью платфо́рму."
+    },
+    "falsch": [
+     {
+      "text": "на тре́тьей платфо́рме.",
+      "de": "auf Bahnsteig 3 (wo?)",
+      "hinweis": "на тре́тьей платфо́рме heißt „auf dem Bahnsteig“ (wo?). Hingehen: wohin? → на тре́тью платфо́рму."
+     },
+     {
+      "text": "на тре́тья платфо́рма.",
+      "de": "auf Bahnsteig 3",
+      "hinweis": "Nach на steht hier der Akkusativ: тре́тья платфо́рма → на тре́тью платфо́рму."
+     },
+     {
+      "text": "с тре́тьей платфо́рмы.",
+      "de": "von Bahnsteig 3",
+      "hinweis": "с + Genitiv heißt „von … weg“. Gefragt ist wohin?: на тре́тью платфо́рму."
+     }
+    ],
+    "vor": {
+     "text": "Внима́ние! Начина́ется поса́дка на по́езд.",
+     "de": "Achtung! Das Einsteigen auf den Zug beginnt."
+    }
+   },
+   {
+    "schritt": "gleis",
+    "text": "Мы ждём по́езд …",
+    "de": "Wir warten auf Bahnsteig 3 auf den Zug.",
+    "richtig": {
+     "text": "на тре́тьей платфо́рме.",
+     "de": "auf Bahnsteig 3",
+     "satz": "Мы ждём по́езд на тре́тьей платфо́рме.",
+     "erklaerung": "Präpositiv, denn: wo? на + Präpositiv. Weiblich: тре́тья → тре́тьей, -а → -е: на тре́тьей платфо́рме."
+    },
+    "falsch": [
+     {
+      "text": "на тре́тью платфо́рму.",
+      "de": "auf Bahnsteig 3 (wohin?)",
+      "hinweis": "на тре́тью платфо́рму heißt „auf den Bahnsteig“ (wohin?). Warten tut man an einem Ort: wo? → на тре́тьей платфо́рме."
+     },
+     {
+      "text": "на тре́тьей платфо́рмы.",
+      "de": "auf Bahnsteig 3",
+      "hinweis": "платфо́рмы ist Genitiv. Nach на (wo?) steht der Präpositiv: на тре́тьей платфо́рме."
+     },
+     {
+      "text": "в тре́тьей платфо́рме.",
+      "de": "im Bahnsteig 3",
+      "hinweis": "платфо́рма ist ein на-Wort (man steht darauf): на тре́тьей платфо́рме."
+     }
+    ]
+   },
+   {
+    "schritt": "gleis",
+    "text": "— С како́го пути́ отправля́ется наш по́езд? — …",
+    "de": "— Von welchem Gleis fährt unser Zug ab? — Gleis drei.",
+    "richtig": {
+     "text": "Тре́тий путь.",
+     "de": "Gleis drei",
+     "satz": "— С како́го пути́ отправля́ется наш по́езд? — Тре́тий путь.",
+     "erklaerung": "Nominativ, denn die kurze Antwort nennt nur das Gleis, ohne Präposition: тре́тий путь. Der ganze Satz wäre: с тре́тьего пути́."
+    },
+    "falsch": [
+     {
+      "text": "Тре́тьем пути́.",
+      "de": "auf Gleis drei",
+      "hinweis": "тре́тьем пути́ ist Präpositiv und braucht на davor. Ohne Präposition steht der Nominativ: тре́тий путь."
+     },
+     {
+      "text": "Тре́тьего путя́.",
+      "de": "von Gleis drei",
+      "hinweis": "путь ist unregelmäßig (Genitiv пути́), und ohne с steht der Nominativ: тре́тий путь."
+     }
+    ],
+    "anzeige": {
+     "art": "tafel",
+     "zeit": "10:25",
+     "nr": "102",
+     "ziel": "КАЗАНЬ",
+     "weg": 3,
+     "status": "ПО РАСПИСАНИЮ"
+    }
+   },
+   {
+    "schritt": "zeit",
+    "text": "По́езд в Москву́ отправля́ется …",
+    "de": "Der Zug nach Moskau fährt um 08:15 Uhr ab.",
+    "richtig": {
+     "text": "в во́семь пятна́дцать.",
+     "de": "um 08:15 Uhr",
+     "satz": "По́езд в Москву́ отправля́ется в во́семь пятна́дцать.",
+     "erklaerung": "Akkusativ, denn: wann? „Um … Uhr“ = в + Akkusativ. Die Zahlen bleiben dabei wie im Nominativ: в во́семь пятна́дцать."
+    },
+    "falsch": [
+     {
+      "text": "во́семь пятна́дцать.",
+      "de": "08:15 (ohne „um“)",
+      "hinweis": "„Um … Uhr“ braucht в: в во́семь пятна́дцать."
+     },
+     {
+      "text": "на во́семь пятна́дцать.",
+      "de": "für 08:15 Uhr",
+      "hinweis": "на + Zeit heißt „für“ (биле́т на за́втра). „Um … Uhr“ heißt в: в во́семь пятна́дцать."
+     },
+     {
+      "text": "че́рез во́семь пятна́дцать.",
+      "de": "in 08:15 (als Zeitspanne)",
+      "hinweis": "че́рез heißt „in …“ nach Ablauf einer Zeitspanne (че́рез пять мину́т). Eine Uhrzeit: в во́семь пятна́дцать."
+     }
+    ],
+    "anzeige": {
+     "art": "uhr",
+     "zeit": "08:15"
+    }
+   },
+   {
+    "schritt": "zeit",
+    "text": "По́езд в Санкт-Петербу́рг отправля́ется …",
+    "de": "Der Zug nach St. Petersburg fährt um 09:40 Uhr ab.",
+    "richtig": {
+     "text": "в де́вять со́рок.",
+     "de": "um 09:40 Uhr",
+     "satz": "По́езд в Санкт-Петербу́рг отправля́ется в де́вять со́рок.",
+     "erklaerung": "Akkusativ, denn: wann? „Um … Uhr“ = в + Akkusativ. Die Zahlen bleiben dabei wie im Nominativ: в де́вять со́рок."
+    },
+    "falsch": [
+     {
+      "text": "де́вять со́рок.",
+      "de": "09:40 (ohne „um“)",
+      "hinweis": "„Um … Uhr“ braucht в: в де́вять со́рок."
+     },
+     {
+      "text": "на де́вять со́рок.",
+      "de": "für 09:40 Uhr",
+      "hinweis": "на + Zeit heißt „für“ (биле́т на за́втра). „Um … Uhr“ heißt в: в де́вять со́рок."
+     },
+     {
+      "text": "че́рез де́вять со́рок.",
+      "de": "in 09:40 (als Zeitspanne)",
+      "hinweis": "че́рез heißt „in …“ nach Ablauf einer Zeitspanne (че́рез пять мину́т). Eine Uhrzeit: в де́вять со́рок."
+     }
+    ],
+    "anzeige": {
+     "art": "uhr",
+     "zeit": "09:40"
+    }
+   },
+   {
+    "schritt": "zeit",
+    "text": "По́езд в Каза́нь отправля́ется …",
+    "de": "Der Zug nach Kasan fährt um 10:25 Uhr ab.",
+    "richtig": {
+     "text": "в де́сять два́дцать пять.",
+     "de": "um 10:25 Uhr",
+     "satz": "По́езд в Каза́нь отправля́ется в де́сять два́дцать пять.",
+     "erklaerung": "Akkusativ, denn: wann? „Um … Uhr“ = в + Akkusativ. Die Zahlen bleiben dabei wie im Nominativ: в де́сять два́дцать пять."
+    },
+    "falsch": [
+     {
+      "text": "де́сять два́дцать пять.",
+      "de": "10:25 (ohne „um“)",
+      "hinweis": "„Um … Uhr“ braucht в: в де́сять два́дцать пять."
+     },
+     {
+      "text": "на де́сять два́дцать пять.",
+      "de": "für 10:25 Uhr",
+      "hinweis": "на + Zeit heißt „für“ (биле́т на за́втра). „Um … Uhr“ heißt в: в де́сять два́дцать пять."
+     },
+     {
+      "text": "че́рез де́сять два́дцать пять.",
+      "de": "in 10:25 (als Zeitspanne)",
+      "hinweis": "че́рез heißt „in …“ nach Ablauf einer Zeitspanne (че́рез пять мину́т). Eine Uhrzeit: в де́сять два́дцать пять."
+     }
+    ],
+    "anzeige": {
+     "art": "uhr",
+     "zeit": "10:25"
+    }
+   },
+   {
+    "schritt": "zeit",
+    "text": "По́езд в Ни́жний Но́вгород отправля́ется …",
+    "de": "Der Zug nach Nischni Nowgorod fährt um 14:05 Uhr ab.",
+    "richtig": {
+     "text": "в четы́рнадцать ноль пять.",
+     "de": "um 14:05 Uhr",
+     "satz": "По́езд в Ни́жний Но́вгород отправля́ется в четы́рнадцать ноль пять.",
+     "erklaerung": "Akkusativ, denn: wann? „Um … Uhr“ = в + Akkusativ. Die Zahlen bleiben dabei wie im Nominativ: в четы́рнадцать ноль пять."
+    },
+    "falsch": [
+     {
+      "text": "четы́рнадцать ноль пять.",
+      "de": "14:05 (ohne „um“)",
+      "hinweis": "„Um … Uhr“ braucht в: в четы́рнадцать ноль пять."
+     },
+     {
+      "text": "на четы́рнадцать ноль пять.",
+      "de": "für 14:05 Uhr",
+      "hinweis": "на + Zeit heißt „für“ (биле́т на за́втра). „Um … Uhr“ heißt в: в четы́рнадцать ноль пять."
+     },
+     {
+      "text": "че́рез четы́рнадцать ноль пять.",
+      "de": "in 14:05 (als Zeitspanne)",
+      "hinweis": "че́рез heißt „in …“ nach Ablauf einer Zeitspanne (че́рез пять мину́т). Eine Uhrzeit: в четы́рнадцать ноль пять."
+     }
+    ],
+    "anzeige": {
+     "art": "uhr",
+     "zeit": "14:05"
+    }
+   },
+   {
+    "schritt": "zeit",
+    "text": "По́езд в Яросла́вль отправля́ется …",
+    "de": "Der Zug nach Jaroslawl fährt um 16:30 Uhr ab.",
+    "richtig": {
+     "text": "в шестна́дцать три́дцать.",
+     "de": "um 16:30 Uhr",
+     "satz": "По́езд в Яросла́вль отправля́ется в шестна́дцать три́дцать.",
+     "erklaerung": "Akkusativ, denn: wann? „Um … Uhr“ = в + Akkusativ. Die Zahlen bleiben dabei wie im Nominativ: в шестна́дцать три́дцать."
+    },
+    "falsch": [
+     {
+      "text": "шестна́дцать три́дцать.",
+      "de": "16:30 (ohne „um“)",
+      "hinweis": "„Um … Uhr“ braucht в: в шестна́дцать три́дцать."
+     },
+     {
+      "text": "на шестна́дцать три́дцать.",
+      "de": "für 16:30 Uhr",
+      "hinweis": "на + Zeit heißt „für“ (биле́т на за́втра). „Um … Uhr“ heißt в: в шестна́дцать три́дцать."
+     },
+     {
+      "text": "че́рез шестна́дцать три́дцать.",
+      "de": "in 16:30 (als Zeitspanne)",
+      "hinweis": "че́рез heißt „in …“ nach Ablauf einer Zeitspanne (че́рез пять мину́т). Eine Uhrzeit: в шестна́дцать три́дцать."
+     }
+    ],
+    "anzeige": {
+     "art": "uhr",
+     "zeit": "16:30"
+    }
+   },
+   {
+    "schritt": "zeit",
+    "text": "По́езд в Екатеринбу́рг отправля́ется …",
+    "de": "Der Zug nach Jekaterinburg fährt um 21:10 Uhr ab.",
+    "richtig": {
+     "text": "в два́дцать оди́н де́сять.",
+     "de": "um 21:10 Uhr",
+     "satz": "По́езд в Екатеринбу́рг отправля́ется в два́дцать оди́н де́сять.",
+     "erklaerung": "Akkusativ, denn: wann? „Um … Uhr“ = в + Akkusativ. Die Zahlen bleiben dabei wie im Nominativ: в два́дцать оди́н де́сять."
+    },
+    "falsch": [
+     {
+      "text": "два́дцать оди́н де́сять.",
+      "de": "21:10 (ohne „um“)",
+      "hinweis": "„Um … Uhr“ braucht в: в два́дцать оди́н де́сять."
+     },
+     {
+      "text": "на два́дцать оди́н де́сять.",
+      "de": "für 21:10 Uhr",
+      "hinweis": "на + Zeit heißt „für“ (биле́т на за́втра). „Um … Uhr“ heißt в: в два́дцать оди́н де́сять."
+     },
+     {
+      "text": "че́рез два́дцать оди́н де́сять.",
+      "de": "in 21:10 (als Zeitspanne)",
+      "hinweis": "че́рез heißt „in …“ nach Ablauf einer Zeitspanne (че́рез пять мину́т). Eine Uhrzeit: в два́дцать оди́н де́сять."
+     }
+    ],
+    "anzeige": {
+     "art": "uhr",
+     "zeit": "21:10"
+    }
+   },
+   {
+    "schritt": "zeit",
+    "text": "Ка́сса открыва́ется … утра́.",
+    "de": "Die Kasse öffnet um 7 Uhr morgens.",
+    "richtig": {
+     "text": "в семь часо́в",
+     "de": "um 7 Uhr",
+     "satz": "Ка́сса открыва́ется в семь часо́в утра́.",
+     "erklaerung": "Akkusativ, denn: wann? „Um … Uhr“ = в + Akkusativ. Ab 5 steht час im Genitiv Plural: часо́в."
+    },
+    "falsch": [
+     {
+      "text": "в семь часа́",
+      "de": "um 7 Uhr",
+      "hinweis": "часа́ steht nur nach 2, 3, 4. Ab 5: часо́в."
+     },
+     {
+      "text": "в семь час",
+      "de": "um 7 Uhr",
+      "hinweis": "Ab 5 steht der Genitiv Plural: часо́в."
+     },
+     {
+      "text": "на семь часо́в",
+      "de": "für 7 Uhr",
+      "hinweis": "„Um … Uhr“ heißt в, nicht на: в семь часо́в."
+     }
+    ],
+    "anzeige": {
+     "art": "uhr",
+     "zeit": "07:00"
+    }
+   },
+   {
+    "schritt": "zeit",
+    "text": "Пе́рвая электри́чка отправля́ется … утра́.",
+    "de": "Die erste S-Bahn fährt um 5 Uhr morgens ab.",
+    "richtig": {
+     "text": "в пять часо́в",
+     "de": "um 5 Uhr",
+     "satz": "Пе́рвая электри́чка отправля́ется в пять часо́в утра́.",
+     "erklaerung": "Akkusativ, denn: wann? „Um … Uhr“ = в + Akkusativ. Ab 5 steht час im Genitiv Plural: часо́в."
+    },
+    "falsch": [
+     {
+      "text": "в пять часа́",
+      "de": "um 5 Uhr",
+      "hinweis": "часа́ steht nur nach 2, 3, 4. Ab 5: часо́в."
+     },
+     {
+      "text": "в пять час",
+      "de": "um 5 Uhr",
+      "hinweis": "Ab 5 steht der Genitiv Plural: часо́в."
+     },
+     {
+      "text": "на пять часо́в",
+      "de": "für 5 Uhr",
+      "hinweis": "„Um … Uhr“ heißt в, nicht на: в пять часо́в."
+     }
+    ],
+    "anzeige": {
+     "art": "uhr",
+     "zeit": "05:00"
+    }
+   },
+   {
+    "schritt": "zeit",
+    "text": "По́езд прибыва́ет … но́чи.",
+    "de": "Der Zug kommt um ein Uhr nachts an.",
+    "richtig": {
+     "text": "в час",
+     "de": "um ein Uhr",
+     "satz": "По́езд прибыва́ет в час но́чи.",
+     "erklaerung": "Akkusativ, denn: wann? „Um … Uhr“ = в + Akkusativ. Bei 1 Uhr sagt man nur в час – das оди́н fällt weg."
+    },
+    "falsch": [
+     {
+      "text": "в оди́н часа́",
+      "de": "um ein Uhr",
+      "hinweis": "Nach 1 bleibt час im Singular, und meist fällt оди́н weg: в час."
+     },
+     {
+      "text": "час",
+      "de": "um ein Uhr",
+      "hinweis": "Ohne в fehlt das „um“. Uhrzeit: в + Akkusativ – в час."
+     },
+     {
+      "text": "на час",
+      "de": "für ein Uhr",
+      "hinweis": "„Um … Uhr“ heißt в, nicht на: в час."
+     }
+    ],
+    "anzeige": {
+     "art": "uhr",
+     "zeit": "01:00"
+    }
+   },
+   {
+    "schritt": "zeit",
+    "text": "По́езд прибыва́ет … но́чи.",
+    "de": "Der Zug kommt um 2 Uhr nachts an.",
+    "richtig": {
+     "text": "в два часа́",
+     "de": "um 2 Uhr",
+     "satz": "По́езд прибыва́ет в два часа́ но́чи.",
+     "erklaerung": "Akkusativ, denn: wann? „Um … Uhr“ = в + Akkusativ. Nach 2, 3, 4 steht час im Genitiv Singular: часа́."
+    },
+    "falsch": [
+     {
+      "text": "в два часо́в",
+      "de": "um 2 Uhr",
+      "hinweis": "часо́в steht ab 5. Nach 2, 3, 4: часа́."
+     },
+     {
+      "text": "в два час",
+      "de": "um 2 Uhr",
+      "hinweis": "Nach 2, 3, 4 steht der Genitiv Singular: часа́."
+     },
+     {
+      "text": "на два часа́",
+      "de": "für 2 Uhr",
+      "hinweis": "„Um … Uhr“ heißt в, nicht на: в два часа́."
+     }
+    ],
+    "anzeige": {
+     "art": "uhr",
+     "zeit": "02:00"
+    }
+   },
+   {
+    "schritt": "zeit",
+    "text": "По́езд прибыва́ет … утра́.",
+    "de": "Der Zug kommt um 4 Uhr morgens an.",
+    "richtig": {
+     "text": "в четы́ре часа́",
+     "de": "um 4 Uhr",
+     "satz": "По́езд прибыва́ет в четы́ре часа́ утра́.",
+     "erklaerung": "Akkusativ, denn: wann? „Um … Uhr“ = в + Akkusativ. Nach 2, 3, 4 steht час im Genitiv Singular: часа́."
+    },
+    "falsch": [
+     {
+      "text": "в четы́ре часо́в",
+      "de": "um 4 Uhr",
+      "hinweis": "часо́в steht ab 5. Nach 2, 3, 4: часа́."
+     },
+     {
+      "text": "в четы́ре час",
+      "de": "um 4 Uhr",
+      "hinweis": "Nach 2, 3, 4 steht der Genitiv Singular: часа́."
+     },
+     {
+      "text": "на четы́ре часа́",
+      "de": "für 4 Uhr",
+      "hinweis": "„Um … Uhr“ heißt в, nicht на: в четы́ре часа́."
+     }
+    ],
+    "anzeige": {
+     "art": "uhr",
+     "zeit": "04:00"
+    }
+   },
+   {
+    "schritt": "zeit",
+    "text": "Ка́сса закрыва́ется ….",
+    "de": "Die Kasse schließt um 21 Uhr.",
+    "richtig": {
+     "text": "в два́дцать оди́н час",
+     "de": "um 21 Uhr",
+     "satz": "Ка́сса закрыва́ется в два́дцать оди́н час.",
+     "erklaerung": "Akkusativ, denn: wann? „Um … Uhr“ = в + Akkusativ. Es zählt die letzte Zahl: …оди́н → час bleibt im Singular."
+    },
+    "falsch": [
+     {
+      "text": "в два́дцать оди́н часо́в",
+      "de": "um 21 Uhr",
+      "hinweis": "Endet die Zahl auf оди́н, bleibt час im Singular: два́дцать оди́н час."
+     },
+     {
+      "text": "в два́дцать оди́н часа́",
+      "de": "um 21 Uhr",
+      "hinweis": "Endet die Zahl auf оди́н, bleibt час im Singular (nicht Genitiv): два́дцать оди́н час."
+     },
+     {
+      "text": "на два́дцать оди́н час",
+      "de": "für 21 Uhr",
+      "hinweis": "„Um … Uhr“ heißt в, nicht на: в два́дцать оди́н час."
+     }
+    ],
+    "anzeige": {
+     "art": "uhr",
+     "zeit": "21:00"
+    }
+   },
+   {
+    "schritt": "zeit",
+    "text": "Ка́сса закрыва́ется ….",
+    "de": "Die Kasse schließt um 22 Uhr.",
+    "richtig": {
+     "text": "в два́дцать два часа́",
+     "de": "um 22 Uhr",
+     "satz": "Ка́сса закрыва́ется в два́дцать два часа́.",
+     "erklaerung": "Akkusativ, denn: wann? „Um … Uhr“ = в + Akkusativ. Es zählt die letzte Zahl: …два → Genitiv Singular часа́."
+    },
+    "falsch": [
+     {
+      "text": "в два́дцать два часо́в",
+      "de": "um 22 Uhr",
+      "hinweis": "Es zählt die letzte Zahl (два): часа́, nicht часо́в."
+     },
+     {
+      "text": "в два́дцать два час",
+      "de": "um 22 Uhr",
+      "hinweis": "Nach …2 steht der Genitiv Singular: часа́."
+     },
+     {
+      "text": "на два́дцать два часа́",
+      "de": "für 22 Uhr",
+      "hinweis": "„Um … Uhr“ heißt в, nicht на: в два́дцать два часа́."
+     }
+    ],
+    "anzeige": {
+     "art": "uhr",
+     "zeit": "22:00"
+    }
+   },
+   {
+    "schritt": "zeit",
+    "text": "Буфе́т закрыва́ется ….",
+    "de": "Das Büfett schließt um 23 Uhr.",
+    "richtig": {
+     "text": "в два́дцать три часа́",
+     "de": "um 23 Uhr",
+     "satz": "Буфе́т закрыва́ется в два́дцать три часа́.",
+     "erklaerung": "Akkusativ, denn: wann? „Um … Uhr“ = в + Akkusativ. Es zählt die letzte Zahl: …три → Genitiv Singular часа́."
+    },
+    "falsch": [
+     {
+      "text": "в два́дцать три часо́в",
+      "de": "um 23 Uhr",
+      "hinweis": "Es zählt die letzte Zahl (три): часа́, nicht часо́в."
+     },
+     {
+      "text": "в два́дцать три час",
+      "de": "um 23 Uhr",
+      "hinweis": "Nach …3 steht der Genitiv Singular: часа́."
+     },
+     {
+      "text": "на два́дцать три часа́",
+      "de": "für 23 Uhr",
+      "hinweis": "„Um … Uhr“ heißt в, nicht на: в два́дцать три часа́."
+     }
+    ],
+    "anzeige": {
+     "art": "uhr",
+     "zeit": "23:00"
+    }
+   },
+   {
+    "schritt": "zeit",
+    "text": "По́езд отправля́ется че́рез …",
+    "de": "Der Zug fährt in 1 Minute ab.",
+    "richtig": {
+     "text": "одну́ мину́ту.",
+     "de": "in 1 Minute",
+     "satz": "По́езд отправля́ется че́рез одну́ мину́ту.",
+     "erklaerung": "Akkusativ, denn: че́рез + Akkusativ = „in …“ (nach Ablauf von). мину́та ist weiblich: одна́ мину́та → Akkusativ одну́ мину́ту."
+    },
+    "falsch": [
+     {
+      "text": "одна́ мину́та.",
+      "de": "in 1 Minute",
+      "hinweis": "Nach на / че́рез steht der Akkusativ: одна́ мину́та → одну́ мину́ту."
+     },
+     {
+      "text": "одну́ мину́т.",
+      "de": "in 1 Minute",
+      "hinweis": "Nach 1 bleibt мину́та im Singular: одну́ мину́ту."
+     }
+    ]
+   },
+   {
+    "schritt": "zeit",
+    "text": "По́езд отправля́ется че́рез …",
+    "de": "Der Zug fährt in 2 Minuten ab.",
+    "richtig": {
+     "text": "две мину́ты.",
+     "de": "in 2 Minuten",
+     "satz": "По́езд отправля́ется че́рез две мину́ты.",
+     "erklaerung": "Akkusativ, denn: че́рез + Akkusativ = „in …“ (nach Ablauf von). Nach 2, 3, 4 steht der Genitiv Singular; мину́та ist weiblich, also две: две мину́ты."
+    },
+    "falsch": [
+     {
+      "text": "два мину́ты.",
+      "de": "in 2 Minuten",
+      "hinweis": "мину́та ist weiblich: „zwei“ heißt hier две, nicht два."
+     },
+     {
+      "text": "две мину́т.",
+      "de": "in 2 Minuten",
+      "hinweis": "Nach 2, 3, 4 steht der Genitiv Singular: две мину́ты."
+     }
+    ]
+   },
+   {
+    "schritt": "zeit",
+    "text": "По́езд отправля́ется че́рез …",
+    "de": "Der Zug fährt in 5 Minuten ab.",
+    "richtig": {
+     "text": "пять мину́т.",
+     "de": "in 5 Minuten",
+     "satz": "По́езд отправля́ется че́рез пять мину́т.",
+     "erklaerung": "Akkusativ, denn: че́рез + Akkusativ = „in …“ (nach Ablauf von). Ab 5 steht der Genitiv Plural: пять мину́т."
+    },
+    "falsch": [
+     {
+      "text": "пять мину́ты.",
+      "de": "in 5 Minuten",
+      "hinweis": "Ab 5 steht der Genitiv Plural: пять мину́т."
+     },
+     {
+      "text": "пять мину́ту.",
+      "de": "in 5 Minuten",
+      "hinweis": "Ab 5 steht der Genitiv Plural: пять мину́т."
+     }
+    ]
+   },
+   {
+    "schritt": "zeit",
+    "text": "По́езд отправля́ется че́рез …",
+    "de": "Der Zug fährt in 10 Minuten ab.",
+    "richtig": {
+     "text": "де́сять мину́т.",
+     "de": "in 10 Minuten",
+     "satz": "По́езд отправля́ется че́рез де́сять мину́т.",
+     "erklaerung": "Akkusativ, denn: че́рез + Akkusativ = „in …“ (nach Ablauf von). Ab 5 steht der Genitiv Plural: де́сять мину́т."
+    },
+    "falsch": [
+     {
+      "text": "де́сять мину́ты.",
+      "de": "in 10 Minuten",
+      "hinweis": "Ab 5 steht der Genitiv Plural: де́сять мину́т."
+     },
+     {
+      "text": "де́сять мину́та.",
+      "de": "in 10 Minuten",
+      "hinweis": "Ab 5 steht der Genitiv Plural: де́сять мину́т."
+     }
+    ]
+   },
+   {
+    "schritt": "zeit",
+    "text": "По́езд отправля́ется че́рез …",
+    "de": "Der Zug fährt in 15 Minuten ab.",
+    "richtig": {
+     "text": "пятна́дцать мину́т.",
+     "de": "in 15 Minuten",
+     "satz": "По́езд отправля́ется че́рез пятна́дцать мину́т.",
+     "erklaerung": "Akkusativ, denn: че́рез + Akkusativ = „in …“ (nach Ablauf von). 11 bis 19 gehen wie ab 5: Genitiv Plural – пятна́дцать мину́т."
+    },
+    "falsch": [
+     {
+      "text": "пятна́дцать мину́ты.",
+      "de": "in 15 Minuten",
+      "hinweis": "11 bis 19 gehen wie ab 5: Genitiv Plural – пятна́дцать мину́т."
+     },
+     {
+      "text": "пятна́дцать мину́ту.",
+      "de": "in 15 Minuten",
+      "hinweis": "11 bis 19 gehen wie ab 5: Genitiv Plural – пятна́дцать мину́т."
+     }
+    ]
+   },
+   {
+    "schritt": "zeit",
+    "text": "По́езд отправля́ется че́рез …",
+    "de": "Der Zug fährt in 22 Minuten ab.",
+    "richtig": {
+     "text": "два́дцать две мину́ты.",
+     "de": "in 22 Minuten",
+     "satz": "По́езд отправля́ется че́рез два́дцать две мину́ты.",
+     "erklaerung": "Akkusativ, denn: че́рез + Akkusativ = „in …“ (nach Ablauf von). Es zählt die letzte Zahl: …две → Genitiv Singular мину́ты."
+    },
+    "falsch": [
+     {
+      "text": "два́дцать две мину́т.",
+      "de": "in 22 Minuten",
+      "hinweis": "Es zählt die letzte Zahl: …две → Genitiv Singular мину́ты."
+     },
+     {
+      "text": "два́дцать два мину́ты.",
+      "de": "in 22 Minuten",
+      "hinweis": "мину́та ist weiblich: …две, nicht …два."
+     }
+    ]
+   },
+   {
+    "schritt": "zeit",
+    "text": "Ка́сса рабо́тает … до десяти́ ве́чера.",
+    "de": "Die Kasse ist von 7 Uhr morgens bis 10 Uhr abends geöffnet.",
+    "richtig": {
+     "text": "с семи́ утра́",
+     "de": "von 7 Uhr morgens",
+     "satz": "Ка́сса рабо́тает с семи́ утра́ до десяти́ ве́чера.",
+     "erklaerung": "Genitiv, denn: ab wann? с + Genitiv. Auch die Zahl steht im Genitiv: семь → семи́. Das Gegenstück до („bis“) braucht ebenfalls den Genitiv: до десяти́."
+    },
+    "falsch": [
+     {
+      "text": "с семь утра́",
+      "de": "ab 7 Uhr morgens",
+      "hinweis": "Nach с steht der Genitiv – auch die Zahl ändert sich: семь → семи́."
+     },
+     {
+      "text": "в семь утра́",
+      "de": "um 7 Uhr morgens",
+      "hinweis": "в семь heißt „um 7 Uhr“ (ein Zeitpunkt). Für „von … bis …“ braucht man с + Genitiv: с семи́ утра́."
+     },
+     {
+      "text": "к семи́ утра́",
+      "de": "gegen 7 Uhr morgens",
+      "hinweis": "к + Dativ heißt „(bis) gegen / zu“ einem Zeitpunkt. „Ab 7 Uhr“ heißt с + Genitiv: с семи́ утра́."
+     }
+    ],
+    "anzeige": {
+     "art": "schild",
+     "zeilen": [
+      "КАССА",
+      "07:00 – 22:00"
+     ]
+    }
+   },
+   {
+    "schritt": "zeit",
+    "text": "Ка́сса рабо́тает … до девяти́ ве́чера.",
+    "de": "Die Kasse ist von 8 Uhr morgens bis 9 Uhr abends geöffnet.",
+    "richtig": {
+     "text": "с восьми́ утра́",
+     "de": "von 8 Uhr morgens",
+     "satz": "Ка́сса рабо́тает с восьми́ утра́ до девяти́ ве́чера.",
+     "erklaerung": "Genitiv, denn: ab wann? с + Genitiv. Auch die Zahl steht im Genitiv: во́семь → восьми́. Das Gegenstück до („bis“) braucht ebenfalls den Genitiv: до девяти́."
+    },
+    "falsch": [
+     {
+      "text": "с во́семь утра́",
+      "de": "ab 8 Uhr morgens",
+      "hinweis": "Nach с steht der Genitiv – auch die Zahl ändert sich: во́семь → восьми́."
+     },
+     {
+      "text": "в во́семь утра́",
+      "de": "um 8 Uhr morgens",
+      "hinweis": "в во́семь heißt „um 8 Uhr“ (ein Zeitpunkt). Für „von … bis …“ braucht man с + Genitiv: с восьми́ утра́."
+     },
+     {
+      "text": "к восьми́ утра́",
+      "de": "gegen 8 Uhr morgens",
+      "hinweis": "к + Dativ heißt „(bis) gegen / zu“ einem Zeitpunkt. „Ab 8 Uhr“ heißt с + Genitiv: с восьми́ утра́."
+     }
+    ],
+    "anzeige": {
+     "art": "schild",
+     "zeilen": [
+      "КАССА",
+      "08:00 – 21:00"
+     ]
+    }
+   },
+   {
+    "schritt": "zeit",
+    "text": "Ка́сса рабо́тает … до оди́ннадцати ве́чера.",
+    "de": "Die Kasse ist von 6 Uhr morgens bis 11 Uhr abends geöffnet.",
+    "richtig": {
+     "text": "с шести́ утра́",
+     "de": "von 6 Uhr morgens",
+     "satz": "Ка́сса рабо́тает с шести́ утра́ до оди́ннадцати ве́чера.",
+     "erklaerung": "Genitiv, denn: ab wann? с + Genitiv. Auch die Zahl steht im Genitiv: шесть → шести́. Das Gegenstück до („bis“) braucht ebenfalls den Genitiv: до оди́ннадцати."
+    },
+    "falsch": [
+     {
+      "text": "с шесть утра́",
+      "de": "ab 6 Uhr morgens",
+      "hinweis": "Nach с steht der Genitiv – auch die Zahl ändert sich: шесть → шести́."
+     },
+     {
+      "text": "в шесть утра́",
+      "de": "um 6 Uhr morgens",
+      "hinweis": "в шесть heißt „um 6 Uhr“ (ein Zeitpunkt). Für „von … bis …“ braucht man с + Genitiv: с шести́ утра́."
+     },
+     {
+      "text": "к шести́ утра́",
+      "de": "gegen 6 Uhr morgens",
+      "hinweis": "к + Dativ heißt „(bis) gegen / zu“ einem Zeitpunkt. „Ab 6 Uhr“ heißt с + Genitiv: с шести́ утра́."
+     }
+    ],
+    "anzeige": {
+     "art": "schild",
+     "zeilen": [
+      "КАССА",
+      "06:00 – 23:00"
+     ]
+    }
+   },
+   {
+    "schritt": "zeit",
+    "text": "Переры́в …",
+    "de": "Pause von 2 bis 3 Uhr.",
+    "richtig": {
+     "text": "с двух до трёх.",
+     "de": "von 2 bis 3",
+     "satz": "Переры́в с двух до трёх.",
+     "erklaerung": "Genitiv, denn: von wann bis wann? с + Genitiv … до + Genitiv. Die Zahlen stehen im Genitiv: два → двух, три → трёх."
+    },
+    "falsch": [
+     {
+      "text": "с два до три.",
+      "de": "von 2 bis 3",
+      "hinweis": "Nach с und до stehen auch die Zahlen im Genitiv: с двух до трёх."
+     },
+     {
+      "text": "в два до три.",
+      "de": "um 2 bis 3",
+      "hinweis": "в два heißt „um 2“ (ein Zeitpunkt). Für eine Zeitspanne: с двух до трёх."
+     },
+     {
+      "text": "че́рез два до трёх.",
+      "de": "in zwei, bis drei",
+      "hinweis": "че́рез + Akkusativ heißt „in …“ (nach Ablauf einer Zeitspanne). Für „von … bis …“: с двух до трёх."
+     }
+    ],
+    "anzeige": {
+     "art": "schild",
+     "zeilen": [
+      "ПЕРЕРЫВ",
+      "14:00 – 15:00"
+     ]
+    }
+   },
+   {
+    "schritt": "zeit",
+    "text": "… оста́лось де́сять мину́т.",
+    "de": "Bis zur Abfahrt sind es noch zehn Minuten.",
+    "richtig": {
+     "text": "До отправле́ния",
+     "de": "bis zur Abfahrt",
+     "satz": "До отправле́ния оста́лось де́сять мину́т.",
+     "erklaerung": "Genitiv, denn: bis wann? до + Genitiv. Sächliche Wörter auf -ие bekommen -ия: отправле́ние → до отправле́ния."
+    },
+    "falsch": [
+     {
+      "text": "До отправле́ние",
+      "de": "bis zur Abfahrt",
+      "hinweis": "Nach до steht immer der Genitiv: отправле́ние → отправле́ния."
+     },
+     {
+      "text": "До отправле́нию",
+      "de": "bis zur Abfahrt",
+      "hinweis": "отправле́нию ist Dativ. до braucht den Genitiv: до отправле́ния."
+     }
+    ]
+   },
+   {
+    "schritt": "zeit",
+    "text": "… оста́лось де́сять мину́т.",
+    "de": "Bis zur Ankunft sind es noch zehn Minuten.",
+    "richtig": {
+     "text": "До прибы́тия",
+     "de": "bis zur Ankunft",
+     "satz": "До прибы́тия оста́лось де́сять мину́т.",
+     "erklaerung": "Genitiv, denn: bis wann? до + Genitiv. Sächliche Wörter auf -ие bekommen -ия: прибы́тие → до прибы́тия."
+    },
+    "falsch": [
+     {
+      "text": "До прибы́тие",
+      "de": "bis zur Ankunft",
+      "hinweis": "Nach до steht immer der Genitiv: прибы́тие → прибы́тия."
+     },
+     {
+      "text": "До прибы́тию",
+      "de": "bis zur Ankunft",
+      "hinweis": "прибы́тию ist Dativ. до braucht den Genitiv: до прибы́тия."
+     }
+    ]
+   },
+   {
+    "schritt": "spaet",
+    "text": "По́езд опа́здывает …",
+    "de": "Der Zug hat 5 Minuten Verspätung.",
+    "richtig": {
+     "text": "на пять мину́т.",
+     "de": "um 5 Minuten",
+     "satz": "По́езд опа́здывает на пять мину́т.",
+     "erklaerung": "Akkusativ, denn: um wie viel? опа́здывать на + Akkusativ. Ab 5 steht der Genitiv Plural: пять мину́т."
+    },
+    "falsch": [
+     {
+      "text": "на пять мину́ты.",
+      "de": "um 5 Minuten",
+      "hinweis": "Ab 5 steht der Genitiv Plural: пять мину́т."
+     },
+     {
+      "text": "в пять мину́т.",
+      "de": "in 5 Minuten",
+      "hinweis": "в steht bei Uhrzeiten („um … Uhr“). Wie viel Verspätung? → на + Akkusativ: на пять мину́т."
+     },
+     {
+      "text": "че́рез пять мину́т.",
+      "de": "in 5 Minuten",
+      "hinweis": "че́рез пять мину́т heißt „in 5 Minuten“ (dann geht es los). Die Verspätung selbst: на пять мину́т."
+     }
+    ],
+    "anzeige": {
+     "art": "tafel",
+     "zeit": "12:50",
+     "nr": "058",
+     "ziel": "СОЧИ",
+     "weg": 2,
+     "status": "ОПАЗДЫВАЕТ НА 5 МИН"
+    }
+   },
+   {
+    "schritt": "spaet",
+    "text": "По́езд заде́рживается …",
+    "de": "Der Zug verspätet sich um 10 Minuten.",
+    "richtig": {
+     "text": "на де́сять мину́т.",
+     "de": "um 10 Minuten",
+     "satz": "По́езд заде́рживается на де́сять мину́т.",
+     "erklaerung": "Akkusativ, denn: um wie viel? заде́рживаться на + Akkusativ. Ab 5 steht der Genitiv Plural: де́сять мину́т."
+    },
+    "falsch": [
+     {
+      "text": "на де́сять мину́ты.",
+      "de": "um 10 Minuten",
+      "hinweis": "Ab 5 steht der Genitiv Plural: де́сять мину́т."
+     },
+     {
+      "text": "в де́сять мину́т.",
+      "de": "in 10 Minuten",
+      "hinweis": "в steht bei Uhrzeiten („um … Uhr“). Wie viel Verspätung? → на + Akkusativ: на де́сять мину́т."
+     },
+     {
+      "text": "че́рез де́сять мину́т.",
+      "de": "in 10 Minuten",
+      "hinweis": "че́рез де́сять мину́т heißt „in 10 Minuten“ (dann geht es los). Die Verspätung selbst: на де́сять мину́т."
+     }
+    ],
+    "anzeige": {
+     "art": "tafel",
+     "zeit": "12:50",
+     "nr": "058",
+     "ziel": "СОЧИ",
+     "weg": 2,
+     "status": "ОПАЗДЫВАЕТ НА 10 МИН"
+    }
+   },
+   {
+    "schritt": "spaet",
+    "text": "По́езд опа́здывает …",
+    "de": "Der Zug hat 15 Minuten Verspätung.",
+    "richtig": {
+     "text": "на пятна́дцать мину́т.",
+     "de": "um 15 Minuten",
+     "satz": "По́езд опа́здывает на пятна́дцать мину́т.",
+     "erklaerung": "Akkusativ, denn: um wie viel? опа́здывать на + Akkusativ. 11 bis 19 gehen wie ab 5: Genitiv Plural – пятна́дцать мину́т."
+    },
+    "falsch": [
+     {
+      "text": "на пятна́дцать мину́ты.",
+      "de": "um 15 Minuten",
+      "hinweis": "11 bis 19 gehen wie ab 5: Genitiv Plural – пятна́дцать мину́т."
+     },
+     {
+      "text": "в пятна́дцать мину́т.",
+      "de": "in 15 Minuten",
+      "hinweis": "в steht bei Uhrzeiten („um … Uhr“). Wie viel Verspätung? → на + Akkusativ: на пятна́дцать мину́т."
+     },
+     {
+      "text": "че́рез пятна́дцать мину́т.",
+      "de": "in 15 Minuten",
+      "hinweis": "че́рез пятна́дцать мину́т heißt „in 15 Minuten“ (dann geht es los). Die Verspätung selbst: на пятна́дцать мину́т."
+     }
+    ],
+    "anzeige": {
+     "art": "tafel",
+     "zeit": "12:50",
+     "nr": "058",
+     "ziel": "СОЧИ",
+     "weg": 2,
+     "status": "ОПАЗДЫВАЕТ НА 15 МИН"
+    }
+   },
+   {
+    "schritt": "spaet",
+    "text": "По́езд заде́рживается …",
+    "de": "Der Zug verspätet sich um 20 Minuten.",
+    "richtig": {
+     "text": "на два́дцать мину́т.",
+     "de": "um 20 Minuten",
+     "satz": "По́езд заде́рживается на два́дцать мину́т.",
+     "erklaerung": "Akkusativ, denn: um wie viel? заде́рживаться на + Akkusativ. Bei 20 entscheidet die Null wie bei 5: Genitiv Plural – два́дцать мину́т."
+    },
+    "falsch": [
+     {
+      "text": "на два́дцать мину́ты.",
+      "de": "um 20 Minuten",
+      "hinweis": "Bei 20 entscheidet die Null wie bei 5: Genitiv Plural – два́дцать мину́т."
+     },
+     {
+      "text": "в два́дцать мину́т.",
+      "de": "in 20 Minuten",
+      "hinweis": "в steht bei Uhrzeiten („um … Uhr“). Wie viel Verspätung? → на + Akkusativ: на два́дцать мину́т."
+     },
+     {
+      "text": "че́рез два́дцать мину́т.",
+      "de": "in 20 Minuten",
+      "hinweis": "че́рез два́дцать мину́т heißt „in 20 Minuten“ (dann geht es los). Die Verspätung selbst: на два́дцать мину́т."
+     }
+    ],
+    "anzeige": {
+     "art": "tafel",
+     "zeit": "12:50",
+     "nr": "058",
+     "ziel": "СОЧИ",
+     "weg": 2,
+     "status": "ОПАЗДЫВАЕТ НА 20 МИН"
+    }
+   },
+   {
+    "schritt": "spaet",
+    "text": "По́езд опа́здывает …",
+    "de": "Der Zug hat 40 Minuten Verspätung.",
+    "richtig": {
+     "text": "на со́рок мину́т.",
+     "de": "um 40 Minuten",
+     "satz": "По́езд опа́здывает на со́рок мину́т.",
+     "erklaerung": "Akkusativ, denn: um wie viel? опа́здывать на + Akkusativ. Bei 40 entscheidet die Null wie bei 5: Genitiv Plural – со́рок мину́т."
+    },
+    "falsch": [
+     {
+      "text": "на со́рок мину́ты.",
+      "de": "um 40 Minuten",
+      "hinweis": "Bei 40 entscheidet die Null wie bei 5: Genitiv Plural – со́рок мину́т."
+     },
+     {
+      "text": "в со́рок мину́т.",
+      "de": "in 40 Minuten",
+      "hinweis": "в steht bei Uhrzeiten („um … Uhr“). Wie viel Verspätung? → на + Akkusativ: на со́рок мину́т."
+     },
+     {
+      "text": "че́рез со́рок мину́т.",
+      "de": "in 40 Minuten",
+      "hinweis": "че́рез со́рок мину́т heißt „in 40 Minuten“ (dann geht es los). Die Verspätung selbst: на со́рок мину́т."
+     }
+    ],
+    "anzeige": {
+     "art": "tafel",
+     "zeit": "12:50",
+     "nr": "058",
+     "ziel": "СОЧИ",
+     "weg": 2,
+     "status": "ОПАЗДЫВАЕТ НА 40 МИН"
+    }
+   },
+   {
+    "schritt": "spaet",
+    "text": "По́езд заде́рживается …",
+    "de": "Der Zug verspätet sich um 21 Minuten.",
+    "richtig": {
+     "text": "на два́дцать одну́ мину́ту.",
+     "de": "um 21 Minuten",
+     "satz": "По́езд заде́рживается на два́дцать одну́ мину́ту.",
+     "erklaerung": "Akkusativ, denn: um wie viel? заде́рживаться на + Akkusativ. Es zählt die letzte Zahl: …одну́ → мину́ту im Singular (Akkusativ)."
+    },
+    "falsch": [
+     {
+      "text": "на два́дцать одну́ мину́т.",
+      "de": "um 21 Minuten",
+      "hinweis": "Es zählt die letzte Zahl: …одну́ → мину́ту im Singular."
+     },
+     {
+      "text": "в два́дцать одну́ мину́ту.",
+      "de": "in 21 Minuten",
+      "hinweis": "в steht bei Uhrzeiten („um … Uhr“). Wie viel Verspätung? → на + Akkusativ: на два́дцать одну́ мину́ту."
+     },
+     {
+      "text": "че́рез два́дцать одну́ мину́ту.",
+      "de": "in 21 Minuten",
+      "hinweis": "че́рез два́дцать одну́ мину́ту heißt „in 21 Minuten“ (dann geht es los). Die Verspätung selbst: на два́дцать одну́ мину́ту."
+     }
+    ],
+    "anzeige": {
+     "art": "tafel",
+     "zeit": "12:50",
+     "nr": "058",
+     "ziel": "СОЧИ",
+     "weg": 2,
+     "status": "ОПАЗДЫВАЕТ НА 21 МИН"
+    }
+   },
+   {
+    "schritt": "spaet",
+    "text": "По́езд опа́здывает …",
+    "de": "Der Zug hat eine Stunde Verspätung.",
+    "richtig": {
+     "text": "на час.",
+     "de": "um einer Stunde",
+     "satz": "По́езд опа́здывает на час.",
+     "erklaerung": "Akkusativ, denn: um wie viel? опа́здывать на + Akkusativ. Eine Stunde: на час (ohne оди́н)."
+    },
+    "falsch": [
+     {
+      "text": "на одного́ ча́са.",
+      "de": "um einer Stunde",
+      "hinweis": "Nach на steht der Akkusativ: на час."
+     },
+     {
+      "text": "на часа́.",
+      "de": "um einer Stunde",
+      "hinweis": "Eine Stunde: на час (Akkusativ = Nominativ)."
+     },
+     {
+      "text": "в час.",
+      "de": "um ein Uhr",
+      "hinweis": "в час heißt „um ein Uhr“ (Uhrzeit). Die Verspätung: на час."
+     }
+    ]
+   },
+   {
+    "schritt": "spaet",
+    "text": "По́езд опа́здывает …",
+    "de": "Der Zug hat 2 Stunden Verspätung.",
+    "richtig": {
+     "text": "на два часа́.",
+     "de": "um 2 Stunden",
+     "satz": "По́езд опа́здывает на два часа́.",
+     "erklaerung": "Akkusativ, denn: um wie viel? опа́здывать на + Akkusativ. Nach 2, 3, 4 steht der Genitiv Singular: часа́."
+    },
+    "falsch": [
+     {
+      "text": "на два часо́в.",
+      "de": "um 2 Stunden",
+      "hinweis": "Nach 2, 3, 4: часа́ – на два часа́."
+     },
+     {
+      "text": "на два час.",
+      "de": "um 2 Stunden",
+      "hinweis": "Nach 2, 3, 4 steht der Genitiv Singular: часа́."
+     },
+     {
+      "text": "в два часа́.",
+      "de": "um 2 Uhr",
+      "hinweis": "в два часа́ heißt „um 2 Uhr“ (Uhrzeit). Die Verspätung: на два часа́."
+     }
+    ]
+   },
+   {
+    "schritt": "spaet",
+    "text": "По́езд опа́здывает …",
+    "de": "Der Zug hat 3 Stunden Verspätung.",
+    "richtig": {
+     "text": "на три часа́.",
+     "de": "um 3 Stunden",
+     "satz": "По́езд опа́здывает на три часа́.",
+     "erklaerung": "Akkusativ, denn: um wie viel? опа́здывать на + Akkusativ. Nach 2, 3, 4 steht der Genitiv Singular: часа́."
+    },
+    "falsch": [
+     {
+      "text": "на три часо́в.",
+      "de": "um 3 Stunden",
+      "hinweis": "Nach 2, 3, 4: часа́ – на три часа́."
+     },
+     {
+      "text": "на три ча́сом.",
+      "de": "um 3 Stunden",
+      "hinweis": "ча́сом ist Instrumental. Nach 3 steht часа́."
+     },
+     {
+      "text": "в три часа́.",
+      "de": "um 3 Uhr",
+      "hinweis": "в три часа́ heißt „um 3 Uhr“ (Uhrzeit). Die Verspätung: на три часа́."
+     }
+    ]
+   },
+   {
+    "schritt": "spaet",
+    "text": "По́езд опа́здывает …",
+    "de": "Der Zug hat 5 Stunden Verspätung.",
+    "richtig": {
+     "text": "на пять часо́в.",
+     "de": "um 5 Stunden",
+     "satz": "По́езд опа́здывает на пять часо́в.",
+     "erklaerung": "Akkusativ, denn: um wie viel? опа́здывать на + Akkusativ. Ab 5 steht der Genitiv Plural: часо́в."
+    },
+    "falsch": [
+     {
+      "text": "на пять часа́.",
+      "de": "um 5 Stunden",
+      "hinweis": "Ab 5 steht der Genitiv Plural: часо́в."
+     },
+     {
+      "text": "на пять час.",
+      "de": "um 5 Stunden",
+      "hinweis": "Ab 5 steht der Genitiv Plural: часо́в."
+     },
+     {
+      "text": "в пять часо́в.",
+      "de": "um 5 Uhr",
+      "hinweis": "в пять часо́в heißt „um 5 Uhr“ (Uhrzeit). Die Verspätung: на пять часо́в."
+     }
+    ]
+   },
+   {
+    "schritt": "spaet",
+    "text": "По́езд прибу́дет … на пятна́дцать мину́т.",
+    "de": "Der Zug kommt mit 15 Minuten Verspätung an.",
+    "richtig": {
+     "text": "с опозда́нием",
+     "de": "mit Verspätung",
+     "satz": "По́езд прибу́дет с опозда́нием на пятна́дцать мину́т.",
+     "erklaerung": "Instrumental, denn: mit was? с + Instrumental = mit. опозда́ние → с опозда́нием (sächlich: -ие → -ием). Wie viel? folgt mit на + Akkusativ."
+    },
+    "falsch": [
+     {
+      "text": "с опозда́ние",
+      "de": "mit Verspätung",
+      "hinweis": "Nach с („mit“) steht der Instrumental: с опозда́нием."
+     },
+     {
+      "text": "с опозда́ния",
+      "de": "seit der Verspätung",
+      "hinweis": "с + Genitiv heißt „von … ab“. „Mit“ = с + Instrumental: с опозда́нием."
+     },
+     {
+      "text": "в опозда́нии",
+      "de": "in der Verspätung",
+      "hinweis": "„Mit Verspätung“ heißt с опозда́нием (с + Instrumental)."
+     }
+    ]
+   },
+   {
+    "schritt": "spaet",
+    "text": "По́езд прибыва́ет …",
+    "de": "Der Zug kommt ohne Verspätung an.",
+    "richtig": {
+     "text": "без опозда́ния.",
+     "de": "ohne Verspätung",
+     "satz": "По́езд прибыва́ет без опозда́ния.",
+     "erklaerung": "Genitiv, denn: без („ohne“) + Genitiv. опозда́ние → без опозда́ния (sächlich: -ие → -ия)."
+    },
+    "falsch": [
+     {
+      "text": "без опозда́ние.",
+      "de": "ohne Verspätung",
+      "hinweis": "Nach без steht immer der Genitiv: без опозда́ния."
+     },
+     {
+      "text": "без опозда́нием.",
+      "de": "ohne Verspätung",
+      "hinweis": "опозда́нием ist Instrumental (с опозда́нием = mit Verspätung). без + Genitiv: без опозда́ния."
+     },
+     {
+      "text": "с опозда́нием.",
+      "de": "mit Verspätung",
+      "hinweis": "с опозда́нием heißt „mit Verspätung“. Gesucht ist „ohne“: без опозда́ния."
+     }
+    ]
+   },
+   {
+    "schritt": "spaet",
+    "text": "По́езд идёт …",
+    "de": "Der Zug fährt pünktlich (nach Fahrplan).",
+    "richtig": {
+     "text": "по расписа́нию.",
+     "de": "nach Fahrplan",
+     "satz": "По́езд идёт по расписа́нию.",
+     "erklaerung": "Dativ, denn: по + Dativ = nach, gemäß. расписа́ние → по расписа́нию (sächlich: -ие → -ию)."
+    },
+    "falsch": [
+     {
+      "text": "по расписа́ние.",
+      "de": "nach Fahrplan",
+      "hinweis": "Nach по („gemäß“) steht der Dativ: по расписа́нию."
+     },
+     {
+      "text": "по расписа́нии.",
+      "de": "nach Fahrplan",
+      "hinweis": "расписа́нии ist Präpositiv (в расписа́нии = im Fahrplan). по + Dativ: по расписа́нию."
+     },
+     {
+      "text": "в расписа́нии.",
+      "de": "im Fahrplan",
+      "hinweis": "в расписа́нии heißt „im Fahrplan“ (wo steht es?). Pünktlich fahren: идти́ по расписа́нию."
+     }
+    ],
+    "anzeige": {
+     "art": "tafel",
+     "zeit": "08:15",
+     "nr": "002",
+     "ziel": "МОСКВА",
+     "weg": 1,
+     "status": "ПО РАСПИСАНИЮ"
+    }
+   },
+   {
+    "schritt": "spaet",
+    "text": "Мы опозда́ли …",
+    "de": "Wir haben den Zug verpasst.",
+    "richtig": {
+     "text": "на по́езд.",
+     "de": "den Zug (verpasst)",
+     "satz": "Мы опозда́ли на по́езд.",
+     "erklaerung": "Akkusativ, denn: опозда́ть на + Akkusativ = zu spät kommen zu …, verpassen. по́езд ist eine Sache und bleibt gleich: на по́езд."
+    },
+    "falsch": [
+     {
+      "text": "на по́езде.",
+      "de": "mit dem Zug",
+      "hinweis": "на по́езде heißt „mit dem Zug“ (womit fahren?). Verpassen: опозда́ть на + Akkusativ – на по́езд."
+     },
+     {
+      "text": "в по́езд.",
+      "de": "in den Zug",
+      "hinweis": "в по́езд heißt „in den Zug (hinein)“. Zu spät kommen zu etwas: опозда́ть на по́езд."
+     },
+     {
+      "text": "по́езда.",
+      "de": "des Zuges",
+      "hinweis": "Ohne Präposition geht es nicht: опозда́ть на + Akkusativ – на по́езд."
+     }
+    ]
+   },
+   {
+    "schritt": "wagen",
+    "text": "Ва́ше ме́сто …",
+    "de": "Ihr Platz ist im 3. Wagen.",
+    "richtig": {
+     "text": "в тре́тьем ваго́не.",
+     "de": "im 3. Wagen",
+     "satz": "Ва́ше ме́сто в тре́тьем ваго́не.",
+     "erklaerung": "Präpositiv, denn: wo? в + Präpositiv. Die Ordnungszahl endet auf -ом/-ем, und ваго́н bekommt -е: в тре́тьем ваго́не."
+    },
+    "falsch": [
+     {
+      "text": "в тре́тий ваго́н.",
+      "de": "in den 3. Wagen",
+      "hinweis": "в тре́тий ваго́н antwortet auf wohin? (Akkusativ). Der Platz ist dort: wo? → в тре́тьем ваго́не."
+     },
+     {
+      "text": "в тре́тьего ваго́на.",
+      "de": "im 3. Wagen",
+      "hinweis": "тре́тьего ваго́на ist Genitiv. Nach в (wo?) steht der Präpositiv: в тре́тьем ваго́не."
+     },
+     {
+      "text": "на тре́тьем ваго́не.",
+      "de": "auf dem 3. Wagen",
+      "hinweis": "на ваго́не hieße „oben auf dem Wagen“. Drinnen: в тре́тьем ваго́не."
+     }
+    ],
+    "anzeige": {
+     "art": "ticket",
+     "von": "МОСКВА",
+     "bis": "КАЗАНЬ",
+     "datum": "05.05",
+     "zeit": "10:25",
+     "wagen": "03",
+     "platz": "020"
+    }
+   },
+   {
+    "schritt": "wagen",
+    "text": "Сади́тесь, пожа́луйста, …",
+    "de": "Steigen Sie bitte in den 3. Wagen ein.",
+    "richtig": {
+     "text": "в тре́тий ваго́н.",
+     "de": "in den 3. Wagen",
+     "satz": "Сади́тесь, пожа́луйста, в тре́тий ваго́н.",
+     "erklaerung": "Akkusativ, denn: wohin? сади́ться в + Akkusativ. ваго́н ist eine männliche Sache: Akkusativ = Nominativ, в тре́тий ваго́н."
+    },
+    "falsch": [
+     {
+      "text": "в тре́тьем ваго́не.",
+      "de": "im 3. Wagen",
+      "hinweis": "в тре́тьем ваго́не heißt „im Wagen“ (wo?). Einsteigen ist wohin? → в тре́тий ваго́н."
+     },
+     {
+      "text": "в тре́тьего ваго́на.",
+      "de": "in den 3. Wagen",
+      "hinweis": "Bei Sachen ist der Akkusativ gleich dem Nominativ: в тре́тий ваго́н (nicht Genitiv)."
+     },
+     {
+      "text": "на тре́тий ваго́н.",
+      "de": "auf den 3. Wagen",
+      "hinweis": "In einen Wagen steigt man ein: в тре́тий ваго́н."
+     }
+    ],
+    "anzeige": {
+     "art": "ticket",
+     "von": "МОСКВА",
+     "bis": "КАЗАНЬ",
+     "datum": "05.05",
+     "zeit": "10:25",
+     "wagen": "03",
+     "platz": "020"
+    }
+   },
+   {
+    "schritt": "wagen",
+    "text": "— Како́й у вас ваго́н? — Ваго́н но́мер …",
+    "de": "— Welcher Wagen ist Ihrer? — Wagen Nummer 3.",
+    "richtig": {
+     "text": "три.",
+     "de": "3",
+     "satz": "— Како́й у вас ваго́н? — Ваго́н но́мер три.",
+     "erklaerung": "Nominativ der Grundzahl, denn nach но́мер („Nummer“) steht die Zahl einfach so: ваго́н но́мер три. Ohne но́мер sagt man: тре́тий ваго́н."
+    },
+    "falsch": [
+     {
+      "text": "тре́тий.",
+      "de": "der 3.",
+      "hinweis": "Nach но́мер steht die Grundzahl: но́мер три. Die Ordnungszahl nimmt man ohne но́мер: тре́тий ваго́н."
+     },
+     {
+      "text": "тре́тьего.",
+      "de": "des 3.",
+      "hinweis": "Nach но́мер steht die Grundzahl im Nominativ: но́мер три."
+     }
+    ],
+    "anzeige": {
+     "art": "ticket",
+     "von": "МОСКВА",
+     "bis": "КАЗАНЬ",
+     "datum": "05.05",
+     "zeit": "10:25",
+     "wagen": "03",
+     "platz": "020"
+    }
+   },
+   {
+    "schritt": "wagen",
+    "text": "Ва́ше ме́сто …",
+    "de": "Ihr Platz ist im 5. Wagen.",
+    "richtig": {
+     "text": "в пя́том ваго́не.",
+     "de": "im 5. Wagen",
+     "satz": "Ва́ше ме́сто в пя́том ваго́не.",
+     "erklaerung": "Präpositiv, denn: wo? в + Präpositiv. Die Ordnungszahl endet auf -ом/-ем, und ваго́н bekommt -е: в пя́том ваго́не."
+    },
+    "falsch": [
+     {
+      "text": "в пя́тый ваго́н.",
+      "de": "in den 5. Wagen",
+      "hinweis": "в пя́тый ваго́н antwortet auf wohin? (Akkusativ). Der Platz ist dort: wo? → в пя́том ваго́не."
+     },
+     {
+      "text": "в пя́того ваго́на.",
+      "de": "im 5. Wagen",
+      "hinweis": "пя́того ваго́на ist Genitiv. Nach в (wo?) steht der Präpositiv: в пя́том ваго́не."
+     },
+     {
+      "text": "на пя́том ваго́не.",
+      "de": "auf dem 5. Wagen",
+      "hinweis": "на ваго́не hieße „oben auf dem Wagen“. Drinnen: в пя́том ваго́не."
+     }
+    ],
+    "anzeige": {
+     "art": "ticket",
+     "von": "МОСКВА",
+     "bis": "КАЗАНЬ",
+     "datum": "05.05",
+     "zeit": "10:25",
+     "wagen": "05",
+     "platz": "020"
+    }
+   },
+   {
+    "schritt": "wagen",
+    "text": "Сади́тесь, пожа́луйста, …",
+    "de": "Steigen Sie bitte in den 5. Wagen ein.",
+    "richtig": {
+     "text": "в пя́тый ваго́н.",
+     "de": "in den 5. Wagen",
+     "satz": "Сади́тесь, пожа́луйста, в пя́тый ваго́н.",
+     "erklaerung": "Akkusativ, denn: wohin? сади́ться в + Akkusativ. ваго́н ist eine männliche Sache: Akkusativ = Nominativ, в пя́тый ваго́н."
+    },
+    "falsch": [
+     {
+      "text": "в пя́том ваго́не.",
+      "de": "im 5. Wagen",
+      "hinweis": "в пя́том ваго́не heißt „im Wagen“ (wo?). Einsteigen ist wohin? → в пя́тый ваго́н."
+     },
+     {
+      "text": "в пя́того ваго́на.",
+      "de": "in den 5. Wagen",
+      "hinweis": "Bei Sachen ist der Akkusativ gleich dem Nominativ: в пя́тый ваго́н (nicht Genitiv)."
+     },
+     {
+      "text": "на пя́тый ваго́н.",
+      "de": "auf den 5. Wagen",
+      "hinweis": "In einen Wagen steigt man ein: в пя́тый ваго́н."
+     }
+    ],
+    "anzeige": {
+     "art": "ticket",
+     "von": "МОСКВА",
+     "bis": "КАЗАНЬ",
+     "datum": "05.05",
+     "zeit": "10:25",
+     "wagen": "05",
+     "platz": "020"
+    }
+   },
+   {
+    "schritt": "wagen",
+    "text": "— Како́й у вас ваго́н? — Ваго́н но́мер …",
+    "de": "— Welcher Wagen ist Ihrer? — Wagen Nummer 5.",
+    "richtig": {
+     "text": "пять.",
+     "de": "5",
+     "satz": "— Како́й у вас ваго́н? — Ваго́н но́мер пять.",
+     "erklaerung": "Nominativ der Grundzahl, denn nach но́мер („Nummer“) steht die Zahl einfach so: ваго́н но́мер пять. Ohne но́мер sagt man: пя́тый ваго́н."
+    },
+    "falsch": [
+     {
+      "text": "пя́тый.",
+      "de": "der 5.",
+      "hinweis": "Nach но́мер steht die Grundzahl: но́мер пять. Die Ordnungszahl nimmt man ohne но́мер: пя́тый ваго́н."
+     },
+     {
+      "text": "пя́того.",
+      "de": "des 5.",
+      "hinweis": "Nach но́мер steht die Grundzahl im Nominativ: но́мер пять."
+     }
+    ],
+    "anzeige": {
+     "art": "ticket",
+     "von": "МОСКВА",
+     "bis": "КАЗАНЬ",
+     "datum": "05.05",
+     "zeit": "10:25",
+     "wagen": "05",
+     "platz": "020"
+    }
+   },
+   {
+    "schritt": "wagen",
+    "text": "Ва́ше ме́сто …",
+    "de": "Ihr Platz ist im 7. Wagen.",
+    "richtig": {
+     "text": "в седьмо́м ваго́не.",
+     "de": "im 7. Wagen",
+     "satz": "Ва́ше ме́сто в седьмо́м ваго́не.",
+     "erklaerung": "Präpositiv, denn: wo? в + Präpositiv. Die Ordnungszahl endet auf -ом/-ем, und ваго́н bekommt -е: в седьмо́м ваго́не."
+    },
+    "falsch": [
+     {
+      "text": "в седьмо́й ваго́н.",
+      "de": "in den 7. Wagen",
+      "hinweis": "в седьмо́й ваго́н antwortet auf wohin? (Akkusativ). Der Platz ist dort: wo? → в седьмо́м ваго́не."
+     },
+     {
+      "text": "в седьмо́го ваго́на.",
+      "de": "im 7. Wagen",
+      "hinweis": "седьмо́го ваго́на ist Genitiv. Nach в (wo?) steht der Präpositiv: в седьмо́м ваго́не."
+     },
+     {
+      "text": "на седьмо́м ваго́не.",
+      "de": "auf dem 7. Wagen",
+      "hinweis": "на ваго́не hieße „oben auf dem Wagen“. Drinnen: в седьмо́м ваго́не."
+     }
+    ],
+    "anzeige": {
+     "art": "ticket",
+     "von": "МОСКВА",
+     "bis": "КАЗАНЬ",
+     "datum": "05.05",
+     "zeit": "10:25",
+     "wagen": "07",
+     "platz": "020"
+    }
+   },
+   {
+    "schritt": "wagen",
+    "text": "Сади́тесь, пожа́луйста, …",
+    "de": "Steigen Sie bitte in den 7. Wagen ein.",
+    "richtig": {
+     "text": "в седьмо́й ваго́н.",
+     "de": "in den 7. Wagen",
+     "satz": "Сади́тесь, пожа́луйста, в седьмо́й ваго́н.",
+     "erklaerung": "Akkusativ, denn: wohin? сади́ться в + Akkusativ. ваго́н ist eine männliche Sache: Akkusativ = Nominativ, в седьмо́й ваго́н."
+    },
+    "falsch": [
+     {
+      "text": "в седьмо́м ваго́не.",
+      "de": "im 7. Wagen",
+      "hinweis": "в седьмо́м ваго́не heißt „im Wagen“ (wo?). Einsteigen ist wohin? → в седьмо́й ваго́н."
+     },
+     {
+      "text": "в седьмо́го ваго́на.",
+      "de": "in den 7. Wagen",
+      "hinweis": "Bei Sachen ist der Akkusativ gleich dem Nominativ: в седьмо́й ваго́н (nicht Genitiv)."
+     },
+     {
+      "text": "на седьмо́й ваго́н.",
+      "de": "auf den 7. Wagen",
+      "hinweis": "In einen Wagen steigt man ein: в седьмо́й ваго́н."
+     }
+    ],
+    "anzeige": {
+     "art": "ticket",
+     "von": "МОСКВА",
+     "bis": "КАЗАНЬ",
+     "datum": "05.05",
+     "zeit": "10:25",
+     "wagen": "07",
+     "platz": "020"
+    }
+   },
+   {
+    "schritt": "wagen",
+    "text": "— Како́й у вас ваго́н? — Ваго́н но́мер …",
+    "de": "— Welcher Wagen ist Ihrer? — Wagen Nummer 7.",
+    "richtig": {
+     "text": "семь.",
+     "de": "7",
+     "satz": "— Како́й у вас ваго́н? — Ваго́н но́мер семь.",
+     "erklaerung": "Nominativ der Grundzahl, denn nach но́мер („Nummer“) steht die Zahl einfach so: ваго́н но́мер семь. Ohne но́мер sagt man: седьмо́й ваго́н."
+    },
+    "falsch": [
+     {
+      "text": "седьмо́й.",
+      "de": "der 7.",
+      "hinweis": "Nach но́мер steht die Grundzahl: но́мер семь. Die Ordnungszahl nimmt man ohne но́мер: седьмо́й ваго́н."
+     },
+     {
+      "text": "седьмо́го.",
+      "de": "des 7.",
+      "hinweis": "Nach но́мер steht die Grundzahl im Nominativ: но́мер семь."
+     }
+    ],
+    "anzeige": {
+     "art": "ticket",
+     "von": "МОСКВА",
+     "bis": "КАЗАНЬ",
+     "datum": "05.05",
+     "zeit": "10:25",
+     "wagen": "07",
+     "platz": "020"
+    }
+   },
+   {
+    "schritt": "wagen",
+    "text": "Ва́ше ме́сто …",
+    "de": "Ihr Platz ist im 9. Wagen.",
+    "richtig": {
+     "text": "в девя́том ваго́не.",
+     "de": "im 9. Wagen",
+     "satz": "Ва́ше ме́сто в девя́том ваго́не.",
+     "erklaerung": "Präpositiv, denn: wo? в + Präpositiv. Die Ordnungszahl endet auf -ом/-ем, und ваго́н bekommt -е: в девя́том ваго́не."
+    },
+    "falsch": [
+     {
+      "text": "в девя́тый ваго́н.",
+      "de": "in den 9. Wagen",
+      "hinweis": "в девя́тый ваго́н antwortet auf wohin? (Akkusativ). Der Platz ist dort: wo? → в девя́том ваго́не."
+     },
+     {
+      "text": "в девя́того ваго́на.",
+      "de": "im 9. Wagen",
+      "hinweis": "девя́того ваго́на ist Genitiv. Nach в (wo?) steht der Präpositiv: в девя́том ваго́не."
+     },
+     {
+      "text": "на девя́том ваго́не.",
+      "de": "auf dem 9. Wagen",
+      "hinweis": "на ваго́не hieße „oben auf dem Wagen“. Drinnen: в девя́том ваго́не."
+     }
+    ],
+    "anzeige": {
+     "art": "ticket",
+     "von": "МОСКВА",
+     "bis": "КАЗАНЬ",
+     "datum": "05.05",
+     "zeit": "10:25",
+     "wagen": "09",
+     "platz": "020"
+    }
+   },
+   {
+    "schritt": "wagen",
+    "text": "Сади́тесь, пожа́луйста, …",
+    "de": "Steigen Sie bitte in den 9. Wagen ein.",
+    "richtig": {
+     "text": "в девя́тый ваго́н.",
+     "de": "in den 9. Wagen",
+     "satz": "Сади́тесь, пожа́луйста, в девя́тый ваго́н.",
+     "erklaerung": "Akkusativ, denn: wohin? сади́ться в + Akkusativ. ваго́н ist eine männliche Sache: Akkusativ = Nominativ, в девя́тый ваго́н."
+    },
+    "falsch": [
+     {
+      "text": "в девя́том ваго́не.",
+      "de": "im 9. Wagen",
+      "hinweis": "в девя́том ваго́не heißt „im Wagen“ (wo?). Einsteigen ist wohin? → в девя́тый ваго́н."
+     },
+     {
+      "text": "в девя́того ваго́на.",
+      "de": "in den 9. Wagen",
+      "hinweis": "Bei Sachen ist der Akkusativ gleich dem Nominativ: в девя́тый ваго́н (nicht Genitiv)."
+     },
+     {
+      "text": "на девя́тый ваго́н.",
+      "de": "auf den 9. Wagen",
+      "hinweis": "In einen Wagen steigt man ein: в девя́тый ваго́н."
+     }
+    ],
+    "anzeige": {
+     "art": "ticket",
+     "von": "МОСКВА",
+     "bis": "КАЗАНЬ",
+     "datum": "05.05",
+     "zeit": "10:25",
+     "wagen": "09",
+     "platz": "020"
+    }
+   },
+   {
+    "schritt": "wagen",
+    "text": "— Како́й у вас ваго́н? — Ваго́н но́мер …",
+    "de": "— Welcher Wagen ist Ihrer? — Wagen Nummer 9.",
+    "richtig": {
+     "text": "де́вять.",
+     "de": "9",
+     "satz": "— Како́й у вас ваго́н? — Ваго́н но́мер де́вять.",
+     "erklaerung": "Nominativ der Grundzahl, denn nach но́мер („Nummer“) steht die Zahl einfach so: ваго́н но́мер де́вять. Ohne но́мер sagt man: девя́тый ваго́н."
+    },
+    "falsch": [
+     {
+      "text": "девя́тый.",
+      "de": "der 9.",
+      "hinweis": "Nach но́мер steht die Grundzahl: но́мер де́вять. Die Ordnungszahl nimmt man ohne но́мер: девя́тый ваго́н."
+     },
+     {
+      "text": "девя́того.",
+      "de": "des 9.",
+      "hinweis": "Nach но́мер steht die Grundzahl im Nominativ: но́мер де́вять."
+     }
+    ],
+    "anzeige": {
+     "art": "ticket",
+     "von": "МОСКВА",
+     "bis": "КАЗАНЬ",
+     "datum": "05.05",
+     "zeit": "10:25",
+     "wagen": "09",
+     "platz": "020"
+    }
+   },
+   {
+    "schritt": "wagen",
+    "text": "Я сплю …",
+    "de": "Ich schlafe auf dem unteren Bett.",
+    "richtig": {
+     "text": "на ни́жней по́лке.",
+     "de": "auf dem unteren Bett",
+     "satz": "Я сплю на ни́жней по́лке.",
+     "erklaerung": "Präpositiv, denn: wo? на + Präpositiv. Weiblich: ни́жняя → ни́жней, по́лка → по́лке."
+    },
+    "falsch": [
+     {
+      "text": "на ни́жнюю по́лку.",
+      "de": "auf das untere Bett (wohin?)",
+      "hinweis": "на ни́жнюю по́лку heißt „auf das untere Bett“ (wohin?). Schlafen ist ein Zustand: wo? → на ни́жней по́лке."
+     },
+     {
+      "text": "на ни́жняя по́лка.",
+      "de": "auf dem unteren Bett",
+      "hinweis": "Nach на steht nie der Nominativ. Wo? → на ни́жней по́лке."
+     },
+     {
+      "text": "в ни́жней по́лке.",
+      "de": "im unteren Bett",
+      "hinweis": "Auf einer Liege liegt man oben drauf: на ни́жней по́лке."
+     }
+    ]
+   },
+   {
+    "schritt": "wagen",
+    "text": "Положи́те чемода́н …",
+    "de": "Legen Sie den Koffer auf die obere Ablage.",
+    "richtig": {
+     "text": "на ве́рхнюю по́лку.",
+     "de": "auf die obere Ablage",
+     "satz": "Положи́те чемода́н на ве́рхнюю по́лку.",
+     "erklaerung": "Akkusativ, denn: wohin? положи́ть на + Akkusativ. Weiblich: ве́рхняя → ве́рхнюю, по́лка → по́лку."
+    },
+    "falsch": [
+     {
+      "text": "на ве́рхней по́лке.",
+      "de": "auf der oberen Ablage (wo?)",
+      "hinweis": "на ве́рхней по́лке antwortet auf wo?. Hinlegen ist eine Bewegung: wohin? → на ве́рхнюю по́лку."
+     },
+     {
+      "text": "на ве́рхняя по́лка.",
+      "de": "auf die obere Ablage",
+      "hinweis": "Nach на steht nie der Nominativ: на ве́рхнюю по́лку."
+     },
+     {
+      "text": "под ве́рхнюю по́лку.",
+      "de": "unter die obere Ablage",
+      "hinweis": "под heißt „unter“. Der Koffer kommt auf die Ablage: на ве́рхнюю по́лку."
+     }
+    ]
+   },
+   {
+    "schritt": "wagen",
+    "text": "Я иду́ …",
+    "de": "Ich gehe in den Speisewagen.",
+    "richtig": {
+     "text": "в ваго́н-рестора́н.",
+     "de": "in den Speisewagen",
+     "satz": "Я иду́ в ваго́н-рестора́н.",
+     "erklaerung": "Akkusativ, denn: wohin? в + Akkusativ. Beide Teile sind männliche Sachen und bleiben gleich: в ваго́н-рестора́н."
+    },
+    "falsch": [
+     {
+      "text": "в ваго́не-рестора́не.",
+      "de": "im Speisewagen",
+      "hinweis": "в ваго́не-рестора́не heißt „im Speisewagen“ (wo?). Hingehen: в ваго́н-рестора́н."
+     },
+     {
+      "text": "на ваго́н-рестора́н.",
+      "de": "auf den Speisewagen",
+      "hinweis": "In einen Wagen geht man hinein: в ваго́н-рестора́н."
+     }
+    ]
+   },
+   {
+    "schritt": "wagen",
+    "text": "Мы обе́даем …",
+    "de": "Wir essen im Speisewagen zu Mittag.",
+    "richtig": {
+     "text": "в ваго́не-рестора́не.",
+     "de": "im Speisewagen",
+     "satz": "Мы обе́даем в ваго́не-рестора́не.",
+     "erklaerung": "Präpositiv, denn: wo? в + Präpositiv. Beide Teile werden gebeugt: ваго́н → ваго́не, рестора́н → рестора́не."
+    },
+    "falsch": [
+     {
+      "text": "в ваго́н-рестора́н.",
+      "de": "in den Speisewagen",
+      "hinweis": "в ваго́н-рестора́н heißt „in den Speisewagen“ (wohin?). Essen tut man dort: в ваго́не-рестора́не."
+     },
+     {
+      "text": "в ваго́не-рестора́н.",
+      "de": "im Speisewagen",
+      "hinweis": "Beide Teile werden gebeugt: в ваго́не-рестора́не."
+     }
+    ]
+   },
+   {
+    "schritt": "wagen",
+    "text": "На́ше ме́сто …",
+    "de": "Unser Platz ist im dritten Abteil.",
+    "richtig": {
+     "text": "в тре́тьем купе́.",
+     "de": "im dritten Abteil",
+     "satz": "На́ше ме́сто в тре́тьем купе́.",
+     "erklaerung": "Präpositiv, denn: wo? в + Präpositiv. купе́ ist sächlich und ändert sich nie; nur die Zahl zeigt den Fall: тре́тье → в тре́тьем купе́."
+    },
+    "falsch": [
+     {
+      "text": "в тре́тье купе́.",
+      "de": "ins dritte Abteil",
+      "hinweis": "в тре́тье купе́ heißt „ins dritte Abteil“ (wohin?). Der Platz ist dort: в тре́тьем купе́."
+     },
+     {
+      "text": "в тре́тьем купе́е.",
+      "de": "im dritten Abteil",
+      "hinweis": "купе́ ist ein Fremdwort und bekommt keine Endung: в тре́тьем купе́."
+     },
+     {
+      "text": "в тре́тий купе́.",
+      "de": "ins dritte Abteil",
+      "hinweis": "купе́ ist sächlich: тре́тье купе́, wo? в тре́тьем купе́."
+     }
+    ]
+   },
+   {
+    "schritt": "kasse",
+    "text": "Мне ну́жен биле́т …",
+    "de": "Ich brauche eine Fahrkarte nach Kasan.",
+    "richtig": {
+     "text": "до Каза́ни.",
+     "de": "nach Kasan",
+     "satz": "Мне ну́жен биле́т до Каза́ни.",
+     "erklaerung": "Genitiv, denn: bis wohin? биле́т до + Genitiv – die Fahrkarte gilt bis Kasan. Каза́нь → до Каза́ни (weiblich auf -ь → -и)."
+    },
+    "falsch": [
+     {
+      "text": "до Каза́нь.",
+      "de": "nach Kasan",
+      "hinweis": "Nach до steht immer der Genitiv: до Каза́ни."
+     },
+     {
+      "text": "в Каза́ни.",
+      "de": "in Kasan",
+      "hinweis": "в Каза́ни heißt „in Kasan“ (wo?). Die Fahrkarte bis zum Ziel: биле́т до Каза́ни."
+     },
+     {
+      "text": "из Каза́ни.",
+      "de": "aus Kasan",
+      "hinweis": "из Каза́ни heißt „aus Kasan“ (Abfahrtsort). Gesucht ist das Ziel: биле́т до Каза́ни."
+     }
+    ],
+    "vor": {
+     "text": "Здра́вствуйте! Куда́ вы е́дете?",
+     "de": "Guten Tag! Wohin fahren Sie?"
+    }
+   },
+   {
+    "schritt": "kasse",
+    "text": "Мне ну́жен биле́т …",
+    "de": "Ich brauche eine Fahrkarte nach Jaroslawl.",
+    "richtig": {
+     "text": "до Яросла́вля.",
+     "de": "nach Jaroslawl",
+     "satz": "Мне ну́жен биле́т до Яросла́вля.",
+     "erklaerung": "Genitiv, denn: bis wohin? биле́т до + Genitiv – die Fahrkarte gilt bis Jaroslawl. Яросла́вль → до Яросла́вля (männlich auf -ь → -я)."
+    },
+    "falsch": [
+     {
+      "text": "до Яросла́вль.",
+      "de": "nach Jaroslawl",
+      "hinweis": "Nach до steht immer der Genitiv: до Яросла́вля."
+     },
+     {
+      "text": "в Яросла́вле.",
+      "de": "in Jaroslawl",
+      "hinweis": "в Яросла́вле heißt „in Jaroslawl“ (wo?). Die Fahrkarte bis zum Ziel: биле́т до Яросла́вля."
+     },
+     {
+      "text": "из Яросла́вля.",
+      "de": "aus Jaroslawl",
+      "hinweis": "из Яросла́вля heißt „aus Jaroslawl“ (Abfahrtsort). Gesucht ist das Ziel: биле́т до Яросла́вля."
+     }
+    ],
+    "vor": {
+     "text": "Здра́вствуйте! Куда́ вы е́дете?",
+     "de": "Guten Tag! Wohin fahren Sie?"
+    }
+   },
+   {
+    "schritt": "kasse",
+    "text": "Мне ну́жен биле́т …",
+    "de": "Ich brauche eine Fahrkarte nach St. Petersburg.",
+    "richtig": {
+     "text": "до Санкт-Петербу́рга.",
+     "de": "nach St. Petersburg",
+     "satz": "Мне ну́жен биле́т до Санкт-Петербу́рга.",
+     "erklaerung": "Genitiv, denn: bis wohin? биле́т до + Genitiv – die Fahrkarte gilt bis St. Petersburg. Санкт-Петербу́рг → до Санкт-Петербу́рга (männlich: + -а)."
+    },
+    "falsch": [
+     {
+      "text": "до Санкт-Петербу́рг.",
+      "de": "nach St. Petersburg",
+      "hinweis": "Nach до steht immer der Genitiv: до Санкт-Петербу́рга."
+     },
+     {
+      "text": "в Санкт-Петербу́рге.",
+      "de": "in St. Petersburg",
+      "hinweis": "в Санкт-Петербу́рге heißt „in St. Petersburg“ (wo?). Die Fahrkarte bis zum Ziel: биле́т до Санкт-Петербу́рга."
+     },
+     {
+      "text": "из Санкт-Петербу́рга.",
+      "de": "aus St. Petersburg",
+      "hinweis": "из Санкт-Петербу́рга heißt „aus St. Petersburg“ (Abfahrtsort). Gesucht ist das Ziel: биле́т до Санкт-Петербу́рга."
+     }
+    ],
+    "vor": {
+     "text": "Здра́вствуйте! Куда́ вы е́дете?",
+     "de": "Guten Tag! Wohin fahren Sie?"
+    }
+   },
+   {
+    "schritt": "kasse",
+    "text": "Мне ну́жен биле́т …",
+    "de": "Ich brauche eine Fahrkarte nach Jekaterinburg.",
+    "richtig": {
+     "text": "до Екатеринбу́рга.",
+     "de": "nach Jekaterinburg",
+     "satz": "Мне ну́жен биле́т до Екатеринбу́рга.",
+     "erklaerung": "Genitiv, denn: bis wohin? биле́т до + Genitiv – die Fahrkarte gilt bis Jekaterinburg. Екатеринбу́рг → до Екатеринбу́рга (männlich: + -а)."
+    },
+    "falsch": [
+     {
+      "text": "до Екатеринбу́рг.",
+      "de": "nach Jekaterinburg",
+      "hinweis": "Nach до steht immer der Genitiv: до Екатеринбу́рга."
+     },
+     {
+      "text": "в Екатеринбу́рге.",
+      "de": "in Jekaterinburg",
+      "hinweis": "в Екатеринбу́рге heißt „in Jekaterinburg“ (wo?). Die Fahrkarte bis zum Ziel: биле́т до Екатеринбу́рга."
+     },
+     {
+      "text": "из Екатеринбу́рга.",
+      "de": "aus Jekaterinburg",
+      "hinweis": "из Екатеринбу́рга heißt „aus Jekaterinburg“ (Abfahrtsort). Gesucht ist das Ziel: биле́т до Екатеринбу́рга."
+     }
+    ],
+    "vor": {
+     "text": "Здра́вствуйте! Куда́ вы е́дете?",
+     "de": "Guten Tag! Wohin fahren Sie?"
+    }
+   },
+   {
+    "schritt": "kasse",
+    "text": "Мне ну́жен биле́т …",
+    "de": "Ich brauche eine Fahrkarte nach Twer.",
+    "richtig": {
+     "text": "до Твери́.",
+     "de": "nach Twer",
+     "satz": "Мне ну́жен биле́т до Твери́.",
+     "erklaerung": "Genitiv, denn: bis wohin? биле́т до + Genitiv – die Fahrkarte gilt bis Twer. Тверь → до Твери́ (weiblich auf -ь → -и)."
+    },
+    "falsch": [
+     {
+      "text": "до Тверь.",
+      "de": "nach Twer",
+      "hinweis": "Nach до steht immer der Genitiv: до Твери́."
+     },
+     {
+      "text": "в Твери́.",
+      "de": "in Twer",
+      "hinweis": "в Твери́ heißt „in Twer“ (wo?). Die Fahrkarte bis zum Ziel: биле́т до Твери́."
+     },
+     {
+      "text": "из Твери́.",
+      "de": "aus Twer",
+      "hinweis": "из Твери́ heißt „aus Twer“ (Abfahrtsort). Gesucht ist das Ziel: биле́т до Твери́."
+     }
+    ],
+    "vor": {
+     "text": "Здра́вствуйте! Куда́ вы е́дете?",
+     "de": "Guten Tag! Wohin fahren Sie?"
+    }
+   },
+   {
+    "schritt": "kasse",
+    "text": "Да́йте, пожа́луйста, … до Каза́ни.",
+    "de": "Geben Sie mir bitte eine Fahrkarte nach Kasan.",
+    "richtig": {
+     "text": "оди́н биле́т",
+     "de": "eine Fahrkarte",
+     "satz": "Да́йте, пожа́луйста, оди́н биле́т до Каза́ни.",
+     "erklaerung": "Akkusativ, denn: was? да́йте + Akkusativ. биле́т ist eine männliche Sache: Akkusativ = Nominativ – оди́н биле́т."
+    },
+    "falsch": [
+     {
+      "text": "оди́н биле́та",
+      "de": "eine Fahrkarte",
+      "hinweis": "Nach 1 bleibt das Wort, wie es ist: оди́н биле́т."
+     },
+     {
+      "text": "одного́ биле́та",
+      "de": "eine Fahrkarte",
+      "hinweis": "Eine Sache im Akkusativ ist gleich dem Nominativ: оди́н биле́т."
+     }
+    ]
+   },
+   {
+    "schritt": "kasse",
+    "text": "Да́йте, пожа́луйста, … до Каза́ни.",
+    "de": "Geben Sie mir bitte zwei Fahrkarten nach Kasan.",
+    "richtig": {
+     "text": "два биле́та",
+     "de": "zwei Fahrkarten",
+     "satz": "Да́йте, пожа́луйста, два биле́та до Каза́ни.",
+     "erklaerung": "Akkusativ, denn: was? да́йте + Akkusativ – nach 2, 3, 4 steht dann der Genitiv Singular: два биле́та."
+    },
+    "falsch": [
+     {
+      "text": "два биле́тов",
+      "de": "zwei Fahrkarten",
+      "hinweis": "Nach 2, 3, 4 steht der Genitiv Singular: два биле́та."
+     },
+     {
+      "text": "два биле́ты",
+      "de": "zwei Fahrkarten",
+      "hinweis": "Nach 2, 3, 4 steht der Genitiv Singular: два биле́та."
+     }
+    ]
+   },
+   {
+    "schritt": "kasse",
+    "text": "Да́йте, пожа́луйста, … до Каза́ни.",
+    "de": "Geben Sie mir bitte drei Fahrkarten nach Kasan.",
+    "richtig": {
+     "text": "три биле́та",
+     "de": "drei Fahrkarten",
+     "satz": "Да́йте, пожа́луйста, три биле́та до Каза́ни.",
+     "erklaerung": "Akkusativ, denn: was? да́йте + Akkusativ – nach 2, 3, 4 steht dann der Genitiv Singular: три биле́та."
+    },
+    "falsch": [
+     {
+      "text": "три биле́тов",
+      "de": "drei Fahrkarten",
+      "hinweis": "Nach 2, 3, 4 steht der Genitiv Singular: три биле́та."
+     },
+     {
+      "text": "три биле́т",
+      "de": "drei Fahrkarten",
+      "hinweis": "Nach 2, 3, 4 steht der Genitiv Singular: три биле́та."
+     }
+    ]
+   },
+   {
+    "schritt": "kasse",
+    "text": "Да́йте, пожа́луйста, … до Каза́ни.",
+    "de": "Geben Sie mir bitte fünf Fahrkarten nach Kasan.",
+    "richtig": {
+     "text": "пять биле́тов",
+     "de": "fünf Fahrkarten",
+     "satz": "Да́йте, пожа́луйста, пять биле́тов до Каза́ни.",
+     "erklaerung": "Akkusativ, denn: was? да́йте + Akkusativ – ab 5 steht dann der Genitiv Plural: пять биле́тов."
+    },
+    "falsch": [
+     {
+      "text": "пять биле́та",
+      "de": "fünf Fahrkarten",
+      "hinweis": "Ab 5 steht der Genitiv Plural: пять биле́тов."
+     },
+     {
+      "text": "пять биле́ты",
+      "de": "fünf Fahrkarten",
+      "hinweis": "Ab 5 steht der Genitiv Plural: пять биле́тов."
+     }
+    ]
+   },
+   {
+    "schritt": "kasse",
+    "text": "Биле́т …, пожа́луйста.",
+    "de": "Eine Fahrkarte für morgen, bitte.",
+    "richtig": {
+     "text": "на за́втра",
+     "de": "für morgen",
+     "satz": "Биле́т на за́втра, пожа́луйста.",
+     "erklaerung": "Akkusativ, denn: für wann? на + Akkusativ – биле́т на за́втра, на суббо́ту, на пя́тое ма́я. за́втра ändert sich nicht."
+    },
+    "falsch": [
+     {
+      "text": "с за́втра",
+      "de": "ab morgen",
+      "hinweis": "с + Genitiv heißt „ab / seit“ (с за́втрашнего дня). Die Fahrkarte für einen Tag: на за́втра."
+     },
+     {
+      "text": "до за́втра",
+      "de": "bis morgen",
+      "hinweis": "до за́втра heißt „bis morgen“ (auch: Bis morgen! zum Abschied). Für morgen: на за́втра."
+     },
+     {
+      "text": "в за́втра",
+      "de": "in morgen",
+      "hinweis": "„Für morgen“ heißt на за́втра."
+     }
+    ]
+   },
+   {
+    "schritt": "kasse",
+    "text": "Биле́т на … ма́я, пожа́луйста.",
+    "de": "Eine Fahrkarte für den 5. Mai, bitte.",
+    "richtig": {
+     "text": "пя́тое",
+     "de": "den fünften",
+     "satz": "Биле́т на пя́тое ма́я, пожа́луйста.",
+     "erklaerung": "Akkusativ, denn: für welchen Tag? на + Akkusativ. Das Datum ist sächlich (das Wort число́ ist mitgedacht): пя́тое – Akkusativ = Nominativ. Der Monat steht im Genitiv: ма́я."
+    },
+    "falsch": [
+     {
+      "text": "пя́того",
+      "de": "am fünften",
+      "hinweis": "пя́того ма́я (Genitiv, ohne Präposition) heißt „am 5. Mai“: Я е́ду пя́того ма́я. Mit на („für“) steht der Akkusativ: на пя́тое ма́я."
+     },
+     {
+      "text": "пя́том",
+      "de": "am fünften",
+      "hinweis": "пя́том ist Präpositiv. Nach на („für“) steht hier der Akkusativ: на пя́тое ма́я."
+     },
+     {
+      "text": "пя́тый",
+      "de": "den fünften",
+      "hinweis": "Das Datum ist sächlich: пя́тое, nicht пя́тый."
+     }
+    ],
+    "anzeige": {
+     "art": "ticket",
+     "von": "МОСКВА",
+     "bis": "КАЗАНЬ",
+     "datum": "05.05",
+     "zeit": "10:25",
+     "wagen": "07",
+     "platz": "015"
+    }
+   },
+   {
+    "schritt": "kasse",
+    "text": "Я е́ду … ма́я.",
+    "de": "Ich fahre am 5. Mai.",
+    "richtig": {
+     "text": "пя́того",
+     "de": "am fünften",
+     "satz": "Я е́ду пя́того ма́я.",
+     "erklaerung": "Genitiv ohne Präposition, denn: an welchem Tag? Das Datum steht im Genitiv: пя́того ма́я = am 5. Mai."
+    },
+    "falsch": [
+     {
+      "text": "на пя́тое",
+      "de": "für den fünften",
+      "hinweis": "на пя́тое ма́я heißt „für den 5. Mai“ (биле́т на пя́тое ма́я). „Am 5. Mai“: пя́того ма́я."
+     },
+     {
+      "text": "в пя́тое",
+      "de": "am fünften",
+      "hinweis": "Beim Datum steht kein в: пя́того ма́я."
+     },
+     {
+      "text": "пя́тое",
+      "de": "der fünfte",
+      "hinweis": "пя́тое ма́я ist der Nominativ: Сего́дня пя́тое ма́я. = Heute ist der 5. Mai. „Am 5. Mai“: пя́того ма́я."
+     }
+    ]
+   },
+   {
+    "schritt": "kasse",
+    "text": "Биле́т …, пожа́луйста. Обра́тно не на́до.",
+    "de": "Eine einfache Fahrkarte, bitte. Zurück brauche ich nicht.",
+    "richtig": {
+     "text": "в оди́н коне́ц",
+     "de": "einfach (nur hin)",
+     "satz": "Биле́т в оди́н коне́ц, пожа́луйста. Обра́тно не на́до.",
+     "erklaerung": "Akkusativ, denn: wohin? в + Akkusativ – биле́т в оди́н коне́ц ist eine feste Wendung: „in ein Ende“, also nur hin. коне́ц ist eine männliche Sache: Akkusativ = Nominativ."
+    },
+    "falsch": [
+     {
+      "text": "в одно́м конце́",
+      "de": "an einem Ende",
+      "hinweis": "в одно́м конце́ heißt „an einem Ende“ (wo?). Die feste Wendung: биле́т в оди́н коне́ц."
+     },
+     {
+      "text": "на оди́н коне́ц",
+      "de": "für ein Ende",
+      "hinweis": "Die feste Wendung heißt биле́т в оди́н коне́ц."
+     },
+     {
+      "text": "туда́ и обра́тно",
+      "de": "hin und zurück",
+      "hinweis": "туда́ и обра́тно heißt „hin und zurück“. Hier will jemand nur hin: в оди́н коне́ц."
+     }
+    ]
+   },
+   {
+    "schritt": "kasse",
+    "text": "Я заплачу́ …",
+    "de": "Ich zahle mit Karte.",
+    "richtig": {
+     "text": "ка́ртой.",
+     "de": "mit Karte",
+     "satz": "Я заплачу́ ка́ртой.",
+     "erklaerung": "Instrumental, denn: womit? Das Mittel steht im Instrumental, ohne Präposition: ка́рта → ка́ртой (weiblich -а → -ой)."
+    },
+    "falsch": [
+     {
+      "text": "ка́рта.",
+      "de": "die Karte",
+      "hinweis": "ка́рта ist der Nominativ. Womit? → Instrumental: ка́ртой."
+     },
+     {
+      "text": "с ка́ртой.",
+      "de": "zusammen mit der Karte",
+      "hinweis": "с + Instrumental heißt „zusammen mit“. Bezahlen womit? – ohne с: ка́ртой."
+     },
+     {
+      "text": "на ка́рте.",
+      "de": "auf der Karte",
+      "hinweis": "на ка́рте heißt „auf der Karte“ (wo?). Womit zahlen? → ка́ртой."
+     }
+    ],
+    "vor": {
+     "text": "С вас две ты́сячи четы́реста рубле́й. Как бу́дете плати́ть?",
+     "de": "Das macht 2400 Rubel. Wie zahlen Sie?"
+    }
+   },
+   {
+    "schritt": "kasse",
+    "text": "Я заплачу́ …",
+    "de": "Ich zahle bar.",
+    "richtig": {
+     "text": "нали́чными.",
+     "de": "bar",
+     "satz": "Я заплачу́ нали́чными.",
+     "erklaerung": "Instrumental, denn: womit? нали́чные (Bargeld) gibt es nur im Plural: Instrumental нали́чными."
+    },
+    "falsch": [
+     {
+      "text": "нали́чные.",
+      "de": "das Bargeld",
+      "hinweis": "нали́чные ist der Nominativ. Womit zahlen? → Instrumental: нали́чными."
+     },
+     {
+      "text": "в нали́чных.",
+      "de": "im Bargeld",
+      "hinweis": "Womit zahlen? → Instrumental ohne Präposition: нали́чными."
+     },
+     {
+      "text": "с нали́чными.",
+      "de": "zusammen mit dem Bargeld",
+      "hinweis": "с + Instrumental heißt „zusammen mit“. Bezahlen womit? – ohne с: нали́чными."
+     }
+    ],
+    "vor": {
+     "text": "С вас ты́сяча восемьсо́т рубле́й. Как бу́дете плати́ть?",
+     "de": "Das macht 1800 Rubel. Wie zahlen Sie?"
+    }
+   }
+  ]
+ },
  "reise": {
   "neu_knopf": "Neue Reise →",
   "figuren": {

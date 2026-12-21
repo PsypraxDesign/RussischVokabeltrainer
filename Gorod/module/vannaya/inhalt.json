@@ -1,0 +1,1098 @@
+{
+ "entdecken_hinweis": "Du bist im Bad. Tippe auf die Badewanne, die Zahnbürste, den Föhn …",
+ "woerter": [
+  {
+   "id": "vanna",
+   "ru": "ва́нна",
+   "de": "die Badewanne",
+   "genus": "f",
+   "hotspot": "hs-vanna",
+   "satz": "Ве́чером я лежу́ в ва́нне.",
+   "satz_de": "Abends liege ich in der Badewanne.",
+   "hinweis": "в ва́нне – in der Wanne (wo? → Präpositiv, Endung -е); ва́нна ist die Wanne, ва́нная (ко́мната) das Badezimmer"
+  },
+  {
+   "id": "dush",
+   "ru": "душ",
+   "de": "die Dusche",
+   "genus": "m",
+   "hotspot": "hs-dush",
+   "satz": "Ка́ждое у́тро я принима́ю душ.",
+   "satz_de": "Jeden Morgen dusche ich.",
+   "hinweis": "в ду́ше – in der Dusche (wo? → Präpositiv, Endung -е); принима́ть душ – duschen (wörtlich: eine Dusche nehmen)"
+  },
+  {
+   "id": "rakovina",
+   "ru": "ра́ковина",
+   "de": "das Waschbecken",
+   "genus": "f",
+   "hotspot": "hs-rakovina",
+   "satz": "В ва́нной две ра́ковины.",
+   "satz_de": "Im Bad gibt es zwei Waschbecken.",
+   "hinweis": "Nach две/два steht der Genitiv Singular: две ра́ковины (Endung -ы); eigentlich „Muschel“ – in der Küche das Spülbecken, im Bad das Waschbecken"
+  },
+  {
+   "id": "kran",
+   "ru": "кран",
+   "de": "der Wasserhahn",
+   "genus": "m",
+   "hotspot": "hs-kran",
+   "satz": "Закро́й кран, пожа́луйста.",
+   "satz_de": "Dreh bitte den Wasserhahn zu.",
+   "hinweis": "откры́ть / закры́ть кран – den Hahn auf- / zudrehen; кран heißt auch „Kran“ (auf der Baustelle)"
+  },
+  {
+   "id": "unitaz",
+   "ru": "унита́з",
+   "de": "die Toilette (das Becken)",
+   "genus": "m",
+   "hotspot": "hs-unitaz",
+   "satz": "Унита́з стои́т у стены́.",
+   "satz_de": "Die Toilette steht an der Wand.",
+   "hinweis": "у стены́ – an der Wand (у + Genitiv: wo? → bei, Endung -ы́); унита́з ist das Becken selbst, der Raum heißt туале́т"
+  },
+  {
+   "id": "zerkalo",
+   "ru": "зе́ркало",
+   "de": "der Spiegel",
+   "genus": "n",
+   "hotspot": "hs-zerkalo",
+   "satz": "Она́ смо́трит в зе́ркало.",
+   "satz_de": "Sie schaut in den Spiegel.",
+   "hinweis": "в зе́ркало – in den Spiegel (wohin? → Akkusativ; bei Sächlichem gleich wie der Nominativ); в зе́ркале – im Spiegel (wo? → Präpositiv)"
+  },
+  {
+   "id": "mylo",
+   "ru": "мы́ло",
+   "de": "die Seife",
+   "genus": "n",
+   "hotspot": "hs-mylo",
+   "satz": "Я мо́ю ру́ки с мы́лом.",
+   "satz_de": "Ich wasche mir die Hände mit Seife.",
+   "hinweis": "с мы́лом – mit Seife (womit? → Instrumental, с + -ом); мыть – waschen: я мо́ю, ты мо́ешь"
+  },
+  {
+   "id": "shampun",
+   "ru": "шампу́нь",
+   "de": "das Shampoo",
+   "genus": "m",
+   "hotspot": "hs-shampun",
+   "satz": "Я мо́ю го́лову шампу́нем.",
+   "satz_de": "Ich wasche mir die Haare mit Shampoo.",
+   "hinweis": "шампу́нем – womit? → Instrumental (-ь wird zu -ем); шампу́нь ist männlich: э́тот шампу́нь; мыть го́лову – die Haare waschen (wörtlich: den Kopf)"
+  },
+  {
+   "id": "gel_dlya_dusha",
+   "ru": "гель для ду́ша",
+   "de": "das Duschgel",
+   "genus": "m",
+   "hotspot": "hs-gel_dlya_dusha",
+   "satz": "Гель для ду́ша па́хнет лимо́ном.",
+   "satz_de": "Das Duschgel riecht nach Zitrone.",
+   "hinweis": "для ду́ша – für die Dusche (для + Genitiv); па́хнуть лимо́ном – nach Zitrone riechen (Instrumental: -ом)"
+  },
+  {
+   "id": "mochalka",
+   "ru": "моча́лка",
+   "de": "der Waschlappen, der Badeschwamm",
+   "genus": "f",
+   "hotspot": "hs-mochalka",
+   "satz": "Я мо́юсь моча́лкой.",
+   "satz_de": "Ich wasche mich mit dem Waschlappen.",
+   "hinweis": "моча́лкой – womit? → Instrumental (-а wird zu -ой); мы́ться – sich waschen: я мо́юсь, ты мо́ешься; verwandt mit мочи́ть (nass machen)"
+  },
+  {
+   "id": "polotentse",
+   "ru": "полоте́нце",
+   "de": "das Handtuch",
+   "genus": "n",
+   "hotspot": "hs-polotentse",
+   "satz": "Возьми́ чи́стое полоте́нце.",
+   "satz_de": "Nimm ein sauberes Handtuch.",
+   "hinweis": "Sächlich auf -е: чи́стое полоте́нце; Mehrzahl полоте́нца, „viele Handtücher“ = мно́го полоте́нец"
+  },
+  {
+   "id": "khalat",
+   "ru": "хала́т",
+   "de": "der Bademantel",
+   "genus": "m",
+   "hotspot": "hs-khalat",
+   "satz": "Хала́т виси́т на крючке́.",
+   "satz_de": "Der Bademantel hängt am Haken.",
+   "hinweis": "на крючке́ – am Haken (wo? → Präpositiv; крючо́к: das о fällt aus); висе́ть – hängen: он виси́т"
+  },
+  {
+   "id": "tapochki",
+   "ru": "та́почки",
+   "de": "die Hausschuhe",
+   "genus": "pl",
+   "hotspot": "hs-tapochki",
+   "satz": "Та́почки стоя́т на ко́врике.",
+   "satz_de": "Die Hausschuhe stehen auf der Matte.",
+   "hinweis": "на ко́врике – auf der Matte (wo? → Präpositiv, Endung -е); та́почки ist die Mehrzahl von та́почка (ein Hausschuh); Schuhe „stehen“ (стоя́т), sie „liegen“ nicht"
+  },
+  {
+   "id": "zubnaya_shchyotka",
+   "ru": "зубна́я щётка",
+   "de": "die Zahnbürste",
+   "genus": "f",
+   "hotspot": "hs-zubnaya_shchyotka",
+   "satz": "Зубна́я щётка стои́т в стака́не.",
+   "satz_de": "Die Zahnbürste steht im Becher.",
+   "hinweis": "в стака́не – im Becher (wo? → Präpositiv, Endung -е); зуб – der Zahn, зубно́й – Zahn-; щётка – die Bürste"
+  },
+  {
+   "id": "zubnaya_pasta",
+   "ru": "зубна́я па́ста",
+   "de": "die Zahnpasta",
+   "genus": "f",
+   "hotspot": "hs-zubnaya_pasta",
+   "satz": "Я чи́щу зу́бы зубно́й па́стой.",
+   "satz_de": "Ich putze mir die Zähne mit Zahnpasta.",
+   "hinweis": "зубно́й па́стой – womit? → Instrumental (beide Wörter enden auf -ой); чи́стить зу́бы – Zähne putzen: я чи́щу, ты чи́стишь"
+  },
+  {
+   "id": "raschyoska",
+   "ru": "расчёска",
+   "de": "der Kamm",
+   "genus": "f",
+   "hotspot": "hs-raschyoska",
+   "satz": "Он причёсывается расчёской.",
+   "satz_de": "Er kämmt sich mit dem Kamm.",
+   "hinweis": "расчёской – womit? → Instrumental (-а wird zu -ой); причёсываться – sich kämmen; verwandt mit чеса́ть (kratzen, kämmen); ё ist immer betont"
+  },
+  {
+   "id": "shchyotka_dlya_volos",
+   "ru": "щётка для воло́с",
+   "de": "die Haarbürste",
+   "genus": "f",
+   "hotspot": "hs-shchyotka_dlya_volos",
+   "satz": "Она́ расчёсывает во́лосы щёткой.",
+   "satz_de": "Sie bürstet sich die Haare.",
+   "hinweis": "щёткой – womit? → Instrumental (-а wird zu -ой); для воло́с – für die Haare (Genitiv Plural von во́лосы); расчёсывать – kämmen, bürsten"
+  },
+  {
+   "id": "fen",
+   "ru": "фен",
+   "de": "der Föhn",
+   "genus": "m",
+   "hotspot": "hs-fen",
+   "satz": "Она́ су́шит во́лосы фе́ном.",
+   "satz_de": "Sie föhnt sich die Haare.",
+   "hinweis": "фе́ном – womit? → Instrumental (-ом); суши́ть – trocknen: я сушу́, ты су́шишь"
+  },
+  {
+   "id": "nozhnitsy",
+   "ru": "но́жницы",
+   "de": "die Schere",
+   "genus": "pl",
+   "hotspot": "hs-nozhnitsy",
+   "satz": "Где но́жницы?",
+   "satz_de": "Wo ist die Schere?",
+   "hinweis": "но́жницы gibt es nur in der Mehrzahl: э́ти но́жницы; „eine Schere“ = одни́ но́жницы",
+   "de_zahl": "sg"
+  },
+  {
+   "id": "britva",
+   "ru": "бри́тва",
+   "de": "der Rasierer",
+   "genus": "f",
+   "hotspot": "hs-britva",
+   "satz": "Па́па бре́ется электри́ческой бри́твой.",
+   "satz_de": "Papa rasiert sich mit dem elektrischen Rasierer.",
+   "hinweis": "бри́твой – womit? → Instrumental (-а wird zu -ой); бри́ться – sich rasieren: я бре́юсь, ты бре́ешься, он бре́ется; электробри́тва – der Elektrorasierer"
+  },
+  {
+   "id": "pena_dlya_britya",
+   "ru": "пе́на для бритья́",
+   "de": "der Rasierschaum",
+   "genus": "f",
+   "hotspot": "hs-pena_dlya_britya",
+   "satz": "Пе́на для бритья́ стои́т у зе́ркала.",
+   "satz_de": "Der Rasierschaum steht am Spiegel.",
+   "hinweis": "для бритья́ – zum Rasieren (для + Genitiv von бритьё); у зе́ркала – am Spiegel (у + Genitiv: wo? → bei); пе́на – der Schaum"
+  },
+  {
+   "id": "odekolon",
+   "ru": "одеколо́н",
+   "de": "das Eau de Cologne, das Rasierwasser",
+   "genus": "m",
+   "hotspot": "hs-odekolon",
+   "satz": "По́сле бритья́ он по́льзуется одеколо́ном.",
+   "satz_de": "Nach der Rasur benutzt er Rasierwasser.",
+   "hinweis": "по́сле бритья́ – nach der Rasur (по́сле + Genitiv); по́льзоваться одеколо́ном – etwas benutzen (по́льзоваться + Instrumental); aus dem Französischen (eau de Cologne – „Kölnisch Wasser“)"
+  },
+  {
+   "id": "dezodorant",
+   "ru": "дезодора́нт",
+   "de": "das Deo",
+   "genus": "m",
+   "hotspot": "hs-dezodorant",
+   "satz": "Дезодора́нт стои́т на по́лочке.",
+   "satz_de": "Das Deo steht auf der Ablage.",
+   "hinweis": "на по́лочке – auf der Ablage (wo? → Präpositiv, Endung -е); по́лочка – kleines Brett, Verkleinerung von по́лка"
+  },
+  {
+   "id": "dukhi",
+   "ru": "духи́",
+   "de": "das Parfüm",
+   "genus": "pl",
+   "hotspot": "hs-dukhi",
+   "satz": "Э́то её люби́мые духи́.",
+   "satz_de": "Das ist ihr Lieblingsparfüm.",
+   "hinweis": "духи́ gibt es nur in der Mehrzahl (э́ти духи́, но́вые духи́) – auf Deutsch aber „das Parfüm“; im Satz Nominativ Plural",
+   "de_zahl": "sg"
+  },
+  {
+   "id": "krem",
+   "ru": "крем",
+   "de": "die Creme",
+   "genus": "m",
+   "hotspot": "hs-krem",
+   "satz": "Она́ ма́жет лицо́ кре́мом.",
+   "satz_de": "Sie cremt sich das Gesicht ein.",
+   "hinweis": "кре́мом – womit? → Instrumental (-ом); ма́зать – (ein)schmieren: я ма́жу, ты ма́жешь; крем для рук – die Handcreme"
+  },
+  {
+   "id": "pomada",
+   "ru": "пома́да",
+   "de": "der Lippenstift",
+   "genus": "f",
+   "hotspot": "hs-pomada",
+   "satz": "У ма́мы кра́сная пома́да.",
+   "satz_de": "Mama hat einen roten Lippenstift.",
+   "hinweis": "у ма́мы – bei Mama, d. h. Mama hat (у + Genitiv, Endung -ы); пома́да heißt hier „Lippenstift“ (voll: губна́я пома́да), кра́сить гу́бы пома́дой – die Lippen schminken"
+  },
+  {
+   "id": "tush",
+   "ru": "тушь",
+   "de": "die Wimperntusche",
+   "genus": "f",
+   "hotspot": "hs-tush",
+   "satz": "Тушь лежи́т ря́дом с пома́дой.",
+   "satz_de": "Die Wimperntusche liegt neben dem Lippenstift.",
+   "hinweis": "ря́дом с пома́дой – neben dem Lippenstift (ря́дом с + Instrumental, -а wird zu -ой); тушь ist weiblich (Endung -ь)"
+  },
+  {
+   "id": "kosmetichka",
+   "ru": "косме́тичка",
+   "de": "die Kosmetiktasche",
+   "genus": "f",
+   "hotspot": "hs-kosmetichka",
+   "satz": "В косме́тичке пома́да и тушь.",
+   "satz_de": "In der Kosmetiktasche sind Lippenstift und Wimperntusche.",
+   "hinweis": "в косме́тичке – in der Kosmetiktasche (wo? → Präpositiv, Endung -е); косме́тика – die Kosmetik"
+  },
+  {
+   "id": "tualetnaya_bumaga",
+   "ru": "туале́тная бума́га",
+   "de": "das Toilettenpapier",
+   "genus": "f",
+   "hotspot": "hs-tualetnaya_bumaga",
+   "satz": "Туале́тная бума́га ко́нчилась!",
+   "satz_de": "Das Toilettenpapier ist alle!",
+   "hinweis": "ко́нчиться – zu Ende gehen, alle sein (Vergangenheit, weiblich: ко́нчилась); бума́га – Papier, hier ein Stoffwort"
+  },
+  {
+   "id": "stiralnaya_mashina",
+   "ru": "стира́льная маши́на",
+   "de": "die Waschmaschine",
+   "genus": "f",
+   "hotspot": "hs-stiralnaya_mashina",
+   "satz": "Стира́льная маши́на стира́ет бельё.",
+   "satz_de": "Die Waschmaschine wäscht die Wäsche.",
+   "hinweis": "бельё – die Wäsche (Akkusativ, gleich wie Nominativ); стира́ть – Wäsche waschen (мыть – Hände, Geschirr, Boden waschen)"
+  },
+  {
+   "id": "vesy",
+   "ru": "весы́",
+   "de": "die Waage",
+   "genus": "pl",
+   "hotspot": "hs-vesy",
+   "satz": "Я встаю́ на весы́.",
+   "satz_de": "Ich stelle mich auf die Waage.",
+   "hinweis": "на весы́ – auf die Waage (wohin? → Akkusativ; bei Dingen in der Mehrzahl gleich wie der Nominativ); весы́ gibt es nur in der Mehrzahl, auf Deutsch aber „die Waage“",
+   "de_zahl": "sg"
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Boden, der Fußboden",
+   "genus": "m",
+   "satz": "Пол в ва́нной тёплый.",
+   "satz_de": "Der Boden im Bad ist warm.",
+   "hinweis": "на полу́ – auf dem Boden (wo? → Präpositiv mit Sonderendung -у́); в ва́нной – im Bad (ва́нная ко́мната: Adjektiv, Präpositiv -ой)"
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "На стене́ виси́т зе́ркало.",
+   "satz_de": "An der Wand hängt ein Spiegel.",
+   "hinweis": "на стене́ – an der Wand (wo? → Präpositiv, Endung -е); Mehrzahl сте́ны (die Betonung springt nach vorn)"
+  },
+  {
+   "id": "plitka",
+   "ru": "пли́тка",
+   "de": "die Fliese, die Fliesen",
+   "genus": "f",
+   "satz": "Пли́тка на стене́ све́тлая.",
+   "satz_de": "Die Fliesen an der Wand sind hell.",
+   "hinweis": "пли́тка steht oft für alle Fliesen zusammen; auch „Kochplatte“ und „Tafel“ (пли́тка шокола́да)"
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke",
+   "genus": "m",
+   "satz": "Потоло́к в ва́нной бе́лый.",
+   "satz_de": "Die Decke im Bad ist weiß.",
+   "hinweis": "на потолке́ – an der Decke (wo? → Präpositiv, Endung -е; das о fällt aus: потоло́к → потолка́)"
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "Окно́ в ва́нной из ма́тового стекла́.",
+   "satz_de": "Das Fenster im Bad ist aus Milchglas.",
+   "hinweis": "из ма́тового стекла́ – aus mattem Glas (из + Genitiv, Endung -а); ма́товое стекло́ – Milchglas (man sieht nicht hindurch)"
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "На подоко́ннике стои́т цвето́к.",
+   "satz_de": "Auf der Fensterbank steht eine Blume.",
+   "hinweis": "на подоко́ннике – auf der Fensterbank (wo? → Präpositiv, Endung -е); под + окно́: was unter dem Fenster ist"
+  },
+  {
+   "id": "tsvetok",
+   "ru": "цвето́к",
+   "de": "die Blume, die Topfpflanze",
+   "genus": "m",
+   "satz": "Цвето́к лю́бит вла́жный во́здух.",
+   "satz_de": "Die Pflanze mag feuchte Luft.",
+   "hinweis": "Mehrzahl цветы́; цвето́к в горшке́ – die Topfpflanze"
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Закро́й дверь, пожа́луйста.",
+   "satz_de": "Mach bitte die Tür zu.",
+   "hinweis": "дверь – Akkusativ gleich wie Nominativ (закро́й дверь); weiblich auf -ь: э́та дверь; Mehrzahl две́ри; закры́ть / откры́ть – zu- / aufmachen"
+  },
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die Lampe",
+   "genus": "f",
+   "satz": "Ла́мпа на потолке́ кру́глая.",
+   "satz_de": "Die Lampe an der Decke ist rund.",
+   "hinweis": "на потолке́ – an der Decke (wo? → Präpositiv, Endung -е); включи́ть ла́мпу – die Lampe einschalten (wen/was? → Akkusativ, -а wird zu -у)"
+  },
+  {
+   "id": "podsvetka",
+   "ru": "подсве́тка",
+   "de": "die Beleuchtung (über dem Spiegel)",
+   "genus": "f",
+   "satz": "Над зе́ркалом подсве́тка.",
+   "satz_de": "Über dem Spiegel ist eine Beleuchtung.",
+   "hinweis": "над зе́ркалом – über dem Spiegel (над + Instrumental: wo? → Endung -ом); подсве́тка – von под- und свет (das Licht)"
+  },
+  {
+   "id": "ventilyatsiya",
+   "ru": "вентиля́ция",
+   "de": "die Lüftung",
+   "genus": "f",
+   "satz": "Вентиля́ция убира́ет пар.",
+   "satz_de": "Die Lüftung zieht den Dampf ab.",
+   "hinweis": "пар – der Dampf; убира́ть – wegräumen, entfernen"
+  },
+  {
+   "id": "rozetka",
+   "ru": "розе́тка",
+   "de": "die Steckdose",
+   "genus": "f",
+   "satz": "Фен включён в розе́тку.",
+   "satz_de": "Der Föhn ist eingesteckt.",
+   "hinweis": "в розе́тку – in die Steckdose (в + Akkusativ: wohin?, -а wird zu -у); включён – eingeschaltet, angeschlossen (Kurzform)"
+  },
+  {
+   "id": "polotentsesushitel",
+   "ru": "полотенцесуши́тель",
+   "de": "der Handtuchheizkörper",
+   "genus": "m",
+   "satz": "Полоте́нца со́хнут на полотенцесуши́теле.",
+   "satz_de": "Die Handtücher trocknen auf dem Handtuchheizkörper.",
+   "hinweis": "полоте́нце + суши́ть: „Handtuchtrockner“; со́хнуть – (von selbst) trocknen"
+  },
+  {
+   "id": "kovrik",
+   "ru": "ко́врик",
+   "de": "die Badematte",
+   "genus": "m",
+   "satz": "Ко́врик лежи́т пе́ред ва́нной.",
+   "satz_de": "Die Badematte liegt vor der Badewanne.",
+   "hinweis": "пе́ред ва́нной – vor der Badewanne (пе́ред + Instrumental: -а wird zu -ой); ко́врик – kleiner Teppich (ковёр)"
+  },
+  {
+   "id": "shkafchik",
+   "ru": "шка́фчик",
+   "de": "das Schränkchen",
+   "genus": "m",
+   "satz": "Под ра́ковиной шка́фчик.",
+   "satz_de": "Unter dem Waschbecken ist ein Schränkchen.",
+   "hinweis": "под ра́ковиной – unter dem Waschbecken (под + Instrumental bei wo?: -а wird zu -ой); шка́фчик – kleiner шкаф (Schrank)"
+  },
+  {
+   "id": "stoleshnitsa",
+   "ru": "столе́шница",
+   "de": "die Platte (des Waschtischs)",
+   "genus": "f",
+   "satz": "На столе́шнице лежи́т расчёска.",
+   "satz_de": "Auf der Platte liegt ein Kamm.",
+   "hinweis": "на столе́шнице – auf der Platte (wo? → Präpositiv, Endung -е); столе́шница – die Platte eines Tisches (стол)"
+  },
+  {
+   "id": "polochka",
+   "ru": "по́лочка",
+   "de": "die Ablage",
+   "genus": "f",
+   "satz": "На по́лочке стоя́т духи́.",
+   "satz_de": "Auf der Ablage steht das Parfüm.",
+   "hinweis": "на по́лочке – auf der Ablage (wo? → Präpositiv, Endung -е); по́лочка – kleines Brett, Verkleinerung von по́лка"
+  },
+  {
+   "id": "polka",
+   "ru": "по́лка",
+   "de": "das Regal",
+   "genus": "f",
+   "satz": "На по́лке лежа́т полоте́нца.",
+   "satz_de": "Auf dem Regal liegen Handtücher.",
+   "hinweis": "на по́лке – auf dem Regal (Präpositiv); кни́жная по́лка – das Bücherregal"
+  },
+  {
+   "id": "korzina",
+   "ru": "корзи́на для белья́",
+   "de": "der Wäschekorb",
+   "genus": "f",
+   "satz": "Гря́зное бельё лежи́т в корзи́не.",
+   "satz_de": "Die schmutzige Wäsche liegt im Korb.",
+   "hinweis": "в корзи́не – im Korb (wo? → Präpositiv, Endung -е); для белья́ – für die Wäsche (для + Genitiv von бельё)"
+  },
+  {
+   "id": "poroshok",
+   "ru": "стира́льный порошо́к",
+   "de": "das Waschpulver",
+   "genus": "m",
+   "satz": "Стира́льный порошо́к стои́т на маши́не.",
+   "satz_de": "Das Waschpulver steht auf der Maschine.",
+   "hinweis": "порошо́к – Pulver (von по́рох, Schießpulver); стира́льный – Wasch- (von стира́ть)"
+  },
+  {
+   "id": "yorshik",
+   "ru": "ёршик",
+   "de": "die Klobürste",
+   "genus": "m",
+   "satz": "Ёршик стои́т ря́дом с унита́зом.",
+   "satz_de": "Die Klobürste steht neben der Toilette.",
+   "hinweis": "ря́дом с унита́зом – neben der Toilette (ря́дом с + Instrumental, -ом); ёрш ist der Kaulbarsch – ein stacheliger Fisch, ёршик ist „Stachel-Bürste“"
+  },
+  {
+   "id": "utochka",
+   "ru": "у́точка",
+   "de": "das Gummientchen",
+   "genus": "f",
+   "satz": "Ребёнок игра́ет с у́точкой.",
+   "satz_de": "Das Kind spielt mit dem Gummientchen.",
+   "hinweis": "с у́точкой – mit dem Entchen (игра́ть с + Instrumental, -а wird zu -ой); у́точка – Verkleinerung von у́тка (die Ente); рези́новая у́точка – die Gummiente"
+  },
+  {
+   "id": "vatnye_diski",
+   "ru": "ва́тные ди́ски",
+   "de": "die Wattepads",
+   "genus": "pl",
+   "satz": "Ва́тные ди́ски лежа́т в стака́не.",
+   "satz_de": "Die Wattepads liegen im Glas.",
+   "hinweis": "в стака́не – im Glas (wo? → Präpositiv, Endung -е); ва́та – die Watte; диск – die Scheibe"
+  },
+  {
+   "id": "musornoe_vedro",
+   "ru": "му́сорное ведро́",
+   "de": "der Mülleimer",
+   "genus": "n",
+   "satz": "Му́сорное ведро́ стои́т у ра́ковины.",
+   "satz_de": "Der Mülleimer steht beim Waschbecken.",
+   "hinweis": "у ра́ковины – beim Waschbecken (у + Genitiv, Endung -ы); му́сор – der Müll; ведро́ – der Eimer"
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-vanna": {
+    "ru": "ва́нна",
+    "de": "die Badewanne"
+   },
+   "ziel-u-dush": {
+    "ru": "душ",
+    "de": "die Dusche"
+   },
+   "ziel-u-rakovina": {
+    "ru": "ра́ковина",
+    "de": "das Waschbecken"
+   },
+   "ziel-u-kran": {
+    "ru": "кран",
+    "de": "der Wasserhahn"
+   },
+   "ziel-u-unitaz": {
+    "ru": "унита́з",
+    "de": "die Toilette (das Becken)"
+   },
+   "ziel-u-zerkalo": {
+    "ru": "зе́ркало",
+    "de": "der Spiegel"
+   },
+   "ziel-u-mylo": {
+    "ru": "мы́ло",
+    "de": "die Seife"
+   },
+   "ziel-u-shampun": {
+    "ru": "шампу́нь",
+    "de": "das Shampoo"
+   },
+   "ziel-u-gel_dlya_dusha": {
+    "ru": "гель для ду́ша",
+    "de": "das Duschgel"
+   },
+   "ziel-u-mochalka": {
+    "ru": "моча́лка",
+    "de": "der Waschlappen, der Badeschwamm"
+   },
+   "ziel-u-polotentse": {
+    "ru": "полоте́нце",
+    "de": "das Handtuch"
+   },
+   "ziel-u-khalat": {
+    "ru": "хала́т",
+    "de": "der Bademantel"
+   },
+   "ziel-u-tapochki": {
+    "ru": "та́почки",
+    "de": "die Hausschuhe"
+   },
+   "ziel-u-zubnaya_shchyotka": {
+    "ru": "зубна́я щётка",
+    "de": "die Zahnbürste"
+   },
+   "ziel-u-zubnaya_pasta": {
+    "ru": "зубна́я па́ста",
+    "de": "die Zahnpasta"
+   },
+   "ziel-u-raschyoska": {
+    "ru": "расчёска",
+    "de": "der Kamm"
+   },
+   "ziel-u-shchyotka_dlya_volos": {
+    "ru": "щётка для воло́с",
+    "de": "die Haarbürste"
+   },
+   "ziel-u-fen": {
+    "ru": "фен",
+    "de": "der Föhn"
+   },
+   "ziel-u-nozhnitsy": {
+    "ru": "но́жницы",
+    "de": "die Schere"
+   },
+   "ziel-u-britva": {
+    "ru": "бри́тва",
+    "de": "der Rasierer"
+   },
+   "ziel-u-pena_dlya_britya": {
+    "ru": "пе́на для бритья́",
+    "de": "der Rasierschaum"
+   },
+   "ziel-u-odekolon": {
+    "ru": "одеколо́н",
+    "de": "das Eau de Cologne, das Rasierwasser"
+   },
+   "ziel-u-dezodorant": {
+    "ru": "дезодора́нт",
+    "de": "das Deo"
+   },
+   "ziel-u-dukhi": {
+    "ru": "духи́",
+    "de": "das Parfüm"
+   },
+   "ziel-u-krem": {
+    "ru": "крем",
+    "de": "die Creme"
+   },
+   "ziel-u-pomada": {
+    "ru": "пома́да",
+    "de": "der Lippenstift"
+   },
+   "ziel-u-tush": {
+    "ru": "тушь",
+    "de": "die Wimperntusche"
+   },
+   "ziel-u-kosmetichka": {
+    "ru": "косме́тичка",
+    "de": "die Kosmetiktasche"
+   },
+   "ziel-u-tualetnaya_bumaga": {
+    "ru": "туале́тная бума́га",
+    "de": "das Toilettenpapier"
+   },
+   "ziel-u-stiralnaya_mashina": {
+    "ru": "стира́льная маши́на",
+    "de": "die Waschmaschine"
+   },
+   "ziel-u-vesy": {
+    "ru": "весы́",
+    "de": "die Waage"
+   },
+   "ziel-u-kovrik": {
+    "ru": "ко́врик",
+    "de": "die Badematte"
+   }
+  },
+  "utro": {
+   "titel": "Morgenroutine",
+   "text": "Was macht man morgens im Bad? Hör zu und tippe an, was man dafür braucht – an meinem Morgen, bei Papa und bei Mama.",
+   "runde": 10,
+   "folgen": [
+    [
+     "ya01_unitaz",
+     "ya02_mylo",
+     "ya03_kran",
+     "ya04_zubnaya_shchyotka",
+     "ya05_dush",
+     "ya06_shampun",
+     "ya07_polotentse",
+     "ya08_vesy",
+     "ya09_khalat"
+    ],
+    [
+     "papa01_tapochki",
+     "papa02_mochalka",
+     "papa03_polotentse",
+     "papa04_pena_dlya_britya",
+     "papa05_odekolon",
+     "papa06_raschyoska",
+     "papa07_dezodorant",
+     "papa08_nozhnitsy"
+    ],
+    [
+     "mama01_stiralnaya_mashina",
+     "mama02_vanna",
+     "mama03_fen",
+     "mama04_shchyotka_dlya_volos",
+     "mama05_krem",
+     "mama06_tush",
+     "mama07_pomada",
+     "mama08_dukhi",
+     "mama09_kosmetichka"
+    ]
+   ],
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "ya01_unitaz",
+     "ru": "Я просыпа́юсь и сра́зу иду́ в туале́т.",
+     "de": "Ich wache auf und gehe sofort auf die Toilette.",
+     "ziel": "ziel-u-unitaz",
+     "hinweis": "просыпа́ться – aufwachen: я просыпа́юсь (nach einem Vokal steht -сь, nach einem Konsonanten -ся). В туале́т – wohin? → Akkusativ. Im Bad ist das die Toilette: унита́з.",
+     "danach": {
+      "ru": "До́брое у́тро!",
+      "de": "Guten Morgen!"
+     }
+    },
+    {
+     "id": "ya02_mylo",
+     "ru": "Пото́м я мо́ю ру́ки.",
+     "de": "Danach wasche ich mir die Hände.",
+     "ziel": "ziel-u-mylo",
+     "hinweis": "мыть ру́ки – die Hände waschen: я мо́ю, ты мо́ешь. Was braucht man dazu außer Wasser? Etwas, das schäumt: мы́ло.",
+     "danach": {
+      "ru": "Ру́ки чи́стые.",
+      "de": "Die Hände sind sauber."
+     },
+     "falsch": {
+      "ziel-u-rakovina": "Am Waschbecken (ра́ковина) bist du richtig – aber womit wäschst du die Hände? Mit Seife: с мы́лом.",
+      "ziel-u-kran": "Das Wasser kommt aus dem Hahn (кран). Gesucht ist, womit man die Hände wäscht: мы́ло, die Seife."
+     }
+    },
+    {
+     "id": "ya03_kran",
+     "ru": "Я открыва́ю кран и умыва́юсь холо́дной водо́й.",
+     "de": "Ich drehe den Wasserhahn auf und wasche mir das Gesicht mit kaltem Wasser.",
+     "ziel": "ziel-u-kran",
+     "hinweis": "Akkusativ, denn was öffne ich?: открыва́ть кран (männlich, gleich wie der Nominativ). умыва́ться – sich das Gesicht waschen: я умыва́юсь. холо́дной водо́й – womit? → Instrumental (вода́ wird zu водо́й, холо́дная zu холо́дной).",
+     "danach": {
+      "ru": "Брр, холо́дная вода́!",
+      "de": "Brr, kaltes Wasser!"
+     },
+     "falsch": {
+      "ziel-u-rakovina": "Das ist das Waschbecken (ра́ковина). Aufdrehen (откры́ть) kann man nur den Hahn: кран.",
+      "ziel-u-dush": "Unter die Dusche gehst du gleich. Zum Gesichtwaschen drehst du den Hahn am Waschbecken auf: кран."
+     }
+    },
+    {
+     "id": "ya04_zubnaya_shchyotka",
+     "ru": "Тепе́рь я чи́щу зу́бы.",
+     "de": "Jetzt putze ich mir die Zähne.",
+     "ziel": "ziel-u-zubnaya_shchyotka",
+     "hinweis": "чи́стить зу́бы – Zähne putzen: я чи́щу (ст wird zu щ), ты чи́стишь. Womit? → Instrumental (-ой): зубно́й щёткой. Das Werkzeug zum Putzen ist die Zahnbürste.",
+     "danach": {
+      "ru": "Зу́бы бе́лые!",
+      "de": "Die Zähne sind weiß!"
+     },
+     "falsch": {
+      "ziel-u-zubnaya_pasta": "Die Zahnpasta (зубна́я па́ста) braucht man auch – aber чи́стить зу́бы macht man mit der Bürste, die Paste kommt gleich darauf. Gesucht ist zuerst die Zahnbürste: зубна́я щётка.",
+      "ziel-u-raschyoska": "Das ist ein Kamm (расчёска) – für die Haare. Für die Zähne brauchst du die Zahnbürste: зубна́я щётка.",
+      "ziel-u-shchyotka_dlya_volos": "Auch eine Bürste – aber für die Haare (щётка для воло́с). Gesucht ist die Zahnbürste: зубна́я щётка."
+     },
+     "dann": {
+      "ziel": "ziel-u-zubnaya_pasta",
+      "ru": "А на щётку нужна́ зубна́я па́ста.",
+      "de": "Und auf die Bürste braucht man Zahnpasta.",
+      "hinweis": "нужна́ – wird gebraucht (passt sich an па́ста an: weiblich → нужна́). на щётку – wohin? → Akkusativ (-а wird zu -у). Gesucht ist die Zahnpasta (die Tube): зубна́я па́ста.",
+      "falsch": {
+       "ziel-u-krem": "Das ist eine Creme (крем) – für das Gesicht. Auf die Zahnbürste kommt Zahnpasta: зубна́я па́ста."
+      }
+     }
+    },
+    {
+     "id": "ya05_dush",
+     "ru": "Пото́м я принима́ю душ.",
+     "de": "Danach dusche ich.",
+     "ziel": "ziel-u-dush",
+     "hinweis": "принима́ть душ – duschen (wörtlich: eine Dusche nehmen): я принима́ю. Akkusativ, denn was nehme ich? – душ (männlich, gleich wie der Nominativ).",
+     "danach": {
+      "ru": "Тёплая вода́ – как хорошо́!",
+      "de": "Warmes Wasser – wie schön!"
+     },
+     "falsch": {
+      "ziel-u-vanna": "Das ist die Badewanne (ва́нна) – in ihr badet man: принима́ть ва́нну. Gesucht ist die Dusche: душ."
+     }
+    },
+    {
+     "id": "ya06_shampun",
+     "ru": "В ду́ше я мо́ю го́лову.",
+     "de": "In der Dusche wasche ich mir die Haare.",
+     "ziel": "ziel-u-shampun",
+     "hinweis": "мыть го́лову – die Haare waschen (wörtlich: den Kopf). Womit? → Instrumental: шампу́нем (-ь wird zu -ем). в ду́ше – wo? → Präpositiv.",
+     "danach": {
+      "ru": "Во́лосы чи́стые.",
+      "de": "Die Haare sind sauber."
+     },
+     "falsch": {
+      "ziel-u-dush": "In der Dusche (в ду́ше) stehst du schon. Gesucht ist, womit du die Haare wäschst: шампу́нь.",
+      "ziel-u-gel_dlya_dusha": "Duschgel (гель для ду́ша) ist für den Körper. Für die Haare (мыть го́лову) nimmt man Shampoo: шампу́нь.",
+      "ziel-u-mylo": "Mit Seife (мы́ло) wäscht man die Hände. Für die Haare nimmt man Shampoo: шампу́нь."
+     }
+    },
+    {
+     "id": "ya07_polotentse",
+     "ru": "Я выхожу́ из ду́ша и вытира́юсь.",
+     "de": "Ich komme aus der Dusche und trockne mich ab.",
+     "ziel": "ziel-u-polotentse",
+     "hinweis": "вытира́ться – sich abtrocknen: я вытира́юсь. из ду́ша – woher? → Genitiv (из + Genitiv, Endung -а). Womit? → Instrumental: полоте́нцем (-е wird zu -ем).",
+     "danach": {
+      "ru": "Тепе́рь я сухо́й.",
+      "de": "Jetzt bin ich trocken."
+     },
+     "falsch": {
+      "ziel-u-khalat": "Den Bademantel (хала́т) ziehst du gleich an. Abtrocknen (вытира́ться) tut man sich mit dem Handtuch: полоте́нце.",
+      "ziel-u-kovrik": "Auf der Matte stehst du. Abtrocknen tut man sich mit dem Handtuch: полоте́нце."
+     }
+    },
+    {
+     "id": "ya08_vesy",
+     "ru": "Пото́м я взве́шиваюсь.",
+     "de": "Danach wiege ich mich.",
+     "ziel": "ziel-u-vesy",
+     "hinweis": "взве́шиваться – sich wiegen: я взве́шиваюсь. Dazu stellt man sich auf die Waage: встать на весы́ (весы́ gibt es nur in der Mehrzahl).",
+     "danach": {
+      "ru": "Се́мьдесят килогра́ммов. Норма́льно!",
+      "de": "Siebzig Kilo. In Ordnung!"
+     }
+    },
+    {
+     "id": "ya09_khalat",
+     "ru": "Я надева́ю хала́т и иду́ за́втракать.",
+     "de": "Ich ziehe den Bademantel an und gehe frühstücken.",
+     "ziel": "ziel-u-khalat",
+     "hinweis": "Akkusativ, denn was ziehe ich an?: надева́ть хала́т (männlich, gleich wie der Nominativ). за́втракать – frühstücken.",
+     "danach": {
+      "ru": "Прия́тного аппети́та!",
+      "de": "Guten Appetit!"
+     },
+     "falsch": {
+      "ziel-u-polotentse": "Das ist ein Handtuch (полоте́нце). Anziehen (надева́ть) kann man den Bademantel: хала́т."
+     }
+    },
+    {
+     "id": "papa01_tapochki",
+     "ru": "Па́па встаёт и надева́ет та́почки.",
+     "de": "Papa steht auf und zieht die Hausschuhe an.",
+     "ziel": "ziel-u-tapochki",
+     "hinweis": "встава́ть – aufstehen: он встаёт. Akkusativ, denn was zieht er an?: та́почки (Mehrzahl, bei Dingen gleich wie der Nominativ).",
+     "danach": {
+      "ru": "Па́па уже́ в та́почках.",
+      "de": "Papa hat schon die Hausschuhe an."
+     },
+     "falsch": {
+      "ziel-u-kovrik": "Das ist die Badematte (ко́врик). Anziehen kann man die Hausschuhe: та́почки."
+     }
+    },
+    {
+     "id": "papa02_mochalka",
+     "ru": "Он принима́ет душ и мо́ется моча́лкой.",
+     "de": "Er duscht und wäscht sich mit dem Waschlappen (Badeschwamm).",
+     "ziel": "ziel-u-mochalka",
+     "hinweis": "мы́ться – sich waschen: он мо́ется. моча́лкой – womit? → Instrumental (-а wird zu -ой). Gesucht ist also die моча́лка.",
+     "danach": {
+      "ru": "Па́па чи́стый.",
+      "de": "Papa ist sauber."
+     },
+     "falsch": {
+      "ziel-u-polotentse": "Mit dem Handtuch (полоте́нце) trocknet man sich ab. Gewaschen (мо́ется) wird mit dem Waschlappen: моча́лка.",
+      "ziel-u-mylo": "Das ist die Seife (мы́ло). Im Satz steht моча́лкой – mit dem Waschlappen."
+     }
+    },
+    {
+     "id": "papa03_polotentse",
+     "ru": "Пото́м па́па вытира́ется.",
+     "de": "Danach trocknet Papa sich ab.",
+     "ziel": "ziel-u-polotentse",
+     "hinweis": "вытира́ться – sich abtrocknen: я вытира́юсь, он вытира́ется. Nach einem Konsonanten steht -ся. Womit? → Instrumental: полоте́нцем (-е wird zu -ем).",
+     "danach": {
+      "ru": "Полоте́нце мо́крое.",
+      "de": "Das Handtuch ist nass."
+     },
+     "falsch": {
+      "ziel-u-khalat": "Den Bademantel (хала́т) zieht man an. Abtrocknen tut man sich mit dem Handtuch: полоте́нце."
+     }
+    },
+    {
+     "id": "papa04_pena_dlya_britya",
+     "ru": "Па́па хо́чет побри́ться. Что ему́ ну́жно снача́ла?",
+     "de": "Papa will sich rasieren. Was braucht er zuerst?",
+     "ziel": "ziel-u-pena_dlya_britya",
+     "hinweis": "побри́ться – sich rasieren (einmal, bis es fertig ist); sonst бри́ться: он бре́ется. ему́ ну́жно – er braucht (ему́ = Dativ, wem?). снача́ла – zuerst. Vor dem Rasieren kommt Schaum aufs Gesicht: пе́на для бритья́.",
+     "danach": {
+      "ru": "Лицо́ в пе́не, как у Де́да Моро́за!",
+      "de": "Das Gesicht voller Schaum, wie beim Väterchen Frost!"
+     },
+     "falsch": {
+      "ziel-u-britva": "Den Rasierer (бри́тва) braucht er gleich – aber снача́ла heißt „zuerst“: erst der Rasierschaum, пе́на для бритья́.",
+      "ziel-u-krem": "Das ist eine Creme (крем). Vor dem Rasieren kommt der Rasierschaum: пе́на для бритья́."
+     },
+     "dann": {
+      "ziel": "ziel-u-britva",
+      "ru": "А тепе́рь он бре́ется.",
+      "de": "Und jetzt rasiert er sich.",
+      "hinweis": "бри́ться: я бре́юсь, ты бре́ешься, он бре́ется. Womit? → Instrumental: бри́твой (-а wird zu -ой).",
+      "falsch": {
+       "ziel-u-pena_dlya_britya": "Der Schaum ist schon im Gesicht. Jetzt rasiert er sich – womit? Mit dem Rasierer: бри́тва.",
+       "ziel-u-nozhnitsy": "Mit der Schere (но́жницы) schneidet man. Zum Rasieren nimmt Papa den Rasierer: бри́тва."
+      }
+     }
+    },
+    {
+     "id": "papa05_odekolon",
+     "ru": "По́сле бритья́ па́па ду́шится.",
+     "de": "Nach dem Rasieren parfümiert Papa sich.",
+     "ziel": "ziel-u-odekolon",
+     "hinweis": "души́ться – sich parfümieren: он ду́шится. по́сле бритья́ – nach dem Rasieren (по́сле + Genitiv). Männer nehmen das Rasierwasser: одеколо́н.",
+     "danach": {
+      "ru": "Как па́па хорошо́ па́хнет!",
+      "de": "Wie gut Papa riecht!"
+     },
+     "falsch": {
+      "ziel-u-dukhi": "Das sind Mamas Parfüm-Flakons: духи́. Papa nimmt das Rasierwasser: одеколо́н.",
+      "ziel-u-dezodorant": "Das Deo (дезодора́нт) kommt gleich. Nach dem Rasieren nimmt Papa das Rasierwasser: одеколо́н."
+     }
+    },
+    {
+     "id": "papa06_raschyoska",
+     "ru": "Па́па причёсывается расчёской.",
+     "de": "Papa kämmt sich mit dem Kamm.",
+     "ziel": "ziel-u-raschyoska",
+     "hinweis": "причёсываться – sich kämmen: он причёсывается. расчёской – womit? → Instrumental (-а wird zu -ой). Gesucht ist die расчёска.",
+     "danach": {
+      "ru": "Па́па краси́вый.",
+      "de": "Papa sieht gut aus."
+     },
+     "falsch": {
+      "ziel-u-shchyotka_dlya_volos": "Das ist eine Haarbürste (щётка для воло́с). Im Satz steht расчёской – mit dem Kamm.",
+      "ziel-u-zubnaya_shchyotka": "Das ist die Zahnbürste. Im Satz steht расчёской – mit dem Kamm: расчёска."
+     }
+    },
+    {
+     "id": "papa07_dezodorant",
+     "ru": "Пото́м он по́льзуется дезодора́нтом.",
+     "de": "Danach benutzt er Deo.",
+     "ziel": "ziel-u-dezodorant",
+     "hinweis": "по́льзоваться – benutzen; danach steht der Instrumental (womit?): дезодора́нтом (Endung -ом).",
+     "danach": {
+      "ru": "Тепе́рь па́па гото́в.",
+      "de": "Jetzt ist Papa fertig."
+     },
+     "falsch": {
+      "ziel-u-odekolon": "Das ist das Rasierwasser (одеколо́н). Im Satz steht дезодора́нтом – das Deo."
+     }
+    },
+    {
+     "id": "papa08_nozhnitsy",
+     "ru": "Па́па стрижёт но́гти.",
+     "de": "Papa schneidet sich die Nägel.",
+     "ziel": "ziel-u-nozhnitsy",
+     "hinweis": "стричь – schneiden: он стрижёт. Akkusativ, denn was schneidet er?: но́гти (Mehrzahl von но́готь). Womit? → Instrumental: но́жницами (но́жницы gibt es nur in der Mehrzahl, Endung -ами).",
+     "danach": {
+      "ru": "Аккура́тно!",
+      "de": "Vorsichtig!"
+     },
+     "falsch": {
+      "ziel-u-britva": "Mit dem Rasierer (бри́тва) rasiert man sich. Nägel schneidet man mit der Schere: но́жницы."
+     }
+    },
+    {
+     "id": "mama01_stiralnaya_mashina",
+     "ru": "Ма́ма стира́ет бельё.",
+     "de": "Mama wäscht die Wäsche.",
+     "ziel": "ziel-u-stiralnaya_mashina",
+     "hinweis": "стира́ть – Wäsche waschen (мыть – Hände, Geschirr, Haare waschen): она стира́ет. Das macht im Bad die Waschmaschine: стира́льная маши́на.",
+     "danach": {
+      "ru": "Маши́на рабо́тает.",
+      "de": "Die Maschine läuft."
+     },
+     "falsch": {
+      "ziel-u-vanna": "In der Badewanne badet man. Wäsche waschen (стира́ть) macht die Waschmaschine: стира́льная маши́на."
+     }
+    },
+    {
+     "id": "mama02_vanna",
+     "ru": "Пото́м она́ принима́ет ва́нну.",
+     "de": "Danach badet sie.",
+     "ziel": "ziel-u-vanna",
+     "hinweis": "принима́ть ва́нну – baden (wörtlich: ein Bad nehmen). ва́нну – Akkusativ, denn was nimmt sie? (-а wird zu -у).",
+     "danach": {
+      "ru": "Ма́ма лежи́т в ва́нне и отдыха́ет.",
+      "de": "Mama liegt in der Wanne und ruht sich aus."
+     },
+     "falsch": {
+      "ziel-u-dush": "Das ist die Dusche (душ): принима́ть душ. Im Satz steht ва́нну – die Badewanne."
+     }
+    },
+    {
+     "id": "mama03_fen",
+     "ru": "По́сле ва́нны она́ су́шит во́лосы.",
+     "de": "Nach dem Bad trocknet sie sich die Haare.",
+     "ziel": "ziel-u-fen",
+     "hinweis": "суши́ть – trocknen: она су́шит. по́сле ва́нны – nach dem Bad (по́сле + Genitiv, -а wird zu -ы). во́лосы – Akkusativ Mehrzahl, denn was trocknet sie? Dazu braucht man warme Luft: фен.",
+     "danach": {
+      "ru": "Во́лосы сухи́е.",
+      "de": "Die Haare sind trocken."
+     },
+     "falsch": {
+      "ziel-u-polotentse": "Mit dem Handtuch trocknet man sich ab. Die Haare trocknet (су́шит) man im Bad mit warmer Luft aus dem Föhn: фен.",
+      "ziel-u-vanna": "Das ist die Badewanne (ва́нна) – das Bad ist schon vorbei (по́сле ва́нны). Die Haare trocknet sie mit dem Föhn: фен."
+     }
+    },
+    {
+     "id": "mama04_shchyotka_dlya_volos",
+     "ru": "Она́ расчёсывает во́лосы щёткой.",
+     "de": "Sie bürstet sich die Haare mit der Bürste.",
+     "ziel": "ziel-u-shchyotka_dlya_volos",
+     "hinweis": "расчёсывать во́лосы – die Haare kämmen, bürsten. щёткой – womit? → Instrumental (-а wird zu -ой). Gemeint ist die Haarbürste: щётка для воло́с.",
+     "danach": {
+      "ru": "Дли́нные, краси́вые во́лосы.",
+      "de": "Lange, schöne Haare."
+     },
+     "falsch": {
+      "ziel-u-raschyoska": "Das ist der Kamm (расчёска). Im Satz steht щёткой – mit der Bürste: щётка для воло́с.",
+      "ziel-u-zubnaya_shchyotka": "Auch eine щётка – aber für die Zähne. Für die Haare nimmt man die Haarbürste: щётка для воло́с."
+     }
+    },
+    {
+     "id": "mama05_krem",
+     "ru": "Пото́м она́ ма́жет лицо́ кре́мом.",
+     "de": "Danach cremt sie sich das Gesicht ein.",
+     "ziel": "ziel-u-krem",
+     "hinweis": "ма́зать – (ein)schmieren: она ма́жет (з wird zu ж). Akkusativ, denn was cremt sie ein?: лицо́ (sächlich, gleich wie der Nominativ). кре́мом – womit? → Instrumental (-ом, крем ist männlich).",
+     "danach": {
+      "ru": "Ко́жа мя́гкая.",
+      "de": "Die Haut ist weich."
+     },
+     "falsch": {
+      "ziel-u-zubnaya_pasta": "Das ist die Zahnpasta. Im Satz steht кре́мом – mit Creme: крем."
+     }
+    },
+    {
+     "id": "mama06_tush",
+     "ru": "Ма́ма кра́сит ресни́цы.",
+     "de": "Mama tuscht sich die Wimpern.",
+     "ziel": "ziel-u-tush",
+     "hinweis": "кра́сить – färben, schminken: она кра́сит. Akkusativ, denn was schminkt sie?: ресни́цы (Mehrzahl). Für die Wimpern gibt es die Wimperntusche: тушь.",
+     "danach": {
+      "ru": "Глаза́ больши́е и я́ркие.",
+      "de": "Die Augen sind groß und strahlend."
+     },
+     "falsch": {
+      "ziel-u-pomada": "Lippenstift (пома́да) ist für die Lippen (гу́бы). Für die Wimpern (ресни́цы) nimmt man Wimperntusche: тушь."
+     }
+    },
+    {
+     "id": "mama07_pomada",
+     "ru": "Тепе́рь она́ кра́сит гу́бы.",
+     "de": "Jetzt schminkt sie sich die Lippen.",
+     "ziel": "ziel-u-pomada",
+     "hinweis": "кра́сить гу́бы – die Lippen schminken. Akkusativ, denn was schminkt sie?: гу́бы (Mehrzahl). Dafür gibt es den Lippenstift: пома́да.",
+     "danach": {
+      "ru": "Кра́сные гу́бы!",
+      "de": "Rote Lippen!"
+     },
+     "falsch": {
+      "ziel-u-tush": "Wimperntusche (тушь) ist für die Wimpern. Für die Lippen (гу́бы) nimmt man den Lippenstift: пома́да."
+     }
+    },
+    {
+     "id": "mama08_dukhi",
+     "ru": "Ма́ма ду́шится духа́ми.",
+     "de": "Mama parfümiert sich mit Parfüm.",
+     "ziel": "ziel-u-dukhi",
+     "hinweis": "души́ться – sich parfümieren: я душу́сь, она ду́шится. духа́ми – womit? → Instrumental Mehrzahl (Endung -ами); духи́ gibt es nur in der Mehrzahl. Frauen nehmen Parfüm.",
+     "danach": {
+      "ru": "Па́хнет ро́зами.",
+      "de": "Es riecht nach Rosen."
+     },
+     "falsch": {
+      "ziel-u-odekolon": "Das ist Papas Rasierwasser (одеколо́н). Mama nimmt Parfüm: духи́.",
+      "ziel-u-dezodorant": "Das ist ein Deo (дезодора́нт). Sich parfümieren (души́ться) tut man mit Parfüm: духи́."
+     }
+    },
+    {
+     "id": "mama09_kosmetichka",
+     "ru": "Всё! Она́ кладёт косме́тику в косме́тичку.",
+     "de": "Fertig! Sie legt die Kosmetik in die Kosmetiktasche.",
+     "ziel": "ziel-u-kosmetichka",
+     "hinweis": "класть – legen: она кладёт. в косме́тичку – wohin? → Akkusativ (-а wird zu -у). Die косме́тичка ist die kleine Tasche für die Kosmetik.",
+     "danach": {
+      "ru": "Ма́ма гото́ва. Мо́жно идти́!",
+      "de": "Mama ist fertig. Wir können gehen!"
+     }
+    }
+   ]
+  }
+ }
+}

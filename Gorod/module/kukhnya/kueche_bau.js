@@ -1,6 +1,8 @@
 // Küche in 3D (Modul kukhnya) – baut die helle russische Landhausküche mit Kochinsel, Kühlschrank, Samowar und der Hausfrau Vera.
-//   baueKueche(k, { imHaus })  →  { figuren, aktion(name, daten), stufe(name), jedesBild(dt, zeit, s), ende(), platz(fuer), stufen, orte }
+//   baueKueche(k, { imHaus, modell })  →  { figuren, aktion(name, daten), stufe(name), jedesBild(dt, zeit, s), ende(), platz(fuer), stufen, orte }
 // imHaus: das Wohnhaus baut Wände, Boden, Decke, Fenster, Türen, Licht selbst; hier entstehen dann nur Möbel, Fliesen, Vera usw.
+// modell: Hülle und Möbel kommen als Blender-Modell mit gebackenem Licht (werkzeuge/kueche_blender, geladen in raum3d.js);
+//         hier entstehen dann nur Bewegliches, Vorräte, Geräte, Vera, Kater, Uhr und alle Klickflächen.
 // Teile: kueche_masse (Maße), kueche_sammler (Vertexfarben-Netz), kueche_stoffe (Texturen), kueche_speisen (Hülle zu speisen3d),
 //        kueche_geraete (Modelle), kueche_moebel (Hülle + Einbauten), kueche_vorrat (Wörter + Plätze), kueche_effekte, kueche_koechin (Vera),
 //        kueche_tier (Kater, Uhr, Wecker, Gäste).
@@ -16,13 +18,13 @@ import { effekte } from './kueche_effekte.js';
 import { koechin } from './kueche_koechin.js';
 import { tiere } from './kueche_tier.js';
 
-export function baueKueche(k, { imHaus = false } = {}) {
+export function baueKueche(k, { imHaus = false, modell = false } = {}) {
     const { THREE } = k, q = k.quader;
     const sp = speisenHuelle(k);
     const { M } = stoffe(k);
     const S = sammler(k, { rau: 0.78 }), G = sammler(k, { rau: 0.3, metall: 0.55 });
     const B = {
-        k, THREE, S, G, M, F, imHaus, sp,
+        k, THREE, S, G, M, F, imHaus, modell, sp,
         zone: (id, box, opt) => k.zone(id, box, opt),
         hs: (id, box, von, auch) => k.hotspot('hs-' + id, box, von, auch),
         mini: (g) => sammler(k, { eltern: g }),
@@ -62,14 +64,15 @@ export function baueKueche(k, { imHaus = false } = {}) {
     // ------------------------------------------------------------------ gedeckter Tisch (Stufe stol)
     const t = TISCH, th = t.h + 0.006;
     const ZIELE = {
-        tarelka: [5.12, th + 0.02, -0.27, 0.13], sleva: [5.12, th, -0.5, 0.1], sprava: [5.12, th, -0.04, 0.1], pered: [4.97, th, -0.27, 0.1], za: [5.33, th, -0.27, 0.1],
-        seredina: [5.55, th, -0.27, 0.12], ryadom: [5.3, th, 0.06, 0.1], pod: [5.1, 0.0, -0.27, 0.16], stul: [4.62, 0.5, -0.27, 0.2], salfetka: [4.93, th, -0.52, 0.1],
+        tarelka: [5.12, th + 0.02, -0.27, 0.13], sleva: [5.12, th, -0.5, 0.1], sprava: [5.12, th, -0.04, 0.1], blyudtse: [5.34, th + 0.01, -0.5, 0.085], za: [5.33, th, -0.2, 0.09],
+        seredina: [5.58, th, -0.27, 0.13], ryadom: [5.36, th, 0.02, 0.09], stul: [4.58, 0.5, -0.27, 0.22],
     };
     Object.entries(ZIELE).forEach(([id, [x, y, z, r]]) => {
-        const hoch = id === 'pod' ? 0.55 : id === 'stul' ? 0.2 : 0.09;
+        const hoch = id === 'stul' ? 0.45 : 0.09;       // Stuhl: Sitz und Lehne
         k.ziel('ziel-t-' + id, q(x - r, y, z - r, x + r, y + hoch, z + r), [4.0, -0.3]);
     });
-    // Grundgedeck: in „Tisch decken“ stehen Teller, Glas und Serviette schon da (die Sätze beziehen sich darauf), bei „Gäste zum Essen“ ist für jeden Gast gedeckt
+    // Grundgedeck: in „Tisch decken“ stehen nur Teller und Untertasse schon da – alles andere legt man selbst hin, und es bleibt liegen
+    // (die Abläufe in werkzeuge/kukhnya/stol.py sind darauf abgestimmt: kein zweites Glas, nichts doppelt). Bei „Gäste zum Essen“ ist für jeden Gast gedeckt
     let tischListe = [], tischNetz = null, grund = null, gedeckt = [];
     const GEDECK = { ded: [5.98, -0.27, -1, 0], natasha: [5.3, -0.5, 0, 1], sasha: [5.3, -0.04, 0, -1] };       // Mitte des Tellers, Richtung zur Tischmitte
     function serviette(Q, x, y, z, ry) {
@@ -81,8 +84,9 @@ export function baueKueche(k, { imHaus = false } = {}) {
         const Q = sammler(k, { rau: 0.6 });
         if (grund) {
             MODELL.teller(Q.ort(ZIELE.tarelka[0], th, ZIELE.tarelka[2], 0), THREE, 0.115);
-            MODELL.stakan(Q.ort(5.32, th, -0.1, 0), THREE);
-            serviette(Q, ZIELE.salfetka[0] + 0.02, th, ZIELE.salfetka[2], 0);
+            // Untertasse / kleiner Teller (блю́дце): zum Tee für Tasse und Löffel, mittags für das Brot
+            Q.drehkoerper([[0, 0], [0.05, 0], [0.078, 0.012], [0.073, 0.013], [0.048, 0.004], [0, 0.004]], F.weiss, ZIELE.blyudtse[0], th, ZIELE.blyudtse[2], 18);
+            Q.drehkoerper([[0.0785, 0.008], [0.0785, 0.013]], F.kobalt, ZIELE.blyudtse[0], th, ZIELE.blyudtse[2], 18);
         }
         gedeckt.forEach(id => {
             const [x, z, rx, rz] = GEDECK[id] || []; if (x === undefined) return;
@@ -90,25 +94,37 @@ export function baueKueche(k, { imHaus = false } = {}) {
             MODELL.loeffel(Q.ort(x + rz * 0.14, th + 0.004, z - rx * 0.14, rx ? Math.PI / 2 : 0));
             MODELL.stakan(Q.ort(x + rx * 0.13 - rz * 0.12, th, z + rz * 0.08 + rx * 0.12, 0), THREE);
         });
+        // Mehreres am selben Platz liegt nebeneinander: rechts vom Teller erst das Messer, dann der Löffel; in der Mitte reihum
+        const NEBEN = { sprava: [[0, -0.06], [0, -0.005], [0, 0.05]], seredina: [[0, 0], [0.2, 0.03], [0.0, 0.24], [0.2, -0.17]] };
+        const schon = {};
         tischListe.forEach(({ ziel, ding }) => {
             const z = ZIELE[ziel]; if (!z) return;
-            const x = z[0] + (ziel === 'salfetka' ? 0.02 : 0), y = ziel === 'pod' ? 0.0 : ziel === 'stul' ? 0.485 : ziel === 'tarelka' || ziel === 'salfetka' ? th + 0.01 : th, zz = z[2];
-            const P = Q.ort(x, y, zz, 0);
+            const nr = schon[ziel] = (schon[ziel] || 0) + 1, [vx, vz] = (NEBEN[ziel] || [])[nr - 1] || [0, 0];
+            const x = z[0] + vx, y = ziel === 'stul' ? 0.485 : ziel === 'tarelka' ? th + 0.01 : th, zz = z[2] + vz;
             switch (ding) {
                 case 'tarelka': MODELL.teller(Q.ort(x, y, zz, 0), THREE, 0.115); break;
                 case 'vilka': MODELL.gabel(Q.ort(x, y + 0.004, zz, Math.PI / 2)); break;
-                case 'lozhka': MODELL.loeffel(Q.ort(x, y + 0.004, zz, Math.PI / 2)); break;
+                case 'lozhka': if (ziel === 'blyudtse') MODELL.loeffel(Q.ort(x + 0.015, th + 0.013, zz + 0.06, Math.PI / 2, 0.55));      // der kleine Löffel, am Rand neben der Tasse
+                    else MODELL.loeffel(Q.ort(x, y + 0.004, zz, Math.PI / 2)); break;
                 case 'nozh': MODELL.messer(Q.ort(x, y + 0.004, zz, Math.PI / 2)); break;
                 case 'stakan': MODELL.stakan(Q.ort(x, y, zz, 0), THREE); break;
                 case 'chashka': MODELL.chashka(Q.ort(x, y, zz, 0), THREE); break;
                 case 'salfetka': serviette(Q, x, y, zz, 0.3); break;
                 case 'miska': MODELL.miska(Q.ort(x, y, zz, 0, 0.6), THREE); break;
                 case 'chainik': MODELL.chainik(Q.ort(x, y, zz, 0), THREE); break;
-                case 'samovar': MODELL.samovar(Q.ort(x, y, zz, 0, 0.75)); break;
-                case 'korzina': Q.zyl(0.16, 0.2, 0xb8884a, x, y, zz, 14, 0.2); Q.zyl(0.205, 0.02, 0x8a6030, x, y + 0.2, zz, 14); break;
+                case 'samovar': MODELL.samovar(Q.ort(x, y, zz, -Math.PI / 2, 0.75), THREE); break;       // Hahn zum Gedeck
+                case 'khleb': if (ziel === 'blyudtse') { try { Q.gruppe(sp.ding(ding), x, th + 0.006, zz, 0.4, 0.42); } catch (e) { Q.box(0.09, 0.04, 0.06, 0x9a6a3a, x, th + 0.006, zz); } break; }
+                    try { Q.gruppe(sp.ding(ding), x, y, zz, 0, 1); } catch (e) { /* ohne Modell */ } break;
                 case 'butylka': Q.zyl(0.036, 0.17, 0x4f7f4a, x, y, zz, 14); Q.zyl(0.036, 0.05, 0x4f7f4a, x, y + 0.17, zz, 14, 0.013); Q.zyl(0.013, 0.05, 0x4f7f4a, x, y + 0.22, zz, 10); Q.zyl(0.016, 0.02, F.rot, x, y + 0.265, zz, 10); Q.zyl(0.0368, 0.07, F.creme, x, y + 0.06, zz, 14); break;
-                case 'polotentse': Q.box(0.26, 0.035, 0.18, F.weiss, x, y, zz, { ry: 0.2 }); Q.box(0.262, 0.008, 0.182, F.rot, x, y + 0.012, zz, { ry: 0.2 }); break;
-                case 'fartuk': Q.box(0.26, 0.03, 0.24, F.kobalt, x, y, zz, { ry: -0.2 }); Q.box(0.12, 0.008, 0.08, F.weiss, x, y + 0.03, zz, { ry: -0.2 }); Q.box(0.3, 0.012, 0.02, F.rot, x, y + 0.03, zz - 0.09, { ry: -0.2 }); break;
+                case 'polotentse': case 'fartuk': {
+                    if (ziel !== 'stul') { Q.box(0.26, 0.035, 0.2, ding === 'fartuk' ? F.kobalt : F.weiss, x, y, zz, { ry: 0.2 }); break; }
+                    // hängt über der Lehne des Stuhls an der Westseite (Lehnenholm bei x 4.435, Oberkante 0.91)
+                    const lx = TISCH.x - 0.88 - 0.185, fb = ding === 'fartuk' ? F.kobalt : F.weiss, br = ding === 'fartuk' ? 0.3 : 0.22;
+                    Q.box(0.012, 0.34, br, fb, lx + 0.024, 0.585, zz); Q.box(0.012, 0.22, br, fb, lx - 0.024, 0.705, zz); Q.box(0.06, 0.012, br, fb, lx, 0.915, zz);
+                    if (ding === 'fartuk') { Q.box(0.006, 0.1, 0.12, F.weiss, lx + 0.032, 0.64, zz); Q.box(0.006, 0.02, br, F.rot, lx + 0.032, 0.86, zz); }
+                    else [0.61, 0.65].forEach(h => Q.box(0.006, 0.018, br, F.rot, lx + 0.032, h, zz));
+                    break;
+                }
                 default: { try { Q.gruppe(sp.ding(ding), x, y, zz, 0, 1); } catch (e) { Q.zyl(0.04, 0.08, F.blau, x, y, zz, 10); } }
             }
         });

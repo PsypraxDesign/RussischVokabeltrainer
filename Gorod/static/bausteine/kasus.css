@@ -1,0 +1,63 @@
+/* Baustein „Fälle am Bahnhof“ (kasus.js): Karte über dem Bild mit Anzeige und Fall-Leiste */
+.ks-buehne { position: absolute; inset: 0; z-index: 2; display: grid; place-items: center; padding: 3%;
+    background: rgba(28, 32, 30, .5); backdrop-filter: blur(2px); animation: rein .4s var(--sanft); pointer-events: none; }
+.ks-buehne:empty { display: none; }
+.ks-karte { pointer-events: auto; display: flex; flex-direction: column; align-items: center; gap: 12px; width: min(100%, 760px);
+    max-height: 100%; overflow: auto; padding: 14px; border-radius: 14px; background: var(--papier);
+    box-shadow: 0 26px 46px -18px rgba(0, 0, 0, .7); }
+.ks-kopfzeile { align-self: stretch; display: flex; align-items: center; gap: 8px; font: 700 15px var(--schrift-ui); color: var(--malachit); }
+.ks-zeichen { font-size: 22px; }
+
+/* Durchsage / Kassiererin */
+.ks-durchsage { align-self: stretch; display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border-radius: 12px;
+    background: #fff; box-shadow: inset 0 0 0 1.5px var(--grau-hell); font: 400 17px/1.4 var(--schrift-ru); }
+.ks-laut { font-size: 22px; line-height: 1; animation: ks-wackeln 1.6s ease-in-out infinite; }
+@keyframes ks-wackeln { 0%, 100% { transform: rotate(0); } 15% { transform: rotate(-10deg); } 30% { transform: rotate(8deg); } 45% { transform: rotate(0); } }
+
+/* Zeile der Abfahrtstafel */
+.ks-tafel { width: 100%; }
+
+/* Fahrkarte */
+.ks-ticket { width: min(100%, 420px); border-radius: 10px; overflow: hidden; background: #fff; color: #233;
+    box-shadow: 0 10px 22px -12px rgba(0, 0, 0, .5), inset 0 0 0 1.5px #d6cfc0; font-family: var(--schrift-ui); }
+.ks-ticket-kopf { padding: 6px 12px; background: #b8392b; color: #fff; font-size: 11.5px; font-weight: 800; letter-spacing: .12em; }
+.ks-ticket-weg { padding: 10px 12px 4px; font-size: 20px; font-weight: 800; letter-spacing: .04em; }
+.ks-ticket-weg span { color: #b8392b; }
+.ks-ticket-felder { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; padding: 6px 12px 12px; border-top: 2px dashed #e3dccd; margin-top: 6px; }
+.ks-ticket-felder div { font: 700 17px 'Courier New', monospace; }
+.ks-ticket-felder small { display: block; font: 600 11px var(--schrift-ru); color: var(--grau); }
+.ks-ticket-felder .hell { background: #fff2c8; border-radius: 6px; padding: 0 6px; }
+
+/* Bahnhofsuhr */
+.ks-uhrkasten { display: flex; align-items: center; gap: 18px; }
+.ks-buehne .ks-uhrkasten svg.ks-uhr { width: 120px; height: 120px; flex: none; filter: drop-shadow(0 6px 8px rgba(0, 0, 0, .25)); }
+.ks-digital { padding: 6px 12px; border-radius: 8px; background: #15191b; color: #ffd166; font: 700 30px 'Courier New', monospace; letter-spacing: .08em; }
+
+/* Schild (Öffnungszeiten) */
+.ks-schild { min-width: 220px; padding: 12px 22px; border-radius: 8px; background: #1f4e47; color: #fff; text-align: center;
+    box-shadow: inset 0 0 0 3px #fbf7ef, 0 10px 20px -10px rgba(0, 0, 0, .5); font: 800 20px var(--schrift-ui); letter-spacing: .1em; }
+.ks-schild div + div { margin-top: 4px; font: 700 22px 'Courier New', monospace; color: #ffd166; letter-spacing: .04em; }
+
+/* Die sechs Fälle */
+.ks-faelle { align-self: stretch; display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+.ks-fall { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 6px 4px; border-radius: 9px;
+    background: #fff; box-shadow: inset 0 0 0 1.5px var(--grau-hell); color: var(--grau); text-align: center;
+    transition: background .35s, color .35s, transform .35s var(--sanft), box-shadow .35s; }
+.ks-fall b { font: 700 12.5px var(--schrift-ui); color: #3c4a4c; }
+.ks-fall small { font-size: 10.5px; line-height: 1.2; }
+.ks-fall.an { background: var(--malachit); color: #e6f2ee; transform: translateY(-3px) scale(1.06);
+    box-shadow: 0 8px 16px -8px rgba(31, 78, 71, .8); animation: ks-auf .6s var(--sanft); }
+.ks-fall.an b { color: #fff; }
+@keyframes ks-auf { 0% { transform: scale(.9); } 60% { transform: translateY(-4px) scale(1.12); } 100% { transform: translateY(-3px) scale(1.06); } }
+
+/* Rückmeldung: Übersetzung – Satz – Grund */
+.rueckmeldung .ks-satz { display: block; margin: 6px 0 4px; }
+.ks-grund { font-size: 14px; line-height: 1.45; }
+.ks-fallmarke { display: inline-block; margin-right: 6px; padding: 1px 8px; border-radius: 99px; background: var(--malachit);
+    color: #fff; font-size: 12px; font-weight: 700; vertical-align: 1px; }
+.ks-merk td:last-child { font-family: var(--schrift-ui); color: var(--malachit); font-weight: 700; }
+
+@media (max-width: 640px) {
+    .ks-faelle { grid-template-columns: repeat(3, 1fr); }
+    .ks-buehne .ks-uhrkasten svg.ks-uhr { width: 90px; height: 90px; }
+}

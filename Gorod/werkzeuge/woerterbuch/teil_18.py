@@ -277,7 +277,7 @@ _ROH = {
     "разминать": ("размина'ть", "zerdrücken, zerstampfen", "Verb, unvollendet, Infinitiv – vollendet: размя'ть"),
     "размять": ("размя'ть", "zerdrücken, zerstampfen", "Verb, vollendet, Infinitiv – Befehl: разомни'; unvollendet: размина'ть"),
     "разомни": ("размя'ть", "zerdrücken, zerstampfen", "Verb, vollendet, Befehlsform – разомни' творо'г ви'лкой = zerdrück den Quark mit der Gabel; unvollendet: размина'ть"),
-    "раковине": ("ра'ковина", "die Spüle, das Waschbecken", "Nomen f, Präpositiv Sg. – в ра'ковине = in der Spüle (в + Präpositiv: wo?)"),
+    "раковине": ("ра'ковина", "die Spüle, das Waschbecken", "Nomen f, Präpositiv Sg. – в ра'ковине = in der Spüle, на ра'ковине = auf dem Becken (в/на + Präpositiv: wo?)"),
     "раковиной": ("ра'ковина", "die Spüle, das Waschbecken", "Nomen f, Instrumental Sg. – под ра'ковиной = unter der Spüle (под + Instrumental: wo?)"),
     "раскатать": ("раската'ть", "ausrollen", "Verb, vollendet, Infinitiv – unvollendet: раска'тывать"),
     "раскати": ("раскати'ть", "ausrollen (glatt rollen)", "Verb, vollendet, Befehlsform – раскати' = roll aus!; unvollendet: раска'тывать"),

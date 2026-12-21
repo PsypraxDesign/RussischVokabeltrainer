@@ -8,7 +8,7 @@ import importlib.util, json, os, re, sys
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 B = os.path.join(HIER, "..", "module", "mavzoley")
-REIHE = ["rus", "kreshchenie", "mongoly", "groznyy", "smuta", "pyotr", "ekaterina", "voyna1812", "krepostnoe",
+REIHE = ["rus", "kreshchenie", "mongoly", "nevskiy", "groznyy", "smuta", "pyotr", "ekaterina", "voyna1812", "krepostnoe",
          "revolyutsiya", "sssr", "stalin", "voyna1941", "kosmos", "perestroyka", "rossiya", "platz"]
 
 

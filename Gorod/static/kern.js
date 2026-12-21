@@ -11,10 +11,11 @@
     const STUFEN_TITEL = { entdecken: 'Entdecken', hoeren: 'Hören & Zeigen', dialog: 'Bestellen', bezahlen: 'Bezahlen', wo: 'Wo ist das?', etagen: 'Stockwerke', aufzug: 'Aufzug', pass: 'Passkontrolle', gepaeck: 'Gepäck', zoll: 'Zoll', durchsagen: 'Durchsagen',
         fahrplan: 'Abfahrtstafel', fahrkarte: 'Fahrkarte', zug: 'Im Zug',
         einkaufen: 'Einkaufen', theke: 'Theke', kasse: 'Kasse', stundenplan: 'Stundenplan', unterricht: 'Im Unterricht', anprobe: 'Anprobe',
-        rechnen: 'Mathe', literatur: 'Literatur', wege: 'Gehen & Fahren',
+        rechnen: 'Mathe', literatur: 'Literatur', wege: 'Gehen & Fahren', kasus: 'Fälle am Bahnhof',
         platz: 'Platz finden', verstauen: 'Gepäck verstauen', tee: 'Tee bestellen', provodnitsa: 'Schaffnerin', sosedi: 'Mitreisende', klasse: 'Zugklassen',
         naryad: 'Einkleiden', kto: 'Wer ist das?', poryadok: 'Aufräumen', vozvrat: 'Umtausch', atele: 'Maßatelier',
-        televizor: 'Fernsehen', produkty: 'Zutaten holen', kochen: 'Mit Wera kochen', zeiten: 'Küchenuhr', vkus: 'Wie schmeckt das?', zdorovye: 'Gesund essen', stol: 'Tisch decken', obed: 'Gäste zum Essen' };
+        televizor: 'Fernsehen', produkty: 'Zutaten holen', kochen: 'Mit Wera kochen', zeiten: 'Küchenuhr', vkus: 'Wie schmeckt das?', zdorovye: 'Gesund essen', stol: 'Tisch decken', obed: 'Gäste zum Essen',
+        utro: 'Morgenroutine' };
     G.STUFEN_TITEL = STUFEN_TITEL;     // auch für Bausteine („Weiter: …“)
     const START_GELD = { 1000: 1, 500: 2, 100: 4, 50: 2, 10: 10 };
     // Noch nicht gebaute Gebäude — als Ausblick auf der Straße
@@ -213,6 +214,21 @@
         return mitStellen;
     };
 
+    // Knopf 🔊 in einer Sprechblase: liest den ganzen Satz der Figur noch einmal mit ihrer Stimme vor
+    // (Antippen eines Wortes liest nur das Wort). Genutzt von G.blase (kern.js) und der Auskunft (raum3d.js).
+    G.blaseHoeren = function (blase, text, stimme) {
+        const k = document.createElement('button');
+        k.type = 'button'; k.className = 'blase-hoer'; k.textContent = '🔊';
+        k.title = 'Ganzen Satz nochmal hören'; k.setAttribute('aria-label', k.title);
+        k.addEventListener('click', (e) => {
+            e.stopPropagation();
+            Stimmen.stop();
+            k.classList.add('spricht');
+            Promise.resolve(Stimmen.sage(text, stimme || 'erzaehler')).finally(() => k.classList.remove('spricht'));
+        });
+        blase.prepend(k);
+    };
+
     let toastTimer = null;
     G.toast = function (text, art = 'info') {
         const t = $('#toast');
@@ -323,6 +339,7 @@
         // Die 3D-Stadt räumt auf, sobald man sie verlässt – ebenso der 3D-Raum eines Moduls
         if (name !== 'stadt3d' && G.beende3D) G.beende3D();
         if (name !== 'modul' && G.raum3d) { G.raum3d.schliesse(); raum3d = null; }
+        if (name !== 'modul' && G.klang) G.klang.aus();
         document.body.dataset.ansicht = name;
         $('#zur-karte').hidden = name === 'stadt';
         // Wer aus der 3D-Stadt ins Haus ging, kommt dorthin zurück
@@ -444,7 +461,7 @@
         $('#inhalt').innerHTML = `
         <section class="modul" style="--akzent:${m.farbe || 'var(--terrakotta)'}">
           <div class="modul-kopf">
-            <h1><span class="ru">${m.titel.ru}</span><span class="de">${m.titel.de}</span></h1>${nebenan}
+            <h1><span class="ru">${m.titel.ru}</span><span class="de">${m.titel.de}</span></h1>${nebenan}${G.klang ? G.klang.knopfHtml(m) : ''}
             <ol class="stufen${m.stufen.length > 8 ? ' viele' : ''}">${m.stufen.map((s, i) =>
                 `<li><button data-stufe="${s}"><span class="nr">${i + 1}</span>${(m.stufen_titel || {})[s] || STUFEN_TITEL[s] || s}</button></li>`).join('')}</ol>
           </div>
@@ -458,6 +475,7 @@
           </div>
         </section>`;
         document.querySelectorAll('[data-nebenan]').forEach(k => k.addEventListener('click', () => G.oeffneModul(k.dataset.nebenan)));
+        if (G.klang) { G.klang.knopf(m); G.klang.an(m); }      // Hintergrundgeräusch (modul.json: grafik.klang)
         const svgText = await fetch(`/module/${id}/${m.grafik.innen}`).then(r => r.text());
         $('#szene').insertAdjacentHTML('afterbegin', svgText);
         const svg = $('#szene svg');
@@ -673,6 +691,7 @@
                 // Figuren am rechten Bildrand: Blase öffnet nach links
                 b.classList.toggle('links', pos.seite === 'links');
                 b.innerHTML = `<span class="ru"></span>${de ? `<span class="de">${G.esc(de)}</span>` : ''}`;
+                G.blaseHoeren(b, text, figur && figur.stimme);
                 // Wörter und Grammatik der Figur antippbar; die Erklärung erscheint unten im Bild
                 // (in der Blase würde sie nach oben aus dem Bild wachsen)
                 G.satz(b.querySelector('.ru'), text, { box: $('#blase-gram'), stimme: figur && figur.stimme, de: satzDe || de });

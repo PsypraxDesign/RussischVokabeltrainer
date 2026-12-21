@@ -50,7 +50,7 @@ export function vorrat(B) {
     }
     // eigenes Gerät (kueche_geraete.js) + Klickfläche
     function geraet(id, x, y, z, ry, w, h, d, o = {}) {
-        MODELL[o.modell || id](S.ort(x, y, z, ry || 0, o.s || 1), THREE, o.r);
+        MODELL[o.modell || id](S.ort(x, y, z, ry || 0, o.s || 1), THREE, o.metall ? G.ort(x, y, z, ry || 0, o.s || 1) : o.r);   // metall: blanke Teile in den glänzenden Sammler
         if (o.zone) return bigBox(x, y, z, w, h, d);
         const b = bigBox(x, y, z, w, h, d); hs(id, mind(b, 0.12), o.von); lage[id] = b.getCenter(new THREE.Vector3());
         return b;
@@ -120,10 +120,12 @@ export function vorrat(B) {
     zone('butylka', q(6.22, 1.98, -4.0, 6.38, 2.27, -3.7));
 
     // =============================================================== Anrichte unter dem Ostfenster: Samowar, Tassen, Pilzkorb, Obstschale
+    if (!B.modell) {                                        // mit Blender-Modell steht die Anrichte schon (t_zeilen.py)
     S.box(0.4, 0.78, 1.8, F.kobalt, 6.3, 0, -2.5, { ton: -0.1 });
     for (let i = 0; i < 3; i++) { const z = -3.4 + (i + 0.5) * 0.6; S.box(0.026, 0.62, 0.52, F.kobalt, 6.1 - 0.013, 0.08, z, { ton: 0.0 }); S.box(0.014, 0.5, 0.42, F.kobalt, 6.1 - 0.03, 0.14, z, { ton: -0.08 }); S.kugel(0.018, F.gold, 6.1 - 0.045, 0.45, z + 0.17, undefined, 8, 6); }
     k.kiste(0.46, 0.04, 1.86, B.M.holz, 6.28, 0.78, -2.5);
-    geraet('samovar', 6.3, 0.82, -3.1, 0, 0.4, 0.62, 0.4, { von: [5.4, -3.0] });
+    }
+    geraet('samovar', 6.3, 0.82, -3.1, -Math.PI / 2, 0.44, 0.66, 0.46, { von: [5.4, -3.0], metall: true });      // Hahn zeigt in den Raum
     [-2.8, -2.66].forEach(z => MODELL.chashka(S.ort(6.3, 0.82, z, 0), THREE));
     hs('chashka', mind(q(6.2, 0.82, -2.88, 6.4, 0.9, -2.58), 0.1), [5.4, -2.9]); lage.chashka = new THREE.Vector3(6.3, 0.86, -2.73);
     S.drehkoerper([[0, 0], [0.12, 0], [0.14, 0.1], [0.13, 0.15], [0.12, 0.15], [0.1, 0.1], [0, 0.02]].map(([r, y]) => [r, y]), 0xb8884a, 6.3, 0.82, -2.35, 14);

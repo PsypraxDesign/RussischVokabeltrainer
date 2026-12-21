@@ -1,96 +1,38 @@
-// Bahnhof in 3D – der Bahnsteig: Platte, Dach mit Pfosten und Laternen, Fassade der Halle, Gleise, der Zug
+// Bahnhof in 3D – Klickflächen, Menschen und Schilder auf dem Bahnsteig (die Dinge selbst: Modelle aus Blender, siehe raum3d.js): Platte, Dach mit Pfosten und Laternen, Fassade der Halle, Gleise, der Zug
 // (Wagen 7 mit offener Tür, Wagen 8, Lok), Schaffnerin, Bänke, Gepäck, Signal, Himmel und Gelände.
 // Blick von oben: Norden = −z. Der Bauplan der Halle (raum3d.js) ruft bahnsteig(k, h) auf und meldet seine
 // Klickflächen vorher an: Ein Wort trägt den Pfeil auf seiner ersten Fläche, deshalb hier nur dort einen
 // Standplatz angeben, wo das Wort auf dem Bahnsteig seine erste Fläche hat.
 // Regel: kein Tipp ins Leere – Himmel, Gelände und Schotter sind große Quader mit Namen (Drumherum).
 
-import { TOR, FENSTER, FY1, FY2, PX1, PX2, PZ1, PZ2, DACH, GLEIS_Y, ZUG_Z, WAGEN, LOK, WAGEN2 } from './raum3d_masse.js';
+import { FY1, FY2, PX1, PX2, PZ1, PZ2, DACH, GLEIS_Y, ZUG_Z, WAGEN, LOK, WAGEN2 } from './raum3d_masse.js';
 
 export function bahnsteig(k, h) {
-    const { THREE, kiste, zylinder, netz, stoff, quader, instanzen } = k;
-    const { mensch, tafel, wandschild, ohneSchatten, holzbank, lautsprecher, urne, koffer, creme } = h;
+    const { THREE, netz, stoff, quader } = k;
+    const { mensch, tafel, wandschild, holzbank, lautsprecher, urne, koffer } = h;
     const hinder = (b) => k.hindernis(b.min.x, b.min.z, b.max.x, b.max.z);     // Fußabdruck eines Quaders als Hindernis
     const blick = (x, z, tx, tz) => Math.atan2(-(tx - x), -(tz - z));          // dreh, um von (x, z) auf (tx, tz) zu schauen
-    const ZM = (PZ1 + PZ2) / 2;                                                // Mitte des Bahnsteigs (z)
     const WB = 3.1, WZ = ZUG_Z, ZS = WZ + WB / 2, ZN = WZ - WB / 2;            // Zugbreite; Südseite z −6,2, Nordseite z −9,3
-    const WBODEN = 0.1, WHOCH = 2.8;                                           // Wagenboden 0,1; Wand bis 2,9; Dachbogen darüber
+    const WBODEN = 0.1;                                                        // Wagenboden
 
-    // ------------------------------------------------------------------ Materialien (je Farbe nur einmal)
-    const beton = stoff(0x6f6a62, 0.9), gelb = stoff(0xf2c14e, 0.5), stahl = stoff(0x9aa0a6, 0.4, 0.6), dunkelGruen = stoff(0x1f4e47, 0.5, 0.3);
-    const dachMat = stoff(0xd7dbe0, 0.6, 0.2), gruen = stoff(0x2f6b4f, 0.6), zugGelb = stoff(0xe2b43c, 0.5), grau = stoff(0x9aa0a4, 0.6, 0.2);
-    const rot = stoff(0xb8392b, 0.5), hellgrau = stoff(0xd9dde0, 0.5), dunkel = stoff(0x2a2d31, 0.7), schwarz = stoff(0x161618, 0.55);
-    const scheibe = stoff(0x27414f, 0.35, 0.1), vorhang = stoff(0xeadfc4, 0.9), silber = stoff(0xc9ccd0, 0.25, 0.9), tee = stoff(0xc0762a, 0.2);
-    const gummi = stoff(0x1a1a1c, 0.9), holz = stoff(0x5b4a3a, 0.9), weiss = stoff(0xf7f5ee, 0.7), taube = stoff(0x8e949a, 0.8);
-    const wiese = stoff(0x7b8a5c, 0.95), rotLampe = stoff(0x5a2a24, 0.5), schuerze = stoff(0x2a2d31, 0.8), blauFenster = stoff(0x1c3a5c, 0.3, 0.1);
-    const gitter = stoff(0x4a4f55, 0.7), tuerRot = stoff(0x7a1f1a, 0.6), innenBeige = stoff(0xd9ccb0, 0.8), sockel = stoff(0x5b5750, 0.9), abdeckung = stoff(0xb8b2a4, 0.7);
-    const lampe = new THREE.MeshBasicMaterial({ color: 0xfff3c4 }), gruenLampe = new THREE.MeshBasicMaterial({ color: 0x3ddc84 });
-
-    // ------------------------------------------------------------------ Bahnsteig: Platte, Kante, Körper
-    const plattenBild = k.bild('vok-platte', 256, 256, (c) => {
-        c.fillStyle = '#b9b3a7'; c.fillRect(0, 0, 256, 256);
-        for (let i = 0; i < 500; i++) { c.globalAlpha = 0.05 + Math.random() * 0.12; c.fillStyle = i % 2 ? '#9d978b' : '#d2cdc2'; c.fillRect(Math.random() * 256, Math.random() * 256, 2 + Math.random() * 4, 1.5); }
-        c.globalAlpha = 1; c.fillStyle = '#8f897e'; [0, 254].forEach(p => { c.fillRect(p, 0, 2, 256); c.fillRect(0, p, 256, 2); });
-    }, { kacheln: [(PX2 - PX1) / 2, (PZ2 - PZ1) / 2] });
-    const platte = new THREE.Mesh(new THREE.PlaneGeometry(PX2 - PX1, PZ2 - PZ1), new THREE.MeshStandardMaterial({ map: plattenBild, roughness: 0.85 }));
-    platte.rotation.x = -Math.PI / 2; platte.position.set(0, 0.002, ZM); platte.receiveShadow = true; platte.userData.einzeln = true;
-    k.szene.add(platte);
-    kiste(PX2 - PX1, 0.004, 0.4, gelb, 0, 0, -5.8);                            // gelbe Kante zum Gleis
-    kiste(PX2 - PX1, 1.1, PZ2 - PZ1, beton, 0, -1.1, ZM);                       // Körper des Bahnsteigs
-
-    // ------------------------------------------------------------------ Gleise, Schotter, Schwellen
-    const schotterBild = k.bild('vok-schotter', 256, 256, (c) => {
-        c.fillStyle = '#8d877c'; c.fillRect(0, 0, 256, 256);
-        for (let i = 0; i < 1400; i++) { c.globalAlpha = 0.15 + Math.random() * 0.35; c.fillStyle = ['#6f695f', '#a9a397', '#5d574e', '#b8b2a5'][i % 4]; c.beginPath(); c.arc(Math.random() * 256, Math.random() * 256, 0.8 + Math.random() * 1.8, 0, 7); c.fill(); }
-        c.globalAlpha = 1;
-    }, { kacheln: [30, 2] });
-    const schotter = new THREE.Mesh(new THREE.PlaneGeometry(120, 8), new THREE.MeshStandardMaterial({ map: schotterBild, roughness: 0.95 }));
-    schotter.rotation.x = -Math.PI / 2; schotter.position.set(0, GLEIS_Y + 0.002, -10); schotter.receiveShadow = true; schotter.userData.einzeln = true;
-    k.szene.add(schotter);
-    const gelaende = netz(new THREE.PlaneGeometry(160, 160), wiese, 0, -1.15, -6);
-    gelaende.rotation.x = -Math.PI / 2; gelaende.castShadow = false;
-    const GLEISE = [ZUG_Z, -12];                                               // Mitte von Gleis 1 und Gleis 2
-    const schwellen = [];
-    GLEISE.forEach(zc => {
-        [-0.76, 0.76].forEach(d => kiste(120, 0.15, 0.07, stahl, 0, GLEIS_Y, zc + d));
-        for (let x = -60; x <= 60; x += 0.6) schwellen.push({ x, y: GLEIS_Y + 0.04, z: zc });
-    });
-    instanzen(new THREE.BoxGeometry(0.26, 0.08, 2.2), holz, schwellen, { schatten: false });
+    const taube = stoff(0x8e949a, 0.8);
 
     // ------------------------------------------------------------------ Dach, Pfosten, Laternen
-    ohneSchatten(kiste(PX2 - PX1, 0.2, 6.0, dachMat, 0, DACH, -3.3));          // Dach z −6,3 … −0,3
     k.zone('naves', quader(PX1, DACH, PZ1 - 0.3, PX2, DACH + 0.2, PZ2));
     [-17, -11, -5, 5, 11, 17].forEach(x => {
-        kiste(0.2, DACH, 0.2, dunkelGruen, x, 0, -3.4);
         k.zone('stolb', quader(x - 0.12, 0, -3.52, x + 0.12, DACH, -3.28));
         k.hindernis(x - 0.1, -3.5, x + 0.1, -3.3);
     });
     [-17, -5, 11].forEach(x => {                                               // jede zweite Pfosten-Position: Laterne
-        kiste(0.04, 0.04, 0.5, stahl, x, 3.9, -3.25);
-        ohneSchatten(netz(new THREE.SphereGeometry(0.14, 12, 8), lampe, x, 3.75, -3.0));
         k.zone('fonar', quader(x - 0.16, 3.6, -3.14, x + 0.16, 3.92, -2.84));
     });
 
     // ------------------------------------------------------------------ Fassade der Halle zum Bahnsteig (Außenseite bei z = −0,3)
-    const FZ = -0.32;
-    const fassade = (x1, x2, y1, y2) => kiste(x2 - x1, y2 - y1, 0.04, creme, (x1 + x2) / 2, y1, FZ);
-    const W = FENSTER;
-    fassade(-12.6, W[0].x1, 0, 7); fassade(W[0].x2, W[1].x1, 0, 7); fassade(W[1].x2, TOR.x1, 0, 7);
-    fassade(TOR.x2, 12.6, 0, 7); fassade(TOR.x1, TOR.x2, TOR.h, 7);
-    W.forEach(f => {
-        fassade(f.x1, f.x2, 0, FY1); fassade(f.x1, f.x2, FY2, 7);
-        kiste(f.x2 - f.x1, FY2 - FY1, 0.03, scheibe, (f.x1 + f.x2) / 2, FY1, FZ + 0.01);
-    });
-    [4.5, 6.6].forEach(y => kiste(25.2, 0.12, 0.05, weiss, 0, y, FZ - 0.01));   // weiße Bänder
+    [[4.4, 7.0], [8.0, 10.6]].forEach(([a, b]) => k.zone('okno', quader(a, FY1, -0.36, b, FY2, -0.3)));   // blinde Fenster im Ostteil
     k.zone('stena', quader(-12.6, 4.5, -0.3, 12.6, 7, 0));
     wandschild(tafel('ВОКЗАЛ', '#1f4e47', 6, 0.65, 160, '#e2b43c'), 6, 0.65, 0, 3.875, -0.345, Math.PI);
     k.hotspot('hs-vokzal', quader(-3, 3.55, -0.36, 3, 4.2, -0.28));            // erste Fläche liegt in der Halle: kein Standplatz
-    // Mauern neben der Halle (Höhe 1,6, Dicke 0,3): dunkler Sockel, Wandfarbe, Abdeckplatte
-    [-16.3, 16.3].forEach(x => {
-        kiste(7.4, 0.15, 0.3, sockel, x, 0, -0.15);
-        kiste(7.4, 1.35, 0.3, creme, x, 0.15, -0.15);
-        kiste(7.5, 0.1, 0.36, abdeckung, x, 1.5, -0.15);
-    });
+    // Mauern neben der Halle
     k.zone('stena', quader(-20, 0, -0.3, -12.6, 1.6, 0));
     k.zone('stena', quader(12.6, 0, -0.3, 20, 1.6, 0));
 
@@ -113,29 +55,12 @@ export function bahnsteig(k, h) {
     k.hotspot('hs-platforma', quader(PX1, GLEIS_Y, -6.0, PX2, 0.02, -5.5));
 
     // ------------------------------------------------------------------ Wagen (Kasten, Bogen, Schürze, Streifen, Fenster, Drehgestelle)
-    function wagenKasten(x1, x2) {
-        const L = x2 - x1, xc = (x1 + x2) / 2;
-        kiste(L, WHOCH, WB, gruen, xc, WBODEN, WZ);
-        kiste(L - 0.2, 0.45, WB + 0.06, schuerze, xc, 0, WZ);                  // dunkle Schürze unter dem Kasten
-        const bogen = new THREE.CylinderGeometry(WB / 2, WB / 2, L, 12, 1, true, 0, Math.PI);
-        bogen.rotateZ(Math.PI / 2); bogen.scale(1, 0.387, 1);                  // flacher Bogen, 0,6 hoch
-        netz(bogen, grau, xc, WBODEN + WHOCH, WZ);
-        return xc;
-    }
-    function fensterReihe(xs, ohne, statt) {                                   // Fenster zum Bahnsteig: dunkle Scheiben, helle Vorhänge
+    function fensterReihe(xs, statt) {                                         // Fenster zum Bahnsteig
         xs.forEach(xc => {
-            kiste(0.8, 1.0, 0.012, scheibe, xc, 1.2, ZS + 0.006);
-            if (!ohne.includes(xc)) [-0.34, 0.34].forEach(d => kiste(0.12, 1.0, 0.02, vorhang, xc + d, 1.2, ZS + 0.01));
             k.zone('okno', quader(xc - 0.4, 1.2, ZS, xc + 0.4, 2.2, ZS + 0.05), { statt });
         });
     }
     function drehgestell(bx, zc, statt) {
-        kiste(1.5, 0.2, 1.9, dunkel, bx, -0.28, zc);
-        [-0.6, 0.6].forEach(ax => [-0.76, 0.76].forEach(dz => {
-            const rad = new THREE.CylinderGeometry(0.4, 0.4, 0.12, 12);
-            rad.rotateX(Math.PI / 2);
-            netz(rad, gummi, bx + ax, -0.55, zc + dz);
-        }));
         k.zone('koleso', quader(bx - 0.95, -0.96, zc - 0.92, bx + 0.95, -0.14, zc + 0.92), { statt });
     }
     // Nummernschild: weißes Feld, dunkelgrüne Ziffer, Unterkante y 2,3
@@ -143,22 +68,11 @@ export function bahnsteig(k, h) {
         c.fillStyle = '#ffffff'; c.fillRect(0, 0, 128, 128);
         c.fillStyle = '#1f4e47'; c.font = '800 104px Manrope'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(n, 64, 70);
     });
-    function wagen(w, nummer, nummerX, fenster, ohne) {
+    function wagen(w, nummer, nummerX, fenster) {
         const { x1, x2 } = w;
-        wagenKasten(x1, x2);
-        const streifen = w.tuer !== undefined ? [[x1 + 0.05, w.tuer - 0.5], [w.tuer + 0.5, x2 - 0.05]] : [[x1 + 0.05, x2 - 0.05]];
-        streifen.forEach(([a, b]) => {
-            kiste(b - a, 0.2, 0.02, zugGelb, (a + b) / 2, 1.0, ZS + 0.01);
-            kiste(b - a, 0.2, 0.02, zugGelb, (a + b) / 2, 1.0, ZN - 0.01);
-        });
-        fensterReihe(fenster, ohne, 'hs-vagon');
+        fensterReihe(fenster, 'hs-vagon');
         if (w.tuer !== undefined) {
             const t = w.tuer;
-            kiste(0.9, 2.0, 0.008, innenBeige, t, 0.1, ZS + 0.004);            // Innenwand hinter der Öffnung, hellbeige
-            kiste(0.9, 0.03, 0.4, innenBeige, t, 0.1, ZS + 0.2);               // heller Boden innen
-            kiste(0.9, 0.1, 0.2, dunkel, t, 0, ZS + 0.5);                      // Trittstufe
-            kiste(0.04, 1.8, 0.04, silber, t + 0.4, 0.2, ZS + 0.12);           // Haltestange
-            kiste(0.08, 2.0, 0.04, gruen, t - 0.52, 0.1, ZS + 0.02);           // Türflügel daneben
             k.zone('dver', quader(t - 0.45, 0.1, ZS, t + 0.45, 2.1, ZS + 0.05), { statt: 'hs-vagon' });
         }
         wandschild(nummerBild(nummer), 0.5, 0.5, nummerX, 2.55, ZS + 0.01, 0);  // Unterkante y 2,3
@@ -167,68 +81,29 @@ export function bahnsteig(k, h) {
         k.hotspot('hs-vagon', quader(x1, WBODEN, ZN, x2, 3.5, ZS), [-2.5, -3.0], ['hs-poezd']);
     }
     // Wagen 7: offene Tür bei x = 1,5; Wagen 8 (westlich, Tür geschlossen)
-    wagen(WAGEN, '7', 0.8, [-7.9, -6.3, -4.7, -3.1, -1.5, 0.1, 3.3, 4.9], [-1.5]);
-    wagen(WAGEN2, '8', -11.5, [-24.8, -23.2, -21.6, -20.0, -18.4, -16.8, -15.2, -13.6], []);
-    kiste(0.6, 0.5, 0.5, dunkel, -9.3, 0.9, WZ);                               // Kupplung
+    wagen(WAGEN, '7', 0.8, [-7.9, -6.3, -4.7, -3.1, -1.5, 0.1, 3.3, 4.9]);
+    wagen(WAGEN2, '8', -11.5, [-24.8, -23.2, -21.6, -20.0, -18.4, -16.8, -15.2, -13.6]);
     k.hotspot('hs-vagon', quader(-9.6, 0.4, WZ - 0.25, -9.0, 1.4, WZ + 0.25), [-2.5, -3.0], ['hs-poezd']);
 
-    // Tischchen mit Teeglas (im Glashalter) am Fenster bei x = −1,5, nach außen ragend bis z = −6,05
+    // Teeglas (im Glashalter) auf dem Tischchen im Abteil hinter dem offenen Fenster bei x = −1,5
     {
-        const tx = -1.5, tz = ZS + 0.075;
-        kiste(0.5, 0.03, 0.15, holz, tx, 0.97, tz);
-        ohneSchatten(netz(new THREE.CylinderGeometry(0.045, 0.045, 0.11, 12, 1, true), silber, tx, 1.055, tz));
-        zylinder(0.036, 0.16, tee, tx, 1.0, tz, 12, 0.034);
-        netz(new THREE.TorusGeometry(0.035, 0.007, 6, 10, Math.PI), silber, tx + 0.045, 1.07, tz).rotation.z = -Math.PI / 2;
-        k.hotspot('hs-podstakannik', quader(tx - 0.25, 0.95, ZS, tx + 0.25, 1.4, -6.05), [-1.5, -5.0]);
+        const tx = -1.5;
+        k.hotspot('hs-podstakannik', quader(tx - 0.3, 1.24, ZS - 0.5, tx + 0.3, 1.5, ZS + 0.06), [-1.5, -5.0]);   // vor der Fensterfläche (ZS + 0,05)
     }
 
     // ------------------------------------------------------------------ Lokomotive (rot), Spitze nach Osten
-    const profil = new THREE.Shape();
-    profil.moveTo(LOK.x1, 0.1); profil.lineTo(17.0, 0.1); profil.lineTo(LOK.x2, 0.5); profil.lineTo(LOK.x2, 2.4);
-    profil.lineTo(17.0, 3.3); profil.lineTo(LOK.x1, 3.3); profil.closePath();
-    const lokKoerper = new THREE.ExtrudeGeometry(profil, { depth: WB, bevelEnabled: false });
-    lokKoerper.translate(0, 0, -WB / 2);
-    netz(lokKoerper, rot, 0, 0, WZ);
-    kiste(11.0, 0.4, WB + 0.06, schuerze, 13.1, 0.1, WZ);                      // dunkle Schürze unten
-    kiste(9.2, 0.2, 0.02, hellgrau, 12.4, 1.0, WZ + WB / 2 + 0.01);            // heller Zierstreifen beiderseits
-    kiste(9.2, 0.2, 0.02, hellgrau, 12.4, 1.0, WZ - WB / 2 - 0.01);
     // Bahnsteigseite (z = −6,2): zwei Führerstand-Seitenfenster, Lüftungsgitter, Führerstandstür
-    [8.6, 17.0].forEach(x => {
-        kiste(0.9, 0.7, 0.02, blauFenster, x, 2.0, ZS + 0.015);
-        k.zone('okno', quader(x - 0.45, 2.0, ZS, x + 0.45, 2.7, ZS + 0.05), { statt: 'hs-poezd' });
+    [9.2, 17.0].forEach(x => {
+        k.zone('okno', quader(x - 0.45, 1.75, ZS, x + 0.45, 2.55, ZS + 0.05), { statt: 'hs-poezd' });
     });
-    [10.0, 11.8, 13.6, 14.9].forEach(x => kiste(1.2, 0.6, 0.02, gitter, x, 2.0, ZS + 0.015));
-    kiste(0.7, 1.9, 0.02, tuerRot, 16.0, 0.5, ZS + 0.015);
-    kiste(0.5, 0.03, 0.03, silber, 16.0, 1.5, ZS + 0.04);                       // Griffstange
     // Stirnseite Osten (x = 18,6): Frontscheibe oben, zwei Scheinwerfer unten, einer oben, Puffer, Schild
-    kiste(0.03, 0.7, 1.4, scheibe, LOK.x2, 1.2, WZ);
-    [-0.7, 0.7].forEach(d => { const l = ohneSchatten(netz(new THREE.CylinderGeometry(0.16, 0.16, 0.03, 12), lampe, LOK.x2 + 0.02, 0.95, WZ + d)); l.rotation.z = Math.PI / 2; });
-    { const l = ohneSchatten(netz(new THREE.CylinderGeometry(0.16, 0.16, 0.03, 12), lampe, LOK.x2 + 0.02, 2.2, WZ)); l.rotation.z = Math.PI / 2; }
-    [-1.0, 1.0].forEach(d => { const p = netz(new THREE.CylinderGeometry(0.07, 0.07, 0.25, 8), dunkel, LOK.x2 + 0.12, 0.45, WZ + d); p.rotation.z = Math.PI / 2; });
     wandschild(tafel('ЧС2-104', '#1d3557', 0.7, 0.22, 96, '#f2c14e'), 0.7, 0.22, LOK.x2 + 0.01, 0.62, WZ, Math.PI / 2);
-    k.zone('okno', quader(LOK.x2 - 0.02, 1.2, WZ - 0.7, LOK.x2 + 0.08, 1.9, WZ + 0.7), { statt: 'hs-poezd' });
-    // Dach: zwei Stromabnehmer, flache Aufbauten
-    [10.0, 14.5].forEach(sx => {
-        kiste(0.9, 0.1, 0.9, dunkel, sx, 3.3, WZ);
-        [-0.35, 0.35].forEach(d => kiste(0.05, 0.9, 0.05, dunkel, sx + d, 3.4, WZ));
-        kiste(0.12, 0.05, 1.5, schwarz, sx, 4.3, WZ);
-    });
-    kiste(1.4, 0.12, 2.2, hellgrau, 8.6, 3.3, WZ);
-    kiste(1.4, 0.12, 2.2, hellgrau, 16.8, 3.3, WZ);
-    kiste(0.6, 0.5, 0.5, dunkel, 7.3, 0.9, WZ);                                // Kupplung zu Wagen 7
+    k.zone('okno', quader(LOK.x2 - 0.02, 1.6, WZ - 1.2, LOK.x2 + 0.08, 2.45, WZ + 1.2), { statt: 'hs-poezd' });
     k.hotspot('hs-poezd', quader(LOK.x1, 0.1, WZ - WB / 2, LOK.x2, 4.4, WZ + WB / 2), [5.5, -1.2]);
     k.hotspot('hs-poezd', quader(7.0, 0.4, WZ - 0.25, 7.6, 1.4, WZ + 0.25));
     // Drei Radsätze je Seite, sichtbar unter dem Kasten
     {
         const zone = quader(8.2, -0.96, WZ - 0.9, 17.0, 0.1, WZ + 0.9);
-        [9.0, 12.6, 16.2].forEach(bx => {
-            kiste(0.3, 0.1, WB - 0.2, dunkel, bx, -0.5, WZ);                   // Achse
-            [-0.76, 0.76].forEach(dz => {
-                const rad = new THREE.CylinderGeometry(0.55, 0.55, 0.12, 12);
-                rad.rotateX(Math.PI / 2);
-                netz(rad, gummi, bx, -0.4, WZ + dz);
-            });
-        });
         k.zone('koleso', zone, { statt: 'hs-poezd' });
     }
 
@@ -241,7 +116,7 @@ export function bahnsteig(k, h) {
     const mann = mensch({ x: -13.0, z: -3.6, ry: Math.PI, oben: 0x5f7a8a, hose: 0x2f3a46, haar: 0x3a2a1e, brauen: '#3a2a1e', arme: 'unten' });
     k.hotspot('hs-passazhir', quader(-13.35, 0, -3.95, -12.65, 1.85, -3.25));  // erste Fläche liegt in der Halle
     k.hindernis(-13.35, -3.95, -12.65, -3.25);
-    const kofferMann = koffer('#b03a48', -11.6, -3.4, 0.2);
+    const kofferMann = koffer(-11.6, -3.4, 0.2);
     k.zone('chemodan', kofferMann); hinder(kofferMann);
     const frau = mensch({ x: 10.0, z: -1.3, ry: Math.PI, frau: true, sitzt: true, beine: true, oben: 0xb5485a, hose: 0x3d3f47, haar: 0x8a5a32, brauen: '#8a5a32', arme: 'unten' });
     k.zone('passazhirka', quader(9.72, 0.3, -1.92, 10.28, 1.42, -1.02));
@@ -250,16 +125,9 @@ export function bahnsteig(k, h) {
     k.hotspot('hs-skameyka', bank1); hinder(bank1);                            // erste Fläche liegt in der Halle
     const bank2 = holzbank(10, -1.3, 2.4, 0);
     k.hotspot('hs-skameyka', bank2); hinder(bank2);
-    kiste(0.5, 0.3, 0.22, stoff(0x2c3e50, 0.75), 11.7, 0, -1.6);               // Tasche neben der Frau
     k.zone('sumka', quader(11.45, 0, -1.71, 11.95, 0.32, -1.49));
     k.hindernis(11.45, -1.71, 11.95, -1.49);
     const KX = 15.6, KZ = -2.4;                                                // Gepäckkarren mit zwei Koffern
-    kiste(1.4, 0.06, 0.8, stahl, KX, 0.2, KZ);
-    [-0.6, 0.6].forEach(dx => [-0.35, 0.35].forEach(dz => { const r = netz(new THREE.CylinderGeometry(0.08, 0.08, 0.05, 10), gummi, KX + dx, 0.08, KZ + dz); r.rotation.z = Math.PI / 2; }));
-    kiste(0.5, 0.45, 0.25, stoff(0x3a6fa8, 0.42), KX - 0.3, 0.26, KZ);
-    kiste(0.4, 0.36, 0.22, stoff(0xb03a48, 0.42), KX + 0.25, 0.26, KZ + 0.05);
-    kiste(0.04, 0.85, 0.04, silber, KX - 0.7, 0.2, KZ);
-    kiste(0.04, 0.04, 0.6, silber, KX - 0.7, 1.05, KZ);
     k.zone('telezhka', quader(KX - 0.75, 0, KZ - 0.45, KX + 0.75, 1.1, KZ + 0.45));
     k.hindernis(KX - 0.75, KZ - 0.45, KX + 0.75, KZ + 0.45);
     const abfall = urne(-15.5, -1.0);
@@ -272,10 +140,6 @@ export function bahnsteig(k, h) {
     });
 
     // ------------------------------------------------------------------ Signal (светофо́р) am Ostende
-    zylinder(0.07, 3.6, stahl, 21.2, -1.1, -5.0, 10);
-    kiste(0.3, 1.0, 0.45, schwarz, 21.2, 2.6, -5.0);
-    ohneSchatten(netz(new THREE.SphereGeometry(0.1, 10, 8), rotLampe, 21.2, 3.3, -4.74));
-    ohneSchatten(netz(new THREE.SphereGeometry(0.1, 10, 8), gruenLampe, 21.2, 2.9, -4.74));
     k.hotspot('hs-svetofor', quader(20.9, -1.1, -5.25, 21.5, 3.7, -4.75), [17.5, -3]);
 
     // ------------------------------------------------------------------ Himmel rundum, Klickflächen draußen

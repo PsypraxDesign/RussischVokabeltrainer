@@ -359,7 +359,7 @@
                   </div>
                   <div class="gram-box zt-gram" hidden></div>
                   <div class="hilfe-zeile">
-                    ${f.versteckt ? '<button type="button" class="hilfe-knopf zt-text" title="Den russischen Text zeigen (zählt als Hilfe)">Text zeigen</button>' : ''}
+                    ${f.versteckt ? '<button type="button" class="hilfe-knopf zt-text" title="Den russischen Text zeigen">Text zeigen</button>' : ''}
                     ${f.deSichtbar ? '' : '<button type="button" class="hilfe-knopf zt-ueb" title="Auf Deutsch (zählt als Hilfe)"><span class="flagge" aria-hidden="true"></span>Übersetzung</button>'}
                     <span class="uebersetzung zt-uebtext"></span>
                   </div>`;
@@ -374,7 +374,7 @@
                 const sprich = () => ctx.sage(f.sprich || f.ru, stimme);
                 host.querySelector('.zt-nochmal').addEventListener('click', sprich);
                 const bt = host.querySelector('.zt-text');
-                if (bt) bt.addEventListener('click', () => { hilfe = true; zeigeText(); bt.classList.add('benutzt'); });
+                if (bt) bt.addEventListener('click', () => { zeigeText(); bt.classList.add('benutzt'); });   // Text lesen zählt nicht als Hilfe (Wunsch des Nutzers)
                 const bu = host.querySelector('.zt-ueb');
                 if (bu) bu.addEventListener('click', () => {
                     hilfe = true; bu.classList.add('benutzt');

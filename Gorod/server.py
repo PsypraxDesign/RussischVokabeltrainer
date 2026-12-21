@@ -45,9 +45,9 @@ app = Flask(__name__, static_folder=None)
 SCHALTER = {"pass", "gepaeck", "zoll", "fahrkarte", "zug", "theke", "kasse", "unterricht", "anprobe",
            "tee", "provodnitsa", "sosedi", "klasse",   # schalter.js (Zug: tee … klasse)
            "vozvrat", "atele", "obed"}                         # Mode: Umtausch (Damen), Maßatelier (Herren)
-AUFTRAEGE = {"platz", "verstauen", "kto", "poryadok", "produkty", "stol"}   # auftrag.js: Ziele im Zug / in der Mode antippen
+AUFTRAEGE = {"platz", "verstauen", "kto", "poryadok", "produkty", "stol", "utro"}   # auftrag.js: Ziele im Zug / in der Mode antippen
 TAFELN = {"fahrplan", "stundenplan"}   # fahrplan.js: Abfahrtstafel / Stundenplan
-STUFEN = {"entdecken", "hoeren", "dialog", "bezahlen", "wo", "etagen", "aufzug", "einkaufen", "rechnen", "literatur", "wege",
+STUFEN = {"entdecken", "hoeren", "dialog", "bezahlen", "wo", "etagen", "aufzug", "einkaufen", "rechnen", "literatur", "wege", "kasus",
           "durchsagen", "naryad", "kino", "kochen", "zeiten", "vkus", "zdorovye", "televizor"} | SCHALTER | TAFELN | AUFTRAEGE
 
 # Kleidung (naryad.js, static/raum3d_mode.js): Art -> belegte Slots; ein neues Teil verdraengt alles im selben Slot
@@ -285,6 +285,17 @@ def pruefe_modul(ordner: Path):
             texte = [(f.get("richtig") or {}).get("text")] + [x.get("text") for x in f.get("falsch", [])]
             if "…" not in f.get("text", "") or not f.get("bild") or len(texte) < 2 or len(set(texte)) != len(texte):
                 fehler.append(f"{ort}: wege.fragen[{i}]: braucht Lücke (…), bild, richtig und verschiedene falsche Antworten")
+
+    if "kasus" in stufen:           # kasus.js: Fälle am Bahnhof (werkzeuge/vokzal_kasus.py)
+        ks = _pflicht(inhalt, "kasus", dict, ort, fehler) or {}
+        ids = {s.get("id") for s in ks.get("schritte", [])}
+        if not ks.get("aufgaben") or not ids:
+            fehler.append(f"{ort}: kasus braucht schritte und aufgaben")
+        for i, f in enumerate(ks.get("aufgaben", [])):
+            texte = [(f.get("richtig") or {}).get("text")] + [x.get("text") for x in f.get("falsch", [])]
+            if ("…" not in f.get("text", "") or f.get("schritt") not in ids or len(texte) < 2 or len(set(texte)) != len(texte)
+                    or not all(x.get("de") for x in f.get("falsch", []))):
+                fehler.append(f"{ort}: kasus.aufgaben[{i}]: braucht Lücke (…), bekannten Schritt, richtig und verschiedene falsche Antworten mit de")
 
     if "naryad" in stufen:          # naryad.js: Schaufensterpuppe einkleiden
         nr = _pflicht(inhalt, "naryad", dict, ort, fehler) or {}

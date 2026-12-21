@@ -2,6 +2,7 @@
 import rus from './rus.js';
 import kreshchenie from './kreshchenie.js';
 import mongoly from './mongoly.js';
+import nevskiy from './nevskiy.js';
 import groznyy from './groznyy.js';
 import smuta from './smuta.js';
 import pyotr from './pyotr.js';
@@ -17,5 +18,5 @@ import perestroyka from './perestroyka.js';
 import rossiya from './rossiya.js';
 import platz from './platz.js';
 
-export const FILME = [rus, kreshchenie, mongoly, groznyy, smuta, pyotr, ekaterina, voyna1812, krepostnoe, revolyutsiya, sssr, stalin, voyna1941, kosmos, perestroyka, rossiya, platz];
+export const FILME = [rus, kreshchenie, mongoly, nevskiy, groznyy, smuta, pyotr, ekaterina, voyna1812, krepostnoe, revolyutsiya, sssr, stalin, voyna1941, kosmos, perestroyka, rossiya, platz];
 export const film = (id) => FILME.find(f => f.id === id);

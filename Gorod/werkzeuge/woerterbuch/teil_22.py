@@ -23,6 +23,8 @@ _ROH = {
     "посуда": ("посу'да", "das Geschirr", "Nomen f, Nominativ Sg. – nur Einzahl; hier: Geräte und Geschirr zum Kochen"),
     "продукты": ("проду'кт", "das Lebensmittel", "Nomen m, Nominativ Pl. – проду'кты = die Lebensmittel, hier: die Zutaten"),
     "пуста": ("пусто'й", "leer", "Adjektiv, Kurzform f – таре'лка пуста' = der Teller ist leer"),
+    "блюдце": ("блю'дце", "die Untertasse", "Nomen n, Akkusativ Sg. (wie Nominativ) – Akkusativ, denn на + wohin? на блю'дце = auf die Untertasse"),
+    "повесь": ("пове'сить", "aufhängen, hängen (wohin?)", "Verb (vollendet), Imperativ Sg. – пове'сь фа'ртук на стул = häng die Schürze über den Stuhl"),
     "рецепт": ("реце'пт", "das Rezept", "Nomen m, Nominativ Sg. – реце'пт борща' = das Borschtsch-Rezept"),
     "ровно": ("ро'вно", "genau, Punkt …", "Adverb – ро'вно три часа' = Punkt drei Uhr"),
 }

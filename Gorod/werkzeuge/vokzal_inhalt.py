@@ -7,6 +7,7 @@ Aufruf aus dem Gorod-Ordner:
 """
 import json, os
 from wege import fragen as wege_fragen    # Stufe „Gehen & Fahren“ (werkzeuge/wege.py)
+from vokzal_kasus import kasus            # Stufe „Fälle am Bahnhof“ (werkzeuge/vokzal_kasus.py)
 B = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "module", "vokzal")
 os.makedirs(os.path.join(B, "grafik"), exist_ok=True)
 
@@ -15,7 +16,7 @@ modul = {
   "praeposition": "на",
   "satz_hin": "Я иду́ на вокза́л.",
   "satz_hin_de": "Ich gehe zum Bahnhof.",
-  "stufen": ["entdecken", "hoeren", "fahrplan", "fahrkarte", "zug", "durchsagen", "wege"],
+  "stufen": ["entdecken", "hoeren", "fahrplan", "fahrkarte", "zug", "durchsagen", "wege", "kasus"],
   "grafik": {"aussen": "grafik/aussen.svg", "innen": "grafik/innen.svg", "raum3d": "raum3d.js",
              "raum3d_laden": {"zeichen": "🚆", "text": "Der Bahnhof wird aufgebaut …"}},
   "farbe": "#b8392b",
@@ -523,6 +524,7 @@ inhalt = {
               for i, ru, de, g, satz, h in W],
   "fahrplan": fahrplan,
   "wege": wege_fragen(),
+  "kasus": kasus(),
   "reise": {
     "neu_knopf": "Neue Reise →",
     "figuren": {

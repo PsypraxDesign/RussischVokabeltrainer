@@ -1,0 +1,34 @@
+{
+  "titel": {
+    "ru": "ва́нная",
+    "de": "Bad"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в ва́нную.",
+  "satz_hin_de": "Ich gehe ins Bad.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "utro"
+  ],
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🛁",
+      "text": "Das Wasser läuft in die Wanne …"
+    }
+  },
+  "in_stadt": false,
+  "nebenan": [
+    {
+      "id": "dom",
+      "zeichen": "🏠",
+      "ru": "Домо́й",
+      "de": "zurück ins Haus"
+    }
+  ],
+  "farbe": "#2f7f86",
+  "breite": 270
+}

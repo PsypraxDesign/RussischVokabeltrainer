@@ -18,6 +18,7 @@
 // Küche (module/kukhnya): „produkty“ (Zutaten holen, Ziele ziel-z-<wort>) und „stol“ (Tisch decken, Ziele ziel-t-<ort>).
 //   Aufgabe: schwer? (1–4, die Runde steigt an), dann? { ziel, ru, de, hinweis, falsch? } = zweiter Teil „… und dann …“ (erst nach dem ersten Treffer),
 //            stol: ding { wort } = das Ding in der Hand (Tafel zeigt Gorod.speise(wort)).
+//            folgen? [[aufgaben-id, …], …] = feste Abläufe (Mittagstisch, Teetisch) statt gemischter Runde; sie wechseln sich ab.
 //   produkty: nach Hilfe (Tipp, Übersetzung, Hinführen) zeigt die Tafel ein Bild des Gesuchten, nach dem Treffer, was Wera in der Hand hält.
 //   3D-Raum: produkty → raum3d.aktion('zeig', { id: <wort> }) (null = Hände leer), stol → raum3d.aktion('tisch', { ziel, ding: <wort> }) (null = abräumen).
 //   Gezeichnetes Bild: stol blendet die Gruppe #tisch-detail (Tischplatte von oben) ein und legt das Ding als kleines Bild auf die Zone.
@@ -136,6 +137,15 @@
         }
 
         function mischen() {
+            // folgen (Küche „Tisch decken“): feste Abläufe statt Zufall – was liegt, bleibt liegen, also muss die Reihenfolge stimmen.
+            // Die Abläufe wechseln sich ab, auch über den Besuch hinaus (ctx.stand.auftrag_folge).
+            if (S.folgen && S.folgen.length) {
+                const merk = ctx.stand.auftrag_folge = ctx.stand.auftrag_folge || {};
+                const nr = (merk[stufe] || 0) % S.folgen.length;
+                merk[stufe] = nr + 1;
+                ctx.speichern();
+                return S.folgen[nr].map(id => S.aufgaben.find(a => a.id === id)).filter(Boolean);
+            }
             // Aufgaben der letzten Runde kommen zuletzt, damit „Noch eine Runde“ möglichst Neues bringt
             const neu = G.mischen(S.aufgaben.filter(a => !letzte.includes(a.id)));
             const alt = G.mischen(S.aufgaben.filter(a => letzte.includes(a.id)));
@@ -367,4 +377,5 @@
     Gorod.bausteine.poryadok = { ziele: true, start: auftrag };
     Gorod.bausteine.produkty = { ziele: true, start: auftrag };     // Küche: Zutaten holen
     Gorod.bausteine.stol = { ziele: true, start: auftrag };         // Küche: Tisch decken
+    Gorod.bausteine.utro = { ziele: true, start: auftrag };         // Bad: Morgenroutine (Ziele ziel-u-<wort>, drei feste Abläufe я/он/она)
 })();

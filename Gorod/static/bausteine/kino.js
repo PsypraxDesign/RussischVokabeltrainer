@@ -316,7 +316,20 @@
                     szene(2 + Number(b.dataset.n));
                 }));
             }
+            // Namen im Untertitel: Antippen zeigt in der Tafel, wer das war (Szenenfeld `personen`: stamm, name, text)
+            let aktSzene = null;
+            band.el.addEventListener('click', (e) => {
+                const w = e.target.closest('.kn-text .ru .wort');
+                const info = q('#kn-info');
+                if (!w || !info || !aktSzene || !aktSzene.personen) return;
+                const wort = w.textContent.replace(/\u0301/g, '').toLowerCase();
+                const p = aktSzene.personen.find(x => wort.startsWith(x.stamm.toLowerCase()));
+                if (!p) return;
+                info.innerHTML = `<div class="kn-info-kopf"><b>${G.esc(p.name)}</b><span>${G.esc(p.jahre || '')}</span></div><p>${G.esc(p.text)}</p>`;
+                info.classList.remove('rein'); void info.offsetWidth; info.classList.add('rein');
+            });
             function tafelSzene(s) {
+                aktSzene = s;
                 const info = q('#kn-info');
                 if (!info) return;
                 info.innerHTML = `<div class="kn-info-kopf">${s.jahr ? `<b>${G.esc(s.jahr)}</b>` : ''}<span>Hintergrund</span></div><p>${G.esc(s.info || s.de)}</p>`;

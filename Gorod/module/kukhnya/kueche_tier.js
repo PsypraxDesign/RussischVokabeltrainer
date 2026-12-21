@@ -12,8 +12,10 @@ export function tiere(B, M) {
 
     // ============================================================ Kater Рыжик: schläft auf einem Kissen am Westfenster-Stuhl
     const KX = 2.12, KZ = -1.4;
+    if (!B.modell) {                                        // Stuhl und Kissen: mit Blender-Modell aus t_tisch.py
     S.box(0.5, 0.04, 0.5, F.holzHell, KX, 0.4, KZ); [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([a, b]) => S.zyl(0.017, 0.4, F.holz, KX + a * 0.21, 0, KZ + b * 0.21, 6));
     S.box(0.04, 0.5, 0.5, F.holzHell, KX - 0.23, 0.44, KZ); S.zyl(0.2, 0.05, F.kobalt, KX, 0.44, KZ, 14);
+    }
     const kater = new THREE.Group(); kater.position.set(KX, 0.49, KZ); kater.rotation.y = -0.4; kater.userData.einzeln = true; k.szene.add(kater);
     const Kp = sammler(k, { rau: 0.9, eltern: kater });
     const ORANGE = 0xd9792a, HELL = 0xf0c58a, WEISS = 0xf5eee0;

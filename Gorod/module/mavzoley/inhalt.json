@@ -731,6 +731,118 @@
     ]
    },
    {
+    "id": "nevskiy",
+    "jahr": "1240–1242",
+    "ru": "Алекса́ндр Не́вский",
+    "de": "Alexander Newski",
+    "szenen": [
+     {
+      "id": "neva",
+      "jahr": "1240",
+      "ru": "В 1240 году́ шве́ды вошли́ в Неву́. Алекса́ндр их победи́л.",
+      "de": "Im Jahr 1240 fuhren die Schweden in die Newa. Alexander besiegte sie.",
+      "info": "Alexander, Sohn des Fürsten Jaroslaw, war damals Fürst von Nowgorod und etwa zwanzig Jahre alt. Die Schlacht an der Newa ist in der Nowgoroder Chronik bezeugt. Der Beiname „Newski“ („der von der Newa“) ist erst in späteren Quellen zu finden. Неву́ ist die Akkusativform von Нева́ – man fährt „в Неву́“."
+     },
+     {
+      "id": "pskov",
+      "jahr": "1240",
+      "ru": "Ры́цари из Ливо́нии взя́ли Псков.",
+      "de": "Ritter aus Livland nahmen Pskow ein.",
+      "info": "Die Ritter gehörten zum Livländischen Orden, einem Zweig des Deutschen Ordens im heutigen Lettland und Estland. Pskow, die Nachbarstadt von Nowgorod, ging 1240 an sie verloren – laut Chronik mit Hilfe von Pskower Adligen, die sich mit dem Orden verständigten. Livland (Ливо́ния) liegt im Baltikum."
+     },
+     {
+      "id": "vozvrat",
+      "jahr": "1242",
+      "ru": "Новгоро́дцы попроси́ли Алекса́ндра верну́ться. Он освободи́л Псков.",
+      "de": "Die Nowgoroder baten Alexander, zurückzukehren. Er befreite Pskow.",
+      "info": "Alexander hatte sich mit den Nowgoroder Adligen zerstritten und die Stadt verlassen. Als die Gefahr wuchs, riefen sie ihn zurück. Sein Heer bestand aus Nowgorodern und Männern aus Susdal, die sein Bruder Andrei schickte. Nach der Befreiung Pskows zog er gegen den Orden weiter."
+     },
+     {
+      "id": "led",
+      "jahr": "1242",
+      "ru": "Весно́й 1242 го́да ру́сские и ры́цари вста́ли на льду́ Чудско́го о́зера. Би́тва была́ тяжёлая. Ры́цари отступи́ли.",
+      "de": "Im Frühjahr 1242 standen die Russen und die Ritter auf dem Eis des Peipussees. Die Schlacht war schwer. Die Ritter zogen sich zurück.",
+      "info": "Gegen Alexander standen Ritter des Ordens, Truppen des Bischofs von Dorpat und Esten. Die Chronik nennt sie „die Deutschen und die Tschuden“. Wie viele Menschen starben, geben die Quellen sehr unterschiedlich an; die Nowgoroder Chronik und die deutsche Reimchronik widersprechen sich. Dass Ritter durchs Eis brachen, steht nicht in den ältesten Quellen. Wo genau die „Schlacht auf dem Eis“ stattfand, ist unklar."
+     },
+     {
+      "id": "orda",
+      "jahr": "1263",
+      "ru": "Алекса́ндр е́здил к хану́ в Орду́. В 1263 году́ он у́мер.",
+      "de": "Alexander reiste zum Khan in die Horde. Im Jahr 1263 starb er.",
+      "info": "Gegen die Mongolen kämpfte Alexander nicht. Er reiste mehrmals zum Khan der Goldenen Horde und hielt so Überfälle von Nowgorod fern; Kritiker sagen, er habe sich damit der Horde gebeugt. Er starb auf der Rückreise. Die orthodoxe Kirche erklärte ihn später zum Heiligen."
+     },
+     {
+      "id": "kino",
+      "jahr": "1938",
+      "ru": "В 1938 году́ Эйзенште́йн снял фильм об Алекса́ндре Не́вском. Му́зыку написа́л Проко́фьев.",
+      "de": "Im Jahr 1938 drehte Eisenstein einen Film über Alexander Newski. Die Musik schrieb Prokofjew.",
+      "info": "Der Film entstand unter Stalin und zeigt die Ritter als Feinde Russlands – auch im Blick auf Hitler-Deutschland. Das Bild, wie Ritter im Eis versinken, hat der Film berühmt gemacht. Nach dem deutsch-sowjetischen Pakt 1939 wurde er zurückgezogen, 1941 kam er wieder in die Kinos. Wer „Newski“ sagt, denkt oft an diese Bilder und nicht an die Chroniken."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Где была́ би́тва в 1242 году́?",
+      "de": "Wo war die Schlacht im Jahr 1242?",
+      "richtig": {
+       "text": "на Чудско́м о́зере",
+       "de": "auf dem Peipussee"
+      },
+      "falsch": [
+       {
+        "text": "на Неве́",
+        "de": "an der Newa",
+        "hinweis": "An der Newa schlug Alexander schon 1240 die Schweden."
+       },
+       {
+        "text": "на Кулико́вом по́ле",
+        "de": "auf dem Kulikowo-Feld",
+        "hinweis": "Dort siegte Dmitri Donskoi erst 1380 über das Heer der Horde."
+       }
+      ]
+     },
+     {
+      "text": "Кого́ победи́л Алекса́ндр на Неве́?",
+      "de": "Wen besiegte Alexander an der Newa?",
+      "richtig": {
+       "text": "шве́дов",
+       "de": "die Schweden"
+      },
+      "falsch": [
+       {
+        "text": "ры́царей",
+        "de": "die Ritter",
+        "hinweis": "Die Ritter aus Livland besiegte er erst 1242 auf dem Peipussee."
+       },
+       {
+        "text": "монго́лов",
+        "de": "die Mongolen",
+        "hinweis": "Gegen die Mongolen kämpfte er nicht; er reiste zum Khan in die Horde."
+       }
+      ]
+     },
+     {
+      "text": "Кто снял фильм об Алекса́ндре Не́вском?",
+      "de": "Wer drehte den Film über Alexander Newski?",
+      "richtig": {
+       "text": "Эйзенште́йн",
+       "de": "Eisenstein"
+      },
+      "falsch": [
+       {
+        "text": "Проко́фьев",
+        "de": "Prokofjew",
+        "hinweis": "Prokofjew schrieb die Musik zum Film, gedreht hat er ihn nicht."
+       },
+       {
+        "text": "Бондарчу́к",
+        "de": "Bondartschuk",
+        "hinweis": "Bondartschuk drehte viel später „Krieg und Frieden“."
+       }
+      ]
+     }
+    ]
+   },
+   {
     "id": "groznyy",
     "jahr": "1547",
     "ru": "Ива́н Гро́зный",
@@ -1672,7 +1784,27 @@
       "jahr": "heute",
       "ru": "Сего́дня лю́ди по́мнят жертв: Мандельшта́ма, Мейерхо́льда, Флоре́нского и мно́гих други́х.",
       "de": "Heute erinnern sich die Menschen an die Opfer: Mandelstam, Meyerhold, Florenski und viele andere.",
-      "info": "Der Dichter Ossip Mandelstam starb Ende 1938 in einem Durchgangslager, der Regisseur Wsewolod Meyerhold wurde 1940 erschossen, der Priester und Gelehrte Pawel Florenski 1937. Auf dem Lubjanka-Platz in Moskau steht seit 1990 der Solowezki-Stein, ein Findling von den Solowezki-Inseln, wo eines der ersten Lager lag. Jedes Jahr am 29. Oktober lesen dort Menschen Namen von Opfern vor, und viele legen rote Nelken nieder. Seit 2014 hängen an Häusern kleine Tafeln „Letzte Adresse“ (После́дний а́дрес) mit Name, Beruf und Lebensdaten eines Opfers. Die Organisation Memorial, die dieses Gedenken wesentlich trug, wurde Ende 2021 in Russland gerichtlich aufgelöst. Wort: же́ртва = Opfer."
+      "info": "Der Dichter Ossip Mandelstam starb Ende 1938 in einem Durchgangslager, der Regisseur Wsewolod Meyerhold wurde 1940 erschossen, der Priester und Gelehrte Pawel Florenski 1937. Auf dem Lubjanka-Platz in Moskau steht seit 1990 der Solowezki-Stein, ein Findling von den Solowezki-Inseln, wo eines der ersten Lager lag. Jedes Jahr am 29. Oktober lesen dort Menschen Namen von Opfern vor, und viele legen rote Nelken nieder. Seit 2014 hängen an Häusern kleine Tafeln „Letzte Adresse“ (После́дний а́дрес) mit Name, Beruf und Lebensdaten eines Opfers. Die Organisation Memorial, die dieses Gedenken wesentlich trug, wurde Ende 2021 in Russland gerichtlich aufgelöst. Wort: же́ртва = Opfer. Tipp: Die Namen im Untertitel antippen – dann steht hier, wer sie waren.",
+      "personen": [
+       {
+        "stamm": "Мандельштам",
+        "name": "Ossip Mandelstam",
+        "jahre": "1891–1938",
+        "text": "Einer der bedeutendsten russischen Dichter des 20. Jahrhunderts. 1933 schrieb er ein scharfes Spottgedicht auf Stalin („Wir leben, ohne das Land unter uns zu spüren“) und trug es Freunden vor. Im Mai 1934 wurde er verhaftet und in den Nordural, später nach Woronesch verbannt. Im Mai 1938 nahm man ihn erneut fest und verurteilte ihn zu fünf Jahren Lager. Er starb am 27. Dezember 1938 krank und geschwächt in einem Durchgangslager bei Wladiwostok. Seine Frau Nadeschda bewahrte seine Gedichte auswendig und versteckt auf – so blieben sie erhalten."
+       },
+       {
+        "stamm": "Мейерхольд",
+        "name": "Wsewolod Meyerhold",
+        "jahre": "1874–1940",
+        "text": "Berühmter Theaterregisseur und Erneuerer der Bühne; seine Inszenierungen wirkten in ganz Europa. In den 1930er-Jahren warf man ihm „Formalismus“ vor, 1938 wurde sein Theater geschlossen. Im Juni 1939 wurde er verhaftet und so lange gefoltert, bis er unsinnige Geständnisse unterschrieb; seine Frau, die Schauspielerin Surfaina Reich, wurde in der Wohnung ermordet. Am 2. Februar 1940 wurde Meyerhold erschossen. 1955 sprach man ihn offiziell frei (rehabilitiert)."
+       },
+       {
+        "stamm": "Флоренск",
+        "name": "Pawel Florenski",
+        "jahre": "1882–1937",
+        "text": "Orthodoxer Priester, Philosoph, Mathematiker und Ingenieur – ein Universalgelehrter. Er arbeitete in der Sowjetunion weiter als Wissenschaftler, wurde aber 1933 wegen angeblicher Verschwörung verhaftet und in ein Lager im Fernen Osten, dann auf die Solowezki-Inseln geschickt. 1937 verurteilte man ihn erneut zum Tod; er wurde im Dezember 1937 bei Leningrad erschossen. Sein Grab ist unbekannt. 1958 wurde er rehabilitiert."
+       }
+      ]
      }
     ],
     "fragen": [

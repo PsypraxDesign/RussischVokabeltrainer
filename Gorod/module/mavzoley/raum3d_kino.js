@@ -1,6 +1,6 @@
 // Mausoleum in 3D – der Kinosaal (fiktive Zutat der App): Art déco der 1930er, dunkelrot und Messing.
 // Leinwand 8 × 4,5 m hinter einem roten Samtvorhang auf einer niedrigen Bühne, 72 Sessel in zwei Blöcken mit Mittelgang,
-// Vorführkabine über dem Eingang mit Projektor, 17 hinterleuchtete Filmplakate (zeitlich geordnet) mit Messingschildern.
+// Vorführkabine über dem Eingang mit Projektor, 18 hinterleuchtete Filmplakate (zeitlich geordnet) mit Messingschildern.
 // Schnittstelle zum Baustein kino.js: aktion('leinwand' | 'bild' | 'saal' | 'gesehen', …), siehe unten.
 
 import { H, K, DURCH2, LW, BUEHNE, REIHEN, PLAKAT } from './raum3d_masse.js';
@@ -181,7 +181,7 @@ export function kino(k, b, T, M) {
     // ------------------------------------------------------------------ Plakate, Messingschilder, Pilaster, Wandleuchten
     const KT = { b: 384, h: 540, sp: 4, ze: 5 };                                  // Plakatkachel im Atlas (4 Spalten × 5 Zeilen)
     const atlas = k.bild('mav-plakate', KT.b * KT.sp, KT.h * KT.ze, (c, w, h) => { c.fillStyle = '#1a1210'; c.fillRect(0, 0, w, h); }, { aniso: 8 });
-    const schilderAtlas = k.bild('mav-plaketten', 512, 64 * 17, (c, w, h) => {
+    const schilderAtlas = k.bild('mav-plaketten', 512, 64 * filme.length, (c, w, h) => {
         filme.forEach((f, i) => {
             const y = i * 64, g = c.createLinearGradient(0, y, 0, y + 64); g.addColorStop(0, '#e0b867'); g.addColorStop(0.5, '#b8903c'); g.addColorStop(1, '#8a6a28');
             c.fillStyle = g; c.fillRect(0, y, w, 64);
@@ -209,7 +209,7 @@ export function kino(k, b, T, M) {
         const pl = nm(g, M.plakat, px + nx * 0.02, PLAKAT.y, z); pl.rotation.y = ry;
         // Schild darunter
         const g2 = new THREE.PlaneGeometry(PLAKAT.b, 0.12), uv2 = g2.attributes.uv;
-        for (let q = 0; q < uv2.count; q++) uv2.setXY(q, uv2.getX(q), 1 - (i + 1 - uv2.getY(q)) / 17);
+        for (let q = 0; q < uv2.count; q++) uv2.setXY(q, uv2.getX(q), 1 - (i + 1 - uv2.getY(q)) / filme.length);
         const ps = nm(g2, M.plakette, px + nx * 0.02, PLAKAT.y - PLAKAT.h / 2 - 0.2, z); ps.rotation.y = ry;
         kst(0.04, 0.14, PLAKAT.b + 0.02, M.messing, wx + nx * 0.02, PLAKAT.y - PLAKAT.h / 2 - 0.27, z);
         const x1 = Math.min(wx, wx + nx * 0.12), x2 = Math.max(wx, wx + nx * 0.12), zz = PLAKAT.b / 2 + 0.07;
@@ -228,7 +228,6 @@ export function kino(k, b, T, M) {
             const wx = west ? K.x1 : K.x2, nx = west ? 1 : -1, ry = west ? Math.PI / 2 : -Math.PI / 2;
             for (let j = 0; j <= 9; j++) {
                 const z = PLAKAT.z0 - PLAKAT.teil * (j - 0.5);
-                if (!west && j > 8) continue;
                 kst(0.12, 5.3, 0.11, M.holzdunkel, wx + nx * 0.06, 0, z);
                 kst(0.05, 5.3, 0.04, M.messing, wx + nx * 0.14, 0, z);
                 zone('pilyastra', Math.min(wx, wx + nx * 0.16), 0, z - 0.07, Math.max(wx, wx + nx * 0.16), 5.3, z + 0.07);

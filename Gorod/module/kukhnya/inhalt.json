@@ -13445,9 +13445,9 @@
     "ru": "спра́ва от таре́лки",
     "de": "rechts vom Teller"
    },
-   "ziel-t-pered": {
-    "ru": "пе́ред таре́лкой",
-    "de": "vor dem Teller (zum Esser hin)"
+   "ziel-t-blyudtse": {
+    "ru": "на блю́дце",
+    "de": "auf der Untertasse, dem kleinen Teller"
    },
    "ziel-t-za": {
     "ru": "за таре́лкой",
@@ -13465,17 +13465,9 @@
     "ru": "ря́дом со стака́ном",
     "de": "neben dem Glas"
    },
-   "ziel-t-pod": {
-    "ru": "под столо́м",
-    "de": "unter dem Tisch"
-   },
    "ziel-t-stul": {
     "ru": "на сту́ле",
-    "de": "auf dem Stuhl"
-   },
-   "ziel-t-salfetka": {
-    "ru": "на салфе́тке",
-    "de": "auf der Serviette"
+    "de": "auf dem Stuhl, über der Lehne"
    }
   },
   "produkty": {
@@ -14513,12 +14505,36 @@
   },
   "stol": {
    "titel": "Tisch decken",
-   "text": "Wera bittet dich, den Tisch zu decken. Hör zu, schau, was du in der Hand hast, und tippe den Platz am Tisch an.",
-   "runde": 8,
+   "text": "Wera deckt mit dir den Tisch – einmal zum Mittagessen, einmal zum Tee. Hör zu, schau, was du in der Hand hast, und tippe den Platz am Tisch an.",
+   "runde": 10,
+   "folgen": [
+    [
+     "obed01_vilka_sleva",
+     "obed02_nozh_sprava",
+     "obed03_lozhka_sprava",
+     "obed04_stakan_za",
+     "obed05_butylka_ryadom",
+     "obed06_khleb_blyudtse",
+     "obed07_salfetka_tarelka",
+     "obed08_miska_seredina",
+     "obed09_sol_seredina",
+     "obed10_fartuk_stul"
+    ],
+    [
+     "chay01_samovar_seredina",
+     "chay02_chashka_blyudtse",
+     "chay03_lozhka_blyudtse",
+     "chay04_varenye_seredina",
+     "chay05_myod_seredina",
+     "chay06_yabloko_tarelka",
+     "chay07_salfetka_sleva",
+     "chay08_polotentse_stul"
+    ]
+   ],
    "ziel_muster": "^ziel-t-",
    "aufgaben": [
     {
-     "id": "t01_vilka_sleva",
+     "id": "obed01_vilka_sleva",
      "ru": "Положи́ ви́лку сле́ва от таре́лки.",
      "de": "Leg die Gabel links vom Teller hin.",
      "ziel": "ziel-t-sleva",
@@ -14532,12 +14548,12 @@
      },
      "falsch": {
       "ziel-t-sprava": "спра́ва heißt rechts. Rechts liegen Messer und Löffel – die Gabel gehört nach links (сле́ва).",
-      "ziel-t-pered": "пе́ред heißt „vor“ (zum Esser hin). Die Gabel liegt aber links vom Teller: сле́ва.",
-      "ziel-t-za": "за heißt „hinter“. Dort steht das Glas. Die Gabel liegt links: сле́ва."
+      "ziel-t-za": "за heißt „hinter“. Dorthin kommt das Glas. Die Gabel liegt links: сле́ва.",
+      "ziel-t-tarelka": "Auf dem Teller (на таре́лке) liegt kein Besteck. Die Gabel liegt links daneben: сле́ва."
      }
     },
     {
-     "id": "t02_nozh_sprava",
+     "id": "obed02_nozh_sprava",
      "ru": "Положи́ нож спра́ва от таре́лки.",
      "de": "Leg das Messer rechts vom Teller hin.",
      "ziel": "ziel-t-sprava",
@@ -14550,12 +14566,12 @@
       "de": "Gut! Das Messer rechts, die Gabel links."
      },
      "falsch": {
-      "ziel-t-sleva": "сле́ва heißt links. Links liegt die Gabel. Das Messer liegt rechts: спра́ва.",
-      "ziel-t-pered": "пе́ред heißt „vor dem Teller“. Das Messer liegt aber an der rechten Seite: спра́ва."
+      "ziel-t-sleva": "сле́ва heißt links. Links liegt schon die Gabel. Das Messer liegt rechts: спра́ва.",
+      "ziel-t-blyudtse": "на блю́дце heißt „auf den kleinen Teller“ – der ist für das Brot. Das Messer liegt rechts: спра́ва."
      }
     },
     {
-     "id": "t03_lozhka_sprava",
+     "id": "obed03_lozhka_sprava",
      "ru": "Положи́ ло́жку спра́ва от таре́лки.",
      "de": "Leg den Löffel rechts vom Teller hin.",
      "ziel": "ziel-t-sprava",
@@ -14568,48 +14584,68 @@
       "de": "Ausgezeichnet! Für die Suppe braucht man einen Löffel."
      },
      "falsch": {
-      "ziel-t-sleva": "Links liegt die Gabel (сле́ва). Der Löffel liegt rechts: спра́ва.",
-      "ziel-t-tarelka": "Auf dem Teller liegt kein Besteck. Der Löffel liegt rechts neben dem Teller: спра́ва."
+      "ziel-t-sleva": "Links liegt die Gabel (сле́ва). Der Löffel liegt rechts neben dem Messer: спра́ва.",
+      "ziel-t-tarelka": "Auf dem Teller liegt kein Besteck. Der Löffel liegt rechts neben dem Teller: спра́ва.",
+      "ziel-t-blyudtse": "Der kleine Teller (блю́дце) ist für das Brot. Der Suppenlöffel liegt rechts: спра́ва."
      }
     },
     {
-     "id": "t04_khleb_sleva",
-     "ru": "Положи́ хлеб сле́ва от таре́лки.",
-     "de": "Leg das Brot links vom Teller hin.",
-     "ziel": "ziel-t-sleva",
+     "id": "obed04_stakan_za",
+     "ru": "Поста́вь стака́н за таре́лку.",
+     "de": "Stell das Glas hinter den Teller.",
+     "ziel": "ziel-t-za",
+     "ding": {
+      "wort": "stakan"
+     },
+     "hinweis": "Akkusativ, denn wohin?: за таре́лку (таре́лка → таре́лку). Steht es dann dort, sagt man за таре́лкой (Instrumental, denn wo?). Das Glas steht hinter dem Teller, zur Tischmitte hin.",
+     "danach": {
+      "ru": "Пра́вильно! Стака́н стои́т за таре́лкой.",
+      "de": "Richtig! Das Glas steht hinter dem Teller."
+     },
+     "falsch": {
+      "ziel-t-sprava": "Rechts vom Teller liegt das Besteck. Das Glas steht hinter dem Teller: за таре́лку.",
+      "ziel-t-ryadom": "ря́дом со стака́ном heißt „neben dem Glas“ – aber das Glas steht noch gar nicht. Es kommt hinter den Teller: за таре́лку.",
+      "ziel-t-seredina": "Die Tischmitte ist für das, was alle brauchen. Das eigene Glas steht hinter dem Teller: за таре́лку."
+     }
+    },
+    {
+     "id": "obed05_butylka_ryadom",
+     "ru": "Поста́вь буты́лку ря́дом со стака́ном.",
+     "de": "Stell die Flasche neben das Glas.",
+     "ziel": "ziel-t-ryadom",
+     "ding": {
+      "wort": "butylka"
+     },
+     "hinweis": "ря́дом с + Instrumental: ря́дом со стака́ном – neben dem Glas (со statt с vor ст-). So kann man sich gleich einschenken.",
+     "danach": {
+      "ru": "Хорошо́! Тепе́рь мо́жно пить.",
+      "de": "Gut! Jetzt kann man trinken."
+     },
+     "falsch": {
+      "ziel-t-seredina": "Auch in der Tischmitte könnte eine Flasche stehen. Gesagt war aber: neben dem Glas – ря́дом со стака́ном.",
+      "ziel-t-za": "Hinter dem Teller (за таре́лкой) steht schon das Glas. Die Flasche kommt daneben: ря́дом со стака́ном."
+     }
+    },
+    {
+     "id": "obed06_khleb_blyudtse",
+     "ru": "Положи́ хлеб на блю́дце.",
+     "de": "Leg das Brot auf den kleinen Teller.",
+     "ziel": "ziel-t-blyudtse",
      "ding": {
       "wort": "khleb"
      },
-     "hinweis": "сле́ва от таре́лки – links vom Teller. Brot und Brotteller liegen links, bei der Gabel.",
+     "hinweis": "Akkusativ, denn wohin?: на блю́дце (sächlich: wie der Nominativ). Das Brot liegt nicht auf dem großen Teller, sondern links daneben auf einem kleinen.",
      "danach": {
       "ru": "Спаси́бо! Хлеб – всему́ голова́.",
       "de": "Danke! Brot ist das Wichtigste."
      },
      "falsch": {
-      "ziel-t-sprava": "Rechts liegen Messer und Löffel. Das Brot kommt nach links: сле́ва.",
-      "ziel-t-tarelka": "Das Brot liegt neben dem Teller, nicht auf dem Teller. Hier: сле́ва от таре́лки."
+      "ziel-t-tarelka": "на таре́лку hieße „auf den großen Teller“ – der bleibt frei für das Essen. Das Brot kommt auf den kleinen: на блю́дце.",
+      "ziel-t-sleva": "Links vom Teller liegt die Gabel. Das Brot kommt auf den kleinen Teller dahinter: на блю́дце."
      }
     },
     {
-     "id": "t05_salfetka_sleva",
-     "ru": "Положи́ салфе́тку сле́ва от таре́лки.",
-     "de": "Leg die Serviette links vom Teller hin.",
-     "ziel": "ziel-t-sleva",
-     "ding": {
-      "wort": "salfetka"
-     },
-     "hinweis": "сле́ва от таре́лки – links vom Teller. Dort liegt auch die Gabel.",
-     "danach": {
-      "ru": "Пра́вильно! Тепе́рь краси́во.",
-      "de": "Richtig! Jetzt sieht es schön aus."
-     },
-     "falsch": {
-      "ziel-t-tarelka": "Hier soll die Serviette neben dem Teller liegen, nicht auf ihm: сле́ва.",
-      "ziel-t-sprava": "спра́ва heißt rechts. Verlangt war links: сле́ва."
-     }
-    },
-    {
-     "id": "t06_salfetka_tarelka",
+     "id": "obed07_salfetka_tarelka",
      "ru": "Положи́ салфе́тку на таре́лку.",
      "de": "Leg die Serviette auf den Teller.",
      "ziel": "ziel-t-tarelka",
@@ -14622,194 +14658,19 @@
       "de": "Gut! Der Teller ist fertig."
      },
      "falsch": {
-      "ziel-t-sleva": "Die Serviette soll auf den Teller, nicht daneben: на таре́лку.",
-      "ziel-t-pered": "пе́ред таре́лкой heißt „vor dem Teller“. Gesagt war: auf den Teller (на таре́лку)."
+      "ziel-t-sleva": "Links liegt die Gabel. Die Serviette soll auf den Teller, nicht daneben: на таре́лку.",
+      "ziel-t-blyudtse": "Auf dem kleinen Teller (на блю́дце) liegt das Brot. Gesagt war: auf den großen Teller – на таре́лку."
      }
     },
     {
-     "id": "t07_yabloko_tarelka",
-     "ru": "Положи́ я́блоко на таре́лку.",
-     "de": "Leg den Apfel auf den Teller.",
-     "ziel": "ziel-t-tarelka",
-     "ding": {
-      "wort": "yabloko"
-     },
-     "hinweis": "Akkusativ, denn wohin?: на таре́лку. Der Apfel kommt auf den Teller selbst.",
-     "danach": {
-      "ru": "Спаси́бо! Я́блоко для Са́ши.",
-      "de": "Danke! Der Apfel ist für Sascha."
-     },
-     "falsch": {
-      "ziel-t-seredina": "Mitte des Tisches (в середи́не стола́) ist zu weit weg. Der Apfel liegt auf dem Teller: на таре́лку.",
-      "ziel-t-pered": "пе́ред таре́лкой – vor dem Teller. Gesagt war: auf den Teller."
-     }
-    },
-    {
-     "id": "t08_khleb_tarelka",
-     "ru": "Положи́ хлеб на таре́лку.",
-     "de": "Leg das Brot auf den Teller.",
-     "ziel": "ziel-t-tarelka",
-     "ding": {
-      "wort": "khleb"
-     },
-     "hinweis": "Akkusativ, denn wohin?: на таре́лку. Das Brot liegt hier ausnahmsweise auf dem Teller.",
-     "danach": {
-      "ru": "Хорошо́! Тепе́рь мо́жно есть.",
-      "de": "Gut! Jetzt kann man essen."
-     },
-     "falsch": {
-      "ziel-t-sleva": "Links vom Teller wäre das Brot, aber hier soll es auf den Teller: на таре́лку."
-     }
-    },
-    {
-     "id": "t09_stakan_za",
-     "ru": "Поста́вь стака́н за таре́лку.",
-     "de": "Stell das Glas hinter den Teller.",
-     "ziel": "ziel-t-za",
-     "ding": {
-      "wort": "stakan"
-     },
-     "hinweis": "Akkusativ, denn wohin?: за таре́лку (таре́лка → таре́лку). Steht es dann dort, sagt man за таре́лкой (Instrumental, denn wo?). Das Glas steht etwas rechts.",
-     "danach": {
-      "ru": "Пра́вильно! Стака́н стои́т за таре́лкой.",
-      "de": "Richtig! Das Glas steht hinter dem Teller."
-     },
-     "falsch": {
-      "ziel-t-pered": "пе́ред heißt „vor“ (zum Esser hin). Das Glas kommt aber dahinter: за таре́лку.",
-      "ziel-t-ryadom": "ря́дом со стака́ном heißt „neben dem Glas“ – dort steht noch nichts. Das Glas selbst kommt hinter den Teller: за таре́лку."
-     }
-    },
-    {
-     "id": "t10_chashka_za",
-     "ru": "Поста́вь ча́шку за таре́лку.",
-     "de": "Stell die Tasse hinter den Teller.",
-     "ziel": "ziel-t-za",
-     "ding": {
-      "wort": "chashka"
-     },
-     "hinweis": "Akkusativ, denn wohin?: за таре́лку. Die Tasse kommt hinter den Teller, wie das Glas.",
-     "danach": {
-      "ru": "Хорошо́! Ча́шка стои́т как на́до.",
-      "de": "Gut! Die Tasse steht, wie es sein soll."
-     },
-     "falsch": {
-      "ziel-t-pered": "Vor dem Teller (пе́ред) liegt die Serviette. Die Tasse kommt dahinter: за таре́лку."
-     }
-    },
-    {
-     "id": "t11_chashka_ryadom",
-     "ru": "Поста́вь ча́шку ря́дом со стака́ном.",
-     "de": "Stell die Tasse neben das Glas.",
-     "ziel": "ziel-t-ryadom",
-     "ding": {
-      "wort": "chashka"
-     },
-     "hinweis": "ря́дом с + Instrumental: ря́дом со стака́ном – neben dem Glas. Wer Tee und Wasser trinkt, hat beides rechts hinten.",
-     "danach": {
-      "ru": "Спаси́бо! И чай, и вода́ – всё есть.",
-      "de": "Danke! Tee und Wasser – alles ist da."
-     },
-     "falsch": {
-      "ziel-t-za": "за таре́лку heißt „hinter den Teller“. Gesagt war: neben dem Glas, also noch weiter rechts: ря́дом со стака́ном.",
-      "ziel-t-sprava": "Rechts vom Teller liegt das Besteck. Die Tasse steht neben dem Glas: ря́дом со стака́ном."
-     }
-    },
-    {
-     "id": "t12_butylka_ryadom",
-     "ru": "Поста́вь буты́лку ря́дом со стака́ном.",
-     "de": "Stell die Flasche neben das Glas.",
-     "ziel": "ziel-t-ryadom",
-     "ding": {
-      "wort": "butylka"
-     },
-     "hinweis": "ря́дом с + Instrumental: ря́дом со стака́ном – neben dem Glas. So kann man sich gleich einschenken.",
-     "danach": {
-      "ru": "Хорошо́! Тепе́рь все мо́гут пить.",
-      "de": "Gut! Jetzt können alle trinken."
-     },
-     "falsch": {
-      "ziel-t-seredina": "Die Mitte des Tisches ist für Teekanne und Schüsseln. Die Flasche steht neben dem Glas: ря́дом со стака́ном."
-     }
-    },
-    {
-     "id": "t13_salfetka_pered",
-     "ru": "Положи́ салфе́тку пе́ред таре́лкой.",
-     "de": "Leg die Serviette vor den Teller.",
-     "ziel": "ziel-t-pered",
-     "ding": {
-      "wort": "salfetka"
-     },
-     "hinweis": "пе́ред verlangt immer den Instrumental, auch auf die Frage куда́?: пе́ред таре́лкой – vor den Teller, also zum Esser hin.",
-     "danach": {
-      "ru": "Пра́вильно! Салфе́тка лежи́т пе́ред таре́лкой.",
-      "de": "Richtig! Die Serviette liegt vor dem Teller."
-     },
-     "falsch": {
-      "ziel-t-za": "за heißt „hinter“. Dort steht das Glas. Die Serviette liegt davor: пе́ред таре́лкой.",
-      "ziel-t-tarelka": "Auf dem Teller lag sie vorhin. Jetzt soll sie davor liegen: пе́ред таре́лкой."
-     }
-    },
-    {
-     "id": "t14_lozhka_pered",
-     "ru": "Положи́ ма́ленькую ло́жку пе́ред таре́лкой.",
-     "de": "Leg den kleinen Löffel vor den Teller.",
-     "ziel": "ziel-t-pered",
-     "ding": {
-      "wort": "lozhka"
-     },
-     "hinweis": "пе́ред verlangt immer den Instrumental, auch auf die Frage куда́?: пе́ред таре́лкой – vor den Teller. Der kleine Löffel (für Tee oder Nachtisch) liegt oft dort.",
-     "danach": {
-      "ru": "Хорошо́! Для десе́рта.",
-      "de": "Gut! Für den Nachtisch."
-     },
-     "falsch": {
-      "ziel-t-sprava": "Rechts liegt der große Löffel für die Suppe. Der kleine liegt vor dem Teller: пе́ред таре́лкой."
-     }
-    },
-    {
-     "id": "t15_chainik_seredina",
-     "ru": "Поста́вь ча́йник посреди́ стола́.",
-     "de": "Stell die Teekanne mitten auf den Tisch.",
-     "ziel": "ziel-t-seredina",
-     "ding": {
-      "wort": "chainik"
-     },
-     "hinweis": "посреди́ + Genitiv: посреди́ стола́ – mitten auf dem Tisch. Dort steht, was alle brauchen.",
-     "danach": {
-      "ru": "Спаси́бо! Тепе́рь все дотя́нутся.",
-      "de": "Danke! Jetzt kommt jeder heran."
-     },
-     "falsch": {
-      "ziel-t-za": "Hinter dem Teller steht das Glas. Die Teekanne ist für alle da: посреди́ стола́.",
-      "ziel-t-ryadom": "Neben dem Glas stehen persönliche Sachen. Die Kanne gehört in die Mitte (в середи́не)."
-     }
-    },
-    {
-     "id": "t16_samovar_seredina",
-     "ru": "Поста́вь самова́р посреди́ стола́.",
-     "de": "Stell den Samowar mitten auf den Tisch.",
-     "ziel": "ziel-t-seredina",
-     "ding": {
-      "wort": "samovar"
-     },
-     "hinweis": "посреди́ + Genitiv: посреди́ стола́ – mitten auf dem Tisch. Der Samowar ist das Herz des Tisches.",
-     "danach": {
-      "ru": "Краси́во! Самова́р – душа́ стола́.",
-      "de": "Schön! Der Samowar ist die Seele des Tisches."
-     },
-     "falsch": {
-      "ziel-t-pod": "Unter dem Tisch (под столо́м) hat nur Ры́жик etwas verloren. Der Samowar steht mitten auf dem Tisch."
-     }
-    },
-    {
-     "id": "t17_miska_seredina",
+     "id": "obed08_miska_seredina",
      "ru": "Поста́вь ми́ску посреди́ стола́.",
      "de": "Stell die Schüssel mitten auf den Tisch.",
      "ziel": "ziel-t-seredina",
      "ding": {
       "wort": "miska"
      },
-     "hinweis": "посреди́ + Genitiv: посреди́ стола́. Was für alle ist (Salat, Beilagen), steht in der Mitte.",
+     "hinweis": "посреди́ + Genitiv: посреди́ стола́ – mitten auf dem Tisch. Was für alle ist (Salat, Beilagen), steht in der Mitte.",
      "danach": {
       "ru": "Спаси́бо! Сала́т для всех.",
       "de": "Danke! Der Salat ist für alle."
@@ -14820,87 +14681,178 @@
      }
     },
     {
-     "id": "t18_sol_seredina",
+     "id": "obed09_sol_seredina",
      "ru": "Поста́вь соль посреди́ стола́.",
      "de": "Stell das Salz mitten auf den Tisch.",
      "ziel": "ziel-t-seredina",
      "ding": {
       "wort": "sol"
      },
-     "hinweis": "посреди́ + Genitiv: посреди́ стола́. Salz und Pfeffer sollen alle erreichen können.",
+     "hinweis": "посреди́ + Genitiv: посреди́ стола́. Das Salz sollen alle erreichen können.",
      "danach": {
       "ru": "Хорошо́! Пусть бу́дет под руко́й.",
       "de": "Gut! Es soll griffbereit sein."
-     }
-    },
-    {
-     "id": "t19_vilka_salfetka",
-     "ru": "Положи́ ви́лку на салфе́тку.",
-     "de": "Leg die Gabel auf die Serviette.",
-     "ziel": "ziel-t-salfetka",
-     "ding": {
-      "wort": "vilka"
-     },
-     "hinweis": "Akkusativ, denn wohin?: на салфе́тку (салфе́тка → салфе́тку). Gemeint ist das Platzdeckchen oder die ausgebreitete Serviette.",
-     "danach": {
-      "ru": "Пра́вильно! Ви́лка на салфе́тке.",
-      "de": "Richtig! Die Gabel liegt auf der Serviette."
      },
      "falsch": {
-      "ziel-t-sleva": "Links vom Teller liegt die Gabel normalerweise. Hier soll sie aber auf die Serviette: на салфе́тку.",
-      "ziel-t-tarelka": "Auf den Teller (на таре́лку) gehört kein Besteck. Gesagt war: на салфе́тку."
+      "ziel-t-sprava": "Rechts vom Teller liegt das Besteck. Das Salz ist für alle da: посреди́ стола́."
      }
     },
     {
-     "id": "t20_korzina_pod",
-     "ru": "Поста́вь корзи́ну под стол.",
-     "de": "Stell den Korb unter den Tisch.",
-     "ziel": "ziel-t-pod",
-     "ding": {
-      "wort": "korzina"
-     },
-     "hinweis": "Akkusativ, denn wohin?: под стол (стол bleibt gleich, männlich und leblos). Der Korb stört sonst auf dem Tisch.",
-     "danach": {
-      "ru": "Хорошо́! Тепе́рь на столе́ бо́льше ме́ста.",
-      "de": "Gut! Jetzt ist mehr Platz auf dem Tisch."
-     },
-     "falsch": {
-      "ziel-t-seredina": "Auf den Tisch (в середи́не) gehört der Korb nicht. Gesagt war: под стол."
-     }
-    },
-    {
-     "id": "t21_fartuk_stul",
-     "ru": "Положи́ фа́ртук на стул.",
-     "de": "Leg die Schürze auf den Stuhl.",
+     "id": "obed10_fartuk_stul",
+     "ru": "Пове́сь фа́ртук на стул.",
+     "de": "Häng die Schürze über den Stuhl.",
      "ziel": "ziel-t-stul",
      "ding": {
       "wort": "fartuk"
      },
-     "hinweis": "Akkusativ, denn wohin?: на стул (männlich und leblos: wie der Nominativ). Wera legt die Schürze ab.",
+     "hinweis": "Akkusativ, denn wohin?: на стул (männlich und leblos: wie der Nominativ). пове́сить на стул – über die Stuhllehne hängen. Wera legt die Schürze ab, bevor sie sich an den Tisch setzt.",
      "danach": {
-      "ru": "Спаси́бо! Тепе́рь я могу́ сесть.",
-      "de": "Danke! Jetzt kann ich mich setzen."
+      "ru": "Спаси́бо! Тепе́рь мо́жно сади́ться за стол.",
+      "de": "Danke! Jetzt können wir uns an den Tisch setzen."
      },
      "falsch": {
-      "ziel-t-pod": "Unter den Tisch (под стол) gehört die Schürze nicht. Gesagt war: auf den Stuhl: на стул.",
-      "ziel-t-seredina": "Auf den Tisch (в середи́не) legt man keine Schürze. Gesagt war: на стул."
+      "ziel-t-seredina": "Auf den Tisch (в середи́не) legt man keine Schürze. Gesagt war: über den Stuhl – на стул."
      }
     },
     {
-     "id": "t22_polotentse_stul",
-     "ru": "Положи́ полоте́нце на стул.",
-     "de": "Leg das Geschirrtuch auf den Stuhl.",
+     "id": "chay01_samovar_seredina",
+     "ru": "Поста́вь самова́р посреди́ стола́.",
+     "de": "Stell den Samowar mitten auf den Tisch.",
+     "ziel": "ziel-t-seredina",
+     "ding": {
+      "wort": "samovar"
+     },
+     "hinweis": "посреди́ + Genitiv: посреди́ стола́ – mitten auf dem Tisch. Der Samowar ist das Herz des Teetisches.",
+     "danach": {
+      "ru": "Краси́во! Самова́р – душа́ стола́.",
+      "de": "Schön! Der Samowar ist die Seele des Tisches."
+     },
+     "falsch": {
+      "ziel-t-za": "за таре́лкой heißt „hinter dem Teller“. Der Samowar ist für alle da: посреди́ стола́.",
+      "ziel-t-stul": "Auf dem Stuhl (на сту́ле) sitzt man. Der Samowar steht mitten auf dem Tisch."
+     }
+    },
+    {
+     "id": "chay02_chashka_blyudtse",
+     "ru": "Поста́вь ча́шку на блю́дце.",
+     "de": "Stell die Tasse auf die Untertasse.",
+     "ziel": "ziel-t-blyudtse",
+     "ding": {
+      "wort": "chashka"
+     },
+     "hinweis": "Akkusativ, denn wohin?: на блю́дце (sächlich: wie der Nominativ). Die Tasse steht immer auf der Untertasse.",
+     "danach": {
+      "ru": "Хорошо́! Ча́шка стои́т на блю́дце.",
+      "de": "Gut! Die Tasse steht auf der Untertasse."
+     },
+     "falsch": {
+      "ziel-t-tarelka": "на таре́лку hieße „auf den großen Teller“. Die Tasse gehört auf die Untertasse, das kleine Tellerchen: на блю́дце.",
+      "ziel-t-za": "за таре́лку heißt „hinter den Teller“. Gesagt war: auf die Untertasse – на блю́дце."
+     }
+    },
+    {
+     "id": "chay03_lozhka_blyudtse",
+     "ru": "Положи́ ма́ленькую ло́жку на блю́дце.",
+     "de": "Leg den kleinen Löffel auf die Untertasse.",
+     "ziel": "ziel-t-blyudtse",
+     "ding": {
+      "wort": "lozhka"
+     },
+     "hinweis": "Akkusativ, denn wohin?: на блю́дце. Der kleine Löffel für den Tee liegt auf der Untertasse neben der Tasse.",
+     "danach": {
+      "ru": "Хорошо́! Ло́жка для ча́я.",
+      "de": "Gut! Ein Löffel für den Tee."
+     },
+     "falsch": {
+      "ziel-t-sprava": "Rechts vom Teller liegt der große Löffel für die Suppe. Der kleine kommt auf die Untertasse: на блю́дце.",
+      "ziel-t-tarelka": "на таре́лку hieße „auf den Teller“. Gesagt war: auf die Untertasse, das kleine Tellerchen – на блю́дце."
+     }
+    },
+    {
+     "id": "chay04_varenye_seredina",
+     "ru": "Поста́вь варе́нье посреди́ стола́.",
+     "de": "Stell die Konfitüre mitten auf den Tisch.",
+     "ziel": "ziel-t-seredina",
+     "ding": {
+      "wort": "varenye"
+     },
+     "hinweis": "посреди́ + Genitiv: посреди́ стола́. Warenje gehört zum Tee – jeder nimmt sich davon.",
+     "danach": {
+      "ru": "Спаси́бо! Чай с варе́ньем – э́то вку́сно.",
+      "de": "Danke! Tee mit Warenje – das schmeckt."
+     },
+     "falsch": {
+      "ziel-t-blyudtse": "Auf der Untertasse (на блю́дце) steht die Tasse. Das Glas Warenje ist für alle: посреди́ стола́."
+     }
+    },
+    {
+     "id": "chay05_myod_seredina",
+     "ru": "Поста́вь мёд посреди́ стола́.",
+     "de": "Stell den Honig mitten auf den Tisch.",
+     "ziel": "ziel-t-seredina",
+     "ding": {
+      "wort": "myod"
+     },
+     "hinweis": "посреди́ + Genitiv: посреди́ стола́. Auch der Honig steht in der Mitte, neben dem Warenje.",
+     "danach": {
+      "ru": "Хорошо́! Мёд к ча́ю.",
+      "de": "Gut! Honig zum Tee."
+     },
+     "falsch": {
+      "ziel-t-tarelka": "Auf dem Teller (на таре́лке) hat das Honigglas nichts zu suchen. Es steht für alle in der Mitte: посреди́ стола́."
+     }
+    },
+    {
+     "id": "chay06_yabloko_tarelka",
+     "ru": "Положи́ я́блоко на таре́лку.",
+     "de": "Leg den Apfel auf den Teller.",
+     "ziel": "ziel-t-tarelka",
+     "ding": {
+      "wort": "yabloko"
+     },
+     "hinweis": "Akkusativ, denn wohin?: на таре́лку (таре́лка → таре́лку). Der Apfel kommt auf den großen Teller.",
+     "danach": {
+      "ru": "Спаси́бо! Я́блоко для Са́ши.",
+      "de": "Danke! Der Apfel ist für Sascha."
+     },
+     "falsch": {
+      "ziel-t-seredina": "In der Tischmitte stehen Samowar, Warenje und Honig. Der Apfel liegt auf dem Teller: на таре́лку.",
+      "ziel-t-blyudtse": "Auf der Untertasse (на блю́дце) steht die Tasse. Gesagt war: auf den Teller – на таре́лку."
+     }
+    },
+    {
+     "id": "chay07_salfetka_sleva",
+     "ru": "Положи́ салфе́тку сле́ва от таре́лки.",
+     "de": "Leg die Serviette links vom Teller hin.",
+     "ziel": "ziel-t-sleva",
+     "ding": {
+      "wort": "salfetka"
+     },
+     "hinweis": "сле́ва от + Genitiv: сле́ва от таре́лки – links vom Teller. Auf dem Teller liegt ja schon der Apfel.",
+     "danach": {
+      "ru": "Пра́вильно! Тепе́рь краси́во.",
+      "de": "Richtig! Jetzt sieht es schön aus."
+     },
+     "falsch": {
+      "ziel-t-tarelka": "Auf dem Teller liegt der Apfel. Die Serviette soll daneben liegen: сле́ва от таре́лки.",
+      "ziel-t-sprava": "спра́ва heißt rechts. Verlangt war links: сле́ва."
+     }
+    },
+    {
+     "id": "chay08_polotentse_stul",
+     "ru": "Пове́сь полоте́нце на стул.",
+     "de": "Häng das Geschirrtuch über den Stuhl.",
      "ziel": "ziel-t-stul",
      "ding": {
       "wort": "polotentse"
      },
-     "hinweis": "Akkusativ, denn wohin?: на стул. Auf dem Tisch hat das Geschirrtuch nichts zu suchen.",
+     "hinweis": "Akkusativ, denn wohin?: на стул. пове́сить – aufhängen: Das Geschirrtuch hängt über der Lehne, auf dem Tisch hat es nichts zu suchen.",
      "danach": {
-      "ru": "Хорошо́! Спаси́бо.",
-      "de": "Gut! Danke."
+      "ru": "Спаси́бо! Сади́тесь, чай гото́в.",
+      "de": "Danke! Setzt euch, der Tee ist fertig."
      },
      "falsch": {
-      "ziel-t-salfetka": "Die Serviette (салфе́тка) ist für den Mund, das Geschirrtuch (полоте́нце) für die Küche. Gesagt war: на стул."
+      "ziel-t-seredina": "Auf den Tisch legt man kein Geschirrtuch. Gesagt war: über den Stuhl – на стул."
      }
     }
    ]

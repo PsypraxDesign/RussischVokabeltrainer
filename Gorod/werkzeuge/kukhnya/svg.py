@@ -600,10 +600,9 @@ def gaeste():
 
 # ---------------------------------------------------------------------------------------------------------------- Tischplatte von oben (Stufe stol)
 STOL_ZONEN = [      # id, x, y, w, h, Beschriftung
-    ("ziel-t-salfetka", 232, 188, 78, 78), ("ziel-t-za", 318, 188, 88, 78), ("ziel-t-ryadom", 414, 188, 84, 78),
+    ("ziel-t-blyudtse", 232, 188, 78, 78), ("ziel-t-za", 318, 188, 88, 78), ("ziel-t-ryadom", 414, 188, 84, 78),
     ("ziel-t-sleva", 232, 274, 78, 116), ("ziel-t-tarelka", 316, 276, 88, 88), ("ziel-t-sprava", 414, 274, 84, 116),
-    ("ziel-t-pered", 318, 372, 88, 68), ("ziel-t-seredina", 520, 250, 200, 130),
-    ("ziel-t-pod", 222, 452, 400, 44), ("ziel-t-stul", 640, 448, 120, 96),
+    ("ziel-t-seredina", 520, 250, 200, 130), ("ziel-t-stul", 640, 448, 120, 96),
 ]
 
 
@@ -622,8 +621,8 @@ def tisch_detail():
     s.append(R(648, 454, 104, 14, HOLZ_D, 4) + R(654, 468, 92, 66, HOLZ_L, 8, HOLZ_D, 1.6) + R(662, 476, 76, 50, "#e8d8b0", 6, "#c9b48a", 1) + kranz(700, 502, 24, 14, 10, KOB_L))
     # Gedeck: Teller, Glas, Löffel, Brot-Platz; das, was nicht abgefragt wird, ist vorgemalt – Platz der Dinge leer
     s.append(E(360, 322, 50, 50, "#f6f3ea", "#a8b4c0", 1.4) + E(360, 322, 46, 46, WEISS, KOB, 2) + E(360, 322, 30, 30, "none", KOB_L, 1.2) + kranz(360, 322, 38, 38, 16, KOB_L))
-    s.append(E(362, 216, 15, 15, "#d6e4f0", "#7a8fa8", 2.2, 0.85) + E(362, 216, 10, 10, "#e8c878", None, 1, 0.8) + E(358, 211, 4, 3, "#fff", None, 1, 0.8))
-    s.append(R(256, 202, 46, 46, "#f2f6fb", 4, "#9fb3c6", 1.2, None) + P("M258,214 H300 M258,232 H300", None, "#d8e0ec", 3))
+    # zu Beginn steht nur die Untertasse / der kleine Teller (блю́дце) links hinten; Glas, Besteck, Serviette legt man selbst hin
+    s.append(E(271, 227, 29, 29, "#f6f3ea", "#a8b4c0", 1.4) + E(271, 227, 26, 26, WEISS, KOB, 1.8) + E(271, 227, 14, 14, "none", KOB_L, 1.2))
     # Zonen: gestrichelte Umrisse, am Rand des Deckchens als „Platz“ erkennbar
     for zid, x, y, w, h in STOL_ZONEN:
         s.append(f'<g id="{zid}" class="hotspot ziel nur-ziel"><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="10" fill="#ffffff" fill-opacity="0.06" stroke="#2c5f9e" stroke-width="1.6" stroke-dasharray="6 5" stroke-opacity="0.55"/></g>')

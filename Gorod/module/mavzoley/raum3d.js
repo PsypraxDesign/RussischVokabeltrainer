@@ -1,7 +1,7 @@
 // Lenin-Mausoleum in 3D (Modul mavzoley): Vestibül → Trauerhalle → Kinosaal, alles ebenerdig, Norden = −z.
 //   Vestibül:     grauer Granit, Bronzetür mit Tageslicht, Staatswappen als Relief, Ehrenwache im langen Mantel
 //   Trauerhalle:  schwarzer Labradorit, rote Smalta-Fahnenbänder, Stufenpyramide als Decke, Glassarkophag auf Sockel
-//   Kinosaal:     Art déco der 1930er, Leinwand mit Samtvorhang, 72 Sessel, 17 hinterleuchtete Filmplakate
+//   Kinosaal:     Art déco der 1930er, Leinwand mit Samtvorhang, 72 Sessel, 18 hinterleuchtete Filmplakate
 // Teile: raum3d_masse.js (Maße), raum3d_stoffe.js (gemalte Oberflächen), raum3d_bau.js (Bauhelfer),
 //        raum3d_vorraum.js (Vestibül + Halle), raum3d_kino.js (Kino, Leinwand, Plakate).
 // Schnittstelle zum Baustein kino.js: stufen.kino, aktion('leinwand' | 'bild' | 'saal' | 'gesehen').

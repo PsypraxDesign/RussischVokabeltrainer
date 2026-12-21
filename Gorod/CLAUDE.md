@@ -18,6 +18,8 @@ zhenskaya (Damenmode im GUM), muzhskaya (Herrenmode im GUM; 31.10. von zwei Agen
   am Bahnhof, `theke`/`kasse` im Supermarkt und in der Mode, `anprobe` in der Herrenmode), `fahrplan` (Abfahrtstafel, auch `stundenplan`), `einkaufen` (Einkaufszettel / Ranzen packen),
   Schalter-Stufe `unterricht`, `rechnen` (Mathe), `literatur` (Buch mit Vorlesen) – alle Schule.
   `wege` (Gehen & Fahren: идти́/ходи́ть/е́хать/е́здить/пойти́ mit bewegter Szene, Inhalt aus `werkzeuge/wege.py`) – Bahnhof.
+  `kasus` (Fälle am Bahnhof: von … nach, Gleis, Uhrzeit, Verspätung, Wagen, Kasse – Lückensätze mit Regelkarte und Fall-Leiste,
+  Inhalt aus `werkzeuge/vokzal_kasus.py`, CSS `bausteine/kasus.css`) – Bahnhof.
   Inhalte von Flughafen, Bahnhof, Supermarkt, Schule, Damen- und Herrenmode erzeugen die Skripte
   in `werkzeuge/` – dort ändern, nicht im JSON.
 - Grammatik zum Antippen: `static/grammatik.js` + Regeln aus `werkzeuge/grammatik_regeln.py`
@@ -78,7 +80,7 @@ zhenskaya (Damenmode im GUM), muzhskaya (Herrenmode im GUM; 31.10. von zwei Agen
   dazu die Schaufensterpuppe im Raum), **„Umtausch“** (`vozvrat`, Damen) und **„Maßatelier“** (`atele`, Herren) als Gespräche; Anprobe mit
   Vorhang und Spiegelbild (Knotenfeld `raum` in `schalter.js`). Kleidung, Puppe, Personen, Ladenmöbel: `static/raum3d_mode.js`.
   Seit 19.12. das **Lenin-Mausoleum von innen** (`module/mavzoley/`, `in_stadt: false`, Eingang am Mausoleum der 3D-Stadt): Vestibül, Trauerhalle,
-  Kinosaal. Stufe **„Kino“** (`static/bausteine/kino.js`): 17 gemalte, bewegte Kurzfilme von der Kiewer Rus bis heute mit Sprecher, Untertiteln
+  Kinosaal. Stufe **„Kino“** (`static/bausteine/kino.js`): 18 gemalte, bewegte Kurzfilme von der Kiewer Rus bis heute mit Sprecher, Untertiteln
   Русский/Deutsch (antippbar) und Fragen. Texte `werkzeuge/mavzoley/film_<id>.py`, Bilder `module/mavzoley/filme/<id>.js` (Auftrag für neue Filme:
   `filme/LIESMICH.md`), erzeugen mit `python werkzeuge/mavzoley_inhalt.py`, ansehen mit `node werkzeuge/film_bilder.js <id> --ziel <ordner>`, Löcher suchen mit `node werkzeuge/film_raender.js <id>`.
   Seit 19.12. die **Küche** (`module/kukhnya/`, `in_stadt: false`, Eingang: Knopf „На ку́хню“ im Wohnhaus, `nebenan` in `modul.json`): Hausfrau Wera, neun Stufen – Entdecken, Hören,
@@ -86,6 +88,15 @@ zhenskaya (Damenmode im GUM), muzhskaya (Herrenmode im GUM; 31.10. von zwei Agen
   Gäste zum Essen. Inhalte `werkzeuge/kukhnya/*.py` → `python werkzeuge/kukhnya_inhalt.py`; Einzelheiten in `MODULE.md`.
   **Wohnhaus in 3D und Fernseher:** angefangen, liegt in `..\Gorod_Haus_Baustelle\` (dort `LIESMICH.md` lesen).
   Räume prüfen: `node werkzeuge/raum_pruefen.js <modul> --port 5090` (Raster, Hinführen, Zeichenaufrufe; eigener Testserver).
+  Seit 20.12. ist der **Zug von innen in Blender modelliert** (gebackenes Licht): Wände, Möbel, Kleinkram der fünf Wagen entstehen aus Skripten in
+  `werkzeuge/zug_blender/` (`LIESMICH.md` dort lesen) → `module/poezd/modell/`, geladen von `static/raum3d_modell.js`. In `raum3d.js`/`raum3d_klassen.js`
+  stehen nur noch Klickflächen, Wege, Menschen, Schilder, Landschaft: Wer ein Ding verschiebt, ändert Wagen-Skript **und** Klickfläche.
+  Ebenso der **Bahnhof** (Halle, Bahnsteig, Zug von außen): Teile in `werkzeuge/bahnhof_blender/` (`LIESMICH.md`) → `module/vokzal/modell/`.
+  Seit 21.12. auch die **Küche** (Hülle, Zeilen, Insel, Kühlschrank, Tisch): Teile in `werkzeuge/kueche_blender/` (`LIESMICH.md`) → `module/kukhnya/modell/`;
+  `kueche_bau.js` mit `modell: true` baut dann nur Bewegliches, Vorräte, Vera; ohne Modell und im Wohnhaus (`imHaus`) bleibt die JS-Fassung.
+  Seit 21.12. das **Bad** (`module/vannaya/`, `in_stadt: false`, Knopf „В ва́нную“ im Wohnhaus): Stufen Entdecken und Hören, 31 Wörter (Seife, Zahnbürste,
+  Föhn, Rasierer, Parfüm, Wimperntusche …) + 24 Drumherum (`werkzeuge/vannaya/*.py` → `python werkzeuge/vannaya_inhalt.py`). Ganz aus Blender:
+  `werkzeuge/bad_blender/` (`LIESMICH.md`: verbindliche Lagen) → `module/vannaya/modell/`; `raum3d.js` hat nur Klickflächen und Wege.
 - Start: `start_gorod.bat` (App-Fenster per `--app`).
 
 ## Regeln

@@ -53,6 +53,8 @@
                 ]);
                 if (!huelle.isConnected) return null;
                 await new Promise(r => requestAnimationFrame(r));      // „wird eingeräumt“ erst zeigen
+                if (plan.vorab) await plan.vorab();                    // Modelle aus Dateien holen (Zug: raum3d_modell.js)
+                if (!huelle.isConnected) return null;
                 offen = baue(m, box, huelle, plan.default, inhalt);
                 return offen;
             } catch (e) {
@@ -254,6 +256,7 @@
             // Klickflächen dieses Wortes bewegen sich (der Bauplan verschiebt die Quader selbst): Rahmen und Schild folgen
             beweglich: (id) => { if (spots[id]) spots[id].beweglich = true; },
             grenzen: (x1, z1, x2, z2) => { grenzen = { x1, z1, x2, z2 }; },
+            entsorge: (...dinge) => entsorgen.push(...dinge),  // beim Schließen des Raums freigeben (alles mit dispose())
             schattenNeu: () => { renderer.shadowMap.needsUpdate = true; fordere(); },
         };
         const plan = bauplan(k) || {};
@@ -289,6 +292,7 @@
             renderer.shadowMap.needsUpdate = true;
             entsorgen.push(env, pm);
         }
+        if (plan.fertig) plan.fertig();                        // der Raum steht: z. B. Rundumbilder für Spiegelungen aufnehmen
 
         // ---------------- Bedienung über dem Bild ----------------
         const orte = plan.orte || [];
@@ -440,10 +444,12 @@
             }
             if (best && best.name && !best.hs && stufe === 'hoeren') {
                 alle.sort((a, b) => a.d - b.d);
+                let wand = Infinity;                          // durch eine Wand hindurch zählt nichts (nur was bündig in ihr sitzt)
                 for (const t of alle) {
-                    if (t.d > bd + 1) break;
+                    if (t.d > bd + 1 || t.d > wand + 0.12) break;
                     if (t.f.hs) return t;
                     if (!t.f.name) break;
+                    if (t.f.name.id === 'stena') wand = Math.min(wand, t.d);
                 }
             }
             return best && { f: best, d: bd };
@@ -809,6 +815,7 @@
             b.innerHTML = '<span class="ru"></span>';
             b.dataset.de = text.de || '';
             G.satz(b.querySelector('.ru'), text.ru, { box: blaseGram(), stimme: h.stimme, de: text.de });
+            if (G.blaseHoeren) G.blaseHoeren(b, text.ru, h.stimme);
             b.hidden = false;
             b.classList.remove('auf'); void b.offsetWidth; b.classList.add('auf');
             blase = { el: b, punkt: h.kopfPunkt };
@@ -1079,7 +1086,7 @@
                 szene.traverse(o => {
                     if (o.geometry) o.geometry.dispose();
                     [].concat(o.material || []).forEach(mt => {
-                        ['map', 'emissiveMap', 'aoMap', 'roughnessMap', 'alphaMap', 'normalMap'].forEach(key => { if (mt[key]) mt[key].dispose(); });
+                        ['map', 'lightMap', 'emissiveMap', 'aoMap', 'roughnessMap', 'alphaMap', 'normalMap'].forEach(key => { if (mt[key]) mt[key].dispose(); });
                         mt.dispose();
                     });
                 });

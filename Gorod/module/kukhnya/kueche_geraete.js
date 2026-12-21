@@ -55,15 +55,47 @@ export const MODELL = {
         P.zyl(0.02, 0.13, F.kobalt, 0.115, 0.06, 0, 10, 0.011, { rz: -0.9 }); P.stab(0.008, 0.012, F.stahl, 0.15, 0.115, 0, 'y', 8);
         P.geo(new THREE.TorusGeometry(0.075, 0.01, 6, 12, Math.PI), F.schwarz, 0, 0.1, 0, { rz: 0, rx: 0 });
     },
-    samovar(P) {
-        P.drehkoerper([[0, 0], [0.085, 0], [0.09, 0.025], [0.06, 0.05], [0.055, 0.085], [0.09, 0.14], [0.13, 0.22], [0.15, 0.3], [0.145, 0.38], [0.115, 0.43], [0.075, 0.45], [0.06, 0.47]], MESSING, 0, 0, 0, 22);
-        P.drehkoerper([[0.0605, 0.47], [0.075, 0.48], [0.07, 0.5], [0, 0.51]], KUPFER, 0, 0, 0, 20);
-        [-1, 1].forEach(s => { P.zyl(0.012, 0.09, MESSING, s * 0.16, 0.34, 0, 6, 0.012, { rz: s * 0.5 }); P.kugel(0.018, MESSING, s * 0.185, 0.3, 0); });
-        P.stab(0.016, 0.08, MESSING, 0.19, 0.2, 0, 'x', 8); P.kugel(0.025, F.schwarz, 0.23, 0.2, 0, undefined, 8, 6);
+    // Tulaer Samowar: Sockel auf Kugelfüßen, schmaler Hals, kantiger (facettierter) Kessel mit Zierbändern und Medaillen,
+    // seitliche Griffe mit Holz, Hahn mit Schlüssel nach vorn (+z), Deckel mit zwei Knäufen, Krone, darauf das Teekännchen.
+    // Pm = Sammler für blankes Metall (glänzt); fehlt er, wird alles mit P gemalt.
+    samovar(P, THREE, Pm) {
+        const M = Pm || P, GOLD = 0xdcb04c, HELL = 0xf3d98a, DUNKEL = 0xa87c2c, HOLZ = 0x3a2416, T = Math.PI / 12;
+        const kantig = (g) => { g.computeVertexNormals(); return g; };          // flache Facetten: jede fängt das Licht anders
+        // Sockel
+        [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([a, b]) => M.kugel(0.02, GOLD, a * 0.078, 0.02, b * 0.078, undefined, 8, 6));
+        M.box(0.2, 0.022, 0.2, GOLD, 0, 0.032, 0); M.box(0.17, 0.012, 0.17, DUNKEL, 0, 0.054, 0);
+        // Hals
+        M.drehkoerper([[0.07, 0.066], [0.076, 0.074], [0.05, 0.088], [0.04, 0.108], [0.046, 0.124], [0.074, 0.134], [0.08, 0.142], [0.07, 0.15]], GOLD, 0, 0, 0, 16);
+        // Kessel, zwölfkantig (eine Fläche zeigt nach vorn)
+        kantig(M.drehkoerper([[0.07, 0.15], [0.108, 0.172], [0.136, 0.215], [0.15, 0.27], [0.152, 0.325], [0.142, 0.372], [0.118, 0.408], [0.1, 0.418]], GOLD, 0, 0, 0, 12, { ry: T }));
+        // Zierbänder
+        M.drehkoerper([[0.139, 0.208], [0.143, 0.214], [0.139, 0.22]], HELL, 0, 0, 0, 24);
+        M.drehkoerper([[0.146, 0.366], [0.15, 0.372], [0.144, 0.378]], HELL, 0, 0, 0, 24);
+        M.drehkoerper([[0.1, 0.416], [0.11, 0.422], [0.11, 0.432], [0.094, 0.44]], DUNKEL, 0, 0, 0, 20);
+        // Medaillen vorn
+        [[-0.034, 0.3], [0, 0.312], [0.034, 0.3]].forEach(([x, y]) => M.zyl(0.014, 0.004, HELL, x, y, 0.1465, 10, 0.014, { rx: Math.PI / 2 }));
+        // Deckel mit zwei Knäufen
+        M.drehkoerper([[0.094, 0.44], [0.084, 0.456], [0.056, 0.466], [0.044, 0.468]], GOLD, 0, 0, 0, 18);
+        [-1, 1].forEach(s => { M.zyl(0.006, 0.014, GOLD, s * 0.066, 0.458, 0, 6); P.kugel(0.012, HOLZ, s * 0.066, 0.48, 0, { sy: 0.8 }, 8, 6); });
+        // Rohr und Krone (Konforka)
+        M.zyl(0.04, 0.034, DUNKEL, 0, 0.466, 0, 14);
+        M.drehkoerper([[0.04, 0.5], [0.058, 0.506], [0.066, 0.52], [0.06, 0.53], [0.05, 0.53]], GOLD, 0, 0, 0, 16);
+        // Griffe: zwei Halter, dazwischen der Holzgriff
+        [-1, 1].forEach(s => {
+            [0.305, 0.375].forEach(y => { M.stab(0.008, 0.075, GOLD, s * 0.172, y, 0, 'x', 6); M.kugel(0.012, HELL, s * 0.208, y, 0, undefined, 6, 5); });
+            P.zyl(0.014, 0.058, HOLZ, s * 0.208, 0.311, 0, 8);
+        });
+        // Hahn: Rohr nach vorn, Auslauf nach unten, darüber der verzierte Schlüssel
+        M.stab(0.014, 0.085, GOLD, 0, 0.205, 0.165, 'z', 8); M.zyl(0.019, 0.012, HELL, 0, 0.199, 0.128, 10, 0.019, { rx: Math.PI / 2 });
+        M.zyl(0.009, 0.04, GOLD, 0, 0.168, 0.2, 8, 0.012);
+        M.zyl(0.013, 0.034, DUNKEL, 0, 0.2, 0.178, 8, 0.01);
+        if (THREE) M.geo(new THREE.TorusGeometry(0.02, 0.005, 6, 14), HELL, 0, 0.256, 0.178);
+        else M.box(0.05, 0.04, 0.008, HELL, 0, 0.234, 0.178);
+        M.kugel(0.008, HELL, 0, 0.282, 0.178, undefined, 6, 5);
         // Teekännchen oben (Gschel)
-        P.drehkoerper([[0, 0], [0.04, 0], [0.055, 0.03], [0.05, 0.07], [0.03, 0.09], [0.02, 0.095]], F.weiss, 0, 0.51, 0, 14);
-        P.drehkoerper([[0.0555, 0.03], [0.0555, 0.05]], F.kobalt, 0, 0.51, 0, 14); P.kugel(0.012, F.kobalt, 0, 0.61, 0, undefined, 6, 5);
-        P.zyl(0.014, 0.05, F.weiss, 0.06, 0.53, 0, 8, 0.01, { rz: -0.9 });
+        P.drehkoerper([[0, 0], [0.04, 0], [0.055, 0.03], [0.05, 0.07], [0.03, 0.09], [0.02, 0.095]], F.weiss, 0, 0.53, 0, 14);
+        P.drehkoerper([[0.0555, 0.03], [0.0555, 0.05]], F.kobalt, 0, 0.53, 0, 14); P.kugel(0.012, F.kobalt, 0, 0.63, 0, undefined, 6, 5);
+        P.zyl(0.014, 0.05, F.weiss, 0, 0.55, 0.06, 8, 0.01, { rx: 0.9 });
     },
     // ---- Geschirr und Besteck (liegt flach / steht)
     teller(P, THREE, r = 0.11) {
@@ -74,10 +106,11 @@ export const MODELL = {
         P.box(0.3, 0.02, 0.3, F.holz, 0, 0, 0); [-0.14, 0.14].forEach(z => P.box(0.3, 0.07, 0.016, F.holz, 0, 0.02, z));
         [-0.09, -0.03, 0.03, 0.09].forEach(z => { P.zyl(0.115, 0.012, F.weiss, 0, 0.14, z, 18, 0.115, { rx: Math.PI / 2 }); P.zyl(0.119, 0.004, F.kobalt, 0, 0.14, z - 0.007, 18, 0.119, { rx: Math.PI / 2 }); });
     },
-    stakan(P, THREE) {       // Teeglas im Messinghalter
-        P.zyl(0.032, 0.095, 0xd6e8ee, 0, 0.0, 0, 12, 0.036); P.zyl(0.034, 0.012, 0x6a4a2a, 0, 0.0, 0, 12, 0.034, { ton: 0 });
-        P.drehkoerper([[0.034, 0.0], [0.037, 0.0], [0.0375, 0.07], [0.0345, 0.07]], MESSING, 0, 0.0, 0, 12);
-        P.geo(new THREE.TorusGeometry(0.03, 0.004, 5, 10, Math.PI), MESSING, 0.04, 0.04, 0, { rz: -Math.PI / 2 });
+    stakan(P) {       // гранёный стака́н: kantiges Trinkglas mit glattem Rand, offen, darin roter Mors (im Messinghalter sah es wie ein Honigglas aus)
+        const GLAS = 0xcfe6f0;
+        P.drehkoerper([[0.026, 0], [0.028, 0.004], [0.0345, 0.086]], GLAS, 0, 0, 0, 12).computeVertexNormals();      // flache Facetten
+        P.drehkoerper([[0.0345, 0.086], [0.0362, 0.089], [0.0362, 0.11], [0.0335, 0.11], [0.0325, 0.074]], 0xe4f2f8, 0, 0, 0, 16);   // Rand, innen bis zum Getränk
+        P.drehkoerper([[0.0325, 0.074], [0, 0.074]], 0xb3263c, 0, 0, 0, 16);
     },
     chashka(P, THREE) {
         P.drehkoerper([[0, 0.008], [0.03, 0.008], [0.04, 0.03], [0.045, 0.07], [0.042, 0.07], [0.036, 0.03], [0, 0.012]], F.weiss, 0, 0, 0, 14);

@@ -2,6 +2,9 @@
 SAETZE = {
     # Zug von innen
     "Буты́лка стои́т на сто́лике.": "Die Flasche steht auf dem Tischchen.",
+    "В туале́те есть ра́ковина.": "In der Toilette gibt es ein Waschbecken.",
+    "Мы́ло лежи́т на ра́ковине.": "Die Seife liegt auf dem Waschbecken.",
+    "Туале́тная бума́га виси́т на стене́.": "Das Toilettenpapier hängt an der Wand.",
     "В купе́ есть большо́е зе́ркало.": "Im Abteil gibt es einen großen Spiegel.",
     "В купе́ четы́ре ме́ста.": "Im Abteil gibt es vier Plätze.",
     "В плацка́рте нет двере́й.": "Im Platzkart-Wagen gibt es keine Abteiltüren.",

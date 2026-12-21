@@ -18,6 +18,7 @@
 // AUSNAHMEN (bewusst, jeweils mit Grund):
 //   *.status, fahrplan.zuege[].ziel, durchsagen.fluege[]  – Zeilen der Anzeigetafeln (Status/Ziel in Großbuchstaben);
 //                                                          sie stehen nur auf der Tafel, nie als Satz in einer Erklärung
+//   kasus.aufgaben[].anzeige.*                             – Tafelzeile, Fahrkarte, Schild in „Fälle am Bahnhof“ (Großbuchstaben)
 //   bild.zeit, bild.ziel.schild                            – Beschriftung im Bild von „Gehen & Fahren“; die Frage
 //                                                          darunter trägt die Übersetzung des ganzen Satzes
 //   woerter[].ru / umgebung[].ru / menue[].ru / raeume[].ru, auftrag.ziele.*.ru – Namen von Dingen: haben `de`
@@ -47,7 +48,7 @@ const saetzeDe = JSON.parse(fs.readFileSync(path.join(wurzel, 'static', 'saetze_
 const hat = (s) => typeof s === 'string' && s.trim() !== '';
 const woerter = (s) => (s.match(/[А-Яа-яЁё́]+/g) || []).length;
 // Anzeigetafeln und Bildbeschriftungen (siehe oben)
-const TAFEL = /\.status$|\.status\.|\.fluege\[\]|\.zuege\[\]\.ziel$|\.bild\.zeit$|\.bild\.ziel\.schild$/;
+const TAFEL = /\.status$|\.kasus\.aufgaben\[\]\.anzeige\.|\.status\.|\.fluege\[\]|\.zuege\[\]\.ziel$|\.bild\.zeit$|\.bild\.ziel\.schild$/;
 // Felder, die keine übersetzungspflichtigen Sätze sind (Begründung im Kopf)
 const AUSNAHME_PFAD = /\.hinweis$|\.akk$|\.posten(\[\]\.ru)?$|\.liste_satz$|\.p\.[^.]+$|^\.?einkaufen_text|\.grammatik\.[^.]+\.titel$|\.bilet\.ziel$|\.name$|\.autor$/;
 

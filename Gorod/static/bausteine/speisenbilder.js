@@ -84,7 +84,7 @@
     const B = {};                   // id → (m) => SVG-Inhalt
     const ART = {};
     const reg = (art, ids) => ids.split(' ').forEach(i => { ART[i] = art; });
-    reg('geraet', 'kholodilnik plita dukhovka mikrovolnovka rakovina chainik kastryulya skovoroda kryshka nozh doska tyorka lozhka vilka tarelka miska polovnik venchik skalka durshlag stakan chashka vesy taymer chasy salfetka stol samovar');
+    reg('geraet', 'kholodilnik plita dukhovka mikrovolnovka rakovina chainik kastryulya skovoroda kryshka nozh doska tyorka lozhka vilka tarelka miska polovnik venchik skalka durshlag stakan chashka vesy taymer chasy salfetka stol samovar butylka fartuk polotentse');
     reg('zutat', 'svyokla kapusta kartofel morkov luk chesnok pomidor ogurets solyony_ogurets goroshek ukrop griby yabloko limon yagody yaytso moloko smetana tvorog kvas maslo rast_maslo mayonez muka grechka sakhar sol perets lavr tomat_pasta myaso farsh kolbasa khleb myod varenye drozhzhi');
     reg('gericht', 'borshch shchi okroshka pelmeni bliny syrniki olivye vinegret kotlety kasha pirozhki kompot');
     reg('zusatz', 'ryba kuritsa syr orekhi ris makarony banan apelsin shokolad tort konfety chay kofe sok voda morozhenoe salat sup sousiski chipsy limonad yogurt fasol testo');
@@ -261,6 +261,25 @@
             m.c(0, 0, 6, '#c8382e') + [0, 1, 2, 3, 4, 5].map(j => m.e(Math.cos(j * 1.05) * 9, Math.sin(j * 1.05) * 9, 2.6, 1.4, '#c8382e', `transform="rotate(${j * 60} ${Math.cos(j * 1.05) * 9} ${Math.sin(j * 1.05) * 9})"`)).join(''),
         'translate(52 52) rotate(18) scale(1 .52)') +
         m.p('M24 58 L24 64 L52 76 L52 71Z', '#d8d0c0');
+
+    // Dinge für „Tisch decken“, die keine Küchenwörter mit eigenem Bild waren
+    B.butylka = m => m.sch(50, 92, 20) +
+        m.p('M38 90 L38 44 Q38 34 45 28 L45 12 L55 12 L55 28 Q62 34 62 44 L62 90 Q50 94 38 90Z', m.lin(['#3f7a46', '#7fb884', '#2f6238'], 'h')) +
+        m.r(44, 6, 12, 8, '#c8382e', 2) + m.r(38.5, 52, 23, 22, m.lin(['#fffdf6', '#ece2cc']), 1.5) +
+        m.st('M42 60 L58 60', '#2d59a8', 1.6) + m.st('M42 66 L54 66', '#9aa4af', 1) +
+        m.p('M41 40 L43.5 40 L43.5 86 L41 86Z', '#fff', 'opacity=".4"');
+    B.fartuk = m => m.sch(50, 92, 30) +
+        m.st('M38 18 Q50 2 62 18', '#c8382e', 3) +
+        m.p('M36 18 L64 18 L66 40 L80 46 L76 90 Q50 96 24 90 L20 46 L34 40Z', m.lin(['#3d6cc0', '#2d59a8', '#1d3f82'], 'h')) +
+        m.st('M20 46 L8 52', '#c8382e', 3) + m.st('M80 46 L92 52', '#c8382e', 3) +
+        m.r(38, 56, 24, 18, '#f6f3ea', 3) + m.st('M38 61 L62 61', '#c8382e', 1.4) +
+        m.st('M36 18 L64 18', '#f6f3ea', 2.4) + m.st('M25 86 Q50 92 75 86', '#f6f3ea', 2);
+    B.polotentse = m => m.sch(50, 92, 28) +
+        m.r(22, 12, 56, 5, m.lin(['#c9a15a', '#8f6a2a']), 2.5) +
+        m.p('M28 15 L72 15 L72 84 L28 84Z', m.lin(['#ffffff', '#f1ece0', '#ddd5c4'], 'h')) +
+        m.r(28, 62, 44, 4, '#c8382e') + m.r(28, 70, 44, 2, '#c8382e') + m.r(28, 26, 44, 2, '#c8382e') +
+        [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(j => m.st(`M${30 + j * 4} 84 L${30 + j * 4} 90`, '#d8cfc0', 1)).join('') +
+        m.st('M50 15 L50 84', '#e6dfd0', 1, .7);
 
     B.stol = m => m.sch(50, 92, 40) +
         [[22, 60, 4, 30], [74, 60, 4, 30], [14, 54, 4, 36], [82, 54, 4, 36]].map(([x, y, w, h]) => m.r(x, y, w, h, m.lin(['#e2b676', '#a8743a'], 'h'), 1)).join('') +

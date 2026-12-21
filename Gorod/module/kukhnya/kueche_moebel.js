@@ -10,6 +10,32 @@ export function moebel(B) {
     const cx = (X1 + X2) / 2, cz = (Z1 + Z2) / 2;
     const aus = {};                                                    // was die Stufen brauchen
     const flach = (geo, mat, x, y, z) => { const n = k.netz(geo, mat, x, y, z); n.castShadow = false; return n; };
+    // Garten hinter den Fenstern (gemaltes Bild)
+    function garten() {
+        const gn = new THREE.PlaneGeometry(8, 4.6); flach(gn, M.garten, 4.1, 1.55, Z1 - 1.5);
+        const go = new THREE.PlaneGeometry(8, 4.6); go.rotateY(-Math.PI / 2); flach(go, M.garten, X2 + 1.5, 1.55, -2.5);
+    }
+    // Lagen der vier Stühle (Tisch, Gäste, Handtuch über der Lehne)
+    const t0 = TISCH;
+    aus.stuehle = { w: { x: t0.x - 0.88, z: t0.z }, e: { x: t0.x + 0.78, z: t0.z }, n: { x: t0.x - 0.2, z: t0.z - 0.7 }, s: { x: t0.x - 0.2, z: t0.z + 0.77 } };
+    // Ofentür (beweglich): Scharnier unten bei y 1,0, beim Backen öffnet sie sich nach vorn
+    function ofenTuer() {
+        const tuer = new THREE.Group(); tuer.position.set(6.2, 1.0, Z1 + 0.6 + 0.012); tuer.userData.einzeln = true; k.szene.add(tuer);
+        const D = B.mini(tuer);
+        D.box(0.54, 0.52, 0.03, F.creme, 0, -0.01, 0.0, {}); D.box(0.4, 0.3, 0.012, 0x15161a, 0, 0.1, 0.02);
+        D.box(0.5, 0.03, 0.03, F.stahl, 0, 0.42, 0.04); D.box(0.03, 0.03, 0.04, F.stahl, -0.2, 0.42, 0.02); D.box(0.03, 0.03, 0.04, F.stahl, 0.2, 0.42, 0.02);
+        D.fertig();
+        aus.ofenTuer = tuer;
+    }
+    // Bemalte Flächen an der Westwand: drei Gschel-Teller und ein Bild
+    function wandbilder() {
+        [[-1.75, 1.95, 0.17], [-0.75, 1.95, 0.17], [-1.25, 1.35, 0.14]].forEach(([z, y, r]) => {
+            const g = new THREE.CircleGeometry(r, 20); g.rotateY(Math.PI / 2); flach(g, M.teller, X1 + 0.012, y, z);
+        });
+        const bildG = new THREE.PlaneGeometry(0.46, 0.35); bildG.rotateY(Math.PI / 2); flach(bildG, M.bild, X1 + 0.03, 1.62, -1.25);
+    }
+    // Mit Blender-Modell (werkzeuge/kueche_blender, geladen in raum3d.js) steht alles Feste schon da: hier nur Garten, Ofentür, Bemaltes
+    if (B.modell) { garten(); ofenTuer(); wandbilder(); return aus; }
 
     // ===================================================================== Hülle (nur ohne Wohnhaus)
     if (!imHaus) {
@@ -25,9 +51,7 @@ export function moebel(B) {
         W(X2, 0, Z1 - 0.12, X2 + 0.12, H, FENSTER_O.z1); W(X2, 0, FENSTER_O.z1, X2 + 0.12, FENSTER_O.y1, FENSTER_O.z2);
         W(X2, FENSTER_O.y2, FENSTER_O.z1, X2 + 0.12, H, FENSTER_O.z2); W(X2, 0, FENSTER_O.z2, X2 + 0.12, H, Z2 + 0.12);
         W(X1 - 0.12, 0, Z1, X1, H, Z2 + 0.12); W(X1 - 0.12, 0, Z2, X2 + 0.12, H, Z2 + 0.12);
-        // Garten hinter den Fenstern
-        const gn = new THREE.PlaneGeometry(8, 4.6); const gnN = flach(gn, M.garten, 4.1, 1.55, Z1 - 1.5);
-        const go = new THREE.PlaneGeometry(8, 4.6); go.rotateY(-Math.PI / 2); flach(go, M.garten, X2 + 1.5, 1.55, -2.5);
+        garten();
         // Fensterrahmen weiß, Kreuz, Fensterbänke
         const rahmen = (x1, x2, y1, y2, z, dir) => {
             const t = 0.05, w = x2 - x1, h = y2 - y1;
@@ -133,12 +157,9 @@ export function moebel(B) {
     fliese(0.1, 0.6, 3.15, 1.22, Z1 + 0.004); fliese(0.9, 0.62, 5.45, 1.23, Z1 + 0.004); fliese(1.8, 0.08, 4.1, 0.96, Z1 + 0.004);
     S.box(1.0, 0.025, 0.014, F.kobalt, 5.45, 1.55, Z1 + 0.007);
     fliese(1.5, 0.6, X2 - 0.004, 1.22, -4.15, -Math.PI / 2); S.box(0.014, 0.025, 1.5, F.kobalt, X2 - 0.007, 1.54, -4.15);
-    // Gschel-Teller und Bild an der freien Westwand
-    [[-1.75, 1.95, 0.17], [-0.75, 1.95, 0.17], [-1.25, 1.35, 0.14]].forEach(([z, y, r]) => {
-        const g = new THREE.CircleGeometry(r, 20); g.rotateY(Math.PI / 2);
-        flach(g, M.teller, X1 + 0.012, y, z); S.stab(r + 0.012, 0.012, F.weiss, X1 + 0.006, y, z, 'x', 16);
-    });
-    const bildG = new THREE.PlaneGeometry(0.46, 0.35); bildG.rotateY(Math.PI / 2); flach(bildG, M.bild, X1 + 0.03, 1.62, -1.25);
+    // Gschel-Teller und Bild an der freien Westwand (Rahmen und Ringe: hier oder im Blender-Modell)
+    wandbilder();
+    [[-1.75, 1.95, 0.17], [-0.75, 1.95, 0.17], [-1.25, 1.35, 0.14]].forEach(([z, y, r]) => S.stab(r + 0.012, 0.012, F.weiss, X1 + 0.006, y, z, 'x', 16));
     S.box(0.03, 0.4, 0.51, F.holz, X1 + 0.015, 1.42, -1.25); S.box(0.02, 0.4 - 0.08, 0.51 - 0.08, F.weiss, X1 + 0.012, 1.46, -1.25);
     // Steckdosen
     [[X1 + 0.012, 1.1, -3.4, 'w'], [4.7, 1.12, Z1 + 0.012, 'n'], [X2 - 0.012, 1.1, -4.5, 'o']].forEach(([x, y, z, d]) => {
@@ -167,15 +188,7 @@ export function moebel(B) {
     S.box(0.54, 0.26, 0.02, F.stahlDunkel, 6.2, 1.56, OFEN.z + 0.01);
     [-0.18, -0.06, 0.06, 0.18].forEach(dx => G.stab(0.022, 0.03, F.stahl, 6.2 + dx, 1.64, OFEN.z + 0.04, 'z', 10));
     S.box(0.54, 0.4, 0.02, F.creme, 6.2, 1.8, OFEN.z + 0.01); S.box(0.5, 0.2, 0.01, F.kobalt, 6.2, 1.9, OFEN.z + 0.025);
-    // Ofentür (beweglich): Scharnier unten bei y 1,0, beim Backen öffnet sie sich nach vorn
-    const ofenTuer = new THREE.Group(); ofenTuer.position.set(6.2, 1.0, OFEN.z + 0.012); ofenTuer.userData.einzeln = true; k.szene.add(ofenTuer);
-    {
-        const D = B.mini(ofenTuer);
-        D.box(0.54, 0.52, 0.03, F.creme, 0, -0.01, 0.0, {}); D.box(0.4, 0.3, 0.012, 0x15161a, 0, 0.1, 0.02);
-        D.box(0.5, 0.03, 0.03, F.stahl, 0, 0.42, 0.04); D.box(0.03, 0.03, 0.04, F.stahl, -0.2, 0.42, 0.02); D.box(0.03, 0.03, 0.04, F.stahl, 0.2, 0.42, 0.02);
-        D.fertig();
-    }
-    aus.ofenTuer = ofenTuer;
+    ofenTuer();
     const glut = new THREE.Mesh(new THREE.PlaneGeometry(0.46, 0.46), new THREE.MeshBasicMaterial({ color: new THREE.Color(3.4, 1.4, 0.3) }));
     glut.position.set(6.2, 1.25, Z1 + 0.5 + 0.0); glut.visible = false; glut.userData.einzeln = true; k.szene.add(glut);
     aus.ofenGlut = glut;
@@ -263,7 +276,6 @@ export function moebel(B) {
             [-0.1, 0, 0.1].forEach(a => { p = P(a, -0.185); S.box(0.03, 0.26, 0.016, F.holz, p[0], 0.58, p[1], o); });
         };
         stuhl(t.x - 0.88, t.z, Math.PI / 2); stuhl(t.x + 0.78, t.z, -Math.PI / 2); stuhl(t.x - 0.2, t.z - 0.7, 0); stuhl(t.x - 0.2, t.z + 0.77, Math.PI);
-        aus.stuehle = { w: { x: t.x - 0.88, z: t.z }, e: { x: t.x + 0.78, z: t.z }, n: { x: t.x - 0.2, z: t.z - 0.7 }, s: { x: t.x - 0.2, z: t.z + 0.77 } };
     }
     // Mülleimer (Tretimer) und Korb am Boden bei der Westtür
     S.zyl(0.15, 0.4, F.stahl, 2.0, 0, -1.85, 14); G.zyl(0.155, 0.03, F.stahlDunkel, 2.0, 0.4, -1.85, 14); S.box(0.1, 0.02, 0.07, F.stahlDunkel, 2.0, 0.02, -1.62);
