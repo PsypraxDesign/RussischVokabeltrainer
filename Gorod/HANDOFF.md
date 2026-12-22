@@ -1,32 +1,37 @@
 # Übergabe Gorod
 
-**Stand 20.12.2026 (ca. 22:30)** – Letzter Commit 3699c25 (19.12.), nicht weiter gepusht; danach **alles uncommittet** (62 Einträge in `git status`): Küche-Feinschliff, Kino (Personenkarten, Film „Newski“), Zug und Bahnhof in Blender, 🔊-Knopf, Fälle am Bahnhof.
+**Stand 22.12.2026** – Wohnzimmer, Café und Supermarkt aus Blender fertig und committet (nicht gepusht); **Schule in 3D in Arbeit, nicht committet**. `.claude/` bleibt bewusst außerhalb des Repos.
 
 ## Erledigt
-- **Zug von innen** und **Bahnhof** in Blender (`werkzeuge/zug_blender/`, `werkzeuge/bahnhof_blender/`, je `LIESMICH.md`); Fahr- und Bahnhofsgeräusche; Teeglas jetzt im Abteil hinter offenem Fenster. Geprüft: Raster 0 leer, Hinführen vollständig, Bildzeit schneller.
-- **🔊 an jeder Sprechblase** (`G.blaseHoeren` in `kern.js`, auch `raum3d.js` `rede()`): ganzen Satz nochmal hören. Im Browser geprüft (Café, Bahnhof, Zug, Mode, Supermarkt-Auskunft).
-- **Neue Bahnhofsstufe `kasus` „Fälle am Bahnhof“**: `static/bausteine/kasus.js` + `kasus.css`, Inhalt `werkzeuge/vokzal_kasus.py` (130 Lückensätze, 6 Schritte + gemischt), Server-Prüfung in `server.py`, `teil_25.py` im Wörterbuch. Geprüft: Sprachlehrer-Agent (13 Korrekturen), `uebersetzung_pruefen.js` „Alles übersetzt.“, `saetze.py` 0 offen, Browser alle 7 Schritte, Konsole sauber.
-- Kino: Personenkarten (Film Stalin) und Film „Newski“; Küche-Feinschliff (Einzelheiten in `git diff`).
+- **Wohnzimmer** (`gostinaya`) mit Fernseher, acht Sendungen. **Café** (`cafe`): Bestelltes steht wirklich auf dem Tisch. **Supermarkt**: Halle, Regale, Theke, Kassen aus Blender
+  (`werkzeuge/markt_blender/`), Ware weiter gemalt im Code (rund ein Viertel der früheren Dreiecke), 23 Wörter + 78 Drumherum.
+- **Wiederholen-Knopf** 🔊 in jeder Sprechblase (`G.hoerKnopf`), Prüfskript `werkzeuge/sprechblasen_pruefen.js`.
+- Je Raum geprüft: Raster ohne Tipp ins Leere, Hinführen für jedes Wort, Konsole sauber, Wörterbuch/Sätze 0 offen, Sprachlehrer-Agent.
 
-## Ungeprüft / nicht gelaufen
-- **Server des Nutzers (5083) muss neu starten** – sonst öffnet der Bahnhof nicht (Stufe `kasus` unbekannt). Danach F5.
-- Kasus: `grammatik_pruefen.js` lief nur als Gesamtlauf, nicht gezielt; Teeglas: Raster nach letzter Klickflächen-Änderung nicht wiederholt.
-- Kino-Personenkarten nicht im Browser angesehen; Newski-Film ohne Sprachlehrer-Agent, Geschichtsangaben aus Modellwissen.
-- Küche: voller `raum_pruefen.js kukhnya` und Sprachlehrer-Agent offen.
-- `woerterbuch/offen.txt`: Мандельштам, Мейерхольд, Флоренск (Kino) fehlen noch.
+## In Arbeit: Schule
+- Klassenzimmer `werkzeuge/schule_blender/` (Lagen: `LIESMICH.md`) → `module/shkola/modell/`; Raumplan `module/shkola/raum3d.js`, Tafel `raum3d_tafel.js`.
+- Neue Stufe **„Unterricht läuft“** (`urok` = `kino.js` mit `kino.art: 'urok'`): zehn Stunden (Zählen, Plus, Minus, Uhrzeit, Buchstaben, Wer/Was, Geschlecht, Plural, Verben, Wo).
+  Texte `werkzeuge/shkola/urok_<id>.py`, Tafelbilder `module/shkola/filme/<id>.js` (Kreide: `kreide.js`), Zusammenbau `werkzeuge/shkola/stunden.py` über `shkola_inhalt.py`.
+
+## Ungeprüft
+- Bildrate auf der GT 710 des Nutzers nicht gemessen; Ton nirgends angehört; sechs Fernsehsendungen nicht durchgespielt.
+- Klein: Karte `imperativ_kleidung` zeigt nur Kleidungsbeispiele; „-ее“ im Zusatztext der Werbung öffnet die Karte zu её.
+- Von früher offen: Kino-Personenkarten nicht im Browser angesehen; Newski-Film ohne Sprachlehrer-Prüfung.
 
 ## Nächster Schritt
-- Urteil des Nutzers zu Bahnhof, Zug, Ton und Fälle-Stufe; Commit nur auf Wunsch.
-- Danach Wohnhaus/Garten/Fernseher: `C:\Users\klaus\Desktop\Russisch\Gorod_Haus_Baustelle\LIESMICH.md` (nicht in Git).
+- Schule fertigstellen (backen, Raster, Hinführen, alle Stufen durchspielen, Sprachlehrer). Push nur auf Wunsch.
+- Danach übriges Wohnhaus und Garten: `C:\Users\klaus\Desktop\Russisch\Gorod_Haus_Baustelle\LIESMICH.md` (nicht in Git).
 
 ## Entscheidungen & Learnings
-- Neue Stufe = auch `STUFEN` in `server.py` (sonst öffnet das Modul nicht, Fehler nur in `Gorod.fehler`).
-- Kasus: Durchsagen, die die Lösung enthalten, lässt `vokzal_kasus.py` weg (sonst verraten sie die Antwort).
-- Falsche Antworten dürfen nicht ebenfalls richtig sein (от … до bei Öffnungszeiten, биле́т в Каза́нь, сесть на по́езд sind korrekt).
+- Supermarkt gemischt: Gebäude und Möbel aus Blender (Licht), Ware im Code (scharfe Etiketten, einzeln beweglich).
+- `k.hindernis(…, höhe)` legt eine namenlose Sperre an → Tipps gehen ins Leere; Höhe nur, wo wirklich nötig.
+- Schattenkisten (`PROXYS`) dicht am Boden machen sichtbare Lücken schwarz.
+- `backen.py` wählt den Teile-Ordner nach `<plan>.py`; Teile eindeutig nennen, sonst `WERKSTATT=<ordner>` setzen.
+- Auftrag-Stufen brauchen `AUFTRAEGE` in `server.py` und je Ziel eine Fläche im SVG-Ersatzbild (Memory `neue_stufe_eintragen`).
 
 ## Stolpersteine
-- `module/vokzal/*.js` direkt bearbeiten; altes `umbau.py` aus dem Scratchpad nie wieder laufen lassen.
-- `glas` ist in der App undurchsichtig; verschobenes Ding = Teile-Skript **und** Klickfläche ändern.
-- 3D-Prüfläufe nacheinander, nicht neben dem Backen; Bildrate nur ohne Vsync vergleichbar.
-- `kern.css` hat gemischte Zeilenenden. Küche immer aus dem Projekt, Haus aus der Baustelle.
+- Während des Backens ist das Modell schon neu, die Lichtkarte noch alt: Raum sieht schwarz-fleckig aus. Ende abwarten.
+- Nur ein Blender-Backen zur Zeit; 3D-Prüfläufe nicht neben dem Backen; Bildrate nur ohne Vsync vergleichbar.
+- Verschobenes Ding = Teile-Skript **und** Klickfläche in `raum3d.js` ändern.
+- `kern.css` hat gemischte Zeilenenden. Python-Einzeiler mit Kyrillisch: `python -X utf8`.
 - Offenes App-Fenster nach Serverneustart: F5.

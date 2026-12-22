@@ -29,7 +29,7 @@ sys.path.insert(0, str(HIER))
 args = sys.argv[sys.argv.index('--') + 1:]
 NR = args[0]
 BAHNHOF = not NR.isdigit()                                      # Name statt Nummer: Bahnhof oder Küche
-WERKSTAETTEN = {'kueche_blender': 'kukhnya', 'bad_blender': 'vannaya', 'bahnhof_blender': 'vokzal'}   # Ordner der Pläne → Modul
+WERKSTAETTEN = {'kueche_blender': 'kukhnya', 'bad_blender': 'vannaya', 'wohnzimmer_blender': 'gostinaya', 'cafe_blender': 'cafe', 'markt_blender': 'supermarket', 'schule_blender': 'shkola', 'bahnhof_blender': 'vokzal'}   # Ordner der Pläne → Modul
 # Teile gleichen Namens (t_huelle in Küche und Bad): Ordner mit WERKSTATT=bad_blender fest wählen, sonst der erste mit <NR>.py
 ORDNER = (os.environ.get('WERKSTATT') or next((o for o in WERKSTAETTEN if (HIER.parent / o / f'{NR}.py').exists()), 'bahnhof_blender')) if BAHNHOF else None
 MODELL = HIER.parents[1] / 'module' / (WERKSTAETTEN[ORDNER] if BAHNHOF else 'poezd') / 'modell'

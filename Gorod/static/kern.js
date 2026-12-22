@@ -14,7 +14,7 @@
         rechnen: 'Mathe', literatur: 'Literatur', wege: 'Gehen & Fahren', kasus: 'Fälle am Bahnhof',
         platz: 'Platz finden', verstauen: 'Gepäck verstauen', tee: 'Tee bestellen', provodnitsa: 'Schaffnerin', sosedi: 'Mitreisende', klasse: 'Zugklassen',
         naryad: 'Einkleiden', kto: 'Wer ist das?', poryadok: 'Aufräumen', vozvrat: 'Umtausch', atele: 'Maßatelier',
-        televizor: 'Fernsehen', produkty: 'Zutaten holen', kochen: 'Mit Wera kochen', zeiten: 'Küchenuhr', vkus: 'Wie schmeckt das?', zdorovye: 'Gesund essen', stol: 'Tisch decken', obed: 'Gäste zum Essen',
+        urok: 'Unterricht läuft', televizor: 'Fernsehen', produkty: 'Zutaten holen', kochen: 'Mit Wera kochen', zeiten: 'Küchenuhr', vkus: 'Wie schmeckt das?', zdorovye: 'Gesund essen', stol: 'Tisch decken', obed: 'Gäste zum Essen',
         utro: 'Morgenroutine' };
     G.STUFEN_TITEL = STUFEN_TITEL;     // auch für Bausteine („Weiter: …“)
     const START_GELD = { 1000: 1, 500: 2, 100: 4, 50: 2, 10: 10 };
@@ -214,11 +214,11 @@
         return mitStellen;
     };
 
-    // Knopf 🔊 in einer Sprechblase: liest den ganzen Satz der Figur noch einmal mit ihrer Stimme vor
-    // (Antippen eines Wortes liest nur das Wort). Genutzt von G.blase (kern.js) und der Auskunft (raum3d.js).
-    G.blaseHoeren = function (blase, text, stimme) {
+    // Wiederholen-Knopf 🔊: liest den ganzen Satz noch einmal mit der Stimme der Figur vor (Antippen eines Wortes liest nur das Wort).
+    // Pflicht in JEDER Sprechblase: Blase im Bild (G.blaseHoeren), Gesprächszeilen in dialog.js/schalter.js, Weras Blasen in der Küche.
+    G.hoerKnopf = function (text, stimme, klasse = 'satz-hoer') {
         const k = document.createElement('button');
-        k.type = 'button'; k.className = 'blase-hoer'; k.textContent = '🔊';
+        k.type = 'button'; k.className = klasse; k.textContent = '🔊';
         k.title = 'Ganzen Satz nochmal hören'; k.setAttribute('aria-label', k.title);
         k.addEventListener('click', (e) => {
             e.stopPropagation();
@@ -226,8 +226,9 @@
             k.classList.add('spricht');
             Promise.resolve(Stimmen.sage(text, stimme || 'erzaehler')).finally(() => k.classList.remove('spricht'));
         });
-        blase.prepend(k);
+        return k;
     };
+    G.blaseHoeren = (blase, text, stimme) => blase.prepend(G.hoerKnopf(text, stimme, 'blase-hoer'));
 
     let toastTimer = null;
     G.toast = function (text, art = 'info') {
@@ -696,6 +697,8 @@
                 // (in der Blase würde sie nach oben aus dem Bild wachsen)
                 G.satz(b.querySelector('.ru'), text, { box: $('#blase-gram'), stimme: figur && figur.stimme, de: satzDe || de });
                 b.hidden = false;
+                // ragt sie rechts aus dem Bild, wäre auch der Wiederholen-Knopf abgeschnitten: dann nach links öffnen
+                if (b.offsetLeft - 30 + b.offsetWidth > b.parentElement.clientWidth - 6) b.classList.add('links');
                 b.classList.remove('auf'); void b.offsetWidth; b.classList.add('auf');
                 // Im 3D-Raum hängt die Blase am Kopf der Figur und wandert mit, wenn man sich umschaut
                 if (raum3d) {

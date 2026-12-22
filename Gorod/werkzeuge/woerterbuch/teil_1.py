@@ -363,7 +363,7 @@ EINTRAEGE = {
     "домофон": ("домофо́н", "die Gegensprechanlage", "Nomen m, Nominativ/Akkusativ Sg."),
     "дополнительно": ("дополни́тельно", "zusätzlich", "Adverb"),
     "дорожка": ("доро́жка", "der Weg; das Band", "Nomen f, Nominativ Sg. – бегова́я доро́жка = Laufband"),
-    "доска": ("доска́", "die Tafel", "Nomen f, Nominativ Sg."),
+    "доска": ("доска́", "die Tafel; das Brett", "Nomen f, Nominativ Sg."),
     "доски": ("доска́", "die Tafel", "Nomen f, Genitiv Sg. – у доски́ = an der Tafel (Nominativ Pl.: до́ски)"),
     "друг": ("друг", "der Freund", "Nomen m, Nominativ Sg. – nach у steht der Genitiv: дру́га"),
     "друга": ("друг", "der Freund", "Nomen m, Genitiv/Akkusativ Sg. – у дру́га = beim Freund"),

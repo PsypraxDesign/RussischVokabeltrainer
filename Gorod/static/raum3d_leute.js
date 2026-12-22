@@ -25,6 +25,7 @@ export function leute(k) {
 
     // o: { x, z, ry, haut, hautFarbe, brauen, haar, oben, aermel, hose, frau, muetze, tuch, sitzt, arme: 'vor' | 'unten',
     //      schuerze, kragen, schild, podest, beine (mit sitzt),
+    //      haube: farbe (weißes Häubchen der Bedienung, dazu ein hoher Dutt), latz: farbe (Schürze mit Latz und Trägern),
     //      kappe: { farbe, band } (Dienstmütze mit Schirm), schulter: farbe (Schulterstücke), krawatte: farbe, halstuch: farbe }
     function mensch(o) {
         const g = new THREE.Group(); g.position.set(o.x, o.podest || 0, o.z); g.rotation.y = o.ry || 0; g.userData.einzeln = true;
@@ -49,6 +50,13 @@ export function leute(k) {
         rumpf.scale(1, 1, 0.62);
         teil(rumpf, kleid, 0, tief, 0);
         if (o.schuerze !== undefined) teil(new THREE.BoxGeometry(0.3, 0.52, 0.02), stoff(o.schuerze, 0.8), 0, 1.02 + tief, 0.105);
+        if (o.latz !== undefined) {
+            const mat = stoff(o.latz, 0.8), rock = new THREE.CylinderGeometry(0.178, 0.215, 0.36, 18, 1, true, -1.15, 2.3); rock.scale(1, 1, 0.68);
+            teil(rock, mat, 0, 0.88 + tief, 0.004);
+            const bund = new THREE.CylinderGeometry(0.16, 0.162, 0.035, 18, 1, true); bund.scale(1, 1, 0.66); teil(bund, mat, 0, 1.065 + tief, 0);
+            const latz = teil(new THREE.BoxGeometry(0.17, 0.19, 0.012), mat, 0, 1.17 + tief, 0.109); latz.rotation.x = 0.07;
+            [-1, 1].forEach(s => { const tr = teil(new THREE.BoxGeometry(0.03, 0.18, 0.012), mat, s * 0.078, 1.335 + tief, 0.101); tr.rotation.x = -0.32; tr.rotation.z = s * 0.06; });
+        }
         if (o.kragen !== undefined) { [-1, 1].forEach(s => { const kr = teil(new THREE.BoxGeometry(0.03, 0.2, 0.012), stoff(o.kragen, 0.7), s * 0.035, 1.33 + tief, 0.108); kr.rotation.z = s * 0.35; }); }
         if (o.krawatte !== undefined) teil(new THREE.BoxGeometry(0.036, 0.24, 0.01), stoff(o.krawatte, 0.7), 0, 1.25 + tief, 0.113);
         if (o.halstuch !== undefined) { const t = new THREE.SphereGeometry(0.05, 10, 8); t.scale(1.5, 0.7, 0.7); teil(t, stoff(o.halstuch, 0.7), 0, 1.4 + tief, 0.07); }
@@ -79,6 +87,11 @@ export function leute(k) {
             netz(new THREE.SphereGeometry(0.035, 8, 6), stoff(o.tuch, 0.85), 0, -0.12, 0.085, kopf);
         }
         if (o.muetze !== undefined) netz(new THREE.CylinderGeometry(0.1, 0.104, 0.075, 18), stoff(o.muetze, 0.7), 0, 0.115, -0.008, kopf);
+        if (o.haube !== undefined) {
+            const mat = stoff(o.haube, 0.75), band = netz(new THREE.TorusGeometry(0.107, 0.012, 6, 20, Math.PI), mat, 0, 0.022, -0.012, kopf); band.scale.set(1, 1.03, 1.6); band.rotation.x = -0.22;
+            for (let i = 0; i < 9; i++) { const a = Math.PI * (0.2 + 0.075 * i); netz(new THREE.SphereGeometry(0.019, 7, 5), mat, Math.cos(a) * 0.114, 0.03 + Math.sin(a) * 0.114, -0.026, kopf); }
+            const dutt = new THREE.SphereGeometry(0.058, 14, 10); dutt.scale(1.1, 0.85, 1); netz(dutt, haar, 0, 0.15, -0.055, kopf);
+        }
         if (o.kappe) {          // Dienstmütze: Band, breiter Deckel, schwarzer Schirm, Abzeichen
             const tuchK = stoff(o.kappe.farbe, 0.75), band = stoff(o.kappe.band ?? o.kappe.farbe, 0.6);
             netz(new THREE.CylinderGeometry(0.106, 0.104, 0.04, 20), band, 0, 0.095, -0.006, kopf);

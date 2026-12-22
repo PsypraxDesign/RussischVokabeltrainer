@@ -199,6 +199,7 @@
               <span class="zeile-de">${G.esc(de || '')}</span>`;
             div.querySelector('.zeile-ru').addEventListener('click', () => ctx.sage(ru, stimmeVon(sprecher)));
             G.satz(div.querySelector('.zeile-ru'), ru, { anker: div.querySelector('.zeile-text'), stimme: stimmeVon(sprecher), de });
+            div.querySelector('.zeile-ru').after(G.hoerKnopf(ru, stimmeVon(sprecher)));
             const hilfe = div.querySelector('.zeile-hilfe');
             if (hilfe) hilfe.addEventListener('click', () => div.classList.toggle('offen'));
             q('#gespraech').appendChild(div);
@@ -240,6 +241,7 @@
             if (k.aktion === 'klingeln') {
                 const el = ctx.svg.getElementById(k.element || 'hs-zvonok');
                 if (el) el.classList.add('klingelt');
+                if (ctx.raum3d) ctx.raum3d.aktion('klingeln', {});
                 for (let n = 0; n < 8; n++) piep(n % 2 ? 1180 : 1320, 0.11, n * 0.14);
                 await G.pause(1400);
                 if (el) el.classList.remove('klingelt');

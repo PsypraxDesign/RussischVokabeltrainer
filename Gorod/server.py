@@ -48,7 +48,7 @@ SCHALTER = {"pass", "gepaeck", "zoll", "fahrkarte", "zug", "theke", "kasse", "un
 AUFTRAEGE = {"platz", "verstauen", "kto", "poryadok", "produkty", "stol", "utro"}   # auftrag.js: Ziele im Zug / in der Mode antippen
 TAFELN = {"fahrplan", "stundenplan"}   # fahrplan.js: Abfahrtstafel / Stundenplan
 STUFEN = {"entdecken", "hoeren", "dialog", "bezahlen", "wo", "etagen", "aufzug", "einkaufen", "rechnen", "literatur", "wege", "kasus",
-          "durchsagen", "naryad", "kino", "kochen", "zeiten", "vkus", "zdorovye", "televizor"} | SCHALTER | TAFELN | AUFTRAEGE
+          "durchsagen", "naryad", "kino", "kochen", "zeiten", "vkus", "zdorovye", "televizor", "urok"} | SCHALTER | TAFELN | AUFTRAEGE
 
 # Kleidung (naryad.js, static/raum3d_mode.js): Art -> belegte Slots; ein neues Teil verdraengt alles im selben Slot
 KLEIDER_SLOTS = {
@@ -398,7 +398,7 @@ def pruefe_modul(ordner: Path):
                 elif len(set(texte)) != len(texte):
                     fehler.append(f"{wo}.fragen[{j}]: zwei Antworten sind gleich")
 
-    if {"kino", "televizor"} & set(stufen):     # kino.js: Filme mit Untertiteln (Mausoleum), Fernsehen (Wohnhaus); Bilder in filme/<id>.js
+    if {"kino", "televizor", "urok"} & set(stufen):     # kino.js: Filme mit Untertiteln (Mausoleum), Fernsehen (Wohnhaus); Bilder in filme/<id>.js
         kino = _pflicht(inhalt, "kino", dict, ort, fehler) or {}
         if not kino.get("filme"):
             fehler.append(f"{ort}: kino braucht filme")

@@ -251,6 +251,8 @@ Stufenleiste: Module mit mehr als 8 Stufen (Zug: 10) bekommen die Klasse `.stufe
   Texte je Film: `werkzeuge/mavzoley/film_<id>.py`. Ansehen und Malzeit messen: `node werkzeuge/film_bilder.js <film> --ziel <ordner>`.
   Eine Szene steht, bis der Sprecher fertig ist (mindestens die Lesezeit). Wort im Untertitel antippen hält an. Untertitel-Wahl: `G.stand.kino_untertitel`;
   Ergebnis je Film: `stand.kino.<film> {gesehen, sterne}`.
+  **Fernsehen** (Stufe `televizor`, Modul `gostinaya`): derselbe Baustein mit `kino.art: 'tv'`; `jahr` ist die Sendezeit („19:00“), eine Szene kann
+  `wer {ru, de}` haben (Sprechername im Untertitel). Der Raum liefert dieselben Aktionen (`raum3d_tv.js`), die Hüllen sind Ziele `ziel-film-<id>`.
 
 ## Grammatik zum Antippen (alle Gebäude)
 
@@ -276,6 +278,8 @@ unterstrichen; Antippen zeigt die Erklärung. Antwort-Knöpfe bleiben ohne Stell
   - Baustein: `Gorod.satz(el, ru, { de })` gibt die Satzübersetzung mit – **bei jedem Satz**, auch bei Aufgabensätzen
     (Wunsch des Nutzers: wer eine Stelle antippt, holt sich eine Erklärung, und die beginnt mit der Übersetzung).
     Sprechblasen bekommen sie als 4. Wert von `ctx.blase(text, de, figur, satzDe)`, auch wenn „immer übersetzen“ aus ist.
+    Pflicht seit 22.12.: Auch jede andere Blase mit Figurenrede (Gesprächszeilen, Wera …) bekommt `G.hoerKnopf(text, stimme)`;
+    prüfen mit `node werkzeuge/sprechblasen_pruefen.js <ordner> <modul,…>`.
     Jede Sprechblase hat rechts einen Knopf 🔊 (`G.blaseHoeren`, seit 20.12.): liest den ganzen Satz der Figur mit ihrer Stimme noch einmal
     (Wort antippen liest nur das Wort). Gilt für `ctx.blase` und die Auskunft im Raum; eigene Blasen (Küche) haben eigene 🔊-Knöpfe.
   - Fehlt `de`, schlägt `G.satzDe(ru)` in `static/saetze_de.json` nach. Das erzeugt `python werkzeuge/saetze.py` aus
@@ -289,6 +293,7 @@ unterstrichen; Antippen zeigt die Erklärung. Antwort-Knöpfe bleiben ohne Stell
   `<g id="hs-…" class="hotspot">`; ein unsichtbares `<rect class="treffer"
   fill="transparent">` vergrößert die Fläche für kleine Dinge.
 - Was erst beim Servieren erscheint: `<g id="tisch-…" class="aufgetischt">`.
+  Im 3D-Raum meldet der Baustein `dialog` dasselbe als Aktion: `aktion('auftischen', { id })` je bestelltem Posten, `aktion('abraeumen')` bei neuer Bestellung und am Ende (Vorbild: `module/cafe/raum3d.js`).
 - Eine Kreidetafel `<g id="tafel-text">` füllt der Kern mit dem Menü.
 - ids in Mustern/Verläufen mit Modul-Präfix (`cafe-…`), damit sich Module nicht stören.
 - Text im Bild: Schriften des Kerns (`Caveat`, `PT Serif`, `Playfair Display`).

@@ -33,7 +33,7 @@ ADJP2 = rf"(?:{ADJ}\s+){{0,2}}"     # bis zu zwei Adjektive: на Большо́
 # Adverbien sind kein Nomen („в мавзоле́й мо́жно“)
 # Vergangenheitsformen, die nie ein Nomen sind („Александр Невский победил“)
 VERBEN_NIE_NOMEN = ("победил|победила|победили|построил|построила|построили|стоял|стояла|стояли|собрали|умерли|погибли|работали|"
-                     "воевали|стреляли|писали|жили|потеряли|проиграли|получили|освободили|сожгли|росли|шли|плыли")
+                     "воевали|стреляли|писали|жили|потеряли|проиграли|получили|освободили|сожгли|росли|шли|плыли|вытрет|вытрут")
 KEIN_NOMEN_ADV = r"(?!(?:можно|нельзя|надо|нужно|тоже|очень|уже|еще|сейчас|здесь|там|тут|мало|много|он|она|оно|они|и|или|но|не|висит|висят|лежит|лежат|стоит|стоят|сидит|сидят|взяли|взял|взяла|был|была|было|были|ушла|ушли|ушёл|пришёл|пришли|пришла|стал|стала|стали|спустили|" + VERBEN_NIE_NOMEN + r")(?![\p{L}]))"
 
 
@@ -615,6 +615,10 @@ regel("subst_adj", rf"(?<prae>в|во|на)\s+(?<np>{ADJP}{SUBST_ADJ})", "Nomen 
 regel("smotret_na", rf"(?:смотрит|смотрят|смотрю|смотрим|смотришь|смотрите|смотреть|смотри)\s+на\s+(?<np>{ADJP}{W})", "смотре́ть на + Akkusativ",
       "смотре́ть (schauen) verlangt на mit dem Akkusativ: смотре́ть на монито́р = auf den Bildschirm schauen, смотре́ть на табло́ = auf die Anzeigetafel schauen.\n"
       "Das ist keine Bewegung: на + Akkusativ heißt hier „worauf?“. Bei männlichen Sachen sieht der Akkusativ aus wie der Nominativ.\nHier: {L}")
+# похо́ж на + Akkusativ: „wem ähnlich?“, nicht „wohin?“ – vor на_akk_*, sonst gilt deren Wohin-Erklärung
+regel("pohozh_na", rf"(?:похож|похожа|похоже|похожи)\s+на\s+(?<np>{ADJP}{W})", "похо́ж на + Akkusativ",
+      "похо́ж / похо́жа / похо́же / похо́жи на heißt „ähnlich sein, aussehen wie“; danach steht на mit dem Akkusativ: похо́ж на па́пу = sieht dem Papa ähnlich.\n"
+      "Das ist keine Bewegung: на + Akkusativ fragt hier „wem ähnlich?“, nicht „wohin?“. Weibliche Wörter: -у/-ю, männliche Sachen wie im Nominativ.\nHier: {L}")
 # мо́жно + Infinitiv
 regel("mozhno_inf", r"можно\s+(?<inf>[\p{L}]+(?:ть|ти|чь)(?:ся)?)(?![\p{L}])", "мо́жно + Infinitiv = man kann / man darf",
       "мо́жно steht ohne Subjekt und ohne „sein“: мо́жно снять де́ньги = man kann Geld abheben. Danach folgt immer der Infinitiv.\n"
@@ -635,6 +639,33 @@ regel("v_kogo_chto", r"(?:(?<ni>ни)\s+)?(?:в|(?<vo>во))\s+(?:(?<kogo>ког
 regel("na_kom", r"(?:на|о|об)\s+ком", "ком = Präpositiv von кто",
       "ком ist der Präpositiv von кто (wer): на ком?, о ком? (über wen?).\n"
       "жени́ться на ком? = wen heiraten (vom Mann gesagt): Пьер же́нится на Ната́ше – на + Präpositiv.")
+# на за́втрак / обе́д / у́жин und к ча́ю: Essen, kein „wohin?“ und kein „zu jemandem“ – vor на_akk_m und k_dat
+regel("na_mahlzeit", r"на\s+(?<m>завтрак|обед|ужин)", "на + Mahlzeit = zum Frühstück, Mittag-, Abendessen",
+      "на mit dem Akkusativ sagt hier, für welche Mahlzeit etwas ist: на за́втрак = zum Frühstück, на обе́д = zu Mittag, на у́жин = zum Abendessen.\n"
+      "Alle drei sind männlich, deshalb sieht der Akkusativ aus wie der Nominativ.\n"
+      "Was es zu essen gibt, erfragt man mit что: Что у вас на обе́д? = Was gibt es bei euch zu Mittag?",
+      ueb="{de.m}", de={"m": {"завтрак": "zum Frühstück", "обед": "zu Mittag", "ужин": "zum Abendessen"}})
+regel("k_essen", r"(?:к|ко)\s+(?<sp>чаю|кофе|супу|картошке|мясу|рыбе|блинам|борщу)", "к + Dativ: dazu (beim Essen)",
+      "к mit dem Dativ nennt, wozu man etwas isst oder trinkt: к ча́ю = zum Tee, к су́пу = zur Suppe, к карто́шке = zu den Kartoffeln.\n"
+      "Dativ-Endungen: männlich/sächlich -у/-ю, weiblich -е/-и, Plural -ам/-ям. ко́фе bleibt unverändert.\nHier: {L}",
+      ueb="{de.sp}", de={"sp": {"чаю": "zum Tee", "кофе": "zum Kaffee", "супу": "zur Suppe", "картошке": "zu den Kartoffeln",
+                              "мясу": "zum Fleisch", "рыбе": "zum Fisch", "блинам": "zu den Blini", "борщу": "zum Borschtsch"}})
+# на + unveränderliches Wort, на чём, feste Wendungen: kein „wohin?“ – vor на_akk_m / на_akk_f
+regel("igrat_na", r"(?:играет|играют|играю|играем|играешь|играете|играть|играл|играла|играли)\s+на\s+(?:пианино|рояле|гитаре|скрипке|балалайке)", "игра́ть на + Präpositiv: ein Instrument spielen",
+      "Bei Instrumenten steht игра́ть на mit dem Präpositiv: игра́ть на гита́ре = Gitarre spielen.\n"
+      "пиани́но ändert seine Form nie, deshalb sieht man den Fall nicht: игра́ть на пиани́но = Klavier spielen.\n"
+      "Bei Spielen und Sport heißt es игра́ть в + Akkusativ: игра́ть в хокке́й.")
+regel("na_undekl", r"на\s+(?:пианино|фото)", "на + unveränderliches Wort",
+      "пиани́но und фо́то ändern ihre Form nie – den Fall zeigt nur die Frage.\n"
+      "Wo? → Präpositiv: на фо́то = auf dem Foto. Wohin? → Akkusativ: Посмотри́ на фо́то! = Schau auf das Foto!")
+regel("na_chyom", r"на\s+чем", "чём = Präpositiv von что",
+      "чём ist der Präpositiv von что (was) und steht nach на, в und о: на чём? = worauf? womit (fahren)?, о чём? = worüber?")
+regel("na_sluchai", r"на\s+всякий\s+случай", "на вся́кий слу́чай = für alle Fälle",
+      "Eine feste Wendung: на вся́кий слу́чай = für alle Fälle, vorsichtshalber. на + Akkusativ heißt hier „für“, nicht „wohin?“.",
+      ueb="für alle Fälle")
+regel("na_zimu", r"на\s+зиму", "на + Akkusativ: für welche Zeit?",
+      "на + Akkusativ nennt hier die geplante Zeit: на́ зиму / на зи́му = für den Winter. Weiblich: -а wird zu -у (зима́ → зи́му).",
+      ueb="für den Winter")
 regel("pod_akk", r"под\s+" + np(r"(?:[бвгджзклнпрстфхцчшщ]|м(?<!ом|ем)|й(?<!ой|ей)|ь|о|у|ю)"), "под + Akkusativ (wohin?)",
       "под = unter. Auf die Frage „wohin?“ steht под mit dem Akkusativ: положи́ть под стол, броса́ться под по́езд.\n"
       "Zum Vergleich „wo?“ – под + Instrumental: под столо́м, под по́ездом.\nHier: {L}")
@@ -659,6 +690,11 @@ PRAEP = {
            "akk_m": "на вокза́л, на уро́к, на второ́й эта́ж, на пло́щадь",
            "wo": "на вокза́ле, на уро́ке"},
 }
+# Muster auf Stoffen und Böden – sonst läse в_akk_f „wohin?“
+regel("v_muster", rf"в\s+{wahl('клетку', 'полоску', 'горошек', 'цветочек')}", "в + Akkusativ: Muster",
+      "Ein Muster steht mit в + Akkusativ – hier geht es nicht um „wohin?“: в кле́тку (kariert), в поло́ску (gestreift), в горо́шек (gepunktet), в цвето́чек (geblümt).\n"
+      "Es steht nach dem Nomen und bleibt in allen Fällen gleich: пол в кле́тку, руба́шка в поло́ску.",
+      ueb="{de.0}", de={"0": {"в клетку": "kariert", "в полоску": "gestreift", "в горошек": "gepunktet", "в цветочек": "geblümt"}})
 for p, b in PRAEP.items():
     alt = "(?:в|(?<vo>во))" if p == "в" else "на"
     zusatz = VO if p == "в" else ""
@@ -699,6 +735,7 @@ GEN_PRAEP = {
     "без": "без + Genitiv = ohne: ко́фе без са́хара, вода́ без га́за; бага́ж без присмо́тра = Gepäck ohne Aufsicht (unbeaufsichtigt).",
     "после": "по́сле + Genitiv = nach (zeitlich): по́сле уро́ка.",
     "около": "о́коло + Genitiv = neben, bei; ungefähr.",
+    "вдоль": "вдоль + Genitiv = entlang: вдоль стены́ = an der Wand entlang, вдоль реки́ = den Fluss entlang.",
     "из-за": "из-за + Genitiv = wegen (Grund, meist etwas Unangenehmes): из-за плохо́й пого́ды = wegen schlechten Wetters. Räumlich: из-за стола́ = hinter dem Tisch hervor.",
 }
 # „Hier: Grundform → Form“ nur bei einer Genitiv-Endung – sonst stünde bei „у дру́гу“ ein „друг → дру́гу“ wie eine Bestätigung
@@ -730,7 +767,7 @@ regel("za_akk", rf"за\s+{np()}", "за + Akkusativ",
       "Wörter auf -а/-я bekommen -у/-ю – auch männliche wie де́дка: ре́пка → за ре́пку, ба́бка → за ба́бку, де́дка → за де́дку.\nHier: {L}")
 for p, de in (("под", "unter"), ("над", "über"), ("пе́ред", "vor"), ("ме́жду", "zwischen")):
     regel(f"{flach(p)}_instr", rf"{flach(p)}\s+{np()}", f"{p} + Instrumental (wo?)",
-          f"{p} = {de}. Auf die Frage „wo?“ steht der Instrumental: -ом/-ем (m, n), -ой/-ей (f), Plural -ами/-ями.\n"
+          f"{p} = {de}. Auf die Frage „wo?“ steht der Instrumental: -ом/-ем (m, n), -ой/-ей (f, auf -ь: -ью), Plural -ами/-ями.\n"
           + ("Wohin? → под + Akkusativ: положи́ть под стол.\n" if p == "под" else "")
           + ("Beide Dinge nach ме́жду stehen im Instrumental: ме́жду сы́ром и ветчино́й (zwischen Käse und Schinken), ме́жду вхо́дом и вы́ходом.\n" if p == "ме́жду" else "")
           + "Hier: {L}")
@@ -889,6 +926,9 @@ regel("hodil", wahl("ходил", "ходила", "ходили", "ездил", 
       "Vergangenheit von ходи́ть / е́здить: einmal hin und wieder zurück – die Person ist jetzt wieder da. "
       "Вчера́ я ходи́л в кино́ = gestern war ich im Kino. Darum die Antwort auf „Где ты был?“.\n"
       "Auch: früher regelmäßig – Ра́ньше она́ е́здила на рабо́ту на авто́бусе.")
+regel("idti_verlauf", r"(?<=(?:плинтус|труба|дорога|дорожка|лента|кабель|полоса)\s+)(?:идет|идут)(?=\s+вдоль(?![\p{L}]))", "идти́ – hier: verlaufen",
+      "Von Linien, Leisten, Wegen oder Rohren sagt man auch идёт / иду́т: Sie verlaufen irgendwo entlang – niemand geht. Пли́нтус идёт вдоль стены́ = Die Fußleiste läuft an der Wand entlang.",
+      ueb="{de.0}", de={"0": {"идёт": "verläuft", "идут": "verlaufen"}})
 regel("idti", wahl("иду", "идёшь", "идёт", "идём", "идёте", "идут", "идти"), "идти́ – gehen (in eine Richtung)",
       "идти́ = gehen, zu Fuß und gerade unterwegs in eine Richtung: я иду́, ты идёшь, он идёт, они́ иду́т.\n"
       "Bei Zügen, Bussen und dem Unterricht sagt man auch идёт: по́езд идёт в Москву́, уро́к идёт.",
@@ -976,7 +1016,7 @@ regel("imperativ", wahl("дайте", "дай", "покажите", "покаж�
                         "подождите", "подожди", "садитесь", "садись", "пишите", "пиши", "читайте", "читай", "прочитай",
                         "прочитайте", "слушайте", "слушай", "посмотрите", "посмотри", "идите", "иди", "входите",
                         "предъявите", "поставьте", "поставь", "налейте", "налей", "принесите", "принеси", "взвесьте",
-                        "приходите", "заходите", "проверьте", "пройдите", "подойдите", "откройте", "покажите", "встаньте", "встань", "сядьте", "сядь"),
+                        "приходите", "заходите", "проверьте", "пройдите", "подойдите", "откройте", "закройте", "закрой", "покажите", "встаньте", "встань", "сядьте", "сядь"),
       "Befehlsform (Imperativ)",
       "Mit -те: höflich (Sie) oder an mehrere – Да́йте, Покажи́те, Откро́йте.\nOhne -те: an eine Person, die man duzt – Дай, Покажи́, Откро́й.\nMit пожа́луйста wird daraus eine freundliche Bitte.",
       ueb="{de.0}",
@@ -990,7 +1030,7 @@ regel("imperativ", wahl("дайте", "дай", "покажите", "покаж�
                 "слушайте": "Hören Sie zu", "слушай": "Hör zu", "посмотрите": "Schauen Sie", "посмотри": "Schau",
                 "идите": "Gehen Sie", "иди": "Geh", "входите": "Treten Sie ein", "предъявите": "Zeigen Sie … vor",
                 "поставьте": "Stellen Sie … hin", "поставь": "Stell … hin", "налейте": "Gießen Sie … ein",
-                "налей": "Gieß … ein", "принесите": "Bringen Sie …", "принеси": "Bring …", "взвесьте": "Wiegen Sie … ab",
+                "налей": "Gieß … ein", "закройте": "Schließen Sie …", "закрой": "Schließ …", "принесите": "Bringen Sie …", "принеси": "Bring …", "взвесьте": "Wiegen Sie … ab",
                 "приходите": "Kommen Sie", "заходите": "Kommen Sie vorbei", "проверьте": "Prüfen Sie …",
                 "пройдите": "Gehen Sie (weiter)", "подойдите": "Kommen Sie heran", "встаньте": "Stehen Sie auf",
                 "встань": "Steh auf", "сядьте": "Setzen Sie sich", "сядь": "Setz dich"}})
@@ -1025,14 +1065,14 @@ ADJ_M_TEXT = ("Das Adjektiv richtet sich nach dem Nomen. Männliche Endung: -ы�
               "Weiblich: -ая/-яя, sächlich: -ое/-ее, Plural: -ые/-ие.\n" + GESCHLECHT)
 regel("adj_m", r"(?:(?!(?:дмитрий|василий|геннадий|евгений|григорий|аркадий|анатолий|виталий|юрий)(?![\p{L}]))[\p{L}]+(?:ый|ий)\s+)+" + KEINWORT + KEIN_KURZ + r"[\p{L}-]{2,}",
       "Adjektiv: männliche Endung", ADJ_M_TEXT)
-regel("adj_m_oj", r"(?:(?!(?:зимо\u0301й|весно\u0301й)(?![\p{L}\u0301]))[\p{L}\u0301]+о\u0301й\s+)+(?!(?:и|или|а|но|в|на|с|не|о\u0301чень|то\u0301же|уже\u0301|ещё|так|совсе\u0301м|победи\u0301л|победи\u0301ли|постро\u0301ил|постро\u0301или)(?![\p{L}\u0301]))[\p{L}\u0301-]{2,}", "Adjektiv: männliche Endung", ADJ_M_TEXT, betont=True)
+regel("adj_m_oj", r"(?:(?!(?:зимо\u0301й|весно\u0301й|закро\u0301й|откро\u0301й|накро\u0301й|промо\u0301й)(?![\p{L}\u0301]))[\p{L}\u0301]+о\u0301й\s+)+(?!(?:и|или|а|но|в|на|с|не|о\u0301чень|то\u0301же|уже\u0301|ещё|так|совсе\u0301м|победи\u0301л|победи\u0301ли|постро\u0301ил|постро\u0301или)(?![\p{L}\u0301]))[\p{L}\u0301-]{2,}", "Adjektiv: männliche Endung", ADJ_M_TEXT, betont=True)
 regel("adj_f", r"(?:[\p{L}]+(?:ая|яя)\s+)+" + KEINWORT + KEIN_KURZ + r"[\p{L}-]{2,}", "Adjektiv: weibliche Endung",
       "Das Adjektiv richtet sich nach dem Nomen. Weibliche Endung: -ая/-яя – sie passt nur zu weiblichen Nomen: больша́я су́мка, си́няя ку́ртка.\n"
       "Männlich: -ый/-ий/-о́й, sächlich: -ое/-ее, Plural: -ые/-ие. Als Objekt (Akkusativ) wird -ая zu -ую: Я ищу́ чёрную ю́бку.\n" + GESCHLECHT)
 regel("adj_akk_f", r"(?:[\p{L}]+(?:ую|юю)\s+)+" + KEINWORT + r"[\p{L}-]{2,}", "Adjektiv im Akkusativ: weibliche Endung",
       "Als Objekt (Akkusativ) enden weibliche Adjektive auf -ую/-юю, das Nomen auf -у/-ю: Я ищу́ чёрную ю́бку, си́нюю ку́ртку.\n"
       "Das passt nur zu weiblichen Nomen im Singular. Bei männlichen Sachen und im Plural bleibt die Form wie im Nominativ: Я ищу́ бе́лый сви́тер, си́ние брю́ки.")
-regel("adj_n", r"(?:[\p{L}]+(?:ое|ее)\s+)+" + KEINWORT + KEIN_KURZ + r"[\p{L}-]{2,}", "Adjektiv: sächliche Endung",
+regel("adj_n", r"(?:(?!(?:вкуснее|удобнее|быстрее|интереснее|теплее|умнее|важнее|труднее|красивее|сильнее|холоднее|длиннее)(?![\p{L}]))[\p{L}]+(?:ое|ее)\s+)+" + KEINWORT + KEIN_KURZ + r"[\p{L}-]{2,}", "Adjektiv: sächliche Endung",
       "Das Adjektiv richtet sich nach dem Nomen. Sächliche Endung: -ое/-ее – sie passt nur zu sächlichen Nomen: большо́е окно́, голубо́е мо́ре, кра́сное пла́тье.\n"
       "Männlich: -ый/-ий/-о́й, weiblich: -ая/-яя, Plural: -ые/-ие.\n" + GESCHLECHT)
 regel("adj_pl", r"(?:[\p{L}]+(?:ые|[кгхжшчщ]ие)\s+)+" + KEINWORT + KEIN_KURZ + r"[\p{L}-]{2,}", "Adjektiv + Nomen (Plural)",
@@ -1178,6 +1218,10 @@ regel("ne_imperativ", r"не\s+(?:оставляйте|оставляй|кури
                 "не курите": "Rauchen Sie nicht", "не кури": "Rauch nicht", "не забывайте": "Vergessen Sie nicht",
                 "не забывай": "Vergiss nicht", "не опаздывайте": "Kommen Sie nicht zu spät",
                 "не опаздывай": "Komm nicht zu spät", "не трогайте": "Berühren Sie … nicht", "не трогай": "Fass … nicht an"}})
+regel("ne_zabud", r"не\s+(?:забудьте|забудь)(?![\p{L}])", "не забу́дь(те) = Vergiss / Vergessen Sie nicht",
+      "Eine Erinnerung oder Warnung vor einem Versehen steht mit не und dem vollendeten Imperativ: Не забу́дьте шарф! (забы́ть).\n"
+      "Ein Verbot oder eine allgemeine Regel nimmt dagegen den unvollendeten: Не забыва́йте о пра́вилах.",
+      ueb="{de.0}", de={"0": {"не забудьте": "Vergessen Sie nicht", "не забудь": "Vergiss nicht"}})
 regel("unbestimmt_pers", wahl("просят", "продают"), "„man“ = 3. Person Plural ohne они́",
       "Wenn nicht wichtig ist, wer handelt, steht das Verb in der 3. Person Plural ohne Subjekt: В кио́ске продаю́т ко́фе = Im Kiosk verkauft man Kaffee. Пассажи́ров про́сят подойти́ … = Die Fluggäste werden gebeten, zu kommen …\n"
       "Im Deutschen entspricht „man“ oder das Passiv.",

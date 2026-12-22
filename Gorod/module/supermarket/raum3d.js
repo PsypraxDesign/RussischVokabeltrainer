@@ -5,98 +5,32 @@
 // Regel für die Ware: Was ein Wort der Stufen ist (сок, вода́, молоко́ …), steht nur an seiner Klickfläche –
 // sonst tippt man beim Hören richtig und bekommt nichts. Alles andere ist benanntes Drumherum (NAMEN).
 
+import { ladeModelle, stelleAuf } from '/static/raum3d_modell.js';
 import { waren } from './raum3d_waren.js';
 import { moebel } from './raum3d_moebel.js';
 
 const X1 = -11, X2 = 11, Z1 = -8, Z2 = 8, H = 3.5;
 
-// Benanntes Drumherum: wird beim Entdecken angesagt, gehört aber nicht zum Wortschatz der Stufen
-const NAMEN = {
-    grechka: ['гре́чка', 'der Buchweizen'], ris: ['рис', 'der Reis'], makarony: ['макаро́ны', 'die Nudeln'], muka: ['мука́', 'das Mehl'],
-    sahar: ['са́хар', 'der Zucker'], sol: ['соль', 'das Salz'], maslo_p: ['подсо́лнечное ма́сло', 'das Sonnenblumenöl'],
-    goroshek: ['зелёный горо́шек', 'die Erbsen (Sammelwort im Singular)'], kukuruza: ['кукуру́за', 'der Mais'], sgushchenka: ['сгущёнка', 'die gezuckerte Kondensmilch'],
-    varenye: ['варе́нье', 'die Konfitüre'], myod: ['мёд', 'der Honig'], ogurtsy_m: ['марино́ванные огурцы́', 'die Gewürzgurken'], kofe: ['ко́фе', 'der Kaffee'],
-    pechenye: ['пече́нье', 'die Kekse (Sammelwort im Singular)'], shokolad: ['шокола́д', 'die Schokolade'], shokolad2: ['шокола́д', 'die Schokolade'], konfety: ['конфе́ты', 'die Pralinen, Bonbons'], pryaniki: ['пря́ники', 'die Lebkuchen'],
-    kvas: ['квас', 'der Kwas (Brotgetränk)'], limonad: ['лимона́д', 'die Limonade'], mors: ['морс', 'der Mors (Beerengetränk)'], kompot: ['компо́т', 'das Kompott (Fruchtgetränk)'],
-    kefir: ['кефи́р', 'der Kefir'], ryazhenka: ['ря́женка', 'die Rjaschenka (gebackene Sauermilch)'], smetana: ['смета́на', 'der Schmand'],
-    yogurt: ['йо́гурт', 'der Joghurt'], yogurt2: ['йо́гурт', 'der Joghurt'], tvorog: ['тво́рог', 'der Quark'], maslo_s: ['сли́вочное ма́сло', 'die Butter'],
-    syrok: ['сыро́к', 'der Quarkriegel'], sosiski: ['соси́ски', 'die Würstchen'],
-    pelmeni: ['пельме́ни', 'die Pelmeni (Teigtaschen mit Fleisch)'], vareniki: ['варе́ники', 'die Wareniki (gefüllte Teigtaschen)'],
-    morozhenoe: ['моро́женое', 'das Eis'], ovoshchi_z: ['заморо́женные о́вощи', 'das Tiefkühlgemüse (russisch Plural)'],
-    kartoffel: ['карто́фель', 'die Kartoffeln (Sammelwort im Singular)'], zwiebel: ['лук', 'die Zwiebeln (Sammelwort im Singular)'], moehre: ['морко́вь', 'die Möhren (Sammelwort im Singular)'], kohl: ['капу́ста', 'der Kohl'],
-    orange: ['апельси́ны', 'die Orangen'], birne: ['гру́ши', 'die Birnen'], paprika: ['пе́рец', 'die Paprika'], melone: ['арбу́зы', 'die Wassermelonen'],
-    truhe: ['морози́льник', 'die Tiefkühltruhe'],
-};
-const name = (sorte) => (NAMEN[sorte] ? { ru: NAMEN[sorte][0], de: NAMEN[sorte][1] } : null);
+// Drumherum: Ware ohne Stufe und Einrichtung haben Wortkarten (inhalt.umgebung, Quelle werkzeuge/supermarket_umgebung.py); zwei Sorten teilen sich eine.
+const KARTE = { shokolad2: 'shokolad', yogurt2: 'yogurt' };
+const OHNE = new Set(['sok', 'sok2', 'sok3', 'sok4', 'chay', 'chay2', 'chay3', 'voda', 'voda5', 'yaytsa', 'moloko', 'moloko2', 'apfel', 'apfelgruen', 'banane', 'zitrone', 'tomate', 'gurke']);     // Wörter der Stufen
+const name = (sorte) => (OHNE.has(sorte) ? null : KARTE[sorte] || sorte);
 // wie hoch gestapelt wird
 const STAPEL = { goroshek: 2, kukuruza: 2, sgushchenka: 2, tvorog: 3, maslo_s: 4, syrok: 4, yaytsa: 3, pechenye: 3, chay: 2, sosiski: 3, yogurt: 2, yogurt2: 2, smetana: 2, zhvachka: 4, batonchik: 3 };
 
+let daten = null;
+export async function vorab() { daten = daten || await ladeModelle('/module/supermarket/modell/', ['markt_halle', 'markt_regale', 'markt_tresen']); }
+
+const LAMPEN = [-8.4, -5.2, -2.2, 0.9, 4.1, 8.3].flatMap(x => [-5.2, -1.7, 1.8, 5.5].map(z => [x, z]));      // wie werkzeuge/markt_blender/raum.py
+
 export default function (k) {
-    const { THREE, kiste, netz, stoff, fest, quader } = k;
-    const W = waren(k), M = moebel(k, W), S = M.stoffe;
+    const { THREE, netz, quader } = k;
+    const modelle = stelleAuf(k, daten), PI = Math.PI;
+    const W = waren(k), M = moebel(k, W);
+    const zone = (id, ...boxen) => boxen.forEach(b => k.zone(id, quader(...b)));
     k.grenzen(X1, Z1, X2, Z2);
 
-    // ------------------------------------------------------------------ Boden, Wände, Decke
-    const bodenBild = k.bild('sup-boden', 512, 512, (c) => {
-        const toene = ['#d9d4c9', '#d4cfc3', '#dcd7cd', '#d6d1c6'];
-        for (let i = 0; i < 2; i++) for (let j = 0; j < 2; j++) { c.fillStyle = toene[i * 2 + j]; c.fillRect(i * 256, j * 256, 256, 256); }
-        for (let i = 0; i < 2600; i++) {
-            c.globalAlpha = 0.1 + Math.random() * 0.22;
-            c.fillStyle = ['#b9b2a4', '#efece4', '#a59d8e', '#c9c2b4'][i % 4];
-            c.beginPath(); c.arc(Math.random() * 512, Math.random() * 512, 0.6 + Math.random() * 2.2, 0, 7); c.fill();
-        }
-        c.globalAlpha = 1; c.fillStyle = '#8f897c';
-        [0, 256].forEach(p => { c.fillRect(p - 1.5, 0, 3, 512); c.fillRect(0, p - 1.5, 512, 3); });
-        c.fillRect(510.5, 0, 1.5, 512); c.fillRect(0, 510.5, 512, 1.5);
-    }, { kacheln: [(X2 - X1) / 1.2, (Z2 - Z1) / 1.2], aniso: 16 });
-    const boden = new THREE.Mesh(new THREE.PlaneGeometry(X2 - X1, Z2 - Z1), new THREE.MeshStandardMaterial({ map: bodenBild, roughness: 0.55, envMapIntensity: 0.6 }));
-    boden.rotation.x = -Math.PI / 2; boden.receiveShadow = true; boden.userData.einzeln = true;
-    k.szene.add(boden);
-    k.spiegelBoden(boden, 0.62);
-
-    // Wand: Sockelleiste, helle Fläche, oben das grüne Band des Ladens
-    const wandBild = k.bild('sup-wand', 32, 512, (c) => {
-        const y = (h) => 512 - h / H * 512;
-        c.fillStyle = '#f1ede3'; c.fillRect(0, 0, 32, 512);
-        c.fillStyle = '#3f8f5f'; c.fillRect(0, y(3.02), 32, y(2.56) - y(3.02));
-        c.fillStyle = '#2f7a4c'; c.fillRect(0, y(2.58), 32, 3);
-        c.fillStyle = '#e6e1d5'; c.fillRect(0, y(2.56) + 3, 32, 8);
-        c.fillStyle = '#8f949a'; c.fillRect(0, y(0.12), 32, 512 - y(0.12));
-    }, { kacheln: [1, 1] });
-    const wandMat = new THREE.MeshStandardMaterial({ map: wandBild, roughness: 0.92 });
-    // Wandstück von a nach b (am Boden), von y1 bis y2; sichtbar von rechts der Laufrichtung a → b
-    function wand(ax, az, bx, bz, y1 = 0, y2 = H) {
-        const l = Math.hypot(bx - ax, bz - az);
-        const g = new THREE.PlaneGeometry(l, y2 - y1);
-        const uv = g.attributes.uv;
-        for (let i = 0; i < uv.count; i++) uv.setY(i, (y1 + uv.getY(i) * (y2 - y1)) / H);
-        const n = netz(g, wandMat, (ax + bx) / 2, (y1 + y2) / 2, (az + bz) / 2);
-        n.rotation.y = Math.atan2(-(bz - az), bx - ax);
-        n.castShadow = false;
-        return n;
-    }
-    wand(X1, Z1, X2, Z1);                       // Norden
-    wand(X2, Z1, X2, Z2);                       // Osten
-    wand(X1, Z2, X1, Z1);                       // Westen
-    // Süden mit Eingang (x −3,3 … −0,7), Schaufenster (0,2 … 5,4) und Ausgang (5,9 … 8,5)
-    const TUER = 2.5;
-    [[X2, 8.5, 0, H], [8.5, 5.9, TUER, H], [5.9, 5.4, 0, H], [5.4, 0.2, 0, 0.9], [5.4, 0.2, 2.6, H], [0.2, -0.7, 0, H], [-0.7, -3.3, TUER, H], [-3.3, X1, 0, H]]
-        .forEach(([a, b, y1, y2]) => wand(a, Z2, b, Z2, y1, y2));
-    // Laibungen und Rahmen
-    const alu = stoff(0xb9bdc2, 0.35, 0.9);
-    [[-3.3, -0.7], [5.9, 8.5]].forEach(([a, b]) => {
-        [a, b].forEach(x => kiste(0.08, TUER, 0.24, alu, x, 0, Z2 + 0.1));
-        kiste(b - a, 0.08, 0.24, alu, (a + b) / 2, TUER - 0.04, Z2 + 0.1);
-        // Schiebetür aus Glas, zwei Flügel
-        [[a + 0.04, (a + b) / 2], [(a + b) / 2, b - 0.04]].forEach(([p, q]) => {
-            const gl = netz(new THREE.BoxGeometry(q - p - 0.03, TUER - 0.1, 0.012), S.glas, (p + q) / 2, (TUER - 0.1) / 2, Z2 + 0.1);
-            gl.castShadow = false; gl.userData.einzeln = true;
-            kiste(q - p, 0.05, 0.03, alu, (p + q) / 2, 0, Z2 + 0.1); kiste(0.035, TUER - 0.1, 0.03, alu, q - 0.02, 0, Z2 + 0.1); kiste(0.035, TUER - 0.1, 0.03, alu, p + 0.02, 0, Z2 + 0.1);
-        });
-    });
-    kiste(5.2, 0.06, 0.26, alu, 2.8, 0.9, Z2 + 0.1); kiste(5.2, 0.06, 0.24, alu, 2.8, 2.56, Z2 + 0.1);
-    [0.2, 1.93, 3.66, 5.4].forEach(x => kiste(0.06, 1.7, 0.24, alu, x, 0.9, Z2 + 0.1));
-    const fenster = netz(new THREE.BoxGeometry(5.2, 1.66, 0.012), S.glas, 2.8, 1.75, Z2 + 0.1); fenster.castShadow = false; fenster.userData.einzeln = true;
+    // ------------------------------------------------------------------ Aussicht und Glas (Boden, Wände, Decke, Schilder: Modell)
     // Draußen: die Galerie des GUM (gemaltes Bild hinter Glas), davor ein Stück Steinboden
     const galerie = k.bild('sup-galerie', 2048, 512, (c) => {
         const g = c.createLinearGradient(0, 0, 0, 512);
@@ -128,69 +62,32 @@ export default function (k) {
     }, { aniso: 4 });
     const draussen = netz(new THREE.PlaneGeometry(22, 5.5), new THREE.MeshBasicMaterial({ map: galerie, color: new THREE.Color(1.25, 1.2, 1.1) }), 2.5, 2.2, Z2 + 2.4);
     draussen.rotation.y = Math.PI; draussen.castShadow = false;
-    const stein = netz(new THREE.PlaneGeometry(22, 2.6), stoff(0xb9ae98, 0.8), 2.5, -0.01, Z2 + 1.25); stein.rotation.x = -Math.PI / 2; stein.castShadow = false;
+    const stein = netz(new THREE.PlaneGeometry(22, 2.6), new THREE.MeshBasicMaterial({ color: 0xcfc3aa }), 2.5, -0.01, Z2 + 1.25); stein.rotation.x = -PI / 2; stein.castShadow = false;
 
-    const deckeBild = k.bild('sup-decke', 128, 128, (c) => {
-        c.fillStyle = '#e9e8e3'; c.fillRect(0, 0, 128, 128);
-        for (let i = 0; i < 500; i++) { c.fillStyle = i % 2 ? '#d6d4cd' : '#f4f3ef'; c.fillRect(Math.random() * 128, Math.random() * 128, 1.5, 1.5); }
-        c.fillStyle = '#fbfbf9'; c.fillRect(0, 0, 128, 4); c.fillRect(0, 0, 4, 128);
-        c.fillStyle = '#c9c7c0'; c.fillRect(0, 4, 128, 1); c.fillRect(4, 0, 1, 128);
-    }, { kacheln: [(X2 - X1) / 0.6, (Z2 - Z1) / 0.6] });
-    const decke = netz(new THREE.PlaneGeometry(X2 - X1, Z2 - Z1), new THREE.MeshStandardMaterial({ map: deckeBild, roughness: 0.95 }), 0, H, 0);
-    decke.rotation.x = Math.PI / 2; decke.castShadow = false;
-    // Lichtfelder in der Decke (sie beleuchten den Raum über das Umgebungslicht)
-    const lichtfeld = new THREE.MeshBasicMaterial({ color: new THREE.Color(7.5, 7.4, 7.0) });
-    for (let x = -9.3; x <= 9.4; x += 3.1) for (let z = -6.3; z <= 6.4; z += 3.15) {
-        const p = netz(new THREE.BoxGeometry(0.58, 0.012, 1.18), lichtfeld, x, H - 0.008, z); p.castShadow = false; p.receiveShadow = false;
-    }
-    // Lüftungsgitter, Lautsprecher, Kamera
-    [[-6.2, -3.15], [3.1, 3.15], [6.2, -3.15]].forEach(([x, z]) => kiste(0.56, 0.02, 0.56, stoff(0xbfc2c4, 0.5, 0.4), x, H - 0.02, z).castShadow = false);
-    [[-1.5, 5.6], [8.6, 0.4]].forEach(([x, z]) => { const d = netz(new THREE.SphereGeometry(0.09, 14, 8, 0, 6.3, Math.PI / 2, Math.PI / 2), stoff(0x1a1a1c, 0.15, 0.4), x, H - 0.01, z); d.castShadow = false; });
-
-    const sonne = new THREE.DirectionalLight(0xfff4e6, 1.25);
-    sonne.position.set(3.5, 14, 4.5);
-    sonne.castShadow = true;
-    sonne.shadow.mapSize.set(2048, 2048);
-    sonne.shadow.bias = -0.0006; sonne.shadow.normalBias = 0.025; sonne.shadow.radius = 3;
-    Object.assign(sonne.shadow.camera, { left: -13, right: 13, top: 11, bottom: -11, near: 2, far: 26 });
-    k.szene.add(sonne, sonne.target);
-
-    // ------------------------------------------------------------------ Schilder
-    function tafel(text, farbe, w, h, px = 64, fg = '#ffffff') {
-        return k.bild(`sup-schild ${text} ${farbe}`, 512, Math.round(512 * h / w), (c, cw, ch) => {
-            c.fillStyle = farbe; c.fillRect(0, 0, cw, ch);
-            c.fillStyle = fg; c.textAlign = 'center'; c.textBaseline = 'middle';
-            let p = Math.min(px, ch * 0.62);
-            do { c.font = `800 ${p}px Manrope`; p -= 2; } while (c.measureText(text).width > cw - 44 && p > 12);
-            c.fillText(text, cw / 2, ch / 2 + 2);
-        });
-    }
-    // Abteilungsschild, von der Decke abgehängt, von vorn und hinten lesbar
-    function haengeschild(text, farbe, x, z, w = 2.1, y = 2.62) {
-        const mat = new THREE.MeshStandardMaterial({ map: tafel(text, farbe, w, 0.44), roughness: 0.6 });
-        const b = netz(new THREE.BoxGeometry(w, 0.44, 0.03), mat, x, y, z); b.castShadow = false;
-        [-w / 2 + 0.12, w / 2 - 0.12].forEach(d => { kiste(0.008, H - y - 0.22, 0.008, S.stahl, x + d, y + 0.22, z).castShadow = false; });
-    }
-    haengeschild('ОВОЩИ И ФРУКТЫ', '#3f8f5f', -7.9, 1.6, 2.5);
-    haengeschild('ПРОДУКТЫ', '#c8862f', -2.2, 2.9, 1.7);
-    haengeschild('МОЛОКО', '#2b5fa8', -3.6, -6.0, 1.5);
-    haengeschild('СЫРЫ И КОЛБАСЫ', '#b8392b', 6.8, -4.9, 2.5);
-    haengeschild('КАССА', '#1d3557', 6.5, 1.2, 1.4);
-    // Schrift auf dem grünen Band der Wände
-    function wandschrift(text, x, z, ry, w) {
-        const mat = new THREE.MeshStandardMaterial({ map: tafel(text, '#3f8f5f', w, 0.4, 56), roughness: 0.9 });
-        const p = netz(new THREE.PlaneGeometry(w, 0.4), mat, x, 2.79, z); p.rotation.y = ry; p.castShadow = false;
-    }
-    wandschrift('СВЕЖИЕ ОВОЩИ И ФРУКТЫ', X1 + 0.012, -0.5, Math.PI / 2, 5.2);
-    wandschrift('МОЛОЧНЫЕ ПРОДУКТЫ', -2.6, Z1 + 0.012, 0, 4.4);
-    wandschrift('СЫРЫ · КОЛБАСЫ · ДЕЛИКАТЕСЫ', 6.8, Z1 + 0.012, 0, 5.6);
-    wandschrift('СПАСИБО ЗА ПОКУПКУ!', X2 - 0.012, 3.4, -Math.PI / 2, 4.4);
-    wandschrift('ДОБРО ПОЖАЛОВАТЬ!', -6.6, Z2 - 0.012, Math.PI, 4.0);
-    // Leuchtschilder über den Türen
-    [['ВХОД', -2.0], ['ВЫХОД', 7.2]].forEach(([t, x]) => {
-        const p = netz(new THREE.BoxGeometry(0.9, 0.24, 0.05), new THREE.MeshBasicMaterial({ map: tafel(t, '#1f9a4e', 0.9, 0.24, 80), color: new THREE.Color(1.5, 1.5, 1.5) }), x, TUER + 0.2, Z2 - 0.03);
-        p.rotation.y = Math.PI; p.castShadow = false;
+    // Glas von Eingang, Schaufenster und Ausgang
+    const glas = new THREE.MeshBasicMaterial({ color: 0xeaf6fb, transparent: true, opacity: 0.1, depthWrite: false });
+    [[-3.3, -0.7, 0.02, 2.45], [0.2, 5.4, 0.9, 2.6], [5.9, 8.5, 0.02, 2.45]].forEach(([a, b, u, o]) => {
+        const s = netz(new THREE.PlaneGeometry(b - a, o - u), glas, (a + b) / 2, (u + o) / 2, Z2 + 0.05); s.rotation.y = PI; s.castShadow = false;
     });
+    // Klickflächen der Halle (Lagen: werkzeuge/markt_blender/t_markthalle.py)
+    zone('stena', [X1, 0, Z1, X2, H, Z1 + 0.02], [X1, 0, Z2 - 0.02, X2, H, Z2], [X1, 0, Z1, X1 + 0.02, H, Z2], [X2 - 0.02, 0, Z1, X2, H, Z2]);
+    zone('potolok', [X1, 3.41, Z1, X2, H, Z2]);
+    zone('plintus', [1.42, 0, Z1, 3.57, 0.14, Z1 + 0.04], [X2 - 0.04, 0, Z1, X2, 0.14, Z2], [X1, 0, 5.12, X1 + 0.04, 0.14, Z2], [X1, 0, Z2 - 0.04, -3.38, 0.14, Z2],
+        [-0.62, 0, Z2 - 0.04, 5.82, 0.14, Z2], [8.58, 0, Z2 - 0.04, X2, 0.14, Z2]);
+    zone('dver', [-3.38, 0, 7.95, -0.62, 2.54, 8.09], [5.82, 0, 7.95, 8.58, 2.54, 8.09]);
+    zone('vkhod', [-2.55, 2.56, 7.9, -1.45, 2.88, 8]);
+    zone('vykhod', [6.65, 2.56, 7.9, 7.75, 2.88, 8]);
+    zone('okno', [0.08, 0.86, 7.87, 5.52, 2.67, 8.09]);
+    zone('vyveska', [-9.17, 2.38, 1.56, -6.63, 2.86, 1.64], [-3.07, 2.38, 2.86, -1.33, 2.86, 2.94], [-4.37, 2.38, -6.04, -2.83, 2.86, -5.96], [5.53, 2.38, -4.94, 8.07, 2.86, -4.86],
+        [5.78, 2.38, 1.16, 7.22, 2.86, 1.24], [X1, 2.58, -3.11, X1 + 0.04, 3.0, 2.11], [-4.81, 2.58, Z1, -0.39, 3.0, Z1 + 0.04], [3.99, 2.58, Z1, 9.61, 3.0, Z1 + 0.04],
+        [X2 - 0.04, 2.58, 1.19, X2, 3.0, 5.61], [-8.61, 2.58, Z2 - 0.04, -4.59, 3.0, Z2], [1.1, 1.75, 3.08, 2.1, 2.05, 3.11]);
+    zone('plakat', [10.94, 1.26, -4.53, X2, 2.5, -3.57], [10.94, 1.26, -1.38, X2, 2.5, -0.42], [-7.08, 1.26, 7.94, -6.12, 2.5, Z2]);
+    [[10.55, 7.55], [-10.55, 7.55], [10.55, -7.55], [-10.55, -7.55]].forEach(([x, z]) => {
+        zone('rastenie', [x - 0.34, 0, z - 0.34, x + 0.34, 1.75, z + 0.34]); k.hindernis(x - 0.3, z - 0.3, x + 0.3, z + 0.3);
+    });
+    LAMPEN.forEach(([x, z]) => zone('lampa', [x - 0.2, 2.84, z - 0.2, x + 0.2, 3.42, z + 0.2]));
+    zone('ventilyatsiya', [-6.44, 3.39, -3.11, -5.86, 3.5, -2.59], [2.86, 3.39, 2.69, 3.44, 3.5, 3.21], [6.86, 3.39, -3.11, 7.44, 3.5, -2.59]);
+    zone('gromkogovoritel', [-1.66, 3.39, 5.44, -1.34, 3.5, 5.76], [8.44, 3.39, 0.29, 8.76, 3.5, 0.61]);
 
     // ------------------------------------------------------------------ Ware in die Fächer
     // sorten: was nebeneinander im Fach steht (teilt die Länge gleichmäßig)
@@ -238,7 +135,8 @@ export default function (k) {
     [A, B].forEach(g => {
         // knapp vor der Sperre des Regals (± 0,52), aber hinter den Flächen der Ware (± 0,53) – sonst
         // verdeckt die Sperre das Regal von beiden Seiten
-        k.hotspot('hs-polka', quader(g.x - 0.525, 0, g.z1 - 0.045, g.x + 0.525, 1.905, g.z2), [-2.2, -1]);
+        k.hotspot('hs-polka', quader(g.x - 0.525, 0, g.z1 - 0.045, g.x + 0.525, 1.98, g.z2), [-2.2, -1]);
+        k.hotspot('hs-polka', quader(g.x - 0.5, 0, g.z2, g.x + 0.5, 1.98, g.z2 + 0.485));      // Kopfregal rund um die Ware
     });
     const kopfBox = (g, y1, y2) => quader(g.x - 0.5, y1, g.z2, g.x + 0.5, y2, g.z2 + 0.53);
     k.hotspot('hs-sok', kopfBox(A, 0.13, 0.82), [-3.7, 5.6]);
@@ -258,8 +156,7 @@ export default function (k) {
             }
         }
     });
-    netz(new THREE.BoxGeometry(1.0, 0.26, 0.03), new THREE.MeshStandardMaterial({ map: tafel('ХЛЕБ', '#6a4420', 1.0, 0.26, 90, '#fbeccc'), roughness: 0.7 }), 1.6, 1.9, 2.5).castShadow = false;
-    k.hotspot('hs-khleb', quader(0.9, 0.3, 2.47, 2.3, 2.04, 3.09), [1.6, 5.4]);
+    k.hotspot('hs-khleb', quader(0.83, 0, 2.43, 2.37, 2.13, 3.1), [1.6, 5.4]);
 
     // Kühlregal an der Nordwand: vier Einheiten
     const kuehl = M.kuehlregal(-6.6, 1.4, Z1);
@@ -295,7 +192,7 @@ export default function (k) {
             }
             k.zone(name(sorte), quader(t.x1 + 0.06, 0.38, z1, t.x2 - 0.06, 0.8, z2));
         });
-        k.zone(name('truhe'), quader(t.x1, 0, t.z1, t.x2, 0.79, t.z2));
+        k.zone('truhe', quader(t.x1, 0, t.z1, t.x2, 0.79, t.z2));
     });
 
     // ------------------------------------------------------------------ Obst und Gemüse
@@ -334,16 +231,14 @@ export default function (k) {
             else if (name(p.sorte)) k.zone(name(p.sorte), b);
         });
     });
-    k.sperre(quader(X1, 0, -6.1, X1 + 1.0, 0.46, 5.1));
+    zone('yashchik', [X1, 0, -6.12, X1 + 1.0, 0.46, 5.12]);
+    zone('tsennik', ...[-3.5, -0.25].map(z => [X1 + 0.02, 1.58, z - 0.26, X1 + 0.26, 1.86, z + 0.26]), ...[5.45, 6.7, 7.8].map(x => [x - 0.14, 1.1, -6.14, x + 0.14, 1.24, -5.5]));
     // Wassermelonen in einer großen Holzkiste
     {
         const [x, z] = [-9.2, 6.6];
-        kiste(1.3, 0.12, 1.1, S.dunkel, x, 0, z);
-        [[1.3, 0.03, 0, 0.535], [1.3, 0.03, 0, -0.535], [0.03, 1.04, 0.635, 0], [0.03, 1.04, -0.635, 0]].forEach(([w, d, dx, dz]) => kiste(w, 0.5, d, S.holz, x + dx, 0.12, z + dz));
         W.haufen('melone', M.lage(x, 0.14, z, 0, 0), 1.2, 1.0, { lagen: 2, rund: false, streu: 0.1 });
-        M.kreideschild('АРБУЗЫ', '29 ₽/кг', x, 0.82, z - 0.56, Math.PI, 0.4);
         k.hindernis(x - 0.67, z - 0.57, x + 0.67, z + 0.57);
-        k.zone(name('melone'), quader(x - 0.66, 0, z - 0.56, x + 0.66, 0.9, z + 0.56));
+        k.zone('melone', quader(x - 0.66, 0, z - 0.56, x + 0.66, 0.9, z + 0.56));
     }
 
     // ------------------------------------------------------------------ Theke
@@ -378,46 +273,43 @@ export default function (k) {
     [[7.58, -0.14, 0.2], [8.0, -0.16, -0.15], [7.62, 0.14, Math.PI - 0.3], [8.02, 0.15, Math.PI + 0.2]].forEach(([x, t, ry]) => {
         aufDeck('schinken', x, t, ry); aufDeck('schinkenschnitt', x + 0.1 * Math.cos(ry), t - 0.1 * Math.sin(ry), ry);
     });
-    // Schilder auf Stäben, über der Ware – hinter den Käselaiben sah man sie nicht
-    [['СЫР', '1200 ₽/кг', 5.45], ['КОЛБАСА', '800 ₽/кг', 6.7], ['ВЕТЧИНА', '1000 ₽/кг', 7.8]].forEach(([n, p, x]) => {
-        M.kreideschild(n, p, x, 1.17, th.zv - 0.62, 0, 0.26);
-        kiste(0.008, 0.22, 0.008, S.stahl, x, 0.89, th.zv - 0.63).castShadow = false;
-    });
     k.hotspot('hs-syr', quader(4.86, 0.86, th.zv - 0.74, 6.14, 1.28, th.zv - 0.02), [5.6, -3.4]);
     k.hotspot('hs-kolbasa', quader(6.2, 0.86, th.zv - 0.74, 7.28, 1.28, th.zv - 0.02), [6.7, -3.4]);
     k.hotspot('hs-vetchina', quader(7.36, 0.86, th.zv - 0.74, 8.24, 1.28, th.zv - 0.02), [7.7, -3.4]);
     // Sperre: der Unterbau ganz, die Vitrine darüber nur knapp hinter und unter den Flächen der Ware –
     // eine Sperre bis 1,3 m und bis zur Vorderkante lag vor ihnen und schluckte jeden Tipp auf Käse, Wurst und Schinken
-    k.sperre(quader(th.x1, 0, th.zh, th.x2, 0.86, th.zv));
-    k.sperre(quader(th.x1, 0.86, th.zh, th.x2, 1.27, th.zv - 0.03));
+    // Theke und Arbeitswand (Lagen: werkzeuge/markt_blender/t_tresen.py). Die Vitrine darüber nur knapp hinter und unter den Flächen der Ware,
+    // sonst läge sie vor ihnen und schluckte jeden Tipp auf Käse, Wurst und Schinken.
+    zone('prilavok', [3.88, 0, -6.5, 9.73, 0.86, -5.445], [3.88, 0.86, -6.5, 9.73, 1.27, -5.53], [3.87, 0, -8, 9.73, 0.9, -7.46], [6.0, 0, -7.32, 7.2, 0.1, -6.52]);
+    zone('olivki', [4.06, 0.86, -6.12, 4.76, 1.28, -5.52]);
+    zone('nozh', [8.42, 0.86, -5.94, 8.94, 1.28, -5.52], [7.44, 0.9, -7.88, 7.66, 1.22, -7.68]);
+    zone('tarelki', [9.1, 0.86, -5.95, 9.45, 1.28, -5.52]);
+    zone('banka', [4.0, 1.27, -8, 5.55, 1.65, -7.8], [9.2, 1.27, -8, 9.88, 1.62, -7.8]);
+    zone('doska', [4.17, 0.9, -7.98, 4.53, 1.27, -7.82], [5.74, 0.9, -7.98, 6.27, 1.45, -7.82]);
+    zone('bumaga', [7.87, 0.9, -7.85, 8.43, 1.08, -7.68]);
+    zone('slayser', [8.66, 0.9, -7.91, 9.15, 1.33, -7.5]);
+    zone('kolbaski', [3.98, 1.74, -7.99, 9.62, 2.18, -7.7]);
+    zone('plitka', [3.57, 0, -8, 10.03, 2.54, -7.94]);
     M.waage(8.72, 1.32, th.zh + 0.28);
     k.hotspot('hs-vesy', quader(8.52, 1.3, th.zh + 0.08, 9.08, 1.84, th.zh + 0.46), [8.5, -3.4]);
-    // hinter der Theke: geflieste Wand, Arbeitsplatte, Würste an der Stange
-    const fliesen = k.bild('sup-fliesen', 128, 128, (c) => {
-        c.fillStyle = '#f6f6f2'; c.fillRect(0, 0, 128, 128);
-        c.strokeStyle = '#cfd2d0'; c.lineWidth = 3; c.strokeRect(0, 0, 128, 128); c.beginPath(); c.moveTo(64, 0); c.lineTo(64, 128); c.stroke();
-    }, { kacheln: [6.4 / 0.3, 2.5 / 0.15] });
-    netz(new THREE.PlaneGeometry(6.4, 2.5), new THREE.MeshStandardMaterial({ map: fliesen, roughness: 0.25 }), 6.8, 1.25, Z1 + 0.014).castShadow = false;
-    kiste(5.8, 0.9, 0.5, S.stahl, 6.8, 0, Z1 + 0.27);
-    kiste(5.6, 0.02, 0.025, S.chrom, 6.8, 2.12, Z1 + 0.2).castShadow = false;
+    // hinter der Theke: Würste an der Stange
     for (let i = 0; i < 16; i++) W.lege('salami', { x: 4.4 + i * 0.3 + (i % 2) * 0.05, y: 1.95, z: Z1 + 0.2, rz: Math.PI / 2, ry: i });
-    kiste(0.42, 0.3, 0.34, S.stahl, 8.9, 0.9, Z1 + 0.28);
-    const messer = netz(new THREE.CylinderGeometry(0.14, 0.14, 0.012, 24), S.chrom, 8.84, 1.16, Z1 + 0.47); messer.rotation.x = Math.PI / 2;
     const verk = M.mensch({ x: 6.6, z: th.zh - 0.42, podest: 0.1, frau: true, oben: 0xffffff, kragen: 0xb8392b, schuerze: 0xfafafa, haar: 0x8a4a2a, brauen: '#6a3a1e', muetze: 0xffffff, arme: 'vor', hose: 0x3a3a42 });
-    kiste(1.2, 0.1, 0.8, S.dunkel, 6.6, 0, th.zh - 0.42);
     k.hotspot('hs-prodavshchitsa', quader(6.28, 1.3, th.zh - 0.62, 6.92, 1.98, th.zh - 0.2), [6.6, -3.4]);
 
     // ------------------------------------------------------------------ Kasse
     const ka = M.kasse(6.7, 7.5, 1.6, 5.4, true);
     M.kasse(8.9, 9.7, 1.6, 5.4, false);
-    kiste(0.05, 1.15, 2.6, S.hellgrau, 8.62, 0, 3.7);
-    M.stuhl(8.05, 3.75, -Math.PI / 2);
     const kassierer = M.mensch({ x: 8.02, z: 3.75, ry: -Math.PI / 2, sitzt: true, oben: 0x3f8f5f, aermel: 0xf4f4f0, haar: 0x221a16, brauen: '#221a16', hautFarbe: '#e2b48e', haut: 0xe2b48e, arme: 'vor', schild: true });
     k.hindernis(6.7, 1.6, 9.7, 5.4);
     ka.kram.forEach((fa, i) => fuelle(fa, i === 1 ? ['batonchik', 'zhvachka'] : ['zhvachka', 'batonchik'], { reihen: 2 }));
     k.hotspot('hs-kassa', quader(6.66, 0, 1.56, 7.54, 0.93, 5.44), [5.9, 3.6]);
-    // Bildschirm und Preisanzeige (stehen bei zs + 0,5 – die Fläche lag vorher unsichtbar vor dem Kassierer)
-    k.hotspot('hs-kassa', quader(7.36, 0.9, ka.zs + 0.28, 7.52, 1.6, ka.zs + 0.72));
+    k.hotspot('hs-kassa', quader(8.86, 0, 1.56, 9.74, 0.93, 5.44));                                     // die geschlossene Kasse daneben
+    zone('ekran', [7.3, 0.9, ka.zs + 0.26, 7.52, 1.62, ka.zs + 0.74], [9.5, 0.9, ka.zs + 0.26, 9.72, 1.62, ka.zs + 0.74]);
+    zone('lenta', [6.76, 0.88, 1.72, 7.44, 0.95, 3.5], [8.96, 0.88, 1.72, 9.64, 0.95, 3.5]);
+    zone('terminal', [6.68, 0.93, ka.zs + 0.3, 6.92, 1.24, ka.zs + 0.56], [8.88, 0.93, ka.zs + 0.3, 9.12, 1.24, ka.zs + 0.56]);
+    zone('peregorodka', [8.57, 0, 2.38, 8.67, 1.2, 5.02]);
+    zone('stul', [7.75, 0, 3.45, 8.35, 1.05, 4.05]);
     k.hotspot('hs-kassir', quader(7.72, 0.5, 3.45, 8.32, 1.48, 4.05), [5.9, 3.8]);
     k.hotspot('hs-paket', M.tueten(7.1, 5.62), [5.9, 5.2]);
     k.hindernis(6.85, 5.4, 7.35, 5.9);
@@ -437,8 +329,10 @@ export default function (k) {
     const oma = M.mensch({ x: -8.9, z: -3.9, ry: -Math.PI / 2, frau: true, tuch: 0x9a2f3a, oben: 0x5a6a8a, hose: 0x3a3a42, hautFarbe: '#e6b99a', brauen: '#8a7a6a', arme: 'vor' });
     M.korb(-9.18, 0.86, -3.9, 0, k.szene, true);
     k.hindernis(-9.2, -4.2, -8.6, -3.6);
+    zone('pokupatelnitsa', [-9.12, 0, -4.18, -8.62, 1.72, -3.62]);
     const mann = M.mensch({ x: 0.5, z: -6.55, ry: Math.PI, oben: 0x2f4a6a, hose: 0x2a2a30, haar: 0x3a2a1e, hautFarbe: '#dcae8a', haut: 0xdcae8a, brauen: '#3a2a1e', arme: 'unten' });
     k.hindernis(0.2, -6.85, 0.8, -6.25);
+    zone('pokupatel', [0.24, 0, -6.8, 0.76, 1.8, -6.3]);
 
     // Mitarbeiter, die man fragen kann, wo etwas steht (grüne Weste, Namensschild). Texte: inhalt.auskunft.
     // Sie stehen so, dass sie weder einen Weg noch den Blick vom Tipp-Standplatz auf ein Wort verstellen.
@@ -452,7 +346,6 @@ export default function (k) {
         return Object.assign(p, { stimme: o.stimme });
     });
 
-    M.tafelnFertig();       // erst jetzt: vorher fehlten die Schilder der Theke im Bild (sie blieben schwarz)
     const anzahl = W.einraeumen();
 
     // ------------------------------------------------------------------ Wege (Punkte, über die man um die Regale geht)
@@ -521,7 +414,8 @@ export default function (k) {
     return {
         anzahl,
         start: { x: -1.9, z: 7.0, dreh: -0.1, neig: -0.04 },
-        umgebungVon: [1.4, 1.9, 4.6],
+        umgebungVon: [1.4, 1.9, 4.6], umgebungStaerke: 1.6,
+        boden: 'pol',
         orte: [
             { ru: 'О́вощи и фру́кты', de: 'Obst und Gemüse', x: -7.3, z: 0.75, dreh: Math.PI / 2, neig: -0.2 },
             { ru: 'Проду́кты', de: 'Lebensmittel', x: -1.9, z: 7.0, dreh: -0.1, neig: -0.04 },
@@ -535,20 +429,13 @@ export default function (k) {
         },
         figuren: { prodavshchitsa: verk.kopfPunkt, kassir: kassierer.kopfPunkt },
         auskunft: helfer,
-        // Köpfe drehen sich zum Kunden, wenn er in der Nähe ist
         jedesBild(dt, _zeit, s) {
-            leute.forEach(p => {
-                const dx = s.x - p.x, dz = s.z - p.z, nah = Math.hypot(dx, dz) < 5.5;
-                let ziel = nah ? Math.atan2(dx, dz) - p.ry : 0;
-                while (ziel > Math.PI) ziel -= Math.PI * 2;
-                while (ziel < -Math.PI) ziel += Math.PI * 2;
-                ziel = Math.abs(ziel) > 1.7 ? 0 : Math.max(-1.05, Math.min(1.05, ziel));
-                p.kopf.rotation.y += (ziel - p.kopf.rotation.y) * Math.min(1, dt * 4);
-            });
+            M.schaut(leute, dt, s);
         },
         korb,
         aktion(name, daten) { if (name === 'scannen') scannen(daten || {}); },
         stufe(name) { hand.visible = name === 'einkaufen'; if (name !== 'einkaufen') imKorb.clear(); band.clear(); },
+        fertig() { const kasten = [[X1, 0, Z1], [X2, H, Z2]]; modelle.spiegelungen({ markt_halle: [0.9, 1.6, 1.0], markt_regale: [-2.2, 1.6, -1.0], markt_tresen: [5.4, 1.5, 0.2] }, { weit: 30, kasten: { markt_halle: kasten, markt_regale: kasten, markt_tresen: kasten } }); },
         teile: { ka, meinWagen, W, M },
     };
 }

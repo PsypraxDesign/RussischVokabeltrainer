@@ -28,7 +28,7 @@
                 // Bezahlart würfelt der Baustein aus, wenn der Dialog danach fragt
                 if (d.zahlarten) auftrag.zahlart = Math.random() < 0.5 ? 'bar' : 'karte';
                 bestellt = []; hinweise = 0; zahlart = null;
-                ctx.svg.querySelectorAll('.aufgetischt').forEach(e => e.classList.remove('da'));
+                ctx.svg.querySelectorAll('.aufgetischt').forEach(e => e.classList.remove('da')); if (ctx.raum3d) ctx.raum3d.aktion('abraeumen');
                 const mitDe = !!ctx.stand.uebersetzung;
                 ctx.tafel.innerHTML = `
                   <header class="tafel-kopf">
@@ -60,6 +60,7 @@
                   <span class="zeile-de">${G.esc(de || '')}</span>`;
                 div.querySelector('.zeile-ru').addEventListener('click', () => ctx.sage(ru, stimmeVon(sprecher)));
                 G.satz(div.querySelector('.zeile-ru'), ru, { anker: div.querySelector('.zeile-text'), stimme: stimmeVon(sprecher), de });
+                div.querySelector('.zeile-ru').after(G.hoerKnopf(ru, stimmeVon(sprecher)));
                 const hilfeKnopf = div.querySelector('.zeile-hilfe');
                 if (hilfeKnopf) hilfeKnopf.addEventListener('click', () => div.classList.toggle('offen'));
                 q('#gespraech').appendChild(div);
@@ -129,6 +130,7 @@
                     const m = menue.find(x => x.id === id);
                     const el = m && m.auf_dem_tisch && ctx.svg.getElementById(m.auf_dem_tisch);
                     if (el) el.classList.add('da');
+                    if (ctx.raum3d) ctx.raum3d.aktion('auftischen', { id });
                     await G.pause(450);
                 }
                 await G.pause(500);
@@ -230,7 +232,7 @@
                 laufend = false;
                 ctx.tafel.classList.remove('beim-zahlen');
                 ctx.blaseWeg();
-                ctx.svg.querySelectorAll('.aufgetischt').forEach(e => e.classList.remove('da'));
+                ctx.svg.querySelectorAll('.aufgetischt').forEach(e => e.classList.remove('da')); if (ctx.raum3d) ctx.raum3d.aktion('abraeumen');
             };
         }
     };

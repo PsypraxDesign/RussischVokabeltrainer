@@ -67,6 +67,7 @@
     };
     KU.kopf = (titelRu, titelDe, rechts = '') => `<div class="ku-leiste"><button class="ku-zurueck" type="button" title="Zurück zur Übersicht">← Übersicht</button>
         <div class="ku-titel"><span class="ru">${esc(titelRu)}</span><small>${esc(titelDe)}</small></div><span class="ku-zaehler">${rechts}</span></div>`;
+    KU.hoerKnopf = (text) => G.hoerKnopf(text, STIMME);       // 🔊 in Weras Sprechblasen
     KU.sprich = (ctx, text) => { try { return ctx.sage(text, STIMME); } catch (e) { return Promise.resolve(); } };
     KU.vorab = (text) => { try { Stimmen.vorabladen(text); } catch (e) { /* ohne Vorladen */ } };
 
@@ -281,7 +282,7 @@
                 T.innerHTML = `<div class="vk vk-menue">
                   <header class="tafel-kopf"><h2>${esc(V.titel)}</h2><p>${esc(V.text)}</p></header>
                   <div class="vk-vera"><div class="vk-vera-bild">${KU.vera()}</div>
-                    <div class="vk-blase"><span class="ru" id="vk-gruss"></span><button class="vk-hoer" type="button" title="Anhören">🔊</button></div>
+                    <div class="vk-blase"><span class="ru" id="vk-gruss"></span></div>
                     <div class="gram-box" id="vk-gruss-box" hidden></div></div>
                   <div class="vk-brett">${V.formen.map(f => `
                     <button class="vk-teller" type="button" data-id="${f.id}" title="${esc(f.text)}">
@@ -293,7 +294,7 @@
                 </div>`;
                 const g = T.querySelector('#vk-gruss');
                 G.satz(g, V.vera.ru, { box: T.querySelector('#vk-gruss-box'), de: V.vera.de });
-                T.querySelector('.vk-hoer').addEventListener('click', () => KU.sprich(ctx, V.vera.ru));
+                g.after(KU.hoerKnopf(V.vera.ru));
                 T.querySelectorAll('.vk-teller').forEach(b => b.addEventListener('click', () => oeffne(V.formen.find(f => f.id === b.dataset.id))));
                 const n = T.querySelector('#vk-naechste');
                 if (n) n.addEventListener('click', () => ctx.zuStufe(nx.id));
@@ -501,6 +502,8 @@
                        <div class="knopf-reihe"><button class="knopf-haupt" id="vk-weiter" type="button">${i + 1 >= gerichte.length ? 'Ergebnis' : 'Weiter'} <span>→</span></button></div>`;
                     G.satz(rm.querySelector('#vk-fertig'), ru, { box: G.gramBox(rm), de });
                     G.satz(rm.querySelector('#vk-react'), g.reaktion.ru, { box: G.gramBox(rm), de: g.reaktion.de });
+                    rm.querySelector('#vk-react').after(KU.hoerKnopf(g.reaktion.ru));
+                    rm.querySelector('#vk-fertig').after(KU.hoerKnopf(ru));
                     rm.querySelector('#vk-weiter').addEventListener('click', () => { i++; if (i >= gerichte.length) ende(); else gericht(); });
                     KU.laune(ctx, 'froh');
                     if (/^(borshch|shchi|okroshka|pelmeni|bliny|syrniki|olivye|vinegret|kotlety|kasha|pirozhki|kompot)$/.test(g.id)) KU.aktion(ctx, 'servieren', { id: g.id });

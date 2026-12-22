@@ -11,6 +11,11 @@
 // Im 3D-Raum (plan.aktion): 'leinwand' (canvas | null), 'bild' (neues Bild auf dem Canvas), 'saal' {dunkel},
 //   'gesehen' [ids], 'platz' → Standplatz vor der Leinwand; Plakate melden sich als Ziel „ziel-film-<id>“.
 
+// Fernsehen im Wohnhaus (kino.art: 'tv'): derselbe Baustein, aber Sendungen mit Uhrzeit statt Jahr, Senderbild statt Startband,
+//   Gespräche mit mehreren Stimmen. Szene zusätzlich: wer? {ru, de} (Name vor dem Untertitel), stimme? ('weiblich' | 'maennlich'),
+//   bild? (gemalte Szene, wenn mehrere Sätze im selben Bild spielen – die Zeit läuft dann durch). Die Malfunktion bekommt als
+//   drittes die Szene: male(c, t, szene). Ein Film darf titel(c, t) und schluss(c, t) selbst malen; film.farbe färbt das Titelbild.
+
 (function () {
     const G = Gorod;
     const B = 1024, H = 576;
@@ -47,6 +52,27 @@
         zeile(c, film.de, 368, 28, '#cdbfa9', '600 #px Manrope');
         c.globalAlpha = 1;
     }
+    function senderbild(c, t) {                     // Fernseher geht an: Rauschen, dann Farbbalken
+        if (t < 0.45) {
+            let s = 1 + Math.floor(t * 24) * 7919;
+            c.fillStyle = '#15171a'; c.fillRect(0, 0, B, H);
+            for (let i = 0; i < 900; i++) { s = (s * 16807) % 2147483647; const x = s % B; s = (s * 16807) % 2147483647; c.fillStyle = s % 3 ? '#8d949b' : '#e6e9ec'; c.fillRect(x, s % H, 14, 4); }
+            return;
+        }
+        ['#e9e9e4', '#dccb3a', '#35b7c4', '#3aa757', '#b54aa6', '#c23b32', '#2f58b8'].forEach((f, i) => { c.fillStyle = f; c.fillRect(i * B / 7, 0, B / 7 + 1, H * 0.72); });
+        c.fillStyle = '#17191d'; c.fillRect(0, H * 0.72, B, H * 0.28);
+        zeile(c, 'ТВ «ГОРОД»', H * 0.86, 64, '#f3ead9', '800 #px Manrope');
+    }
+    function tvTitel(c, t, film) {
+        const auf = Math.min(1, t / 0.8), sanft = 1 - (1 - auf) * (1 - auf), farbe = film.farbe || '#2b5fa8';
+        c.fillStyle = '#10151d'; c.fillRect(0, 0, B, H);
+        c.save(); c.globalAlpha = 0.9; c.fillStyle = farbe; c.beginPath(); c.moveTo(0, H * 0.2); c.lineTo(B * sanft, H * 0.12); c.lineTo(B * sanft, H * 0.8); c.lineTo(0, H * 0.88); c.fill(); c.restore();
+        c.globalAlpha = sanft;
+        zeile(c, film.jahr, 190, 54, '#ffe6a8', '800 #px Manrope');
+        zeile(c, ohneAkzent(film.ru), 290, 84, '#ffffff', '800 #px "Playfair Display"');
+        zeile(c, film.de, 374, 30, '#f3ead9', '600 #px Manrope');
+        c.globalAlpha = 1;
+    }
     function schluss(c, t) {
         c.fillStyle = '#17100e'; c.fillRect(0, 0, B, H);
         c.globalAlpha = Math.min(1, t / 0.7);
@@ -56,13 +82,13 @@
 
     // ---------------- Untertitelband ----------------
     // Wahl Русский/Deutsch gilt für alle Filme und wird im Spielstand gemerkt; ab Werk beides.
-    function untertitel(tat) {
+    function untertitel(tat, wort = { eng: 'Saal', lang: 'Zurück in den Saal' }) {
         const el = document.createElement('div');
         el.className = 'kn-band';
         el.hidden = true;
         el.innerHTML = `
           <div class="gram-box kn-gram" hidden></div>
-          <div class="kn-text"><span class="ru"></span><span class="de"></span></div>
+          <div class="kn-text"><span class="kn-wer" hidden></span><span class="ru"></span><span class="de"></span></div>
           <div class="kn-leiste">
             <button type="button" data-tat="zurueck" title="Vorige Szene">⏮</button>
             <button type="button" data-tat="pause" class="kn-pause" title="Anhalten">⏸</button>
@@ -104,6 +130,7 @@
                 G.satz(ru, s.ru, { box: q('.kn-gram'), de: s.de });
                 q('.kn-gram').hidden = true;
                 q('.kn-text .de').textContent = s.de;
+                q('.kn-wer').hidden = !s.wer; q('.kn-wer').textContent = s.wer ? s.wer.ru : ''; q('.kn-wer').title = s.wer ? s.wer.de : '';
                 zeichne();
                 const t = q('.kn-text'); t.classList.remove('auf'); void t.offsetWidth; t.classList.add('auf');
             },
@@ -115,7 +142,7 @@
                 if (l.childElementCount !== n) l.innerHTML = '<i><b></b></i>'.repeat(n);
                 [...l.children].forEach((x, k) => { x.firstChild.style.transform = `scaleX(${k < i ? 1 : k === i ? f : 0})`; });
             },
-            gross(an) { const k = q('[data-tat="gross"]'); k.classList.toggle('an', an); k.title = an ? 'Zurück in den Saal' : 'Großes Bild'; q('.kn-wort').textContent = an ? 'Saal' : 'Groß'; },
+            gross(an) { const k = q('[data-tat="gross"]'); k.classList.toggle('an', an); k.title = an ? wort.lang : 'Großes Bild'; q('.kn-wort').textContent = an ? wort.eng : 'Groß'; },
         };
     }
 
@@ -123,7 +150,10 @@
     Gorod.bausteine.kino = {
         ziele: true,            // Plakate im Saal sind Auftrags-Ziele („ziel-film-<id>“)
         start(ctx) {
-            const kino = ctx.inhalt.kino, raum = ctx.raum3d;
+            const kino = ctx.inhalt.kino, raum = ctx.raum3d, urok = kino.art === 'urok', tv = urok || kino.art === 'tv';
+            const W = urok ? { viele: 'Alle Stunden', zaehler: 'Stunden mitgemacht', fragen: 'Fragen zur Stunde', kaputt: 'Diese Stunde fällt gerade aus.', gleich: 'Die Stunde beginnt gleich mit dieser Szene.', alle: 'Du hast alle Stunden mitgemacht!', info: 'Erklärung' }
+                : tv ? { viele: 'Alle Sendungen', zaehler: 'Sendungen gesehen', fragen: 'Fragen zur Sendung', kaputt: 'Diese Sendung lässt sich gerade nicht abspielen.', gleich: 'Die Sendung beginnt gleich mit dieser Szene.', alle: 'Du hast das ganze Programm gesehen!', info: 'Dazu' }
+                : { viele: 'Alle Filme', zaehler: 'Filmen gesehen', fragen: 'Fragen zum Film', kaputt: 'Dieser Film lässt sich gerade nicht abspielen.', gleich: 'Der Film beginnt gleich mit dieser Szene.', alle: 'Du hast alle Filme gesehen – über tausend Jahre Geschichte!', info: 'Hintergrund' };
             const q = (s) => ctx.tafel.querySelector(s);
             const stand = () => (ctx.stand.kino = ctx.stand.kino || {});      // { <film>: {gesehen, sterne} }
             const gesehenIds = () => kino.filme.filter(f => (stand()[f.id] || {}).gesehen).map(f => f.id);
@@ -134,7 +164,7 @@
             const c = leinwand.getContext('2d');
             const letztes = document.createElement('canvas'); letztes.width = B; letztes.height = H;      // für die Überblendung
             const flaeche = document.createElement('div'); flaeche.className = 'kn-flaeche'; flaeche.hidden = true;
-            const band = untertitel((was) => bedienen(was));
+            const band = untertitel((was) => bedienen(was), urok ? { eng: 'Klasse', lang: 'Zurück in die Klasse' } : tv ? { eng: 'Zimmer', lang: 'Zurück ins Zimmer' } : undefined);
             ctx.buehne.append(flaeche, band.el);
             const voll = document.createElement('div'); voll.className = 'kn-voll'; voll.hidden = true;
             document.body.appendChild(voll);
@@ -166,7 +196,7 @@
                 ctx.tafel.innerHTML = `
                   <header class="tafel-kopf">
                     <h2>${G.esc(kino.titel)}</h2>
-                    <p>${G.esc(kino.titel_de)}: ${kino.filme.length} kurze Filme von der Kiewer Rus bis heute.${raum ? ' Wähle hier oder tippe im Saal auf ein Plakat.' : ''}</p>
+                    <p>${G.esc(kino.titel_de)}: ${kino.text ? G.esc(kino.text) : `${kino.filme.length} kurze Filme von der Kiewer Rus bis heute.${raum ? ' Wähle hier oder tippe im Saal auf ein Plakat.' : ''}`}</p>
                   </header>
                   <button class="knopf-haupt kn-start" id="kn-start"><b class="kn-dreieck">▶</b><b class="kn-start-text">${G.esc(naechster.jahr)} · <i class="ru">${G.esc(naechster.ru)}</i></b></button>
                   <ol class="kn-programm">${kino.filme.map(f => `
@@ -175,7 +205,7 @@
                       <span class="kn-titel"><span class="ru">${G.esc(f.ru)}</span><span class="de">${G.esc(f.de)}</span></span>
                       <span class="kn-stand">${gesehen.has(f.id) ? sternchen((stand()[f.id] || {}).sterne) : '▶'}</span>
                     </button></li>`).join('')}</ol>
-                  <div class="kn-zaehler">${gesehen.size} von ${kino.filme.length} Filmen gesehen</div>`;
+                  <div class="kn-zaehler">${gesehen.size} von ${kino.filme.length} ${W.zaehler}</div>`;
                 q('#kn-start').addEventListener('click', () => filmStart(naechster.id));
                 ctx.tafel.querySelectorAll('[data-film]').forEach(b => b.addEventListener('click', () => filmStart(b.dataset.film)));
                 const li = q('.naechster'), ol = q('.kn-programm');
@@ -200,13 +230,13 @@
                 if (platz && !aus && lauf === l) await raum.angekommen(platz);      // sonst liefe der Vorspann, während man noch geht
                 if (aus || lauf !== l) return;
                 const bilder = gemalt && gemalt.film(id);
-                if (!bilder) { G.toast('Dieser Film lässt sich gerade nicht abspielen.', 'fehler'); programm(); return; }
+                if (!bilder) { G.toast(W.kaputt, 'fehler'); programm(); return; }
                 // Vorspann und Titel laufen wie Szenen mit; zurück geht es bis zum Titel
                 l.folge = [
-                    { art: 'vorspann', male: countdown, dauer: ruhig() ? 0.1 : 2.4 },
-                    { art: 'titel', male: (k, t) => titelbild(k, t, film), ru: film.ru, de: film.de, min: 3.2 },
-                    ...film.szenen.map((s, n) => ({ ...s, art: 'szene', n, male: bilder.szenen[s.id] || (() => {}) })),
-                    { art: 'schluss', male: schluss, dauer: 1.8 },
+                    { art: 'vorspann', male: gemalt.vorspann || (tv ? senderbild : countdown), dauer: ruhig() ? 0.1 : tv ? 1.3 : 2.4 },
+                    { art: 'titel', male: bilder.titel || ((k, t) => (gemalt.titel || (tv ? tvTitel : titelbild))(k, t, film)), ru: film.ru, de: film.de, min: 3.2 },
+                    ...film.szenen.map((s, n) => ({ ...s, art: 'szene', n, male: bilder.szenen[s.bild || s.id] || (() => {}) })),
+                    { art: 'schluss', male: bilder.schluss || gemalt.schluss || schluss, dauer: 1.8 },
                 ];
                 if (!raum) { flaeche.hidden = false; flaeche.append(leinwand); } else raum.aktion('leinwand', leinwand);
                 if (raum) raum.aktion('saal', { dunkel: true });
@@ -228,12 +258,12 @@
                 bildId = requestAnimationFrame(schritt);
             }
             // Wie lange eine Szene mindestens steht: Lesezeit; die Stimme hält sie offen, danach kurzer Nachlauf
-            const ende = (s) => s.dauer || Math.max(s.min || 5.5, 2.4 + ohneAkzent(s.ru || '').length * 0.07, (lauf.fertigUm || 0) + 1.4);
+            const ende = (s) => s.dauer || Math.max(s.min || (tv ? 3.2 : 5.5), (tv ? 1.6 : 2.4) + ohneAkzent(s.ru || '').length * 0.07, (lauf.fertigUm || 0) + (s.wer ? 0.8 : 1.4));
 
             function male() {
-                const l = lauf, s = l.folge[l.i], t = ruhig() && s.art === 'szene' ? 5 : l.t;
+                const l = lauf, s = l.folge[l.i], t = ruhig() && s.art === 'szene' ? 5 : l.t + (l.davor || 0);
                 c.save();
-                try { s.male(c, t); } catch (e) { if (!s.kaputt) { s.kaputt = true; console.error('Kino, Szene', l.film.id, s.id, e); } }
+                try { s.male(c, t, s); } catch (e) { if (!s.kaputt) { s.kaputt = true; console.error('Kino, Szene', l.film.id, s.id, e); } }
                 c.restore();
                 c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.globalCompositeOperation = 'source-over';
                 const blende = l.ueber ? 1 - l.t / 0.9 : 0;
@@ -245,11 +275,16 @@
 
             function szene(i) {
                 const l = lauf;
-                if (l.i !== i) { letztes.getContext('2d').drawImage(leinwand, 0, 0); l.ueber = !ruhig(); if (pinsel) pinsel.leeren(); } else l.ueber = false;
+                // Gespräch im selben Bild: keine Überblendung, die gemalte Zeit läuft durch
+                const alt = l.folge[l.i], neu = l.folge[i], gleich = l.i !== i && neu.art === 'szene' && alt.art === 'szene' && (alt.bild || alt.id) === (neu.bild || neu.id);
+                l.davor = gleich && i > l.i ? (l.davor || 0) + l.t : l.i === i ? l.davor : 0;
+                if (gleich) l.ueber = false;
+                else if (l.i !== i) { letztes.getContext('2d').drawImage(leinwand, 0, 0); l.ueber = !ruhig(); if (pinsel) pinsel.leeren(); } else l.ueber = false;
                 l.i = i; l.t = 0; l.fertigUm = 0; l.gezeigt = false;
                 const s = l.folge[i];
                 if (s.art === 'szene') band.zeige(s); else band.leer();      // der Titel steht schon groß im Bild
                 if (s.art === 'szene') tafelSzene(s);
+                if (raum) raum.aktion('spricht', s.art === 'szene' && s.wer ? s.wer.ru : null);      // Unterricht: wer gerade redet, bewegt sich
                 const n = l.folge[i + 1]; if (n && n.ru) Stimmen.vorabladen(n.ru);
                 sprich();
             }
@@ -260,7 +295,7 @@
                 await G.pause(l.t < 0.2 ? 500 : 0);
                 if (lauf !== l || l.nr !== nr) return;
                 if (l.pause) { l.stimme = false; l.offen = true; return; }
-                await ctx.sage(s.ru);
+                await ctx.sage(s.ru, s.stimme);
                 if (lauf !== l || l.nr !== nr) return;
                 l.stimme = false;
                 if (l.pause) l.offen = true; else l.fertigUm = l.t;
@@ -303,14 +338,14 @@
                   <div class="kn-info" id="kn-info"><p class="klein">Gleich geht es los. Ein Wort im Untertitel antippen hält den Film an und erklärt es.</p></div>
                   <ol class="kn-szenen">${film.szenen.map((s, n) => `<li><button type="button" data-n="${n}"><span class="ru">${G.esc(s.ru)}</span></button></li>`).join('')}</ol>
                   <div class="knopf-reihe">
-                    <button class="knopf-zweit" id="kn-liste">☰ Alle Filme</button>
+                    <button class="knopf-zweit" id="kn-liste">☰ ${W.viele}</button>
                     <button class="knopf-zweit" id="kn-fragen">Zu den Fragen →</button>
                   </div>`;
                 q('#kn-liste').addEventListener('click', programm);
                 q('#kn-fragen').addEventListener('click', () => { if (lauf) fertig(); });
                 ctx.tafel.querySelectorAll('.kn-szenen button').forEach(b => b.addEventListener('click', () => {
                     if (!lauf) return;
-                    if (!lauf.folge.length) { lauf.wunsch = 2 + Number(b.dataset.n); G.toast('Der Film beginnt gleich mit dieser Szene.'); return; }      // noch auf dem Weg in den Saal
+                    if (!lauf.folge.length) { lauf.wunsch = 2 + Number(b.dataset.n); G.toast(W.gleich); return; }      // noch auf dem Weg in den Saal
                     lauf.offen = false;
                     if (lauf.pause) { lauf.pause = false; band.pause(false); ctx.buehne.classList.remove('kino-pause'); }
                     szene(2 + Number(b.dataset.n));
@@ -332,7 +367,7 @@
                 aktSzene = s;
                 const info = q('#kn-info');
                 if (!info) return;
-                info.innerHTML = `<div class="kn-info-kopf">${s.jahr ? `<b>${G.esc(s.jahr)}</b>` : ''}<span>Hintergrund</span></div><p>${G.esc(s.info || s.de)}</p>`;
+                info.innerHTML = `<div class="kn-info-kopf">${s.jahr ? `<b>${G.esc(s.jahr)}</b>` : ''}<span>${W.info}</span></div><p>${G.esc(s.info || s.de)}</p>`;
                 info.classList.remove('rein'); void info.offsetWidth; info.classList.add('rein');
                 ctx.tafel.querySelectorAll('.kn-szenen li').forEach((li, n) => {
                     li.classList.toggle('jetzt', n === s.n);
@@ -350,7 +385,7 @@
                 band.el.hidden = true; band.gramZu();
                 flaeche.hidden = true;
                 ctx.buehne.classList.remove('kino-laeuft', 'kino-pause');
-                if (raum) { raum.aktion('leinwand', null); raum.aktion('saal', { dunkel: false }); }
+                if (raum) { raum.aktion('leinwand', null); raum.aktion('spricht', null); raum.aktion('saal', { dunkel: false }); }
                 if (pinsel) pinsel.leeren();
             }
 
@@ -368,7 +403,7 @@
                   <header class="tafel-kopf kn-kopf">
                     <span class="kn-jahr">${G.esc(film.jahr)}</span>
                     <h2>${G.esc(film.ru)}</h2>
-                    <p>${deck.length} Fragen zum Film</p>
+                    <p>${deck.length} ${W.fragen}</p>
                   </header>
                   <div class="wo-frage">
                     <button class="hoer-knopf klein" id="kn-hoer" title="Frage nochmal hören">🔊</button>
@@ -433,12 +468,12 @@
                       <div class="ergebnis">
                         <div class="sterne">${G.sterne(sterne)}</div>
                         ${deck.length ? `<p><strong>${richtig} von ${deck.length}</strong> auf Anhieb richtig.</p>` : ''}
-                        ${alle ? '<p>Du hast alle Filme gesehen – über tausend Jahre Geschichte!</p>' : ''}
+                        ${alle ? `<p>${W.alle}</p>` : ''}
                       </div>
                       ${n ? `<button class="knopf-haupt kn-start" id="kn-naechster"><b class="kn-dreieck">▶</b><b class="kn-start-text">${G.esc(n.jahr)} · <i class="ru">${G.esc(n.ru)}</i></b></button>` : ''}
                       <div class="knopf-reihe">
                         <button class="knopf-zweit" id="kn-wieder">↻ Nochmal sehen</button>
-                        <button class="knopf-zweit" id="kn-liste">☰ Alle Filme</button>
+                        <button class="knopf-zweit" id="kn-liste">☰ ${W.viele}</button>
                       </div>`;
                     if (n) q('#kn-naechster').addEventListener('click', () => filmStart(n.id));
                     q('#kn-wieder').addEventListener('click', () => filmStart(film.id));
@@ -458,4 +493,6 @@
             };
         }
     };
+    Gorod.bausteine.urok = Gorod.bausteine.kino;           // laufender Unterricht an der Schultafel (kino.art: 'urok')
+    Gorod.bausteine.televizor = Gorod.bausteine.kino;      // Fernseher im Wohnzimmer
 })();

@@ -84,7 +84,7 @@
                 T.innerHTML = `<div class="zd zd-menue">
                   <header class="tafel-kopf"><h2>${esc(Z.titel)}</h2><p>${esc(Z.text)}</p></header>
                   <div class="zd-vera"><div class="zd-vera-bild">${KU.vera()}</div>
-                    <div class="zd-blase"><span class="ru" id="zd-gruss"></span><button class="zd-hoer" type="button" title="Anhören">🔊</button></div></div>
+                    <div class="zd-blase"><span class="ru" id="zd-gruss"></span></div></div>
                   <div class="gram-box" id="zd-gruss-box" hidden></div>
                   <div class="zd-reihen">${Z.formen.map((f, n) => `
                     <button class="zd-feld" type="button" data-id="${f.id}" title="${esc(f.text)}" style="--fc:${['#c8553d', '#d98a2b', '#e2c14d', '#4f9d52', '#6f86ad', '#8c6a3f', '#3f8fd0', '#e0762e'][n % 8]}">
@@ -95,7 +95,7 @@
                   ${nx ? `<div class="knopf-reihe zd-weiter"><button class="knopf-zweit" id="zd-naechste" type="button">Weiter: ${esc(nx.titel)} <span>→</span></button></div>` : ''}
                 </div>`;
                 G.satz(T.querySelector('#zd-gruss'), Z.vera.ru, { box: T.querySelector('#zd-gruss-box'), de: Z.vera.de });
-                T.querySelector('.zd-hoer').addEventListener('click', () => KU.sprich(ctx, Z.vera.ru));
+                T.querySelector('#zd-gruss').after(KU.hoerKnopf(Z.vera.ru));
                 T.querySelectorAll('.zd-feld').forEach(b => b.addEventListener('click', () => oeffne(Z.formen.find(f => f.id === b.dataset.id))));
                 const n = T.querySelector('#zd-naechste');
                 if (n) n.addEventListener('click', () => ctx.zuStufe(nx.id));

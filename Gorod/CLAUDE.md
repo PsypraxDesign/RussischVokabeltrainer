@@ -3,7 +3,8 @@
 Plan (Claude-Doc): https://claude.ai/artifact/HqsuTV5UJEyAuCahCwgMrF
 Stand 29.10.2026: Gebäude cafe, dom (Villa), vysotka (seit 31.10. als Lomonossow-Universität, „университе́т“;
 innen weiter Treppenhaus/Aufzug), aeroport (Flughafen), vokzal (Bahnhof), supermarket (Supermarkt), shkola (Schule),
-zhenskaya (Damenmode im GUM), muzhskaya (Herrenmode im GUM; 31.10. von zwei Agenten gebaut), kukhnya (Küche, 19.12.).
+zhenskaya (Damenmode im GUM), muzhskaya (Herrenmode im GUM; 31.10. von zwei Agenten gebaut), kukhnya (Küche, 19.12.),
+vannaya (Bad mit Morgenroutine, 21.12.), gostinaya (Wohnzimmer mit Fernseher, 22.12.).
 
 @../../PSYCHO_TEST_PROGRAMMIERUNG/_shared/frontend-design.md
 
@@ -49,8 +50,8 @@ zhenskaya (Damenmode im GUM), muzhskaya (Herrenmode im GUM; 31.10. von zwei Agen
   ohne Vsync messen (Chrome mit `--disable-gpu-vsync --disable-frame-rate-limit`), alt gegen neu.
 - `static/raum3d.js` = begehbarer 3D-Innenraum für Module (seit 06.12.): ein Modul mit `grafik.raum3d` bekommt statt
   des SVG-Bildes einen Raum; alle Stufen laufen darin unverändert, das SVG bleibt als Ersatz (Knopf „🖼️ Bild“).
-  Erster Raum: Supermarkt (`module/supermarket/raum3d.js` + `raum3d_moebel.js`, `raum3d_waren.js`; alles gemalt,
-  keine Bilddateien). Vertrag und Regeln in `MODULE.md`, Abschnitt „3D-Raum statt Bild“.
+  Erster Raum: Supermarkt (`module/supermarket/raum3d.js` + `raum3d_moebel.js`, `raum3d_waren.js`;
+  seit 22.12. Mischung: Halle, Regale, Theke, Kassen aus Blender – `werkzeuge/markt_blender/`, `LIESMICH.md` –, Ware/Glas/Wagen/Band gemalt im Code). Vertrag und Regeln in `MODULE.md`, Abschnitt „3D-Raum statt Bild“.
   Seit 07.12.: **Auskunft** – drei Mitarbeiter im Supermarkt (Zeichen „?“), die man antippt und per Wortauswahl fragt
   („Извини́те, где …?“); sie antworten mit Richtung (berechnet) und Platz (Texte: Block `auskunft` in
   `werkzeuge/supermarket_inhalt.py`; die Plätze müssen zur Aufstellung in `raum3d.js` passen).
@@ -58,8 +59,8 @@ zhenskaya (Damenmode im GUM), muzhskaya (Herrenmode im GUM; 31.10. von zwei Agen
   Gepäckband, Flugzeug vor dem Fenster, Passkontrolle, Gepäckermittlung, Zoll. Menschen für alle Räume stehen in
   `static/raum3d_leute.js`. Gepäck zählt beim Hören & Zeigen doppelt (Koffer = чемода́н und бага́ж, `auch` in `k.hotspot`).
   Seit 08.12.: Im Flughafen ist das ganze **Drumherum** antippbar (18 Wörter in `U` in `werkzeuge/aeroport_inhalt.py`
-  → `inhalt.umgebung`): Wortkarte beim Entdecken, eigener Zähler (`stand.umgebung`). Der Supermarkt hat das noch
-  nicht vollständig (dort nur benannte Ware, ohne Boden/Wand/Decke). Seit 08.12. auch der **Abflugbereich** (`module/aeroport/raum3d_abflug.js`):
+  → `inhalt.umgebung`): Wortkarte beim Entdecken, eigener Zähler (`stand.umgebung`). Der Supermarkt ebenso seit 22.12. (78 Wörter in
+  `werkzeuge/supermarket_umgebung.py`). Seit 08.12. auch der **Abflugbereich** (`module/aeroport/raum3d_abflug.js`):
   Gates, Fluggastbrücke, Abflugtafel, Wartende; über die Lautsprecher kommen beim Entdecken von selbst Durchsagen
   (Gong + Stimme + antippbarer Text, Tafel springt um). Dazu die Stufe **„Durchsagen“** (`static/bausteine/durchsage.js`,
   Texte und Fragen in `DURCHSAGEN` in `werkzeuge/aeroport_inhalt.py`).
@@ -86,7 +87,7 @@ zhenskaya (Damenmode im GUM), muzhskaya (Herrenmode im GUM; 31.10. von zwei Agen
   Seit 19.12. die **Küche** (`module/kukhnya/`, `in_stadt: false`, Eingang: Knopf „На ку́хню“ im Wohnhaus, `nebenan` in `modul.json`): Hausfrau Wera, neun Stufen – Entdecken, Hören,
   Zutaten holen, **Mit Wera kochen** (12 Gerichte: zuschauen oder mitkochen), Küchenuhr (Zeiten), Wie schmeckt das?, Gesund essen (Ernährungslehre), Tisch decken,
   Gäste zum Essen. Inhalte `werkzeuge/kukhnya/*.py` → `python werkzeuge/kukhnya_inhalt.py`; Einzelheiten in `MODULE.md`.
-  **Wohnhaus in 3D und Fernseher:** angefangen, liegt in `..\Gorod_Haus_Baustelle\` (dort `LIESMICH.md` lesen).
+  **Wohnhaus in 3D (ganzes Haus, Garten):** angefangen, liegt in `..\Gorod_Haus_Baustelle\` (dort `LIESMICH.md` lesen).
   Räume prüfen: `node werkzeuge/raum_pruefen.js <modul> --port 5090` (Raster, Hinführen, Zeichenaufrufe; eigener Testserver).
   Seit 20.12. ist der **Zug von innen in Blender modelliert** (gebackenes Licht): Wände, Möbel, Kleinkram der fünf Wagen entstehen aus Skripten in
   `werkzeuge/zug_blender/` (`LIESMICH.md` dort lesen) → `module/poezd/modell/`, geladen von `static/raum3d_modell.js`. In `raum3d.js`/`raum3d_klassen.js`
@@ -97,6 +98,14 @@ zhenskaya (Damenmode im GUM), muzhskaya (Herrenmode im GUM; 31.10. von zwei Agen
   Seit 21.12. das **Bad** (`module/vannaya/`, `in_stadt: false`, Knopf „В ва́нную“ im Wohnhaus): Stufen Entdecken und Hören, 31 Wörter (Seife, Zahnbürste,
   Föhn, Rasierer, Parfüm, Wimperntusche …) + 24 Drumherum (`werkzeuge/vannaya/*.py` → `python werkzeuge/vannaya_inhalt.py`). Ganz aus Blender:
   `werkzeuge/bad_blender/` (`LIESMICH.md`: verbindliche Lagen) → `module/vannaya/modell/`; `raum3d.js` hat nur Klickflächen und Wege.
+  Seit 22.12. das **Wohnzimmer** (`module/gostinaya/`, `in_stadt: false`, Knopf „В гости́ную“ im Wohnhaus) aus Blender (`werkzeuge/wohnzimmer_blender/`,
+  `LIESMICH.md`: verbindliche Lagen). Stufen Entdecken, Hören und **„Fernsehen“** (`televizor` = `kino.js` mit `kino.art: 'tv'`): acht Sendungen –
+  Wetter, Nachrichten, Werbung, Tierdoku, Eishockey, Liebesserie, Krimi, Science-Fiction; beim Entdecken läuft das Programm stumm von selbst
+  (`raum3d_tv.js`). Texte `werkzeuge/gostinaya/film_<id>.py`, Bilder `module/gostinaya/filme/<id>.js`, erzeugen mit
+  `python -X utf8 werkzeuge/gostinaya_inhalt.py`; prüfen mit `film_bilder.js` / `film_raender.js … --modul gostinaya`.
+  Seit 22.12. auch das **Café** (`module/cafe/`) als Raum aus Blender: zwei Modelle, Raum und Speisen (`werkzeuge/cafe_blender/`, `LIESMICH.md`: verbindliche
+  Lagen). Was man in „Bestellen“ bestellt, stellt die App wirklich auf den Tisch (`auftischen`/`abraeumen`, `raum3d_speisen.js`); die Kreidetafel nimmt die Preise aus
+  `inhalt.json`. Wörter, Speisekarte, Dialog dort weiter von Hand; nur das Drumherum (32) kommt aus `werkzeuge/cafe/umgebung.py` (`python -X utf8 werkzeuge/cafe_inhalt.py`).
 - Start: `start_gorod.bat` (App-Fenster per `--app`).
 
 ## Regeln
@@ -122,6 +131,8 @@ zhenskaya (Damenmode im GUM), muzhskaya (Herrenmode im GUM; 31.10. von zwei Agen
   Fehler steht im `hinweis`), sonst sieht der Nutzer nur die Wortreihe. Prüfen: `node werkzeuge/uebersetzung_pruefen.js`
   (muss „Alles übersetzt.“ melden; zur Laufzeit erzeugte Antworten wie in `rechnen.js` sieht es nicht). Die Wortkarte
   zeigt oben groß die Übersetzung des ganzen Satzes (`satzDe`), darunter „Das Wort: …“.
+- **Jede Sprechblase hat einen Wiederholen-Knopf** (Wunsch des Nutzers, 22.12.2026): überall, wo eine Figur etwas sagt (Blase im Bild,
+  Gesprächszeilen, Weras Blasen), `G.hoerKnopf(text, stimme)` einsetzen; prüfen mit `node werkzeuge/sprechblasen_pruefen.js`.
 - Russische Texte mit Betonungszeichen (U+0301); die Sprachausgabe entfernt sie.
 - Personalien/Adressen in Inhalten nur erfunden.
 - Nach jeder Erweiterung (Gebäude, Stufe, Inhalte, Grammatikregeln) prüft ein Sprachlehrer-Agent – erfahrener

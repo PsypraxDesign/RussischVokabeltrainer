@@ -9,7 +9,7 @@ EINTRAEGE = {
     "лампы": ("ла́мпа", "die Lampe", "Nomen f, Nominativ Pl. – ла́мпы горя́т = die Lampen brennen"),
     "свет": ("свет", "das Licht", "Nomen m, Nominativ Sg."),
     "светильник": ("свети́льник", "die Leuchte", "Nomen m, Nominativ Sg. – Lampe an Decke oder Wand"),
-    "окна": ("окно́", "das Fenster", "Nomen n, Nominativ Pl. – больши́е о́кна = große Fenster; Einzahl: окно́"),
+    "окна": ("окно'", "das Fenster", "Nomen n – Genitiv Sg. окна' (у окна' = am Fenster); Nominativ Pl. о'кна = Fenster"),
     "стекло": ("стекло́", "das Glas, die Scheibe", "Nomen n, Nominativ Sg."),
     "стеклом": ("стекло́", "das Glas, die Scheibe", "Nomen n, Instrumental Sg. – за стекло́м = hinter der Scheibe"),
     "перегородка": ("перегоро́дка", "die Trennwand", "Nomen f, Nominativ Sg."),

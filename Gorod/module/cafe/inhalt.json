@@ -158,6 +158,296 @@
       "satz": "Цветы́ стоя́т в ва́зе."
     }
   ],
+  "umgebung": [
+    {
+      "id": "pol",
+      "ru": "пол",
+      "de": "der Boden, der Fußboden",
+      "genus": "m",
+      "satz": "Пол в кафе́ в кле́тку.",
+      "satz_de": "Der Boden im Café ist kariert.",
+      "hinweis": "в кле́тку – kariert: Ein Muster steht mit в + Akkusativ (кле́тка → в кле́тку, ebenso в поло́ску – gestreift). Auf dem Boden (wo?): на полу́"
+    },
+    {
+      "id": "stena",
+      "ru": "стена́",
+      "de": "die Wand",
+      "genus": "f",
+      "satz": "Внизу́ стена́ деревя́нная.",
+      "satz_de": "Unten ist die Wand aus Holz.",
+      "hinweis": "внизу́ – unten (wo?); деревя́нная – aus Holz: Nominativ, Endung -ая wegen стена́ (weiblich); „ist“ fällt im Russischen weg"
+    },
+    {
+      "id": "oboi",
+      "ru": "обо́и",
+      "de": "die Tapete",
+      "genus": "pl",
+      "satz": "В кафе́ зелёные обо́и.",
+      "satz_de": "Im Café ist eine grüne Tapete.",
+      "hinweis": "обо́и gibt es nur in der Mehrzahl, auf Deutsch aber „die Tapete“; deshalb зелёные (Nominativ Plural, -ые). в кафе́ – wo? → Präpositiv, кафе́ bleibt unverändert"
+    },
+    {
+      "id": "potolok",
+      "ru": "потоло́к",
+      "de": "die Decke (des Raumes)",
+      "genus": "m",
+      "satz": "Ла́мпы вися́т на потолке́.",
+      "satz_de": "Die Lampen hängen an der Decke.",
+      "hinweis": "на потолке́ – an der Decke (wo? → Präpositiv, Endung -е́). Beim Beugen fällt das zweite о vor к aus: потоло́к → потолка́"
+    },
+    {
+      "id": "plintus",
+      "ru": "пли́нтус",
+      "de": "die Fußleiste",
+      "genus": "m",
+      "satz": "Пли́нтус идёт вдоль стены́.",
+      "satz_de": "Die Fußleiste läuft an der Wand entlang.",
+      "hinweis": "вдоль стены́ – an der Wand entlang: вдоль verlangt den Genitiv (стена́ → стены́). идёт heißt hier nicht „geht“, sondern „verläuft“"
+    },
+    {
+      "id": "dver",
+      "ru": "дверь",
+      "de": "die Tür",
+      "genus": "f",
+      "satz": "Закро́йте, пожа́луйста, дверь!",
+      "satz_de": "Machen Sie bitte die Tür zu!",
+      "hinweis": "дверь – Akkusativ (was zumachen?), bei weiblichen Wörtern auf -ь gleich wie der Nominativ; закро́йте ist die höfliche Befehlsform von закры́ть"
+    },
+    {
+      "id": "podokonnik",
+      "ru": "подоко́нник",
+      "de": "die Fensterbank",
+      "genus": "m",
+      "satz": "На подоко́ннике стоя́т цветы́.",
+      "satz_de": "Auf der Fensterbank stehen Blumen.",
+      "hinweis": "на подоко́ннике – auf der Fensterbank (wo? → Präpositiv, Endung -е); darin steckt окно́ – das Fenster"
+    },
+    {
+      "id": "zanaveska",
+      "ru": "занаве́ска",
+      "de": "die Gardine",
+      "genus": "f",
+      "satz": "На окне́ бе́лые занаве́ски.",
+      "satz_de": "Am Fenster sind weiße Gardinen.",
+      "hinweis": "на окне́ – am Fenster (wo? → Präpositiv, Endung -е́). занаве́ски ist die Mehrzahl von занаве́ска (nach к steht -и, nie -ы)"
+    },
+    {
+      "id": "stoyka",
+      "ru": "сто́йка",
+      "de": "die Theke",
+      "genus": "f",
+      "satz": "Ко́фе мо́жно вы́пить у сто́йки.",
+      "satz_de": "Den Kaffee kann man an der Theke trinken.",
+      "hinweis": "у сто́йки – an der Theke (у + Genitiv; nach к steht -и, nicht -ы); мо́жно + Infinitiv – man kann, man darf"
+    },
+    {
+      "id": "vitrina",
+      "ru": "витри́на",
+      "de": "die Auslage, die Vitrine",
+      "genus": "f",
+      "satz": "В витри́не лежа́т пиро́жные.",
+      "satz_de": "In der Auslage liegen Törtchen.",
+      "hinweis": "в витри́не – in der Auslage (wo? → Präpositiv, Endung -е); витри́на heißt auch das Schaufenster"
+    },
+    {
+      "id": "pirozhnye",
+      "ru": "пиро́жные",
+      "de": "die Törtchen, das Gebäck",
+      "genus": "pl",
+      "satz": "Каки́е у вас све́жие пиро́жные?",
+      "satz_de": "Was für frische Törtchen haben Sie?",
+      "hinweis": "пиро́жные – Nominativ Plural; die Einzahl пиро́жное ist sächlich und wird wie ein Adjektiv gebeugt. Nicht verwechseln mit пирожо́к, der gefüllten Teigtasche"
+    },
+    {
+      "id": "tort",
+      "ru": "торт",
+      "de": "die Torte",
+      "genus": "m",
+      "satz": "Э́тот торт с я́годами.",
+      "satz_de": "Diese Torte ist mit Beeren.",
+      "hinweis": "с я́годами – mit Beeren: с „mit“ verlangt den Instrumental, im Plural -ами (я́годы → я́годами). торт ist die ganze Torte, пиро́жное das einzelne Törtchen"
+    },
+    {
+      "id": "shkaf",
+      "ru": "шкаф",
+      "de": "der Schrank",
+      "genus": "m",
+      "satz": "Таре́лки стоя́т на шкафу́.",
+      "satz_de": "Die Teller stehen auf dem Schrank.",
+      "hinweis": "на шкафу́ – auf dem Schrank (wo? → Präpositiv); шкаф hat hier die betonte Sonderendung -у́ statt -е, ebenso в шкафу́ – im Schrank"
+    },
+    {
+      "id": "banka",
+      "ru": "ба́нка",
+      "de": "das Glas (mit Deckel), die Dose",
+      "genus": "f",
+      "satz": "На по́лке стоя́т ба́нки с варе́ньем.",
+      "satz_de": "Auf dem Regal stehen Gläser mit Marmelade.",
+      "hinweis": "с варе́ньем – mit Marmelade: с „mit“ verlangt den Instrumental (варе́нье → варе́ньем). ба́нка ist das Glas zum Aufbewahren, стака́н das Glas zum Trinken"
+    },
+    {
+      "id": "stakan",
+      "ru": "стака́н",
+      "de": "das Glas",
+      "genus": "m",
+      "satz": "Да́йте, пожа́луйста, стака́н воды́.",
+      "satz_de": "Geben Sie mir bitte ein Glas Wasser.",
+      "hinweis": "стака́н воды́ – ein Glas Wasser: Was im Glas ist, steht im Genitiv (вода́ → воды́). стака́н selbst ist Akkusativ (was geben?) und sieht aus wie der Nominativ"
+    },
+    {
+      "id": "skatert",
+      "ru": "ска́терть",
+      "de": "die Tischdecke",
+      "genus": "f",
+      "satz": "На столе́ бе́лая ска́терть.",
+      "satz_de": "Auf dem Tisch liegt eine weiße Tischdecke.",
+      "hinweis": "на столе́ – auf dem Tisch (wo? → Präpositiv, Endung -е́). ска́терть ist weiblich, obwohl das Wort auf -ь endet, deshalb бе́лая"
+    },
+    {
+      "id": "saharnitsa",
+      "ru": "са́харница",
+      "de": "die Zuckerdose",
+      "genus": "f",
+      "satz": "В са́харнице есть са́хар.",
+      "satz_de": "In der Zuckerdose ist Zucker.",
+      "hinweis": "в са́харнице – in der Zuckerdose (wo? → Präpositiv, Endung -е). са́хар ist der Zucker, са́харница das Gefäß dafür; ebenso: соль – das Salz, соло́нка – der Salzstreuer"
+    },
+    {
+      "id": "divan",
+      "ru": "дива́н",
+      "de": "die Polsterbank, das Sofa",
+      "genus": "m",
+      "satz": "Мо́жно сесть на дива́н?",
+      "satz_de": "Darf man sich auf die Bank setzen?",
+      "hinweis": "на дива́н – auf die Bank (wohin? → Akkusativ); wo?: на дива́не (Präpositiv). дива́н ist das Sofa und im Café auch die gepolsterte Bank"
+    },
+    {
+      "id": "posetitel",
+      "ru": "посети́тель",
+      "de": "der Gast, der Besucher",
+      "genus": "m",
+      "satz": "Посети́тель сиди́т у стены́.",
+      "satz_de": "Der Gast sitzt an der Wand.",
+      "hinweis": "у стены́ – an der Wand (у + Genitiv, стена́ → стены́). посети́тель ist der Gast im Café oder der Besucher im Museum; гость ist der Gast, den man zu sich einlädt"
+    },
+    {
+      "id": "gazeta",
+      "ru": "газе́та",
+      "de": "die Zeitung",
+      "genus": "f",
+      "satz": "На столе́ лежи́т газе́та.",
+      "satz_de": "Auf dem Tisch liegt eine Zeitung.",
+      "hinweis": "газе́та ist hier Subjekt (Nominativ). Zeitung lesen: чита́ть газе́ту – Akkusativ (was lesen?), -а wird zu -у"
+    },
+    {
+      "id": "bufet",
+      "ru": "буфе́т",
+      "de": "die Anrichte, das Büfett",
+      "genus": "m",
+      "satz": "Самова́р стои́т на буфе́те.",
+      "satz_de": "Der Samowar steht auf der Anrichte.",
+      "hinweis": "на буфе́те – auf der Anrichte (wo? → Präpositiv, Endung -е); буфе́т heißt auch der Imbiss, etwa im Theater"
+    },
+    {
+      "id": "samovar",
+      "ru": "самова́р",
+      "de": "der Samowar",
+      "genus": "m",
+      "satz": "В самова́ре горя́чая вода́.",
+      "satz_de": "Im Samowar ist heißes Wasser.",
+      "hinweis": "в самова́ре – im Samowar (wo? → Präpositiv, Endung -е). сам – selbst, вари́ть – kochen: der „Selbstkocher“"
+    },
+    {
+      "id": "bubliki",
+      "ru": "бу́блики",
+      "de": "die Teigkringel",
+      "genus": "pl",
+      "satz": "Бу́блики едя́т с ча́ем.",
+      "satz_de": "Teigkringel isst man zum Tee.",
+      "hinweis": "с ча́ем – zum Tee, wörtlich „mit Tee“: с + Instrumental (чай → ча́ем). бу́блики ist hier Akkusativ (was isst man?), Einzahl бу́блик; едя́т – man isst"
+    },
+    {
+      "id": "plakat",
+      "ru": "плака́т",
+      "de": "das Plakat",
+      "genus": "m",
+      "satz": "На стене́ вися́т ста́рые плака́ты.",
+      "satz_de": "An der Wand hängen alte Plakate.",
+      "hinweis": "на стене́ – an der Wand (wo? → Präpositiv, Endung -е́). плака́ты ist Nominativ Plural, dazu ста́рые (-ые)"
+    },
+    {
+      "id": "bra",
+      "ru": "бра",
+      "de": "die Wandlampe",
+      "genus": "n",
+      "satz": "Над дива́ном вися́т бра.",
+      "satz_de": "Über der Bank hängen Wandlampen.",
+      "hinweis": "над дива́ном – über der Bank (wo? → над + Instrumental, Endung -ом). бра ist unveränderlich: Einzahl und Mehrzahl sind gleich, die Mehrzahl zeigt hier das Verb вися́т"
+    },
+    {
+      "id": "veshalka",
+      "ru": "ве́шалка",
+      "de": "der Kleiderständer; der Kleiderbügel",
+      "genus": "f",
+      "satz": "Пальто́ виси́т на ве́шалке.",
+      "satz_de": "Der Mantel hängt am Kleiderständer.",
+      "hinweis": "на ве́шалке – am Kleiderständer (wo? → Präpositiv, Endung -е); verwandt mit ве́шать – aufhängen"
+    },
+    {
+      "id": "palto",
+      "ru": "пальто́",
+      "de": "der Mantel",
+      "genus": "n",
+      "satz": "Э́то ва́ше пальто́?",
+      "satz_de": "Ist das Ihr Mantel?",
+      "hinweis": "пальто́ ist unveränderlich und sächlich, deshalb ва́ше"
+    },
+    {
+      "id": "sharf",
+      "ru": "шарф",
+      "de": "der Schal",
+      "genus": "m",
+      "satz": "Не забу́дьте шарф!",
+      "satz_de": "Vergessen Sie den Schal nicht!",
+      "hinweis": "не забу́дьте – vergessen Sie nicht! (Imperativ von забы́ть); шарф – Akkusativ, bei Dingen gleich wie der Nominativ"
+    },
+    {
+      "id": "shlyapa",
+      "ru": "шля́па",
+      "de": "der Hut",
+      "genus": "f",
+      "satz": "На ве́шалке виси́т шля́па.",
+      "satz_de": "Am Kleiderständer hängt ein Hut.",
+      "hinweis": "шля́па ist der Hut mit Krempe, ша́пка die Mütze"
+    },
+    {
+      "id": "zont",
+      "ru": "зонт",
+      "de": "der Regenschirm",
+      "genus": "m",
+      "satz": "Возьми́те зонт, бу́дет дождь.",
+      "satz_de": "Nehmen Sie den Schirm mit, es wird regnen.",
+      "hinweis": "зонт – Akkusativ (was mitnehmen?), wie der Nominativ; бу́дет дождь – es wird regnen, wörtlich „es wird Regen sein“. Im Alltag oft auch зо́нтик"
+    },
+    {
+      "id": "kovrik",
+      "ru": "ко́врик",
+      "de": "die Fußmatte",
+      "genus": "m",
+      "satz": "Пе́ред две́рью лежи́т ко́врик.",
+      "satz_de": "Vor der Tür liegt eine Fußmatte.",
+      "hinweis": "пе́ред две́рью – vor der Tür (wo? → пе́ред + Instrumental; дверь → две́рью); ко́врик – kleiner Teppich, von ковёр"
+    },
+    {
+      "id": "rastenie",
+      "ru": "расте́ние",
+      "de": "die Pflanze",
+      "genus": "n",
+      "satz": "В углу́ стои́т расте́ние.",
+      "satz_de": "In der Ecke steht eine Pflanze.",
+      "hinweis": "в углу́ – in der Ecke (wo? → Präpositiv mit betontem -у́; у́гол verliert dabei das о: в углу́). расте́ние ist verwandt mit расти́ – wachsen"
+    }
+  ],
   "menue": [
     {
       "id": "chai",

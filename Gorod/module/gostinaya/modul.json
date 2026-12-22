@@ -1,0 +1,34 @@
+{
+  "titel": {
+    "ru": "гости́ная",
+    "de": "Wohnzimmer"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в гости́ную.",
+  "satz_hin_de": "Ich gehe ins Wohnzimmer.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "televizor"
+  ],
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "📺",
+      "text": "Im Kamin wird Feuer gemacht …"
+    }
+  },
+  "in_stadt": false,
+  "nebenan": [
+    {
+      "id": "dom",
+      "zeichen": "🏠",
+      "ru": "Домо́й",
+      "de": "zurück ins Haus"
+    }
+  ],
+  "farbe": "#3f7076",
+  "breite": 270
+}

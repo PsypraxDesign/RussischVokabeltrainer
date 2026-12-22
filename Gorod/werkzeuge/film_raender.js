@@ -1,12 +1,13 @@
 // Sucht Löcher in den Filmbildern des Mausoleums: malt jede Szene auf zwei verschiedenfarbige Gründe.
 // Wo sich die Bilder unterscheiden, scheint der Untergrund durch (Kamera fährt über den Bildrand, Fläche fehlt).
 // Prüft zugleich: gleiche Zeit → gleiches Bild, keine Fehler bei langen Szenen, Malzeit im eingeschwungenen Zustand.
-// Aufruf: node werkzeuge/film_raender.js [film …] [--zeiten 0,3,7,12,20,32]   (ohne Film: alle)
+// Aufruf: node werkzeuge/film_raender.js [film …] [--modul dom] [--zeiten 0,3,7,12,20,32]   (ohne Film: alle)
 const path = require('path'), fs = require('fs');
 const puppeteer = require(path.join(__dirname, '..', '..', 'Vokabeltrainer', 'node_modules', 'puppeteer-core'));
-const ordner = path.join(__dirname, '..', 'module', 'mavzoley', 'filme'), a = process.argv.slice(2), z = a.indexOf('--zeiten');
+const a = process.argv.slice(2), mo = a.indexOf('--modul'), modul = mo >= 0 ? a.splice(mo, 2)[1] : 'mavzoley', z = a.indexOf('--zeiten');
+const filmOrdner = (m) => path.join(__dirname, '..', 'module', m, 'filme'), ordner = filmOrdner(modul);
 const zeiten = (z >= 0 ? a.splice(z, 2)[1] : '0,3,7,12,20,32').split(',').map(Number);
-const filme = a.length ? a : fs.readdirSync(ordner).filter(f => /\.js$/.test(f) && !/^(index|pinsel)\.js$/.test(f)).map(f => f.slice(0, -3));
+const filme = a.length ? a : fs.readdirSync(ordner).filter(f => /\.js$/.test(f) && !/^(index|pinsel|(.*_)?figuren)\.js$/.test(f)).map(f => f.slice(0, -3));
 
 (async () => {
     const browser = await puppeteer.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: 'new', args: ['--no-first-run', '--mute-audio'] });
@@ -15,7 +16,7 @@ const filme = a.length ? a : fs.readdirSync(ordner).filter(f => /\.js$/.test(f) 
         const page = await browser.newPage();
         await page.setRequestInterception(true);
         page.on('request', r => {
-            const u = new URL(r.url()), p = path.join(ordner, path.basename(u.pathname));
+            const u = new URL(r.url()), name = path.basename(u.pathname), p = path.join(name === 'pinsel.js' ? filmOrdner('mavzoley') : ordner, name);
             if (u.hostname !== 'film.test') return r.abort();
             if (u.pathname === '/') return r.respond({ contentType: 'text/html', body: '<meta charset="utf-8"><link rel="icon" href="data:,"><body>' });
             return fs.existsSync(p) ? r.respond({ contentType: 'text/javascript; charset=utf-8', body: fs.readFileSync(p) }) : r.respond({ status: 404, body: '' });

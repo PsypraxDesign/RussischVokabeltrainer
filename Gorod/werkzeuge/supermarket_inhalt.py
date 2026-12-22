@@ -4,7 +4,9 @@ Einkaufszettel (Zahl + Kasus), Theke (Gramm + Genitiv) und Kasse entstehen hier 
 wenigen Tabellen, damit alle Formen einheitlich sind. Aufruf aus dem Gorod-Ordner:
     python werkzeuge/supermarket_inhalt.py
 """
-import json, os
+import json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import supermarket_umgebung as u
 B = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "module", "supermarket")
 os.makedirs(os.path.join(B, "grafik"), exist_ok=True)
 
@@ -244,12 +246,17 @@ auskunft = {
   "orte": {i: {"ru": ru, "de": de} for i, (ru, de) in PLATZ.items()},
 }
 
+# Drumherum des 3D-Raums (Block „umgebung“, Quelle: werkzeuge/supermarket_umgebung.py)
+fehler = u.pruefe(u.BLOCK) + [f"id '{i}' ist Wort und Drumherum" for i in {w[0] for w in W} & {x["id"] for x in u.BLOCK}]
+assert not fehler, "\n".join(fehler)
+
 inhalt = {
   "auskunft": auskunft,
   "entdecken_hinweis": "Was gibt es im Supermarkt? Tippe auf die Äpfel, die Milch, die Kasse …",
   "woerter": [dict(id=i, ru=ru, de=de, genus=g, hotspot="hs-" + i, satz=satz, hinweis=h,
                    **({"de_zahl": "sg"} if i == "vesy" else {}), **({"an_der_theke": True} if i in THEKE else {}))
                for i, ru, de, g, satz, h in W],
+  "umgebung": u.BLOCK,
   "reise": {
     "neu_knopf": "Neuer Zettel →",
     "start_stufe": "einkaufen",
@@ -264,4 +271,4 @@ inhalt = {
 }
 json.dump(modul, open(os.path.join(B, "modul.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 json.dump(inhalt, open(os.path.join(B, "inhalt.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-print("ok", len(R), "Einkäufe,", len(W), "Wörter; Summen:", [r["preis"] for r in R])
+print("ok", len(R), "Einkäufe,", len(W), "Wörter,", len(u.BLOCK), "Drumherum; Summen:", [r["preis"] for r in R])

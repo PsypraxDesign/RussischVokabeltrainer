@@ -11,7 +11,7 @@ EINTRAEGE = {
     "отделе": ("отде́л", "die Abteilung", "Nomen m, Präpositiv Sg. – в отде́ле = in der Abteilung"),
     "овощи": ("о́вощ", "das Gemüse (russisch Plural)", "Nomen m, Nominativ Pl. – о́вощи и фру́кты = Obst und Gemüse"),
     "центре": ("центр", "die Mitte, das Zentrum", "Nomen m, Präpositiv Sg. – в це́нтре за́ла = in der Mitte des Raums"),
-    "стены": ("стена́", "die Wand", "Nomen f, Genitiv Sg. – у стены́ = an der Wand"),
+    "стены": ("стена'", "die Wand", "Nomen f – Genitiv Sg. стены' (вдоль стены' = an der Wand entlang); Nominativ Pl. сте'ны = Wände"),
     "входа": ("вход", "der Eingang", "Nomen m, Genitiv Sg. – у вхо́да = am Eingang; напро́тив вхо́да = gegenüber vom Eingang"),
     "входом": ("вход", "der Eingang", "Nomen m, Instrumental Sg. – ме́жду вхо́дом и вы́ходом = zwischen Eingang und Ausgang"),
     "выходом": ("вы́ход", "der Ausgang", "Nomen m, Instrumental Sg. – ме́жду вхо́дом и вы́ходом = zwischen Eingang und Ausgang"),

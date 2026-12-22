@@ -356,6 +356,710 @@
    "hinweis": "в корзи́не – im Korb"
   }
  ],
+ "umgebung": [
+  {
+   "id": "grechka",
+   "ru": "гре́чка",
+   "de": "der Buchweizen",
+   "genus": "f",
+   "satz": "Мы ча́сто гото́вим гре́чку.",
+   "satz_de": "Wir kochen oft Buchweizen.",
+   "hinweis": "гре́чку – Akkusativ (was kochen wir?), weiblich: -а wird zu -у. In Russland ist гре́чка eine sehr beliebte Beilage"
+  },
+  {
+   "id": "ris",
+   "ru": "рис",
+   "de": "der Reis",
+   "genus": "m",
+   "satz": "Мне ну́жен килогра́мм ри́са.",
+   "satz_de": "Ich brauche ein Kilo Reis.",
+   "hinweis": "ри́са – Genitiv nach einer Mengenangabe (килогра́мм чего́?), männlich: Endung -а. мне ну́жен – ich brauche (wörtlich: mir ist nötig)"
+  },
+  {
+   "id": "makarony",
+   "ru": "макаро́ны",
+   "de": "die Nudeln",
+   "genus": "pl",
+   "satz": "Де́ти лю́бят макаро́ны с сы́ром.",
+   "satz_de": "Die Kinder mögen Nudeln mit Käse.",
+   "hinweis": "с сы́ром – mit Käse: Nach с „mit“ steht der Instrumental, männlich -ом (сыр → сы́ром). макаро́ны gibt es im Russischen meist nur in der Mehrzahl"
+  },
+  {
+   "id": "muka",
+   "ru": "мука́",
+   "de": "das Mehl",
+   "genus": "f",
+   "satz": "Для пирога́ нужна́ мука́.",
+   "satz_de": "Für den Kuchen braucht man Mehl.",
+   "hinweis": "для пирога́ – Genitiv nach для (für), männlich: -а. мука́ ist Nominativ und weiblich, deshalb нужна́. Achtung: му́ка heißt „Qual“"
+  },
+  {
+   "id": "sahar",
+   "ru": "са́хар",
+   "de": "der Zucker",
+   "genus": "m",
+   "satz": "Я пью чай без са́хара.",
+   "satz_de": "Ich trinke Tee ohne Zucker.",
+   "hinweis": "без са́хара – Genitiv nach без (ohne), männlich: Endung -а"
+  },
+  {
+   "id": "sol",
+   "ru": "соль",
+   "de": "das Salz",
+   "genus": "f",
+   "satz": "До́ма нет со́ли.",
+   "satz_de": "Zu Hause ist kein Salz.",
+   "hinweis": "со́ли – Genitiv nach нет (es gibt kein …), weiblich auf -ь: Endung -и. до́ма – zu Hause"
+  },
+  {
+   "id": "maslo_p",
+   "ru": "подсо́лнечное ма́сло",
+   "de": "das Sonnenblumenöl",
+   "genus": "n",
+   "satz": "Я жа́рю карто́шку на подсо́лнечном ма́сле.",
+   "satz_de": "Ich brate Kartoffeln in Sonnenblumenöl.",
+   "hinweis": "на ма́сле – Präpositiv nach на (womit, in welchem Fett?), sächlich: Adjektiv -ом, Nomen -е. ма́сло heißt Öl und auch Butter"
+  },
+  {
+   "id": "goroshek",
+   "ru": "зелёный горо́шек",
+   "de": "die Erbsen (Sammelwort im Singular)",
+   "genus": "m",
+   "satz": "Для сала́та мне ну́жен зелёный горо́шек.",
+   "satz_de": "Für den Salat brauche ich grüne Erbsen.",
+   "hinweis": "горо́шек – Nominativ (er ist das Subjekt: er ist nötig), deshalb ну́жен. Sammelwort: im Russischen Einzahl. Beim Beugen fällt das е aus: горо́шка"
+  },
+  {
+   "id": "kukuruza",
+   "ru": "кукуру́за",
+   "de": "der Mais",
+   "genus": "f",
+   "satz": "Ба́нка кукуру́зы сто́ит недо́рого.",
+   "satz_de": "Eine Dose Mais kostet nicht viel.",
+   "hinweis": "кукуру́зы – Genitiv nach ба́нка (eine Dose wovon?), weiblich: -а wird zu -ы"
+  },
+  {
+   "id": "sgushchenka",
+   "ru": "сгущёнка",
+   "de": "die gezuckerte Kondensmilch",
+   "genus": "f",
+   "satz": "Я ем блины́ со сгущёнкой.",
+   "satz_de": "Ich esse Blini mit Kondensmilch.",
+   "hinweis": "со сгущёнкой – Instrumental nach с „mit“, weiblich: -ой. Weil danach zwei Konsonanten folgen, steht со statt с"
+  },
+  {
+   "id": "varenye",
+   "ru": "варе́нье",
+   "de": "die Konfitüre",
+   "genus": "n",
+   "satz": "Ба́бушка пьёт чай с варе́ньем.",
+   "satz_de": "Oma trinkt Tee mit Konfitüre.",
+   "hinweis": "с варе́ньем – Instrumental nach с „mit“, sächlich: Endung -ем. In Russland löffelt man варе́нье gern zum Tee"
+  },
+  {
+   "id": "myod",
+   "ru": "мёд",
+   "de": "der Honig",
+   "genus": "m",
+   "satz": "Возьми́те ба́нку мёда!",
+   "satz_de": "Nehmen Sie ein Glas Honig!",
+   "hinweis": "мёда – Genitiv nach ба́нку (ein Glas wovon?), männlich: -а. ба́нку selbst ist Akkusativ (was nehmen?)"
+  },
+  {
+   "id": "ogurtsy_m",
+   "ru": "марино́ванные огурцы́",
+   "de": "die Gewürzgurken",
+   "genus": "pl",
+   "satz": "К карто́шке хорошо́ взять марино́ванные огурцы́.",
+   "satz_de": "Zu Kartoffeln passen Gewürzgurken gut.",
+   "hinweis": "огурцы́ – Akkusativ (was nehmen?), bei Sachen in der Mehrzahl gleich wie der Nominativ. к карто́шке – zu den Kartoffeln (к + Dativ, -е)"
+  },
+  {
+   "id": "kofe",
+   "ru": "ко́фе",
+   "de": "der Kaffee",
+   "genus": "m",
+   "satz": "У́тром па́па пьёт кре́пкий ко́фе.",
+   "satz_de": "Morgens trinkt Papa starken Kaffee.",
+   "hinweis": "ко́фе – Akkusativ (was trinkt er?); das Wort wird nie gebeugt. Es ist männlich: кре́пкий ко́фе"
+  },
+  {
+   "id": "pechenye",
+   "ru": "пече́нье",
+   "de": "die Kekse (Sammelwort im Singular)",
+   "genus": "n",
+   "satz": "К ча́ю мы купи́ли пече́нье.",
+   "satz_de": "Zum Tee haben wir Kekse gekauft.",
+   "hinweis": "пече́нье – Akkusativ (was gekauft?), sächlich: gleich wie der Nominativ. к ча́ю – zum Tee (к + Dativ, -ю)"
+  },
+  {
+   "id": "shokolad",
+   "ru": "шокола́д",
+   "de": "die Schokolade",
+   "genus": "m",
+   "satz": "Ско́лько сто́ит э́тот шокола́д?",
+   "satz_de": "Was kostet diese Schokolade?",
+   "hinweis": "шокола́д – Nominativ (er ist das Subjekt: er kostet). Im Russischen männlich: э́тот шокола́д. сто́ит „kostet“, стои́т „steht“"
+  },
+  {
+   "id": "konfety",
+   "ru": "конфе́ты",
+   "de": "die Pralinen, Bonbons",
+   "genus": "pl",
+   "satz": "Я куплю́ коро́бку конфе́т для ба́бушки.",
+   "satz_de": "Ich kaufe eine Schachtel Pralinen für Oma.",
+   "hinweis": "конфе́т – Genitiv Plural nach коро́бку (eine Schachtel wovon?): bei weiblichen Wörtern fällt das -а weg. для ба́бушки – Genitiv nach для"
+  },
+  {
+   "id": "pryaniki",
+   "ru": "пря́ники",
+   "de": "die Lebkuchen",
+   "genus": "pl",
+   "satz": "Ту́льские пря́ники о́чень вку́сные.",
+   "satz_de": "Lebkuchen aus Tula sind sehr lecker.",
+   "hinweis": "пря́ники – Nominativ Plural (Subjekt); Einzahl пря́ник. Die Stadt Ту́ла ist für ihre пря́ники berühmt"
+  },
+  {
+   "id": "kvas",
+   "ru": "квас",
+   "de": "der Kwas (Brotgetränk)",
+   "genus": "m",
+   "satz": "Ле́том все пьют холо́дный квас.",
+   "satz_de": "Im Sommer trinken alle kalten Kwas.",
+   "hinweis": "квас – Akkusativ (was trinken sie?), männliche Sache: gleich wie der Nominativ. ле́том – im Sommer (Instrumental ohne Präposition)"
+  },
+  {
+   "id": "limonad",
+   "ru": "лимона́д",
+   "de": "die Limonade",
+   "genus": "m",
+   "satz": "Ма́льчик хо́чет буты́лку лимона́да.",
+   "satz_de": "Der Junge möchte eine Flasche Limonade.",
+   "hinweis": "лимона́да – Genitiv nach буты́лку (eine Flasche wovon?), männlich: -а. Im Russischen ist лимона́д männlich"
+  },
+  {
+   "id": "mors",
+   "ru": "морс",
+   "de": "der Mors (Beerengetränk)",
+   "genus": "m",
+   "satz": "Да́йте, пожа́луйста, литр мо́рса.",
+   "satz_de": "Geben Sie mir bitte einen Liter Mors.",
+   "hinweis": "мо́рса – Genitiv nach der Menge литр (ein Liter wovon?), männlich: -а"
+  },
+  {
+   "id": "kompot",
+   "ru": "компо́т",
+   "de": "das Kompott (Fruchtgetränk)",
+   "genus": "m",
+   "satz": "На обе́д у нас суп и компо́т.",
+   "satz_de": "Zu Mittag gibt es bei uns Suppe und Kompott.",
+   "hinweis": "компо́т – Nominativ (es ist da). Russisches компо́т wird getrunken. на обе́д – zum Mittagessen (на + Akkusativ)"
+  },
+  {
+   "id": "kefir",
+   "ru": "кефи́р",
+   "de": "der Kefir",
+   "genus": "m",
+   "satz": "Ве́чером де́душка пьёт стака́н кефи́ра.",
+   "satz_de": "Abends trinkt Opa ein Glas Kefir.",
+   "hinweis": "кефи́ра – Genitiv nach стака́н (ein Glas wovon?), männlich: -а"
+  },
+  {
+   "id": "ryazhenka",
+   "ru": "ря́женка",
+   "de": "die Rjaschenka (gebackene Sauermilch)",
+   "genus": "f",
+   "satz": "Ты уже́ про́бовал ря́женку?",
+   "satz_de": "Hast du schon Rjaschenka probiert?",
+   "hinweis": "ря́женку – Akkusativ (was probiert?), weiblich: -а wird zu -у"
+  },
+  {
+   "id": "smetana",
+   "ru": "смета́на",
+   "de": "der Schmand",
+   "genus": "f",
+   "satz": "Борщ едя́т со смета́ной.",
+   "satz_de": "Borschtsch isst man mit Schmand.",
+   "hinweis": "со смета́ной – Instrumental nach с „mit“, weiblich: -ой. Weil danach zwei Konsonanten folgen, steht со statt с"
+  },
+  {
+   "id": "yogurt",
+   "ru": "йо́гурт",
+   "de": "der Joghurt",
+   "genus": "m",
+   "satz": "На за́втрак я ем йо́гурт.",
+   "satz_de": "Zum Frühstück esse ich Joghurt.",
+   "hinweis": "йо́гурт – Akkusativ (was esse ich?), männliche Sache: gleich wie der Nominativ. на за́втрак – zum Frühstück"
+  },
+  {
+   "id": "tvorog",
+   "ru": "тво́рог",
+   "de": "der Quark",
+   "genus": "m",
+   "satz": "Из тво́рога де́лают сы́рники.",
+   "satz_de": "Aus Quark macht man Syrniki.",
+   "hinweis": "из тво́рога – Genitiv nach из (woraus?), männlich: -а. Man hört auch творо́г; beides ist richtig. сы́рники sind Quarkküchlein"
+  },
+  {
+   "id": "maslo_s",
+   "ru": "сли́вочное ма́сло",
+   "de": "die Butter",
+   "genus": "n",
+   "satz": "Я нама́зываю на хлеб сли́вочное ма́сло.",
+   "satz_de": "Ich streiche Butter aufs Brot.",
+   "hinweis": "ма́сло – Akkusativ (was streiche ich?), sächlich: gleich wie der Nominativ. на хлеб – aufs Brot (wohin? → Akkusativ)"
+  },
+  {
+   "id": "syrok",
+   "ru": "сыро́к",
+   "de": "der Quarkriegel",
+   "genus": "m",
+   "satz": "Ма́ма покупа́ет сы́ну сыро́к.",
+   "satz_de": "Mama kauft dem Sohn einen Quarkriegel.",
+   "hinweis": "сы́ну – Dativ (wem kauft sie?), männlich: -у. сыро́к ist Akkusativ; beim Beugen fällt das о aus: сырка́"
+  },
+  {
+   "id": "sosiski",
+   "ru": "соси́ски",
+   "de": "die Würstchen",
+   "genus": "pl",
+   "satz": "Свари́ три соси́ски!",
+   "satz_de": "Koch drei Würstchen!",
+   "hinweis": "соси́ски – nach три steht der Genitiv Singular: соси́ски (sieht hier wie der Nominativ Plural aus). Einzahl соси́ска"
+  },
+  {
+   "id": "pelmeni",
+   "ru": "пельме́ни",
+   "de": "die Pelmeni (Teigtaschen mit Fleisch)",
+   "genus": "pl",
+   "satz": "Вчера́ мы е́ли пельме́ни со смета́ной.",
+   "satz_de": "Gestern haben wir Pelmeni mit Schmand gegessen.",
+   "hinweis": "пельме́ни – Akkusativ (was gegessen?), Mehrzahl wie der Nominativ. со смета́ной – Instrumental nach с „mit“, -ой"
+  },
+  {
+   "id": "vareniki",
+   "ru": "варе́ники",
+   "de": "die Wareniki (gefüllte Teigtaschen)",
+   "genus": "pl",
+   "satz": "Я люблю́ варе́ники с карто́шкой.",
+   "satz_de": "Ich mag Wareniki mit Kartoffelfüllung.",
+   "hinweis": "с карто́шкой – Instrumental nach с „mit“, weiblich: -ой. варе́ники – Akkusativ Plural (was mag ich?)"
+  },
+  {
+   "id": "morozhenoe",
+   "ru": "моро́женое",
+   "de": "das Eis",
+   "genus": "n",
+   "satz": "Купи́ мне, пожа́луйста, моро́женое!",
+   "satz_de": "Kauf mir bitte ein Eis!",
+   "hinweis": "моро́женое – Akkusativ (was kaufen?), sächlich: gleich wie der Nominativ; es wird wie ein Adjektiv gebeugt. мне – mir (Dativ)"
+  },
+  {
+   "id": "ovoshchi_z",
+   "ru": "заморо́женные о́вощи",
+   "de": "das Tiefkühlgemüse (russisch Plural)",
+   "genus": "pl",
+   "satz": "В морози́льнике лежа́т заморо́женные о́вощи.",
+   "satz_de": "In der Tiefkühltruhe liegt Tiefkühlgemüse.",
+   "hinweis": "о́вощи – Nominativ Plural (Subjekt), deshalb лежа́т. в морози́льнике – wo? → Präpositiv, -е"
+  },
+  {
+   "id": "truhe",
+   "ru": "морози́льник",
+   "de": "die Tiefkühltruhe",
+   "genus": "m",
+   "satz": "Моро́женое лежи́т в морози́льнике.",
+   "satz_de": "Das Eis liegt in der Tiefkühltruhe.",
+   "hinweis": "в морози́льнике – Präpositiv auf die Frage wo?, männlich: -е. морози́льник heißt auch das Gefrierfach"
+  },
+  {
+   "id": "kartoffel",
+   "ru": "карто́фель",
+   "de": "die Kartoffeln (Sammelwort im Singular)",
+   "genus": "m",
+   "satz": "Килогра́мм карто́феля сто́ит со́рок пять рубле́й.",
+   "satz_de": "Ein Kilo Kartoffeln kostet 45 Rubel.",
+   "hinweis": "карто́феля – Genitiv nach килогра́мм (ein Kilo wovon?), männlich auf -ь: -я. рубле́й – Genitiv Plural nach 5. Im Alltag sagt man auch карто́шка"
+  },
+  {
+   "id": "zwiebel",
+   "ru": "лук",
+   "de": "die Zwiebeln (Sammelwort im Singular)",
+   "genus": "m",
+   "satz": "Для су́па ну́жен лук.",
+   "satz_de": "Für die Suppe braucht man Zwiebeln.",
+   "hinweis": "лук – Nominativ (er ist das Subjekt: er ist nötig). для су́па – Genitiv nach для (für), männlich: -а"
+  },
+  {
+   "id": "moehre",
+   "ru": "морко́вь",
+   "de": "die Möhren (Sammelwort im Singular)",
+   "genus": "f",
+   "satz": "Мне ну́жно полкило́ морко́ви.",
+   "satz_de": "Ich brauche ein halbes Kilo Möhren.",
+   "hinweis": "морко́ви – Genitiv nach der Menge полкило́ (wovon?), weiblich auf -ь: -и"
+  },
+  {
+   "id": "kohl",
+   "ru": "капу́ста",
+   "de": "der Kohl",
+   "genus": "f",
+   "satz": "Из капу́сты ва́рят щи.",
+   "satz_de": "Aus Kohl kocht man Schtschi.",
+   "hinweis": "из капу́сты – Genitiv nach из (woraus?), weiblich: -а wird zu -ы. щи ist die russische Kohlsuppe"
+  },
+  {
+   "id": "orange",
+   "ru": "апельси́ны",
+   "de": "die Orangen",
+   "genus": "pl",
+   "satz": "У вас сла́дкие апельси́ны?",
+   "satz_de": "Sind Ihre Orangen süß?",
+   "hinweis": "апельси́ны – Nominativ Plural (Subjekt). у вас – bei Ihnen (у + Genitiv); „sind“ fällt im Russischen weg"
+  },
+  {
+   "id": "birne",
+   "ru": "гру́ши",
+   "de": "die Birnen",
+   "genus": "pl",
+   "satz": "Килогра́мм груш сто́ит сто пятьдеся́т де́вять рубле́й.",
+   "satz_de": "Ein Kilo Birnen kostet 159 Rubel.",
+   "hinweis": "груш – Genitiv Plural nach килогра́мм (ein Kilo wovon?): bei гру́ша fällt das -а weg. рубле́й – Genitiv Plural nach 9"
+  },
+  {
+   "id": "paprika",
+   "ru": "пе́рец",
+   "de": "die Paprika",
+   "genus": "m",
+   "satz": "Покажи́те, пожа́луйста, кра́сный пе́рец.",
+   "satz_de": "Zeigen Sie mir bitte die rote Paprika.",
+   "hinweis": "пе́рец – Akkusativ (was zeigen?), männliche Sache: gleich wie der Nominativ. пе́рец heißt auch Pfeffer; beim Beugen fällt das е aus: пе́рца"
+  },
+  {
+   "id": "melone",
+   "ru": "арбу́зы",
+   "de": "die Wassermelonen",
+   "genus": "pl",
+   "satz": "Ле́том здесь мно́го арбу́зов.",
+   "satz_de": "Im Sommer gibt es hier viele Wassermelonen.",
+   "hinweis": "арбу́зов – Genitiv Plural nach мно́го (viele), männlich: -ов. Einzahl арбу́з"
+  },
+  {
+   "id": "zhvachka",
+   "ru": "жва́чка",
+   "de": "der Kaugummi",
+   "genus": "f",
+   "satz": "У ка́ссы лежи́т жва́чка.",
+   "satz_de": "An der Kasse liegt Kaugummi.",
+   "hinweis": "у ка́ссы – Genitiv nach у (bei, an), weiblich: -ы. жва́чка – Nominativ (Subjekt), umgangssprachlich"
+  },
+  {
+   "id": "batonchik",
+   "ru": "бато́нчик",
+   "de": "der Riegel (Schokoriegel)",
+   "genus": "m",
+   "satz": "Сын про́сит шокола́дный бато́нчик.",
+   "satz_de": "Der Sohn bittet um einen Schokoriegel.",
+   "hinweis": "бато́нчик – Akkusativ (worum bittet er?), männliche Sache: gleich wie der Nominativ. проси́ть steht hier ohne Präposition"
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Boden, der Fußboden",
+   "genus": "m",
+   "satz": "На полу́ лежи́т пли́тка.",
+   "satz_de": "Auf dem Boden liegen Fliesen.",
+   "hinweis": "на полу́ – Präpositiv auf die Frage wo?; пол hat hier die betonte Sonderendung -у́. пли́тка – Fliesen (Sammelwort, Einzahl)"
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "На стене́ виси́т плака́т.",
+   "satz_de": "An der Wand hängt ein Plakat.",
+   "hinweis": "на стене́ – Präpositiv auf die Frage wo?, weiblich: -е́. Mehrzahl сте́ны (die Betonung springt nach vorn)"
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (des Raumes)",
+   "genus": "m",
+   "satz": "На потолке́ горя́т ла́мпы.",
+   "satz_de": "An der Decke brennen Lampen.",
+   "hinweis": "на потолке́ – Präpositiv auf die Frage wo?, -е́. Beim Beugen fällt das о vor к aus: потоло́к → потолка́"
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Пли́нтус идёт вдоль стены́.",
+   "satz_de": "Die Fußleiste läuft an der Wand entlang.",
+   "hinweis": "вдоль стены́ – Genitiv nach вдоль (entlang), weiblich: -ы́. идёт heißt hier „verläuft“"
+  },
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die Lampe",
+   "genus": "f",
+   "satz": "Э́та ла́мпа све́тит о́чень я́рко.",
+   "satz_de": "Diese Lampe leuchtet sehr hell.",
+   "hinweis": "ла́мпа – Nominativ (Subjekt), weiblich: э́та. я́рко – hell (Adverb: wie leuchtet sie?)"
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "За окно́м гуля́ют лю́ди.",
+   "satz_de": "Draußen vor dem Fenster gehen Leute spazieren.",
+   "hinweis": "за окно́м – Instrumental nach за auf die Frage wo? (hinter, draußen vor), sächlich: -о́м"
+  },
+  {
+   "id": "vkhod",
+   "ru": "вход",
+   "de": "der Eingang",
+   "genus": "m",
+   "satz": "У вхо́да стоя́т теле́жки.",
+   "satz_de": "Am Eingang stehen Einkaufswagen.",
+   "hinweis": "у вхо́да – Genitiv nach у (bei, an), männlich: -а. теле́жки – Nominativ Plural (nach к steht -и, nie -ы)"
+  },
+  {
+   "id": "vykhod",
+   "ru": "вы́ход",
+   "de": "der Ausgang",
+   "genus": "m",
+   "satz": "Ка́сса нахо́дится пе́ред вы́ходом.",
+   "satz_de": "Die Kasse ist vor dem Ausgang.",
+   "hinweis": "пе́ред вы́ходом – Instrumental nach пе́ред (vor), männlich: -ом. нахо́дится – befindet sich"
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Дверь открыва́ется сама́.",
+   "satz_de": "Die Tür geht von selbst auf.",
+   "hinweis": "дверь – Nominativ (Subjekt), weiblich auf -ь, deshalb сама́ („selbst“, weiblich)"
+  },
+  {
+   "id": "vyveska",
+   "ru": "вы́веска",
+   "de": "das Schild",
+   "genus": "f",
+   "satz": "Под вы́веской «Молоко́» стои́т холоди́льник.",
+   "satz_de": "Unter dem Schild „Milch“ steht das Kühlregal.",
+   "hinweis": "под вы́веской – Instrumental nach под auf die Frage wo?, weiblich: -ой"
+  },
+  {
+   "id": "plakat",
+   "ru": "плака́т",
+   "de": "das Plakat",
+   "genus": "m",
+   "satz": "Я чита́ю, что напи́сано на плака́те.",
+   "satz_de": "Ich lese, was auf dem Plakat steht.",
+   "hinweis": "на плака́те – Präpositiv auf die Frage wo?, männlich: -е. напи́сано – geschrieben (es steht da)"
+  },
+  {
+   "id": "tsennik",
+   "ru": "це́нник",
+   "de": "das Preisschild",
+   "genus": "m",
+   "satz": "Цена́ напи́сана на це́ннике.",
+   "satz_de": "Der Preis steht auf dem Preisschild.",
+   "hinweis": "на це́ннике – Präpositiv auf die Frage wo?, männlich: -е. напи́сана – geschrieben (weiblich wegen цена́)"
+  },
+  {
+   "id": "rastenie",
+   "ru": "расте́ние",
+   "de": "die Pflanze",
+   "genus": "n",
+   "satz": "Расте́ние стои́т в горшке́.",
+   "satz_de": "Die Pflanze steht in einem Topf.",
+   "hinweis": "в горшке́ – Präpositiv auf die Frage wo?, männlich: -е́. Beim Beugen fällt das о aus: горшо́к → горшке́"
+  },
+  {
+   "id": "prilavok",
+   "ru": "прила́вок",
+   "de": "die Verkaufstheke",
+   "genus": "m",
+   "satz": "Покупа́тель идёт к прила́вку.",
+   "satz_de": "Der Kunde geht zur Theke.",
+   "hinweis": "к прила́вку – Dativ nach к (zu, an … heran), männlich: -у. Beim Beugen fällt das о aus: прила́вок → прила́вку"
+  },
+  {
+   "id": "plitka",
+   "ru": "пли́тка",
+   "de": "die Fliesen (Sammelwort)",
+   "genus": "f",
+   "satz": "Стена́ за прила́вком покры́та бе́лой пли́ткой.",
+   "satz_de": "Die Wand hinter der Theke ist weiß gefliest.",
+   "hinweis": "пли́ткой – Instrumental (womit bedeckt?), weiblich: Adjektiv und Nomen -ой. за прила́вком – Instrumental nach за (wo?). пли́тка heißt auch die Tafel Schokolade"
+  },
+  {
+   "id": "nozh",
+   "ru": "нож",
+   "de": "das Messer",
+   "genus": "m",
+   "satz": "Продавщи́ца ре́жет сыр о́стрым ножо́м.",
+   "satz_de": "Die Verkäuferin schneidet den Käse mit einem scharfen Messer.",
+   "hinweis": "ножо́м – Instrumental ohne Präposition (womit? – Werkzeug), männlich: -о́м. Die Betonung geht beim Beugen auf die Endung: нож → ножа́"
+  },
+  {
+   "id": "slayser",
+   "ru": "ломтере́зка",
+   "de": "die Aufschnittmaschine",
+   "genus": "f",
+   "satz": "Ломтере́зкой ре́жут ветчину́ то́нкими ло́мтиками.",
+   "satz_de": "Mit der Aufschnittmaschine schneidet man Schinken in dünne Scheiben.",
+   "hinweis": "ломтере́зкой – Instrumental ohne Präposition (womit? – Werkzeug), weiblich: -ой. ло́мтиками – in Scheiben (Instrumental Plural)"
+  },
+  {
+   "id": "doska",
+   "ru": "разде́лочная доска́",
+   "de": "das Schneidebrett",
+   "genus": "f",
+   "satz": "Разде́лочная доска́ стои́т у стены́.",
+   "satz_de": "Das Schneidebrett steht an der Wand.",
+   "hinweis": "у стены́ – Genitiv auf die Frage wo?, denn у (bei, an) verlangt immer den Genitiv; weiblich: -ы. доска́ allein heißt Brett oder Tafel"
+  },
+  {
+   "id": "banka",
+   "ru": "ба́нка",
+   "de": "das Glas (mit Deckel), die Dose",
+   "genus": "f",
+   "satz": "Я не могу́ откры́ть э́ту ба́нку.",
+   "satz_de": "Ich kann dieses Glas nicht öffnen.",
+   "hinweis": "э́ту ба́нку – Akkusativ (was öffnen?), weiblich: -у. Das Trinkglas heißt стака́н"
+  },
+  {
+   "id": "olivki",
+   "ru": "оли́вки",
+   "de": "die Oliven",
+   "genus": "pl",
+   "satz": "Да́йте, пожа́луйста, две́сти грамм оли́вок.",
+   "satz_de": "Geben Sie mir bitte zweihundert Gramm Oliven.",
+   "hinweis": "оли́вок – Genitiv Plural nach der Menge (200 Gramm wovon?), Endung weg, dazwischen -о-: оли́вка → оли́вок"
+  },
+  {
+   "id": "tarelki",
+   "ru": "таре́лки",
+   "de": "die Teller",
+   "genus": "pl",
+   "satz": "На прила́вке стоя́т таре́лки.",
+   "satz_de": "Auf der Theke stehen Teller.",
+   "hinweis": "таре́лки – Nominativ Plural (wer oder was steht?), nach к immer -и. Teller stehen im Russischen: стоя́т"
+  },
+  {
+   "id": "bumaga",
+   "ru": "бума́га",
+   "de": "das Papier",
+   "genus": "f",
+   "satz": "Продавщи́ца завора́чивает сыр в бума́гу.",
+   "satz_de": "Die Verkäuferin wickelt den Käse in Papier ein.",
+   "hinweis": "в бума́гу – Akkusativ, denn wohin? (hinein in …), weiblich: -у"
+  },
+  {
+   "id": "peregorodka",
+   "ru": "перегоро́дка",
+   "de": "die Trennwand",
+   "genus": "f",
+   "satz": "Касси́р сиди́т пе́ред перегоро́дкой.",
+   "satz_de": "Der Kassierer sitzt vor der Trennwand.",
+   "hinweis": "пе́ред перегоро́дкой – Instrumental nach пе́ред auf die Frage wo?, weiblich: -ой"
+  },
+  {
+   "id": "kolbaski",
+   "ru": "колба́ски",
+   "de": "die kleinen Würste",
+   "genus": "pl",
+   "satz": "За прила́вком вися́т колба́ски.",
+   "satz_de": "Hinter der Theke hängen kleine Würste.",
+   "hinweis": "за прила́вком – Instrumental nach за auf die Frage wo? (hinter), männlich: -ом. колба́ски – Verkleinerung von колбаса́, Einzahl колба́ска"
+  },
+  {
+   "id": "yashchik",
+   "ru": "я́щик",
+   "de": "die Kiste (Obstkiste)",
+   "genus": "m",
+   "satz": "В я́щике нет гнилы́х я́блок.",
+   "satz_de": "In der Kiste sind keine faulen Äpfel.",
+   "hinweis": "в я́щике – Präpositiv auf die Frage wo?, männlich: -е. я́блок – Genitiv Plural nach нет"
+  },
+  {
+   "id": "lenta",
+   "ru": "ле́нта",
+   "de": "das Kassenband",
+   "genus": "f",
+   "satz": "Положи́те проду́кты на ле́нту.",
+   "satz_de": "Legen Sie die Lebensmittel aufs Band.",
+   "hinweis": "на ле́нту – Akkusativ auf die Frage wohin?, weiblich: -у. Liegt es schon dort (wo?): на ле́нте"
+  },
+  {
+   "id": "ekran",
+   "ru": "экра́н",
+   "de": "das Kassendisplay, der Bildschirm",
+   "genus": "m",
+   "satz": "На экра́не видна́ су́мма.",
+   "satz_de": "Auf dem Display sieht man die Summe.",
+   "hinweis": "на экра́не – Präpositiv auf die Frage wo?, männlich: -е. видна́ – zu sehen (weiblich wegen су́мма)"
+  },
+  {
+   "id": "terminal",
+   "ru": "термина́л",
+   "de": "das Kartenterminal",
+   "genus": "m",
+   "satz": "Приложи́те ка́рту к термина́лу!",
+   "satz_de": "Halten Sie die Karte ans Terminal!",
+   "hinweis": "к термина́лу – Dativ nach к (an … heran), männlich: -у. ка́рту – Akkusativ (was anlegen?)"
+  },
+  {
+   "id": "stul",
+   "ru": "стул",
+   "de": "der Stuhl",
+   "genus": "m",
+   "satz": "Касси́р сиди́т на сту́ле.",
+   "satz_de": "Der Kassierer sitzt auf einem Stuhl.",
+   "hinweis": "на сту́ле – Präpositiv auf die Frage wo?, männlich: -е"
+  },
+  {
+   "id": "pokupatel",
+   "ru": "покупа́тель",
+   "de": "der Kunde",
+   "genus": "m",
+   "satz": "Продавщи́ца помога́ет покупа́телю.",
+   "satz_de": "Die Verkäuferin hilft dem Kunden.",
+   "hinweis": "покупа́телю – Dativ nach помога́ть (wem hilft sie?), männlich auf -ь: -ю"
+  },
+  {
+   "id": "pokupatelnitsa",
+   "ru": "покупа́тельница",
+   "de": "die Kundin",
+   "genus": "f",
+   "satz": "У покупа́тельницы по́лная корзи́на.",
+   "satz_de": "Die Kundin hat einen vollen Korb.",
+   "hinweis": "у покупа́тельницы – Genitiv nach у (bei wem? = wer hat?), weiblich: -ы. корзи́на – Nominativ: das, was sie hat"
+  },
+  {
+   "id": "ventilyatsiya",
+   "ru": "вентиляцио́нная решётка",
+   "de": "das Lüftungsgitter",
+   "genus": "f",
+   "satz": "Из вентиляцио́нной решётки ду́ет холо́дный во́здух.",
+   "satz_de": "Aus dem Lüftungsgitter weht kalte Luft.",
+   "hinweis": "из решётки – Genitiv nach из (aus), weiblich: Adjektiv -ой, Nomen -и (nach к). во́здух ist das Subjekt (Nominativ): er weht"
+  },
+  {
+   "id": "gromkogovoritel",
+   "ru": "громкоговори́тель",
+   "de": "der Lautsprecher",
+   "genus": "m",
+   "satz": "Из громкоговори́теля игра́ет му́зыка.",
+   "satz_de": "Aus dem Lautsprecher kommt Musik.",
+   "hinweis": "из громкоговори́теля – Genitiv, denn woher? (из + Genitiv), männlich auf -ь: -я"
+  }
+ ],
  "reise": {
   "neu_knopf": "Neuer Zettel →",
   "start_stufe": "einkaufen",

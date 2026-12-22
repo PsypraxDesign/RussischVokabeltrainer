@@ -1,0 +1,2090 @@
+{
+ "entdecken_hinweis": "Du bist im Wohnzimmer. Tippe auf den Fernseher, das Sofa, den Kater am Kamin …",
+ "woerter": [
+  {
+   "id": "televizor",
+   "ru": "телеви́зор",
+   "de": "der Fernseher",
+   "genus": "m",
+   "hotspot": "hs-televizor",
+   "satz": "Ве́чером мы смо́трим телеви́зор.",
+   "satz_de": "Abends sehen wir fern.",
+   "hinweis": "смотре́ть телеви́зор – fernsehen (wörtlich: den Fernseher ansehen). Akkusativ, denn wen/was?; bei Dingen gleich wie der Nominativ"
+  },
+  {
+   "id": "pult",
+   "ru": "пульт",
+   "de": "die Fernbedienung",
+   "genus": "m",
+   "hotspot": "hs-pult",
+   "satz": "Где пульт от телеви́зора?",
+   "satz_de": "Wo ist die Fernbedienung vom Fernseher?",
+   "hinweis": "от телеви́зора – vom Fernseher (от + Genitiv, Endung -а); so auch ключ от две́ри – der Schlüssel zur Tür"
+  },
+  {
+   "id": "gazeta",
+   "ru": "газе́та",
+   "de": "die Zeitung",
+   "genus": "f",
+   "hotspot": "hs-gazeta",
+   "satz": "В газе́те есть програ́мма переда́ч.",
+   "satz_de": "In der Zeitung steht das Fernsehprogramm.",
+   "hinweis": "в газе́те – in der Zeitung (wo? → Präpositiv, Endung -е); переда́ча – die Sendung, програ́мма переда́ч – „Programm der Sendungen“ (Genitiv Plural)"
+  },
+  {
+   "id": "divan",
+   "ru": "дива́н",
+   "de": "das Sofa",
+   "genus": "m",
+   "hotspot": "hs-divan",
+   "satz": "Де́ти сидя́т на дива́не.",
+   "satz_de": "Die Kinder sitzen auf dem Sofa.",
+   "hinweis": "на дива́не – auf dem Sofa (wo? → Präpositiv, Endung -е); auf die Frage wohin?: сесть на дива́н (Akkusativ)"
+  },
+  {
+   "id": "podushka",
+   "ru": "поду́шка",
+   "de": "das Kissen",
+   "genus": "f",
+   "hotspot": "hs-podushka",
+   "satz": "На дива́не лежа́т поду́шки.",
+   "satz_de": "Auf dem Sofa liegen Kissen.",
+   "hinweis": "Mehrzahl поду́шки (nach ш steht -и, nie -ы); das Wort gilt für Sofakissen und Kopfkissen"
+  },
+  {
+   "id": "pled",
+   "ru": "плед",
+   "de": "die Wolldecke",
+   "genus": "m",
+   "hotspot": "hs-pled",
+   "satz": "Мне хо́лодно, дай плед.",
+   "satz_de": "Mir ist kalt, gib mir die Wolldecke.",
+   "hinweis": "мне хо́лодно – mir ist kalt (Dativ, denn wem?); дай – gib! (Imperativ von дать)"
+  },
+  {
+   "id": "kreslo",
+   "ru": "кре́сло",
+   "de": "der Sessel",
+   "genus": "n",
+   "hotspot": "hs-kreslo",
+   "satz": "Де́душка сиди́т в кре́сле.",
+   "satz_de": "Opa sitzt im Sessel.",
+   "hinweis": "в кре́сле – im Sessel (wo? → Präpositiv, Endung -е). Auf dem Sofa ist man «на дива́не», im Sessel meist «в кре́сле»"
+  },
+  {
+   "id": "zhurnalny_stolik",
+   "ru": "журна́льный сто́лик",
+   "de": "der Couchtisch",
+   "genus": "m",
+   "hotspot": "hs-zhurnalny_stolik",
+   "satz": "Пульт лежи́т на журна́льном сто́лике.",
+   "satz_de": "Die Fernbedienung liegt auf dem Couchtisch.",
+   "hinweis": "на журна́льном сто́лике – auf dem Couchtisch (wo? → Präpositiv: -ом, -е); журна́л – die Zeitschrift, сто́лик – das Tischchen"
+  },
+  {
+   "id": "chashka",
+   "ru": "ча́шка",
+   "de": "die Tasse",
+   "genus": "f",
+   "hotspot": "hs-chashka",
+   "satz": "Я пью ча́шку ча́я.",
+   "satz_de": "Ich trinke eine Tasse Tee.",
+   "hinweis": "ча́шку – Akkusativ, denn was? (-а wird zu -у); ча́я – Genitiv: eine Tasse wovon?"
+  },
+  {
+   "id": "kovyor",
+   "ru": "ковёр",
+   "de": "der Teppich",
+   "genus": "m",
+   "hotspot": "hs-kovyor",
+   "satz": "На полу́ лежи́т ковёр.",
+   "satz_de": "Auf dem Boden liegt ein Teppich.",
+   "hinweis": "на полу́ – auf dem Boden (wo? → Präpositiv mit Sonderendung -у́). Beim Beugen fällt das ё aus: ковёр → ковра́, на ковре́"
+  },
+  {
+   "id": "torsher",
+   "ru": "торше́р",
+   "de": "die Stehlampe",
+   "genus": "m",
+   "hotspot": "hs-torsher",
+   "satz": "Торше́р стои́т ря́дом с кре́слом.",
+   "satz_de": "Die Stehlampe steht neben dem Sessel.",
+   "hinweis": "ря́дом с кре́слом – neben dem Sessel (с + Instrumental, Endung -ом); торше́р ist nur die hohe Lampe, die auf dem Boden steht"
+  },
+  {
+   "id": "lyustra",
+   "ru": "лю́стра",
+   "de": "der Kronleuchter",
+   "genus": "f",
+   "hotspot": "hs-lyustra",
+   "satz": "Включи́ лю́стру, здесь темно́.",
+   "satz_de": "Mach den Kronleuchter an, hier ist es dunkel.",
+   "hinweis": "лю́стру – Akkusativ, denn was? (-а wird zu -у); включи́ – mach an! (Imperativ von включи́ть)"
+  },
+  {
+   "id": "svechi",
+   "ru": "све́чи",
+   "de": "die Kerzen",
+   "genus": "pl",
+   "hotspot": "hs-svechi",
+   "satz": "На ками́не горя́т све́чи.",
+   "satz_de": "Auf dem Kamin brennen Kerzen.",
+   "hinweis": "Einzahl свеча́ – in der Mehrzahl springt die Betonung nach vorn: све́чи; горе́ть – brennen: они́ горя́т"
+  },
+  {
+   "id": "kamin",
+   "ru": "ками́н",
+   "de": "der Kamin",
+   "genus": "m",
+   "hotspot": "hs-kamin",
+   "satz": "Зимо́й мы сиди́м у ками́на.",
+   "satz_de": "Im Winter sitzen wir am Kamin.",
+   "hinweis": "у ками́на – am Kamin (у + Genitiv, Endung -а); зимо́й – im Winter (Instrumental ohne Präposition)"
+  },
+  {
+   "id": "kot",
+   "ru": "кот",
+   "de": "der Kater",
+   "genus": "m",
+   "hotspot": "hs-kot",
+   "satz": "Кот спит у ками́на.",
+   "satz_de": "Der Kater schläft am Kamin.",
+   "hinweis": "спать – schlafen: он спит; die Katze heißt ко́шка. Beim Beugen betont man das Ende: кот → кота́"
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "hotspot": "hs-chasy",
+   "satz": "Э́ти часы́ стоя́т на полу́.",
+   "satz_de": "Diese Uhr steht auf dem Boden.",
+   "hinweis": "часы́ gibt es nur in der Mehrzahl, auf Deutsch aber „die Uhr“; die Standuhr heißt genau напо́льные часы́ (пол – der Boden)",
+   "de_zahl": "sg"
+  },
+  {
+   "id": "kartina",
+   "ru": "карти́на",
+   "de": "das Gemälde",
+   "genus": "f",
+   "hotspot": "hs-kartina",
+   "satz": "Над ками́ном виси́т карти́на.",
+   "satz_de": "Über dem Kamin hängt ein Gemälde.",
+   "hinweis": "над ками́ном – über dem Kamin (wo? → над + Instrumental, Endung -ом); висе́ть – hängen: она́ виси́т"
+  },
+  {
+   "id": "fotografiya",
+   "ru": "фотогра́фия",
+   "de": "das Foto",
+   "genus": "f",
+   "hotspot": "hs-fotografiya",
+   "satz": "На фотогра́фии на́ша семья́.",
+   "satz_de": "Auf dem Foto ist unsere Familie.",
+   "hinweis": "на фотогра́фии – auf dem Foto (wo? → Präpositiv; Wörter auf -ия bekommen -ии); kurz auch фо́то"
+  },
+  {
+   "id": "knizhny_shkaf",
+   "ru": "кни́жный шкаф",
+   "de": "der Bücherschrank",
+   "genus": "m",
+   "hotspot": "hs-knizhny_shkaf",
+   "satz": "В кни́жном шкафу́ мно́го книг.",
+   "satz_de": "Im Bücherschrank sind viele Bücher.",
+   "hinweis": "в шкафу́ – im Schrank (wo? → Präpositiv mit Sonderendung -у́); книг – Genitiv Plural nach мно́го"
+  },
+  {
+   "id": "knigi",
+   "ru": "кни́ги",
+   "de": "die Bücher",
+   "genus": "pl",
+   "hotspot": "hs-knigi",
+   "satz": "Я чита́ю кни́ги по вечера́м.",
+   "satz_de": "Ich lese abends Bücher.",
+   "hinweis": "Einzahl кни́га; nach г steht -и, nie -ы. по вечера́м – abends, jeden Abend (по + Dativ Plural)"
+  },
+  {
+   "id": "pianino",
+   "ru": "пиани́но",
+   "de": "das Klavier",
+   "genus": "n",
+   "hotspot": "hs-pianino",
+   "satz": "Моя́ сестра́ игра́ет на пиани́но.",
+   "satz_de": "Meine Schwester spielt Klavier.",
+   "hinweis": "игра́ть на + Präpositiv – ein Instrument spielen; пиани́но ändert seine Form nie. Der Flügel heißt роя́ль"
+  },
+  {
+   "id": "samovar",
+   "ru": "самова́р",
+   "de": "der Samowar",
+   "genus": "m",
+   "hotspot": "hs-samovar",
+   "satz": "Самова́р стои́т на комо́де.",
+   "satz_de": "Der Samowar steht auf der Kommode.",
+   "hinweis": "на комо́де – auf der Kommode (wo? → Präpositiv, Endung -е); сам – selbst + вари́ть – kochen: „Selbstkocher“"
+  },
+  {
+   "id": "tsvetok",
+   "ru": "цвето́к",
+   "de": "die Pflanze, die Blume",
+   "genus": "m",
+   "hotspot": "hs-tsvetok",
+   "satz": "Я полива́ю цвето́к.",
+   "satz_de": "Ich gieße die Pflanze.",
+   "hinweis": "полива́ть – gießen (+ Akkusativ: was?); Mehrzahl цветы́. Auch grüne Zimmerpflanzen ohne Blüte heißen so"
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "hotspot": "hs-okno",
+   "satz": "За окно́м идёт снег.",
+   "satz_de": "Draußen vor dem Fenster schneit es.",
+   "hinweis": "за окно́м – vor dem Fenster, draußen (wörtlich „hinter dem Fenster“: за + Instrumental, Endung -о́м); идёт снег – es schneit"
+  },
+  {
+   "id": "shtory",
+   "ru": "што́ры",
+   "de": "die Vorhänge",
+   "genus": "pl",
+   "hotspot": "hs-shtory",
+   "satz": "Закро́й што́ры, пожа́луйста.",
+   "satz_de": "Mach bitte die Vorhänge zu.",
+   "hinweis": "закро́й – mach zu! (Imperativ von закры́ть); што́ры – Akkusativ, denn was?; bei Dingen in der Mehrzahl gleich wie der Nominativ"
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Boden, der Fußboden",
+   "genus": "m",
+   "satz": "Пол в гости́ной деревя́нный.",
+   "satz_de": "Der Boden im Wohnzimmer ist aus Holz.",
+   "hinweis": "в гости́ной – im Wohnzimmer (wo? → Präpositiv; гости́ная ist ein Adjektiv: Endung -ой); auf dem Boden: на полу́"
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "На стене́ вися́т фотогра́фии.",
+   "satz_de": "An der Wand hängen Fotos.",
+   "hinweis": "на стене́ – an der Wand (wo? → Präpositiv, Endung -е́); Mehrzahl сте́ны (die Betonung springt nach vorn)"
+  },
+  {
+   "id": "oboi",
+   "ru": "обо́и",
+   "de": "die Tapete",
+   "genus": "pl",
+   "satz": "Нам нра́вятся э́ти обо́и.",
+   "satz_de": "Uns gefällt diese Tapete.",
+   "hinweis": "обо́и gibt es nur in der Mehrzahl, auf Deutsch „die Tapete“; нам – uns (Dativ: wem gefällt es?)"
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (im Zimmer)",
+   "genus": "m",
+   "satz": "Потоло́к высо́кий и бе́лый.",
+   "satz_de": "Die Decke ist hoch und weiß.",
+   "hinweis": "на потолке́ – an der Decke (wo? → Präpositiv; das о fällt aus: потоло́к → потолка́)"
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Пли́нтус идёт вдоль стены́.",
+   "satz_de": "Die Fußleiste läuft an der Wand entlang.",
+   "hinweis": "вдоль стены́ – an der Wand entlang (вдоль + Genitiv, Endung -ы́)"
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Кто́-то стучи́т в дверь.",
+   "satz_de": "Jemand klopft an die Tür.",
+   "hinweis": "стуча́ть в дверь – an die Tür klopfen (в + Akkusativ: wohin?); дверь ist weiblich: э́та дверь"
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель нахо́дится у две́ри.",
+   "satz_de": "Der Lichtschalter ist an der Tür.",
+   "hinweis": "у две́ри – an der Tür (у + Genitiv, -ь wird zu -и); von выключа́ть – ausschalten"
+  },
+  {
+   "id": "rozetka",
+   "ru": "розе́тка",
+   "de": "die Steckdose",
+   "genus": "f",
+   "satz": "Розе́тка нахо́дится в углу́.",
+   "satz_de": "Die Steckdose ist in der Ecke.",
+   "hinweis": "в углу́ – in der Ecke (wo? → Präpositiv mit Sonderendung -у́; у́гол: das о fällt aus)"
+  },
+  {
+   "id": "karniz",
+   "ru": "карни́з",
+   "de": "die Gardinenstange",
+   "genus": "m",
+   "satz": "Што́ры вися́т на карни́зе.",
+   "satz_de": "Die Vorhänge hängen an der Gardinenstange.",
+   "hinweis": "на карни́зе – an der Stange (wo? → Präpositiv, Endung -е); карни́з heißt auch das Gesims am Haus"
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "На подоко́ннике стоя́т цветы́.",
+   "satz_de": "Auf der Fensterbank stehen Pflanzen.",
+   "hinweis": "на подоко́ннике – auf der Fensterbank (wo? → Präpositiv, Endung -е); под + окно́: was unter dem Fenster ist"
+  },
+  {
+   "id": "batareya",
+   "ru": "батаре́я",
+   "de": "der Heizkörper",
+   "genus": "f",
+   "satz": "Под окно́м тёплая батаре́я.",
+   "satz_de": "Unter dem Fenster ist ein warmer Heizkörper.",
+   "hinweis": "под окно́м – unter dem Fenster (wo? → под + Instrumental, Endung -о́м). Kleine Batterien heißen meist батаре́йки"
+  },
+  {
+   "id": "tumba",
+   "ru": "ту́мба",
+   "de": "das Lowboard, der niedrige Schrank",
+   "genus": "f",
+   "satz": "Над ту́мбой виси́т телеви́зор.",
+   "satz_de": "Über dem Lowboard hängt der Fernseher.",
+   "hinweis": "над ту́мбой – über dem Schrank (wo? → над + Instrumental, -а wird zu -ой)"
+  },
+  {
+   "id": "disk",
+   "ru": "ди́ски",
+   "de": "die Discs (Filme, Serien)",
+   "genus": "pl",
+   "satz": "На э́тих ди́сках фи́льмы и сериа́лы.",
+   "satz_de": "Auf diesen Discs sind Filme und Serien.",
+   "hinweis": "Einzahl диск; на ди́сках – auf den Discs (wo? → Präpositiv Plural, Endung -ах). In der Stufe „Fernsehen“ wählst du hier eine Sendung"
+  },
+  {
+   "id": "matryoshka",
+   "ru": "матрёшка",
+   "de": "die Matrjoschka",
+   "genus": "f",
+   "satz": "В большо́й матрёшке сиди́т ма́ленькая.",
+   "satz_de": "In der großen Matrjoschka sitzt eine kleine.",
+   "hinweis": "в большо́й матрёшке – in der großen Matrjoschka (wo? → Präpositiv: -ой, -е)"
+  },
+  {
+   "id": "globus",
+   "ru": "гло́бус",
+   "de": "der Globus",
+   "genus": "m",
+   "satz": "Покажи́ на гло́бусе Росси́ю.",
+   "satz_de": "Zeig Russland auf dem Globus.",
+   "hinweis": "на гло́бусе – auf dem Globus (wo? → Präpositiv, Endung -е); Росси́ю – Akkusativ, denn was? (-я wird zu -ю)"
+  },
+  {
+   "id": "vaza",
+   "ru": "ва́за",
+   "de": "die Vase",
+   "genus": "f",
+   "satz": "Э́та ва́за из Гже́ли.",
+   "satz_de": "Diese Vase ist aus Gschel.",
+   "hinweis": "из Гже́ли – aus Gschel (woher? → из + Genitiv, -ь wird zu -и): ein Ort bei Moskau, berühmt für blau-weiße Keramik"
+  },
+  {
+   "id": "komod",
+   "ru": "комо́д",
+   "de": "die Kommode",
+   "genus": "m",
+   "satz": "Ска́терти лежа́т в комо́де.",
+   "satz_de": "Die Tischdecken liegen in der Kommode.",
+   "hinweis": "в комо́де – in der Kommode (wo? → Präpositiv, Endung -е); ска́терть – die Tischdecke"
+  },
+  {
+   "id": "podnos",
+   "ru": "подно́с",
+   "de": "das Tablett",
+   "genus": "m",
+   "satz": "Ча́шки стоя́т на подно́се.",
+   "satz_de": "Die Tassen stehen auf dem Tablett.",
+   "hinweis": "на подно́се – auf dem Tablett (wo? → Präpositiv, Endung -е); von подноси́ть – herantragen"
+  },
+  {
+   "id": "ogon",
+   "ru": "ого́нь",
+   "de": "das Feuer",
+   "genus": "m",
+   "satz": "В ками́не гори́т ого́нь.",
+   "satz_de": "Im Kamin brennt ein Feuer.",
+   "hinweis": "в ками́не – im Kamin (wo? → Präpositiv, Endung -е); ого́нь ist männlich, beim Beugen fällt das о aus: огня́"
+  },
+  {
+   "id": "kaminnaya_polka",
+   "ru": "ками́нная по́лка",
+   "de": "der Kaminsims",
+   "genus": "f",
+   "satz": "Ва́за стои́т на ками́нной по́лке.",
+   "satz_de": "Die Vase steht auf dem Kaminsims.",
+   "hinweis": "на ками́нной по́лке – auf dem Kaminsims (wo? → Präpositiv: -ой, -е); по́лка – das Brett, das Regal"
+  },
+  {
+   "id": "drova",
+   "ru": "дрова́",
+   "de": "das Brennholz",
+   "genus": "pl",
+   "satz": "Дрова́ лежа́т в корзи́не.",
+   "satz_de": "Das Brennholz liegt im Korb.",
+   "hinweis": "дрова́ gibt es nur in der Mehrzahl; в корзи́не – im Korb (wo? → Präpositiv, Endung -е)"
+  },
+  {
+   "id": "kochergi",
+   "ru": "кочерга́",
+   "de": "der Schürhaken",
+   "genus": "f",
+   "satz": "Кочерга́ стои́т у ками́на.",
+   "satz_de": "Der Schürhaken steht am Kamin.",
+   "hinweis": "у ками́на – am Kamin (у + Genitiv, Endung -а)"
+  },
+  {
+   "id": "noty",
+   "ru": "но́ты",
+   "de": "die Noten",
+   "genus": "pl",
+   "satz": "Она́ игра́ет по но́там.",
+   "satz_de": "Sie spielt nach Noten.",
+   "hinweis": "по но́там – nach Noten (по + Dativ Plural, Endung -ам); eine einzelne Note ist но́та"
+  },
+  {
+   "id": "metronom",
+   "ru": "метроно́м",
+   "de": "das Metronom",
+   "genus": "m",
+   "satz": "Метроно́м отбива́ет такт.",
+   "satz_de": "Das Metronom schlägt den Takt.",
+   "hinweis": "отбива́ть такт – den Takt schlagen (+ Akkusativ: was?; bei Dingen gleich wie der Nominativ)"
+  },
+  {
+   "id": "banketka",
+   "ru": "банке́тка",
+   "de": "die Klavierbank",
+   "genus": "f",
+   "satz": "Пиани́ст сиди́т на банке́тке.",
+   "satz_de": "Der Pianist sitzt auf der Klavierbank.",
+   "hinweis": "на банке́тке – auf der Bank (wo? → Präpositiv, Endung -е); auch die kleine Sitzbank in der Diele heißt so"
+  }
+ ],
+ "kino": {
+  "art": "tv",
+  "titel": "Телеви́зор",
+  "titel_de": "Fernsehen",
+  "text": "Such dir eine Sendung aus – hier oder an den Hüllen unter dem Fernseher. Untertitel auf Russisch und Deutsch, jedes Wort lässt sich antippen.",
+  "filme": [
+   {
+    "id": "pogoda",
+    "jahr": "18:55",
+    "ru": "Прогно́з пого́ды",
+    "de": "Der Wetterbericht",
+    "farbe": "#14407a",
+    "szenen": [
+     {
+      "id": "gruss",
+      "bild": "studio",
+      "wer": {
+       "ru": "Мари́на",
+       "de": "Marina"
+      },
+      "stimme": "weiblich",
+      "ru": "До́брый ве́чер! Э́то прогно́з пого́ды.",
+      "de": "Guten Abend! Das ist der Wetterbericht.",
+      "info": "„Прогно́з пого́ды“ = Wettervorhersage. „Пого́да“ (Wetter) steht immer im Singular."
+     },
+     {
+      "id": "sputnik",
+      "wer": {
+       "ru": "Мари́на",
+       "de": "Marina"
+      },
+      "stimme": "weiblich",
+      "ru": "Смотри́те: над Росси́ей мно́го облако́в.",
+      "de": "Schauen Sie: Über Russland sind viele Wolken.",
+      "info": "„Мно́го“ verlangt den Genitiv Plural: мно́го облако́в (viele Wolken). „Над“ + Instrumental: над Росси́ей."
+     },
+     {
+      "id": "moskva",
+      "bild": "karte",
+      "wer": {
+       "ru": "Мари́на",
+       "de": "Marina"
+      },
+      "stimme": "weiblich",
+      "ru": "Сего́дня в Москве́ идёт снег: ми́нус пять гра́дусов.",
+      "de": "Heute schneit es in Moskau: minus fünf Grad.",
+      "info": "Nach 5 bis 20 steht „гра́дусов“ (Genitiv Plural). „В“ + Präpositiv: в Москве́ (wo?). „Идёт снег“ = es schneit (wörtlich: Schnee geht)."
+     },
+     {
+      "id": "piter",
+      "bild": "karte",
+      "wer": {
+       "ru": "Мари́на",
+       "de": "Marina"
+      },
+      "stimme": "weiblich",
+      "ru": "В Санкт-Петербу́рге идёт дождь. Там плюс два гра́дуса.",
+      "de": "In Sankt Petersburg regnet es. Dort sind es plus zwei Grad.",
+      "info": "Nach 2, 3, 4 steht „гра́дуса“ (Genitiv Singular): два гра́дуса. „Идёт дождь“ = es regnet."
+     },
+     {
+      "id": "sochi",
+      "bild": "karte",
+      "wer": {
+       "ru": "Мари́на",
+       "de": "Marina"
+      },
+      "stimme": "weiblich",
+      "ru": "А в Со́чи со́лнце! Плюс двена́дцать гра́дусов.",
+      "de": "Und in Sotschi scheint die Sonne! Plus zwölf Grad.",
+      "info": "„Со́чи“ wird nicht dekliniert: в Со́чи. Zwölf ist eine „Teen“-Zahl: wie bei 5–20 steht „гра́дусов“."
+     },
+     {
+      "id": "novosibirsk",
+      "bild": "karte",
+      "wer": {
+       "ru": "Мари́на",
+       "de": "Marina"
+      },
+      "stimme": "weiblich",
+      "ru": "В Новосиби́рске о́чень хо́лодно: ми́нус два́дцать пять гра́дусов.",
+      "de": "In Nowosibirsk ist es sehr kalt: minus fünfundzwanzig Grad.",
+      "info": "„Хо́лодно“ = es ist kalt (ohne Subjekt). Bei 25 entscheidet die letzte Zahl: пять → „гра́дусов“."
+     },
+     {
+      "id": "vladivostok",
+      "bild": "karte",
+      "wer": {
+       "ru": "Мари́на",
+       "de": "Marina"
+      },
+      "stimme": "weiblich",
+      "ru": "Во Владивосто́ке ду́ет си́льный ве́тер. Ми́нус де́вять гра́дусов.",
+      "de": "In Wladiwostok weht ein starker Wind. Minus neun Grad.",
+      "info": "„В“ wird vor „Вл-“ zu „во“: во Владивосто́ке. „Ду́ет ве́тер“ = der Wind weht."
+     },
+     {
+      "id": "zavtra",
+      "wer": {
+       "ru": "Мари́на",
+       "de": "Marina"
+      },
+      "stimme": "weiblich",
+      "ru": "А за́втра в Москве́ бу́дет со́лнечно: ми́нус три гра́дуса.",
+      "de": "Und morgen wird es in Moskau sonnig: minus drei Grad.",
+      "info": "„Бу́дет“ = es wird sein (Zukunft von быть). „Сего́дня“ = heute, „за́втра“ = morgen."
+     },
+     {
+      "id": "zont",
+      "bild": "sovet",
+      "wer": {
+       "ru": "Мари́на",
+       "de": "Marina"
+      },
+      "stimme": "weiblich",
+      "ru": "Но на вся́кий слу́чай возьми́те зонт!",
+      "de": "Aber nehmen Sie sicherheitshalber einen Schirm mit!",
+      "info": "„Возьми́те“ ist der höfliche Imperativ von взять (nehmen, vollendet zu брать). „На вся́кий слу́чай“ = für alle Fälle."
+     },
+     {
+      "id": "oy",
+      "bild": "sovet",
+      "wer": {
+       "ru": "Мари́на",
+       "de": "Marina"
+      },
+      "stimme": "weiblich",
+      "ru": "Ой! В сту́дии идёт дождь!",
+      "de": "Oh! Im Studio regnet es!",
+      "info": "Derselbe Satz wie bei den Städten: идёт дождь – nur diesmal „в сту́дии“ (im Studio)."
+     },
+     {
+      "id": "sasha",
+      "bild": "sovet",
+      "wer": {
+       "ru": "Са́ша",
+       "de": "Sascha"
+      },
+      "stimme": "maennlich",
+      "ru": "Извини́те, я полива́ю цветы́!",
+      "de": "Entschuldigung, ich gieße die Blumen!",
+      "info": "„Извини́те“ = Entschuldigung (höflich). „Полива́ть“ = gießen, „цветы́“ = Blumen (Plural)."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Кака́я пого́да в Москве́ сего́дня?",
+      "de": "Wie ist das Wetter heute in Moskau?",
+      "richtig": {
+       "text": "Идёт снег",
+       "de": "Es schneit"
+      },
+      "falsch": [
+       {
+        "text": "Идёт дождь",
+        "de": "Es regnet",
+        "hinweis": "Regen gab es in Sankt Petersburg, nicht in Moskau."
+       },
+       {
+        "text": "Со́лнечно",
+        "de": "Es ist sonnig",
+        "hinweis": "Sonnig war es in Sotschi. In Moskau bekommt man die Sonne erst morgen."
+       }
+      ]
+     },
+     {
+      "text": "Где сего́дня о́чень хо́лодно?",
+      "de": "Wo ist es heute sehr kalt?",
+      "richtig": {
+       "text": "В Новосиби́рске",
+       "de": "In Nowosibirsk"
+      },
+      "falsch": [
+       {
+        "text": "В Со́чи",
+        "de": "In Sotschi",
+        "hinweis": "In Sotschi scheint die Sonne und es sind plus zwölf Grad."
+       },
+       {
+        "text": "В Санкт-Петербу́рге",
+        "de": "In Sankt Petersburg",
+        "hinweis": "Dort regnet es bei plus zwei Grad: nass, aber nicht sehr kalt."
+       }
+      ]
+     },
+     {
+      "text": "Ско́лько гра́дусов в Со́чи?",
+      "de": "Wie viel Grad sind es in Sotschi?",
+      "richtig": {
+       "text": "Плюс двена́дцать",
+       "de": "Plus zwölf"
+      },
+      "falsch": [
+       {
+        "text": "Ми́нус двена́дцать",
+        "de": "Minus zwölf",
+        "hinweis": "„Плюс“ heißt über null; in Sotschi ist es warm."
+       },
+       {
+        "text": "Плюс два",
+        "de": "Plus zwei",
+        "hinweis": "Plus zwei sind es in Sankt Petersburg."
+       }
+      ]
+     },
+     {
+      "text": "Что де́лал Са́ша в сту́дии?",
+      "de": "Was machte Sascha im Studio?",
+      "richtig": {
+       "text": "Он полива́л цветы́",
+       "de": "Er goss die Blumen"
+      },
+      "falsch": [
+       {
+        "text": "Он принёс зонт",
+        "de": "Er brachte einen Schirm",
+        "hinweis": "Den Schirm hatte Marina schon in der Hand."
+       },
+       {
+        "text": "Он чита́л прогно́з",
+        "de": "Er las den Wetterbericht",
+        "hinweis": "Den Wetterbericht liest Marina vor, nicht Sascha."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "novosti",
+    "jahr": "19:00",
+    "ru": "Но́вости",
+    "de": "Die Nachrichten",
+    "farbe": "#6b1021",
+    "szenen": [
+     {
+      "id": "gruss",
+      "bild": "studio",
+      "wer": {
+       "ru": "И́горь",
+       "de": "Igor"
+      },
+      "stimme": "maennlich",
+      "ru": "До́брый ве́чер! Э́то «Но́вости».",
+      "de": "Guten Abend! Das sind die Nachrichten.",
+      "info": "„Но́вости“ (Nachrichten) gibt es nur im Plural: э́ти но́вости. Die Anführungszeichen « » sind die russischen."
+     },
+     {
+      "id": "park0",
+      "bild": "studio",
+      "wer": {
+       "ru": "О́льга",
+       "de": "Olga"
+      },
+      "stimme": "weiblich",
+      "ru": "Сего́дня в го́роде откры́ли но́вый парк.",
+      "de": "Heute hat man in der Stadt einen neuen Park eröffnet.",
+      "info": "„Откры́ли“ ohne Subjekt (3. Person Plural) heißt „man hat eröffnet“. „В го́роде“: Präpositiv, wo?"
+     },
+     {
+      "id": "park1",
+      "wer": {
+       "ru": "Ка́тя",
+       "de": "Katja"
+      },
+      "stimme": "weiblich",
+      "ru": "Я здесь, в но́вом па́рке. Пе́рвые го́сти — у́тки!",
+      "de": "Ich bin hier im neuen Park. Die ersten Gäste sind Enten!",
+      "info": "„В па́рке“: Präpositiv auf -е, denn wo? Die Betonung bleibt auf парк-. „Го́сти“ = Gäste (Plural von гость)."
+     },
+     {
+      "id": "metro1",
+      "bild": "metro",
+      "wer": {
+       "ru": "О́льга",
+       "de": "Olga"
+      },
+      "stimme": "weiblich",
+      "ru": "Кот Бори́с сам пое́хал на метро́.",
+      "de": "Kater Boris ist ganz allein mit der Metro gefahren.",
+      "info": "„Пое́хал“ = losgefahren (vollendeter Aspekt). „На метро́“: das Wort метро́ wird nicht dekliniert. „Сам“ = selbst, allein."
+     },
+     {
+      "id": "metro2",
+      "bild": "metro",
+      "wer": {
+       "ru": "О́льга",
+       "de": "Olga"
+      },
+      "stimme": "weiblich",
+      "ru": "Он сиде́л у окна́. Лю́ди смотре́ли на него́.",
+      "de": "Er saß am Fenster. Die Leute sahen ihn an.",
+      "info": "„У окна́“ = am Fenster (у + Genitiv). „На него́“: смотре́ть на + Akkusativ; nach Präposition bekommt он ein н-: на него́."
+     },
+     {
+      "id": "hozyayka",
+      "bild": "metro",
+      "wer": {
+       "ru": "И́горь",
+       "de": "Igor"
+      },
+      "stimme": "maennlich",
+      "ru": "Хозя́йка ждала́ его́ на ста́нции с ры́бой.",
+      "de": "Sein Frauchen wartete an der Station mit einem Fisch auf ihn.",
+      "info": "„С ры́бой“ = mit (einem) Fisch: с + Instrumental. „Ждать“ + Genitiv oder Akkusativ: ждала́ его́ = sie wartete auf ihn."
+     },
+     {
+      "id": "blin1",
+      "bild": "blin",
+      "wer": {
+       "ru": "И́горь",
+       "de": "Igor"
+      },
+      "stimme": "maennlich",
+      "ru": "На ры́нке испекли́ са́мую большу́ю го́ру блино́в.",
+      "de": "Auf dem Markt hat man den größten Berg Bliny gebacken.",
+      "info": "„Са́мый большо́й“ = der größte (Superlativ mit са́мый). „Гора́ блино́в“: блино́в ist Genitiv Plural, wie „ein Berg von Bliny“. Блины́ (Bliny) sind dünne Pfannkuchen."
+     },
+     {
+      "id": "blin2",
+      "bild": "blin",
+      "wer": {
+       "ru": "И́горь",
+       "de": "Igor"
+      },
+      "stimme": "maennlich",
+      "ru": "Три ты́сячи блино́в — и всё съе́ли за час!",
+      "de": "Dreitausend Bliny – und alles wurde in einer Stunde aufgegessen!",
+      "info": "Nach „три ты́сячи“ steht der Genitiv Plural: блино́в. „Съе́ли за час“ = in einer Stunde aufgegessen (Zeitdauer mit за)."
+     },
+     {
+      "id": "lebed1",
+      "bild": "lebed",
+      "wer": {
+       "ru": "Ка́тя",
+       "de": "Katja"
+      },
+      "stimme": "weiblich",
+      "ru": "Внима́ние! На доро́ге стои́т бе́лый ле́бедь.",
+      "de": "Achtung! Auf der Straße steht ein weißer Schwan.",
+      "info": "„Стои́т“ heißt „steht“ (aufrecht). „На доро́ге“: Präpositiv, wo? „Ле́бедь“ ist männlich, deshalb бе́лый."
+     },
+     {
+      "id": "lebed2",
+      "bild": "lebed",
+      "wer": {
+       "ru": "Ка́тя",
+       "de": "Katja"
+      },
+      "stimme": "weiblich",
+      "ru": "Маши́ны ждут: ле́бедь не хо́чет уходи́ть!",
+      "de": "Die Autos warten: Der Schwan will nicht weggehen!",
+      "info": "„Маши́ны ждут“ = die Autos warten (3. Person Plural von ждать). „Не хо́чет уходи́ть“: nach хоте́ть steht der Infinitiv."
+     },
+     {
+      "id": "final",
+      "bild": "studio",
+      "wer": {
+       "ru": "И́горь",
+       "de": "Igor"
+      },
+      "stimme": "maennlich",
+      "ru": "Ле́бедь уже́ ушёл домо́й. До за́втра!",
+      "de": "Der Schwan ist schon nach Hause gegangen. Bis morgen!",
+      "info": "„Ушёл“ = ist weggegangen (vollendet). „Домо́й“ = nach Hause (wohin?), „до за́втра“ = bis morgen."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Что откры́ли в го́роде?",
+      "de": "Was hat man in der Stadt eröffnet?",
+      "richtig": {
+       "text": "Но́вый парк",
+       "de": "Einen neuen Park"
+      },
+      "falsch": [
+       {
+        "text": "Но́вую шко́лу",
+        "de": "Eine neue Schule",
+        "hinweis": "Von einer Schule war keine Rede; eröffnet wurde ein Park."
+       },
+       {
+        "text": "Но́вое метро́",
+        "de": "Eine neue Metro",
+        "hinweis": "Die Metro kam nur in der zweiten Meldung vor: Der Kater fuhr damit."
+       }
+      ]
+     },
+     {
+      "text": "На чём пое́хал кот Бори́с?",
+      "de": "Womit fuhr Kater Boris?",
+      "richtig": {
+       "text": "На метро́",
+       "de": "Mit der Metro"
+      },
+      "falsch": [
+       {
+        "text": "На авто́бусе",
+        "de": "Mit dem Bus",
+        "hinweis": "Einen Bus gab es in der Meldung nicht. Der Kater saß im Metrowagen am Fenster."
+       },
+       {
+        "text": "На маши́не",
+        "de": "Mit dem Auto",
+        "hinweis": "Autos standen nur in der letzten Meldung, auf der Straße mit dem Schwan."
+       }
+      ]
+     },
+     {
+      "text": "Ско́лько блино́в бы́ло в горе́?",
+      "de": "Wie viele Bliny waren im Berg?",
+      "richtig": {
+       "text": "Три ты́сячи",
+       "de": "Dreitausend"
+      },
+      "falsch": [
+       {
+        "text": "Три́ста",
+        "de": "Dreihundert",
+        "hinweis": "Dreihundert wäre „три́ста“. Gesagt wurde „три ты́сячи“, das ist zehnmal so viel."
+       },
+       {
+        "text": "Ты́сяча",
+        "de": "Tausend",
+        "hinweis": "Tausend wäre „ты́сяча“; es waren dreitausend."
+       }
+      ]
+     },
+     {
+      "text": "Кто стоя́л на доро́ге?",
+      "de": "Wer stand auf der Straße?",
+      "richtig": {
+       "text": "Бе́лый ле́бедь",
+       "de": "Ein weißer Schwan"
+      },
+      "falsch": [
+       {
+        "text": "Ры́жий кот",
+        "de": "Ein roter Kater",
+        "hinweis": "Der rote Kater Boris war in der Metro, nicht auf der Straße."
+       },
+       {
+        "text": "Бе́лая у́тка",
+        "de": "Eine weiße Ente",
+        "hinweis": "Enten waren im Park die ersten Gäste. Auf der Straße stand ein Schwan."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "reklama",
+    "jahr": "19:25",
+    "ru": "Рекла́ма",
+    "de": "Werbung",
+    "farbe": "#c0301f",
+    "szenen": [
+     {
+      "id": "kvas1",
+      "bild": "kvas",
+      "wer": {
+       "ru": "Ди́ктор",
+       "de": "Sprecher"
+      },
+      "stimme": "maennlich",
+      "ru": "Хо́чется пить? Пей квас «Бульк»!",
+      "de": "Hast du Durst? Trink Kwass „Bulk“!",
+      "info": "„Хо́чется пить“ = man hat Durst (wörtlich: es wünscht sich zu trinken). „Пей!“ ist der Imperativ von пить. Kwass ist ein Getränk aus Brot."
+     },
+     {
+      "id": "kvas2",
+      "bild": "kvas",
+      "wer": {
+       "ru": "Ди́ктор",
+       "de": "Sprecher"
+      },
+      "stimme": "maennlich",
+      "ru": "Он вкусне́е лимона́да и холодне́е зимы́!",
+      "de": "Er ist leckerer als Limonade und kälter als der Winter!",
+      "info": "Der Komparativ endet meist auf -ее: вку́сный → вкусне́е, холо́дный → холодне́е. Das Verglichene steht im Genitiv: лимона́да, зимы́."
+     },
+     {
+      "id": "akciya1",
+      "wer": {
+       "ru": "Ди́ктор",
+       "de": "Sprecher"
+      },
+      "stimme": "maennlich",
+      "ru": "То́лько сего́дня втора́я буты́лка беспла́тно!",
+      "de": "Nur heute ist die zweite Flasche gratis!",
+      "info": "„То́лько сего́дня“ = nur heute, ein Klassiker der Werbung. „Беспла́тно“ = kostenlos. „Втора́я“ ist weiblich, weil буты́лка weiblich ist."
+     },
+     {
+      "id": "pyatno1",
+      "bild": "pyatno",
+      "wer": {
+       "ru": "Па́па",
+       "de": "Papa"
+      },
+      "stimme": "maennlich",
+      "ru": "Ой, како́е огро́мное пятно́!",
+      "de": "Oh, was für ein riesiger Fleck!",
+      "info": "„Пятно́“ (Fleck) ist sächlich, darum „како́е огро́мное“. „Ой!“ ist der Ausruf bei Schreck oder Schmerz."
+     },
+     {
+      "id": "pyatno2",
+      "bild": "pyatno",
+      "wer": {
+       "ru": "Ди́ктор",
+       "de": "Sprecherin"
+      },
+      "stimme": "weiblich",
+      "ru": "Не плачь! Бери́ порошо́к «Медве́дь»!",
+      "de": "Weine nicht! Nimm das Pulver „Medwed“!",
+      "info": "Verneinter Imperativ mit imperfektivem Verb: не плачь! „Бери́“ ist der Imperativ von брать (nehmen). Медве́дь = der Bär."
+     },
+     {
+      "id": "medved1",
+      "bild": "medved",
+      "wer": {
+       "ru": "Ди́ктор",
+       "de": "Sprecherin"
+      },
+      "stimme": "weiblich",
+      "ru": "Он стира́ет быстре́е, чем ты ду́маешь!",
+      "de": "Er wäscht schneller, als du denkst!",
+      "info": "Komparativ: бы́стро → быстре́е. Nach „чем“ steht ein ganzer Satz: чем ты ду́маешь = als du denkst."
+     },
+     {
+      "id": "medved2",
+      "bild": "medved",
+      "wer": {
+       "ru": "Ди́ктор",
+       "de": "Sprecherin"
+      },
+      "stimme": "weiblich",
+      "ru": "А кто стира́ет? Медве́дь, коне́чно!",
+      "de": "Und wer wäscht? Der Bär, natürlich!",
+      "info": "„Кто“ (wer) steht mit dem Verb in der 3. Person Singular: кто стира́ет? „Коне́чно“ spricht man „коне́шно“."
+     },
+     {
+      "id": "divan1",
+      "bild": "divan",
+      "wer": {
+       "ru": "Шёпот",
+       "de": "Flüsterer"
+      },
+      "stimme": "maennlich",
+      "ru": "Ты уста́л? Купи́ дива́н «Лень».",
+      "de": "Bist du müde? Kauf das Sofa „Faulheit“.",
+      "info": "„Купи́“ ist der Imperativ von купи́ть (kaufen). „Лень“ = Faulheit, Trägheit; das Wort ist weiblich."
+     },
+     {
+      "id": "divan2",
+      "bild": "divan",
+      "wer": {
+       "ru": "Шёпот",
+       "de": "Flüsterer"
+      },
+      "stimme": "maennlich",
+      "ru": "Он мя́гче о́блака и удо́бнее посте́ли.",
+      "de": "Er ist weicher als eine Wolke und bequemer als ein Bett.",
+      "info": "Unregelmäßiger Komparativ: мя́гкий → мя́гче. Regelmäßig: удо́бный → удо́бнее. Danach der Genitiv: о́блака (von о́блако), посте́ли."
+     },
+     {
+      "id": "dostavka1",
+      "wer": {
+       "ru": "Шёпот",
+       "de": "Flüsterer"
+      },
+      "stimme": "maennlich",
+      "ru": "Доста́вка за́втра. Сего́дня нам лень.",
+      "de": "Lieferung morgen. Heute haben wir keine Lust.",
+      "info": "„Нам лень“ = wir haben keine Lust (wörtlich: uns ist Faulheit). Die Person steht im Dativ: мне лень, тебе́ лень, нам лень."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Что холодне́е зимы́?",
+      "de": "Was ist kälter als der Winter?",
+      "richtig": {
+       "text": "Квас «Бульк»",
+       "de": "Kwass „Bulk“"
+      },
+      "falsch": [
+       {
+        "text": "Дива́н «Лень»",
+        "de": "Das Sofa „Faulheit“",
+        "hinweis": "Das Sofa ist weicher als eine Wolke, von Kälte war keine Rede."
+       },
+       {
+        "text": "Порошо́к «Медве́дь»",
+        "de": "Das Pulver „Medwed“",
+        "hinweis": "Das Pulver wäscht schneller, als man denkt. Mit Kälte hat es nichts zu tun."
+       }
+      ]
+     },
+     {
+      "text": "Что беспла́тно то́лько сего́дня?",
+      "de": "Was ist nur heute gratis?",
+      "richtig": {
+       "text": "Втора́я буты́лка",
+       "de": "Die zweite Flasche"
+      },
+      "falsch": [
+       {
+        "text": "Порошо́к",
+        "de": "Das Waschpulver",
+        "hinweis": "Beim Pulver gab es kein Sonderangebot."
+       },
+       {
+        "text": "Дива́н",
+        "de": "Das Sofa",
+        "hinweis": "Beim Sofa kam nur die Lieferung vor, und die ist erst morgen."
+       }
+      ]
+     },
+     {
+      "text": "Кто на са́мом де́ле стира́ет?",
+      "de": "Wer wäscht in Wirklichkeit?",
+      "richtig": {
+       "text": "Медве́дь",
+       "de": "Der Bär"
+      },
+      "falsch": [
+       {
+        "text": "Па́па",
+        "de": "Papa",
+        "hinweis": "Papa hat nur den Fleck. Gewaschen wird in der Maschine."
+       },
+       {
+        "text": "Ба́бушка",
+        "de": "Die Oma",
+        "hinweis": "Von einer Oma war nicht die Rede; in der Trommel sitzt ein Bär."
+       }
+      ]
+     },
+     {
+      "text": "Когда́ бу́дет доста́вка дива́на?",
+      "de": "Wann wird das Sofa geliefert?",
+      "richtig": {
+       "text": "За́втра",
+       "de": "Morgen"
+      },
+      "falsch": [
+       {
+        "text": "Сего́дня",
+        "de": "Heute",
+        "hinweis": "Heute haben alle keine Lust, deshalb ja der Satz: „Сего́дня нам лень“."
+       },
+       {
+        "text": "Че́рез час",
+        "de": "In einer Stunde",
+        "hinweis": "Eine Stunde war die Zeit, in der die Bliny in den Nachrichten aufgegessen wurden, nicht die Lieferzeit."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "zveri",
+    "jahr": "19:30",
+    "ru": "Жизнь ле́са",
+    "de": "Das Leben des Waldes",
+    "farbe": "#2f5b3f",
+    "szenen": [
+     {
+      "id": "vesna",
+      "bild": "baerin",
+      "ru": "Весно́й медве́дица выхо́дит из берло́ги с медвежа́тами.",
+      "de": "Im Frühling kommt die Bärin mit ihren Jungen aus der Höhle.",
+      "info": "„Берло́га“ ist die Winterhöhle des Bären. Die Jungen werden mitten im Winter in der Höhle geboren und sind im Frühling schon einige Monate alt. Die Jahreszeiten stehen ohne Präposition im Instrumental: весно́й, ле́том, о́сенью, зимо́й."
+     },
+     {
+      "id": "medvezhata",
+      "bild": "baerin",
+      "ru": "Медвежа́та игра́ют, а ма́ма и́щет пи́щу.",
+      "de": "Die Bärenjungen spielen, und die Mutter sucht Futter.",
+      "info": "„А“ stellt die beiden gegenüber: die einen spielen, die andere sucht. Иска́ть (suchen): я ищу́, ты и́щешь, она́ и́щет. „Пи́щу“ ist der Akkusativ von „пи́ща“ (Nahrung, Futter)."
+     },
+     {
+      "id": "los",
+      "ru": "Ле́том лось стои́т в реке́ и ест расте́ния.",
+      "de": "Im Sommer steht der Elch im Fluss und frisst Pflanzen.",
+      "info": "Elche fressen im Sommer gern Wasserpflanzen und tauchen dafür den Kopf tief ins Wasser. „В реке́“: в + Präpositiv antwortet auf „wo?“. „Ест“ gehört zu есть (essen, fressen): я ем, ты ешь, он ест."
+     },
+     {
+      "id": "ezh",
+      "ru": "О́сенью ёж ест о́чень мно́го: ему́ ну́жен жир на зи́му.",
+      "de": "Im Herbst frisst der Igel viel: Er braucht Fett für den Winter.",
+      "info": "Igel fressen sich im Herbst Fett an und halten dann Winterschlaf. „Ему́ ну́жен жир“ heißt wörtlich „Ihm ist Fett nötig“ – ну́жен richtet sich nach dem Wort жир (männlich)."
+     },
+     {
+      "id": "zayats",
+      "ru": "К зиме́ за́яц стано́вится бе́лым, и на сне́гу его́ не ви́дно.",
+      "de": "Zum Winter wird der Hase weiß, und im Schnee sieht man ihn nicht.",
+      "info": "Der Schneehase wechselt im Herbst sein graubraunes Sommerfell gegen ein weißes Winterfell; nur die Ohrspitzen bleiben dunkel. „Станови́ться + Instrumental“ heißt „werden“: er wird weiß – стано́вится бе́лым. „На сне́гу“: Sonderendung -у́ statt -е (wo?). „Ви́дно“ = man sieht."
+     },
+     {
+      "id": "lisa1",
+      "bild": "lisa",
+      "ru": "Зимо́й лиса́ слу́шает и ждёт. Мышь под сне́гом!",
+      "de": "Im Winter lauscht der Fuchs und wartet. Unter dem Schnee ist eine Maus!",
+      "info": "Füchse hören Mäuse unter dem Schnee und stürzen sich dann mit einem Sprung hinein. Ждать (warten): я жду, ты ждёшь, он ждёт. „Под сне́гом“: под + Instrumental heißt „unter“ (wo?)."
+     },
+     {
+      "id": "lisa2",
+      "bild": "lisa",
+      "ru": "Лиса́ пры́гает в снег, но мышь убега́ет.",
+      "de": "Der Fuchs springt in den Schnee, aber die Maus rennt davon.",
+      "info": "„Пры́гать в + Akkusativ“ heißt „hineinspringen“ (wohin?). Убега́ть = weglaufen, davonrennen. Oft entkommt die Maus: Dem Fuchs gelingt längst nicht jeder Sprung."
+     },
+     {
+      "id": "noch",
+      "ru": "Зимо́й сова́ но́чью не спит, а медве́дь спит в берло́ге.",
+      "de": "Im Winter schläft die Eule nachts nicht, aber der Bär schläft in der Höhle.",
+      "info": "Eulen jagen nachts; ihr weiches Gefieder macht den Flug fast lautlos. Der Bär hält Winterruhe. „Не спит“: die Verneinung steht direkt vor dem Verb. Спать (schlafen): я сплю, ты спишь, он спит."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Что де́лает медве́дь зимо́й?",
+      "de": "Was macht der Bär im Winter?",
+      "richtig": {
+       "text": "Спит в берло́ге",
+       "de": "Er schläft in der Höhle"
+      },
+      "falsch": [
+       {
+        "text": "Ест расте́ния в реке́",
+        "de": "Er frisst Pflanzen im Fluss",
+        "hinweis": "Das macht im Film der Elch, und zwar im Sommer."
+       },
+       {
+        "text": "Игра́ет с медвежа́тами",
+        "de": "Er spielt mit den Jungen",
+        "hinweis": "Gespielt haben die Bärenjungen im Frühling, nachdem sie die Höhle verlassen hatten."
+       }
+      ]
+     },
+     {
+      "text": "Како́й за́яц зимо́й?",
+      "de": "Wie ist der Hase im Winter?",
+      "richtig": {
+       "text": "Бе́лый",
+       "de": "Weiß"
+      },
+      "falsch": [
+       {
+        "text": "Се́рый",
+        "de": "Grau",
+        "hinweis": "Graubraun ist das Sommerfell. Zum Winter wechselt der Hase das Fell."
+       },
+       {
+        "text": "Кра́сный",
+        "de": "Rot",
+        "hinweis": "Rot ist der Fuchs, nicht der Hase."
+       }
+      ]
+     },
+     {
+      "text": "Что ест лось ле́том?",
+      "de": "Was frisst der Elch im Sommer?",
+      "richtig": {
+       "text": "Расте́ния",
+       "de": "Pflanzen"
+      },
+      "falsch": [
+       {
+        "text": "Мыше́й",
+        "de": "Mäuse",
+        "hinweis": "Mäuse jagt der Fuchs im Winter; der Elch frisst nur Pflanzen."
+       },
+       {
+        "text": "Ры́бу",
+        "de": "Fisch",
+        "hinweis": "Der Elch steht zwar im Fluss, aber er frisst Pflanzen, keinen Fisch."
+       }
+      ]
+     },
+     {
+      "text": "Что де́лает лиса́ зимо́й?",
+      "de": "Was macht der Fuchs im Winter?",
+      "richtig": {
+       "text": "Слу́шает и ждёт",
+       "de": "Er lauscht und wartet"
+      },
+      "falsch": [
+       {
+        "text": "Спит в берло́ге",
+        "de": "Er schläft in der Höhle",
+        "hinweis": "Das tut im Film der Bär, nicht der Fuchs."
+       },
+       {
+        "text": "Ест я́годы",
+        "de": "Er frisst Beeren",
+        "hinweis": "Im Winter gibt es kaum Beeren; im Film lauscht der Fuchs auf eine Maus unter dem Schnee."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sport",
+    "jahr": "20:15",
+    "ru": "Хокке́й",
+    "de": "Eishockey",
+    "farbe": "#c4202c",
+    "szenen": [
+     {
+      "id": "anpfiff1",
+      "bild": "halle",
+      "wer": {
+       "ru": "Коммента́тор",
+       "de": "Kommentator"
+      },
+      "stimme": "maennlich",
+      "ru": "Сего́дня игра́ют «Медве́ди» и «Во́лки»!",
+      "de": "Heute spielen die „Bären“ und die „Wölfe“!",
+      "info": "Die beiden Mannschaften sind erfunden. Beim Eishockey stehen sechs Spieler je Team auf dem Eis: fünf Feldspieler und ein Torwart (врата́рь)."
+     },
+     {
+      "id": "anpfiff2",
+      "bild": "halle",
+      "wer": {
+       "ru": "Коммента́тор",
+       "de": "Kommentator"
+      },
+      "stimme": "maennlich",
+      "ru": "Они́ игра́ют в хокке́й. Нача́ло игры́!",
+      "de": "Sie spielen Eishockey. Das Spiel beginnt!",
+      "info": "„Игра́ть в + Akkusativ“ steht bei Spielen und Sportarten: игра́ть в хокке́й, в футбо́л, в ша́хматы. „Нача́ло игры́“ = der Beginn des Spiels (игры́ ist der Genitiv von игра́)."
+     },
+     {
+      "id": "angriff",
+      "wer": {
+       "ru": "Коммента́тор",
+       "de": "Kommentator"
+      },
+      "stimme": "maennlich",
+      "ru": "«Медве́ди» атаку́ют и забива́ют гол! Оди́н — ноль!",
+      "de": "Die „Bären“ greifen an und schießen ein Tor! Eins zu null!",
+      "info": "„Забива́ют“ (unvollendet) schildert, was gerade geschieht; ist das Tor gefallen, sagt man „заби́ли гол“ (vollendet: заби́ть). Der Spielstand wird mit Strich gesprochen: „оди́н — ноль“ = 1:0. Im Eishockey spielt man mit einer Scheibe (ша́йба), nicht mit einem Ball."
+     },
+     {
+      "id": "zeitlupe",
+      "wer": {
+       "ru": "Ни́на",
+       "de": "Nina"
+      },
+      "stimme": "weiblich",
+      "ru": "Смотри́те ещё раз: «Медве́ди» забива́ют гол.",
+      "de": "Schauen Sie noch einmal: Die „Bären“ schießen ein Tor.",
+      "info": "Die Zeitlupe (Wiederholung) zeigt dieselbe Szene noch einmal, nur langsamer. „Ещё раз“ = noch einmal. „Смотри́те“ ist die höfliche Aufforderung (Sie/ihr) zu смотре́ть."
+     },
+     {
+      "id": "konter",
+      "wer": {
+       "ru": "Коммента́тор",
+       "de": "Kommentator"
+      },
+      "stimme": "maennlich",
+      "ru": "Но «Во́лки» не спят: они́ то́же забива́ют! Оди́н — оди́н!",
+      "de": "Aber die „Wölfe“ schlafen nicht: Sie treffen auch! Eins zu eins!",
+      "info": "„Не спать“ heißt hier „nicht schlafen“ im übertragenen Sinn: wach und bereit sein. „То́же“ = auch. 1:1 spricht man „оди́н — оди́н“."
+     },
+     {
+      "id": "vratar",
+      "wer": {
+       "ru": "Коммента́тор",
+       "de": "Kommentator"
+      },
+      "stimme": "maennlich",
+      "ru": "Како́й бросо́к! Но врата́рь «Волко́в» ло́вит ша́йбу!",
+      "de": "Was für ein Schuss! Aber der Torwart der „Wölfe“ fängt die Scheibe!",
+      "info": "Der Torwart trägt Maske, Fanghandschuh und dicke Beinschoner. „Како́й бросо́к!“ ist ein Ausruf: „Was für ein Schuss!“ „Волко́в“ ist der Genitiv Plural von волк (Wolf): „der Torwart von den Wölfen“."
+     },
+     {
+      "id": "fin1",
+      "bild": "finale",
+      "wer": {
+       "ru": "Коммента́тор",
+       "de": "Kommentator"
+      },
+      "stimme": "maennlich",
+      "ru": "Оста́лось всего́ семь секу́нд!",
+      "de": "Es sind nur noch sieben Sekunden übrig!",
+      "info": "„Оста́лось“ (es ist übrig geblieben) steht bei Zahlen ab fünf im Neutrum: оста́лось семь секу́нд. Nach diesen Zahlen folgt der Genitiv Plural: семь секу́нд."
+     },
+     {
+      "id": "fin2",
+      "bild": "finale",
+      "wer": {
+       "ru": "Коммента́тор",
+       "de": "Kommentator"
+      },
+      "stimme": "maennlich",
+      "ru": "Бросо́к — и «Медве́ди» забива́ют! Два — оди́н!",
+      "de": "Schuss, und die „Bären“ treffen! Zwei zu eins!",
+      "info": "2:1 spricht man „два — оди́н“. Im Eishockey zählt ein Tor nur, wenn die Scheibe vor dem Ende der Spielzeit die Linie überquert hat."
+     },
+     {
+      "id": "sieg1",
+      "bild": "sieg",
+      "wer": {
+       "ru": "Коммента́тор",
+       "de": "Kommentator"
+      },
+      "stimme": "maennlich",
+      "ru": "Игра́ зако́нчена: «Медве́ди» вы́играли!",
+      "de": "Das Spiel ist zu Ende: Die „Bären“ haben gewonnen!",
+      "info": "Вы́играть (gewinnen) ist vollendet: вы́играли = „haben gewonnen“. Das Gegenteil ist проигра́ть (verlieren). „Зако́нчена“ = beendet (Kurzform von зако́нченный)."
+     },
+     {
+      "id": "schluss",
+      "bild": "sieg",
+      "wer": {
+       "ru": "Ни́на",
+       "de": "Nina"
+      },
+      "stimme": "weiblich",
+      "ru": "«Во́лки» проигра́ли, но игра́ли хорошо́.",
+      "de": "Die „Wölfe“ haben verloren, aber gut gespielt.",
+      "info": "„Проигра́ть“ = verlieren (ein Spiel). Diese Mannschaft spielte gut: игра́ли хорошо́. „Но“ = aber."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Кто вы́играл?",
+      "de": "Wer hat gewonnen?",
+      "richtig": {
+       "text": "«Медве́ди»",
+       "de": "Die Bären"
+      },
+      "falsch": [
+       {
+        "text": "«Во́лки»",
+        "de": "Die Wölfe",
+        "hinweis": "Die Wölfe haben das 1:1 geschossen, aber am Ende verloren."
+       },
+       {
+        "text": "Никто́",
+        "de": "Niemand",
+        "hinweis": "Es gab einen Sieger: Es endete 2:1."
+       }
+      ]
+     },
+     {
+      "text": "Како́й счёт в конце́?",
+      "de": "Wie ist der Endstand?",
+      "richtig": {
+       "text": "Два — оди́н",
+       "de": "2:1"
+      },
+      "falsch": [
+       {
+        "text": "Оди́н — оди́н",
+        "de": "1:1",
+        "hinweis": "So stand es nach dem Ausgleich der Wölfe, vor dem letzten Tor."
+       },
+       {
+        "text": "Три — ноль",
+        "de": "3:0",
+        "hinweis": "So hoch gewannen die Bären nicht: Es fielen nur drei Tore."
+       }
+      ]
+     },
+     {
+      "text": "Во что игра́ют «Медве́ди» и «Во́лки»?",
+      "de": "Was spielen die Bären und die Wölfe?",
+      "richtig": {
+       "text": "В хокке́й",
+       "de": "Eishockey"
+      },
+      "falsch": [
+       {
+        "text": "В футбо́л",
+        "de": "Fußball",
+        "hinweis": "Fußball spielt man auf Rasen mit einem Ball; hier ging es um eine Scheibe auf dem Eis."
+       },
+       {
+        "text": "В те́ннис",
+        "de": "Tennis",
+        "hinweis": "Tennis spielt man mit Schläger und Ball; hier ging es um eine Scheibe auf dem Eis."
+       }
+      ]
+     },
+     {
+      "text": "Что де́лает врата́рь «Волко́в»?",
+      "de": "Was macht der Torwart der Wölfe?",
+      "richtig": {
+       "text": "Ло́вит ша́йбу",
+       "de": "Er fängt die Scheibe"
+      },
+      "falsch": [
+       {
+        "text": "Забива́ет гол",
+        "de": "Er schießt ein Tor",
+        "hinweis": "Tore schießen die Feldspieler; der Torwart verhindert sie."
+       },
+       {
+        "text": "Выи́грывает",
+        "de": "Er gewinnt",
+        "hinweis": "Gewonnen haben am Ende die Bären, nicht der Torwart der Wölfe."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "lyubov",
+    "jahr": "20:30",
+    "ru": "Любо́вь в Москве́",
+    "de": "Liebe in Moskau",
+    "farbe": "#d9487a",
+    "szenen": [
+     {
+      "id": "sneg",
+      "bild": "kafe",
+      "ru": "В Москве́ шёл снег. Ле́на ждала́ Андре́я в кафе́.",
+      "de": "In Moskau schneite es. Lena wartete im Café auf Andrej.",
+      "info": "ждать + Akkusativ: Ле́на ждала́ Андре́я (auf wen?). Das Wort кафе́ ändert sich nie: в кафе́."
+     },
+     {
+      "id": "opazdyvaet",
+      "bild": "kafe",
+      "wer": {
+       "ru": "Ле́на",
+       "de": "Lena"
+      },
+      "stimme": "weiblich",
+      "ru": "Где он? Он опя́ть опа́здывает!",
+      "de": "Wo ist er? Er kommt schon wieder zu spät!",
+      "info": "опа́здывать heißt „zu spät kommen“, опя́ть „schon wieder“. Das ist Soap-Sprache: Lena ist empört, aber noch verliebt."
+     },
+     {
+      "id": "privet",
+      "bild": "kafe",
+      "wer": {
+       "ru": "Андре́й",
+       "de": "Andrej"
+      },
+      "stimme": "maennlich",
+      "ru": "Приве́т, Ле́на! Извини́, я опозда́л.",
+      "de": "Hallo, Lena! Entschuldige, ich bin zu spät gekommen.",
+      "info": "Vergangenheit: Ein Mann sagt я опозда́л, eine Frau я опозда́ла. Извини́ ist die Du-Form von „Entschuldigung“."
+     },
+     {
+      "id": "foto",
+      "bild": "foto",
+      "wer": {
+       "ru": "Ле́на",
+       "de": "Lena"
+      },
+      "stimme": "weiblich",
+      "ru": "Кто э́та же́нщина на фо́то?",
+      "de": "Wer ist diese Frau auf dem Foto?",
+      "info": "Das Wort фо́то ist sächlich und ändert sich nie: на фо́то. Die Frau heißt же́нщина, deshalb э́та (diese, weiblich)."
+     },
+     {
+      "id": "ne_to",
+      "bild": "foto",
+      "wer": {
+       "ru": "Андре́й",
+       "de": "Andrej"
+      },
+      "stimme": "maennlich",
+      "ru": "Э́то не то, что ты ду́маешь!",
+      "de": "Das ist nicht das, was du denkst!",
+      "info": "Ein fester Satz, den man in jeder Soap hört: не то, что … = „nicht das, was …“."
+     },
+     {
+      "id": "most",
+      "bild": "most",
+      "ru": "Ле́на ушла́ из кафе́ и пла́кала на мосту́.",
+      "de": "Lena verließ das Café und weinte auf der Brücke.",
+      "info": "на мосту́: Präpositiv (wo?) von мост – die Endung -у́ ist betont, eine Besonderheit bei einigen männlichen Wörtern (в саду́, в лесу́, на мосту́)."
+     },
+     {
+      "id": "sestra",
+      "bild": "most",
+      "wer": {
+       "ru": "Андре́й",
+       "de": "Andrej"
+      },
+      "stimme": "maennlich",
+      "ru": "Ле́на, подожди́! Э́то моя́ сестра́!",
+      "de": "Lena, warte! Das ist meine Schwester!",
+      "info": "подожди́ ist der Befehl „warte“ (an eine Person, die man duzt). моя́ сестра́: моя́ steht bei weiblichen Wörtern."
+     },
+     {
+      "id": "glupaya",
+      "bild": "blumy",
+      "wer": {
+       "ru": "Ле́на",
+       "de": "Lena"
+      },
+      "stimme": "weiblich",
+      "ru": "Сестра́? Ой, кака́я я глу́пая!",
+      "de": "Die Schwester? Oh, wie dumm ich bin!",
+      "info": "Sagt eine Frau etwas über sich, steht die weibliche Form: я глу́пая (ein Mann: я глу́пый)."
+     },
+     {
+      "id": "cvety",
+      "bild": "blumy",
+      "wer": {
+       "ru": "Андре́й",
+       "de": "Andrej"
+      },
+      "stimme": "maennlich",
+      "ru": "Э́ти цветы́ для тебя́. Я люблю́ тебя́!",
+      "de": "Diese Blumen sind für dich. Ich liebe dich!",
+      "info": "для тебя́ = „für dich“: nach для steht der Genitiv, und der Genitiv von ты ist тебя́. Bei люблю́ steht der Akkusativ, der genauso aussieht: тебя́."
+     },
+     {
+      "id": "prodolzhenie",
+      "bild": "final",
+      "ru": "Но вдруг зазвони́л телефо́н. Продолже́ние сле́дует …",
+      "de": "Aber plötzlich klingelte das Telefon. Fortsetzung folgt …",
+      "info": "вдруг = „plötzlich“. Продолже́ние сле́дует … steht am Ende jeder Folge, die mit einem Cliffhanger endet."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Где Ле́на ждала́ Андре́я?",
+      "de": "Wo wartete Lena auf Andrej?",
+      "richtig": {
+       "text": "В кафе́",
+       "de": "Im Café"
+      },
+      "falsch": [
+       {
+        "text": "На мосту́",
+        "de": "Auf der Brücke",
+        "hinweis": "Auf die Brücke ging Lena erst später, nachdem sie das Foto gesehen hatte."
+       },
+       {
+        "text": "До́ма",
+        "de": "Zu Hause",
+        "hinweis": "Lena wartete nicht zu Hause, sondern in einem Café."
+       }
+      ]
+     },
+     {
+      "text": "Кто э́та же́нщина на фо́то?",
+      "de": "Wer ist die Frau auf dem Foto?",
+      "richtig": {
+       "text": "Сестра́ Андре́я",
+       "de": "Andrejs Schwester"
+      },
+      "falsch": [
+       {
+        "text": "Подру́га Ле́ны",
+        "de": "Lenas Freundin",
+        "hinweis": "Andrej sagt klar: „Э́то моя́ сестра́“ – seine Schwester, nicht Lenas Freundin."
+       },
+       {
+        "text": "Жена́ Андре́я",
+        "de": "Andrejs Ehefrau",
+        "hinweis": "Das war Lenas Verdacht (die Soap-Frage), aber es stimmte nicht: Sie ist seine Schwester."
+       }
+      ]
+     },
+     {
+      "text": "Что Андре́й подари́л Ле́не?",
+      "de": "Was schenkte Andrej Lena?",
+      "richtig": {
+       "text": "Цветы́",
+       "de": "Blumen"
+      },
+      "falsch": [
+       {
+        "text": "Кни́гу",
+        "de": "Ein Buch",
+        "hinweis": "Von einem Buch ist nie die Rede; Andrej bringt Blumen."
+       },
+       {
+        "text": "Телефо́н",
+        "de": "Ein Telefon",
+        "hinweis": "Das Telefon klingelt erst am Ende – geschenkt hat er es nicht."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "detektiv",
+    "jahr": "21:15",
+    "ru": "Инспе́ктор Ло́мов",
+    "de": "Inspektor Lomow",
+    "farbe": "#3a4660",
+    "szenen": [
+     {
+      "id": "telefon",
+      "bild": "buero",
+      "stimme": "maennlich",
+      "ru": "Но́чью шёл дождь. Зазвони́л телефо́н.",
+      "de": "In der Nacht regnete es. Das Telefon klingelte.",
+      "info": "Inspektor Lomow erzählt selbst (so spricht man im Film noir). но́чью = „nachts“; шёл дождь = „es regnete“ (wörtlich: „Regen ging“)."
+     },
+     {
+      "id": "torta",
+      "bild": "buero",
+      "wer": {
+       "ru": "Тама́ра",
+       "de": "Tamara"
+      },
+      "stimme": "weiblich",
+      "ru": "Инспе́ктор, кто́-то съел мой торт!",
+      "de": "Inspektor, jemand hat meine Torte gegessen!",
+      "info": "кто́-то = „jemand“. съел ist die Vergangenheit von съесть („aufessen“, einmalig und fertig). Мой торт: торт ist männlich."
+     },
+     {
+      "id": "kuhnya",
+      "bild": "kueche",
+      "stimme": "maennlich",
+      "ru": "На столе́ — пуста́я таре́лка, кро́шки и ви́шня.",
+      "de": "Auf dem Tisch: ein leerer Teller, Krümel und eine Kirsche.",
+      "info": "Die rote Kirsche ist die erste Spur. пуста́я („leer“) gehört zu таре́лка (weiblich) – deshalb die Endung -ая."
+     },
+     {
+      "id": "vopros",
+      "bild": "verhoer",
+      "wer": {
+       "ru": "Ло́мов",
+       "de": "Lomow"
+      },
+      "stimme": "maennlich",
+      "ru": "Бори́с, где ты был? Ве́ра, где ты была́? Ми́ша?",
+      "de": "Boris, wo warst du? Vera, wo warst du? Mischa?",
+      "info": "Ein Mann: ты был. Eine Frau: ты была́. Das Verb „sein“ hat in der Vergangenheit eine männliche und eine weibliche Form."
+     },
+     {
+      "id": "boris",
+      "bild": "verhoer",
+      "wer": {
+       "ru": "Бори́с",
+       "de": "Boris"
+      },
+      "stimme": "maennlich",
+      "ru": "Я был в библиоте́ке. Я чита́л кни́гу.",
+      "de": "Ich war in der Bibliothek. Ich las ein Buch.",
+      "info": "Das Alibi nennt den Ort mit в + Präpositiv (wo?): в библиоте́ке. чита́л ist die männliche Vergangenheit von чита́ть."
+     },
+     {
+      "id": "vera",
+      "bild": "verhoer",
+      "wer": {
+       "ru": "Ве́ра",
+       "de": "Vera"
+      },
+      "stimme": "weiblich",
+      "ru": "Я была́ в магази́не. Я покупа́ла хлеб.",
+      "de": "Ich war im Laden. Ich kaufte Brot.",
+      "info": "Eine Frau sagt я была́ und я покупа́ла (Endung -а). покупа́ла beschreibt, was sie gerade tat (unvollendet)."
+     },
+     {
+      "id": "misha",
+      "bild": "verhoer",
+      "wer": {
+       "ru": "Ми́ша",
+       "de": "Mischa"
+      },
+      "stimme": "maennlich",
+      "ru": "Я гуля́л во дворе́ с соба́кой.",
+      "de": "Ich bin im Hof mit dem Hund spazieren gegangen.",
+      "info": "во дворе́: vor manchen Konsonantenhäufungen (wie дв-) wird в zu во. с соба́кой = „mit dem Hund“ (Instrumental: mit wem?)."
+     },
+     {
+      "id": "proverka",
+      "bild": "aufloesung",
+      "wer": {
+       "ru": "Ло́мов",
+       "de": "Lomow"
+      },
+      "stimme": "maennlich",
+      "ru": "Я прове́рил все а́либи. Все говори́ли пра́вду.",
+      "de": "Ich habe alle Alibis überprüft. Alle sagten die Wahrheit.",
+      "info": "все = „alle“. говори́ли ist die Mehrzahl der Vergangenheit: für mehrere Personen immer -ли."
+     },
+     {
+      "id": "kto",
+      "bild": "aufloesung",
+      "wer": {
+       "ru": "Ло́мов",
+       "de": "Lomow"
+      },
+      "stimme": "maennlich",
+      "ru": "Кто был но́чью на ку́хне? То́лько я.",
+      "de": "Wer war nachts in der Küche? Nur ich.",
+      "info": "Die Auflösung beginnt: Wer keinen Zeugen hat, ist selbst verdächtig. на ку́хне: на + Präpositiv (wo?)."
+     },
+     {
+      "id": "zerkalo",
+      "bild": "spiegel",
+      "wer": {
+       "ru": "Ло́мов",
+       "de": "Lomow"
+      },
+      "stimme": "maennlich",
+      "ru": "У кого́ крем на уса́х? У меня́!",
+      "de": "Wer hat Creme am Schnurrbart? Ich!",
+      "info": "у кого́ = „bei wem“ (Genitiv von кто). Mit у … drückt man „haben“ aus: у меня́ = „ich habe“. усы́ (Schnurrbart) steht meist in der Mehrzahl: на уса́х."
+     },
+     {
+      "id": "final",
+      "bild": "finale",
+      "wer": {
+       "ru": "Тама́ра",
+       "de": "Tamara"
+      },
+      "stimme": "weiblich",
+      "ru": "Ничего́, инспе́ктор. Я испекла́ ещё оди́н торт.",
+      "de": "Macht nichts, Inspektor. Ich habe noch eine Torte gebacken.",
+      "info": "Ничего́ heißt hier „macht nichts“. ещё оди́н = „noch einer“. испекла́: Vergangenheit einer Frau (Mann: испёк)."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Где была́ Ве́ра?",
+      "de": "Wo war Vera?",
+      "richtig": {
+       "text": "В магази́не",
+       "de": "Im Laden"
+      },
+      "falsch": [
+       {
+        "text": "В библиоте́ке",
+        "de": "In der Bibliothek",
+        "hinweis": "In der Bibliothek war Boris – er las ein Buch."
+       },
+       {
+        "text": "Во дворе́",
+        "de": "Im Hof",
+        "hinweis": "Im Hof war Mischa, er ging mit dem Hund spazieren."
+       }
+      ]
+     },
+     {
+      "text": "Кто съел торт?",
+      "de": "Wer hat die Torte gegessen?",
+      "richtig": {
+       "text": "Инспе́ктор Ло́мов",
+       "de": "Inspektor Lomow"
+      },
+      "falsch": [
+       {
+        "text": "Бори́с",
+        "de": "Boris",
+        "hinweis": "Boris' Alibi stimmte: Er war wirklich in der Bibliothek."
+       },
+       {
+        "text": "Ми́ша",
+        "de": "Mischa",
+        "hinweis": "Mischa war mit dem Hund im Hof – auch sein Alibi war wahr."
+       }
+      ]
+     },
+     {
+      "text": "Кто позвони́л инспе́ктору?",
+      "de": "Wer rief den Inspektor an?",
+      "richtig": {
+       "text": "Тама́ра",
+       "de": "Tamara"
+      },
+      "falsch": [
+       {
+        "text": "Ве́ра",
+        "de": "Vera",
+        "hinweis": "Vera war eine der Verdächtigen; angerufen hat Tamara, der die Torte gehörte."
+       },
+       {
+        "text": "Бори́с",
+        "de": "Boris",
+        "hinweis": "Boris war ein Verdächtiger, nicht der Anrufer; die Stimme am Telefon gehörte Tamara."
+       }
+      ]
+     },
+     {
+      "text": "Что сде́лала Тама́ра в конце́?",
+      "de": "Was tat Tamara am Ende?",
+      "richtig": {
+       "text": "Испекла́ ещё оди́н торт",
+       "de": "Sie backte noch eine Torte"
+      },
+      "falsch": [
+       {
+        "text": "Позвони́ла в поли́цию",
+        "de": "Sie rief die Polizei",
+        "hinweis": "Die Polizei war ja schon da: Inspektor Lomow."
+       },
+       {
+        "text": "Купи́ла хлеб",
+        "de": "Sie kaufte Brot",
+        "hinweis": "Brot kaufte Vera im Laden – nicht Tamara."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "kosmolyot",
+    "jahr": "22:00",
+    "ru": "Кора́бль «Восто́к-7»",
+    "de": "Das Raumschiff „Wostok-7“",
+    "farbe": "#1d4f8f",
+    "szenen": [
+     {
+      "id": "signal",
+      "bild": "bruecke",
+      "wer": {
+       "ru": "Ша́рик",
+       "de": "Scharik"
+      },
+      "stimme": "maennlich",
+      "ru": "Капита́н! Я получи́л стра́нный сигна́л.",
+      "de": "Kapitän! Ich habe ein seltsames Signal empfangen.",
+      "info": "Scharik ist der Bordroboter, deshalb männlich: я получи́л. стра́нный сигна́л: сигна́л ist männlich, darum die Endung -ый."
+     },
+     {
+      "id": "zvuk",
+      "bild": "bruecke",
+      "wer": {
+       "ru": "Капита́н Орло́ва",
+       "de": "Kapitänin Orlowa"
+      },
+      "stimme": "weiblich",
+      "ru": "Включи́те звук, Ша́рик.",
+      "de": "Schalten Sie den Ton ein, Scharik.",
+      "info": "Включи́те ist die höfliche Befehlsform (Sie). Auf Russisch heißt auch eine Kapitänin капита́н – eine eigene weibliche Form gibt es für den Rang nicht."
+     },
+     {
+      "id": "quelle",
+      "bild": "bruecke",
+      "wer": {
+       "ru": "Па́вел",
+       "de": "Pawel"
+      },
+      "stimme": "maennlich",
+      "ru": "Сигна́л идёт с плане́ты. Она́ о́чень бли́зко.",
+      "de": "Das Signal kommt von einem Planeten. Er ist ganz nah.",
+      "info": "с плане́ты = „von dem Planeten her“ (с + Genitiv: woher?). Она́, weil плане́та auf Russisch weiblich ist."
+     },
+     {
+      "id": "kurs",
+      "bild": "bruecke",
+      "wer": {
+       "ru": "Капита́н Орло́ва",
+       "de": "Kapitänin Orlowa"
+      },
+      "stimme": "weiblich",
+      "ru": "Курс на плане́ту! Мы сади́мся.",
+      "de": "Kurs auf den Planeten! Wir landen.",
+      "info": "на плане́ту: Akkusativ (wohin?). сади́ться heißt „sich setzen“ – auch ein Schiff „setzt sich“ auf den Boden, also „landet“."
+     },
+     {
+      "id": "posadka",
+      "bild": "landung",
+      "ru": "Кора́бль сел на кра́сную плане́ту. Бы́ло ти́хо.",
+      "de": "Das Schiff landete auf dem roten Planeten. Es war still.",
+      "info": "кра́сную плане́ту: Akkusativ weiblich (wohin?). Кора́бль ist männlich, deshalb сел. Бы́ло ти́хо = „es war still“."
+     },
+     {
+      "id": "kto",
+      "bild": "planeta",
+      "wer": {
+       "ru": "Па́вел",
+       "de": "Pawel"
+      },
+      "stimme": "maennlich",
+      "ru": "Смотри́те! Кто́-то идёт к нам.",
+      "de": "Seht mal! Jemand kommt zu uns.",
+      "info": "к нам = „zu uns“ (к + Dativ von мы). Смотри́те! spricht mehrere Personen an (Ihr/Sie)."
+     },
+     {
+      "id": "privet",
+      "bild": "planeta",
+      "wer": {
+       "ru": "Зу́ля",
+       "de": "Sula"
+      },
+      "stimme": "weiblich",
+      "ru": "Здра́вствуйте, го́сти! Я до́лго вас ждала́.",
+      "de": "Guten Tag, Gäste! Ich habe lange auf euch gewartet.",
+      "info": "ждать + Akkusativ: ждала́ вас (auf wen?). Sula spricht als Frau: ждала́ (ein Mann: ждал)."
+     },
+     {
+      "id": "chto",
+      "bild": "planeta",
+      "wer": {
+       "ru": "Капита́н Орло́ва",
+       "de": "Kapitänin Orlowa"
+      },
+      "stimme": "weiblich",
+      "ru": "Мы то́же ра́ды! Что вы хоти́те?",
+      "de": "Wir freuen uns auch! Was möchten Sie?",
+      "info": "ра́ды = „froh, erfreut“ (Mehrzahl, weil „wir“). Что вы хоти́те? ist höflich: вы = Sie."
+     },
+     {
+      "id": "borshch",
+      "bild": "planeta",
+      "wer": {
+       "ru": "Зу́ля",
+       "de": "Sula"
+      },
+      "stimme": "weiblich",
+      "ru": "Хочу́ борщ! Ра́дио сказа́ло: э́то о́чень вку́сно.",
+      "de": "Ich möchte Borschtsch! Das Radio sagte: Das ist sehr lecker.",
+      "info": "борщ ist die rote Suppe aus Roter Bete. Ра́дио ist sächlich und ändert sich nie, darum сказа́ло."
+     },
+     {
+      "id": "final",
+      "bild": "festmahl",
+      "wer": {
+       "ru": "Ша́рик",
+       "de": "Scharik"
+      },
+      "stimme": "maennlich",
+      "ru": "У меня́ есть свёкла и капу́ста. Борщ бу́дет!",
+      "de": "Ich habe Rote Bete und Kohl. Es gibt Borschtsch!",
+      "info": "у меня́ есть = „ich habe“. Борщ бу́дет! heißt wörtlich „Borschtsch wird sein“ – ein Versprechen."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Кто получи́л сигна́л?",
+      "de": "Wer hat das Signal empfangen?",
+      "richtig": {
+       "text": "Ша́рик",
+       "de": "Scharik"
+      },
+      "falsch": [
+       {
+        "text": "Па́вел",
+        "de": "Pawel",
+        "hinweis": "Pawel erklärt nur, woher das Signal kommt – empfangen hat es der Roboter."
+       },
+       {
+        "text": "Капита́н",
+        "de": "Die Kapitänin",
+        "hinweis": "Die Kapitänin befiehlt, den Ton einzuschalten; das Signal empfing Scharik."
+       }
+      ]
+     },
+     {
+      "text": "Куда́ сел кора́бль?",
+      "de": "Wohin landete das Schiff?",
+      "richtig": {
+       "text": "На кра́сную плане́ту",
+       "de": "Auf den roten Planeten"
+      },
+      "falsch": [
+       {
+        "text": "На зелёную плане́ту",
+        "de": "Auf den grünen Planeten",
+        "hinweis": "Der fremde Planet war rot, nicht grün."
+       },
+       {
+        "text": "На Луну́",
+        "de": "Auf den Mond",
+        "hinweis": "Auf den Mond ist das Schiff nicht gelandet, sondern auf dem roten Planeten, von dem das Signal kam."
+       }
+      ]
+     },
+     {
+      "text": "Что хо́чет существо́?",
+      "de": "Was möchte das Wesen?",
+      "richtig": {
+       "text": "Борщ",
+       "de": "Borschtsch"
+      },
+      "falsch": [
+       {
+        "text": "Чай",
+        "de": "Tee",
+        "hinweis": "Von Tee spricht das Wesen nicht; es hat im Radio gehört, dass Borschtsch sehr lecker ist."
+       },
+       {
+        "text": "Торт",
+        "de": "Eine Torte",
+        "hinweis": "Eine Torte gab es nur im Krimi; hier wünscht sich Sula eine Suppe."
+       }
+      ]
+     },
+     {
+      "text": "Что есть у Ша́рика?",
+      "de": "Was hat Scharik?",
+      "richtig": {
+       "text": "Свёкла и капу́ста",
+       "de": "Rote Bete und Kohl"
+      },
+      "falsch": [
+       {
+        "text": "Ры́ба и хлеб",
+        "de": "Fisch und Brot",
+        "hinweis": "Davon spricht Scharik nicht – er hat Gemüse für Borschtsch."
+       },
+       {
+        "text": "Ча́шка ча́я",
+        "de": "Eine Tasse Tee",
+        "hinweis": "Tee kommt in seinem Satz nicht vor; für Borschtsch braucht man Gemüse."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
