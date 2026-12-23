@@ -1,0 +1,61 @@
+# 7. Stunde: Он, она, оно – das Geschlecht (Bilder: module/shkola/filme/rod.js)
+L = dict(wer=("Мари́я Ива́новна", "Maria Iwanowna"), stimme="weiblich")
+MI = dict(wer=("Ми́ша", "Mischa"), stimme="maennlich")
+MA = dict(wer=("Ма́ша", "Mascha"), stimme="weiblich")
+PE = dict(wer=("Пе́тя", "Petja"), stimme="maennlich")
+AN = dict(wer=("А́ня", "Anja"), stimme="weiblich")
+
+FILM = dict(
+  id="rod", jahr="7-й уро́к", farbe="#2f5d4a", ru="Он, она́, оно́", de="Er, sie, es – das Geschlecht",
+  szenen=[
+    dict(id="start", **L, ru="Сего́дня: он, она́ и оно́.", de="Heute: er, sie und es.",
+         info="Jedes russische Hauptwort ist männlich (он), weiblich (она́) oder sächlich (оно́). Merke: Ein Stuhl ist „er“, nicht „es“."),
+    dict(id="stol", **L, ru="Стол — он. Мой стол.", de="Der Tisch ist männlich. Mein Tisch.",
+         info="Ein Mitlaut am Ende: männlich. „Мой“ = mein (männlich)."),
+    dict(id="kniga", **MA, ru="Кни́га — она́. Моя́ кни́га.", de="Das Buch ist weiblich. Mein Buch.",
+         info="Endung -а oder -я: weiblich. „Моя́“ = mein(e) vor weiblichen Wörtern."),
+    dict(id="okno", **PE, ru="Окно́ — оно́. Моё окно́.", de="Das Fenster ist sächlich. Mein Fenster.",
+         info="Endung -о oder -е: sächlich. „Моё“ = mein vor sächlichen Wörtern."),
+    dict(id="endung", **L, ru="Смотри́те на после́днюю бу́кву!", de="Schaut auf den letzten Buchstaben!",
+         info="Mitlaut oder -й: он (стол, чай). -а, -я: она́ (кни́га, неде́ля). -о, -е, -ё: оно́ (окно́, мо́ре). Auch Wörter auf -мя sind sächlich (и́мя = Name)."),
+    dict(id="dom", **MI, ru="Дом — он. Мой дом!", de="Das Haus ist männlich. Mein Haus!",
+         info="„Дом“ endet auf den Mitlaut м, also männlich."),
+    dict(id="ruchka", **AN, ru="Где моя́ ру́чка? Вот она́!", de="Wo ist mein Stift? Da ist er!",
+         info="„Ру́чка“ endet auf -а, deshalb steht dafür „она́“ – auch wenn man auf Deutsch „der Stift“ sagt."),
+    dict(id="fehler", **MI, ru="А э́то моя́ я́блоко!", de="Und das ist mein Apfel! (mit Fehler)",
+         info="Mischa irrt sich: „я́блоко“ endet auf -о."),
+    dict(id="moyo", **L, ru="Не «моя́», а «моё я́блоко», Ми́ша.", de="Nicht „моя́“, sondern „моё я́блоко“, Mischa.",
+         info="Endung -о → sächlich → моё я́блоко. „Не …, а …“ = nicht …, sondern …"),
+    dict(id="papa", **PE, ru="А па́па? Па́па — она́?!", de="Und Papa? Ist Papa eine „sie“?!",
+         info="„Па́па“ endet auf -а wie ein weibliches Wort."),
+    dict(id="papa2", **L, ru="Нет! Па́па — мужчи́на: он, мой па́па.", de="Nein! Papa ist ein Mann: „er“, mein Papa.",
+         info="Bei Menschen entscheidet das natürliche Geschlecht: па́па, дя́дя (Onkel), де́душка (Opa) sind männlich, obwohl sie auf -а/-я enden."),
+    dict(id="weich", **L, ru="Слова́ на мя́гкий знак на́до запо́мнить.", de="Wörter mit Weichheitszeichen am Ende muss man sich merken.",
+         info="„Мя́гкий знак“ heißt das Weichheitszeichen ь. Es verrät das Geschlecht nicht: Wörter auf -ь sind männlich oder weiblich. „На́до“ = man muss."),
+    dict(id="dver", **AN, ru="Дверь — она́, а день — он.", de="Die Tür ist weiblich, der Tag ist männlich.",
+         info="Weiblich: дверь, ночь, тетра́дь. Männlich: день, слова́рь. Wörter auf -ь deshalb immer mit Geschlecht lernen."),
+  ],
+  fragen=[
+    dict(ru="«Окно́» — э́то …", de="„Окно́“ (Fenster) ist …",
+         richtig=("оно́", "es (sächlich)"),
+         falsch=[("он", "er (männlich)", "Männlich sind Wörter auf Mitlaut oder -й. „Окно́“ endet auf -о: sächlich."),
+                 ("она́", "sie (weiblich)", "Weiblich sind Wörter auf -а/-я. „Окно́“ endet auf -о: sächlich.")]),
+    dict(ru="… кни́га", de="… Buch (mein Buch)",
+         richtig=("моя́", "meine"),
+         falsch=[("мой", "mein (männlich)", "„Кни́га“ ist weiblich (Endung -а): моя́."),
+                 ("моё", "mein (sächlich)", "„Моё“ steht vor sächlichen Wörtern. „Кни́га“ ist weiblich: моя́.")]),
+    dict(ru="… стол", de="… Tisch (mein Tisch)",
+         richtig=("мой", "mein"),
+         falsch=[("моя́", "meine", "„Стол“ endet auf einen Mitlaut: männlich, also мой."),
+                 ("моё", "mein (sächlich)", "„Стол“ ist männlich: мой стол.")]),
+    dict(ru="«Па́па» — э́то …", de="„Па́па“ ist …",
+         richtig=("он", "er"),
+         falsch=[("она́", "sie", "Die Endung -а täuscht: Ein Papa ist ein Mann, deshalb „он“."),
+                 ("оно́", "es", "Sächlich sind Wörter auf -о/-е. Ein Papa ist „он“.")]),
+    dict(ru="Како́е сло́во — она́?", de="Welches Wort ist weiblich?",
+         richtig=("дверь", "die Tür"),
+         falsch=[("день", "der Tag", "„День“ ist männlich. Bei -ь muss man das Geschlecht mitlernen."),
+                 ("дом", "das Haus", "„Дом“ endet auf einen Mitlaut: männlich."),
+                 ("мо́ре", "das Meer", "„Мо́ре“ endet auf -е: sächlich.")]),
+  ],
+)

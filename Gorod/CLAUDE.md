@@ -60,7 +60,8 @@ vannaya (Bad mit Morgenroutine, 21.12.), gostinaya (Wohnzimmer mit Fernseher, 22
   `static/raum3d_leute.js`. Gepäck zählt beim Hören & Zeigen doppelt (Koffer = чемода́н und бага́ж, `auch` in `k.hotspot`).
   Seit 08.12.: Im Flughafen ist das ganze **Drumherum** antippbar (18 Wörter in `U` in `werkzeuge/aeroport_inhalt.py`
   → `inhalt.umgebung`): Wortkarte beim Entdecken, eigener Zähler (`stand.umgebung`). Der Supermarkt ebenso seit 22.12. (78 Wörter in
-  `werkzeuge/supermarket_umgebung.py`). Seit 08.12. auch der **Abflugbereich** (`module/aeroport/raum3d_abflug.js`):
+  `werkzeuge/supermarket_umgebung.py`; jede Packung einzeln antippbar über `k.ding`), mit Kaufhausmusik (`werkzeuge/supermarket_musik.py`, komponiert im Code) und
+  Durchsagen beim Entdecken (`werkzeuge/supermarket_durchsagen.py`; Angebote nur für Ware ohne Preis in den Stufen). Seit 08.12. auch der **Abflugbereich** (`module/aeroport/raum3d_abflug.js`):
   Gates, Fluggastbrücke, Abflugtafel, Wartende; über die Lautsprecher kommen beim Entdecken von selbst Durchsagen
   (Gong + Stimme + antippbarer Text, Tafel springt um). Dazu die Stufe **„Durchsagen“** (`static/bausteine/durchsage.js`,
   Texte und Fragen in `DURCHSAGEN` in `werkzeuge/aeroport_inhalt.py`).
@@ -106,6 +107,11 @@ vannaya (Bad mit Morgenroutine, 21.12.), gostinaya (Wohnzimmer mit Fernseher, 22
   Seit 22.12. auch das **Café** (`module/cafe/`) als Raum aus Blender: zwei Modelle, Raum und Speisen (`werkzeuge/cafe_blender/`, `LIESMICH.md`: verbindliche
   Lagen). Was man in „Bestellen“ bestellt, stellt die App wirklich auf den Tisch (`auftischen`/`abraeumen`, `raum3d_speisen.js`); die Kreidetafel nimmt die Preise aus
   `inhalt.json`. Wörter, Speisekarte, Dialog dort weiter von Hand; nur das Drumherum (32) kommt aus `werkzeuge/cafe/umgebung.py` (`python -X utf8 werkzeuge/cafe_inhalt.py`).
+  Seit 22.12. auch die **Schule** (`module/shkola/`) als Klassenzimmer aus Blender (`werkzeuge/schule_blender/`, `LIESMICH.md`: verbindliche Lagen) mit Lehrerin, sechs Kindern
+  und der Stufe **„Unterricht läuft“** (`urok` = `kino.js` mit `kino.art: 'urok'`): zehn Anfängerstunden an der Wandtafel (Buchstaben, Zählen, Plus, Minus, Uhrzeit, Wer/Was,
+  Geschlecht, Plural, Verben, Wo?), beim Entdecken läuft der Unterricht stumm (`raum3d_tafel.js`). Texte `werkzeuge/shkola/urok_<id>.py`, Reihenfolge und Zusammenbau
+  `werkzeuge/shkola/stunden.py`, Kreidebilder `module/shkola/filme/<id>.js` (Werkzeug `kreide.js`), Drumherum (39) `werkzeuge/shkola/umgebung.py`; erzeugen mit
+  `python -X utf8 werkzeuge/shkola_inhalt.py`, Tafelbilder ansehen mit `film_bilder.js <id> --modul shkola`.
 - Start: `start_gorod.bat` (App-Fenster per `--app`).
 
 ## Regeln
@@ -118,7 +124,7 @@ vannaya (Bad mit Morgenroutine, 21.12.), gostinaya (Wohnzimmer mit Fernseher, 22
   ihre Vokabel: nicht nur die Wörter der Stufen, auch Boden, Wände, Decke, Lampen, Fenster, Türen, Schilder,
   Abfalleimer, Bänke, Nebenfiguren. Die Wörter stehen als `umgebung` im Inhaltsskript (Genus, Beispielsatz,
   Hinweis), der Bauplan meldet nur die Flächen (`k.zone('<id>', quader)`, Boden über `boden: '<id>'`). Vor dem
-  Melden per Raster prüfen, dass kein Tipp ins Leere geht. Vorbild: Flughafen. Einzelheiten in `MODULE.md`.
+  Melden per Raster prüfen, dass kein Tipp ins Leere geht **und das richtige Wort kommt** (`--woerter`). Vorbild: Flughafen. Einzelheiten in `MODULE.md`.
 - **Niemand soll suchen müssen** (Wunsch des Nutzers, 12.12.2026: „es geht um Russisch lernen, nicht um Labyrinth
   suchen“): Wo man im Raum etwas finden muss, gibt es einen Knopf, der immer zum Ziel führt (`ctx.fuehreZu(id)`:
   hingehen, hinschauen, Pfeil). Gilt für jede neue Stufe und jeden neuen Raum; nach Änderungen an einem Raum prüfen,

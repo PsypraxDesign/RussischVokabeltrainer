@@ -1,0 +1,62 @@
+# Урок 3: Вычитание – minus rechnen bis zehn, „осталось“. Bilder: module/shkola/filme/vychitanie.js
+MI = dict(wer=("Мари́я Ива́новна", "Maria Iwanowna"), stimme="weiblich")
+MISCHA = dict(wer=("Ми́ша", "Mischa"), stimme="maennlich")
+MASCHA = dict(wer=("Ма́ша", "Mascha"), stimme="weiblich")
+PETJA = dict(wer=("Пе́тя", "Petja"), stimme="maennlich")
+ANJA = dict(wer=("А́ня", "Anja"), stimme="weiblich")
+
+FILM = dict(
+  id="vychitanie", jahr="3-й уро́к", farbe="#7a2f3b", ru="Вычита́ние", de="Abziehen (Subtrahieren)",
+  szenen=[
+    dict(id="start", **MI, ru="Сего́дня мы вычита́ем.", de="Heute ziehen wir ab.",
+         info="„Вычита́ть“ = abziehen, subtrahieren. „Вычита́ние“ = die Subtraktion."),
+    dict(id="zeichen", **MI, ru="Э́то ми́нус: мы что́-то убира́ем.", de="Das ist minus: Wir nehmen etwas weg.",
+         info="„Убира́ть“ = wegräumen, wegnehmen. „Что́-то“ = etwas."),
+    dict(id="tisch", **MI, ru="На столе́ семь я́блок.", de="Auf dem Tisch sind sieben Äpfel.",
+         info="„На столе́“: Präpositiv, denn wo? – Endung „-е“. Nach 7: я́блок (Genitiv Plural)."),
+    dict(id="nimmt", **MI, ru="Пе́тя берёт два я́блока.", de="Petja nimmt zwei Äpfel.",
+         info="„Берёт“ kommt von „брать“ (nehmen). Nach 2: я́блока."),
+    dict(id="rest", **MI, ru="Ско́лько я́блок оста́лось?", de="Wie viele Äpfel sind übrig geblieben?",
+         info="„Оста́лось“ = ist übrig geblieben. Nach „ско́лько“ und Zahlen ab 5 steht es in der sächlichen Form."),
+    dict(id="anja", **ANJA, ru="Оста́лось пять я́блок.", de="Es sind fünf Äpfel übrig.",
+         info="Wortstellung: erst „оста́лось“, dann die Zahl und das Ding."),
+    dict(id="satz", **MI, ru="Пра́вильно! Семь ми́нус два – пять.", de="Richtig! Sieben minus zwei ist fünf.",
+         info="Wie beim Plus: In der Gegenwart braucht man kein Wort für „ist“."),
+    dict(id="frage2", **MI, ru="А ско́лько бу́дет де́сять ми́нус четы́ре?", de="Und wie viel ist zehn minus vier?",
+         info="„А“ am Satzanfang leitet zur nächsten Frage über: „Und …?“"),
+    dict(id="falsch", **MISCHA, ru="Пять!", de="Fünf! (falsch)",
+         info="Knapp daneben – wir zeichnen die Aufgabe."),
+    dict(id="streichen", **MI, ru="Не совсе́м. Зачеркни́ четы́ре и посчита́й.", de="Nicht ganz. Streich vier durch und zähl.",
+         info="„Не совсе́м“ = nicht ganz (freundliche Korrektur). „Зачеркни́“, „посчита́й“: Aufforderungen an ein Kind (du)."),
+    dict(id="sechs", **MISCHA, ru="Шесть! Оста́лось шесть.", de="Sechs! Sechs sind übrig.",
+         info="Jetzt stimmt es: 10 − 4 = 6."),
+    dict(id="mascha", **MASCHA, ru="А де́вять ми́нус де́вять?", de="Und neun minus neun?",
+         info="Hier fehlt „ско́лько бу́дет“: Nur die Stimme geht nach oben, und so wird es zur Frage."),
+    dict(id="null", **PETJA, ru="Ноль! Ничего́ не оста́лось.", de="Null! Nichts ist übrig geblieben.",
+         info="„Ничего́ не“: Russisch verneint doppelt – „nichts nicht übrig geblieben“."),
+    dict(id="ende", **MI, ru="Молодцы́! Вы хорошо́ счита́ете.", de="Prima! Ihr rechnet gut.",
+         info="„Счита́ть“ heißt zählen und auch rechnen. „Хорошо́“ = gut."),
+  ],
+  fragen=[
+    dict(ru="Ско́лько бу́дет семь ми́нус два?", de="Wie viel ist sieben minus zwei?",
+         richtig=("Пять", "Fünf"),
+         falsch=[("Де́вять", "Neun", "Neun wäre 7 plus 2. „Ми́нус“ heißt abziehen."),
+                 ("Четы́ре", "Vier", "Von 7 Äpfeln nimmt man 2 weg: Es bleiben 5.")]),
+    dict(ru="Как по-ру́сски «5 Äpfel sind übrig»?", de="Wie sagt man „5 Äpfel sind übrig“?",
+         richtig=("Оста́лось пять я́блок", "Es sind fünf Äpfel übrig"),
+         falsch=[("Оста́лось пять я́блока", "Fünf Äpfel übrig (Form falsch)", "Ab 5 steht der Genitiv Plural, bei „я́блоко“ ohne Endung: я́блок."),
+                 ("На столе́ пять я́блок", "Auf dem Tisch sind fünf Äpfel", "Das sagt nur, wo sie sind. „Übrig geblieben“ heißt „оста́лось“.")]),
+    dict(ru="Ско́лько бу́дет де́сять ми́нус четы́ре?", de="Wie viel ist zehn minus vier?",
+         richtig=("Шесть", "Sechs"),
+         falsch=[("Пять", "Fünf", "Das war Mischas erster Versuch. Streiche vier von zehn: sechs bleiben."),
+                 ("Семь", "Sieben", "„Семь“ ist eins zu viel.")]),
+    dict(ru="Что отве́тил Пе́тя?", de="Was hat Petja geantwortet?",
+         richtig=("Ноль", "Null"),
+         falsch=[("Оди́н", "Eins", "Wenn man alle neun wegnimmt, bleibt keiner: „ноль“."),
+                 ("Де́вять", "Neun", "Neun war die Zahl vor dem Abziehen.")]),
+    dict(ru="Где лежа́ли я́блоки?", de="Wo lagen die Äpfel?",
+         richtig=("На столе́", "Auf dem Tisch"),
+         falsch=[("На стол", "Auf den Tisch (wohin?)", "Frage „wo?“ → Präpositiv, Endung „-е“: на столе́. „На стол“ ist „wohin?“."),
+                 ("На сту́ле", "Auf dem Stuhl", "„Стул“ ist der Stuhl; im Unterricht war es der Tisch: „стол“.")]),
+  ],
+)

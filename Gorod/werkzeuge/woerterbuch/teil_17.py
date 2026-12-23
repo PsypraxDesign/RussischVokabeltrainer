@@ -21,7 +21,7 @@ _ROH.update({
     "занимается": ("занима'ться", "sich beschäftigen, Sport treiben", "Verb, unvollendet, 3. Pers. Sg. – Ма'ма занима'ется на велотренажёре = Mama trainiert auf dem Heimtrainer (+ Instrumental: занима'ться спо'ртом)"),
     "затем": ("зате'м", "danach, dann", "Adverb – снача'ла – пото'м – зате'м = zuerst – dann – danach"),
     "заяц": ("за'яц", "der Hase", "Nomen m, Nominativ Sg. – за'яц стано'вится бе'лым = der Hase wird weiß"),
-    "звук": ("звук", "der Ton, der Klang", "Nomen m, Akkusativ Sg. – Включи'те звук = schalten Sie den Ton ein (unbelebt: wie Nominativ)"),
+    "звук": ("звук", "der Ton, der Laut", "Nomen m, Nominativ/Akkusativ Sg. – Включи'те звук = schalten Sie den Ton ein (unbelebt: wie Nominativ)"),
     "здоровья": ("здоро'вье", "die Gesundheit", "Nomen n, Genitiv Sg. – для здоро'вья = für die Gesundheit (для + Genitiv)"),
     "зеленое": ("зелёный", "grün", "Adjektiv, n Akkusativ Sg. – Akkusativ, denn was esse ich? зелёное я'блоко = ein grüner Apfel (unbelebt: wie Nominativ)"),
     "зелень": ("зе'лень", "die Kräuter, das Grünzeug", "Nomen f, Nominativ Sg. – nur Einzahl: зе'лень = Dill, Petersilie usw."),

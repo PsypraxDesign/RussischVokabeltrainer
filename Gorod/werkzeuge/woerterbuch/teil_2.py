@@ -52,7 +52,7 @@ EINTRAEGE = {
     "костюм": ("костю́м", "der Anzug", "Nomen m, Nominativ/Akkusativ Sg."),
     "костюмы": ("костю́м", "der Anzug", "Nomen m, Nominativ Pl."),
     "кот": ("кот", "der Kater", "Nomen m, Nominativ Sg."),
-    "который": ("кото́рый", "der, welcher (Relativ)", "Relativpronomen, m Nominativ Sg."),
+    "который": ("кото́рый", "der, welcher (Relativ)", "Relativpronomen, m Nominativ Sg.; als Frage: кото'рый час? = wie spät ist es?"),
     "кофе": ("ко́фе", "der Kaffee", "Nomen m, unveränderlich"),
     "кофемашина": ("кофемаши́на", "die Kaffeemaschine", "Nomen f, Nominativ Sg."),
     "кошка": ("ко́шка", "die Katze", "Nomen f, Nominativ Sg."),

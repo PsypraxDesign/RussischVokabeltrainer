@@ -253,6 +253,8 @@ Stufenleiste: Module mit mehr als 8 Stufen (Zug: 10) bekommen die Klasse `.stufe
   Ergebnis je Film: `stand.kino.<film> {gesehen, sterne}`.
   **Fernsehen** (Stufe `televizor`, Modul `gostinaya`): derselbe Baustein mit `kino.art: 'tv'`; `jahr` ist die Sendezeit („19:00“), eine Szene kann
   `wer {ru, de}` haben (Sprechername im Untertitel). Der Raum liefert dieselben Aktionen (`raum3d_tv.js`), die Hüllen sind Ziele `ziel-film-<id>`.
+  **Unterricht** (Stufe `urok`, Modul `shkola`): ebenso mit `kino.art: 'urok'`; `jahr` ist die Stundennummer („№ 3“), `filme/index.js` liefert gemeinsame Bilder
+  `vorspann`, `titel(c, t, film)` und `schluss`. Der Raum bekommt zusätzlich `aktion('spricht', name | null)`: Das Kind, das antwortet, meldet sich.
 
 ## Grammatik zum Antippen (alle Gebäude)
 
@@ -344,6 +346,10 @@ begehbaren Raum (three.js). `innen.svg` bleibt Pflicht: es ist der Ersatz ohne W
     `k.bewege` – sonst zählte die Güte-Regelung jedes Bild mit. Zeitgeber in `ende()` des Bauplans beenden.
   - Rückgabe `sprecherOrte: { <figur-id>: ort }` – spricht diese Figur und steht man weiter als 1,5 m weg, geht man
     hin (Stufe „Gepäck“: erst am Band, dann zum Schalter). `orteHilfe` – Text der Hilfe zu den Knöpfen oben.
+  - **Einzelstücke** (`k.ding(wort, box, lage)`, seit 22.12.2026): Wo viele kleine Dinge nebeneinander liegen (Ware im Regal, Obst in Kisten), meldet der Bauplan zusätzlich
+    zu den großen Flächen (`hotspot`/`zone`, sie fangen die Lücken) jedes Stück mit eigenem, mitgedrehtem Quader. Trifft der Strahl ein Stück und steht nichts anderes davor, gilt
+    dessen Wort. Behälter (Truhe, Regal) nie als vollen Quader melden, sonst verdecken sie ihren Inhalt: nur Wände und Böden. Nennt der Bauplan `pruefPunkte()`
+    (→ `[{ x, y, z, r, soll, was }]`), prüft `raum_pruefen.js <modul> --woerter [--teil 1/3]`, ob an jeder sichtbaren Stelle das richtige Wort kommt. Vorbild: Supermarkt (≈ 97 %, Rest Streifblicke).
   - `modul.json`: `grafik.klang = { datei, laut, titel }` – Hintergrundgeräusch (`static/klang.js`, auch beim gezeichneten Bild): läuft über alle
     Stufen durch, wird leise, wenn eine Stimme spricht, Knopf neben dem Titel (`stand.klang_aus`). Nahtlose Schleife aus einer Aufnahme:
     `python werkzeuge/klang_schleife.py <quelle> <ziel.ogg> --von 3 --bis 82`. Vorbild: `module/poezd/klang/fahrt.ogg`.

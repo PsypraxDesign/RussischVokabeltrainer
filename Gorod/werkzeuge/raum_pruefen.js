@@ -2,6 +2,7 @@
 // Läuft NUR gegen einen eigenen Testserver (nie gegen den des Nutzers auf 5083):
 //   PowerShell:  $env:GOROD_PORT='5090'; $env:GOROD_DATEN='<scratchpad>\daten'; python server.py
 //   node werkzeuge/raum_pruefen.js <modul> --port 5090 [--bilder <ordner>] [--fein]
+//   Nur „kommt das richtige Wort?“ (Bauplan mit pruefPunkte): --woerter
 //   Schneller: gleichzeitig „--teil 0“ (nur Raster) und „--teil 1/3“, „--teil 2/3“, „--teil 3/3“ (nur Hinführen, je ein Drittel)
 // Als Baustein für eigene Testskripte:
 //   const { starte } = require('…/werkzeuge/raum_pruefen.js');
@@ -114,6 +115,27 @@ async function raster(t, orte, { fein = false } = {}) {
     }, orte, fein);
 }
 
+// Kommt beim Antippen das RICHTIGE Wort? (Das Raster zählt nur, ob überhaupt eins kommt.) Braucht plan.pruefPunkte() im Bauplan.
+async function richtig(t, stand, nr = 1, von = 1) {
+    return t.page.evaluate(async (orte, nr, von) => {
+        const raum = Gorod.raum3d.offen(), erg = { n: 0, falsch: 0, arten: {} };
+        const bild = () => new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+        for (const o of [...orte, ...raum.wegpunkte()].filter((x, i) => i % von === nr - 1)) for (let d = 0; d < 8; d++) for (const n of [-0.55, -0.2, 0.1]) {
+            raum.stelle({ x: o.x, z: o.z, dreh: d * Math.PI / 4, neig: n });
+            await bild();
+            const i = raum.info();
+            for (const q of raum.tippRichtig()) {
+                erg.n++;
+                if (q.ok) continue;
+                erg.falsch++;
+                const a = erg.arten[`${q.was}: ${q.soll} → ${q.ist}`] = erg.arten[`${q.was}: ${q.soll} → ${q.ist}`] || { n: 0, bei: { x: +i.x.toFixed(1), z: +i.z.toFixed(1), dreh: +i.dreh.toFixed(2), neig: n, nx: q.nx, ny: q.ny } };
+                a.n++;
+            }
+        }
+        return erg;
+    }, stand, nr, von);
+}
+
 // Führt der Knopf „Hinführen“ zu allem? Danach muss ein Tipp irgendwo im Bild das Gesuchte treffen.
 async function hinfuehren(t, ids, start) {
     const schlecht = [];
@@ -135,7 +157,7 @@ async function hinfuehren(t, ids, start) {
     return schlecht;
 }
 
-module.exports = { starte, raster, hinfuehren };
+module.exports = { starte, raster, richtig, hinfuehren };
 
 if (require.main === module) (async () => {
     const a = process.argv.slice(2), modul = a[0], wert = (n, s) => (a.includes(n) ? a[a.indexOf(n) + 1] : s);
@@ -147,18 +169,23 @@ if (require.main === module) (async () => {
         const ordner = wert('--bilder', null);
         const orte = await t.page.evaluate(() => [...document.querySelectorAll('.r3-ort')].length);
         const stand = [await t.info()];
-        for (let i = 0; i < orte; i++) {
+        for (let i = 0; i < (a.includes('--woerter') ? 0 : orte); i++) {          // die Wortprüfung nimmt die Wegpunkte
             await t.page.evaluate((n) => document.querySelectorAll('.r3-ort')[n].click(), i);
             await t.ruhig();
             stand.push(await t.info());
             if (ordner) await t.bild(path.join(ordner, `${modul}_ort${i + 1}.png`));
         }
         const teil = wert('--teil', ''), [nr, von] = teil.split('/').map(Number);
-        const r = teil && teil !== '0' ? null : await raster(t, stand, { fein: a.includes('--fein') });
+        const r = teil && teil !== '0' || a.includes('--woerter') ? null : await raster(t, stand, { fein: a.includes('--fein') });
         if (r) console.log(`Raster: ${r.tipps} Tipps, ${r.leer} ins Leere; höchstens ${r.aufrufe} Aufrufe / ${r.dreiecke} Dreiecke`);
         if (r && r.leer) console.log(r.stellen.map(s => JSON.stringify(s)).join('\n'));
+        const w = teil && teil !== '0' && !a.includes('--woerter') ? { n: 0 } : await richtig(t, stand, nr || 1, von || 1);
+        if (w.n) {
+            console.log(`Richtiges Wort: ${w.n - w.falsch}/${w.n} sichtbare Dinge`);
+            Object.entries(w.arten).sort((x, y) => y[1].n - x[1].n).slice(0, 40).forEach(([a, b]) => console.log(`  ${b.n}× ${a}  ${JSON.stringify(b.bei)}`));
+        }
         const inh = await t.page.evaluate((m) => { const i = Gorod.inhalte[m]; return { w: i.woerter.map(x => ({ id: x.hotspot })), u: (i.umgebung || []).map(x => ({ id: x.id, ru: x.ru })) }; }, modul);
-        if (teil === '0') inh.w = inh.u = [];
+        if (teil === '0' || a.includes('--woerter')) inh.w = inh.u = [];
         if (von) { inh.w = inh.w.filter((x, i) => i % von === nr - 1); inh.u = inh.u.filter((x, i) => i % von === nr - 1); }
         const s1 = await hinfuehren(t, inh.w, stand[0]), s2 = await hinfuehren(t, inh.u, stand[0]);
         console.log(`Hinführen: Wörter ${inh.w.length - s1.length}/${inh.w.length}${s1.length ? ' – fehlt: ' + s1 : ''}; Drumherum ${inh.u.length - s2.length}/${inh.u.length}${s2.length ? ' – fehlt: ' + s2 : ''}`);

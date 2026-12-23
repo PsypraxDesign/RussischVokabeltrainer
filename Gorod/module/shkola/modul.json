@@ -9,6 +9,7 @@
   "stufen": [
     "entdecken",
     "hoeren",
+    "urok",
     "einkaufen",
     "stundenplan",
     "unterricht",
@@ -20,7 +21,12 @@
   },
   "grafik": {
     "aussen": "grafik/aussen.svg",
-    "innen": "grafik/innen.svg"
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🔔",
+      "text": "Es klingelt gleich zur ersten Stunde …"
+    }
   },
   "farbe": "#c8862f",
   "breite": 260

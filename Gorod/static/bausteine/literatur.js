@@ -1,7 +1,8 @@
 // Baustein „Literatur“ (Schule, уро́к литерату́ры)
 // Über dem Bild liegt ein aufgeschlagenes Buch: links eine Zeichnung, rechts der Text.
-// Die Lehrerin liest Zeile für Zeile vor (die Zeilen erscheinen nacheinander); jede Zeile
-// lässt sich antippen – nochmal hören und auf Deutsch sehen. Danach Fragen zum Text.
+// Die Lehrerin liest Satz für Satz vor (die Sätze erscheinen nacheinander). Ein Tipp irgendwo auf einen Satz – auch auf
+// ein Wort darin oder auf 🔊 – hält das an und liest genau diesen Satz, beliebig oft (Wunsch des Nutzers, 22.12.2026).
+// Ein Tipp auf ein Wort öffnet dazu dessen Erklärung. Danach Fragen zum Text.
 //
 // Nutzt aus inhalt.json: literatur { stimme, texte[] }
 // Text:  id, titel, autor, jahr, bild (prestuplenie | karamazovy | karenina | voina | otcy | geroi | master), hinweis,
@@ -67,12 +68,20 @@
             <g fill="#fbf6ea" stroke="#c9bfa6" stroke-width="1"><rect x="30" y="56" width="18" height="24" transform="rotate(-18 39 68)"/><rect x="52" y="34" width="16" height="22" transform="rotate(14 60 45)"/><rect x="88" y="72" width="16" height="22" transform="rotate(-8 96 83)"/></g>`
     };
 
+    // Zeilen mit mehreren Sätzen teilen, damit jeder Satz für sich antippbar ist – nur wenn die Übersetzung gleich viele hat.
+    // z = Nummer der Zeile im Inhalt (darauf verweisen die Fragen)
+    const teile = (t) => t.split(/(?<=[.!?…]»?)\s+(?=[«„–]?\s?\p{Lu})/u);
+    const saetzeVon = (text) => text.zeilen.flatMap((zeile, z) => {
+        const ru = teile(zeile.ru), de = teile(zeile.de);
+        return ru.length === de.length ? ru.map((r, k) => ({ ru: r, de: de[k], z })) : [{ ...zeile, z }];
+    });
+
     Gorod.bausteine.literatur = {
         start(ctx) {
             const G = Gorod;
             const daten = ctx.inhalt.literatur;
             const stimme = daten.stimme || 'weiblich';
-            let text, i, richtig, fehlversuch, laufend = true, liestToken = 0;
+            let text, saetze, i, richtig, fehlversuch, laufend = true, liestToken = 0;
             const q = (s) => ctx.tafel.querySelector(s);
 
             const buehne = document.createElement('div');
@@ -92,16 +101,20 @@
                     <div class="buch-seite links"><svg viewBox="0 0 200 200" aria-hidden="true">${BILDER[text.bild] || ''}</svg></div>
                     <div class="buch-seite rechts">
                       <div class="buch-kopf"><span class="buch-autor">${G.esc(text.autor)}</span><span class="buch-titel">${G.esc(text.titel)}</span>${text.titel_de ? `<span class="buch-titel-de">${G.esc(text.titel_de)}</span>` : ''}</div>
-                      <div class="buch-text">${text.zeilen.map((z, n) => `
-                        <button class="buch-zeile" data-n="${n}"><span class="ru"></span><span class="de">${G.esc(z.de)}</span></button>`).join('')}</div>
+                      <div class="buch-text">${saetze.map((s, n) => `
+                        <div class="buch-zeile" data-n="${n}" data-z="${s.z}"><button type="button" class="satz-hoer" title="Diesen Satz vorlesen" aria-label="Diesen Satz vorlesen">🔊</button><span class="buch-satz"><span class="ru"></span><span class="de">${G.esc(s.de)}</span></span></div>`).join('')}</div>
                     </div>
                   </div>`;
-                buehne.querySelectorAll('.buch-zeile').forEach(b => b.addEventListener('click', () => {
-                    liestToken++;           // Vorlesen anhalten, wenn man selbst tippt
-                    buehne.querySelectorAll('.buch-zeile').forEach(x => x.classList.remove('liest'));
-                    b.classList.add('da', 'offen', 'liest');
-                    ctx.sage(text.zeilen[b.dataset.n].ru, stimme);
-                }));
+                // Einfangphase: Wörter im Satz stoppen den Klick (kern.js), der Satz soll trotzdem vorgelesen werden
+                buehne.querySelectorAll('.buch-zeile').forEach(b => b.addEventListener('click', () => satzLesen(b), true));
+            }
+
+            async function satzLesen(b) {
+                const token = ++liestToken;           // hält das Vorlesen des ganzen Textes an
+                buehne.querySelectorAll('.buch-zeile').forEach(x => { x.classList.remove('liest'); x.classList.add('da'); });
+                b.classList.add('offen', 'liest');
+                await ctx.sage(saetze[b.dataset.n].ru, stimme);
+                if (token === liestToken) b.classList.remove('liest');
             }
 
             async function vorlesen() {
@@ -112,7 +125,8 @@
                     zeilen.forEach(x => x.classList.remove('liest'));
                     z.classList.add('da', 'liest');
                     z.scrollIntoView({ block: 'nearest', behavior: 'smooth' });   // lange Texte: Buchseite scrollt mit
-                    await ctx.sage(text.zeilen[z.dataset.n].ru, stimme);
+                    await ctx.sage(saetze[z.dataset.n].ru, stimme);
+                    if (token !== liestToken) return;
                     await G.pause(350);
                 }
                 if (token === liestToken) zeilen.forEach(x => x.classList.remove('liest'));
@@ -121,11 +135,12 @@
             // ---------- Phase 1: lesen ----------
             function lesen(weiter) {
                 text = waehleText(weiter);
+                saetze = saetzeVon(text);
                 buch();
                 ctx.tafel.innerHTML = `
                   <header class="tafel-kopf">
                     <h2>Literatur</h2>
-                    <p>Мари́я Ива́новна liest vor. Tippe auf eine Zeile, um sie noch einmal zu hören und die Übersetzung zu sehen – oder auf ein Wort, um es erklärt zu bekommen.</p>
+                    <p>Мари́я Ива́новна liest vor. Tippe auf einen Satz: Sie liest genau diesen Satz vor, so oft du willst, und du siehst die Übersetzung. Das angetippte Wort wird hier erklärt.</p>
                   </header>
                   <div class="lit-karte">
                     <div class="lit-titel">${G.esc(text.titel)}</div>${text.titel_de ? `<div class="lit-titel-de">${G.esc(text.titel_de)}</div>` : ''}
@@ -134,12 +149,12 @@
                   </div>
                   <div class="gram-box buch-gram" hidden></div>
                   <div class="knopf-reihe">
-                    <button class="knopf-zweit" id="vorlesen">▶ Noch einmal vorlesen</button>
+                    <button class="knopf-zweit" id="vorlesen">▶ Ganzen Text vorlesen</button>
                     <button class="knopf-haupt" id="zu-fragen">Fragen zum Text <span>→</span></button>
                   </div>`;
                 // Wörter und Grammatik der Buchzeilen erklärt das Feld rechts in der Tafel
                 const buchBox = q('.buch-gram');
-                buehne.querySelectorAll('.buch-zeile').forEach(b => G.satz(b.querySelector('.ru'), text.zeilen[b.dataset.n].ru, { box: buchBox, stimme, de: text.zeilen[b.dataset.n].de }));
+                buehne.querySelectorAll('.buch-zeile').forEach(b => G.satz(b.querySelector('.ru'), saetze[b.dataset.n].ru, { box: buchBox, stimme, de: saetze[b.dataset.n].de, stumm: true }));
                 q('#vorlesen').addEventListener('click', () => vorlesen());
                 q('#zu-fragen').addEventListener('click', () => fragenStart());
                 vorlesen();
@@ -210,8 +225,9 @@
                     ctx.tafel.querySelectorAll('.wo-option').forEach(b => { b.disabled = true; });
                     knopf.classList.add('treffer');
                     if (f.zeile !== undefined) {
-                        const z = buehne.querySelector(`.buch-zeile[data-n="${f.zeile}"]`);
-                        if (z) { z.classList.add('liest'); z.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }
+                        const zeile = [...buehne.querySelectorAll(`.buch-zeile[data-z="${f.zeile}"]`)];
+                        zeile.forEach(z => z.classList.add('liest'));
+                        if (zeile[0]) zeile[0].scrollIntoView({ block: 'nearest', behavior: 'smooth' });
                     }
                     rm.className = 'rueckmeldung gut';
                     rm.innerHTML = `✓ <strong></strong><br><span class="klein">${G.esc(o.de || '')}</span>`;

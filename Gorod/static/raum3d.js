@@ -183,6 +183,30 @@
         };
         const zone = (name, box, opt = {}) => flaechen.push({ name: nameVon(name) || undefined, box, durch: opt.durch || 0, statt: opt.statt, hinter: !!opt.hinterGlas });
         const sperre = (box) => flaechen.push({ box });
+        // Einzelstück einer Ware: wort = 'hs-…' oder id aus inhalt.umgebung. Die großen Flächen (hotspot/zone) bleiben der Fang für
+        // Lücken; trifft der Strahl aber ein Einzelstück, gilt dessen Wort – so stimmt es auch schräg an der Grenze zweier Sorten.
+        const stuecke = [], stueckFlaeche = {};
+        const flaechenWort = (f) => f.hs || (f.name && f.name.id);
+        // lage (Matrix4, ohne = Weltmaß): der Quader liegt gedreht im Raum, z. B. eine schräge Möhre
+        const eigenStrahl = new THREE.Ray();
+        const ding = (wort, box, lage) => {
+            const f = stueckFlaeche[wort] = stueckFlaeche[wort] || flaechen.find(x => flaechenWort(x) === wort);
+            if (f) stuecke.push({ f, box, lage: lage && lage.clone(), zurueck: lage && lage.clone().invert() }); else console.warn('raum3d: Einzelstück ohne Fläche:', wort);
+        };
+        function einzelstueck(best, alle) {
+            if (!stuecke.length || !best || !stueckFlaeche[flaechenWort(best)]) return null;
+            let s = null, sd = Infinity;
+            for (const x of stuecke) {
+                const r = x.zurueck ? eigenStrahl.copy(strahl.ray).applyMatrix4(x.zurueck) : strahl.ray;
+                if (!r.intersectBox(x.box, treffPunkt)) continue;
+                if (x.lage) treffPunkt.applyMatrix4(x.lage);
+                const d = treffPunkt.distanceTo(strahl.ray.origin);
+                if (d < sd) { sd = d; s = x; }
+            }
+            // etwas anderes als Ware davor (Regalboden, Kiste, Mensch) verdeckt das Stück
+            if (!s || alle.some(t => t.d < sd - 0.005 && !stueckFlaeche[flaechenWort(t.f)])) return null;
+            return { f: s.f, d: sd };
+        }
 
         // Wege: Hindernisse (Rechtecke am Boden), Wegpunkte für das Gehen um die Regale
         const hindernisse = [], wegpunkte = [];
@@ -252,7 +276,7 @@
         const k = {
             THREE, G, inhalt, szene, fest, kamera, renderer, bild, stoff, netz, kiste, zylinder, instanzen, quader,
             huelle,                                           // Fläche über dem Raum – für eigene Anzeigen des Bauplans (Durchsagen)
-            hotspot, ziel, zone, sperre, hindernis, wegpunkt, bewege, fordere, spiegelBoden,
+            hotspot, ziel, zone, ding, sperre, hindernis, wegpunkt, bewege, fordere, spiegelBoden,
             // Klickflächen dieses Wortes bewegen sich (der Bauplan verschiebt die Quader selbst): Rahmen und Schild folgen
             beweglich: (id) => { if (spots[id]) spots[id].beweglich = true; },
             grenzen: (x1, z1, x2, z2) => { grenzen = { x1, z1, x2, z2 }; },
@@ -432,6 +456,8 @@
             }
             // Ziele gehen allem anderen vor – nur eine Sperre davor (Wand, Tür, Möbel) verdeckt sie
             if (zbest && zd <= sd) return { f: zbest, d: zd };
+            const stueck = einzelstueck(best, alle);
+            if (stueck && (stufe !== 'hoeren' || stueck.f.hs)) return stueck;
             // Durchsichtiges: das Wort dahinter geht vor (das Flugzeug hinter dem Fenster), in jeder Stufe
             if (best && best.durch) {
                 alle.sort((a, b) => a.d - b.d);
@@ -1067,6 +1093,35 @@
             // für Tests und Messungen
             info: () => ({ aufrufe: renderer.info.render.calls, dreiecke: renderer.info.render.triangles, guete, x: s.x, z: s.z, dreh: s.dreh, neig: s.neig }),
             stelle(ort) { geheZu(ort, true); },
+            // Prüfung „kommt das richtige Wort?“: Der Bauplan nennt sichtbare Dinge (plan.pruefPunkte → [{ x, y, z, r, soll, was }]);
+            // zurück kommt, was davon gerade wirklich zu sehen ist (nichts Undurchsichtiges davor) und was ein Tipp darauf träfe.
+            flaechen: () => flaechen.map(f => ({ wort: flaechenWort(f) || null, ziel: !!f.ziel, durch: f.durch || 0, min: f.box.min.toArray(), max: f.box.max.toArray() })),
+            wegpunkte: () => wegpunkte.map(w => ({ ...w })),
+            tippRichtig(weit = 4) {
+                const punkte = plan.pruefPunkte ? plan.pruefPunkte() : [], erg = [], v = new THREE.Vector3(), B = 480, H = Math.max(1, Math.round(B / kamera.aspect));
+                // Tiefenbild: was steht an jeder Bildstelle vorn? Durchsichtiges (Glas) zählt nicht
+                const ziel = new THREE.WebGLRenderTarget(B, H), tiefe = new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking, side: THREE.DoubleSide }), weg = [];
+                szene.traverseVisible(o => { if ((o.isMesh || o.isSprite) && [].concat(o.material).some(m => m.transparent)) weg.push(o); });
+                const grund = szene.background, px = new Uint8Array(B * H * 4);
+                weg.forEach(o => { o.visible = false; }); szene.overrideMaterial = tiefe; szene.background = null;
+                renderer.setRenderTarget(ziel); renderer.clear(); renderer.render(szene, kamera); renderer.readRenderTargetPixels(ziel, 0, 0, B, H, px); renderer.setRenderTarget(null);
+                weg.forEach(o => { o.visible = true; }); szene.overrideMaterial = null; szene.background = grund; ziel.dispose(); tiefe.dispose(); fordere(2);
+                const { near, far } = kamera;
+                for (const p of punkte) {
+                    v.set(p.x, p.y, p.z);
+                    if (v.distanceTo(kamera.position) > weit) continue;
+                    const z = -v.clone().applyMatrix4(kamera.matrixWorldInverse).z; if (z < near) continue;
+                    v.project(kamera); if (Math.abs(v.x) > 0.95 || Math.abs(v.y) > 0.95) continue;
+                    const o = (Math.floor((v.y + 1) / 2 * H) * B + Math.floor((v.x + 1) / 2 * B)) * 4;
+                    const d = (px[o] + px[o + 1] / 256 + px[o + 2] / 65536 + px[o + 3] / 16777216) / 255 * 255 / 256;
+                    const vorn = near * far / (far - d * (far - near));
+                    if (Math.abs(vorn - z) > p.r) continue;                                 // etwas anderes steht davor
+                    strahl.setFromCamera(zeiger.set(v.x, v.y), kamera);
+                    const t = treffer(), ist = t && (t.f.hs || (t.f.name && t.f.name.id));
+                    erg.push({ was: p.was, soll: p.soll, ist: ist || null, ok: ist === p.soll, nx: +v.x.toFixed(2), ny: +v.y.toFixed(2) });
+                }
+                return erg;
+            },
             // Was träfe ein Tipp an dieser Bildstelle (−1 … 1)? Für die Raster-Prüfung „kein Tipp ins Leere“
             tippTest(nx, ny) {
                 zeiger.set(nx, ny); strahl.setFromCamera(zeiger, kamera);

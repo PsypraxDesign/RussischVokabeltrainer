@@ -1,0 +1,60 @@
+# 10. Stunde: Где? в и на + Präpositiv (Bilder: module/shkola/filme/gde.js)
+L = dict(wer=("Мари́я Ива́новна", "Maria Iwanowna"), stimme="weiblich")
+MI = dict(wer=("Ми́ша", "Mischa"), stimme="maennlich")
+MA = dict(wer=("Ма́ша", "Mascha"), stimme="weiblich")
+PE = dict(wer=("Пе́тя", "Petja"), stimme="maennlich")
+AN = dict(wer=("А́ня", "Anja"), stimme="weiblich")
+
+FILM = dict(
+  id="gde", jahr="10-й уро́к", farbe="#2f5d4a", ru="Где? В шко́ле, на столе́", de="Wo? In der Schule, auf dem Tisch",
+  szenen=[
+    dict(id="vopros", **L, ru="Где моя́ кни́га?", de="Wo ist mein Buch?",
+         info="„Где?“ = wo? Auf diese Frage folgt nach в oder на der Präpositiv."),
+    dict(id="nastole", **MA, ru="Кни́га на столе́!", de="Das Buch liegt auf dem Tisch!",
+         info="Präpositiv, denn wo? Стол → на столе́. „Ist“ oder „liegt“ braucht man nicht."),
+    dict(id="vstole", **L, ru="А тепе́рь кни́га в столе́.", de="Und jetzt ist das Buch im Tisch (in der Schublade).",
+         info="„В“ = in, drinnen. „На“ = auf, obendrauf."),
+    dict(id="regel", **L, ru="На столе́ — све́рху, в столе́ — внутри́.", de="„Auf dem Tisch“ ist obendrauf, „im Tisch“ ist drinnen.",
+         info="„На“ = auf, obendrauf; „в“ = in, drinnen. Faustregel für Dinge. Nach beiden steht bei „wo?“ der Präpositiv, meist mit der Endung -е. Ausnahmen wie в саду́ (im Garten) oder на полу́ (auf dem Boden) lernt man extra."),
+    dict(id="endung", **L, ru="Стол — на столе́, шко́ла — в шко́ле.", de="Tisch – auf dem Tisch, Schule – in der Schule.",
+         info="Männlich: Endung -е anhängen (на столе́). Weiblich auf -а/-я: die Endung wird zu -е (в шко́ле). Sächlich: окно́ → на окне́. Bei männlichen Wörtern auf -й oder -ь ersetzt -е diesen Buchstaben (музе́й → в музе́е)."),
+    dict(id="shkole", **MI, ru="Мы в шко́ле!", de="Wir sind in der Schule!",
+         info="Präpositiv, denn wo? Шко́ла → в шко́ле."),
+    dict(id="fehler", **PE, ru="А кот то́же в шко́ла!", de="Und der Kater ist auch in „Schula“!",
+         info="Petja hat die Grundform stehen lassen."),
+    dict(id="richtig", **L, ru="Где? В шко́ле, Пе́тя! Не «в шко́ла».", de="Wo? In der Schule, Petja! Nicht „в шко́ла“.",
+         info="Präpositiv, denn wo? -а wird zu -е: в шко́ле."),
+    dict(id="rabota", **MA, ru="Моя́ ма́ма на рабо́те.", de="Meine Mama ist bei der Arbeit.",
+         info="„На“ steht auch bei Tätigkeiten, offenen Plätzen und manchen anderen Orten: на рабо́те, на уро́ке, на у́лице, на по́чте, на вокза́ле. Das lernt man mit dem Wort."),
+    dict(id="moskva", **AN, ru="А мой па́па в Москве́.", de="Und mein Papa ist in Moskau.",
+         info="Städte und die meisten Länder stehen mit „в“: Москва́ → в Москве́. Wörter auf -ия bekommen -ии: в Росси́и."),
+    dict(id="sumka", **PE, ru="Ой! В су́мке соба́ка!", de="Huch! In der Tasche ist ein Hund!",
+         info="Präpositiv, denn wo? Су́мка → в су́мке. Die Antwort beginnt mit dem Ort: В су́мке …"),
+    dict(id="tetradi", **L, ru="А где твои́ тетра́ди, Пе́тя?", de="Und wo sind deine Hefte, Petja?",
+         info="„Твои́“ = deine (Plural), „тетра́ди“ = die Hefte. Und wo? Weibliche Wörter auf -ь bekommen im Präpositiv -и: тетра́дь → в тетра́ди."),
+    dict(id="doma", **PE, ru="Тетра́ди до́ма. Они́ отдыха́ют!", de="Die Hefte sind zu Hause. Sie ruhen sich aus!",
+         info="„До́ма“ = zu Hause (ohne в). „В до́ме“ heißt „im Haus“."),
+  ],
+  fragen=[
+    dict(ru="Где кни́га? Кни́га на …", de="Wo ist das Buch? Das Buch ist auf …",
+         richtig=("столе́", "dem Tisch"),
+         falsch=[("стол", "der Tisch (Grundform)", "Präpositiv, denn wo? Männliche Wörter bekommen -е: на столе́."),
+                 ("стола́", "des Tisches", "„Стола́“ ist Genitiv. Nach „на“ auf die Frage „где?“ steht der Präpositiv: столе́.")]),
+    dict(ru="Где вы? — Мы в …", de="Wo seid ihr? – Wir sind in …",
+         richtig=("шко́ле", "der Schule"),
+         falsch=[("шко́ла", "die Schule (Grundform)", "Präpositiv, denn wo? Die Endung -а wird zu -е: в шко́ле."),
+                 ("шко́лу", "die Schule (wohin?)", "„В шко́лу“ (Akkusativ) antwortet auf „куда́?“ (wohin?). Auf „где?“: в шко́ле.")]),
+    dict(ru="Где па́па А́ни? — …", de="Wo ist Anjas Papa? – …",
+         richtig=("В Москве́", "In Moskau"),
+         falsch=[("На Москве́", "Auf Moskau", "Bei Städten steht „в“ + Präpositiv: в Москве́."),
+                 ("В Москва́", "In „Moskwa“", "Präpositiv, denn wo? -а wird zu -е: в Москве́.")]),
+    dict(ru="Где ма́ма Ма́ши? — Она́ …", de="Wo ist Maschas Mama? – Sie ist …",
+         richtig=("на рабо́те", "bei der Arbeit"),
+         falsch=[("в рабо́те", "in der Arbeit", "Bei „рабо́та“ steht „на“ + Präpositiv: на рабо́те."),
+                 ("на рабо́та", "bei „Rabota“", "Präpositiv, denn wo? -а wird zu -е: на рабо́те.")]),
+    dict(ru="Где соба́ка?", de="Wo ist der Hund?",
+         richtig=("В су́мке", "In der Tasche"),
+         falsch=[("На столе́", "Auf dem Tisch", "Auf dem Tisch lag das Buch. Der Hund ist in der Tasche."),
+                 ("До́ма", "Zu Hause", "Zu Hause liegen die Hefte.")]),
+  ],
+)

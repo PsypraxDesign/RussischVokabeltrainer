@@ -15,9 +15,10 @@ modul = {
   "praeposition": "в",
   "satz_hin": "Я иду́ в шко́лу.",
   "satz_hin_de": "Ich gehe in die Schule.",
-  "stufen": ["entdecken", "hoeren", "einkaufen", "stundenplan", "unterricht", "rechnen", "literatur"],
+  "stufen": ["entdecken", "hoeren", "urok", "einkaufen", "stundenplan", "unterricht", "rechnen", "literatur"],
   "stufen_titel": {"einkaufen": "Ranzen packen"},
-  "grafik": {"aussen": "grafik/aussen.svg", "innen": "grafik/innen.svg"},
+  "grafik": {"aussen": "grafik/aussen.svg", "innen": "grafik/innen.svg", "raum3d": "raum3d.js",
+             "raum3d_laden": {"zeichen": "🔔", "text": "Es klingelt gleich zur ersten Stunde …"}},
   "farbe": "#c8862f",
   "breite": 260
 }
@@ -593,10 +594,16 @@ LITERATUR = {
   ],
 }
 
+# Drumherum des 3D-Raums (Block „umgebung“, Quelle: werkzeuge/shkola/umgebung.py)
+from shkola import stunden, umgebung as u
+fehler = u.pruefe(u.BLOCK) + [f"id '{i}' ist Wort und Drumherum" for i in {w[0] for w in W} & {x["id"] for x in u.BLOCK}]
+assert not fehler, "\n".join(fehler)
+
 inhalt = {
   "entdecken_hinweis": "Was gibt es im Klassenzimmer? Tippe auf die Tafel, die Lehrerin, die Hefte …",
   "woerter": [dict(id=i, ru=ru, de=de, genus=g, hotspot="hs-" + i, satz=satz, **({"hinweis": h} if h else {}))
               for i, ru, de, g, satz, h in W],
+  "umgebung": u.BLOCK,
   "einkaufen_text": {
     "titel": "Ranzen packen",
     "anleitung": "Hör dir an, was in den Rucksack soll, und tippe die Sachen im Bild an – so oft, wie es dasteht.",
@@ -604,6 +611,7 @@ inhalt = {
     "fertig": "Der Ranzen ist gepackt!", "weiter": "Weiter zum Stundenplan", "lob": "Молоде́ц! Рюкза́к гото́в.",
     "tipp": "Tipp: Nach положи́ steht der Akkusativ: одну́ ру́чку (1), две ру́чки (2–4), пять ру́чек (ab 5).",
   },
+  "kino": stunden.block(),
   "stundenplan": stundenplan,
   "rechnen": RECHNEN,
   "literatur": LITERATUR,
@@ -620,4 +628,4 @@ inhalt = {
 }
 json.dump(modul, open(os.path.join(B, "modul.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 json.dump(inhalt, open(os.path.join(B, "inhalt.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-print("ok", len(R), "Schüler,", len(stundenplan["fragen"]), "Plan-Fragen,", len(W), "Wörter")
+print("ok", len(R), "Schüler,", len(stundenplan["fragen"]), "Plan-Fragen,", len(W), "Wörter,", len(u.BLOCK), "Drumherum")

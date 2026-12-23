@@ -1,0 +1,62 @@
+# Урок 4: Который час? – volle Stunden, am Ende ein Ausblick auf „halb“. Bilder: module/shkola/filme/vremya.js
+MI = dict(wer=("Мари́я Ива́новна", "Maria Iwanowna"), stimme="weiblich")
+MISCHA = dict(wer=("Ми́ша", "Mischa"), stimme="maennlich")
+MASCHA = dict(wer=("Ма́ша", "Mascha"), stimme="weiblich")
+PETJA = dict(wer=("Пе́тя", "Petja"), stimme="maennlich")
+ANJA = dict(wer=("А́ня", "Anja"), stimme="weiblich")
+
+FILM = dict(
+  id="vremya", jahr="4-й уро́к", farbe="#27507f", ru="Кото́рый час?", de="Wie spät ist es?",
+  szenen=[
+    dict(id="start", **MI, ru="Де́ти, кото́рый сейча́с час?", de="Kinder, wie spät ist es jetzt?",
+         info="„Кото́рый час?“ = Wie spät ist es? (wörtlich: Welche Stunde?). Im Alltag hört man auch „Ско́лько вре́мени?“."),
+    dict(id="zeiger", **MI, ru="Вот часы́. Э́то стре́лки.", de="Hier ist eine Uhr. Das sind die Zeiger.",
+         info="„Часы́“ (Uhr) gibt es nur im Plural. „Стре́лка“ = Zeiger, wörtlich auch „Pfeilchen“."),
+    dict(id="eins", **MI, ru="Сейча́с час.", de="Jetzt ist es ein Uhr.",
+         info="„Час“ = Stunde. Bei ein Uhr lässt man „оди́н“ meistens weg."),
+    dict(id="zwei", **MI, ru="А тепе́рь два часа́.", de="Und jetzt ist es zwei Uhr.",
+         info="Nach 2, 3, 4 steht der Genitiv Singular: два часа́."),
+    dict(id="drei", **MASCHA, ru="Три часа́! Четы́ре часа́!", de="Drei Uhr! Vier Uhr!",
+         info="Auch nach 3 und 4: часа́, betont auf der Endung."),
+    dict(id="frage", **MI, ru="Ми́ша, кото́рый час?", de="Mischa, wie spät ist es?",
+         info="Die kurze Frage ohne „сейча́с“ ist sehr üblich."),
+    dict(id="irrtum", **MISCHA, ru="Пять часа́.", de="Fünf Uhr. (mit Fehler)",
+         info="Die Zahl stimmt – aber ab 5 ändert sich die Form von „час“."),
+    dict(id="richtig", **MI, ru="Почти́! Пять часо́в.", de="Fast! Fünf Uhr.",
+         info="Ab 5 steht der Genitiv Plural, Endung „-ов“: пять часо́в."),
+    dict(id="sieben", **ANJA, ru="А э́то семь часо́в.", de="Und das ist sieben Uhr.",
+         info="Von 5 bis 20 immer „часо́в“."),
+    dict(id="acht", **MI, ru="В во́семь часо́в начина́ется уро́к.", de="Um acht Uhr beginnt der Unterricht.",
+         info="„Um … Uhr“ = „в“ + Akkusativ (denn wann?): в во́семь часо́в."),
+    dict(id="mittag", **PETJA, ru="А в двена́дцать мы обе́даем!", de="Und um zwölf essen wir zu Mittag!",
+         info="„Обе́дать“ = zu Mittag essen. „Часо́в“ darf man weglassen, wenn klar ist, dass es die Uhrzeit ist."),
+    dict(id="regel", **MI, ru="Час, два часа́, пять часо́в.", de="Ein Uhr, zwei Uhr, fünf Uhr.",
+         info="Merke: 1 → час; 2, 3, 4 → часа́; 5 bis 12 → часо́в."),
+    dict(id="halb", **MI, ru="А э́то полови́на пе́рвого.", de="Und das ist halb eins.",
+         info="Nur ein Ausblick: „die Hälfte der ersten (Stunde)“. „Пе́рвого“ ist Genitiv (Hälfte wovon?), Endung „-ого“."),
+    dict(id="ende", **ANJA, ru="Сейча́с двена́дцать три́дцать!", de="Jetzt ist es zwölf Uhr dreißig!",
+         info="Am Anfang darf man die Zeit einfach als zwei Zahlen sagen: Stunde und Minuten."),
+  ],
+  fragen=[
+    dict(ru="Кото́рый час: 2:00?", de="Wie spät ist es: 2:00?",
+         richtig=("Два часа́", "Zwei Uhr"),
+         falsch=[("Два часо́в", "Zwei Uhr (Form falsch)", "Nach 2 steht der Genitiv Singular: Endung „-а“, часа́. „Часо́в“ erst ab 5."),
+                 ("Два час", "Zwei Uhr (Form falsch)", "Die Grundform steht nur bei ein Uhr. Nach 2: Genitiv Singular, Endung „-а“.")]),
+    dict(ru="Как по-ру́сски «5 Uhr»?", de="Wie sagt man „5 Uhr“?",
+         richtig=("Пять часо́в", "Fünf Uhr"),
+         falsch=[("Пять часа́", "Fünf Uhr (Form falsch)", "Ab 5 steht der Genitiv Plural: Endung „-ов“, часо́в."),
+                 ("Пять часы́", "Fünf Uhren (Form falsch)", "Nach 5 steht der Genitiv Plural „часо́в“; „часы́“ ist die Uhr als Gerät.")]),
+    dict(ru="Когда́ начина́ется уро́к?", de="Wann beginnt der Unterricht?",
+         richtig=("В во́семь часо́в", "Um acht Uhr"),
+         falsch=[("В семь часо́в", "Um sieben Uhr", "Sieben Uhr zeigte Anja; der Unterricht beginnt um acht."),
+                 ("В двена́дцать часо́в", "Um zwölf Uhr", "Um zwölf gibt es Mittagessen.")]),
+    dict(ru="Как по-ру́сски «die Uhr» (das Gerät)?", de="Wie heißt die Uhr, die an der Wand hängt?",
+         richtig=("часы́", "die Uhr"),
+         falsch=[("стре́лки", "die Zeiger", "„Стре́лки“ sind nur die Zeiger. Die ganze Uhr heißt „часы́“."),
+                 ("час", "die Stunde", "„Час“ ist die Stunde; die Uhr ist „часы́“, nur im Plural.")]),
+    dict(ru="Что тако́е «полови́на пе́рвого»?", de="Was ist „полови́на пе́рвого“?",
+         richtig=("Двена́дцать три́дцать", "12:30 (halb eins)"),
+         falsch=[("Час три́дцать", "1:30 (halb zwei)", "Wie im Deutschen zählt man auf die kommende Stunde: halb eins ist 12:30. 1:30 wäre „полови́на второ́го“."),
+                 ("Час", "ein Uhr", "„Полови́на“ heißt Hälfte – es ist erst die halbe Stunde vor eins.")]),
+  ],
+)

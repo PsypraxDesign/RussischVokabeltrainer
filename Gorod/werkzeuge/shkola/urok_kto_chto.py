@@ -1,0 +1,60 @@
+# 6. Stunde: Кто это? Что это? (Bilder: module/shkola/filme/kto_chto.js)
+L = dict(wer=("Мари́я Ива́новна", "Maria Iwanowna"), stimme="weiblich")
+MI = dict(wer=("Ми́ша", "Mischa"), stimme="maennlich")
+MA = dict(wer=("Ма́ша", "Mascha"), stimme="weiblich")
+PE = dict(wer=("Пе́тя", "Petja"), stimme="maennlich")
+AN = dict(wer=("А́ня", "Anja"), stimme="weiblich")
+
+FILM = dict(
+  id="kto_chto", jahr="6-й уро́к", farbe="#2f5d4a", ru="Кто э́то? Что э́то?", de="Wer ist das? Was ist das?",
+  szenen=[
+    dict(id="chto", **L, ru="Смотри́те! Что э́то?", de="Schaut! Was ist das?",
+         info="„Что?“ = was? Man spricht es [schto]. „Э́то“ = das, dies."),
+    dict(id="yabloko", **MA, ru="Э́то я́блоко.", de="Das ist ein Apfel.",
+         info="Nach „э́то“ steht der Nominativ, die Grundform: я́блоко. Einen Artikel (ein, der) gibt es im Russischen nicht."),
+    dict(id="ist", **L, ru="По-неме́цки «das ist», по-ру́сски — про́сто «э́то».", de="Auf Deutsch „das ist“, auf Russisch einfach „э́то“.",
+         info="In der Gegenwart fehlt das Wort „ist“: Э́то я́блоко = Das (ist ein) Apfel."),
+    dict(id="stol", **MI, ru="Э́то стол, а э́то стул.", de="Das ist ein Tisch, und das ist ein Stuhl.",
+         info="„А“ = und / aber – es stellt zwei Dinge gegenüber."),
+    dict(id="ktoeto", **L, ru="А кто э́то?", de="Und wer ist das?",
+         info="„Кто?“ = wer? Man fragt so nach Menschen und Tieren."),
+    dict(id="koshka", **PE, ru="Э́то ко́шка!", de="Das ist eine Katze!",
+         info="Auch hier der Nominativ nach „э́то“: ко́шка."),
+    dict(id="spalten", **L, ru="Лю́ди и живо́тные — «кто?». Ве́щи — «что?».", de="Menschen und Tiere: „wer?“. Dinge: „was?“.",
+         info="Im Russischen sind Menschen und Tiere „belebt“: Man fragt „Кто э́то?“. Bei Dingen und Pflanzen fragt man „Что э́то?“."),
+    dict(id="mama", **AN, ru="Кто э́то? Э́то моя́ ма́ма.", de="Wer ist das? Das ist meine Mama.",
+         info="„Моя́“ = meine (vor weiblichen Wörtern). Mehr dazu in der nächsten Stunde."),
+    dict(id="hund", **L, ru="Ми́ша, э́то ко́шка?", de="Mischa, ist das eine Katze?",
+         info="Die Frage hat dieselbe Wortstellung wie die Aussage – nur die Stimme geht bei „ко́шка“ hoch."),
+    dict(id="net", **MI, ru="Нет, э́то не ко́шка. Э́то соба́ка!", de="Nein, das ist keine Katze. Das ist ein Hund!",
+         info="„Нет“ = nein. „Не“ steht direkt vor dem Wort, das verneint wird: не ко́шка = keine Katze."),
+    dict(id="direktor", **PE, ru="А что э́то? Э́то дире́ктор!", de="Und was ist das? Das ist der Direktor!",
+         info="Petja fragt nach dem Direktor mit „что“ – als wäre er ein Ding."),
+    dict(id="kto", **L, ru="Пе́тя! Дире́ктор — не стол! Кто э́то?", de="Petja! Der Direktor ist kein Tisch! Wer ist das?",
+         info="Für Menschen immer „кто?“: Кто э́то? – Э́то дире́ктор."),
+    dict(id="klass", **AN, ru="А э́то наш класс!", de="Und das ist unsere Klasse!",
+         info="„Наш класс“ = unsere Klasse. „Класс“ ist im Russischen männlich."),
+  ],
+  fragen=[
+    dict(ru="Како́й вопро́с: «… э́то? — Э́то ко́шка.»", de="Welche Frage passt: „… ist das? – Das ist eine Katze.“",
+         richtig=("Кто", "Wer"),
+         falsch=[("Что", "Was", "Tiere sind im Russischen belebt: Man fragt „кто?“."),
+                 ("Где", "Wo", "„Где?“ fragt nach dem Ort. Die Antwort nennt aber, wer das ist.")]),
+    dict(ru="Како́й вопро́с: «… э́то? — Э́то стол.»", de="Welche Frage passt: „… ist das? – Das ist ein Tisch.“",
+         richtig=("Что", "Was"),
+         falsch=[("Кто", "Wer", "„Кто?“ fragt nach Menschen und Tieren. Ein Tisch ist ein Ding."),
+                 ("Как", "Wie", "„Как?“ fragt nach der Art und Weise, nicht nach dem Ding.")]),
+    dict(ru="Как по-ру́сски «Das ist ein Apfel»?", de="Wie sagt man „Das ist ein Apfel“?",
+         richtig=("Э́то я́блоко", "Das ist ein Apfel"),
+         falsch=[("Э́то есть я́блоко", "Das ist ein Apfel (mit überflüssigem „ist“)", "In der Gegenwart steht kein „есть“ (ist): nur „Э́то я́блоко“."),
+                 ("Я́блоко э́то есть", "Apfel das ist", "„Э́то“ steht vorn, und „есть“ braucht man nicht.")]),
+    dict(ru="Э́то кот? Нет, …", de="Ist das ein Kater? Nein, …",
+         richtig=("э́то не кот", "das ist kein Kater"),
+         falsch=[("не э́то кот", "nicht das ist ein Kater", "„Не“ steht direkt vor dem verneinten Wort: не кот."),
+                 ("э́то нет кот", "das ist nein Kater", "„Нет“ heißt „nein“. Verneint wird mit „не“ + Nominativ: не кот.")]),
+    dict(ru="Что сказа́ла А́ня в конце́?", de="Was hat Anja am Ende gesagt?",
+         richtig=("Э́то наш класс", "Das ist unsere Klasse"),
+         falsch=[("Э́то наш дом", "Das ist unser Haus", "Anja zeigt die Klasse (класс), kein Haus."),
+                 ("Э́то наш дире́ктор", "Das ist unser Direktor", "Vom Direktor hat Petja gesprochen.")]),
+  ],
+)

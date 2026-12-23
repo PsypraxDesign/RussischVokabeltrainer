@@ -1,0 +1,63 @@
+# Урок 1: Счёт от одного до десяти – zählen und Dinge zählen. Bilder: module/shkola/filme/schyot.js
+MI = dict(wer=("Мари́я Ива́новна", "Maria Iwanowna"), stimme="weiblich")
+MISCHA = dict(wer=("Ми́ша", "Mischa"), stimme="maennlich")
+MASCHA = dict(wer=("Ма́ша", "Mascha"), stimme="weiblich")
+PETJA = dict(wer=("Пе́тя", "Petja"), stimme="maennlich")
+ANJA = dict(wer=("А́ня", "Anja"), stimme="weiblich")
+
+FILM = dict(
+  id="schyot", jahr="1-й уро́к", farbe="#2f6b52", ru="Счёт от одного́ до десяти́", de="Zählen von eins bis zehn",
+  szenen=[
+    dict(id="start", **MI, ru="Здра́вствуйте, де́ти! Сего́дня мы счита́ем.", de="Guten Tag, Kinder! Heute zählen wir.",
+         info="„Здра́вствуйте“ = Guten Tag (höflich oder an mehrere gerichtet). „Счита́ть“ = zählen, rechnen."),
+    dict(id="eins", **MI, ru="Счита́йте со мной: оди́н, два, три, четы́ре, пять.", de="Zählt mit mir: eins, zwei, drei, vier, fünf.",
+         info="Sprich laut mit! „Счита́йте“ ist die Aufforderung an mehrere. „Со мной“ = mit mir."),
+    dict(id="sechs", **MISCHA, ru="Шесть, семь, во́семь, де́вять, де́сять!", de="Sechs, sieben, acht, neun, zehn!",
+         info="Das „ь“ am Ende (шесть, семь, во́семь, де́вять, де́сять) wird nicht gesprochen – es macht nur den Laut davor weich."),
+    dict(id="ball1", **MI, ru="Вот мяч. Э́то оди́н мяч.", de="Hier ist ein Ball. Das ist ein Ball.",
+         info="Nach „оди́н“ steht der Nominativ (Grundform): оди́н мяч. Bei weiblichen Wörtern heißt es „одна́“, bei sächlichen „одно́“."),
+    dict(id="ball2", **MASCHA, ru="А э́то два мяча́!", de="Und das sind zwei Bälle!",
+         info="Nach 2, 3 und 4 steht der Genitiv Singular: два мяча́. Die Endung ist „-а“ und wird hier betont."),
+    dict(id="ball34", **MI, ru="Три мяча́, четы́ре мяча́.", de="Drei Bälle, vier Bälle.",
+         info="Auch nach 3 und 4: Genitiv Singular, weil die Zahl den Fall bestimmt – also „мяча́“."),
+    dict(id="frage", **MI, ru="Пе́тя, ско́лько здесь мяче́й?", de="Petja, wie viele Bälle sind hier?",
+         info="„Ско́лько“ (wie viel?) verlangt den Genitiv; bei Zählbarem den Plural: ско́лько мяче́й."),
+    dict(id="irrtum", **PETJA, ru="Пять мяча́!", de="Fünf Bälle! (mit Fehler)",
+         info="Fast richtig: Die Zahl stimmt, aber ab 5 braucht man eine andere Form."),
+    dict(id="richtig", **MI, ru="Почти́, Пе́тя! Пять мяче́й.", de="Fast, Petja! Fünf Bälle.",
+         info="Ab 5 steht der Genitiv Plural: пять мяче́й. Nach „ч“ ist die Endung „-ей“."),
+    dict(id="verstanden", **PETJA, ru="Пять мяче́й. Я по́нял!", de="Fünf Bälle. Ich habe verstanden!",
+         info="Ein Junge sagt „я по́нял“, ein Mädchen „я поняла́“."),
+    dict(id="regel", **MI, ru="Оди́н мяч, два мяча́, пять мяче́й.", de="Ein Ball, zwei Bälle, fünf Bälle.",
+         info="Merke: 1 → Nominativ Singular; 2, 3, 4 → Genitiv Singular; 5 bis 20 → Genitiv Plural."),
+    dict(id="apfelfrage", **MI, ru="А́ня, ско́лько здесь я́блок?", de="Anja, wie viele Äpfel sind hier?",
+         info="„Я́блоко“ (Apfel) ist sächlich. Genitiv Plural ohne Endung: я́блок."),
+    dict(id="apfel", **ANJA, ru="Шесть я́блок!", de="Sechs Äpfel!",
+         info="6 gehört zu „ab 5“: Genitiv Plural – шесть я́блок (aber: два я́блока)."),
+    dict(id="ende", **MI, ru="Молодцы́! Вы счита́ете до десяти́.", de="Prima! Ihr zählt schon bis zehn.",
+         info="„Молодцы́“ = gut gemacht (an mehrere). „До“ + Genitiv: до десяти́ (bis zehn)."),
+  ],
+  fragen=[
+    dict(ru="Како́е число́ по́сле пяти́?", de="Welche Zahl kommt nach fünf?",
+         richtig=("Шесть", "Sechs"),
+         falsch=[("Семь", "Sieben", "„Семь“ ist 7. Zähle: пять, шесть, семь."),
+                 ("Четы́ре", "Vier", "„Четы́ре“ ist 4 und kommt vor fünf.")]),
+    dict(ru="Как по-ру́сски «zwei Bälle»?", de="Wie sagt man „2 Bälle“?",
+         richtig=("Два мяча́", "Zwei Bälle"),
+         falsch=[("Два мяч", "Zwei Ball (Form falsch)", "Nach 2 steht der Genitiv Singular, weil die Zahl ihn verlangt: Endung „-а“, мяча́."),
+                 ("Два мяче́й", "Zwei Bälle (Form falsch)", "Der Genitiv Plural kommt erst ab 5. Nach 2: Genitiv Singular, Endung „-а“.")]),
+    dict(ru="Как пра́вильно: пять …?", de="Was ist richtig: fünf …?",
+         richtig=("мяче́й", "Bälle (Genitiv Plural)"),
+         falsch=[("мяча́", "Ball (Genitiv Singular)", "Das passt nach 2, 3, 4. Ab 5: Genitiv Plural, Endung „-ей“."),
+                 ("мяч", "Ball (Grundform)", "Die Grundform steht nur nach „оди́н“. Ab 5: Genitiv Plural, Endung „-ей“."),
+                 ("мячи́", "Bälle (Nominativ Plural)", "Nach Zahlen ab 5 steht nicht der Nominativ, sondern der Genitiv Plural: Endung „-ей“.")]),
+    dict(ru="Ско́лько я́блок посчита́ла А́ня?", de="Wie viele Äpfel hat Anja gezählt?",
+         richtig=("Шесть я́блок", "Sechs Äpfel"),
+         falsch=[("Пять я́блок", "Fünf Äpfel", "Auf der Tafel waren sechs: „шесть“, nicht „пять“."),
+                 ("Де́сять я́блок", "Zehn Äpfel", "„Де́сять“ ist 10; Anja hat bis sechs gezählt.")]),
+    dict(ru="Како́е э́то число́: 8?", de="Wie heißt „acht“ auf Russisch?",
+         richtig=("во́семь", "acht"),
+         falsch=[("семь", "sieben", "„Семь“ ist 7; acht hat vorne noch „во-“."),
+                 ("де́вять", "neun", "„Де́вять“ ist 9.")]),
+  ],
+)

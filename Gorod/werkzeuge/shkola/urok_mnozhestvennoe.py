@@ -1,0 +1,62 @@
+# 8. Stunde: Ein und viele – der Plural (Bilder: module/shkola/filme/mnozhestvennoe.js)
+L = dict(wer=("Мари́я Ива́новна", "Maria Iwanowna"), stimme="weiblich")
+MI = dict(wer=("Ми́ша", "Mischa"), stimme="maennlich")
+MA = dict(wer=("Ма́ша", "Mascha"), stimme="weiblich")
+PE = dict(wer=("Пе́тя", "Petja"), stimme="maennlich")
+AN = dict(wer=("А́ня", "Anja"), stimme="weiblich")
+
+FILM = dict(
+  id="mnozhestvennoe", jahr="8-й уро́к", farbe="#2f5d4a", ru="Оди́н и мно́го", de="Einer und viele – die Mehrzahl",
+  szenen=[
+    dict(id="stol", **L, ru="Вот стол. А вот столы́!", de="Hier ist ein Tisch. Und hier sind Tische!",
+         info="Männliche Wörter bekommen im Plural meistens -ы: стол → столы́. Die Betonung wandert hier auf das Ende."),
+    dict(id="lampa", **MA, ru="Ла́мпа — ла́мпы.", de="Eine Lampe – Lampen.",
+         info="Weibliche Wörter: -а wird zu -ы (ла́мпа → ла́мпы)."),
+    dict(id="okno", **L, ru="Окно́ — о́кна.", de="Ein Fenster – Fenster.",
+         info="Sächliche Wörter: -о wird zu -а (окно́ → о́кна). Die Betonung springt nach vorn."),
+    dict(id="fehler", **MI, ru="Кни́га — кни́гы!", de="Ein Buch – „knigy“!",
+         info="Mischa hat die -ы-Regel angewendet – aber nach г geht das nicht."),
+    dict(id="igi", **L, ru="Нет, Ми́ша: по́сле «гэ» пи́шется «и». Кни́ги!", de="Nein, Mischa: Nach „г“ schreibt man „и“. Bücher!",
+         info="Nach г, к, х, ж, ч, ш, щ schreibt man nie „ы“, immer „и“: кни́ги."),
+    dict(id="regel", **L, ru="По́сле «гэ», «ка», «ха», «жэ», «че», «ша», «ща» пи́шется «и».", de="Nach г, к, х, ж, ч, ш, щ schreibt man „и“.",
+         info="Gesprochen werden die Namen der Buchstaben г, к, х, ж, ч, ш, щ. „Пи́шется“ = man schreibt. Diese Rechtschreibregel gilt überall im Russischen, nicht nur im Plural."),
+    dict(id="ruchki", **PE, ru="Ру́чка — ру́чки, нож — ножи́.", de="Stift – Stifte, Messer – Messer.",
+         info="Nach к (ру́чки) und nach ж (ножи́) schreibt man „и“ – auch wenn man [naschý] hört."),
+    dict(id="dver", **L, ru="Дверь — две́ри, неде́ля — неде́ли.", de="Tür – Türen, Woche – Wochen.",
+         info="Wörter auf -ь und -я (und -й) bekommen -и: две́ри, неде́ли, музе́и. Sächliche auf -е bekommen -я: мо́ре → моря́."),
+    dict(id="yabloko", **AN, ru="Я́блоко — я́блоки!", de="Ein Apfel – Äpfel!",
+         info="Ausnahme: Eigentlich bekäme ein sächliches Wort -а, aber es heißt я́блоки."),
+    dict(id="stul", **MA, ru="А стул? Сту́лья!", de="Und der Stuhl? Stühle!",
+         info="Weitere Sonderformen: стул → сту́лья, брат → бра́тья, друг → друзья́."),
+    dict(id="doma", **L, ru="Дом — дома́, го́род — города́.", de="Haus – Häuser, Stadt – Städte.",
+         info="Einige männliche Wörter bekommen betontes -а́: дома́, города́, глаза́ (Augen)."),
+    dict(id="deti", **AN, ru="Оди́н — ребёнок, а мы все — де́ти!", de="Einer ist ein Kind, wir alle sind Kinder!",
+         info="Ganz eigene Pluralwörter: ребёнок → де́ти, челове́к → лю́ди."),
+    dict(id="moi", **L, ru="Мой стол — мои́ столы́.", de="Mein Tisch – meine Tische.",
+         info="Im Plural heißt „meine“ für alle Geschlechter „мои́“: мои́ столы́, мои́ кни́ги, мои́ о́кна."),
+    dict(id="pirogi", **MI, ru="Мой пиро́г — мои́ пироги́!", de="Mein Kuchen – meine Kuchen!",
+         info="Nach г wieder „и“: пироги́. Die Betonung liegt am Ende."),
+  ],
+  fragen=[
+    dict(ru="Вот стол, а вот …", de="Hier ist ein Tisch, und hier sind …",
+         richtig=("столы́", "Tische"),
+         falsch=[("стола́", "des Tisches", "„Стола́“ ist der Genitiv Singular. Der Nominativ Plural männlicher Wörter endet meistens auf -ы: столы́."),
+                 ("сто́ли", "falsche Form „stóli“", "„Стол“ endet auf einen harten Mitlaut: Im Nominativ Plural kommt -ы, betont am Ende: столы́.")]),
+    dict(ru="Э́то моя́ кни́га, а э́то мои́ …", de="Das ist mein Buch, und das sind meine …",
+         richtig=("кни́ги", "Bücher"),
+         falsch=[("кни́гы", "falsch geschriebene Bücher", "Nominativ Plural: nach г schreibt man nie ы, sondern и: кни́ги."),
+                 ("кни́га", "Buch", "Das ist die Einzahl. Im Nominativ Plural wird -а zu -и: кни́ги.")]),
+    dict(ru="Э́то окно́, а э́то …", de="Das ist ein Fenster, und das sind …",
+         richtig=("о́кна", "Fenster (Mehrzahl)"),
+         falsch=[("окны́", "falsche Form „okný“", "Sächliche Wörter bekommen im Nominativ Plural -а, nicht -ы: о́кна."),
+                 ("окно́", "ein Fenster", "Das ist die Einzahl. Plural: -о wird zu -а: о́кна.")]),
+    dict(ru="Э́то ру́чка, а э́то …", de="Das ist ein Stift, und das sind …",
+         richtig=("ру́чки", "Stifte"),
+         falsch=[("ру́чкы", "falsch geschriebene Stifte", "Nominativ Plural: nach к steht immer и: ру́чки."),
+                 ("ру́чка", "Stift", "Das ist die Einzahl. Plural: ру́чки.")]),
+    dict(ru="Э́то ребёнок, а э́то …", de="Das ist ein Kind, und das sind …",
+         richtig=("де́ти", "Kinder"),
+         falsch=[("ребёнки", "falsche Form „rebjónki“", "Der Plural von „ребёнок“ ist ein anderes Wort: де́ти."),
+                 ("ребёнка", "des Kindes", "„Ребёнка“ ist der Genitiv Singular. Der Nominativ Plural heißt де́ти.")]),
+  ],
+)

@@ -1,0 +1,28 @@
+"""Durchsagen im Supermarkt (Lautsprecher, beim Entdecken von selbst). Angebote nur für Ware, die in den Stufen keinen Preis hat."""
+A = [
+ ("kofe", "Уважа́емые покупа́тели! Сего́дня ски́дка на ко́фе – два́дцать проце́нтов!",
+  "Sehr geehrte Kunden! Heute gibt es zwanzig Prozent Rabatt auf Kaffee!"),
+ ("tri_po_tsene_dvukh", "А́кция! Три по цене́ двух! Купи́те две па́чки пече́нья – и тре́тью вы полу́чите беспла́тно!",
+  "Aktion! Drei zum Preis von zwei! Kaufen Sie zwei Packungen Kekse – und die dritte bekommen Sie gratis!"),
+ ("dva_plyus_odin", "Два плюс оди́н! Купи́те два йо́гурта – и тре́тий йо́гурт в пода́рок!",
+  "Zwei plus eins! Kaufen Sie zwei Joghurts – und der dritte Joghurt ist geschenkt!"),
+ ("shokolad", "То́лько сего́дня! Шокола́д по специа́льной цене́ – всего́ шестьдеся́т рубле́й!",
+  "Nur heute! Schokolade zum Sonderpreis – nur sechzig Rubel!"),
+ ("pelmeni", "Не зна́ете, что пригото́вить на у́жин? Пельме́ни сего́дня со ски́дкой три́дцать проце́нтов!",
+  "Sie wissen nicht, was Sie zum Abendessen machen sollen? Pelmeni gibt es heute mit dreißig Prozent Rabatt!"),
+ ("khleb", "Уважа́емые покупа́тели! В прода́же све́жий хлеб. Он ещё тёплый!",
+  "Sehr geehrte Kunden! Es gibt frisches Brot. Es ist noch warm!"),
+ ("arbuzy", "Сла́дкие арбу́зы – хит на́шего магази́на! Попро́буйте!",
+  "Süße Wassermelonen – der Renner in unserem Geschäft! Probieren Sie!"),
+ ("skidka_utrom", "Дороги́е пенсионе́ры! Ка́ждое у́тро с девяти́ до двена́дцати часо́в для вас ски́дка де́сять проце́нтов!",
+  "Liebe Rentner! Jeden Morgen von neun bis zwölf Uhr gibt es für Sie zehn Prozent Rabatt!"),
+ ("sotrudnik", "Внима́ние! Сотру́дник отде́ла «О́вощи и фру́кты», подойди́те, пожа́луйста, к ка́ссе.",
+  "Achtung! Mitarbeiter der Abteilung „Obst und Gemüse“, kommen Sie bitte zur Kasse."),
+ ("malchik", "Внима́ние! Ма́льчик Ми́ша ждёт ма́му у вхо́да.",
+  "Achtung! Der Junge Mischa wartet am Eingang auf seine Mama."),
+ ("vremya", "Уважа́емые покупа́тели! Наш магази́н рабо́тает ка́ждый день с восьми́ утра́ до десяти́ ве́чера. Прия́тных поку́пок!",
+  "Sehr geehrte Kunden! Unser Geschäft ist jeden Tag von acht Uhr morgens bis zehn Uhr abends geöffnet. Angenehmen Einkauf!"),
+ ("spasibo", "Уважа́емые покупа́тели! Не забу́дьте взять чек. Спаси́бо за поку́пку!",
+  "Sehr geehrte Kunden! Vergessen Sie nicht, den Kassenbon mitzunehmen. Danke für Ihren Einkauf!"),
+]
+BLOCK = {"ansagen": [dict(id=i, ru=ru, de=de) for i, ru, de in A]}

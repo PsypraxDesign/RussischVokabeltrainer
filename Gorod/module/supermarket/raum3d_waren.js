@@ -800,6 +800,7 @@ export function waren(k) {
     // platz: { x, y, z, ry, rx, rz, s | sx sy sz, farbe } oder { m: Matrix4 }; dazu (neu) hell: Helligkeit 0…1,
     // art: 'voll' | 'vorn' | 'hinten', oben, seiten (nur Packungen: was davon gebaut wird)
     const lege = (sorte, platz) => { (plaetze[sorte] = plaetze[sorte] || []).push(platz); };
+    const alle = () => plaetze;               // für die Prüfung „kommt das richtige Wort?“
     const einzeln = (sorte) => { const f = alsGeometrie(sorte); return new THREE.Mesh(f.geo, f.mat); };
 
     const zufall = (() => { let s = 20261206; return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }; })();
@@ -932,5 +933,5 @@ export function waren(k) {
         });
         return anzahl;
     }
-    return { fach, haufen, lege, masse, einzeln, einraeumen, zufall, frischFeld, inFeld, ausFlaechen, vereine, frischBild, frischMatt, frischGlanz, etiketten, feld, matt };
+    return { alle, fach, haufen, lege, masse, einzeln, einraeumen, zufall, frischFeld, inFeld, ausFlaechen, vereine, frischBild, frischMatt, frischGlanz, etiketten, feld, matt };
 }

@@ -16,7 +16,12 @@
   "grafik": {
     "aussen": "grafik/aussen.svg",
     "innen": "grafik/innen.svg",
-    "raum3d": "raum3d.js"
+    "raum3d": "raum3d.js",
+    "klang": {
+      "titel": "Musik",
+      "datei": "klang/musik.ogg",
+      "laut": 0.3
+    }
   },
   "farbe": "#3f8f5f",
   "breite": 250

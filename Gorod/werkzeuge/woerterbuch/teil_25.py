@@ -22,7 +22,7 @@ EINTRAEGE = {
     "наше": ("наш", "unser", "Possessivpronomen, n Nominativ Sg. – на́ше ме́сто = unser Platz"),
     "обедаем": ("обе́дать", "zu Mittag essen", "Verb (unvollendet), 1. Person Pl. Präsens – мы обе́даем"),
     "одиннадцати": ("оди́ннадцать", "elf", "Zahlwort, Genitiv – до оди́ннадцати = bis elf (Uhr)"),
-    "одного": ("оди́н", "ein, eins", "Zahlwort, m Genitiv – hier Fehlform: richtig на час (Akkusativ)"),
+    "одного": ("оди́н", "ein, eins", "Zahlwort, m/n Genitiv – от одного' = von eins an; nach на steht dagegen der Akkusativ: на час"),
     "одном": ("оди́н", "ein, eins", "Zahlwort, m Präpositiv – в одно́м конце́ = an einem Ende"),
     "опоздание": ("опозда́ние", "die Verspätung", "Nomen n, Nominativ Sg."),
     "опозданием": ("опозда́ние", "die Verspätung", "Nomen n, Instrumental Sg. – Instrumental, denn с + „mit“: с опозда́нием = mit Verspätung"),

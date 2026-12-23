@@ -197,7 +197,8 @@
     // box: Erklärfeld – ohne Angabe wird eins direkt hinter `anker` (Standard: el) angelegt.
     // de: deutsche Übersetzung des ganzen Satzes – steht in jeder Grammatik-Erklärung oben, wenn die Regel
     // keine eigene Übersetzung der Stelle hat. Bausteine geben sie mit, wo sie sie kennen.
-    G.satz = function (el, text, { box, anker, stimme, de } = {}) {
+    // stumm: das angetippte Wort nur erklären, nicht vorlesen (Buch im Literaturunterricht: dort liest der Tipp den ganzen Satz)
+    G.satz = function (el, text, { box, anker, stimme, de, stumm } = {}) {
         if (!box) {
             const a = anker || el.closest('.wo-frage') || el;
             const naechstes = a.nextElementSibling;
@@ -205,7 +206,7 @@
             if (!box) { box = document.createElement('div'); box.className = 'gram-box'; a.after(box); }
         }
         const teile = window.Grammatik ? Grammatik.teile(text) : [text];
-        const mitStellen = G.grammatikSatz(el, teile, box, (t) => Stimmen.sage(t, stimme), de || G.satzDe(text));
+        const mitStellen = G.grammatikSatz(el, teile, box, stumm ? null : (t) => Stimmen.sage(t, stimme), de || G.satzDe(text));
         if (mitStellen && !G.stand.wort_tipp) {
             G.stand.wort_tipp = true;
             G.speichern();

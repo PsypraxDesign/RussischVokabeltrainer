@@ -54,7 +54,7 @@ ZAHL = rf"(?:{ZAHL1}|{ZAHL24}|{ZAHL5}|{TAUSEND}|ноль|\d+(?!\d))"     # Ziffe
 ZAHLWORT = rf"(?:{ZAHL1}|{ZAHL24}|{ZAHL5}|{TAUSEND})"              # nur ausgeschriebene Zahlen (24 ию́ня ist richtig gelesen)
 ZAHLEN = rf"(?:{ZAHL}\s+)*"
 # Wörter, die nach einer Zahl kein gezähltes Nomen sind
-KEIN_NOMEN = rf"(?!(?:{ZAHL}|и|в|во|на|с|со|по|из|до|у|к|за|о|а|но|или|не|уже|ещё|еще)(?![\p{{L}}-]))"
+KEIN_NOMEN = rf"(?!(?:{ZAHL}|плюс|минус|и|в|во|на|с|со|по|из|до|у|к|за|о|а|но|или|не|уже|ещё|еще)(?![\p{{L}}-]))"
 NOMEN = rf"{KEIN_NOMEN}[\p{{L}}-]{{2,}}"
 
 ORD_N = wahl("первое", "второе", "третье", "четвёртое", "пятое", "шестое", "седьмое", "восьмое", "девятое", "десятое",
@@ -615,6 +615,11 @@ regel("subst_adj", rf"(?<prae>в|во|на)\s+(?<np>{ADJP}{SUBST_ADJ})", "Nomen 
 regel("smotret_na", rf"(?:смотрит|смотрят|смотрю|смотрим|смотришь|смотрите|смотреть|смотри)\s+на\s+(?<np>{ADJP}{W})", "смотре́ть на + Akkusativ",
       "смотре́ть (schauen) verlangt на mit dem Akkusativ: смотре́ть на монито́р = auf den Bildschirm schauen, смотре́ть на табло́ = auf die Anzeigetafel schauen.\n"
       "Das ist keine Bewegung: на + Akkusativ heißt hier „worauf?“. Bei männlichen Sachen sieht der Akkusativ aus wie der Nominativ.\nHier: {L}")
+# „Слова́ на мя́гкий знак“: Wörter mit dieser Endung – kein „wohin?“, vor на_akk_m
+regel("na_endung", r"на\s+мягкий\s+знак", "на + Akkusativ: „auf … endend“",
+      "слова́ на мя́гкий знак = Wörter, die auf das Weichheitszeichen ь enden. на steht hier mit dem Akkusativ und nennt die Endung – es geht nicht um „wohin?“.\n"
+      "мя́гкий знак ist männlich und unbelebt, deshalb sieht der Akkusativ aus wie der Nominativ.",
+      ueb="auf das Weichheitszeichen (endend)")
 # похо́ж на + Akkusativ: „wem ähnlich?“, nicht „wohin?“ – vor на_akk_*, sonst gilt deren Wohin-Erklärung
 regel("pohozh_na", rf"(?:похож|похожа|похоже|похожи)\s+на\s+(?<np>{ADJP}{W})", "похо́ж на + Akkusativ",
       "похо́ж / похо́жа / похо́же / похо́жи на heißt „ähnlich sein, aussehen wie“; danach steht на mit dem Akkusativ: похо́ж на па́пу = sieht dem Papa ähnlich.\n"
@@ -630,6 +635,10 @@ regel("mozhno_inf", r"можно\s+(?<inf>[\p{L}]+(?:ть|ти|чь)(?:ся)?)(?
                   "сделать": "machen", "снять": "abheben", "войти": "hereinkommen", "купить": "kaufen",
                   "взять": "nehmen", "сесть": "sich setzen", "сидеть": "sitzen", "курить": "rauchen"}})
 
+regel("v_podarok", r"в\s+подарок", "в пода́рок = als Geschenk",
+      "в mit dem Akkusativ sagt hier, als was man etwas gibt oder bekommt – nicht „wohin?“: тре́тий йо́гурт в пода́рок = der dritte Joghurt ist geschenkt.\n"
+      "пода́рок ist männlich und eine Sache: Der Akkusativ sieht aus wie der Nominativ.",
+      ueb="als Geschenk")
 # Fragewörter nach Präposition (Literatur): sonst erklären в_akk_m / на_akk_m sie wie ein Nomen („wie der Nominativ“)
 regel("v_kogo_chto", r"(?:(?<ni>ни)\s+)?(?:в|(?<vo>во))\s+(?:(?<kogo>кого)|что|всё)", "в + Akkusativ: woran? in wen?",
       "в + Akkusativ: ве́рить во что? = woran glauben?, влюбля́ться в кого́? = sich in wen verlieben?\n"
@@ -715,6 +724,14 @@ for p, b in PRAEP.items():
 regel("ryadom_s", rf"рядом\s+(?:с|со)\s+{np()}", "ря́дом с + Instrumental = neben",
       "ря́дом с … = neben …, direkt bei …: ря́дом с до́мом = neben dem Haus. Nach с steht der Instrumental.\n"
       "Endungen: männlich/sächlich -ом/-ем, weiblich -ой/-ей (auf -ь: -ью), Plural -ами/-ями.\nHier: {L}")
+# „с девяти́ до двена́дцати“ ist eine Uhrzeit, kein „von … herab“ (nur vor Tageszeit, часо́в oder до + Zahl – nicht „с двух сторо́н“)
+UHR_GEN = {"двух": "2", "трех": "3", "четырех": "4", "пяти": "5", "шести": "6", "семи": "7", "восьми": "8",
+           "девяти": "9", "десяти": "10", "одиннадцати": "11", "двенадцати": "12"}
+regel("s_uhr", rf"(?:с|со)\s+(?<h>{'|'.join(UHR_GEN)})(?=\s+(?:утра|дня|вечера|часов|до\s+(?:{'|'.join(UHR_GEN)}))(?![\p{{L}}]))",
+      "с + Genitiv = ab … Uhr",
+      "Bei Uhrzeiten heißt с „ab, von … an“: с девяти́ = ab neun Uhr. Das Ende steht mit до: с девяти́ до двена́дцати = von neun bis zwölf.\n"
+      "Nach с und до steht der Genitiv, auch beim Zahlwort: де́вять → девяти́, во́семь → восьми́, двена́дцать → двена́дцати.",
+      ueb="von {de.h} Uhr an", de={"h": UHR_GEN})
 regel("s_instr", rf"(?:с|(?<so>со))\s+{np('(?:ом|ем|ой|ей|ью|ами|ями|ыми|ими)')}", "с + Instrumental = mit",
       "с mit dem Instrumental heißt „mit, zusammen mit“: чай с лимо́ном, с бра́том.\n"
       "Endungen: männlich/sächlich -ом/-ем, weiblich -ой/-ей (auf -ь: -ью), Plural -ами/-ями. Männliche Wörter auf -а/-я gehen wie weibliche: с па́пой, с дя́дей.\nHier: {L}"
@@ -752,6 +769,11 @@ regel("po_tage", r"по\s+(?<np>понедельникам|вторникам|с
       ueb="{de.np}",
       de={"np": {"понедельникам": "montags", "вторникам": "dienstags", "средам": "mittwochs", "четвергам": "donnerstags",
                  "пятницам": "freitags", "субботам": "samstags", "воскресеньям": "sonntags"}})
+regel("po_cene", rf"по\s+(?:(?<sonder>специальной)\s+)?цене(?:\s+(?<zwei>двух))?", "по цене́ = zum Preis",
+      "по mit dem Dativ nennt hier den Preis, zu dem es etwas gibt: цена́ → по цене́.\n"
+      "?sonder: Das Adjektiv steht ebenfalls im Dativ (weiblich -ой): по специа́льной цене́.\n"
+      "?zwei: Wessen Preis, steht im Genitiv: два → двух. три по цене́ двух = drei zum Preis von zwei.",
+      ueb="?sonder:zum Sonderpreis\n?zwei:zum Preis von zwei\nzum Preis")
 regel("po_dat", rf"по\s+{np()}", "по + Dativ",
       "по mit dem Dativ: entlang, durch, herum, gemäß: по го́роду (durch die Stadt), по ле́нте (auf dem Band entlang), по телетра́пу (über die Fluggastbrücke), по расписа́нию (laut Fahrplan). Auch der Grund: по техни́ческим причи́нам = aus technischen Gründen (Amtsdeutsch: „laut / aufgrund von“).\n"
       "Dativ-Endungen: männlich/sächlich -у/-ю, weiblich -е/-и, Plural -ам/-ям.\nHier: {L}")
@@ -831,7 +853,7 @@ regel("net_doma", r"(?<wen>его|её|ее|их|меня|тебя|нас|вас
                   "вас": "Sie sind"}})
 regel("net_gen", rf"(?<np>{ADJP}{W})\s+нет(?=\s*[.!?,]|$)", "Verneinung: Genitiv",
       "„… ist nicht da“: Das Fehlende steht bei нет im Genitiv: Ва́шего рюкзака́ нет = Ihr Rucksack ist nicht da.\nHier: {L}")
-regel("net_gen2", rf"нет\s+(?<np>{ADJP}{W})", "нет + Genitiv",
+regel("net_gen2", rf"(?<!это\s)нет\s+(?<np>{ADJP}{W})", "нет + Genitiv",
       "„Es gibt kein … / ich habe kein …“: Nach нет steht das Fehlende im Genitiv: нет ка́рты, нет вре́мени.\nHier: {L}")
 
 # ------------------------------------------------------------------ Possessiv und Fragewörter
@@ -857,12 +879,20 @@ regel("otkuda", r"откуда", "Отку́да? – woher?",
 regel("kogda", r"когда", "когда́ – wann? / als, wenn",
       "Als Fragewort: wann? Antworten: в + Uhrzeit (в пять часо́в), в + Wochentag (в сре́ду), за́втра, сего́дня.\n"
       "Im Satz verbindet когда́ zwei Teile: „als“ oder „wenn“ – Когда́ Ди́ма шёл в магази́н, начался́ дождь = Als Dima in den Laden ging, fing es an zu regnen.")
+regel("rechnen", rf"сколько\s+будет(?=\s+{ZAHL}\s+(?:плюс|минус)(?![\p{{L}}]))", "Ско́лько бу́дет …? – Rechnen",
+      "Wie viel ist …? (wörtlich: Wie viel wird sein?). Beim Rechnen stehen die Zahlen in der Grundform, плюс (plus) und ми́нус (minus) ändern nichts daran: "
+      "два плюс три – пять.\nZählt man Dinge, ändert sich dagegen die Form: два мяча́, пять мяче́й.",
+      ueb="Wie viel ist …?")
 regel("skolko", r"сколько", "Ско́лько? – wie viel(e)?",
       "Das Gezählte steht im Genitiv: Plural bei Zählbarem (ско́лько уро́ков?), Singular bei Stoffen (ско́лько воды́?).\nEin Verb in der Vergangenheit steht dabei sächlich im Singular: ско́лько оста́лось?",
       ueb="Wie viel(e)?")
 regel("kakoy", wahl("какой", "какая", "какое", "какие", "какого", "каком", "какую", "какой"), "Како́й? – welcher?",
       "како́й wird wie ein Adjektiv gebeugt und richtet sich nach dem Nomen: како́й по́езд, кака́я су́мка, како́е число́, каки́е ве́щи.\n"
       "Mit Präposition im passenden Fall: с како́го пути́ (Genitiv), в како́м кла́ссе (Präpositiv), в каку́ю сто́рону (Akkusativ).")
+regel("kotoryj_chas", r"который(?:\s+сейчас)?\s+час(?![\p{L}])", "Кото́рый час? – Wie spät ist es?",
+      "Feste Frage nach der Uhrzeit, wörtlich: Welche Stunde (ist es)? Hier fragt кото́рый (der wievielte), es ist kein Relativpronomen.\n"
+      "Antwort: (Сейча́с) час / два часа́ / пять часо́в. Im Alltag hört man auch „Ско́лько вре́мени?“.",
+      ueb="Wie spät ist es?")
 regel("kotoryj", wahl("который", "которая", "которое", "которые", "которого", "котором", "которую"), "кото́рый – der/die/das",
       "Relativpronomen (der, welcher): Geschlecht und Zahl wie das Wort, auf das es sich bezieht – по́езд, кото́рый …; су́мка, кото́рая …")
 
@@ -1149,7 +1179,7 @@ regel("pomogat", wahl("помогает", "помогают", "помогать"
       de={"0": {"помогает": "hilft", "помогают": "helfen", "помогать": "helfen", "помогите": "Helfen Sie", "помоги": "Hilf"}})
 regel("zhdat", wahl("ждёт", "ждут", "жду", "ждать", "ждём"), "ждать + Akkusativ",
       "ждать (warten auf) steht ohne Präposition: ждёт бага́ж = wartet auf das Gepäck. Bei Unbestimmtem auch Genitiv: ждать по́езда.\n"
-      "Bei Personen steht der Akkusativ: ждать пассажи́ра. Männliche belebte Wörter sehen dann wie der Genitiv aus (пассажи́р → пассажи́ра, Ивано́в → Ивано́ва). Вас ждут = man erwartet Sie.",
+      "Bei Personen steht der Akkusativ: ждать пассажи́ра. Weibliche auf -а/-я bekommen -у/-ю: ма́ма → ждать ма́му. Männliche belebte Wörter sehen dann wie der Genitiv aus (пассажи́р → пассажи́ра, Ивано́в → Ивано́ва). Вас ждут = man erwartet Sie.",
       ueb="{de.0}",
       de={"0": {"ждёт": "wartet auf", "ждут": "warten auf", "жду": "ich warte auf", "ждать": "warten auf", "ждём": "wir warten auf"}})
 regel("pron_akk", r"(?:(?<akk>его|её|ее|их)|(?<nom>он|она|оно|они))\s+(?:возьму|беру|куплю|покупаю)",

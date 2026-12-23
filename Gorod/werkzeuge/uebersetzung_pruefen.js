@@ -32,6 +32,7 @@
 //   einkaufen_text, grammatik.*.titel, bilet.ziel, .name, .autor – Überschriften, Orts- und Eigennamen, nicht antippbar
 //   richtig.satz in wege                                   – ganzer Satz zur Frage; `de` der Frage übersetzt ihn
 //   <name>_ru                                              – gilt als übersetzt, wenn `<name>_de` da ist (puppe_ru/puppe_de)
+//   kino.filme[].jahr = „3-й уро́к“                        – Nummer der Unterrichtsstunde (Schule), eine Bezeichnung, kein Satz
 const fs = require('fs'), path = require('path');
 const wurzel = path.join(__dirname, '..');
 const args = process.argv.slice(2);
@@ -52,6 +53,8 @@ const TAFEL = /\.status$|\.kasus\.aufgaben\[\]\.anzeige\.|\.status\.|\.fluege\[\
 // Felder, die keine übersetzungspflichtigen Sätze sind (Begründung im Kopf)
 const AUSNAHME_PFAD = /\.hinweis$|\.akk$|\.posten(\[\]\.ru)?$|\.liste_satz$|\.p\.[^.]+$|^\.?einkaufen_text|\.grammatik\.[^.]+\.titel$|\.bilet\.ziel$|\.name$|\.autor$/;
 
+const STUNDE = /^\d+-й уро́к$/;   // Stundenzähler der Schule
+
 const zaehler = {};
 let summe = 0;
 const melde = (m, pfad, text) => {
@@ -71,7 +74,7 @@ for (const m of fs.readdirSync(path.join(wurzel, 'module'))) {
         if (!o || typeof o !== 'object') return;
         for (const k in o) {
             const v = o[k];
-            if (typeof v === 'string' && KYR.test(v) && !DEUTSCH.test(v) && !TAFEL.test(pfad + '.' + k) && !AUSNAHME_PFAD.test(pfad + '.' + k)) {
+            if (typeof v === 'string' && KYR.test(v) && !DEUTSCH.test(v) && !TAFEL.test(pfad + '.' + k) && !AUSNAHME_PFAD.test(pfad + '.' + k) && !(pfad + '.' + k === '.kino.filme[].jahr' && STUNDE.test(v))) {
                 if (k === 'text' || k === 'ru') {
                     if (!hat(o.de)) melde(m, pfad + '.' + k, v);
                 } else if (k === 'satz') {

@@ -1,0 +1,62 @@
+# 9. Stunde: чита́ть und говори́ть (Bilder: module/shkola/filme/glagol.js)
+L = dict(wer=("Мари́я Ива́новна", "Maria Iwanowna"), stimme="weiblich")
+MI = dict(wer=("Ми́ша", "Mischa"), stimme="maennlich")
+MA = dict(wer=("Ма́ша", "Mascha"), stimme="weiblich")
+PE = dict(wer=("Пе́тя", "Petja"), stimme="maennlich")
+AN = dict(wer=("А́ня", "Anja"), stimme="weiblich")
+
+FILM = dict(
+  id="glagol", jahr="9-й уро́к", farbe="#2f5d4a", ru="Я чита́ю, ты чита́ешь", de="Ich lese, du liest",
+  szenen=[
+    dict(id="ya", **L, ru="Что я де́лаю? Я чита́ю.", de="Was mache ich? Ich lese.",
+         info="Das Verb endet je nach Person anders. „Я“ → -ю: я чита́ю. Grundform: чита́ть (lesen)."),
+    dict(id="vopros", **L, ru="Ми́ша, что ты де́лаешь?", de="Mischa, was machst du?",
+         info="„Что ты де́лаешь?“ = Was machst du? „Ты“ → -ешь: де́лаешь."),
+    dict(id="tozhe", **MI, ru="Я то́же чита́ю!", de="Ich lese auch!",
+         info="„То́же“ = auch. Bei „я“ wieder -ю."),
+    dict(id="komiks", **L, ru="Ты чита́ешь ко́микс, Ми́ша!", de="Du liest einen Comic, Mischa!",
+         info="„Ты“ → -ешь: ты чита́ешь. Hinter „чита́ешь“ steht, was man liest (Akkusativ): ко́микс."),
+    dict(id="on", **MA, ru="Пе́тя чита́ет. А́ня то́же чита́ет.", de="Petja liest. Anja liest auch.",
+         info="„Он“ (er), „она́“ (sie), „оно́“ (es) → -ет: чита́ет. Ein Name zählt wie „er“ oder „sie“."),
+    dict(id="my", **AN, ru="Мы чита́ем кни́гу.", de="Wir lesen ein Buch.",
+         info="„Мы“ → -ем: чита́ем. „Кни́гу“: Akkusativ, denn was lesen wir? -а wird zu -у."),
+    dict(id="vy", **L, ru="Вы чита́ете о́чень хорошо́!", de="Ihr lest sehr gut!",
+         info="„Вы“ (ihr oder höfliches Sie) → Endung -ете: чита́ете."),
+    dict(id="fehler", **PE, ru="А они́? Они́ чита́ет!", de="Und sie? Sie „liest“!",
+         info="Petja irrt sich: Bei „они́“ (sie, mehrere) braucht man eine andere Endung."),
+    dict(id="oni", **L, ru="Нет, Пе́тя: они́ чита́ют.", de="Nein, Petja: sie lesen.",
+         info="„Они́“ → -ют: чита́ют. So gehen viele Verben auf -ать: де́лать, ду́мать, знать."),
+    dict(id="govor1", **L, ru="Тепе́рь «говори́ть»: я говорю́, ты говори́шь.", de="Jetzt „говори́ть“ (sprechen): ich spreche, du sprichst.",
+         info="Zweite Gruppe: я говорю́ (-ю wie bei „чита́ю“), aber ты говори́шь – hier hat die Endung ein „и“ statt „е“."),
+    dict(id="govor2", **MA, ru="Он говори́т, мы говори́м, вы говори́те.", de="Er spricht, wir sprechen, ihr sprecht.",
+         info="Endungen: -ит, -им, -ите. Die Betonung liegt auf der Endung."),
+    dict(id="govor3", **AN, ru="Они́ говоря́т по-ру́сски!", de="Sie sprechen Russisch!",
+         info="„Они́“ → -ят: говоря́т. „По-ру́сски“ = auf Russisch."),
+    dict(id="petya", **L, ru="Пе́тя, что ты де́лаешь?", de="Petja, was machst du?",
+         info="Die Frage für alle Personen: Что вы де́лаете? Что он де́лает?"),
+    dict(id="dumayu", **PE, ru="Ничего́ не де́лаю. Я ду́маю!", de="Ich mache nichts. Ich denke nach!",
+         info="„Ничего́ не …“ = nichts (mit doppelter Verneinung). „Ду́маю“ geht wie „чита́ю“."),
+  ],
+  fragen=[
+    dict(ru="Я … кни́гу.", de="Ich … ein Buch.",
+         richtig=("чита́ю", "lese"),
+         falsch=[("чита́ешь", "liest (du)", "Das Subjekt ist „я“ (Nominativ): Die Endung ist -ю, nicht -ешь."),
+                 ("чита́ет", "liest (er/sie)", "„Чита́ет“ gehört zu он/она́. Bei „я“: -ю.")]),
+    dict(ru="Что ты …?", de="Was … du?",
+         richtig=("де́лаешь", "machst"),
+         falsch=[("де́лаю", "mache", "„Ты“ verlangt die Endung -ешь; -ю gehört zu „я“."),
+                 ("де́лают", "machen", "„Де́лают“ gehört zu „они́“. Bei „ты“: -ешь.")]),
+    dict(ru="Они́ … по-ру́сски.", de="Sie … Russisch.",
+         richtig=("говоря́т", "sprechen"),
+         falsch=[("говори́т", "spricht", "„Говори́т“ ist Einzahl (он/она́). Bei „они́“: -ят."),
+                 ("говори́м", "sprechen (wir)", "„Говори́м“ gehört zu „мы“. Bei „они́“: -ят.")]),
+    dict(ru="Мы … кни́гу.", de="Wir … ein Buch.",
+         richtig=("чита́ем", "lesen"),
+         falsch=[("чита́ете", "lest", "„Чита́ете“ gehört zu „вы“. Bei „мы“: -ем."),
+                 ("чита́ют", "lesen (sie)", "„Чита́ют“ gehört zu „они́“. Bei „мы“: -ем.")]),
+    dict(ru="Что де́лает Пе́тя в конце́?", de="Was macht Petja am Ende?",
+         richtig=("Он ду́мает", "Er denkt nach"),
+         falsch=[("Он чита́ет", "Er liest", "Petja liest gerade nicht. Er sagt: „Я ду́маю“."),
+                 ("Он говори́т по-неме́цки", "Er spricht Deutsch", "Von Deutsch war nicht die Rede. Petja denkt nach.")]),
+  ],
+)

@@ -100,9 +100,10 @@ export default function (k) {
             const m = W.masse(sorte);
             W.fach(sorte, o, lang, fa.entlang, fa.hinein, { tiefe: fa.tiefe, stapel: STAPEL[sorte] || 1, reihen: m.d < 0.03 ? 6 : 3, ...extra });
             const nm = name(sorte);
-            if (nm) {       // Klickfläche des Namens: knapp vor der Ware, so hoch wie der Stapel
+            if (nm) {       // Klickfläche des Namens: so hoch wie der Stapel und so tief wie die Reihen – auch schräg von oben trifft man die Ware
+                const reihen = Math.max(1, Math.min(extra.reihen || (m.d < 0.03 ? 6 : 3), Math.floor(fa.tiefe / (m.d + 0.004)))), tief = Math.min(fa.tiefe, 0.012 + reihen * (m.d + 0.004));
                 const e = [o[0] + fa.entlang[0] * lang - fa.hinein[0] * 0.03, o[2] + fa.entlang[1] * lang - fa.hinein[1] * 0.03];
-                const h2 = [o[0] + fa.hinein[0] * 0.2, o[2] + fa.hinein[1] * 0.2];
+                const h2 = [o[0] + fa.hinein[0] * tief, o[2] + fa.hinein[1] * tief];
                 k.zone(nm, quader(Math.min(o[0], e[0], h2[0]), o[1], Math.min(o[2], e[1], h2[1]), Math.max(o[0], e[0], h2[0]), o[1] + m.h * (STAPEL[sorte] || 1), Math.max(o[2], e[1], h2[1])));
             }
         });
@@ -133,9 +134,13 @@ export default function (k) {
     fuelle(B.kopf[0], ['voda5'], { reihen: 2 }); fuelle(B.kopf[1], ['voda']); fuelle(B.kopf[2], ['voda']);
     fuelle(B.kopf[3], ['yaytsa']); fuelle(B.kopf[4], ['yaytsa'], { stapel: 2 });
     [A, B].forEach(g => {
-        // knapp vor der Sperre des Regals (± 0,52), aber hinter den Flächen der Ware (± 0,53) – sonst
-        // verdeckt die Sperre das Regal von beiden Seiten
-        k.hotspot('hs-polka', quader(g.x - 0.525, 0, g.z1 - 0.045, g.x + 0.525, 1.98, g.z2), [-2.2, -1]);
+        // Regal ist nur, was man als Regal sieht: Böden mit Preisleiste, Rückwand, Sockel, Kranz, Stirnseiten. Ein Quader um das
+        // ganze Regal finge schräge Blicke auf die Ware ab („полка“ statt „варенье“).
+        const regal = (x1, y1, z1, x2, y2, z2, von) => k.hotspot('hs-polka', quader(g.x + x1, y1, z1, g.x + x2, y2, z2), von);
+        regal(-0.03, 0, g.z1, 0.03, 1.98, g.z2, [-2.2, -1]);
+        [0.14, 0.5, 0.85, 1.19, 1.51].forEach(y => regal(-0.51, y - 0.03, g.z1, 0.51, y, g.z2));
+        regal(-0.51, 0, g.z1, 0.51, 0.12, g.z2); regal(-0.525, 1.87, g.z1 - 0.045, 0.525, 1.98, g.z2);
+        regal(-0.525, 0, g.z1 - 0.045, 0.525, 1.98, g.z1 + 0.02); regal(-0.51, 0, g.z2 - 0.02, 0.51, 1.98, g.z2);
         k.hotspot('hs-polka', quader(g.x - 0.5, 0, g.z2, g.x + 0.5, 1.98, g.z2 + 0.485));      // Kopfregal rund um die Ware
     });
     const kopfBox = (g, y1, y2) => quader(g.x - 0.5, y1, g.z2, g.x + 0.5, y2, g.z2 + 0.53);
@@ -192,7 +197,8 @@ export default function (k) {
             }
             k.zone(name(sorte), quader(t.x1 + 0.06, 0.38, z1, t.x2 - 0.06, 0.8, z2));
         });
-        k.zone('truhe', quader(t.x1, 0, t.z1, t.x2, 0.79, t.z2));
+        // die Truhe als Wanne: ein voller Quader verdeckte die Ware darin
+        zone('truhe', [t.x1, 0, t.z1, t.x2, 0.38, t.z2], [t.x1, 0, t.z1, t.x1 + 0.05, 0.79, t.z2], [t.x2 - 0.05, 0, t.z1, t.x2, 0.79, t.z2], [t.x1, 0, t.z1, t.x2, 0.79, t.z1 + 0.05], [t.x1, 0, t.z2 - 0.05, t.x2, 0.79, t.z2]);
     });
 
     // ------------------------------------------------------------------ Obst und Gemüse
@@ -332,7 +338,7 @@ export default function (k) {
     zone('pokupatelnitsa', [-9.12, 0, -4.18, -8.62, 1.72, -3.62]);
     const mann = M.mensch({ x: 0.5, z: -6.55, ry: Math.PI, oben: 0x2f4a6a, hose: 0x2a2a30, haar: 0x3a2a1e, hautFarbe: '#dcae8a', haut: 0xdcae8a, brauen: '#3a2a1e', arme: 'unten' });
     k.hindernis(0.2, -6.85, 0.8, -6.25);
-    zone('pokupatel', [0.24, 0, -6.8, 0.76, 1.8, -6.3]);
+    zone('pokupatel', [0.28, 0, -6.76, 0.72, 1.5, -6.34], [0.36, 1.5, -6.7, 0.64, 1.8, -6.4]);
 
     // Mitarbeiter, die man fragen kann, wo etwas steht (grüne Weste, Namensschild). Texte: inhalt.auskunft.
     // Sie stehen so, dass sie weder einen Weg noch den Blick vom Tipp-Standplatz auf ein Wort verstellen.
@@ -347,6 +353,24 @@ export default function (k) {
     });
 
     const anzahl = W.einraeumen();
+
+    // Jede Packung und Frucht einzeln antippbar: Wort je Sorte, Lage als Matrix
+    const STUFENWORT = { sok: 'sok', chay: 'chay', voda: 'voda', yaytsa: 'yaytsa', moloko: 'moloko', apfel: 'yabloki', banane: 'banany', zitrone: 'limony', tomate: 'pomidory', gurke: 'ogurtsy', laib: 'khleb', baton: 'khleb', kaese: 'syr', wurst: 'kolbasa', salami: 'kolbasa', schinken: 'vetchina' };
+    function jedesStueck(tu) {
+        const ids = new Set((k.inhalt.umgebung || []).map(u => u.id)), lage = new THREE.Matrix4(), q = new THREE.Quaternion(), eins = new THREE.Vector3(1, 1, 1);
+        Object.entries(W.alle()).forEach(([sorte, liste]) => {
+            const nm = name(sorte), hs = Object.keys(STUFENWORT).find(x => sorte.startsWith(x) && !(x === 'baton' && sorte === 'batonchik'));
+            const wort = ids.has(nm) ? nm : hs && 'hs-' + STUFENWORT[hs];
+            if (!wort) return;
+            const m = W.masse(sorte);
+            liste.forEach(p => {
+                if (p.grund) return;
+                if (p.m) lage.copy(p.m); else lage.compose(new THREE.Vector3(p.x, p.y, p.z), q.setFromEuler(new THREE.Euler(p.rx || 0, p.ry || 0, p.rz || 0, 'YXZ')), eins);
+                tu(sorte, wort === 'hs-kolbasa' && lage.elements[13] > 1.5 ? 'kolbaski' : wort, m, lage);       // was an der Stange hängt, heißt колба́ски
+            });
+        });
+    }
+    jedesStueck((sorte, wort, m, lage) => k.ding(wort, new THREE.Box3(new THREE.Vector3(-m.w / 2, m.unten, -m.d / 2), new THREE.Vector3(m.w / 2, m.unten + m.h, m.d / 2)), lage));
 
     // ------------------------------------------------------------------ Wege (Punkte, über die man um die Regale geht)
     [[-8.0, 5.4], [-5.2, 5.6], [-2.2, 5.6], [0.4, 5.6], [3.0, 5.2], [4.3, 4.6], [-5.2, 3.8], [-2.2, 3.8], [0.36, 3.7], [2.7, 3.9], [4.3, 3.0],
@@ -411,6 +435,31 @@ export default function (k) {
 
     // ------------------------------------------------------------------ Was der Raum dem Grundgerüst meldet
     const leute = [verk, kassierer, oma, mann, ...helfer];
+    // ------------------------------------------------------------------ Durchsagen aus den Lautsprechern (wie im Bahnhof)
+    // Beim Entdecken: die erste nach 12 s, dann alle 40–65 s, nur wenn gerade niemand spricht. Texte: inhalt.durchsagen.
+    const D = window.Gorod && window.Gorod.durchsage, ansagen = (k.inhalt && k.inhalt.durchsagen && k.inhalt.durchsagen.ansagen) || [];
+    const lautband = D && ansagen.length ? D.band(k.huelle) : null;
+    let stufeJetzt = '', spricht = false, reihum = [], naechste = performance.now() + 12000;
+    const entdeckt = () => stufeJetzt === 'entdecken' || stufeJetzt === '';
+    if (lautband) lautband.beiZu = () => { naechste = performance.now() + 60000; };
+    async function ansage() {
+        if (!reihum.length) reihum = window.Gorod.mischen(ansagen);
+        spricht = true;
+        const ok = await D.spiele(reihum.shift(), lautband);
+        spricht = false;
+        naechste = performance.now() + 40000 + Math.random() * 25000;
+        if (ok && lautband.offen && entdeckt()) lautband.spaeterWeg(9000);
+    }
+    const uhrDurchsage = lautband && setInterval(() => {
+        if (spricht || document.hidden || !entdeckt() || performance.now() < naechste || Stimmen.ruhe() < 4000 || !Stimmen.darfTon()) return;
+        ansage();
+    }, 1000);
+    function durchsageWeg() {
+        if (!lautband || !(lautband.offen || spricht)) return;
+        if (spricht) { D.abbrechen(); Stimmen.stop(); }
+        lautband.weg();
+    }
+
     return {
         anzahl,
         start: { x: -1.9, z: 7.0, dreh: -0.1, neig: -0.04 },
@@ -429,12 +478,27 @@ export default function (k) {
         },
         figuren: { prodavshchitsa: verk.kopfPunkt, kassir: kassierer.kopfPunkt },
         auskunft: helfer,
+        // Für werkzeuge/raum_pruefen.js: jede Packung und Frucht mit dem Wort, das beim Antippen kommen muss (Mitte und Oberkante)
+        pruefPunkte() {
+            const punkte = [], v = new THREE.Vector3();
+            jedesStueck((sorte, soll, m, lage) => [0.5, 0.97].forEach(h => {
+                v.set(0, m.unten + m.h * h, 0).applyMatrix4(lage);
+                punkte.push({ x: v.x, y: v.y, z: v.z, r: Math.max(m.w, m.d) * 0.55 + 0.01, soll, was: sorte });
+            }));
+            return punkte;
+        },
         jedesBild(dt, _zeit, s) {
             M.schaut(leute, dt, s);
         },
         korb,
         aktion(name, daten) { if (name === 'scannen') scannen(daten || {}); },
-        stufe(name) { hand.visible = name === 'einkaufen'; if (name !== 'einkaufen') imKorb.clear(); band.clear(); },
+        ende() { clearInterval(uhrDurchsage); durchsageWeg(); if (lautband) lautband.ende(); },
+        stufe(name) {
+            if (name === 'entdecken' && stufeJetzt !== name) naechste = Math.max(naechste, performance.now() + 12000);
+            stufeJetzt = name;
+            if (name !== 'entdecken') durchsageWeg();
+            hand.visible = name === 'einkaufen'; if (name !== 'einkaufen') imKorb.clear(); band.clear();
+        },
         fertig() { const kasten = [[X1, 0, Z1], [X2, H, Z2]]; modelle.spiegelungen({ markt_halle: [0.9, 1.6, 1.0], markt_regale: [-2.2, 1.6, -1.0], markt_tresen: [5.4, 1.5, 0.2] }, { weit: 30, kasten: { markt_halle: kasten, markt_regale: kasten, markt_tresen: kasten } }); },
         teile: { ka, meinWagen, W, M },
     };

@@ -296,7 +296,7 @@ EINTRAEGE = {
     "сундук": ("сунду́к", "die Truhe", "Nomen m, Nominativ Sg."),
     "супермаркет": ("суперма́ркет", "der Supermarkt", "Nomen m, Nominativ Sg."),
     "счастливого": ("счастли́вый", "glücklich", "Adjektiv, m Genitiv Sg. – Счастли́вого пути́! = Gute Reise!"),
-    "счет": ("счёт", "der Spielstand; die Rechnung", "Nomen m, Nominativ/Akkusativ Sg."),
+    "счет": ("счёт", "das Zählen; der Spielstand; die Rechnung", "Nomen m, Nominativ/Akkusativ Sg."),
     "счету": ("счёт", "die Zählung; die Rechnung", "Nomen m, Dativ Sg. – по счёту = der Reihe nach (der wievielte)"),
     "съели": ("съесть", "aufessen", "Verb (v.), Vergangenheit Pl."),
     "съесть": ("съесть", "aufessen", "Verb (v.), Infinitiv"),

@@ -7,6 +7,7 @@ wenigen Tabellen, damit alle Formen einheitlich sind. Aufruf aus dem Gorod-Ordne
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import supermarket_umgebung as u
+import supermarket_durchsagen as d
 B = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "module", "supermarket")
 os.makedirs(os.path.join(B, "grafik"), exist_ok=True)
 
@@ -16,7 +17,8 @@ modul = {
   "satz_hin": "Я иду́ в суперма́ркет.",
   "satz_hin_de": "Ich gehe in den Supermarkt.",
   "stufen": ["entdecken", "hoeren", "einkaufen", "theke", "kasse"],
-  "grafik": {"aussen": "grafik/aussen.svg", "innen": "grafik/innen.svg", "raum3d": "raum3d.js"},
+  "grafik": {"aussen": "grafik/aussen.svg", "innen": "grafik/innen.svg", "raum3d": "raum3d.js",
+             "klang": {"titel": "Musik", "datei": "klang/musik.ogg", "laut": 0.3}},       # komponiert in werkzeuge/supermarket_musik.py
   "farbe": "#3f8f5f",
   "breite": 250
 }
@@ -257,6 +259,7 @@ inhalt = {
                    **({"de_zahl": "sg"} if i == "vesy" else {}), **({"an_der_theke": True} if i in THEKE else {}))
                for i, ru, de, g, satz, h in W],
   "umgebung": u.BLOCK,
+  "durchsagen": d.BLOCK,
   "reise": {
     "neu_knopf": "Neuer Zettel →",
     "start_stufe": "einkaufen",
