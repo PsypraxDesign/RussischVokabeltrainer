@@ -1,10 +1,10 @@
 # Город — Russisch lernen in einer Stadtsimulation
 
 Plan (Claude-Doc): https://claude.ai/artifact/HqsuTV5UJEyAuCahCwgMrF
-Stand 29.10.2026: Gebäude cafe, dom (Villa), vysotka (seit 31.10. als Lomonossow-Universität, „университе́т“;
+Stand 23.12.2026: Gebäude cafe, dom (Villa), vysotka (seit 31.10. als Lomonossow-Universität, „университе́т“;
 innen weiter Treppenhaus/Aufzug), aeroport (Flughafen), vokzal (Bahnhof), supermarket (Supermarkt), shkola (Schule),
 zhenskaya (Damenmode im GUM), muzhskaya (Herrenmode im GUM; 31.10. von zwei Agenten gebaut), kukhnya (Küche, 19.12.),
-vannaya (Bad mit Morgenroutine, 21.12.), gostinaya (Wohnzimmer mit Fernseher, 22.12.).
+vannaya (Bad mit Morgenroutine, 21.12.), gostinaya (Wohnzimmer mit Fernseher, 22.12.), poezd (Zug von innen, 12.12.), mavzoley (Mausoleum mit Kino, 19.12.).
 
 @../../PSYCHO_TEST_PROGRAMMIERUNG/_shared/frontend-design.md
 
@@ -36,7 +36,7 @@ vannaya (Bad mit Morgenroutine, 21.12.), gostinaya (Wohnzimmer mit Fernseher, 22
 - `static/stadt3d.js` = begehbare 3D-Stadt (three.js 0.170 lokal in `static/vendor/`, MIT), seit 31.10.
   Moskaus Mitte, nur zu Fuß: Roter Platz mit Kreml und Basilius, Café und Supermarkt als Eingänge im GUM,
   Brücke nach Samoskworetschje (Wohnhaus, Schule), Universität (MGU) auf den Sperlingsbergen. Bahnhof und
-  Flughafen stehen nicht in der Stadt: die Metro «Охо́тный Ряд» fährt hin (`METRO_ZIELE`, Fahrt mit Ansagen).
+  Flughafen stehen nicht in der Stadt: die Metro «Охо́тный Ряд» fährt hin (`METRO_ZIELE`, Eingang zum Modul `metro`).
   Vor der Kremlmauer das Lenin-Mausoleum: Eingang zum Modul `mavzoley` (Kino der Geschichte, s. u.). Namenstafeln an den historischen Bauten (`tafelAn`, antippen = vorlesen). Ortsanzeige über `ORTE` (на/в + Präpositiv). Bauplätze und eigens gestaltete Häuser stehen in
   `PLAETZE` / `BAUER`; ein neues Modul bekommt automatisch ein einfaches Haus in seiner Farbe in Kitai-Gorod.
   Seit 06.12.: Ziegel-, Pflaster- und Fassadenbilder (alle gemalt, keine Bilddateien), Himmelskuppel, Lobnoje Mesto,
@@ -48,6 +48,12 @@ vannaya (Bad mit Morgenroutine, 21.12.), gostinaya (Wohnzimmer mit Fernseher, 22
   markieren; einfarbige `mat(farbe)` sind geteilt und dürfen nicht nachträglich verändert werden; keine zusätzlichen
   Lichtquellen, kein Relief/Glanz je Bildpunkt, keine großen durchsichtigen Flächen – nach Änderungen die Bildzeit
   ohne Vsync messen (Chrome mit `--disable-gpu-vsync --disable-frame-rate-limit`), alt gegen neu.
+  Seit 24.12. stehen die Bauten am Roten Platz (Kremltürme, Basilius, GUM mit Ladenportalen, Museum, Auferstehungstor, Kasaner Kathedrale,
+  Mausoleum, Denkmal, Bänke, Tannen, Kandelaber, Menschen, Tauben) in `static/stadt3d_platz.js` (`Gorod.platzBau`), mit echtem Relief. Alles auf dem Platz ist
+  **antippbar**: Wörter und Zonen (Quader → Wort) in `static/stadt3d_worte.js`; Bewegliches trägt `userData.wort`, Bänke, Laternen, Bäume melden sich über `zone(…)`.
+  Wer etwas verschiebt, ändert auch die Zone. Danach `woerterbuch.py` laufen lassen. Ansehen, messen, Wörter prüfen: `node werkzeuge/stadt_bilder.js`
+  (`--abend`, `--messen`, `--woerter`; Kopf der Datei). Gegen Ruckeln: Verschmelzen je Bereich, Schatten nur jedes dritte Bild, Böden nach den Häusern,
+  Auflösung sinkt von selbst; keine zweite Lampe – das gekippte Himmelslicht hellt die Nordwestseiten auf.
 - `static/raum3d.js` = begehbarer 3D-Innenraum für Module (seit 06.12.): ein Modul mit `grafik.raum3d` bekommt statt
   des SVG-Bildes einen Raum; alle Stufen laufen darin unverändert, das SVG bleibt als Ersatz (Knopf „🖼️ Bild“).
   Erster Raum: Supermarkt (`module/supermarket/raum3d.js` + `raum3d_moebel.js`, `raum3d_waren.js`;
@@ -81,6 +87,9 @@ vannaya (Bad mit Morgenroutine, 21.12.), gostinaya (Wohnzimmer mit Fernseher, 22
   пове́сить/положи́ть/поста́вить, wohin/wo), **„Einkleiden“** (`naryad`, eigener Baustein `static/bausteine/naryad.js` mit Papierpuppe,
   dazu die Schaufensterpuppe im Raum), **„Umtausch“** (`vozvrat`, Damen) und **„Maßatelier“** (`atele`, Herren) als Gespräche; Anprobe mit
   Vorhang und Spiegelbild (Knotenfeld `raum` in `schalter.js`). Kleidung, Puppe, Personen, Ladenmöbel: `static/raum3d_mode.js`.
+  Seit 24.12. sind Hülle, Möbel und Ware beider Modeläden **in Blender modelliert** (gebackenes Licht): `werkzeuge/mode_blender/` (`LIESMICH.md`: verbindliche Lagen)
+  → `module/zhenskaya|muzhskaya/modell/`. Die App zeichnet nur Menschen, Puppe, Spiegel, Vorhänge und Bewegtes; die `M.*`-Möbel in den `raum3d*.js` liefern nur noch
+  Maße (`merke(k)` in `raum3d_modell.js`). Wer ein Ding verschiebt, ändert Teile-Skript **und** Klickfläche.
   Seit 19.12. das **Lenin-Mausoleum von innen** (`module/mavzoley/`, `in_stadt: false`, Eingang am Mausoleum der 3D-Stadt): Vestibül, Trauerhalle,
   Kinosaal. Stufe **„Kino“** (`static/bausteine/kino.js`): 18 gemalte, bewegte Kurzfilme von der Kiewer Rus bis heute mit Sprecher, Untertiteln
   Русский/Deutsch (antippbar) und Fragen. Texte `werkzeuge/mavzoley/film_<id>.py`, Bilder `module/mavzoley/filme/<id>.js` (Auftrag für neue Filme:
@@ -104,6 +113,12 @@ vannaya (Bad mit Morgenroutine, 21.12.), gostinaya (Wohnzimmer mit Fernseher, 22
   Wetter, Nachrichten, Werbung, Tierdoku, Eishockey, Liebesserie, Krimi, Science-Fiction; beim Entdecken läuft das Programm stumm von selbst
   (`raum3d_tv.js`). Texte `werkzeuge/gostinaya/film_<id>.py`, Bilder `module/gostinaya/filme/<id>.js`, erzeugen mit
   `python -X utf8 werkzeuge/gostinaya_inhalt.py`; prüfen mit `film_bilder.js` / `film_raender.js … --modul gostinaya`.
+  Seit 24.12. die **Metro** (`module/metro/`, `in_stadt: false`, Eingang «Охо́тный Ряд» in der 3D-Stadt): Stufe **„Fahren“** (`fahrt`, Baustein
+  `static/bausteine/metro.js`) mit zwei Strecken durch 13 Moskauer Stationen (Bahnhöfe; Flughafen mit Umsteigen), dazu Entdecken und Hören. Wer in den Wagen geht (oder „Einsteigen“ im Raum drückt), fährt sofort ab. Auf den Bahnsteigen kommen
+  von selbst Durchsagen mit Gong (`werkzeuge/metro/durchsagen.py`: je Station eine, dann allgemeine);
+  sie klingen wie aus Lautsprechern mit Hall (`static/lautsprecher.js`, Regler `WERTE`; `Stimmen.sage(…, { halle: true | 'wagen' })`), ebenso die Ansagen der Fahrt; der Knopf 🔊 am Text liest klar vor. Der Raum hört auf Befehle
+  (`stelle, kommt, rein, ab, halt …` in `raum3d.js`); beim Fahren steht der Zug, Station und Tunnel ziehen vorbei. Inhalte `werkzeuge/metro/*.py` →
+  `python -X utf8 werkzeuge/metro_inhalt.py`; Modelle `werkzeuge/metro_blender/` (`LIESMICH.md`: verbindliche Lagen, neue Station).
   Seit 22.12. auch das **Café** (`module/cafe/`) als Raum aus Blender: zwei Modelle, Raum und Speisen (`werkzeuge/cafe_blender/`, `LIESMICH.md`: verbindliche
   Lagen). Was man in „Bestellen“ bestellt, stellt die App wirklich auf den Tisch (`auftischen`/`abraeumen`, `raum3d_speisen.js`); die Kreidetafel nimmt die Preise aus
   `inhalt.json`. Wörter, Speisekarte, Dialog dort weiter von Hand; nur das Drumherum (32) kommt aus `werkzeuge/cafe/umgebung.py` (`python -X utf8 werkzeuge/cafe_inhalt.py`).

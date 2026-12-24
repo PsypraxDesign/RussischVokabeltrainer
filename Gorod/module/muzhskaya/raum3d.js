@@ -2,23 +2,38 @@
 // Glasdach, Schaufenster zur Galerie, hinten links Kabinen und Spiegel, hinten rechts das Maßatelier, vorn rechts die Kasse.
 // Blick von oben: Norden = −z, Eingang im Süden. Teile: raum3d_laden.js (Hülle), raum3d_ware.js (Ware, Möbel),
 // raum3d_dinge.js (Kabinen, Kasse, Atelier, Menschen), raum3d_aktionen.js (was die Stufen im Raum auslösen).
-// Kleidung, Puppen, Möbel liefert die Kleiderkammer `static/raum3d_mode.js`; alles ist gemalt, keine Bilddateien.
+// Seit 24.12.2026 kommen Hülle, Möbel und Ware aus Blender (werkzeuge/mode_blender/, dort LIESMICH.md: verbindliche Lagen), mit gebackenem
+// Licht. Die Kleiderkammer `static/raum3d_mode.js` liefert Puppe, Spiegel, Vorhänge, bewegte Stücke – und für die Möbel nur noch die Maße.
 
 import { mode } from '/static/raum3d_mode.js';
+import { ladeModelle, stelleAuf, merke, nurTeile } from '/static/raum3d_modell.js';
 import { leute } from '/static/raum3d_leute.js';
-import { huelle, INNEN } from './raum3d_laden.js';
+import { huelle, INNEN, MASSE } from './raum3d_laden.js';
 import { ware } from './raum3d_ware.js';
 import { dinge } from './raum3d_dinge.js';
 import { aktionen } from './raum3d_aktionen.js';
 
+let daten = null;
+export async function vorab() { daten = daten || await ladeModelle('/module/muzhskaya/modell/', ['herren_raum', 'herren_moebel']); }
+
 export default function (k) {
+    const modelle = stelleAuf(k, daten), nurMasse = merke(k);
     const M = mode(k), { mensch, schaut } = leute(k);
     const hinder = [];
     const C = { hind(x1, z1, x2, z2) { hinder.push([x1, z1, x2, z2]); k.hindernis(x1, z1, x2, z2); } };
 
     const L = huelle(k, M, C);
     const W = ware(k, M, C);
-    const D = dinge(k, M, C, (o) => mensch(o), L);
+    const menschen = new Set();
+    const D = dinge(k, M, C, (o) => { const vor = new Set(k.fest.children), p = mensch(o); k.fest.children.forEach(n => { if (!vor.has(n)) menschen.add(n); }); return p; }, L);
+    D.kabine.forEach(kb => nurTeile(kb.g, n => n.userData.einzeln));
+    nurTeile(L.front.g, n => n.position.z > 1);
+    nurMasse([W.puppe.g, D.spiegel.g, L.front.g, ...D.kabine.map(kb => kb.g), ...menschen], [L.boden.mesh, W.bueste.g]);
+    // Was das Modell zusätzlich zeigt: Bord mit Hüten über den Stangen, Wandleuchten
+    k.zone('polka', k.quader(-6.42, 1.9, INNEN.z1, -1.18, 2.4, INNEN.z1 + 0.6));
+    [[INNEN.x2 - 0.2, -1.55], [INNEN.x1 + 0.2, 2.35], [INNEN.x1 + 0.2, 5.6]].forEach(([x, z]) => k.zone('lampa', k.quader(x - 0.2, 2.2, z - 0.2, x + 0.2, 2.5, z + 0.2)));
+    k.zone('lampa', k.quader(-7.3, 2.62, INNEN.z1, -6.9, 2.94, INNEN.z1 + 0.36));
+    k.zone('korobka', k.quader(8.0, 1.33, -0.2, 8.44, 1.47, 1.0));
     const R = { ...W, ...D };
     const A = aktionen(k, M, C, R, L);
 
@@ -49,7 +64,7 @@ export default function (k) {
     let stufeJetzt = '';
     return {
         start: { x: 0.0, z: 5.0, dreh: 0.35, neig: -0.06 },
-        umgebungVon: [0, 1.9, 0],
+        umgebungVon: [0, 1.9, 0], umgebungStaerke: 0.5,        // Menschen und Bewegtes passend zum gebackenen Licht
         boden,
         orte: [
             { ru: 'Костю́мы', de: 'Anzüge', x: -3.2, z: -0.8, dreh: 0.3, neig: -0.05 },
@@ -67,6 +82,15 @@ export default function (k) {
         orteHilfe: 'oben den <strong>Bereich</strong> wählen (Anzüge, Kabinen, Kasse, Atelier …)',
         jedesBild(dt, _zeit, s) { schaut(leutchen, dt, s); },
         aktion(name, daten) { return A.dispatch(name, daten); },
+        fertig() {
+            const kasten = [[MASSE.X1, 0, MASSE.Z1], [MASSE.X2, MASSE.H, MASSE.Z2]];
+            modelle.spiegelungen({ herren_raum: [-0.6, 1.6, 2.4], herren_moebel: [-0.6, 1.5, 2.4] }, { weit: 40, kasten: { herren_raum: kasten, herren_moebel: kasten } });
+        },
+        // Prüfpunkte für „kommt das richtige Wort?“ (raum_pruefen.js --woerter): sichtbare Stellen des Modells, Drumherum mit seiner id
+        pruefPunkte() {
+            return [['kostyum', -6.04, 1.2, -5.9], ['kostyum', -5.16, 1.2, -5.9], ['bryuki', -3.26, 1.0, -5.9], ['bryuki', -1.8, 1.0, -6.0], ['rubashka', 0.1, 1.6, -6.05], ['rubashka', 3.1, 1.6, -6.05], ['sviter', 0.1, 0.95, -6.05], ['dzhinsy', 0.1, 0.25, -6.05], ['palto', 4.94, 1.1, 0.55], ['kurtka', 6.1, 1.3, 0.55], ['botinki', 8.15, 0.62, 0.4], ['galstuk', -0.15, 1.15, 0.52], ['remen', 0.45, 0.87, 0.55], ['noski', 1.05, 0.92, 0.18], ['sharf', 1.15, 0.88, 0.7], ['shapka', 1.55, 0.95, 0.58], ['pidzhak', -4.85, 1.2, 2.0], ['razmer', -4.8, 2.62, -6.38], ['zerkalo', -8.1, 1.2, -2.7], ['kassa', 7.2, 0.6, 3.6], ['vyveska', -5.05, 3.45, -6.38], ['vyveska', -2.4, 2.75, -6.38], ['vyveska', 1.6, 2.62, -6.38], ['plakat', 1.6, 3.52, -6.38], ['plakat', -8.38, 2.1, 1.6], ['chasy', 8.35, 3.6, 3.6], ['tkan', 5.2, 0.95, -6.0], ['santimetr', 6.5, 0.925, -4.65], ['nozhnitsy', 5.45, 0.93, -4.05], ['nitki', 8.04, 0.81, -4.1], ['shveynaya_mashina', 8.1, 0.98, -3.5], ['byust', 4.95, 1.2, -3.45], ['yashchik', -7.7, 0.65, 1.7], ['stul', -7.3, 0.8, -1.5], ['kryuchok', -8.38, 1.69, -3.55], ['kreslo', -7.6, 0.7, 4.6], ['kreslo', -1.4, 0.7, -4.1], ['tsvetok', -8.0, 1.0, 5.85], ['lampa', 0, 3.2, 2.4], ['polka', -4.2, 2.2, -6.1], ['kolonna', -4.6, 2, 5.25], ['tsennik', 0.25, 0.97, 0.83], ['polka_obuvi', 8.2, 1.31, 0.4]]
+                .map(([soll, x, y, z]) => ({ x, y, z, r: 0.12, soll: (k.inhalt.woerter.find(w => w.id === soll) || {}).hotspot || soll, was: soll }));
+        },
         stufe(name) { stufeJetzt = name; A.zuruecksetzen(); },
     };
 }

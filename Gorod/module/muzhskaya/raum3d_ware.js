@@ -19,7 +19,6 @@ export function ware(k, M, C) {
     const rodY = 1.65, zRod = Z0 + 0.28;
     const rack = (x1, x2, art, farben, wort, von) => {
         M.stange({ x1, z1: zRod, x2, z2: zRod, y: rodY });
-        M.kleiderreihe(art, farben, { x1: x1 + 0.15, x2: x2 - 0.15, y: rodY, z: zRod, abstand: 0.2 });
         hs(wort, Q(x1, 0.4, Z0, x2, rodY - 0.02, zRod + 0.42), von);
         zn('veshalka', Q(x1, rodY - 0.03, zRod - 0.3, x2, rodY + 0.1, zRod + 0.1));
         C.hind(x1 - 0.05, Z0, x2 + 0.05, zRod + 0.42);
@@ -90,7 +89,7 @@ export function ware(k, M, C) {
         [-0.1, 0.1].forEach((dx) => M.stueck('socken', 'schwarz', { lage: 'liegend', x: bx + dx, y: ty + 0.02, z: bz, ry: Math.PI / 2 }));
         const box = Q(bx - 0.23, ty, bz - 0.17, bx + 0.23, ty + 0.13, bz + 0.17);
         zn('korobka', box); zl('ziel-korobka', box, [0.7, 2.4]);
-        hs('hs-noski', Q(bx - 0.19, ty + 0.1, bz - 0.14, bx + 0.19, ty + 0.17, bz + 0.14), [0.7, 2.4]);
+        hs('hs-noski', Q(bx - 0.24, ty + 0.05, bz - 0.18, bx + 0.24, ty + 0.17, bz + 0.18), [0.7, 2.4]);
         R.korobka = { x: bx, y: ty + 0.03, z: bz };
     }
     // Schal und Mütze
@@ -102,7 +101,7 @@ export function ware(k, M, C) {
     {
         const pl = k.kiste(0.2, 0.1, 0.012, messing, T.x - 0.45, ty + 0.012, T.z + 0.43);
         pl.rotation.x = -0.25;
-        zn('tsennik', Q(T.x - 0.56, ty, T.z + 0.38, T.x - 0.34, ty + 0.13, T.z + 0.48));
+        zn('tsennik', Q(T.x - 0.57, ty, T.z + 0.36, T.x - 0.33, ty + 0.21, T.z + 0.53));
     }
     R.tischFrei = [{ x: T.x - 0.55, z: T.z - 0.38 }, { x: T.x - 0.35, z: T.z + 0.2 }, { x: T.x + 0.2, z: T.z + 0.38 }, { x: T.x + 0.15, z: T.z - 0.15 }];
     R.tisch = { ...T, y: ty };
@@ -126,8 +125,6 @@ export function ware(k, M, C) {
     {
         const x1 = 4.6, x2 = 7.1, z = 0.4, y = rodY;
         M.stange({ x1, z1: z, x2, z2: z, y, stehend: true });
-        M.kleiderreihe('mantel', ['beige', 'grau', 'schwarz', 'braun'], { x1: x1 + 0.2, x2: 5.75, y, z, abstand: 0.2 });
-        M.kleiderreihe('jacke', ['braun', 'gruen', 'schwarz', 'blau'], { x1: 5.9, x2: 6.55, y, z, abstand: 0.2 });
         hs('hs-palto', Q(x1 + 0.05, 0.4, z - 0.32, 5.82, y - 0.02, z + 0.32), [5.4, 2.3]);
         hs('hs-kurtka', Q(5.82, 0.55, z - 0.32, 6.62, y - 0.02, z + 0.32), [5.4, 2.3]);
         zn('veshalka', Q(x1 - 0.05, y - 0.05, z - 0.08, x2 + 0.05, y + 0.14, z + 0.08));

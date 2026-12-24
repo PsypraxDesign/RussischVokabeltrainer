@@ -48,7 +48,7 @@ SCHALTER = {"pass", "gepaeck", "zoll", "fahrkarte", "zug", "theke", "kasse", "un
 AUFTRAEGE = {"platz", "verstauen", "kto", "poryadok", "produkty", "stol", "utro"}   # auftrag.js: Ziele im Zug / in der Mode antippen
 TAFELN = {"fahrplan", "stundenplan"}   # fahrplan.js: Abfahrtstafel / Stundenplan
 STUFEN = {"entdecken", "hoeren", "dialog", "bezahlen", "wo", "etagen", "aufzug", "einkaufen", "rechnen", "literatur", "wege", "kasus",
-          "durchsagen", "naryad", "kino", "kochen", "zeiten", "vkus", "zdorovye", "televizor", "urok"} | SCHALTER | TAFELN | AUFTRAEGE
+          "durchsagen", "naryad", "kino", "kochen", "zeiten", "vkus", "zdorovye", "televizor", "urok", "fahrt"} | SCHALTER | TAFELN | AUFTRAEGE
 
 # Kleidung (naryad.js, static/raum3d_mode.js): Art -> belegte Slots; ein neues Teil verdraengt alles im selben Slot
 KLEIDER_SLOTS = {

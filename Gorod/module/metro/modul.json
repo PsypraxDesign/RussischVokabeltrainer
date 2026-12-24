@@ -1,0 +1,26 @@
+{
+  "titel": {
+    "ru": "метро́",
+    "de": "Metro"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в метро́.",
+  "satz_hin_de": "Ich gehe in die Metro.",
+  "stufen": [
+    "fahrt",
+    "entdecken",
+    "hoeren"
+  ],
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🚇",
+      "text": "Die Rolltreppe fährt hinunter zur Metro …"
+    }
+  },
+  "in_stadt": false,
+  "farbe": "#b3261e",
+  "breite": 270
+}

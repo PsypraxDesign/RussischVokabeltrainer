@@ -34,7 +34,7 @@ ADJP2 = rf"(?:{ADJ}\s+){{0,2}}"     # bis zu zwei Adjektive: на Большо́
 # Vergangenheitsformen, die nie ein Nomen sind („Александр Невский победил“)
 VERBEN_NIE_NOMEN = ("победил|победила|победили|построил|построила|построили|стоял|стояла|стояли|собрали|умерли|погибли|работали|"
                      "воевали|стреляли|писали|жили|потеряли|проиграли|получили|освободили|сожгли|росли|шли|плыли|вытрет|вытрут")
-KEIN_NOMEN_ADV = r"(?!(?:можно|нельзя|надо|нужно|тоже|очень|уже|еще|сейчас|здесь|там|тут|мало|много|он|она|оно|они|и|или|но|не|висит|висят|лежит|лежат|стоит|стоят|сидит|сидят|взяли|взял|взяла|был|была|было|были|ушла|ушли|ушёл|пришёл|пришли|пришла|стал|стала|стали|спустили|" + VERBEN_NIE_NOMEN + r")(?![\p{L}]))"
+KEIN_NOMEN_ADV = r"(?!(?:можно|нельзя|надо|нужно|тоже|очень|уже|еще|сейчас|здесь|там|тут|мало|много|он|она|оно|они|и|или|но|не|висит|висят|лежит|лежат|стоит|стоят|сидит|сидят|взяли|взял|взяла|был|была|было|были|ушла|ушли|ушёл|пришёл|пришли|пришла|стал|стала|стали|спустили|идет|идут|" + VERBEN_NIE_NOMEN + r")(?![\p{L}]))"
 
 
 def np(endung=""):
@@ -398,6 +398,13 @@ regel("pogoda_prad", r"(?:на\s+(?<ort>[\p{L}-]+)\s+)?(?:(?<ochen>очень)\s
       ueb="?ort:?ochen:{de.ort} ist es sehr {de.w}\n?ort:{de.ort} ist es {de.w}\n!ort:?ochen:sehr {de.w}\n!ort:{de.w}",
       de={"ort": {"улице": "Draußen", "даче": "Auf der Datscha"},
           "w": {"холодно": "kalt", "тепло": "warm", "жарко": "heiß", "прохладно": "kühl"}})
+# vor imperativ und daite_komu: „lassen“ und „links / rechts gehen“ (Durchsagen der Metro)
+regel("daite_vyyti", r"(?:дайте|дай)\s+пассажирам\s+выйти", "дать + Dativ + Infinitiv = lassen",
+      "дать heißt „geben“ – mit Dativ (wem?) und Infinitiv aber „jemanden etwas tun lassen“: Да́йте пассажи́рам вы́йти = Lassen Sie die Fahrgäste aussteigen.",
+      ueb="Lassen Sie die Fahrgäste aussteigen")
+regel("prohodite_seite", r"проходите\s+(?<wo>слева|справа)", "Befehlsform (Imperativ)",
+      "проходи́ть = durchgehen, vorbeigehen. Mit -те: höflich (Sie) oder an mehrere. сле́ва = links, спра́ва = rechts.",
+      ueb="Gehen Sie {de.wo}", de={"wo": {"слева": "links", "справа": "rechts"}})
 regel("daite_komu", r"(?<imp>дайте|дай)\s+(?<wem>ему|ей|мне|нам|им|вам|тебе)", "Да́йте + Dativ = geben Sie jemandem …",
       "дать = geben. Wem? steht im Dativ: {wem} (ему́ = ihm, ей = ihr, мне = mir, нам = uns, им = ihnen, вам = Ihnen). Das Gegebene steht im Akkusativ: Да́йте ему́ су́мку = Geben Sie ihm die Tasche.\n"
       "Да́йте ist die höfliche Befehlsform, дай die an eine Person, die man duzt.",
@@ -732,7 +739,7 @@ regel("s_uhr", rf"(?:с|со)\s+(?<h>{'|'.join(UHR_GEN)})(?=\s+(?:утра|дн�
       "Bei Uhrzeiten heißt с „ab, von … an“: с девяти́ = ab neun Uhr. Das Ende steht mit до: с девяти́ до двена́дцати = von neun bis zwölf.\n"
       "Nach с und до steht der Genitiv, auch beim Zahlwort: де́вять → девяти́, во́семь → восьми́, двена́дцать → двена́дцати.",
       ueb="von {de.h} Uhr an", de={"h": UHR_GEN})
-regel("s_instr", rf"(?:с|(?<so>со))\s+{np('(?:ом|ем|ой|ей|ью|ами|ями|ыми|ими)')}", "с + Instrumental = mit",
+regel("s_instr", rf"(?:с|(?<so>со))\s+{np('(?:ом|ем|ой|ей|ью|ами|ями|ыми|ими|детьми|людьми)')}", "с + Instrumental = mit",
       "с mit dem Instrumental heißt „mit, zusammen mit“: чай с лимо́ном, с бра́том.\n"
       "Endungen: männlich/sächlich -ом/-ем, weiblich -ой/-ей (auf -ь: -ью), Plural -ами/-ями. Männliche Wörter auf -а/-я gehen wie weibliche: с па́пой, с дя́дей.\nHier: {L}"
       "\n?so: со statt с vor schwer sprechbaren Anfängen (со второ́го, со мной).")
@@ -786,6 +793,7 @@ regel("za_instr", rf"за\s+(?:(?<pron>ним|ними)|{np('(?:ом|ем|ой|�
       "Wohin? → за + Akkusativ: сесть за па́рту.\nHier: {L}")
 regel("za_akk", rf"за\s+{np()}", "за + Akkusativ",
       "за mit dem Akkusativ: „für“ (спаси́бо за поку́пку) oder „an … (fassen)“: де́дка за ре́пку = der Großvater (packt) die Rübe. Mit einer Zeitangabe bedeutet за „so lange vorher“: за час до Каза́ни = eine Stunde vor Kasan.\n"
+      "Auf die Frage „wohin?“ auch „hinter etwas / über eine Grenze“: за жёлтую ли́нию (über die gelbe Linie hinaus), сесть за па́рту (sich an das Pult setzen).\n"
       "Wörter auf -а/-я bekommen -у/-ю – auch männliche wie де́дка: ре́пка → за ре́пку, ба́бка → за ба́бку, де́дка → за де́дку.\nHier: {L}")
 for p, de in (("под", "unter"), ("над", "über"), ("пе́ред", "vor"), ("ме́жду", "zwischen")):
     regel(f"{flach(p)}_instr", rf"{flach(p)}\s+{np()}", f"{p} + Instrumental (wo?)",
@@ -1041,6 +1049,9 @@ regel("hotet", "(?<w>" + wahl("хочу", "хочешь", "хочет", "хот�
                   "идти": "gehen", "отдохнуть": "sich erholen", "увидеть": "sehen"}})
 regel("ostalos", wahl("осталось", "остался", "осталась", "остались"), "оста́ться = übrig bleiben",
       "Bei ско́лько und Mengenangaben steht das Verb sächlich im Singular: ско́лько оста́лось? – оста́лось пять.")
+regel("ne_zakhodit", r"не\s+заходите(?=\s+за\s)", "не + Befehlsform (Verbot)",
+      "Не заходи́те за … = Treten Sie nicht über … (hinaus). не vor der Befehlsform ist ein Verbot. заходи́ть heißt sonst „hineingehen, vorbeikommen“, mit за „hinter etwas treten“.",
+      ueb="Treten Sie nicht")
 regel("imperativ", wahl("дайте", "дай", "покажите", "покажи", "положите", "положи", "купите", "купи", "нарежьте", "нарежь",
                         "откройте", "открой", "проходите", "проходи", "повторите", "повтори", "возьмите", "возьми",
                         "подождите", "подожди", "садитесь", "садись", "пишите", "пиши", "читайте", "читай", "прочитай",
@@ -1258,7 +1269,7 @@ regel("unbestimmt_pers", wahl("просят", "продают"), "„man“ = 3.
       ueb="{de.0}", de={"0": {"просят": "man bittet", "продают": "man verkauft"}})
 
 
-regel("praedikativ", r"(?<np>" + KEINWORT + r"(?!(?:очень|тоже|так|совсем|мне|тебе|вам|ему|ей|нам|им)(?![\p{L}]))(?![\p{L}-]*(?:ой|ую|юю|ого|его|ому|ему|ыми|ими|ых|их)(?![\p{L}]))[\p{L}-]{2,})\s+(?:(?<wem>мне|тебе|вам|ему|ей|нам|им)\s+)?(?:очень\s+)?(?!(?:дмитрий|василий|геннадий|евгений|григорий|аркадий|анатолий|виталий|юрий|покой|невский|донской|достоевский|толстой|грозный|мудрый|великая|великий|первый|принцессой|ложкой|скалкой|лопаткой|вилкой|тряпкой|губкой|крышкой|ножкой|щёткой|щеткой|мышкой|[\p{L}]*(?:ани|яни|ени|ти)е)(?![\p{L}]))(?<adj>[\p{L}]+(?:ый|ий|ой|ая|яя|ое|ее|ые|ие))(?=\s*[.!?]|$)", "Adjektiv als Aussage",
+regel("praedikativ", r"(?<np>" + KEINWORT + r"(?!(?:очень|тоже|так|совсем|мне|тебе|вам|ему|ей|нам|им)(?![\p{L}]))(?![\p{L}-]*(?:ой|ую|юю|ого|его|ому|ему|ыми|ими|ых|их)(?![\p{L}]))[\p{L}-]{2,})\s+(?:(?<wem>мне|тебе|вам|ему|ей|нам|им)\s+)?(?:очень\s+)?(?!(?:дмитрий|василий|геннадий|евгений|григорий|аркадий|анатолий|виталий|юрий|покой|невский|донской|достоевский|толстой|грозный|мудрый|великая|великий|первый|принцессой|ложкой|скалкой|лопаткой|вилкой|тряпкой|губкой|крышкой|ножкой|щёткой|щеткой|мышкой|[\p{L}]*(?:ани|яни|ени|ти)е|[\p{L}]*ций)(?![\p{L}]))(?<adj>[\p{L}]+(?:ый|ий|ой|ая|яя|ое|ее|ые|ие))(?=\s*[.!?]|$)", "Adjektiv als Aussage",
       "Nomen + Adjektiv ohne „ist“: Стол кру́глый = Der Tisch ist rund. Im Präsens fällt „sein“ weg.\n"
       "Das Adjektiv richtet sich trotzdem nach dem Nomen: стол кру́глый (m), ку́ртка тёплая (f), окно́ большо́е (n), бана́ны жёлтые (Pl).\n"
       "?wem: {wem} (Dativ) = für mich/dich …: Он мне большо́й = Er ist mir (zu) groß. Genauer sagt man mit der Kurzform: Он мне вели́к.\n"

@@ -1005,6 +1005,23 @@ body[data-ansicht="stadt3d"] { overflow: hidden; }
 .s3-tuer .ru { font: 700 24px var(--schrift-ru); color: var(--malachit); }
 .s3-tuer .de { font-size: 13px; color: var(--grau); }
 .s3-tuer .los { font: 800 14px var(--schrift-ui); color: #9c6a00; }
+.s3-wort {
+    position: absolute; right: 16px; top: 62px; width: 330px; max-width: calc(100% - 32px); max-height: calc(100% - 330px); overflow: auto; padding: 14px 18px 12px;
+    border-radius: 16px; background: rgba(251, 247, 239, .97); box-shadow: 0 8px 28px rgba(0, 0, 0, .28); animation: rein .3s var(--feder); z-index: 3;
+}
+.s3-wort[hidden] { display: none; }
+.s3-wort .zu { position: absolute; right: 8px; top: 8px; width: 32px; height: 32px; border: 0; border-radius: 9px; background: none; font-size: 15px; color: var(--grau); cursor: pointer; }
+.s3-wort .zu:hover { background: rgba(0, 0, 0, .07); }
+.s3-wort .kopfzeile { display: flex; align-items: center; gap: 8px; padding-right: 30px; }
+.s3-wort .kopfzeile .ru { font: 700 27px var(--schrift-ru); color: var(--malachit); }
+.s3-wort > .de { font: 700 17px var(--schrift-ui); }
+.s3-wort .genus { padding: 0; background: none; font-size: 12.5px; color: var(--grau); margin-bottom: 8px; }
+.s3-wort .satz { display: flex; align-items: flex-start; gap: 6px; padding-top: 8px; border-top: 1px solid rgba(0, 0, 0, .1); font: 600 18px/1.4 var(--schrift-ru); }
+.s3-wort .satz .ru { flex: 1; }
+.s3-wort .satz-de { font-size: 15px; font-weight: 600; }
+.s3-wort .hinweis { margin-top: 6px; font-size: 13px; line-height: 1.45; color: var(--grau); }
+.s3-wort .zahl { margin-top: 8px; font-size: 12px; color: var(--grau); }
+@media (max-height: 760px) { .s3-wort { max-height: calc(100% - 78px); } }
 .s3-steuer { position: absolute; left: 16px; bottom: 16px; display: grid; grid-template-columns: repeat(3, 46px); grid-template-rows: repeat(2, 46px); gap: 5px; }
 .s3-steuer button { border: 0; border-radius: 12px; background: rgba(251, 247, 239, .85); font-size: 18px; cursor: pointer; touch-action: none; user-select: none; }
 .s3-steuer button:active { background: #ffe3a0; }
@@ -1085,76 +1102,6 @@ body[data-ansicht="stadt3d"] { overflow: hidden; }
 .r3-frage-nach button.haupt { margin-left: auto; border-color: var(--malachit); background: var(--malachit); color: var(--papier); font: 700 15px var(--schrift-ru); }
 .r3-frage-de { margin: 8px 0 0; font-size: 13.5px; font-style: italic; color: var(--grau); line-height: 1.4; }
 @media (max-width: 720px) { .r3-steuer { display: none; } .r3-ort { font-size: 13px; padding: 4px 9px; } }
-
-/* Metro: Ziel wählen, dann Fahrt mit Ansagen */
-.s3-metro {
-    position: absolute; inset: 0; z-index: 3; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; padding: 16px; overflow-y: auto;
-    background: radial-gradient(ellipse at 50% 0%, #3a3f4c, #15171d 75%); animation: rein .35s var(--feder);
-}
-.s3-metro[hidden] { display: none; }
-.metro-tafel { width: min(640px, 100%); display: flex; flex-direction: column; gap: 14px; padding: 20px; border-radius: 20px; background: var(--papier); box-shadow: 0 30px 60px -20px rgba(0, 0, 0, .7); }
-.metro-kopf { display: flex; align-items: center; gap: 14px; }
-.metro-m { flex: none; width: 52px; height: 52px; display: grid; place-items: center; border-radius: 50%; background: #d52b1e; color: #fff; font: 900 30px Arial, sans-serif; }
-.metro-kopf .ru { display: block; font: 700 22px var(--schrift-ru); color: var(--malachit); }
-.metro-kopf .de { display: block; font-size: 13.5px; color: var(--grau); }
-.metro-ziele { display: grid; gap: 10px; }
-.metro-ziel {
-    display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 14px; padding: 14px 16px;
-    border: 2px solid var(--grau-hell); border-radius: 16px; background: #fff; cursor: pointer; text-align: left; font: inherit; color: var(--tinte);
-    transition: transform .2s var(--feder), border-color .2s;
-}
-.metro-ziel:hover { transform: translateY(-2px); border-color: #d52b1e; }
-.metro-icon { font-size: 30px; }
-.metro-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-.metro-text .ru { font: 700 20px var(--schrift-ru); color: var(--malachit); }
-.metro-text .zusatz { font: 14px var(--schrift-ru); }
-.metro-text .de { font-size: 12.5px; color: var(--grau); }
-.metro-linien { display: flex; align-items: center; gap: 6px; }
-.metro-chip { width: 26px; height: 26px; display: grid; place-items: center; border-radius: 50%; background: var(--linie); color: #fff; font: 800 13px var(--schrift-ui); }
-.metro-um { font-size: 11px; color: var(--grau); }
-.metro-hoch { align-self: center; }
-.metro-fahrt { width: min(760px, 100%); display: flex; flex-direction: column; gap: 14px; }
-.metro-tunnel { position: relative; height: 190px; border-radius: 18px; overflow: hidden; background: #22252c; box-shadow: inset 0 0 0 3px rgba(255, 255, 255, .08); }
-.metro-wand {
-    position: absolute; inset: 0; display: flex; justify-content: center; padding-top: 12px; transition: background-color .5s;
-    background: linear-gradient(90deg, rgba(255, 214, 140, .95) 0 12px, transparent 12px) 0 46px / 220px 5px repeat-x,
-                linear-gradient(#2b2f37, #1b1d22);
-}
-.metro-tunnel.faehrt .metro-wand { animation: metro-licht .16s linear infinite; }
-@keyframes metro-licht { to { background-position: -220px 46px, 0 0; } }
-.metro-tunnel.halt .metro-wand { background: linear-gradient(135deg, #efe9de, #d6cdbd); }
-.metro-schild { height: fit-content; padding: 6px 18px; border-radius: 6px; background: #1f2a44; color: #fff; font: 700 20px var(--schrift-ru); opacity: 0; transition: opacity .4s; }
-.metro-tunnel.halt .metro-schild { opacity: 1; }
-.metro-zug { position: absolute; left: 0; bottom: 8px; width: 100%; height: 120px; }
-.metro-tunnel.faehrt .metro-zug { animation: metro-ruckeln .22s ease-in-out infinite alternate; }
-@keyframes metro-ruckeln { to { transform: translateY(1.5px); } }
-.metro-tunnel::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 8px; background: #8d8a86; }
-.metro-umsteigen { position: absolute; left: 50%; top: 58px; transform: translateX(-50%); padding: 5px 14px; border-radius: 99px; background: #f2c200; color: #222; font: 700 15px var(--schrift-ru); animation: rein .35s var(--feder); }
-.metro-umsteigen[hidden] { display: none; }
-.metro-ansage { min-height: 64px; display: flex; flex-direction: column; justify-content: center; gap: 2px; padding: 10px 16px; border-radius: 14px; background: rgba(251, 247, 239, .96); }
-.metro-ansage .ru { font: 700 18px var(--schrift-ru); color: var(--malachit); }
-.metro-ansage .de { font-size: 13px; color: var(--grau); }
-.metro-linie { position: relative; height: 84px; margin: 0 48px; }
-.metro-strecke { position: absolute; top: 39px; height: 6px; background: var(--linie); }
-.metro-halt { position: absolute; top: 34px; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%; background: #fff; border: 4px solid var(--linie); box-sizing: border-box; }
-.metro-halt.durch { top: 38px; width: 8px; height: 8px; margin-left: -4px; border: 0; background: rgba(255, 255, 255, .7); }
-.metro-halt span { position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%); white-space: nowrap; font: 12.5px var(--schrift-ru); color: #f3efe6; }
-.metro-halt.unten span { top: 20px; bottom: auto; }
-.metro-halt.erste span { left: -6px; transform: none; }
-.metro-halt.letzte span { left: auto; right: -6px; transform: none; }
-.metro-wagen { position: absolute; top: 26px; margin-left: -15px; font-size: 26px; line-height: 1; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, .6)); }
-.metro-fahrt .knopf-zweit { align-self: center; color: #fbf7ef; border-color: rgba(251, 247, 239, .6); }
-.metro-fahrt .knopf-zweit:hover { background: rgba(251, 247, 239, .12); }
-@media (max-width: 720px) {
-    .metro-ziel { grid-template-columns: auto 1fr; }
-    .metro-linien { grid-column: 2; }
-    .metro-linie { margin: 0 14px; }
-    .metro-halt span { font-size: 10.5px; }
-    .metro-halt:not(.wichtig) span { display: none; }     /* schmal: nur Start, Umstieg und Ziel beschriften */
-}
-@media (prefers-reduced-motion: reduce) {
-    .metro-tunnel.faehrt .metro-wand, .metro-tunnel.faehrt .metro-zug { animation: none; }
-}
 
 /* Mathe: Kreidetafel mit Aufgabe und Bildern */
 .rechen-tafel { display: flex; flex-direction: column; align-items: center; min-height: 58%; }

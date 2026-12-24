@@ -29,7 +29,8 @@ sys.path.insert(0, str(HIER))
 args = sys.argv[sys.argv.index('--') + 1:]
 NR = args[0]
 BAHNHOF = not NR.isdigit()                                      # Name statt Nummer: Bahnhof oder Küche
-WERKSTAETTEN = {'kueche_blender': 'kukhnya', 'bad_blender': 'vannaya', 'wohnzimmer_blender': 'gostinaya', 'cafe_blender': 'cafe', 'markt_blender': 'supermarket', 'schule_blender': 'shkola', 'bahnhof_blender': 'vokzal'}   # Ordner der Pläne → Modul
+WERKSTAETTEN = {'kueche_blender': 'kukhnya', 'bad_blender': 'vannaya', 'wohnzimmer_blender': 'gostinaya', 'cafe_blender': 'cafe', 'markt_blender': 'supermarket', 'schule_blender': 'shkola', 'bahnhof_blender': 'vokzal',
+                'metro_blender': 'metro', 'mode_blender': 'zhenskaya' if NR.startswith('damen') else 'muzhskaya'}   # Ordner der Pläne → Modul
 # Teile gleichen Namens (t_huelle in Küche und Bad): Ordner mit WERKSTATT=bad_blender fest wählen, sonst der erste mit <NR>.py
 ORDNER = (os.environ.get('WERKSTATT') or next((o for o in WERKSTAETTEN if (HIER.parent / o / f'{NR}.py').exists()), 'bahnhof_blender')) if BAHNHOF else None
 MODELL = HIER.parents[1] / 'module' / (WERKSTAETTEN[ORDNER] if BAHNHOF else 'poezd') / 'modell'
@@ -79,6 +80,8 @@ if BAHNHOF:
 plan = importlib.import_module(NAME)
 plan.bau()
 sag(f'{len(w.TEILE)} Teile gebaut')
+if not ENTWURF:
+    GROESSE = getattr(plan, 'GROESSE', GROESSE)              # kleine, wiederholte Teile (Metro: ein Joch) brauchen kein 2048er Lichtbild
 
 # ------------------------------------------------------------------ Materialien (zum Backen genügt die reine Farbe)
 bilder = {}
@@ -191,7 +194,16 @@ def bilder_machen():
     welt.node_tree.nodes['Background'].inputs[1].default_value = 0.8
     szene.view_settings.view_transform = 'Standard'
     if leuchten:
-        leuchten.hide_render = False
+        leuchten.hide_render = False; leuchten.visible_shadow = False   # Himmel und Kugeln schatten auch im Schaubild nicht
+    schritt = getattr(plan, 'SCHAU', 0)                         # wiederholtes Stück (Metro: ein Joch): in der Vorschau aneinanderreihen
+    if schritt:
+        if proxys:
+            proxys.hide_render = True
+        c.samples = 20; r.resolution_x, r.resolution_y = 720, 450
+        for v in (-2, -1, 1):
+            for ob in [wagen, leuchten] + [q for q in szene.objects if q.type == 'LIGHT' and abs(q.location.x) < schritt / 2]:
+                if ob:
+                    kopie = ob.copy(); szene.collection.objects.link(kopie); kopie.location.x += v * schritt
     kam = bpy.data.objects.new('k', bpy.data.cameras.new('k')); szene.collection.objects.link(kam); szene.camera = kam
     kam.data.angle = math.radians(62)
     for i, b in enumerate(blicke):
@@ -301,7 +313,7 @@ if grob:
     licht_uv.uv.foreach_set('vector', u.ravel())
     bpy.ops.object.mode_set(mode='EDIT')
     bpy.ops.mesh.select_all(action='SELECT'); bpy.ops.uv.select_all(action='SELECT')
-bpy.ops.uv.pack_islands(rotate=True, rotate_method='AXIS_ALIGNED', margin_method='ADD', margin=1.6 / 2048, shape_method='AABB')
+bpy.ops.uv.pack_islands(rotate=True, rotate_method='AXIS_ALIGNED', margin_method='ADD', margin=2.8 / GROESSE if hasattr(plan, 'GROESSE') else 1.6 / 2048, shape_method='AABB')
 bpy.ops.object.mode_set(mode='OBJECT')
 sag('Abwicklung fertig')
 
@@ -359,7 +371,23 @@ def backe():
     a = np.clip(a.reshape(GROESSE, GROESSE, 4)[..., :3], 0, None)
     sag(f'geglättet; Mittel {a.mean():.2f}, 99 % unter {np.percentile(a, 99):.2f}')
 
-    a = a * HELL                                                # Belichtung; über 1 sanft begrenzen, damit Wände am Fenster nicht ausbrennen
+    mittel = getattr(plan, 'MITTEL', 0)                         # gewünschter Median statt fester Belichtung (Metro: 13 Stationen gleich hell)
+    hell = mittel / float(np.median(a[a > 0.03])) if mittel else HELL
+    if mittel:
+        sag(f'Belichtung {hell:.2f}')
+        # Unter Rippen und Leisten ist das Lichtbild schwarz; an deren Rand liefe das als gestrichelte Linie ins Sichtbare. Den Saum des
+        # Schwarzen (4 Bildpunkte) deshalb mit dem Licht der Nachbarn füllen – was tiefer darunter liegt, sieht niemand.
+        dunkel = a.max(axis=2) < 0.05 * mittel / hell
+        for d in ((0, 1), (0, -1), (1, 0), (-1, 0)):
+            dunkel = dunkel | np.roll(a.max(axis=2) < 0.05 * mittel / hell, d, (0, 1))
+        for _ in range(4):
+            summe, zahl = np.zeros_like(a), np.zeros(dunkel.shape, np.float32)
+            for d in ((0, 1), (0, -1), (1, 0), (-1, 0), (1, 1), (1, -1), (-1, 1), (-1, -1)):
+                n = np.roll(~dunkel, d, (0, 1)); summe += np.roll(a, d, (0, 1)) * n[..., None]; zahl += n
+            neu = dunkel & (zahl > 0)
+            a[neu] = summe[neu] / zahl[neu][:, None]
+            dunkel = dunkel & ~neu
+    a = a * hell                                                # Belichtung; über 1 sanft begrenzen, damit Wände am Fenster nicht ausbrennen
     a = np.where(a > 0.6, 0.6 + (a - 0.6) / (1 + (a - 0.6) * 1.1), a)
     v = np.clip(a / LICHT_MAX, 0, 1)
     v = np.where(v <= 0.0031308, v * 12.92, 1.055 * np.power(np.maximum(v, 1e-9), 1 / 2.4) - 0.055)   # sRGB: feine Stufen im Dunkeln

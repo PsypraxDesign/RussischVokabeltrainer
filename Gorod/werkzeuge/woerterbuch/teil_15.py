@@ -155,7 +155,7 @@ _ROH = {
     "февраля": ("февра'ль", "der Februar", "Nomen m, Genitiv Sg. – 24 февраля' = am 24. Februar (Datum: Genitiv)"),
     "фильмом": ("фильм", "der Film", "Nomen m, Instrumental Sg. – с фи'льмом = mit einem Film (с + Instrumental)"),
     "фильму": ("фильм", "der Film", "Nomen m, Dativ Sg. – плака'т к фи'льму = ein Plakat zu einem Film (к + Dativ: zu, hin zu)"),
-    "флаг": ("флаг", "die Flagge", "Nomen m, Akkusativ Sg. – Akkusativ, denn was? кра'сный флаг = die rote Flagge (gleich Nominativ)"),
+    "флаг": ("флаг", "die Flagge", "Nomen m, Nominativ / Akkusativ Sg. – Akkusativ, denn was? кра'сный флаг = die rote Flagge (gleich Nominativ)"),
     "флоренского": ("Флоре'нский", "Florenski (Pawel Florenski, Priester und Gelehrter, 1937 erschossen)", "Eigenname, Genitiv Sg. m – по'мнят Флоре'нского = man erinnert sich an Florenski (Lebewesen: Akkusativ = Genitiv)"),
     "франции": ("Фра'нция", "Frankreich", "Eigenname f, Genitiv Sg. – из Фра'нции = aus Frankreich (из + Genitiv: woher?)"),
     "фронт": ("фронт", "die Front", "Nomen m, Akkusativ Sg. – на фронт = an die Front (на + Akkusativ: wohin?)"),

@@ -1,0 +1,67 @@
+/* Baustein „Fahrt“ (Metro): Zielwahl, Ansage, Linienplan */
+.tafel-kopf.metro-kopf { display: flex; flex-direction: row; justify-content: flex-start; align-items: center; gap: 14px; }
+.metro-kopf h2 { margin: 0; }
+.metro-kopf p { margin: 2px 0 0; }
+.metro-m { flex: none; width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%; background: #d52b1e; color: #fff; font: 900 28px Arial, sans-serif; }
+.metro-chip { flex: none; width: 26px; height: 26px; display: inline-grid; place-items: center; border-radius: 50%; background: var(--linie); color: #fff; font: 800 13px var(--schrift-ui); text-shadow: 0 1px 2px rgba(0, 0, 0, .45); }
+.metro-chip.gross { width: 44px; height: 44px; font-size: 21px; transition: background-color .4s; }
+.metro-chip.klein { width: 18px; height: 18px; font-size: 11px; }
+.metro-um { font-size: 12px; color: var(--grau); }
+.metro-ziele { display: grid; gap: 10px; margin: 14px 0; }
+.metro-ziel {
+    display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 4px 14px; padding: 14px 16px;
+    border: 2px solid var(--grau-hell); border-radius: 16px; background: #fff; cursor: pointer; text-align: left; font: inherit; color: var(--tinte);
+    transition: transform .2s var(--feder), border-color .2s;
+}
+.metro-ziel:hover { transform: translateY(-2px); border-color: #d52b1e; }
+.metro-icon { font-size: 30px; }
+.metro-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.metro-text .ru { font: 700 20px var(--schrift-ru); color: var(--malachit); }
+.metro-text .zusatz { font: 14px var(--schrift-ru); }
+.metro-text .de { font-size: 12.5px; color: var(--grau); }
+.metro-linien { grid-column: 2; display: flex; align-items: center; gap: 6px; }
+.metro-hinweis { color: var(--grau); }
+
+.metro-ansage { margin-top: 12px; padding: 12px 14px; border-radius: 14px; background: #fff; border-left: 5px solid #d52b1e; min-height: 74px; }
+.metro-ansage.neu { animation: metro-neu .45s var(--feder); }
+@keyframes metro-neu { from { transform: translateY(6px); opacity: .35; } }
+.metro-satz { display: flex; align-items: flex-start; gap: 8px; }
+.metro-ansage .ru { font: 700 18px/1.4 var(--schrift-ru); color: var(--malachit); }
+.metro-ansage .de { display: block; margin-top: 4px; font: 400 14px/1.4 var(--schrift-ui); color: var(--grau); }
+.metro-tat { display: flex; flex-wrap: wrap; gap: 8px; min-height: 48px; margin: 12px 0 4px; }
+.metro-tat .knopf-haupt { flex: 1 1 auto; }
+
+.metro-plan { position: relative; list-style: none; margin: 8px 0; padding: 4px 0; }
+.metro-plan li { position: relative; display: flex; align-items: center; gap: 12px; min-height: 34px; padding-left: 2px; color: var(--tinte); }
+.metro-plan li::after { content: ''; position: absolute; left: 11px; top: 50%; height: 100%; width: 6px; background: var(--weiter); z-index: 0; }
+.metro-plan li:last-child::after { display: none; }
+.metro-plan .punkt { position: relative; z-index: 1; flex: none; width: 24px; height: 24px; border-radius: 50%; background: #fff; border: 5px solid var(--linie); box-sizing: border-box; transition: transform .3s var(--feder); }
+.metro-plan .durch .punkt { width: 12px; height: 12px; margin: 0 6px; border-width: 3px; }
+.metro-plan .name { font: 700 16px var(--schrift-ru); }
+.metro-plan .durch .name { font-weight: 400; font-size: 13.5px; color: var(--grau); }
+.metro-plan .war { opacity: .55; }
+.metro-plan .hier .name { color: var(--malachit); }
+.metro-plan .hier .punkt { background: var(--linie); transform: scale(1.12); }
+.metro-plan .hier.faehrt .punkt::after { content: '🚇'; position: absolute; left: -7px; top: -5px; font-size: 20px; line-height: 1; animation: metro-hinab 1.6s ease-in-out infinite; }
+.metro-plan .kommt .name { color: #b3261e; }
+@keyframes metro-hinab { 50% { transform: translateY(13px); } }
+.metro-info { display: grid; grid-template-columns: auto 1fr; gap: 2px 8px; align-items: start; padding: 10px 14px; border-radius: 12px; background: rgba(255, 255, 255, .7); }
+.metro-info[hidden] { display: none; }
+.metro-info .ru { font: 16px/1.4 var(--schrift-ru); }
+.metro-info .de { grid-column: 2; font-size: 13px; color: var(--grau); }
+.metro-unten { margin-top: 12px; }
+.metro-los { margin: 12px 0 0; }
+/* Große Knöpfe im Raum (unten Mitte), wie „Einsteigen“ am Bahnhof */
+.metro-knoepfe { position: absolute; left: 150px; right: 16px; bottom: 22px; z-index: 7; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; pointer-events: none; }
+.metro-knopf {
+    pointer-events: auto; padding: 12px 20px; border: 0; border-radius: 14px; cursor: pointer; font: 800 16px var(--schrift-ui);
+    background: var(--papier); color: var(--malachit); box-shadow: 0 4px 0 rgba(0, 0, 0, .25), 0 12px 26px -10px rgba(0, 0, 0, .55);
+}
+.metro-knopf.haupt { background: var(--malachit); color: var(--papier); box-shadow: 0 4px 0 var(--malachit-tief), 0 12px 26px -10px rgba(0, 0, 0, .55); animation: metro-hupf 1.4s var(--feder) infinite; }
+.metro-knopf.haupt:hover { background: #2f6d63; }
+.metro-knopf .ru { font-family: var(--schrift-ru); }
+@keyframes metro-hupf { 50% { transform: translateY(-4px); } }
+.metro-knoepfe:not(:empty) ~ .ds-band { bottom: 92px; }
+.metro-vorhang { position: absolute; inset: 0; z-index: 2; background: #000; opacity: 0; pointer-events: none; transition: opacity .34s; }
+.metro-vorhang.zu { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .metro-plan .hier.faehrt .punkt::after, .metro-ansage.neu, .metro-knopf.haupt { animation: none; } }

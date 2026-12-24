@@ -316,6 +316,9 @@ begehbaren Raum (three.js). `innen.svg` bleibt Pflicht: es ist der Ersatz ohne W
   `k.hindernis`, `k.wegpunkt`, `k.grenzen`. Rückgabe: `start`, `orte` (Abteilungen), `stufen` (Standpunkt je
   Stufe), `figuren` (Kopf je Sprecher für die Sprechblase), optional `stufe(name)`, `korb(korb)`,
   `aktion(name, daten)`, `jedesBild(dt, zeit, s)`.
+- Bewegte Räume (Metro): `k.geheZu(ort, sofort)` führt oder versetzt den Besucher aus dem Bauplan heraus, `k.hindernis(…)` gibt das Hindernis
+  zurück (Türen auf/zu), `reihe(k, vorlage, lagen, hoechstens)` aus `raum3d_modell.js` stellt ein Blender-Teil mehrfach auf und verschiebt es über
+  `userData.setzeLagen`. Vorbild: `module/metro/raum3d.js`, gesteuert von der Stufe `fahrt` (`static/bausteine/metro.js`).
 - Die Bausteine merken davon nichts: `ctx.markiere/entmarkiere/blase` gehen an den Raum. Zusätzlich gibt es
   `ctx.raum3d` (nur im Raum): `einkaufen` meldet den Korb (`korb`), `schalter` beim Scannen jede Ware
   (`aktion('scannen', …)`).
@@ -444,10 +447,15 @@ begehbaren Raum (three.js). `innen.svg` bleibt Pflicht: es ist der Ersatz ohne W
   Personen, Spiegel und Ladenmöbel kommen aus der **Kleiderkammer `static/raum3d_mode.js`** (`import { mode }`, `const M = mode(k)`;
   alle Signaturen, Arten, Farben und Kosten im Kopfkommentar). Neue Kleidung oder Möbel dort ergänzen, nicht im Raum nachbauen.
   Arten und Farben müssen zu `naryad.teile` passen (Papierpuppe in `naryad.js` und 3D-Puppe zeigen dasselbe).
+  - Seit 24.12.2026 kommen Hülle, Möbel und Ware aus Blender (`werkzeuge/mode_blender/LIESMICH.md`). Die `M.*`-Aufrufe für Möbel stehen noch im Bauplan, liefern aber
+    nur Quader und Ablageplätze: `const nurMasse = merke(k)` vor dem Bauen, danach `nurMasse([was bleibt], [was sonst noch weg soll])`; `nurTeile(gruppe, pruefe)`
+    behält von einer Gruppe einzelne Teile (Vorhang der Kabine). Beides in `static/raum3d_modell.js`.
   - Personen aus `M.person` sind verschmolzen (3 Zeichenaufrufe), `zieheAn` baut sie neu; nur die Puppe blendet Teile weich ein.
   - Der Spiegel ist ein Trugbild: eine Nische, in der mit `zeige({ art, farbe, passt })` eine Figur steht (zu eng / zu weit / passend).
   - `kto`: vier der sieben Personen gibt es nur in dieser Stufe; unsichtbare Personen haben keine Klickfläche.
-  - Prüfstand 12./13.12.: Raster je 71.400 Tipps, 0 ins Leere; Hinführen Damen 25 + 31, Herren 20 + 37, alle angekommen; höchstens
+  - Prüfstand 24.12. (Blender-Fassung): Raster je 71.400 Tipps, 0 ins Leere; Hinführen vollständig; richtiges Wort (`--woerter`, `pruefPunkte()`) Damen 93 %,
+    Herren 90 %; höchstens 96 / 112 Aufrufe und rund 228.000 / 198.000 Dreiecke; Bildzeit 0,4–8 ms (1440×800, ohne Vsync, Güte 3).
+  - Alte Fassung, 12./13.12.: Raster je 71.400 Tipps, 0 ins Leere; Hinführen Damen 25 + 31, Herren 20 + 37, alle angekommen; höchstens
     128 / 135 Aufrufe und 115.000 / 107.000 Dreiecke. Bildzeit auf der GT 710 ohne Vsync (Güte 0, acht Blickrichtungen): beide Läden 5–13 ms,
     zum Vergleich Bahnhof 5–9 ms, Supermarkt 21–32 ms. Je Raum eine frische Seite; einmal wiederholen – läuft nebenher etwas anderes auf der Karte, sind die
     Werte doppelt so hoch.

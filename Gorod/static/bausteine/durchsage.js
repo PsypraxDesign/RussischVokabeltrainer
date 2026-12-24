@@ -18,11 +18,12 @@
     const RUNDE = 8;
 
     // ---------------- Gong: drei aufsteigende Glockentöne wie im Terminal ----------------
-    let tonKontext = null;
-    function gong() {
+    let eigenerKontext = null;
+    function gong(halle = false) {                               // halle: durch die Lautsprecher der Halle (static/lautsprecher.js)
         if (!Stimmen.darfTon()) return G.pause(200);
         try {
-            tonKontext = tonKontext || new (window.AudioContext || window.webkitAudioContext)();
+            const L = halle && window.Lautsprecher && Lautsprecher.bereit() ? Lautsprecher : null;
+            const tonKontext = L ? L.ctx : eigenerKontext = eigenerKontext || new (window.AudioContext || window.webkitAudioContext)();
             if (tonKontext.state === 'suspended') tonKontext.resume();
             const t0 = tonKontext.currentTime + 0.05;
             [[523.25, 0], [659.25, 0.38], [783.99, 0.76]].forEach(([hz, ab]) => {
@@ -33,7 +34,7 @@
                     g.gain.setValueAtTime(0.0001, t);
                     g.gain.exponentialRampToValueAtTime(laut, t + 0.012);
                     g.gain.exponentialRampToValueAtTime(0.0001, t + 1.7 / teil);
-                    o.connect(g).connect(tonKontext.destination);
+                    o.connect(g).connect(L ? L.eingang : tonKontext.destination);
                     o.start(t); o.stop(t + 1.8);
                 });
             });
@@ -124,7 +125,7 @@
             if (b.beiNochmal) b.beiNochmal();
             clearTimeout(wegZeit);
             b.spricht(true);
-            await Stimmen.sage(fuerStimme(jetzt.ru, ersatz), 'weiblich');
+            await Stimmen.sage(fuerStimme(jetzt.ru, ersatz), 'weiblich', { halle: b.halle });
             b.spricht(false);
         });
         ['ru', 'de'].forEach(sprache => q(`[data-tat="${sprache}"]`).addEventListener('click', (e) => {
@@ -150,11 +151,12 @@
     let laufNr = 0;
     async function spiele(a, b, opt = {}) {
         const nr = ++laufNr;
+        b.halle = !!opt.halle;                                   // auch beim Wiederholen
         b.zeige(a, opt);
         b.spricht(true);
-        await gong();
+        await gong(b.halle);
         if (nr !== laufNr || !b.offen) { b.spricht(false); return false; }
-        await Stimmen.sage(fuerStimme(a.ru, opt.stimmeErsatz), 'weiblich');
+        await Stimmen.sage(fuerStimme(a.ru, opt.stimmeErsatz), 'weiblich', { halle: b.halle });
         if (nr === laufNr) b.spricht(false);
         return nr === laufNr;
     }

@@ -43,9 +43,11 @@
         u.addEventListener('error', (e) => prot('  Browser-Stimme Fehler', e.error));
         echtSpeak(u);
     };
+    let inHalle = false;         // die laufende Ausgabe kommt aus den Lautsprechern (static/lautsprecher.js)
     const echtPlay = HTMLMediaElement.prototype.play;
     HTMLMediaElement.prototype.play = function () {
-        prot('  Audio.play', (this.src || '').slice(0, 30), '|', wer());
+        const halle = inHalle && String(this.src).startsWith('blob:') && window.Lautsprecher && Lautsprecher.leite(this, inHalle);
+        prot('  Audio.play', halle ? `(Lautsprecher ${inHalle === true ? 'halle' : inHalle})` : inHalle ? '(OHNE Lautsprecher: Ton gesperrt)' : '', (this.src || '').slice(0, 30), '|', wer());
         return echtPlay.apply(this, arguments);
     };
     prot('Seite geladen', location.pathname, 'Fenster', document.visibilityState);
@@ -114,9 +116,11 @@
         });
     }
 
-    // Spricht russischen Text. Löst auf, wenn fertig oder abgebrochen.
-    function sage(text, figur = 'erzaehler') {
+    // Spricht russischen Text. Löst auf, wenn fertig oder abgebrochen. opt.halle: Lautsprecherdurchsage mit Hall
+    function sage(text, figur = 'erzaehler', opt = {}) {
         stop();
+        inHalle = opt.halle || false;
+        if (inHalle && darfTon() && window.Lautsprecher) Lautsprecher.bereit();
         const sauber = bereinigen(text);
         if (!sauber || !darfTon()) return Promise.resolve();
         const t = aktiv = {};

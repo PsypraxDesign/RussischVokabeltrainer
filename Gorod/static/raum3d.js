@@ -212,8 +212,10 @@
         const hindernisse = [], wegpunkte = [];
         let grenzen = { x1: -10, x2: 10, z1: -10, z2: 10 };
         const hindernis = (x1, z1, x2, z2, mitSperre = 0) => {
-            hindernisse.push({ x1: Math.min(x1, x2), x2: Math.max(x1, x2), z1: Math.min(z1, z2), z2: Math.max(z1, z2) });
+            const h = { x1: Math.min(x1, x2), x2: Math.max(x1, x2), z1: Math.min(z1, z2), z2: Math.max(z1, z2) };
+            hindernisse.push(h);
             if (mitSperre) sperre(quader(x1, 0, z1, x2, mitSperre, z2));
+            return h;                                          // änderbar: Türen der Metro öffnen und schließen den Weg
         };
         const wegpunkt = (x, z) => wegpunkte.push({ x, z });
 
@@ -277,6 +279,7 @@
             THREE, G, inhalt, szene, fest, kamera, renderer, bild, stoff, netz, kiste, zylinder, instanzen, quader,
             huelle,                                           // Fläche über dem Raum – für eigene Anzeigen des Bauplans (Durchsagen)
             hotspot, ziel, zone, ding, sperre, hindernis, wegpunkt, bewege, fordere, spiegelBoden,
+            geheZu: (ort, sofort) => geheZu(ort, sofort),     // Bauplan führt oder versetzt den Besucher (Metro: einsteigen, umsteigen) – erst nach dem Aufbau
             // Klickflächen dieses Wortes bewegen sich (der Bauplan verschiebt die Quader selbst): Rahmen und Schild folgen
             beweglich: (id) => { if (spots[id]) spots[id].beweglich = true; },
             grenzen: (x1, z1, x2, z2) => { grenzen = { x1, z1, x2, z2 }; },

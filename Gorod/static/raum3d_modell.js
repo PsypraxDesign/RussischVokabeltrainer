@@ -29,9 +29,10 @@ export async function ladeModelle(basis, namen) {
     return { modelle, bilder };
 }
 
-export function stelleAuf(k, daten) {
+// geteilt: gemeinsames Fach { } für Oberflächenbilder, wenn mehrere Modelle nacheinander dieselben Bilder brauchen (Metro)
+export function stelleAuf(k, daten, geteilt = {}) {
     const { THREE, szene, renderer } = k;
-    const oberflaechen = {}, wagen = [];
+    const oberflaechen = geteilt, wagen = [];
     const aniso = Math.min(8, renderer.capabilities.getMaxAnisotropy());
     const textur = (bild) => { const t = new THREE.Texture(bild); t.colorSpace = THREE.SRGBColorSpace; t.needsUpdate = true; return t; };
     const oberflaeche = (name) => {
@@ -52,7 +53,7 @@ export function stelleAuf(k, daten) {
             Object.assign(sh.uniforms, u);
             sh.vertexShader = sh.vertexShader
                 .replace('#include <common>', '#include <common>\nvarying vec3 vOrt;\nvarying vec3 vNorm;')
-                .replace('#include <project_vertex>', '#include <project_vertex>\nvOrt = (modelMatrix * vec4(transformed, 1.0)).xyz;\nvNorm = mat3(modelMatrix) * normal;');
+                .replace('#include <project_vertex>', '#include <project_vertex>\nmat4 zurWelt = modelMatrix;\n#ifdef USE_INSTANCING\nzurWelt = modelMatrix * instanceMatrix;\n#endif\nvOrt = (zurWelt * vec4(transformed, 1.0)).xyz;\nvNorm = mat3(zurWelt) * normal;');
             sh.fragmentShader = sh.fragmentShader
                 .replace('#include <common>', '#include <common>\nuniform samplerCube tRund;\nuniform vec3 rArt;\nuniform vec3 rVon;\nuniform vec3 rBis;\nuniform vec3 rAuge;\nvarying vec3 vOrt;\nvarying vec3 vNorm;')
                 .replace('#include <opaque_fragment>', `
@@ -109,6 +110,7 @@ export function stelleAuf(k, daten) {
 
     return {
         gruppe: (name) => (wagen.find(q => q.name === name) || {}).g,
+        kasten: (name) => (wagen.find(q => q.name === name) || {}).kasten,      // Spiegelkasten (rVon, rBis, rAuge) – fährt mit, wenn sich das Modell bewegt
         // Rundumbilder aufnehmen, wenn der Raum fertig steht; augen = { wagen7: [x, y, z], … }
         // weit = Sichtweite der Aufnahme; kasten = { halle: [[x1, y1, z1], [x2, y2, z2]] } für große Räume (dann auch schärfer)
         spiegelungen(augen = {}, { weit = 40, kasten = {} } = {}) {
@@ -128,3 +130,38 @@ export function stelleAuf(k, daten) {
         },
     };
 }
+
+// Dasselbe Modell viele Male (Metro: ein Joch → Station, ein Abschnitt → Zug): neue Gruppe mit einem Zeichenaufruf je Material.
+// lagen = [Matrix4 …] in Weltmaß; die Vorlage selbst nimmt man danach aus dem Raum. netz.setzeLagen(lagen) ändert sie später.
+export function reihe(k, vorlage, lagen, hoechstens = lagen.length) {
+    const { THREE } = k, g = new THREE.Group();
+    vorlage.updateMatrix();
+    const P = vorlage.matrix.clone(), Pz = P.clone().invert(), m = new THREE.Matrix4();
+    g.userData.einzeln = true;
+    const innen = new THREE.Group(); innen.applyMatrix4(P); g.add(innen);
+    const netze = vorlage.children.map(n => {
+        const i = new THREE.InstancedMesh(n.geometry, n.material, hoechstens);
+        i.name = n.name; i.frustumCulled = false; innen.add(i);
+        return i;
+    });
+    g.userData.setzeLagen = (liste) => netze.forEach(i => {
+        i.count = Math.min(liste.length, hoechstens);
+        for (let a = 0; a < i.count; a++) i.setMatrixAt(a, m.copy(Pz).multiply(liste[a]).multiply(P));
+        i.instanceMatrix.needsUpdate = true;
+    });
+    g.userData.setzeLagen(lagen);
+    return g;
+}
+
+// Steht ein Raum aus Blender da, liefern die gezeichneten Möbel (raum3d_mode.js) nur noch ihre Maße: vorher merken, was schon im
+// Raum ist, danach alles Neue wieder herausnehmen – außer dem Genannten. Beispiel: const nurMasse = merke(k); … nurMasse([puppe.g]);
+export function merke(k) {
+    const da = new Set([...k.fest.children, ...k.szene.children]);
+    return (behalten = [], auchWeg = []) => {
+        auchWeg.forEach(n => n.removeFromParent());           // was nicht in k.fest liegt (Boden, Puppen)
+        k.fest.children.filter(n => !da.has(n) && !behalten.includes(n)).forEach(n => n.removeFromParent());
+        k.szene.children.filter(n => n.isInstancedMesh && !da.has(n)).forEach(n => n.removeFromParent());
+    };
+}
+// Von einer Gruppe nur die Teile behalten, für die pruefe(teil) gilt (Kabine: der Vorhang · Front: die Passage draußen)
+export const nurTeile = (g, pruefe) => { g.children.filter(n => !pruefe(n)).forEach(n => n.removeFromParent()); return g; };

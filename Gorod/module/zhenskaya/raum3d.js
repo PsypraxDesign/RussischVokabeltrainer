@@ -8,14 +8,22 @@
 // Sieben Personen für „Wer ist das?“ (Stufe kto): Anna, Pjotr und Katja stehen immer da, die anderen vier nur in dieser Stufe.
 // Sonderfälle: Die Puppe hat zwei Gesichter – beim Entdecken zählt ihr Rumpf als «жёлтое пла́тье» (Drumherum), sonst als манеке́н.
 
+// Seit 24.12.2026 kommen Hülle, Möbel und Ware aus Blender (werkzeuge/mode_blender/, dort LIESMICH.md: verbindliche Lagen), mit gebackenem
+// Licht. Hier stehen Klickflächen, Wege, Menschen, Puppe, Spiegel, Vorhang, Bildschirm. Die M.*-Möbel liefern nur noch ihre Maße.
+
 import { mode } from '/static/raum3d_mode.js';
+import { ladeModelle, stelleAuf, merke, nurTeile } from '/static/raum3d_modell.js';
 import { ware } from './raum3d_ware.js';
 
 const X1 = -8.5, X2 = 8.5, Z1 = -6.5, Z2 = 6.5, H = 4.6;
 const IX1 = -8.44, IX2 = 8.44, IZ1 = -6.44, IZ2 = 6.275;        // Innenseiten der Wände
 const SKX = 6.8, SKZ = 4.8, RISE = 1.7;                         // Glasdach (Oberlicht) in der Mitte der Decke
 
+let daten = null;
+export async function vorab() { daten = daten || await ladeModelle('/module/zhenskaya/modell/', ['damen_raum', 'damen_moebel']); }
+
 export default function (k) {
+    const modelle = stelleAuf(k, daten), nurMasse = merke(k);
     const { THREE, quader: Q, netz, stoff } = k;
     const M = mode(k), Wr = ware(k);
     const inhalt = k.inhalt;
@@ -36,7 +44,6 @@ export default function (k) {
 
     // ------------------------------------------------------------------ Boden, Wände, Decke, Schaufenster
     const boden = M.boden({ x1: X1, z1: Z1, x2: X2, z2: Z2, stil: 'damen' });
-    k.spiegelBoden(boden.mesh, 0.5);
     const wN = M.wand({ x1: X1, z1: Z1, x2: X2, z2: Z1, H, stil: 'damen', oeffnungen: [[14.7, 15.9, 2.3]] });
     const wE = M.wand({ x1: X2, z1: Z1, x2: X2, z2: Z2, H, stil: 'damen' });
     const wW = M.wand({ x1: X1, z1: Z2, x2: X1, z2: Z1, H, stil: 'damen' });
@@ -96,20 +103,7 @@ export default function (k) {
     const staenge = [
         { x1: -5.7, x2: -1.9, y: 1.86 }, { x1: -1.0, x2: 1.6, y: 1.72 }, { x1: 2.0, x2: 5.6, y: 1.72 },
     ];
-    staenge.forEach(s => M.stange({ x1: s.x1, z1: RZ, x2: s.x2, z2: RZ, y: s.y }));
     const nZone = (id, x1, x2, y, vonX) => Q(x1, y - 1.25, RZ - 0.34, x2, y + 0.18, RZ + 0.34);
-    // Kleider: rot lang, blau kurz (wie die Beispielsätze), dazu andere Farben
-    M.kleiderreihe('kleid', ['rot'], { x1: -5.6, x2: -4.7, y: 1.86 + 0.013, z: RZ, abstand: 0.25 });
-    M.kleiderreihe('kleid', ['blau'], { x1: -4.6, x2: -3.7, y: 1.86 + 0.013, z: RZ, abstand: 0.25, kurz: true });
-    M.kleiderreihe('kleid', ['gruen', 'violett', 'rosa', 'beige', 'schwarz'], { x1: -3.6, x2: -2.0, y: 1.86 + 0.013, z: RZ, abstand: 0.26 });
-    // Röcke: schwarz lang, rot kurz
-    M.kleiderreihe('rock', ['schwarz'], { x1: -0.95, x2: -0.15, y: 1.72 + 0.013, z: RZ, abstand: 0.25 });
-    M.kleiderreihe('rock', ['rot'], { x1: -0.05, x2: 0.75, y: 1.72 + 0.013, z: RZ, abstand: 0.25, kurz: true });
-    M.kleiderreihe('rock', ['gruen', 'grau', 'beige', 'hellblau'], { x1: 0.85, x2: 1.55, y: 1.72 + 0.013, z: RZ, abstand: 0.26 });
-    // Hosen: blau lang, schwarz eng
-    M.kleiderreihe('hose', ['blau'], { x1: 2.05, x2: 3.15, y: 1.72 + 0.013, z: RZ, abstand: 0.25 });
-    M.kleiderreihe('hose', ['schwarz'], { x1: 3.25, x2: 4.3, y: 1.72 + 0.013, z: RZ, abstand: 0.25 });
-    M.kleiderreihe('hose', ['grau', 'beige', 'braun'], { x1: 4.4, x2: 5.55, y: 1.72 + 0.013, z: RZ, abstand: 0.26 });
     hind(-5.8, IZ1, 5.7, IZ1 + 0.88);
     const hvon = (x) => [x, -3.8];
     k.hotspot('hs-plate-krasnoe', nZone('', -5.62, -4.68, 1.86), hvon(-5.1));
@@ -128,17 +122,13 @@ export default function (k) {
     zone('stoyka', Q(5.65, 1.4, IZ1, 5.8, 1.9, RZ + 0.3));
 
     // Größenschild über den Kleidern, Schilder über den Stangen
-    const razmer = M.schild('РАЗМЕРЫ   42 · 44 · 46 · 48', '#8a2a4c', { x: -4.5, y: 2.75, z: IZ1 + 0.03, w: 2.3, h: 0.34 });
-    k.hotspot('hs-razmer', Q(-5.7, 2.55, IZ1, -3.3, 2.95, IZ1 + 0.1), [-4.5, -2.0]);
-    M.schild('ПЛАТЬЯ', '#f2e6d0', { x: -3.5, y: 2.35, z: IZ1 + 0.03, w: 1.0, h: 0.26, schrift: '#8a2a4c' });
-    M.schild('ЮБКИ', '#f2e6d0', { x: 0.3, y: 2.25, z: IZ1 + 0.03, w: 0.9, h: 0.26, schrift: '#8a2a4c' });
-    M.schild('БРЮКИ', '#f2e6d0', { x: 3.8, y: 2.25, z: IZ1 + 0.03, w: 0.9, h: 0.26, schrift: '#8a2a4c' });
+    k.hotspot('hs-razmer', Q(-5.2, 2.64, IZ1, -2.8, 3.07, IZ1 + 0.1), [-4.5, -2.0]);
     // Plakate, Uhr, Bildschirm, Personaltür
-    const pl1 = Wr.plakat({ x: -1.7, y: 3.3, z: IZ1 + 0.03, w: 1.2, h: 1.65, farbe: '#e7a7b8', kleid: '#8a2a4c', text: 'ОСЕНЬ–ЗИМА', nr: 1 });
-    const pl2 = Wr.plakat({ x: 0.7, y: 3.3, z: IZ1 + 0.03, w: 1.2, h: 1.65, farbe: '#b6c7e0', kleid: '#2b5fa8', text: 'НОВИНКИ', nr: 2 });
-    const pl3 = Wr.plakat({ x: -6.6, y: 3.0, z: IZ1 + 0.03, w: 1.0, h: 1.4, farbe: '#d8c28a', kleid: '#3f7d4e', text: 'ГУМ', nr: 3 });
+    const pl1 = Wr.plakat({ x: -1.45, y: 3.05, z: IZ1 + 0.03, w: 0.95, h: 1.31, farbe: '#e7a7b8', kleid: '#8a2a4c', text: 'ОСЕНЬ–ЗИМА', nr: 1 });
+    const pl2 = Wr.plakat({ x: 0.3, y: 3.05, z: IZ1 + 0.03, w: 0.95, h: 1.31, farbe: '#b6c7e0', kleid: '#2b5fa8', text: 'НОВИНКИ', nr: 2 });
+    const pl3 = Wr.plakat({ x: -6.6, y: 2.75, z: IZ1 + 0.03, w: 0.95, h: 1.31, farbe: '#d8c28a', kleid: '#3f7d4e', text: 'ГУМ', nr: 3 });
     [pl1, pl2, pl3].forEach(p => zone('plakat', p.quader));
-    const uhr = Wr.uhr({ x: 3.8, y: 3.45, z: IZ1 + 0.03, r: 0.34 });
+    const uhr = Wr.uhr({ x: 3.8, y: 3.2, z: IZ1 + 0.03, r: 0.38 });
     zone('chasy', uhr.quader);
     const tuer = Wr.tuer({ x: 6.8, z: IZ1 + 0.03 });
     zone('dver', tuer.quader);
@@ -158,11 +148,6 @@ export default function (k) {
     const EX = IX2 - 0.3;
     M.stange({ x1: EX, z1: -5.5, x2: EX, z2: -2.0, y: 1.92 });
     const oben = 1.92 + 0.013;
-    // Zeichnung der Reihe: lokal entlang x, nach ry = −π/2 liegt sie entlang z; Mitte (EX, (a+b)/2)
-    const eRail = (arten, farben, a, b, o = {}) => M.kleiderreihe(arten, farben, { x1: EX - (b - a) / 2, x2: EX + (b - a) / 2, y: oben, z: (a + b) / 2, ry: -PI / 2, abstand: 0.25, ...o });
-    eRail('mantel', ['beige'], -5.4, -4.4);
-    eRail('jacke', ['gruen'], -4.3, -3.3);
-    eRail(['mantel', 'jacke'], ['schwarz', 'grau', 'braun', 'rosa', 'hellblau'], -3.2, -2.1, { abstand: 0.26 });
     hind(IX2 - 0.95, -5.6, IX2, -1.9);
     const eZone = (a, b) => Q(EX - 0.34, oben - 1.35, a, EX + 0.34, oben + 0.18, b);
     k.hotspot('hs-palto', eZone(-5.42, -4.38), [5.6, -4.6]);
@@ -203,20 +188,17 @@ export default function (k) {
         return { mx, mz, h: st.userData.h || 0.1, fa };
     };
     const stapel = (art, farbe, e, f, n, o = {}) => { let y = 0, a; for (let i = 0; i < n; i++) { a = ablage(art, farbe, e, f, { ...o, dy: y, ry: (i % 2 ? 0.06 : -0.04) + (o.ry || 0) }); y += a.h; } return { ...a, hoehe: y }; };
-    const regalBox = (a, e, f, hoehe) => Q(a.mx - 0.2, a.fa.y, a.mz - 0.2, a.mx + 0.2, a.fa.y + Math.max(hoehe, 0.12), a.mz + 0.2);
+    const regalBox = (a, e, f, hoehe) => Q(a.mx - 0.2, a.fa.y, a.mz - 0.37, a.mx + 0.22, a.fa.y + Math.max(hoehe, 0.28), a.mz + 0.37);
     {
         const rot = stapel('pulli', 'rot', 2, 1, 3), weiss = stapel('pulli', 'weiss', 2, 2, 3);
         k.hotspot('hs-sviter-krasnyy', regalBox(rot, 2, 1, rot.hoehe), [-5.6, 2.3]);
         k.hotspot('hs-sviter-belyy', regalBox(weiss, 2, 2, weiss.hoehe), [-5.6, 2.0]);
-        stapel('pulli', 'grau', 2, 0, 2); stapel('pulli', 'gruen', 2, 3, 2); stapel('pulli', 'hellblau', 2, 4, 2);
         const schal = stapel('schal', 'tuerkis', 1, 2, 3, { lage: 'gefaltet' });
         k.hotspot('hs-sharf', regalBox(schal, 1, 2, schal.hoehe), [-5.4, 2.0]);
         const handschuhe = ablage('handschuhe', 'violett', 1, 3, { lage: 'liegend', s: 1.5 });
         k.hotspot('hs-perchatki', regalBox(handschuhe, 1, 3, 0.1), [-5.4, 1.4]);
-        stapel('pulli', 'beige', 1, 0, 2); stapel('pulli', 'rosa', 1, 1, 2); stapel('jeans', 'blau', 1, 4, 2);
-        stapel('pulli', 'braun', 3, 1, 2);
         // Regal: Rückwand, Bretter und Pfosten – das Wort «по́лка»
-        const fx = IX1 + 0.5;
+        const fx = IX1 + 0.42;        // Tiefe wie im Modell (t_damen_moebel.py)
         k.hotspot('hs-polka', Q(IX1, 0, 0.45, IX1 + 0.12, 2.15, 4.95), [-5.4, 2.7]);
         for (let e = 0; e < 4; e++) { const fa = fach(e, 0); k.hotspot('hs-polka', Q(IX1, fa.y - 0.05, 0.45, fx, fa.y, 4.95)); }
         k.hotspot('hs-polka', Q(IX1, 2.08, 0.45, fx, 2.18, 4.95));
@@ -228,7 +210,6 @@ export default function (k) {
     {
         const rx = -3.6, rz = 0.6;
         const r = M.rundstaender(rx, rz, { y: 1.5, r: 0.46, schild: 'БЛУЗКИ' });
-        M.kleiderreihe('bluse', ['weiss', 'rosa', 'weiss', 'hellblau', 'weiss', 'beige'], { ring: { x: rx, z: rz, r: 0.46 }, y: 1.5 + 0.013, abstand: 0.32 });
         hind(rx - 0.75, rz - 0.75, rx + 0.75, rz + 0.75);
         k.hotspot('hs-bluzka', Q(rx - 0.75, 0.62, rz - 0.75, rx + 0.75, 1.72, rz + 0.75), [rx + 1.6, rz + 1.6]);
         zone('stoyka', Q(rx - 0.1, 0, rz - 0.1, rx + 0.1, 0.62, rz + 0.1));
@@ -254,8 +235,6 @@ export default function (k) {
     const sp = M.podium({ x: SX, z: SZ, w: 2.7, d: 1.1, h: 0.2, farbe: '#f8f3ea', rand: 'stein' });
     zone('podium', sp.quader);
     hind(SX - 1.45, SZ - 0.65, SX + 1.45, SZ + 0.65);
-    [[-0.9, 0.1, 0.08], [-0.45, -0.1, -0.15]].forEach(([dx, dz, ry]) => M.stueck('pumps', 'schwarz', { lage: 'stehend', x: SX + dx, y: 0.2, z: SZ + dz, ry, s: 1.3 }));
-    [[0.5, 0.08, -0.15], [0.95, -0.1, 0.2]].forEach(([dx, dz, ry]) => M.stueck('stiefel', 'braun', { lage: 'stehend', x: SX + dx, y: 0.2, z: SZ + dz, ry }));
     k.hotspot('hs-tufli', Q(SX - 1.2, 0.2, SZ - 0.38, SX - 0.15, 0.5, SZ + 0.42), [SX - 0.6, SZ + 2.4]);
     k.hotspot('hs-sapogi', Q(SX + 0.05, 0.2, SZ - 0.38, SX + 1.28, 0.78, SZ + 0.42), [SX + 0.6, SZ + 2.4]);
     const preis1 = Wr.preisschild({ x: SX - 0.6, y: 0.2, z: SZ + 0.46, ry: 0, preis: '3 900 ₽' });
@@ -266,7 +245,6 @@ export default function (k) {
     const tt = M.tisch({ x: TX, z: TZ, w: 1.0, rund: true, h: 0.82, platte: 'marmor' });
     zone('stol', tt.quader);
     hind(TX - 0.6, TZ - 0.6, TX + 0.6, TZ + 0.6);
-    [['braun', -0.2, -0.06, 0.4], ['rot', 0.16, 0.12, -0.3]].forEach(([f, dx, dz, ry]) => M.stueck('tasche', f, { lage: 'stehend', x: TX + dx, y: 0.82, z: TZ + dz, ry }));
     k.hotspot('hs-sumka', Q(TX - 0.5, 0.84, TZ - 0.5, TX + 0.5, 1.3, TZ + 0.5), [TX - 0.8, TZ + 2.4]);
     const preis2 = Wr.preisschild({ x: TX + 0.28, y: 0.84, z: TZ + 0.28, ry: -0.5, preis: '5 200 ₽' });
     zone('tsennik', preis2.quader);
@@ -312,6 +290,22 @@ export default function (k) {
         zone('tsvetok', Q(vx - 0.12, vy, vz - 0.12, vx + 0.12, vy + 0.4, vz + 0.12));
     }
     // Papiertüten neben dem Platz der Kunden
+    // ------------------------------------------------------------------ Was das Modell zusätzlich zeigt: Schilder, Schachteln, Hüte, Blumen, Wandleuchten
+    [[-3.8, 1.04], [0.3, 0.94], [3.8, 0.94]].forEach(([x, w]) => zone('vyveska', Q(x - w / 2, 2.15, IZ1 + 0.5, x + w / 2, 2.46, IZ1 + 0.64)));
+    zone('vyveska', Q(IX2 - 0.64, 2.2, -4.44, IX2 - 0.5, 2.53, -3.06));
+    [[-5.8, -4.72], [-2.95, -2.0], [-1.05, -0.55], [1.08, 1.55], [2.05, 2.45], [4.75, 5.6]].forEach(([a, b]) => zone('korobka', Q(a, 2.16, IZ1, b, 2.52, IZ1 + 0.52)));
+    zone('korobka', Q(IX2 - 0.52, 2.22, -5.5, IX2, 2.42, -4.65)); zone('korobka', Q(IX2 - 0.52, 2.22, -2.8, IX2, 2.42, -2.0));
+    [[-4.1, IZ1 + 0.26], [2.8, IZ1 + 0.3]].forEach(([x, z]) => zone('shlyapa', Q(x - 0.24, 2.16, z - 0.24, x + 0.24, 2.31, z + 0.24)));
+    [[-6.9, 'shlyapa'], [-6.2, 'korobka'], [-4.4, 'tsvetok'], [-3.4, 'shlyapa'], [3.4, 'korobka'], [4.5, 'tsvetok'], [6.9, 'shlyapa']].forEach(([x, id]) => zone(id, Q(x - 0.24, 0.7, 6.13, x + 0.24, 1.2, 6.6)));
+    [[IX2 - 0.2, -0.75], [IX2 - 0.2, 2.6], [IX1 + 0.2, 0.1], [IX1 + 0.2, 5.3]].forEach(([x, z]) => zone('lampa', Q(x - 0.2, 2.2, z - 0.2, x + 0.2, 2.5, z + 0.2)));
+    zone('tsvetok', Q(3.1, 0.99, 4.6, 3.46, 1.35, 4.95));
+    zone('tsvetok', Q(IX1 + 0.08, 1.63, 2.5, IX1 + 0.42, 2.06, 2.9));                                       // Vase im Regal
+
+    // Hülle, Möbel und Ware zeigt das Modell; aus der Kleiderkammer bleiben Puppe, Spiegel, Vorhänge, Bildschirm und die Passage draußen
+    kab.forEach(kb => nurTeile(kb.g, n => n.userData.einzeln));
+    nurTeile(front.g, n => n.position.z > 1);
+    nurMasse([puppe.g, spiegel.g, front.g, tv.g, ...kab.map(kb => kb.g)], [boden.mesh]);
+
     // ------------------------------------------------------------------ Personen
     const haare = { braun: 0x5a3a22, blond: 0xd9b55b, rot: 0xb5472a, grau: 0xbdbdbd, dunkel: 0x22180f, schwarz: 0x1a1410 };
     const person = (o) => M.person(o);
@@ -339,10 +333,14 @@ export default function (k) {
     const leute = [verk, kassierin, helfer1, helfer2], nurKto = [];
     const ZIEL_VON = { anna: [-0.6, -2.4], olga: [4.4, -1.9], lena: [3.6, 2.2], vera: [-4.4, 2.6], katya: [1.0, 3.4], ivan: [1.6, -0.1], petr: [-1.4, 2.4] };
     const imRaum = {};
+    // Die vier von „Wer ist das?“ stehen nicht im gebackenen Licht: weiche Schattenscheibe unter den Füßen
+    const fleck = k.bild('dm-schatten', 64, 64, (c) => { const g = c.createRadialGradient(32, 32, 4, 32, 32, 32); g.addColorStop(0, 'rgba(70,40,35,.5)'); g.addColorStop(1, 'rgba(70,40,35,0)'); c.clearRect(0, 0, 64, 64); c.fillStyle = g; c.fillRect(0, 0, 64, 64); });
+    const fleckMat = new THREE.MeshBasicMaterial({ map: fleck, transparent: true, depthWrite: false });
+    const schatten = (g) => { const n = new THREE.Mesh(new THREE.PlaneGeometry(0.95, 0.95), fleckMat); n.rotation.x = -PI / 2; n.position.y = 0.006; n.userData.einzeln = true; g.add(n); };
     Object.entries(PERS).forEach(([id, o]) => {
         const p = person(o);
         imRaum[id] = p; leute.push(p);
-        if (!o.immer) { nurKto.push(p); p.g.visible = false; }
+        if (!o.immer) { nurKto.push(p); p.g.visible = false; schatten(p.g); }
         const b = p.quader.clone().expandByScalar(0.06);
         k.ziel(`ziel-k-${id}`, b, ZIEL_VON[id]);
         if (o.immer) zone({ anna: 'pokupatelnitsa', petr: 'pokupatel', katya: 'devochka' }[id], b);
@@ -455,7 +453,7 @@ export default function (k) {
     // ------------------------------------------------------------------ Was der Raum dem Grundgerüst meldet
     return {
         start: { x: 0.4, z: 5.3, dreh: 0, neig: -0.04 },
-        umgebungVon: [0, 2.0, 1.0],
+        umgebungVon: [0, 2.0, 1.0], umgebungStaerke: 0.5,        // Menschen und Bewegtes passend zum gebackenen Licht
         boden: 'pol',
         orte: [
             { ru: 'Пла́тья', de: 'Kleider', x: -4.2, z: -3.0, dreh: 0.05, neig: -0.1 },
@@ -511,7 +509,13 @@ export default function (k) {
                 default: return false;
             }
         },
+        // Prüfpunkte für „kommt das richtige Wort?“ (raum_pruefen.js --woerter): sichtbare Stellen des Modells, Drumherum mit seiner id
+        pruefPunkte() {
+            return [['plate_krasnoe', -5.38, 1.4, -5.95], ['plate_krasnoe', -4.85, 1.3, -6.0], ['plate_sinee', -4.36, 1.4, -5.95], ['yubka_chernaya', -0.73, 1.2, -5.95], ['yubka_krasnaya', 0.17, 1.35, -5.95], ['bryuki_sinie', 2.27, 1.1, -5.95], ['bryuki_chernye', 3.47, 1.1, -5.95], ['palto', 7.95, 1.3, -5.1], ['kurtka', 7.95, 1.5, -4.05], ['bluzka', -3.6, 1.2, 1.1], ['bluzka', -3.1, 1.2, 0.6], ['sviter_krasnyy', -8.06, 1.28, 3.78], ['sviter_krasnyy', -8.06, 1.24, 3.4], ['sviter_belyy', -8.06, 1.28, 2.89], ['sviter_belyy', -8.06, 1.24, 2.5], ['sharf', -8.06, 0.74, 2.9], ['sharf', -8.06, 0.74, 2.5], ['perchatki', -8.2, 0.65, 1.8], ['tufli', 2.9, 0.27, -1.06], ['tufli', 3.28, 0.27, -1.0], ['sapogi', 4.26, 0.5, -1.1], ['sapogi', 4.82, 0.5, -1.08], ['sumka', 5.98, 0.95, -1.15], ['sumka', 6.36, 0.95, -1.05], ['razmer', -4.0, 2.86, -6.38], ['zerkalo', -7.95, 1.2, -2.1], ['veshalka', -6.55, 1.36, -6.34], ['zhyoltoe_plate', 0.3, 1.3, 0.35], ['vyveska', -3.8, 2.3, -5.84], ['vyveska', 3.8, 2.3, -5.84], ['vyveska', 0, 3.99, 6.2], ['plakat', -1.45, 3.05, -6.4], ['plakat', -6.6, 2.75, -6.4], ['chasy', 3.8, 3.2, -6.36], ['ekran', 8.3, 3.4, -2.8], ['korobka', -5.5, 2.27, -6.0], ['korobka', 5.52, 0.2, -0.6], ['shlyapa', -6.9, 1.06, 6.25], ['tsvetok', -7.6, 1.0, 5.6], ['tsvetok', -4.4, 1.1, 6.3], ['kreslo', 7.75, 0.7, 1.3], ['zhurnal', 6.65, 0.53, 1.3], ['lampa', -3.6, 3.5, -2.3], ['lampa', 8.25, 2.42, 2.6], ['kolonna', -5.6, 2, 5.6], ['kassa', 6.85, 0.6, 3.8], ['tsennik', 3.3, 0.33, -0.72]]
+                .map(([soll, x, y, z]) => ({ x, y, z, r: 0.12, soll: (k.inhalt.woerter.find(w => w.id === soll) || {}).hotspot || soll, was: soll }));
+        },
         ende() { tuete.removeFromParent(); },
+        fertig() { const kasten = [[X1, 0, Z1], [X2, H, Z2]]; modelle.spiegelungen({ damen_raum: [0.4, 1.6, 1.8], damen_moebel: [0.4, 1.5, 1.8] }, { weit: 40, kasten: { damen_raum: kasten, damen_moebel: kasten } }); },
         teile: { M, puppe, spiegel, kabine, kasse, kab },
     };
 }

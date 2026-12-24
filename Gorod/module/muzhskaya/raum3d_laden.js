@@ -14,8 +14,7 @@ export function huelle(k, M, C) {
     k.grenzen(INNEN.x1, INNEN.z1, INNEN.x2, INNEN.z2);
 
     // ------------------------------------------------------------------ Boden (Fischgrätparkett, spiegelt leicht)
-    const boden = M.boden({ x1: X1, z1: Z1, x2: X2, z2: Z2, stil: 'herren' });
-    k.spiegelBoden(boden.mesh, 0.34);
+    const boden = R.boden = M.boden({ x1: X1, z1: Z1, x2: X2, z2: Z2, stil: 'herren' });
 
     // ------------------------------------------------------------------ Wände: Dunkelblau mit Nussholz-Täfelung
     const TAPETE = '#4268a2';
@@ -115,9 +114,9 @@ export function huelle(k, M, C) {
         const a = M.schild('АТЕЛЬЕ', '#243a63', { x: 6.4, y: 3.05, z: INNEN.z1 + 0.03, ry: 0, w: 1.8, h: 0.5, schrift: '#f3e9cf', rahmen: 'messing' });
         k.zone('vyveska', a.quader);
         R.schildAtelier = a;
-        const r = M.schild('РАЗМЕРЫ\n46 · 48 · 50 · 52 · 54', '#f3e9cf', { x: -4.8, y: 2.75, z: INNEN.z1 + 0.03, ry: 0, w: 2.2, h: 0.62, schrift: '#243a63', rahmen: 'messing' });
+        const r = M.schild('РАЗМЕРЫ\n46 · 48 · 50 · 52 · 54', '#f3e9cf', { x: -4.8, y: 2.62, z: INNEN.z1 + 0.03, ry: 0, w: 1.8, h: 0.51, schrift: '#243a63', rahmen: 'messing' });
         R.schildRazmer = r.quader;
-        const pl = M.schild('НОВАЯ\nКОЛЛЕКЦИЯ\nОСЕНЬ – ЗИМА', '#7a1f3d', { x: INNEN.x1 + 0.03, y: 2.05, z: 1.6, ry: Math.PI / 2, w: 1.2, h: 1.6, schrift: '#f3e9cf', rahmen: 'messing' });
+        const pl = M.schild('НОВАЯ\nКОЛЛЕКЦИЯ\nОСЕНЬ – ЗИМА', '#7a1f3d', { x: INNEN.x1 + 0.03, y: 2.1, z: 1.6, ry: Math.PI / 2, w: 1.05, h: 1.4, schrift: '#f3e9cf', rahmen: 'messing' });
         k.zone('plakat', pl.quader);
     }
 
@@ -180,10 +179,10 @@ export function huelle(k, M, C) {
             if (typeof name === 'string') k.zone(name, box); else k.hotspot(name.hs, box, name.von);
         };
         const N = INNEN.z1 + 0.03, E = INNEN.x2 - 0.03, Wx = INNEN.x1 + 0.03;
-        tafel(0, -5.05, 3.45, N, 0, 1.7, 0.85, 'vyveska');
-        tafel(1, -2.4, 3.0, N, 0, 1.2, 0.6, 'vyveska');
-        tafel(2, 1.6, 2.85, N, 0, 1.5, 0.75, 'vyveska');
-        tafel(6, 1.6, 3.85, N, 0, 2.2, 1.1, 'plakat');
+        tafel(0, -5.05, 3.45, N, 0, 1.5, 0.75, 'vyveska');
+        tafel(1, -2.4, 2.75, N, 0, 1.1, 0.55, 'vyveska');
+        tafel(2, 1.6, 2.62, N, 0, 1.2, 0.6, 'vyveska');
+        tafel(6, 1.6, 3.52, N, 0, 1.7, 0.85, 'plakat');
         tafel(3, E, 3.0, 0.4, -Math.PI / 2, 1.2, 0.6, 'vyveska');
         tafel(4, E, 2.55, 3.6, -Math.PI / 2, 1.4, 0.7, { hs: 'hs-kassa', von: [5.9, 3.6] });
         tafel(5, E, 2.0, 1.9, -Math.PI / 2, 1.1, 0.55, 'plakat');
@@ -203,7 +202,7 @@ export function huelle(k, M, C) {
             c.fillStyle = '#2a2018'; c.beginPath(); c.arc(128, 128, 8, 0, 7); c.fill();
         });
         const rahmen = k.stoff(0xc9a24a, 0.3, 0.9);
-        const x = INNEN.x2 - 0.06, y = 3.75, z = 3.6;
+        const x = INNEN.x2 - 0.06, y = 3.6, z = 3.6;
         const g = new THREE.Group(); g.position.set(x, y, z); g.rotation.y = -Math.PI / 2; g.scale.setScalar(1.35); k.fest.add(g);
         const ring = k.netz(new THREE.CylinderGeometry(0.34, 0.34, 0.07, 36), rahmen, 0, 0, 0, g); ring.rotation.x = Math.PI / 2;
         const f = k.netz(new THREE.CircleGeometry(0.3, 36), new THREE.MeshStandardMaterial({ map: gesicht, roughness: 0.5 }), 0, 0, 0.038, g);

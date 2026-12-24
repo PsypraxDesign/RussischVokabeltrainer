@@ -1,0 +1,700 @@
+{
+ "entdecken_hinweis": "Du bist in der Station Охо́тный Ряд. Tippe auf den Zug, die Türen, die Rolltreppe – oder steig ein.",
+ "woerter": [
+  {
+   "id": "poezd",
+   "ru": "по́езд",
+   "de": "der Zug",
+   "genus": "m",
+   "hotspot": "hs-poezd",
+   "satz": "По́езд прибыва́ет на ста́нцию.",
+   "satz_de": "Der Zug fährt in die Station ein.",
+   "hinweis": "wohin? → Akkusativ: на ста́нцию – in die Station (Endung -ию); Mehrzahl: поезда́ (Betonung am Ende)"
+  },
+  {
+   "id": "vagon",
+   "ru": "ваго́н",
+   "de": "der Wagen",
+   "genus": "m",
+   "hotspot": "hs-vagon",
+   "satz": "Мы сиди́м в пе́рвом ваго́не.",
+   "satz_de": "Wir sitzen im ersten Wagen.",
+   "hinweis": "wo? → Präpositiv: в ваго́не – im Wagen (Endung -е); wohin? → Akkusativ: войти́ в ваго́н – in den Wagen einsteigen"
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "hotspot": "hs-dver",
+   "satz": "Осторо́жно, две́ри закрыва́ются!",
+   "satz_de": "Vorsicht, die Türen schließen!",
+   "hinweis": "две́ри – Mehrzahl; закрыва́ться – sich schließen; дверь ist weiblich, obwohl es auf -ь endet: э́та дверь"
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "hotspot": "hs-okno",
+   "satz": "Я смотрю́ в окно́.",
+   "satz_de": "Ich schaue aus dem Fenster.",
+   "hinweis": "wohin? → Akkusativ: смотре́ть в окно́ – aus dem Fenster schauen (wörtlich „in das Fenster“; sächlich, Form wie im Nominativ); Mehrzahl: о́кна"
+  },
+  {
+   "id": "sidenye",
+   "ru": "сиде́нье",
+   "de": "der Sitz",
+   "genus": "n",
+   "hotspot": "hs-sidenye",
+   "satz": "Э́то сиде́нье свобо́дно?",
+   "satz_de": "Ist dieser Sitz frei?",
+   "hinweis": "свобо́дно – frei (Kurzform, sächlich wie сиде́нье); im Alltag fragt man auch: Здесь свобо́дно? – wer einen Platz anbietet, sagt: Сади́тесь, пожа́луйста! – Setzen Sie sich bitte!"
+  },
+  {
+   "id": "poruchen",
+   "ru": "по́ручень",
+   "de": "die Haltestange",
+   "genus": "m",
+   "hotspot": "hs-poruchen",
+   "satz": "Держи́тесь за по́ручень!",
+   "satz_de": "Halten Sie sich an der Haltestange fest!",
+   "hinweis": "woran festhalten? → за + Akkusativ: держа́ться за по́ручень (männliche Sache: Form wie im Nominativ); Mehrzahl: по́ручни (das е fällt aus)"
+  },
+  {
+   "id": "skhema",
+   "ru": "схе́ма ли́нии",
+   "de": "der Linienplan",
+   "genus": "f",
+   "hotspot": "hs-skhema",
+   "satz": "На схе́ме ли́нии пять ста́нций.",
+   "satz_de": "Auf dem Linienplan sind fünf Stationen.",
+   "hinweis": "wo? → Präpositiv: на схе́ме – auf dem Plan (Endung -е); wessen? → Genitiv: ли́нии – der Linie (Endung -ии); nach пять → Genitiv Mehrzahl: ста́нций"
+  },
+  {
+   "id": "nazvanie",
+   "ru": "назва́ние ста́нции",
+   "de": "der Stationsname",
+   "genus": "n",
+   "hotspot": "hs-nazvanie",
+   "satz": "Я чита́ю назва́ние ста́нции.",
+   "satz_de": "Ich lese den Stationsnamen.",
+   "hinweis": "wessen? → Genitiv: ста́нции (Endung -ии), wörtlich „der Name der Station“; назва́ние – der Name von Dingen und Orten, bei Menschen: и́мя"
+  },
+  {
+   "id": "eskalator",
+   "ru": "эскала́тор",
+   "de": "die Rolltreppe",
+   "genus": "m",
+   "hotspot": "hs-eskalator",
+   "satz": "На эскала́торе сто́йте спра́ва!",
+   "satz_de": "Stehen Sie auf der Rolltreppe rechts!",
+   "hinweis": "wo? → Präpositiv: на эскала́торе – auf der Rolltreppe (Endung -е); in Moskau gilt: сто́йте спра́ва, проходи́те сле́ва – rechts stehen, links gehen"
+  },
+  {
+   "id": "vykhod",
+   "ru": "вы́ход",
+   "de": "der Ausgang",
+   "genus": "m",
+   "hotspot": "hs-vykhod",
+   "satz": "Где вы́ход в го́род?",
+   "satz_de": "Wo geht es hinaus in die Stadt?",
+   "hinweis": "wohin? → Akkusativ: вы́ход в го́род – Ausgang zur Straße (wörtlich „in die Stadt“); Gegenteil: вход – der Eingang"
+  },
+  {
+   "id": "tonnel",
+   "ru": "тонне́ль",
+   "de": "der Tunnel",
+   "genus": "m",
+   "hotspot": "hs-tonnel",
+   "satz": "По́езд е́дет по тонне́лю.",
+   "satz_de": "Der Zug fährt durch den Tunnel.",
+   "hinweis": "wo entlang? → по + Dativ: по тонне́лю – durch den Tunnel (Endung -ю); тонне́ль ist männlich, man hört auch тунне́ль"
+  },
+  {
+   "id": "relsy",
+   "ru": "ре́льсы",
+   "de": "die Schienen",
+   "genus": "pl",
+   "hotspot": "hs-relsy",
+   "satz": "По́езд е́дет по ре́льсам.",
+   "satz_de": "Der Zug fährt auf Schienen.",
+   "hinweis": "wo entlang? → по + Dativ: по ре́льсам – auf den Schienen (Mehrzahl, Endung -ам); eine Schiene: рельс"
+  },
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die Lampe",
+   "genus": "f",
+   "hotspot": "hs-lampa",
+   "satz": "Ла́мпы горя́т весь день.",
+   "satz_de": "Die Lampen brennen den ganzen Tag.",
+   "hinweis": "горе́ть – brennen, leuchten: ла́мпа гори́т, ла́мпы горя́т; wie lange? → Akkusativ: весь день – den ganzen Tag"
+  },
+  {
+   "id": "skameyka",
+   "ru": "скаме́йка",
+   "de": "die Bank",
+   "genus": "f",
+   "hotspot": "hs-skameyka",
+   "satz": "Дава́й ся́дем на скаме́йку.",
+   "satz_de": "Komm, wir setzen uns auf die Bank.",
+   "hinweis": "wohin? → Akkusativ: сесть на скаме́йку – sich auf die Bank setzen (Endung -у); wo? → Präpositiv: сиде́ть на скаме́йке – auf der Bank sitzen"
+  },
+  {
+   "id": "passazhir",
+   "ru": "пассажи́р",
+   "de": "der Fahrgast",
+   "genus": "m",
+   "hotspot": "hs-passazhir",
+   "satz": "Пассажи́ры ждут по́езд.",
+   "satz_de": "Die Fahrgäste warten auf den Zug.",
+   "hinweis": "auf wen oder was? → ждать mit Akkusativ, ohne Präposition: ждать по́езд – auf den Zug warten; eine Frau: пассажи́рка"
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "hotspot": "hs-chasy",
+   "satz": "Часы́ пока́зывают вре́мя.",
+   "satz_de": "Die Uhr zeigt die Zeit an.",
+   "hinweis": "часы́ gibt es nur in der Mehrzahl: часы́ пока́зывают; in der Moskauer Metro zeigt sie auch, wie lange der letzte Zug schon weg ist",
+   "de_zahl": "sg"
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "platforma",
+   "ru": "платфо́рма",
+   "de": "der Bahnsteig",
+   "genus": "f",
+   "satz": "Лю́ди стоя́т на платфо́рме.",
+   "satz_de": "Die Leute stehen auf dem Bahnsteig.",
+   "hinweis": "wo? → Präpositiv: на платфо́рме – auf dem Bahnsteig (Endung -е); am Bahnhof sagt man auch перро́н"
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Fußboden",
+   "genus": "m",
+   "satz": "Су́мка стои́т на полу́.",
+   "satz_de": "Die Tasche steht auf dem Boden.",
+   "hinweis": "wo? → Präpositiv: на полу́ – auf dem Boden (hier mit der besonderen, betonten Endung -у́)"
+  },
+  {
+   "id": "liniya",
+   "ru": "жёлтая ли́ния",
+   "de": "die gelbe Linie",
+   "genus": "f",
+   "satz": "Не заходи́те за жёлтую ли́нию!",
+   "satz_de": "Treten Sie nicht über die gelbe Linie!",
+   "hinweis": "wohin? → Akkusativ: за жёлтую ли́нию – über die gelbe Linie hinaus (Endungen -ую, -ию); die Noppen helfen Menschen, die nicht sehen"
+  },
+  {
+   "id": "kray",
+   "ru": "край платфо́рмы",
+   "de": "die Bahnsteigkante",
+   "genus": "m",
+   "satz": "Отойди́те от кра́я платфо́рмы!",
+   "satz_de": "Treten Sie von der Bahnsteigkante zurück!",
+   "hinweis": "wovon weg? → от + Genitiv: от кра́я – vom Rand weg (Endung -я); wessen? → Genitiv: платфо́рмы – des Bahnsteigs (Endung -ы)"
+  },
+  {
+   "id": "pilon",
+   "ru": "пило́н",
+   "de": "der (breite) Pfeiler",
+   "genus": "m",
+   "satz": "Ме́жду пило́нами есть прохо́ды.",
+   "satz_de": "Zwischen den Pfeilern sind Durchgänge.",
+   "hinweis": "zwischen was? → ме́жду + Instrumental: ме́жду пило́нами (Mehrzahl, Endung -ами); eine runde Säule heißt коло́нна"
+  },
+  {
+   "id": "arka",
+   "ru": "а́рка",
+   "de": "der Bogen",
+   "genus": "f",
+   "satz": "Мы идём че́рез а́рку на платфо́рму.",
+   "satz_de": "Wir gehen durch den Bogen auf den Bahnsteig.",
+   "hinweis": "wodurch? → че́рез + Akkusativ: че́рез а́рку – durch den Bogen (Endung -у)"
+  },
+  {
+   "id": "karniz",
+   "ru": "карни́з",
+   "de": "das Gesims",
+   "genus": "m",
+   "satz": "Под потолко́м идёт бе́лый карни́з.",
+   "satz_de": "Unter der Decke verläuft ein weißes Gesims.",
+   "hinweis": "wo? → под + Instrumental: под потолко́м – unter der Decke (Endung -ом); карни́з ist auch die Gardinenstange"
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke",
+   "genus": "m",
+   "satz": "Кака́я краси́вая ста́нция, како́й высо́кий потоло́к!",
+   "satz_de": "Was für eine schöne Station, was für eine hohe Decke!",
+   "hinweis": "како́й / кака́я – was für ein / eine (richtet sich nach dem Genus, hier im Nominativ); im Genitiv fällt das zweite о aus: потолка́"
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "На стене́ напи́сано назва́ние ста́нции.",
+   "satz_de": "An der Wand steht der Name der Station.",
+   "hinweis": "wo? → Präpositiv: на стене́ – an der Wand (Endung -е); напи́сано – steht geschrieben"
+  },
+  {
+   "id": "shpaly",
+   "ru": "шпа́лы",
+   "de": "die Schwellen",
+   "genus": "pl",
+   "satz": "Ре́льсы лежа́т на шпа́лах.",
+   "satz_de": "Die Schienen liegen auf den Schwellen.",
+   "hinweis": "wo? → Präpositiv: на шпа́лах – auf den Schwellen (Mehrzahl, Endung -ах); eine Schwelle: шпа́ла"
+  },
+  {
+   "id": "kontaktny_rels",
+   "ru": "конта́ктный рельс",
+   "de": "die Stromschiene",
+   "genus": "m",
+   "satz": "По конта́ктному ре́льсу идёт ток.",
+   "satz_de": "Durch die Stromschiene fließt Strom.",
+   "hinweis": "wo entlang? → по + Dativ: по конта́ктному ре́льсу – durch die Stromschiene (Endungen -ому, -у); ток – der Strom. Nie aufs Gleis steigen!"
+  },
+  {
+   "id": "fary",
+   "ru": "фа́ры",
+   "de": "die Scheinwerfer",
+   "genus": "pl",
+   "satz": "В тонне́ле видны́ фа́ры по́езда.",
+   "satz_de": "Im Tunnel sieht man die Scheinwerfer des Zuges.",
+   "hinweis": "wo? → Präpositiv: в тонне́ле (Endung -е); видны́ – sind zu sehen (Kurzform, Mehrzahl); wessen? → Genitiv: по́езда – des Zuges ( die Mehrzahl „Züge“ ist поезда́)"
+  },
+  {
+   "id": "kabina",
+   "ru": "каби́на машини́ста",
+   "de": "der Führerstand",
+   "genus": "f",
+   "satz": "Машини́ст сиди́т в каби́не.",
+   "satz_de": "Der Zugführer sitzt im Führerstand.",
+   "hinweis": "wo? → Präpositiv: в каби́не – im Führerstand (Endung -е); машини́ст fährt den Zug, води́тель das Auto"
+  },
+  {
+   "id": "krysha",
+   "ru": "кры́ша",
+   "de": "das Dach",
+   "genus": "f",
+   "satz": "Э́то кры́ша ваго́на. Она́ се́рая.",
+   "satz_de": "Das ist das Dach des Wagens. Es ist grau.",
+   "hinweis": "wessen? → Genitiv: ваго́на – des Wagens (Endung -а)"
+  },
+  {
+   "id": "porog",
+   "ru": "поро́г",
+   "de": "die Schwelle, der Einstieg",
+   "genus": "m",
+   "satz": "Осторо́жно, поро́г!",
+   "satz_de": "Vorsicht, Schwelle!",
+   "hinweis": "поро́г ist die Schwelle einer Tür; die Schwellen unter den Schienen heißen шпа́лы"
+  },
+  {
+   "id": "peregorodka",
+   "ru": "перегоро́дка",
+   "de": "die Trennwand",
+   "genus": "f",
+   "satz": "За перегоро́дкой – сиде́нья.",
+   "satz_de": "Hinter der Trennwand sind die Sitze.",
+   "hinweis": "wo? → за + Instrumental: за перегоро́дкой – hinter der Trennwand (Endung -ой)"
+  },
+  {
+   "id": "petlya",
+   "ru": "пе́тля",
+   "de": "die Halteschlaufe",
+   "genus": "f",
+   "satz": "Она́ де́ржится за пе́тлю.",
+   "satz_de": "Sie hält sich an der Schlaufe fest.",
+   "hinweis": "woran festhalten? → за + Akkusativ: держа́ться за пе́тлю – sich an der Schlaufe festhalten (Endung -ю)"
+  },
+  {
+   "id": "svet",
+   "ru": "свет",
+   "de": "das Licht",
+   "genus": "m",
+   "satz": "В ваго́не я́ркий свет.",
+   "satz_de": "Im Wagen ist helles Licht.",
+   "hinweis": "wo? → Präpositiv: в ваго́не – im Wagen (Endung -е); свет (Licht) hat hier keine Mehrzahl"
+  },
+  {
+   "id": "ventilyatsiya",
+   "ru": "вентиля́ция",
+   "de": "die Lüftung",
+   "genus": "f",
+   "satz": "Вентиля́ция рабо́тает хорошо́.",
+   "satz_de": "Die Lüftung funktioniert gut.",
+   "hinweis": "рабо́тать heißt bei Geräten „funktionieren, laufen“: Лифт не рабо́тает – der Aufzug ist außer Betrieb"
+  }
+ ],
+ "durchsagen": {
+  "ansagen": [
+   {
+    "id": "st_okhotny",
+    "st": "okhotny",
+    "ru": "Уважа́емые пассажи́ры! Вы на ста́нции «Охо́тный Ряд». Вы́ход к Кра́сной пло́щади – в конце́ за́ла.",
+    "de": "Sehr geehrte Fahrgäste! Sie sind an der Station Ochotny Rjad. Der Ausgang zum Roten Platz ist am Ende der Halle."
+   },
+   {
+    "id": "st_lubyanka",
+    "st": "lubyanka",
+    "ru": "Уважа́емые пассажи́ры! Вы на ста́нции «Лубя́нка». Вы́ход в го́род – в конце́ за́ла.",
+    "de": "Sehr geehrte Fahrgäste! Sie sind an der Station Lubjanka. Der Ausgang zur Stadt ist am Ende der Halle."
+   },
+   {
+    "id": "st_chistye",
+    "st": "chistye",
+    "ru": "Уважа́емые пассажи́ры! Вы на ста́нции «Чи́стые пруды́». Вы́ход в го́род – в конце́ за́ла.",
+    "de": "Sehr geehrte Fahrgäste! Sie sind an der Station Tschistyje Prudy. Der Ausgang zur Stadt ist am Ende der Halle."
+   },
+   {
+    "id": "st_krasnye",
+    "st": "krasnye",
+    "ru": "Уважа́емые пассажи́ры! Вы на ста́нции «Кра́сные Воро́та». Вы́ход в го́род – в конце́ за́ла.",
+    "de": "Sehr geehrte Fahrgäste! Sie sind an der Station Krasnyje Worota. Der Ausgang zur Stadt ist am Ende der Halle."
+   },
+   {
+    "id": "st_komsomol",
+    "st": "komsomol",
+    "ru": "Уважа́емые пассажи́ры! Вы на ста́нции «Комсомо́льская». Вы́ход к вокза́лам – в конце́ за́ла.",
+    "de": "Sehr geehrte Fahrgäste! Sie sind an der Station Komsomolskaja. Der Ausgang zu den Bahnhöfen ist am Ende der Halle."
+   },
+   {
+    "id": "st_revolution",
+    "st": "revolution",
+    "ru": "Уважа́емые пассажи́ры! Вы на ста́нции «Пло́щадь Револю́ции». Вы́ход к Кра́сной пло́щади – в конце́ за́ла.",
+    "de": "Sehr geehrte Fahrgäste! Sie sind an der Station Ploschtschad Rewoljuzii. Der Ausgang zum Roten Platz ist am Ende der Halle."
+   },
+   {
+    "id": "st_arbat",
+    "st": "arbat",
+    "ru": "Уважа́емые пассажи́ры! Вы на ста́нции «Арба́тская». Вы́ход в го́род – в конце́ за́ла.",
+    "de": "Sehr geehrte Fahrgäste! Sie sind an der Station Arbatskaja. Der Ausgang zur Stadt ist am Ende der Halle."
+   },
+   {
+    "id": "st_smolensk",
+    "st": "smolensk",
+    "ru": "Уважа́емые пассажи́ры! Вы на ста́нции «Смоле́нская». Вы́ход в го́род – в конце́ за́ла.",
+    "de": "Sehr geehrte Fahrgäste! Sie sind an der Station Smolenskaja. Der Ausgang zur Stadt ist am Ende der Halle."
+   },
+   {
+    "id": "st_kiev",
+    "st": "kiev",
+    "ru": "Уважа́емые пассажи́ры! Вы на ста́нции «Ки́евская». Вы́ход к Ки́евскому вокза́лу – в конце́ за́ла.",
+    "de": "Sehr geehrte Fahrgäste! Sie sind an der Station Kijewskaja. Der Ausgang zum Kiewer Bahnhof ist am Ende der Halle."
+   },
+   {
+    "id": "st_pobeda",
+    "st": "pobeda",
+    "ru": "Уважа́емые пассажи́ры! Вы на ста́нции «Парк Побе́ды». Здесь мо́жно сде́лать переса́дку на жёлтую ли́нию.",
+    "de": "Sehr geehrte Fahrgäste! Sie sind an der Station Park Pobedy. Hier kann man in die gelbe Linie umsteigen."
+   },
+   {
+    "id": "st_minsk",
+    "st": "minsk",
+    "ru": "Уважа́емые пассажи́ры! Вы на ста́нции «Ми́нская». Вы́ход в го́род – в конце́ за́ла.",
+    "de": "Sehr geehrte Fahrgäste! Sie sind an der Station Minskaja. Der Ausgang zur Stadt ist am Ende der Halle."
+   },
+   {
+    "id": "st_solntsevo",
+    "st": "solntsevo",
+    "ru": "Уважа́емые пассажи́ры! Вы на ста́нции «Со́лнцево». Вы́ход в го́род – в конце́ за́ла.",
+    "de": "Sehr geehrte Fahrgäste! Sie sind an der Station Solnzewo. Der Ausgang zur Stadt ist am Ende der Halle."
+   },
+   {
+    "id": "st_vnukovo",
+    "st": "vnukovo",
+    "ru": "Уважа́емые пассажи́ры! Вы на ста́нции «Аэропо́рт Вну́ково». Вы́ход в аэропо́рт – в конце́ за́ла.",
+    "de": "Sehr geehrte Fahrgäste! Sie sind an der Station Flughafen Wnukowo. Der Ausgang zum Flughafen ist am Ende der Halle."
+   },
+   {
+    "id": "liniya",
+    "ru": "Внима́ние! Не заходи́те за жёлтую ли́нию!",
+    "de": "Achtung! Treten Sie nicht über die gelbe Linie!"
+   },
+   {
+    "id": "veshchi",
+    "ru": "Уважа́емые пассажи́ры! Не забыва́йте свои́ ве́щи в ваго́не!",
+    "de": "Sehr geehrte Fahrgäste! Vergessen Sie Ihre Sachen nicht im Wagen!"
+   },
+   {
+    "id": "eskalator",
+    "ru": "На эскала́торе сто́йте спра́ва, проходи́те сле́ва. Держи́тесь за по́ручень!",
+    "de": "Stehen Sie auf der Rolltreppe rechts, gehen Sie links. Halten Sie sich am Handlauf fest!"
+   },
+   {
+    "id": "mesto",
+    "ru": "Уважа́емые пассажи́ры! Уступа́йте места́ пожилы́м лю́дям и пассажи́рам с детьми́.",
+    "de": "Sehr geehrte Fahrgäste! Bieten Sie älteren Menschen und Fahrgästen mit Kindern Ihren Platz an."
+   },
+   {
+    "id": "dveri",
+    "ru": "Не прислоня́йтесь к дверя́м! Э́то опа́сно.",
+    "de": "Lehnen Sie sich nicht an die Türen! Das ist gefährlich."
+   },
+   {
+    "id": "vyyti",
+    "ru": "Снача́ла да́йте пассажи́рам вы́йти из ваго́на, пото́м входи́те.",
+    "de": "Lassen Sie zuerst die Fahrgäste aus dem Wagen aussteigen, steigen Sie dann ein."
+   },
+   {
+    "id": "chasy",
+    "ru": "Моско́вское метро́ рабо́тает с полови́ны шесто́го утра́ до ча́су но́чи.",
+    "de": "Die Moskauer Metro fährt von halb sechs Uhr morgens bis ein Uhr nachts."
+   },
+   {
+    "id": "begat",
+    "ru": "Не беги́те по платфо́рме! Сле́дующий по́езд придёт че́рез две мину́ты.",
+    "de": "Laufen Sie nicht auf dem Bahnsteig! Der nächste Zug kommt in zwei Minuten."
+   },
+   {
+    "id": "sumka",
+    "ru": "Внима́ние! Вы нашли́ чужу́ю су́мку? Не тро́гайте её и позови́те сотру́дника метро́.",
+    "de": "Achtung! Haben Sie eine fremde Tasche gefunden? Fassen Sie sie nicht an und rufen Sie einen Mitarbeiter der Metro."
+   },
+   {
+    "id": "spasibo",
+    "ru": "Уважа́емые пассажи́ры! Бу́дьте внима́тельны и ве́жливы. Счастли́вого пути́!",
+    "de": "Sehr geehrte Fahrgäste! Seien Sie aufmerksam und höflich. Gute Fahrt!"
+   }
+  ]
+ },
+ "fahrt": {
+  "ziele": [
+   {
+    "id": "vokzal",
+    "richtung": "к вокза́лам",
+    "richtung_de": "zu den Bahnhöfen",
+    "ru": "Комсомо́льская",
+    "zusatz": "Ленингра́дский · Яросла́вский · Каза́нский вокза́л",
+    "zusatz_de": "Leningrader, Jaroslawler und Kasaner Bahnhof",
+    "de": "Zu den drei Bahnhöfen",
+    "icon": "🚆",
+    "ankunft": "Вы́ход к вокза́лам.",
+    "ankunft_de": "Ausgang zu den Bahnhöfen.",
+    "satz": "Я иду́ на вокза́л.",
+    "satz_de": "Ich gehe zum Bahnhof.",
+    "linien": [
+     {
+      "farbe": "#e42313",
+      "nr": 1,
+      "halte": [
+       {
+        "st": "okhotny",
+        "ru": "Охо́тный Ряд",
+        "de": "Ochotny Rjad („Wildbret-Reihe“)",
+        "info": {
+         "ru": "Э́та ста́нция рабо́тает с 1935 го́да.",
+         "de": "Diese Station ist seit 1935 in Betrieb."
+        }
+       },
+       {
+        "st": "lubyanka",
+        "ru": "Лубя́нка",
+        "de": "Lubjanka",
+        "info": {
+         "ru": "Э́та ста́нция нахо́дится в це́нтре Москвы́.",
+         "de": "Diese Station liegt im Zentrum von Moskau."
+        }
+       },
+       {
+        "st": "chistye",
+        "ru": "Чи́стые пруды́",
+        "de": "Tschistyje Prudy („Saubere Teiche“)",
+        "info": {
+         "ru": "Чи́стые пруды́ – э́то краси́вое ме́сто в Москве́. Там есть пруд.",
+         "de": "Tschistyje Prudy („Saubere Teiche“) ist ein schöner Ort in Moskau. Dort gibt es einen Teich."
+        }
+       },
+       {
+        "st": "krasnye",
+        "ru": "Кра́сные Воро́та",
+        "de": "Krasnyje Worota („Rotes Tor“)",
+        "info": {
+         "ru": "Пило́ны здесь кра́сные, как и назва́ние ста́нции.",
+         "de": "Die Pfeiler hier sind rot – wie der Name der Station."
+        }
+       },
+       {
+        "st": "komsomol",
+        "ru": "Комсомо́льская",
+        "de": "Komsomolskaja",
+        "info": {
+         "ru": "Здесь ря́дом три вокза́ла.",
+         "de": "Hier in der Nähe sind drei Bahnhöfe."
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "aeroport",
+    "richtung": "в аэропо́рт",
+    "richtung_de": "zum Flughafen",
+    "ru": "Аэропо́рт Вну́ково",
+    "zusatz": "переса́дка на ста́нции «Парк Побе́ды»",
+    "zusatz_de": "Umsteigen an der Station Park Pobedy",
+    "de": "Zum Flughafen Wnukowo",
+    "icon": "✈️",
+    "ankunft": "Вы́ход к аэропо́рту.",
+    "ankunft_de": "Ausgang zum Flughafen.",
+    "satz": "Я иду́ в аэропо́рт.",
+    "satz_de": "Ich gehe in den Flughafen.",
+    "linien": [
+     {
+      "farbe": "#0072ba",
+      "nr": 3,
+      "halte": [
+       {
+        "st": "revolution",
+        "ru": "Пло́щадь Револю́ции",
+        "de": "Ploschtschad Rewoljuzii („Platz der Revolution“)",
+        "info": {
+         "ru": "На э́той ста́нции мно́го бро́нзовых фигу́р.",
+         "de": "In dieser Station stehen viele Bronzefiguren."
+        }
+       },
+       {
+        "st": "arbat",
+        "ru": "Арба́тская",
+        "de": "Arbatskaja (am Arbat)",
+        "info": {
+         "ru": "Арба́т – э́то ста́рая у́лица в це́нтре Москвы́.",
+         "de": "Der Arbat ist eine alte Straße im Zentrum von Moskau."
+        }
+       },
+       {
+        "st": "smolensk",
+        "ru": "Смоле́нская",
+        "de": "Smolenskaja (nach Smolensk)",
+        "info": {
+         "ru": "Смоле́нск – э́то го́род на за́паде Росси́и.",
+         "de": "Smolensk ist eine Stadt im Westen Russlands."
+        }
+       },
+       {
+        "st": "kiev",
+        "ru": "Ки́евская",
+        "de": "Kijewskaja (nach Kiew)",
+        "info": {
+         "ru": "Здесь ря́дом Ки́евский вокза́л.",
+         "de": "Hier in der Nähe ist der Kiewer Bahnhof."
+        }
+       },
+       {
+        "st": "pobeda",
+        "ru": "Парк Побе́ды",
+        "de": "Park Pobedy („Siegespark“)",
+        "info": {
+         "ru": "Э́та ста́нция о́чень глубо́кая: 84 ме́тра.",
+         "de": "Diese Station liegt sehr tief: 84 Meter."
+        }
+       }
+      ]
+     },
+     {
+      "farbe": "#f2c200",
+      "nr": 8,
+      "halte": [
+       {
+        "st": "pobeda",
+        "ru": "Парк Побе́ды",
+        "de": "Park Pobedy („Siegespark“)",
+        "info": null
+       },
+       {
+        "st": "minsk",
+        "ru": "Ми́нская",
+        "de": "Minskaja (nach Minsk)",
+        "info": {
+         "ru": "Минск – э́то столи́ца Белару́си.",
+         "de": "Minsk ist die Hauptstadt von Belarus."
+        }
+       },
+       {
+        "st": null,
+        "ru": "…",
+        "de": "weitere Stationen",
+        "info": {
+         "ru": "По́езд проезжа́ет ещё не́сколько ста́нций.",
+         "de": "Der Zug fährt an noch ein paar Stationen vorbei."
+        }
+       },
+       {
+        "st": "solntsevo",
+        "ru": "Со́лнцево",
+        "de": "Solnzewo",
+        "info": {
+         "ru": "Э́та ста́нция све́тлая, как со́лнце.",
+         "de": "Diese Station ist hell wie die Sonne."
+        }
+       },
+       {
+        "st": null,
+        "ru": "…",
+        "de": "weitere Stationen",
+        "info": {
+         "ru": "По́езд проезжа́ет ещё не́сколько ста́нций.",
+         "de": "Der Zug fährt an noch ein paar Stationen vorbei."
+        }
+       },
+       {
+        "st": "vnukovo",
+        "ru": "Аэропо́рт Вну́ково",
+        "de": "Flughafen Wnukowo",
+        "info": {
+         "ru": "Э́та ста́нция рабо́тает с 2023 го́да.",
+         "de": "Diese Station ist seit 2023 in Betrieb."
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "texte": {
+   "wohin": {
+    "ru": "Куда́ вы е́дете?",
+    "de": "Wohin fahren Sie?"
+   },
+   "uebergang": {
+    "ru": "Перехо́д на ста́нцию «{st}».",
+    "de": "Übergang zur Station {st}."
+   },
+   "zug_kommt": {
+    "ru": "По́езд прибыва́ет. Отойди́те от кра́я платфо́рмы!",
+    "de": "Der Zug fährt ein. Treten Sie von der Bahnsteigkante zurück!"
+   },
+   "zug_da": {
+    "ru": "Две́ри открыва́ются. Проходи́те в ваго́н!",
+    "de": "Die Türen öffnen sich. Gehen Sie in den Wagen!"
+   },
+   "ab": {
+    "ru": "Осторо́жно, две́ри закрыва́ются! Сле́дующая ста́нция – «{st}».",
+    "de": "Vorsicht, die Türen schließen! Nächste Station: {st}."
+   },
+   "an": {
+    "ru": "Ста́нция «{st}».",
+    "de": "Station {st}."
+   },
+   "umsteigen": {
+    "ru": "Ста́нция «{st}». Переса́дка на жёлтую ли́нию.",
+    "de": "Station {st}. Umsteigen in die gelbe Linie."
+   },
+   "drueben": {
+    "ru": "Жёлтая ли́ния – на друго́й стороне́ платфо́рмы.",
+    "de": "Die gelbe Linie ist auf der anderen Seite des Bahnsteigs."
+   }
+  }
+ }
+}
