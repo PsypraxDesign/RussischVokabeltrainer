@@ -595,6 +595,10 @@ regel("v_wochentag", rf"(?:в|(?<vo>во))\s+(?<np>{WOCHENTAG})", "в + Wochenta
 regel("v_wochentag_praep", r"(?:в|во)\s+(?<np>понедельнике|вторнике|среде|четверге|пятнице|субботе)", "Wann? в + Wochentag im Akkusativ",
       "Auf die Frage „wann?“ steht beim Wochentag в + Akkusativ: в понеде́льник, во вто́рник, в четве́рг, в сре́ду.\n"
       "Der Präpositiv ({np}) passt hier nicht – er antwortet auf „wo?“.")
+regel("v_monat", r"в\s+(?<np>январе|феврале|марте|апреле|мае|июне|июле|августе|сентябре|октябре|ноябре|декабре)", "в + Monat im Präpositiv (wann?)",
+      "Auf die Frage „wann?“ steht beim Monat в + Präpositiv, Endung immer -е: янва́рь → в январе́, май → в ма́е.\nHier: {L}",
+      ueb="im {de.np}", de={"np": {"январе": "Januar", "феврале": "Februar", "марте": "März", "апреле": "April", "мае": "Mai", "июне": "Juni", "июле": "Juli",
+                                   "августе": "August", "сентябре": "September", "октябре": "Oktober", "ноябре": "November", "декабре": "Dezember"}})
 regel("v_roditelyah", r"в\s+родителях", "bei den Eltern = у + Genitiv",
       "„Bei jemandem“ heißt у + Genitiv: у роди́телей = bei den Eltern. в heißt „in“ – в роди́телях wäre „in den Eltern“.")
 regel("odnu_storonu", r"в\s+(?<zahl>одну|один|одна|одно)\s+(?:сторону|сторона|сторон)", "в одну́ сто́рону = nur hin",
@@ -749,7 +753,7 @@ regel("s_gen", rf"(?:с|(?<so>со))\s+{np('(?:а|я|ы|и|ого|его)')}", "
       "\n?so: со statt с vor schwer sprechbaren Anfängen (со второ́го, со стола́).")
 
 GEN_PRAEP = {
-    "из": "из + Genitiv = aus (woher?): из Москвы́, из Берли́на. Gegenstück zu в: в Москву́ (hin) → из Москвы́ (zurück).",
+    "из": "из + Genitiv = aus (woher?): из Москвы́, из Берли́на. Gegenstück zu в: в Москву́ (hin) → из Москвы́ (zurück). Auch beim Material (woraus?): из мра́мора = aus Marmor.",
     "от": "от + Genitiv = von (jemandem / von einem Ort weg): пода́рок от ма́мы. Zur Lage: сле́ва от вас = links von Ihnen, спра́ва от колбасы́ = rechts von der Wurst (auch Pronomen stehen im Genitiv: от меня́, от вас).",
     "до": "до + Genitiv = bis (zu): биле́т до Москвы́ = Fahrkarte nach (bis) Moskau.",
     "у": "у + Genitiv = bei, an: у дру́га (beim Freund), у вхо́да (am Eingang), у стены́ (an der Wand). Mit есть heißt es „haben“: у ба́бушки есть … = Oma hat …",
@@ -794,7 +798,7 @@ regel("za_instr", rf"за\s+(?:(?<pron>ним|ними)|{np('(?:ом|ем|ой|�
 regel("za_akk", rf"за\s+{np()}", "за + Akkusativ",
       "за mit dem Akkusativ: „für“ (спаси́бо за поку́пку) oder „an … (fassen)“: де́дка за ре́пку = der Großvater (packt) die Rübe. Mit einer Zeitangabe bedeutet за „so lange vorher“: за час до Каза́ни = eine Stunde vor Kasan.\n"
       "Auf die Frage „wohin?“ auch „hinter etwas / über eine Grenze“: за жёлтую ли́нию (über die gelbe Linie hinaus), сесть за па́рту (sich an das Pult setzen).\n"
-      "Wörter auf -а/-я bekommen -у/-ю – auch männliche wie де́дка: ре́пка → за ре́пку, ба́бка → за ба́бку, де́дка → за де́дку.\nHier: {L}")
+      "Wörter auf -а/-я bekommen -у/-ю – auch männliche wie де́дка: ре́пка → за ре́пку, ба́бка → за ба́бку, де́дка → за де́дку. Sachen in der Mehrzahl bleiben, wie sie sind: держа́ться за пери́ла (sich am Geländer festhalten).\nHier: {L}")
 for p, de in (("под", "unter"), ("над", "über"), ("пе́ред", "vor"), ("ме́жду", "zwischen")):
     regel(f"{flach(p)}_instr", rf"{flach(p)}\s+{np()}", f"{p} + Instrumental (wo?)",
           f"{p} = {de}. Auf die Frage „wo?“ steht der Instrumental: -ом/-ем (m, n), -ой/-ей (f, auf -ь: -ью), Plural -ами/-ями.\n"
@@ -945,6 +949,9 @@ regel("po_fut", wahl("пойду", "пойдёшь", "пойдёт", "пойдё
                 "пойдём": "wir werden gehen", "пойдёте": "ihr werdet / Sie werden gehen", "пойдут": "sie werden gehen",
                 "поеду": "ich werde fahren", "поедешь": "du wirst fahren", "поедет": "er/sie wird fahren",
                 "поедем": "wir werden fahren", "поедете": "ihr werdet / Sie werden fahren", "поедут": "sie werden fahren"}})
+regel("poehali_ausruf", r"Поехали(?=!)", "Пое́хали! = Los geht's!",
+      "Wörtlich „wir sind losgefahren“, als Ausruf aber die Aufforderung zum Aufbruch: Пое́хали! = Los geht's! Auf geht's! Zu Fuß: Пошли́! = Gehen wir!",
+      ueb="Los geht's!", gross=True)
 regel("po_praet", wahl("пошёл", "пошла", "пошли", "поехал", "поехала", "поехали"),
       "пошёл / пое́хал – ist losgegangen / losgefahren",
       "Vollendet: Der Aufbruch ist passiert, die Person ist (noch) dort und nicht zurück. Её нет до́ма, она́ пошла́ в шко́лу = sie ist in die Schule gegangen.\n"
@@ -1031,7 +1038,8 @@ regel("bylo", wahl("было", "был", "была", "были"), "Vergangenheit
       ueb="{de.0}", de={"0": {"было": "war", "был": "war", "была": "war", "были": "waren"}})
 regel("budete", wahl("будете", "будешь", "буду", "будет", "будем", "будут"), "Zukunft von быть",
       "бу́ду, бу́дешь, бу́дет … = werde, wirst, wird. Mit einem unvollendeten Infinitiv: Zukunft – Вы бу́дете плати́ть ка́ртой? = Werden Sie mit Karte zahlen?\n"
-      "Beim Anbieten höflich: Чай бу́дете? = Möchten Sie Tee? (wörtlich „Werden Sie Tee (haben)?“). Beim Rechnen: Ско́лько бу́дет …? = Wie viel ist …?")
+      "Beim Anbieten höflich: Чай бу́дете? = Möchten Sie Tee? (wörtlich „Werden Sie Tee (haben)?“). Beim Rechnen: Ско́лько бу́дет …? = Wie viel ist …?\n"
+      "Ohne Infinitiv heißt es einfach „wird sein, findet statt“: Ле́кция бу́дет в аудито́рии = Die Vorlesung findet im Hörsaal statt.")
 regel("hotet", "(?<w>" + wahl("хочу", "хочешь", "хочет", "хотим", "хотите", "хотят", "хотел бы", "хотела бы", "хотел", "хотела") + ")"
       + r"(?:\s+(?<inf>[\p{L}]+(?:ть|ти|чь)(?:ся)?)(?![\p{L}]))?",
       "хоте́ть = wollen (unregelmäßig)",
@@ -1087,7 +1095,7 @@ regel("imeni", r"имени\s+[\p{L}-]+", "и́мени + Genitiv = benannt nach
       "и́мени … = „namens …“, benannt nach einer Person: МГУ и́мени Ломоно́сова = Moskauer Universität, benannt nach Lomonossow.\n"
       "Der Name steht im Genitiv: Ломоно́сов → Ломоно́сова, Пу́шкин → Пу́шкина.")
 # Раско́льникова / Карама́зова stehen in der Literatur als Genitiv/Akkusativ eines Mannes
-regel("familienname_f", r"(?!(?:Раскольникова|Карамазова)(?![\p{L}]))[А-Я][\p{L}]{2,}(?:ова|ева)", "Familienname, weiblich",
+regel("familienname_f", r"(?!(?:Раскольникова|Карамазова|Ломоносова|Менделеева)(?![\p{L}]))[А-Я][\p{L}]{2,}(?:ова|ева)", "Familienname, weiblich",
       "Frauen tragen die weibliche Form des Familiennamens: Во́лков → Во́лкова, Петро́в → Петро́ва, Кузнецо́в → Кузнецо́ва.",
       gross=True)
 KEINWORT = r"(?!(?:и|или|а|но|в|во|на|с|со|по|из|до|у|к|за|о|не|это|как|что|мало|много|нет|тоже|очень|можно|нельзя|надо|нужно)(?![\p{L}]))"

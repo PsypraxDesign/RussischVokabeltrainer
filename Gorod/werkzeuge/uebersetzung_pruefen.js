@@ -24,6 +24,7 @@
 //   woerter[].ru / umgebung[].ru / menue[].ru / raeume[].ru, auftrag.ziele.*.ru – Namen von Dingen: haben `de`
 //                                                          (Wortkarte zeigt die Übersetzung), sonst Fund wie oben
 //   hinweis                                                – deutscher Erklärtext mit eingestreuten russischen Beispielen
+//   teile[].erkl                                           – Erklärung zu einem Satzstück (Fernsehen), deutsch mit russischen Formen
 //   .akk                                                   – Wortform im Akkusativ, wird in einen Satz mit `muster_de` eingesetzt
 //   .posten, .liste_satz                                   – Kassenzettel-Zeilen (Waren stehen mit `de` in `liste[]` des Einkaufszettels)
 //                                                          und der vorgelesene ganze Zettel; beide erscheinen nicht als antippbarer Satz
@@ -51,7 +52,7 @@ const woerter = (s) => (s.match(/[А-Яа-яЁё́]+/g) || []).length;
 // Anzeigetafeln und Bildbeschriftungen (siehe oben)
 const TAFEL = /\.status$|\.kasus\.aufgaben\[\]\.anzeige\.|\.status\.|\.fluege\[\]|\.zuege\[\]\.ziel$|\.bild\.zeit$|\.bild\.ziel\.schild$/;
 // Felder, die keine übersetzungspflichtigen Sätze sind (Begründung im Kopf)
-const AUSNAHME_PFAD = /\.hinweis$|\.akk$|\.posten(\[\]\.ru)?$|\.liste_satz$|\.p\.[^.]+$|^\.?einkaufen_text|\.grammatik\.[^.]+\.titel$|\.bilet\.ziel$|\.name$|\.autor$/;
+const AUSNAHME_PFAD = /\.hinweis$|\.teile\[\]\.erkl$|\.akk$|\.posten(\[\]\.ru)?$|\.liste_satz$|\.p\.[^.]+$|^\.?einkaufen_text|\.grammatik\.[^.]+\.titel$|\.bilet\.ziel$|\.name$|\.autor$/;
 
 const STUNDE = /^\d+-й уро́к$/;   // Stundenzähler der Schule
 

@@ -5,7 +5,10 @@
 //            пя́том этаже́“ (wo, Präp.) → Taste drücken, der Aufzug fährt
 //   sehen  – der Aufzug hält, „На како́м мы этаже́?“ → Form wählen
 //   falle  – „im 3. Stock“ (deutsch gezählt) → на четвёртом этаже́
-// Optional aus inhalt.json: etagen { stockwerke, bewohner[] {ru, de} }.
+// Optional aus inhalt.json: etagen { stockwerke, bewohner[] {ru, de} } – oder ziele[] {n, ru, de, …} mit fester Etage
+// („Библиоте́ка нахо́дится на второ́м этаже́“, dazu verb, verb_de) und falle {frage, loesung, loesung_de}: Universität.
+// Kann der 3D-Raum Aufzug fahren (aktion('aufzug') → true, module/vysotka/raum3d.js), steht man in der Kabine;
+// sonst legt sich das gezeichnete Hochhaus über das Bild.
 
 (function () {
     const SEKUNDEN_JE_ETAGE = 0.32;
@@ -77,18 +80,20 @@
             const cfg = ctx.inhalt.etagen || {};
             const max = Math.min(cfg.stockwerke || 12, 20);
             const bewohner = cfg.bewohner || BEWOHNER;
-            const H = 46;
+            const H = 46, VERB = cfg.verb || 'живёт', VERB_DE = cfg.verb_de || 'wohnt';
+            const FALLE = cfg.falle || { frage: 'Familie {name} wohnt {ort}.', loesung: 'Они́ живу́т', loesung_de: 'Sie wohnen' };
+            const raum = ctx.raum3d && ctx.raum3d.aktion('aufzug', cfg) ? ctx.raum3d : null;
             let laufend = true, deck, i, richtig, fehler, hilfe, gesperrt, aktuell = 1, fahrt = 0;
 
             // ---------- Bühne über dem Bild ----------
             const lage = document.createElement('div');
-            lage.className = 'aufzug-buehne';
+            lage.className = 'aufzug-buehne' + (raum ? ' im-raum' : '');
             const reihen = [];
             for (let r = Math.ceil(max / 3) - 1; r >= 0; r--) {
                 for (let c = 1; c <= 3; c++) { const n = r * 3 + c; if (n <= max) reihen.push(n); }
             }
             lage.innerHTML = `
-              ${hochhausSvg(max)}
+              ${raum ? '' : hochhausSvg(max)}
               <div class="aufzug-panel gesperrt" id="panel">
                 <div class="aufzug-anzeige"><span id="pfeil"></span><span id="anzeige">1</span></div>
                 <div class="aufzug-tasten">${reihen.map(n => `<button class="taste" data-etage="${n}">${n}</button>`).join('')}</div>
@@ -96,21 +101,25 @@
               </div>`;
             ctx.buehne.appendChild(lage);
             const kabine = lage.querySelector('#kabine');
+            const tuer = (auf) => { if (raum) return raum.aktion('tuer', auf); kabine.classList.toggle('offen', auf); return null; };
             const panel = lage.querySelector('#panel');
 
+            let gezeigt = [];
             function anzeigen(n, pfeil) {
                 lage.querySelector('#anzeige').textContent = n;
                 lage.querySelector('#pfeil').textContent = pfeil || '';
+                if (raum && (n !== gezeigt[0] || pfeil !== gezeigt[1])) { gezeigt = [n, pfeil]; raum.aktion('anzeige', { n, pfeil: pfeil || '' }); }
                 lage.querySelectorAll('.etage-nr').forEach(e => e.classList.toggle('jetzt', Number(e.dataset.etage) === n));
             }
             anzeigen(1);
 
             // Kabine zur Etage fahren; Anzeige zählt mit, Gong, Türen auf
-            function fahre(ziel) {
+            async function fahre(ziel) {
                 const token = ++fahrt;
                 const start = aktuell, weg = Math.abs(ziel - start);
-                kabine.classList.remove('offen');
-                if (!weg) { kabine.classList.add('offen'); return Promise.resolve(); }
+                if (!weg) return tuer(true);
+                await tuer(false);
+                if (token !== fahrt || !laufend) return undefined;
                 const dauer = weg * SEKUNDEN_JE_ETAGE * 1000 + 400;
                 const pfeil = ziel > start ? '▲' : '▼';
                 return new Promise(fertig => {
@@ -120,10 +129,10 @@
                         const t = Math.min(1, (jetzt - t0) / dauer);
                         const e = t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
                         const pos = start + (ziel - start) * e;
-                        kabine.style.transform = `translateY(${-(pos - 1) * H}px)`;
+                        if (!raum) kabine.style.transform = `translateY(${-(pos - 1) * H}px)`;
                         anzeigen(Math.round(pos), t < 1 ? pfeil : '');
                         if (t < 1) requestAnimationFrame(schritt);
-                        else { aktuell = ziel; gong(); kabine.classList.add('offen'); fertig(); }
+                        else { aktuell = ziel; gong(); if (raum) raum.aktion('etage', ziel); Promise.resolve(tuer(true)).then(fertig); }
                     }
                     requestAnimationFrame(schritt);
                 });
@@ -150,6 +159,7 @@
               <div id="danach"></div>`;
             const q = (s) => ctx.tafel.querySelector(s);
 
+            const deutschNach = (n) => (n === 1 ? 'im Erdgeschoss' : `im ${n - 1}. Stock`);      // russische Etage → deutsche Zählung
             function zufallEtage(ohne) {
                 let n;
                 do { n = 1 + Math.floor(Math.random() * max); } while (ohne.includes(n));
@@ -161,9 +171,10 @@
                 let vorher = aktuell;
                 deck = typen.map(typ => {
                     if (typ === 'falle') return { typ, deutsch: Math.floor(Math.random() * Math.min(9, max - 2)) };
-                    const n = zufallEtage([vorher]);
+                    const orte = typ === 'hoerenPraep' && cfg.ziele ? G.mischen(cfg.ziele.filter(z => z.n !== vorher && z.n <= max)) : [];
+                    const n = orte.length ? orte[0].n : zufallEtage([vorher]);
                     vorher = n;
-                    return { typ, n };
+                    return { typ, n, wer: orte[0] };
                 });
                 i = 0; richtig = 0;
                 q('#danach').innerHTML = '';
@@ -178,7 +189,7 @@
                 }
                 if (a.typ === 'hoerenPraep') {
                     a.wer = a.wer || bewohner[Math.floor(Math.random() * bewohner.length)];
-                    return { ru: `${a.wer.ru} живёт на ${Z.ordinal(a.n, 'praep')} этаже́. Пое́хали!`, de: `${a.wer.de} wohnt in der ${a.n}. Etage. Los geht's!`, stimme: 'erzaehler' };
+                    return { ru: `${a.wer.ru} ${VERB} на ${Z.ordinal(a.n, 'praep')} этаже́. Пое́хали!`, de: `${a.wer.de} ${VERB_DE} in der ${a.n}. Etage. Los geht's!`, stimme: 'erzaehler' };
                 }
                 if (a.typ === 'sehen') return { ru: 'На како́м мы этаже́?', de: 'Auf welcher Etage sind wir?', stimme: 'erzaehler' };
                 return { ru: '', de: '', stimme: 'erzaehler' };
@@ -200,7 +211,7 @@
                     q('#frage-de').textContent = 'Hör zu – wohin geht die Fahrt?';
                     q('#tasten-hinweis').hidden = false;
                     panel.classList.remove('gesperrt');
-                    kabine.classList.add('offen');
+                    tuer(true);
                     ctx.sage(t.ru, t.stimme);
                 } else if (a.typ === 'sehen') {
                     q('#tasten-hinweis').hidden = true;
@@ -214,23 +225,23 @@
                     q('#frage-de').textContent = 'Schau auf die Anzeige.';
                     ctx.sage(t.ru);
                     optionen(a, [
-                        { text: `на ${Z.ordinal(a.n, 'praep')} этаже́`, richtig: true },
-                        { text: `на ${Z.ordinal(a.n)} эта́ж`, art: 'akk' },
+                        { text: `на ${Z.ordinal(a.n, 'praep')} этаже́`, de: `in der ${a.n}. Etage`, richtig: true },
+                        { text: `на ${Z.ordinal(a.n)} эта́ж`, de: `in die ${a.n}. Etage (wohin?)`, art: 'akk' },
                         ...G.mischen([a.n - 1, a.n + 1].filter(m => m >= 1 && m <= max)).slice(0, 2)
-                            .map(m => ({ text: `на ${Z.ordinal(m, 'praep')} этаже́`, art: 'andere', m }))
+                            .map(m => ({ text: `на ${Z.ordinal(m, 'praep')} этаже́`, de: `in der ${m}. Etage`, art: 'andere', m }))
                     ].slice(0, 4));
                 } else {
                     q('#tasten-hinweis').hidden = true;
                     panel.classList.add('gesperrt');
                     a.familie = a.familie || FAMILIEN[Math.floor(Math.random() * FAMILIEN.length)];
                     G.gramZu(q('#frage-ru'));
-                    q('#frage-ru').textContent = `Familie ${a.familie} wohnt ${a.deutsch === 0 ? 'im Erdgeschoss' : `im ${a.deutsch}. Stock`}.`;
+                    q('#frage-ru').textContent = FALLE.frage.replace('{name}', a.familie).replace('{ort}', a.deutsch === 0 ? 'im Erdgeschoss' : `im ${a.deutsch}. Stock`);
                     q('#frage-de').textContent = 'So zählt man in Deutschland. Wie sagt man das auf Russisch?';
                     const r = a.deutsch + 1;
                     const falsche = [];
-                    if (a.deutsch >= 1) falsche.push({ text: `на ${Z.ordinal(a.deutsch, 'praep')} этаже́`, art: 'falle' });
-                    falsche.push({ text: `на ${Z.ordinal(r)} эта́ж`, art: 'akk' });
-                    falsche.push({ text: `на ${Z.ordinal(r + 1, 'praep')} этаже́`, art: 'andere', m: r + 1 });
+                    if (a.deutsch >= 1) falsche.push({ text: `на ${Z.ordinal(a.deutsch, 'praep')} этаже́`, de: deutschNach(a.deutsch), art: 'falle' });
+                    falsche.push({ text: `на ${Z.ordinal(r)} эта́ж`, de: `${deutschNach(r).replace('im ', r === 1 ? 'ins ' : 'in den ')} (wohin?)`, art: 'akk' });
+                    falsche.push({ text: `на ${Z.ordinal(r + 1, 'praep')} этаже́`, de: deutschNach(r + 1), art: 'andere', m: r + 1 });
                     optionen(a, [{ text: `на ${Z.ordinal(r, 'praep')} этаже́`, richtig: true }, ...falsche].slice(0, 4));
                 }
             }
@@ -249,12 +260,12 @@
             }
 
             // ---------- Antworten ----------
-            async function richtigGeloest(satz, satzDe) {
+            async function richtigGeloest(satz, satzDe, dazu) {
                 gesperrt = true;
                 if (fehler === 0 && !hilfe) richtig++;
                 const rm = q('#rueckmeldung');
                 rm.className = 'rueckmeldung gut';
-                rm.innerHTML = `✓ <strong></strong><br><span class="klein">${G.esc(satzDe)}</span>`;
+                rm.innerHTML = `✓ <strong></strong><br><span class="klein">${G.esc(satzDe)}</span>${dazu ? `<br><span class="klein">${G.esc(dazu)}</span>` : ''}`;
                 G.satz(rm.querySelector('strong'), satz, { box: G.gramBox(rm), de: satzDe });
                 ctx.sage(satz);
                 q('#danach').innerHTML = `<button class="knopf-haupt" id="weiter">${i + 1 < deck.length ? 'Weiter' : 'Ergebnis'} <span>→</span></button>`;
@@ -307,8 +318,8 @@
                         await fahre(r);
                         gesperrt = false;
                         if (!laufend) return;
-                        richtigGeloest(`Они́ живу́т на ${Z.ordinal(r, 'praep')} этаже́.`,
-                            `Deutsch ${a.deutsch === 0 ? 'Erdgeschoss' : a.deutsch + '. Stock'} = russisch ${Z.ordinal(r)} эта́ж.`);
+                        richtigGeloest(`${FALLE.loesung} на ${Z.ordinal(r, 'praep')} этаже́.`,
+                            `${FALLE.loesung_de} ${a.deutsch === 0 ? 'im Erdgeschoss' : `im ${a.deutsch}. Stock`}.`, `Deutsch ${a.deutsch === 0 ? 'Erdgeschoss' : a.deutsch + '. Stock'} = russisch ${Z.ordinal(r)} эта́ж.`);
                     } else {
                         richtigGeloest(`Мы на ${Z.ordinal(a.n, 'praep')} этаже́.`, `Wir sind in der ${a.n}. Etage.`);
                     }
@@ -319,18 +330,15 @@
                 knopf.disabled = true;
                 rm.className = 'rueckmeldung schlecht';
                 const ziel = a.typ === 'falle' ? a.deutsch + 1 : a.n;
-                const richtigForm = `<strong>на ${G.esc(Z.ordinal(ziel, 'praep'))} этаже́</strong>`;
-                if (o.art === 'akk') {
-                    rm.innerHTML = `„${G.esc(ohneBetonung(o.text))}“ heißt „wohin?“ (Akkusativ) – so sagt man es im Aufzug zum Hinfahren. ` +
-                        `Hier fragt <strong>Где?</strong> nach dem Ort: Präpositiv ${richtigForm}.`;
-                } else if (o.art === 'falle') {
-                    rm.innerHTML = `Das ist die deutsche Zählung. In Russland ist das Erdgeschoss schon <strong>пе́рвый эта́ж</strong> – ` +
-                        `also eins mehr: ${richtigForm}.`;
-                } else {
-                    rm.innerHTML = a.typ === 'falle'
-                        ? `Eins zu viel – zum deutschen Stock zählt man genau eins dazu: ${richtigForm}.`
-                        : `„${G.esc(ohneBetonung(o.text))}“ ist die ${o.m}. Etage – schau auf die Anzeige im Aufzug.`;
-                }
+                const richtigForm = `на ${Z.ordinal(ziel, 'praep')} этаже́`;
+                const grund = o.art === 'akk'
+                    ? `Das heißt „wohin?“ (Akkusativ) – so sagt man es im Aufzug zum Hinfahren. Hier fragt Где? nach dem Ort: Präpositiv ${richtigForm}.`
+                    : o.art === 'falle'
+                        ? `Das ist die deutsche Zählung. In Russland ist das Erdgeschoss schon пе́рвый эта́ж – also eins mehr: ${richtigForm}.`
+                        : a.typ === 'falle'
+                            ? `Eins zu viel – zum deutschen Stock zählt man genau eins dazu: ${richtigForm}.`
+                            : 'Schau auf die Anzeige im Aufzug.';
+                rm.innerHTML = G.hinweisHtml(grund, o.text, o.de);
             }
 
             // ---------- Übersetzung (zählt als Hilfe) ----------

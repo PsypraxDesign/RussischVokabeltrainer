@@ -545,7 +545,29 @@
       "stimme": "weiblich",
       "ru": "Здра́вствуйте, де́ти! Сего́дня мы чита́ем.",
       "de": "Guten Tag, Kinder! Heute lesen wir.",
-      "info": "„Здра́вствуйте“ ist der höfliche Gruß und auch der Gruß an mehrere Personen. Das erste „в“ spricht man nicht mit: [sdrástwujtje]."
+      "info": "„Здра́вствуйте“ ist der höfliche Gruß und auch der Gruß an mehrere Personen. Das erste „в“ spricht man nicht mit: [sdrástwujtje].",
+      "teile": [
+       {
+        "ru": "Здра́вствуйте",
+        "de": "guten Tag",
+        "erkl": "höflicher Gruß, auch an mehrere; wörtlich „seid gesund“"
+       },
+       {
+        "ru": "де́ти",
+        "de": "Kinder",
+        "erkl": "Anrede; Mehrzahl von ребёнок (Kind)"
+       },
+       {
+        "ru": "Сего́дня",
+        "de": "heute",
+        "erkl": "gesprochen „сево́дня“"
+       },
+       {
+        "ru": "мы чита́ем",
+        "de": "lesen wir",
+        "erkl": "von чита́ть; zu мы (wir) gehört die Endung -ем"
+       }
+      ]
      },
      {
       "id": "freunde",
@@ -556,7 +578,24 @@
       "stimme": "weiblich",
       "ru": "«А», «ка», «эм», «о», «тэ» — на́ши друзья́.",
       "de": "„А“, „К“, „М“, „О“, „Т“ sind unsere Freunde.",
-      "info": "Gesprochen werden die Namen der Buchstaben А, К, М, О, Т. Sie sehen aus wie im Deutschen und klingen (betont) auch so. Im Russischen steht hier kein „sind“, sondern ein Gedankenstrich."
+      "info": "Gesprochen werden die Namen der Buchstaben А, К, М, О, Т. Sie sehen aus wie im Deutschen und klingen (betont) auch so. Im Russischen steht hier kein „sind“, sondern ein Gedankenstrich.",
+      "teile": [
+       {
+        "ru": "«А», «ка», «эм», «о», «тэ»",
+        "de": "„А“, „К“, „М“, „О“, „Т“",
+        "erkl": "die Namen der Buchstaben; sie ändern ihre Form nie"
+       },
+       {
+        "ru": "на́ши",
+        "de": "unsere",
+        "erkl": "Mehrzahl von наш, passend zu друзья́"
+       },
+       {
+        "ru": "друзья́",
+        "de": "Freunde",
+        "erkl": "Nominativ Plural, hinter dem Gedankenstrich („sind“); Einzahl: друг"
+       }
+      ]
      },
      {
       "id": "we",
@@ -567,7 +606,29 @@
       "stimme": "weiblich",
       "ru": "Э́то не «бэ», э́то бу́ква «вэ».",
       "de": "Das ist kein „B“, das ist der Buchstabe „We“.",
-      "info": "В klingt wie das deutsche W in „Wasser“. Das russische B heißt Б."
+      "info": "В klingt wie das deutsche W in „Wasser“. Das russische B heißt Б.",
+      "teile": [
+       {
+        "ru": "Э́то",
+        "de": "das ist",
+        "erkl": "ein Wort für „ist“ braucht das Russische hier nicht"
+       },
+       {
+        "ru": "не «бэ»",
+        "de": "kein „B“",
+        "erkl": "не verneint das Wort direkt danach; бэ ist der Name des Buchstabens Б"
+       },
+       {
+        "ru": "э́то",
+        "de": "das ist",
+        "erkl": "jetzt folgt, was richtig ist"
+       },
+       {
+        "ru": "бу́ква «вэ»",
+        "de": "der Buchstabe „We“",
+        "erkl": "Nominativ, denn nach э́то steht die Grundform; вэ ist der Name von В"
+       }
+      ]
      },
      {
       "id": "ha",
@@ -578,7 +639,24 @@
       "stimme": "maennlich",
       "ru": "Я зна́ю! Э́то бу́ква «ха»!",
       "de": "Ich weiß es! Das ist der Buchstabe „Ha“!",
-      "info": "Mischa irrt sich: Н sieht aus wie ein lateinisches H, ist aber keins."
+      "info": "Mischa irrt sich: Н sieht aus wie ein lateinisches H, ist aber keins.",
+      "teile": [
+       {
+        "ru": "Я зна́ю",
+        "de": "ich weiß es",
+        "erkl": "von знать (wissen); zu я (ich) gehört die Endung -ю"
+       },
+       {
+        "ru": "Э́то",
+        "de": "das ist",
+        "erkl": "ohne Wort für „ist“"
+       },
+       {
+        "ru": "бу́ква «ха»",
+        "de": "der Buchstabe „Ha“",
+        "erkl": "Nominativ nach э́то; ха heißt eigentlich der Buchstabe Х"
+       }
+      ]
      },
      {
       "id": "en",
@@ -589,7 +667,39 @@
       "stimme": "weiblich",
       "ru": "Нет, Ми́ша. Э́то «эн», как в сло́ве «нос».",
       "de": "Nein, Mischa. Das ist „En“, wie im Wort „нос“ (Nase).",
-      "info": "Н klingt wie das deutsche N. „В сло́ве“ = im Wort."
+      "info": "Н klingt wie das deutsche N. „В сло́ве“ = im Wort.",
+      "teile": [
+       {
+        "ru": "Нет",
+        "de": "nein",
+        "erkl": "Antwort auf etwas Falsches"
+       },
+       {
+        "ru": "Ми́ша",
+        "de": "Mischa",
+        "erkl": "Anrede mit Namen; Kurzform von Михаи́л"
+       },
+       {
+        "ru": "Э́то «эн»",
+        "de": "das ist „En“",
+        "erkl": "эн ist der Name des Buchstabens Н"
+       },
+       {
+        "ru": "как",
+        "de": "wie",
+        "erkl": "leitet den Vergleich ein"
+       },
+       {
+        "ru": "в сло́ве",
+        "de": "im Wort",
+        "erkl": "Präpositiv, denn wo?: сло́во → в сло́ве"
+       },
+       {
+        "ru": "«нос»",
+        "de": "„нос“ (Nase)",
+        "erkl": "bleibt in der Grundform, weil es nur als Name des Wortes genannt wird"
+       }
+      ]
      },
      {
       "id": "er",
@@ -600,7 +710,24 @@
       "stimme": "weiblich",
       "ru": "А э́то «эр» и «эс»!",
       "de": "Und das sind „Er“ und „Es“!",
-      "info": "Р ist ein gerolltes R (kein P), С ist ein scharfes S wie in „Haus“ (kein Z und kein K)."
+      "info": "Р ist ein gerolltes R (kein P), С ist ein scharfes S wie in „Haus“ (kein Z und kein K).",
+      "teile": [
+       {
+        "ru": "А",
+        "de": "und",
+        "erkl": "leitet zu den nächsten Buchstaben über"
+       },
+       {
+        "ru": "э́то",
+        "de": "das sind",
+        "erkl": "э́то bleibt auch bei zwei Dingen gleich, „sind“ entfällt"
+       },
+       {
+        "ru": "«эр» и «эс»",
+        "de": "„Er“ und „Es“",
+        "erkl": "die Namen der Buchstaben Р und С; и = und"
+       }
+      ]
      },
      {
       "id": "ux",
@@ -611,7 +738,24 @@
       "stimme": "weiblich",
       "ru": "Э́то «у», а э́то «ха».",
       "de": "Das ist „U“, und das ist „Cha“.",
-      "info": "Die Buchstaben У und Х. У klingt wie das deutsche U (kein Y). Х heißt „ха“ und klingt wie das ch in „Bach“ (kein X)."
+      "info": "Die Buchstaben У und Х. У klingt wie das deutsche U (kein Y). Х heißt „ха“ und klingt wie das ch in „Bach“ (kein X).",
+      "teile": [
+       {
+        "ru": "Э́то «у»",
+        "de": "das ist „U“",
+        "erkl": "ohne Wort für „ist“; у ist der Buchstabe У"
+       },
+       {
+        "ru": "а",
+        "de": "und",
+        "erkl": "stellt den zweiten Buchstaben daneben"
+       },
+       {
+        "ru": "э́то «ха»",
+        "de": "das ist „Cha“",
+        "erkl": "ха ist der Name des Buchstabens Х"
+       }
+      ]
      },
      {
       "id": "glasnye",
@@ -622,7 +766,19 @@
       "stimme": "weiblich",
       "ru": "А, О, У, Э, Ы, И — гла́сные.",
       "de": "А, О, У, Э, Ы, И sind Selbstlaute.",
-      "info": "„Гла́сные“ = Selbstlaute (Vokale). Russisch hat zehn Vokalbuchstaben: а, о, у, э, ы und я, ё, ю, е, и."
+      "info": "„Гла́сные“ = Selbstlaute (Vokale). Russisch hat zehn Vokalbuchstaben: а, о, у, э, ы und я, ё, ю, е, и.",
+      "teile": [
+       {
+        "ru": "А, О, У, Э, Ы, И",
+        "de": "А, О, У, Э, Ы, И",
+        "erkl": "sechs Vokalbuchstaben"
+       },
+       {
+        "ru": "гла́сные",
+        "de": "sind Selbstlaute",
+        "erkl": "Nominativ Plural hinter dem Gedankenstrich; eigentlich ein Adjektiv: гла́сный (зву́к) = „tönender Laut“"
+       }
+      ]
      },
      {
       "id": "soglasnye",
@@ -633,7 +789,19 @@
       "stimme": "weiblich",
       "ru": "«Эм», «эн», «ка», «тэ» — согла́сные.",
       "de": "„М“, „Н“, „К“, „Т“ sind Mitlaute.",
-      "info": "„Согла́сные“ = Mitlaute (Konsonanten). Es gibt 21. Dazu kommen ь und ъ, die keinen eigenen Laut haben: zusammen 33 Buchstaben."
+      "info": "„Согла́сные“ = Mitlaute (Konsonanten). Es gibt 21. Dazu kommen ь und ъ, die keinen eigenen Laut haben: zusammen 33 Buchstaben.",
+      "teile": [
+       {
+        "ru": "«Эм», «эн», «ка», «тэ»",
+        "de": "„М“, „Н“, „К“, „Т“",
+        "erkl": "die Namen der Buchstaben"
+       },
+       {
+        "ru": "согла́сные",
+        "de": "sind Mitlaute",
+        "erkl": "Nominativ Plural hinter dem Gedankenstrich; Einzahl: согла́сный"
+       }
+      ]
      },
      {
       "id": "mama",
@@ -644,7 +812,19 @@
       "stimme": "maennlich",
       "ru": "Ма… ма… Ма́ма!",
       "de": "Ma… ma… Mama!",
-      "info": "Erst Silbe für Silbe, dann als ganzes Wort. Die Betonung liegt auf der ersten Silbe: ма́ма."
+      "info": "Erst Silbe für Silbe, dann als ganzes Wort. Die Betonung liegt auf der ersten Silbe: ма́ма.",
+      "teile": [
+       {
+        "ru": "Ма… ма…",
+        "de": "Ma… ma…",
+        "erkl": "die Silben einzeln, wie beim Lesenlernen"
+       },
+       {
+        "ru": "Ма́ма",
+        "de": "Mama",
+        "erkl": "jetzt das ganze Wort, Grundform"
+       }
+      ]
      },
      {
       "id": "schule",
@@ -655,7 +835,19 @@
       "stimme": "weiblich",
       "ru": "«Ша», «ка», «о», «эл», «а». Шко́ла!",
       "de": "„Sch“, „k“, „o“, „l“, „a“. Schule!",
-      "info": "Anja nennt die Buchstaben bei ihren Namen: ша, ка, о, эл, а. Ш klingt wie das deutsche „sch“, Л ist das L. Betont ist das О: шко́ла."
+      "info": "Anja nennt die Buchstaben bei ihren Namen: ша, ка, о, эл, а. Ш klingt wie das deutsche „sch“, Л ist das L. Betont ist das О: шко́ла.",
+      "teile": [
+       {
+        "ru": "«Ша», «ка», «о», «эл», «а»",
+        "de": "„Sch“, „k“, „o“, „l“, „a“",
+        "erkl": "die Buchstaben Ш, К, О, Л, А bei ihren Namen"
+       },
+       {
+        "ru": "Шко́ла",
+        "de": "Schule",
+        "erkl": "Nominativ, die Grundform; das Wort ist weiblich (-а)"
+       }
+      ]
      },
      {
       "id": "okno",
@@ -666,7 +858,34 @@
       "stimme": "weiblich",
       "ru": "Мы пи́шем «окно́», а говори́м «акно́».",
       "de": "Wir schreiben „окно́“, aber wir sagen „акно́“.",
-      "info": "Nur ein betontes „о“ klingt wie O. Unbetontes „о“ klingt wie ein kurzes A (weiter weg von der Betonung noch undeutlicher). „Окно́“ = Fenster."
+      "info": "Nur ein betontes „о“ klingt wie O. Unbetontes „о“ klingt wie ein kurzes A (weiter weg von der Betonung noch undeutlicher). „Окно́“ = Fenster.",
+      "teile": [
+       {
+        "ru": "Мы пи́шем",
+        "de": "wir schreiben",
+        "erkl": "von писа́ть; с wird zu ш (пишу́, пи́шем), zu мы gehört -ем"
+       },
+       {
+        "ru": "«окно́»",
+        "de": "„окно́“ (Fenster)",
+        "erkl": "so wird das Wort geschrieben"
+       },
+       {
+        "ru": "а",
+        "de": "aber",
+        "erkl": "stellt Schreiben und Sprechen gegenüber"
+       },
+       {
+        "ru": "говори́м",
+        "de": "wir sagen",
+        "erkl": "von говори́ть; zu мы gehört hier -им, мы steht schon vorne"
+       },
+       {
+        "ru": "«акно́»",
+        "de": "„акно́“",
+        "erkl": "so klingt es: unbetontes о wie a"
+       }
+      ]
      },
      {
       "id": "sobaka",
@@ -677,7 +896,24 @@
       "stimme": "maennlich",
       "ru": "Зна́чит, моя́ соба́ка — «саба́ка»?",
       "de": "Also ist mein Hund ein „Sabaka“?",
-      "info": "„Соба́ка“ (Hund): Das erste „о“ ist unbetont und klingt deshalb wie A."
+      "info": "„Соба́ка“ (Hund): Das erste „о“ ist unbetont und klingt deshalb wie A.",
+      "teile": [
+       {
+        "ru": "Зна́чит",
+        "de": "also, das heißt",
+        "erkl": "wörtlich „es bedeutet“, von зна́чить"
+       },
+       {
+        "ru": "моя́ соба́ка",
+        "de": "mein Hund",
+        "erkl": "Nominativ; соба́ка ist weiblich (-а), darum моя́"
+       },
+       {
+        "ru": "«саба́ка»",
+        "de": "ein „Sabaka“",
+        "erkl": "so hört es sich an; geschrieben wird es so nicht"
+       }
+      ]
      },
      {
       "id": "molodcy",
@@ -688,7 +924,39 @@
       "stimme": "weiblich",
       "ru": "Да! Но пи́шем «соба́ка», с «о». Молодцы́!",
       "de": "Ja! Aber wir schreiben „соба́ка“, mit „о“. Gut gemacht!",
-      "info": "Schreiben und Sprechen sind hier verschieden. „Молодцы́“ lobt mehrere Kinder."
+      "info": "Schreiben und Sprechen sind hier verschieden. „Молодцы́“ lobt mehrere Kinder.",
+      "teile": [
+       {
+        "ru": "Да",
+        "de": "ja",
+        "erkl": "Zustimmung"
+       },
+       {
+        "ru": "Но",
+        "de": "aber",
+        "erkl": "jetzt kommt die Einschränkung"
+       },
+       {
+        "ru": "пи́шем",
+        "de": "wir schreiben",
+        "erkl": "von писа́ть; das мы darf hier fehlen, die Endung -ем zeigt es"
+       },
+       {
+        "ru": "«соба́ка»",
+        "de": "„соба́ка“ (Hund)",
+        "erkl": "die richtige Schreibweise"
+       },
+       {
+        "ru": "с «о»",
+        "de": "mit „о“",
+        "erkl": "с = „mit“ (Instrumental); der Buchstabenname о ändert sich nicht"
+       },
+       {
+        "ru": "Молодцы́",
+        "de": "gut gemacht",
+        "erkl": "Lob an mehrere; Einzahl: молоде́ц"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -820,7 +1088,29 @@
       "stimme": "weiblich",
       "ru": "Здра́вствуйте, де́ти! Сего́дня мы счита́ем.",
       "de": "Guten Tag, Kinder! Heute zählen wir.",
-      "info": "„Здра́вствуйте“ = Guten Tag (höflich oder an mehrere gerichtet). „Счита́ть“ = zählen, rechnen."
+      "info": "„Здра́вствуйте“ = Guten Tag (höflich oder an mehrere gerichtet). „Счита́ть“ = zählen, rechnen.",
+      "teile": [
+       {
+        "ru": "Здра́вствуйте",
+        "de": "guten Tag",
+        "erkl": "höflicher Gruß, auch an mehrere"
+       },
+       {
+        "ru": "де́ти",
+        "de": "Kinder",
+        "erkl": "Anrede; Mehrzahl von ребёнок"
+       },
+       {
+        "ru": "Сего́дня",
+        "de": "heute",
+        "erkl": "gesprochen „сево́дня“"
+       },
+       {
+        "ru": "мы счита́ем",
+        "de": "zählen wir",
+        "erkl": "von счита́ть; zu мы gehört die Endung -ем"
+       }
+      ]
      },
      {
       "id": "eins",
@@ -831,7 +1121,24 @@
       "stimme": "weiblich",
       "ru": "Счита́йте со мной: оди́н, два, три, четы́ре, пять.",
       "de": "Zählt mit mir: eins, zwei, drei, vier, fünf.",
-      "info": "Sprich laut mit! „Счита́йте“ ist die Aufforderung an mehrere. „Со мной“ = mit mir."
+      "info": "Sprich laut mit! „Счита́йте“ ist die Aufforderung an mehrere. „Со мной“ = mit mir.",
+      "teile": [
+       {
+        "ru": "Счита́йте",
+        "de": "zählt",
+        "erkl": "Aufforderung an mehrere („ihr“), von счита́ть"
+       },
+       {
+        "ru": "со мной",
+        "de": "mit mir",
+        "erkl": "Instrumental, denn с = „mit“: я → мной; vor мн- wird с zu со"
+       },
+       {
+        "ru": "оди́н, два, три, четы́ре, пять",
+        "de": "eins, zwei, drei, vier, fünf",
+        "erkl": "Zahlen beim Zählen, ohne Ding dahinter"
+       }
+      ]
      },
      {
       "id": "sechs",
@@ -842,7 +1149,14 @@
       "stimme": "maennlich",
       "ru": "Шесть, семь, во́семь, де́вять, де́сять!",
       "de": "Sechs, sieben, acht, neun, zehn!",
-      "info": "Das „ь“ am Ende (шесть, семь, во́семь, де́вять, де́сять) wird nicht gesprochen – es macht nur den Laut davor weich."
+      "info": "Das „ь“ am Ende (шесть, семь, во́семь, де́вять, де́сять) wird nicht gesprochen – es macht nur den Laut davor weich.",
+      "teile": [
+       {
+        "ru": "Шесть, семь, во́семь, де́вять, де́сять",
+        "de": "sechs, sieben, acht, neun, zehn",
+        "erkl": "alle fünf enden auf das weiche Zeichen ь"
+       }
+      ]
      },
      {
       "id": "ball1",
@@ -853,7 +1167,24 @@
       "stimme": "weiblich",
       "ru": "Вот мяч. Э́то оди́н мяч.",
       "de": "Hier ist ein Ball. Das ist ein Ball.",
-      "info": "Nach „оди́н“ steht der Nominativ (Grundform): оди́н мяч. Bei weiblichen Wörtern heißt es „одна́“, bei sächlichen „одно́“."
+      "info": "Nach „оди́н“ steht der Nominativ (Grundform): оди́н мяч. Bei weiblichen Wörtern heißt es „одна́“, bei sächlichen „одно́“.",
+      "teile": [
+       {
+        "ru": "Вот мяч",
+        "de": "hier ist ein Ball",
+        "erkl": "вот zeigt auf etwas; мяч steht in der Grundform"
+       },
+       {
+        "ru": "Э́то",
+        "de": "das ist",
+        "erkl": "ohne Wort für „ist“"
+       },
+       {
+        "ru": "оди́н мяч",
+        "de": "ein Ball",
+        "erkl": "Nominativ, denn nach оди́н bleibt die Grundform; мяч ist männlich, darum оди́н"
+       }
+      ]
      },
      {
       "id": "ball2",
@@ -864,7 +1195,24 @@
       "stimme": "weiblich",
       "ru": "А э́то два мяча́!",
       "de": "Und das sind zwei Bälle!",
-      "info": "Nach 2, 3 und 4 steht der Genitiv Singular: два мяча́. Die Endung ist „-а“ und wird hier betont."
+      "info": "Nach 2, 3 und 4 steht der Genitiv Singular: два мяча́. Die Endung ist „-а“ und wird hier betont.",
+      "teile": [
+       {
+        "ru": "А",
+        "de": "und",
+        "erkl": "führt das Zählen weiter"
+       },
+       {
+        "ru": "э́то",
+        "de": "das sind",
+        "erkl": "э́то bleibt auch bei Mehrzahl gleich"
+       },
+       {
+        "ru": "два мяча́",
+        "de": "zwei Bälle",
+        "erkl": "Genitiv Singular, denn so verlangt es два: мяч → мяча́"
+       }
+      ]
      },
      {
       "id": "ball34",
@@ -875,7 +1223,19 @@
       "stimme": "weiblich",
       "ru": "Три мяча́, четы́ре мяча́.",
       "de": "Drei Bälle, vier Bälle.",
-      "info": "Auch nach 3 und 4: Genitiv Singular, weil die Zahl den Fall bestimmt – also „мяча́“."
+      "info": "Auch nach 3 und 4: Genitiv Singular, weil die Zahl den Fall bestimmt – also „мяча́“.",
+      "teile": [
+       {
+        "ru": "Три мяча́",
+        "de": "drei Bälle",
+        "erkl": "Genitiv Singular nach три: мяч → мяча́"
+       },
+       {
+        "ru": "четы́ре мяча́",
+        "de": "vier Bälle",
+        "erkl": "auch nach четы́ре Genitiv Singular"
+       }
+      ]
      },
      {
       "id": "frage",
@@ -886,7 +1246,29 @@
       "stimme": "weiblich",
       "ru": "Пе́тя, ско́лько здесь мяче́й?",
       "de": "Petja, wie viele Bälle sind hier?",
-      "info": "„Ско́лько“ (wie viel?) verlangt den Genitiv; bei Zählbarem den Plural: ско́лько мяче́й."
+      "info": "„Ско́лько“ (wie viel?) verlangt den Genitiv; bei Zählbarem den Plural: ско́лько мяче́й.",
+      "teile": [
+       {
+        "ru": "Пе́тя",
+        "de": "Petja",
+        "erkl": "Anrede; Kurzform von Пётр"
+       },
+       {
+        "ru": "ско́лько",
+        "de": "wie viele",
+        "erkl": "Fragewort; danach steht der Genitiv"
+       },
+       {
+        "ru": "здесь",
+        "de": "hier",
+        "erkl": "Ort (wo?)"
+       },
+       {
+        "ru": "мяче́й",
+        "de": "Bälle",
+        "erkl": "Genitiv Plural, denn so verlangt es ско́лько: мяч → мяче́й"
+       }
+      ]
      },
      {
       "id": "irrtum",
@@ -897,7 +1279,19 @@
       "stimme": "maennlich",
       "ru": "Пять мяча́!",
       "de": "Fünf Bälle! (mit Fehler)",
-      "info": "Fast richtig: Die Zahl stimmt, aber ab 5 braucht man eine andere Form."
+      "info": "Fast richtig: Die Zahl stimmt, aber ab 5 braucht man eine andere Form.",
+      "teile": [
+       {
+        "ru": "Пять",
+        "de": "fünf",
+        "erkl": "die Zahl stimmt"
+       },
+       {
+        "ru": "мяча́",
+        "de": "Bälle (falsche Form)",
+        "erkl": "falsch: мяча́ passt nur nach 2, 3, 4; nach пять braucht man den Genitiv Plural мяче́й"
+       }
+      ]
      },
      {
       "id": "richtig",
@@ -908,7 +1302,24 @@
       "stimme": "weiblich",
       "ru": "Почти́, Пе́тя! Пять мяче́й.",
       "de": "Fast, Petja! Fünf Bälle.",
-      "info": "Ab 5 steht der Genitiv Plural: пять мяче́й. Nach „ч“ ist die Endung „-ей“."
+      "info": "Ab 5 steht der Genitiv Plural: пять мяче́й. Nach „ч“ ist die Endung „-ей“.",
+      "teile": [
+       {
+        "ru": "Почти́",
+        "de": "fast",
+        "erkl": "freundliche Korrektur"
+       },
+       {
+        "ru": "Пе́тя",
+        "de": "Petja",
+        "erkl": "Anrede"
+       },
+       {
+        "ru": "Пять мяче́й",
+        "de": "fünf Bälle",
+        "erkl": "Genitiv Plural, denn so verlangt es пять: мяч → мяче́й"
+       }
+      ]
      },
      {
       "id": "verstanden",
@@ -919,7 +1330,19 @@
       "stimme": "maennlich",
       "ru": "Пять мяче́й. Я по́нял!",
       "de": "Fünf Bälle. Ich habe verstanden!",
-      "info": "Ein Junge sagt „я по́нял“, ein Mädchen „я поняла́“."
+      "info": "Ein Junge sagt „я по́нял“, ein Mädchen „я поняла́“.",
+      "teile": [
+       {
+        "ru": "Пять мяче́й",
+        "de": "fünf Bälle",
+        "erkl": "Petja wiederholt richtig: nach пять der Genitiv Plural"
+       },
+       {
+        "ru": "Я по́нял",
+        "de": "ich habe verstanden",
+        "erkl": "Vergangenheit von поня́ть (vollendet: jetzt ist es klar); männliche Form"
+       }
+      ]
      },
      {
       "id": "regel",
@@ -930,7 +1353,24 @@
       "stimme": "weiblich",
       "ru": "Оди́н мяч, два мяча́, пять мяче́й.",
       "de": "Ein Ball, zwei Bälle, fünf Bälle.",
-      "info": "Merke: 1 → Nominativ Singular; 2, 3, 4 → Genitiv Singular; 5 bis 20 → Genitiv Plural."
+      "info": "Merke: 1 → Nominativ Singular; 2, 3, 4 → Genitiv Singular; 5 bis 20 → Genitiv Plural.",
+      "teile": [
+       {
+        "ru": "Оди́н мяч",
+        "de": "ein Ball",
+        "erkl": "nach оди́н der Nominativ Singular"
+       },
+       {
+        "ru": "два мяча́",
+        "de": "zwei Bälle",
+        "erkl": "nach два der Genitiv Singular"
+       },
+       {
+        "ru": "пять мяче́й",
+        "de": "fünf Bälle",
+        "erkl": "nach пять der Genitiv Plural"
+       }
+      ]
      },
      {
       "id": "apfelfrage",
@@ -941,7 +1381,29 @@
       "stimme": "weiblich",
       "ru": "А́ня, ско́лько здесь я́блок?",
       "de": "Anja, wie viele Äpfel sind hier?",
-      "info": "„Я́блоко“ (Apfel) ist sächlich. Genitiv Plural ohne Endung: я́блок."
+      "info": "„Я́блоко“ (Apfel) ist sächlich. Genitiv Plural ohne Endung: я́блок.",
+      "teile": [
+       {
+        "ru": "А́ня",
+        "de": "Anja",
+        "erkl": "Anrede; Kurzform von А́нна"
+       },
+       {
+        "ru": "ско́лько",
+        "de": "wie viele",
+        "erkl": "Fragewort; danach steht der Genitiv"
+       },
+       {
+        "ru": "здесь",
+        "de": "hier",
+        "erkl": "Ort (wo?)"
+       },
+       {
+        "ru": "я́блок",
+        "de": "Äpfel",
+        "erkl": "Genitiv Plural, denn so verlangt es ско́лько: я́блоко → я́блок"
+       }
+      ]
      },
      {
       "id": "apfel",
@@ -952,7 +1414,14 @@
       "stimme": "weiblich",
       "ru": "Шесть я́блок!",
       "de": "Sechs Äpfel!",
-      "info": "6 gehört zu „ab 5“: Genitiv Plural – шесть я́блок (aber: два я́блока)."
+      "info": "6 gehört zu „ab 5“: Genitiv Plural – шесть я́блок (aber: два я́блока).",
+      "teile": [
+       {
+        "ru": "Шесть я́блок",
+        "de": "sechs Äpfel",
+        "erkl": "Genitiv Plural, denn ab 5: я́блоко → я́блок (das -о fällt weg)"
+       }
+      ]
      },
      {
       "id": "ende",
@@ -963,7 +1432,24 @@
       "stimme": "weiblich",
       "ru": "Молодцы́! Вы счита́ете до десяти́.",
       "de": "Prima! Ihr zählt schon bis zehn.",
-      "info": "„Молодцы́“ = gut gemacht (an mehrere). „До“ + Genitiv: до десяти́ (bis zehn)."
+      "info": "„Молодцы́“ = gut gemacht (an mehrere). „До“ + Genitiv: до десяти́ (bis zehn).",
+      "teile": [
+       {
+        "ru": "Молодцы́",
+        "de": "prima",
+        "erkl": "Lob an mehrere"
+       },
+       {
+        "ru": "Вы счита́ете",
+        "de": "ihr zählt",
+        "erkl": "von счита́ть; zu вы (ihr) gehört die Endung -ете"
+       },
+       {
+        "ru": "до десяти́",
+        "de": "bis zehn",
+        "erkl": "Genitiv, denn so verlangt es до (bis): де́сять → десяти́"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -1090,7 +1576,24 @@
       "stimme": "weiblich",
       "ru": "Сего́дня мы скла́дываем чи́сла.",
       "de": "Heute addieren wir Zahlen.",
-      "info": "„Скла́дывать“ = zusammenlegen, addieren. „Чи́сла“ = Zahlen (Einzahl: число́)."
+      "info": "„Скла́дывать“ = zusammenlegen, addieren. „Чи́сла“ = Zahlen (Einzahl: число́).",
+      "teile": [
+       {
+        "ru": "Сего́дня",
+        "de": "heute",
+        "erkl": "gesprochen „сево́дня“"
+       },
+       {
+        "ru": "мы скла́дываем",
+        "de": "addieren wir",
+        "erkl": "von скла́дывать (unvollendet: womit man sich beschäftigt); zu мы gehört -ем"
+       },
+       {
+        "ru": "чи́сла",
+        "de": "Zahlen",
+        "erkl": "Akkusativ Plural, denn wen oder was?; wie der Nominativ; число́ → чи́сла"
+       }
+      ]
      },
      {
       "id": "zeichen",
@@ -1101,7 +1604,24 @@
       "stimme": "weiblich",
       "ru": "Э́то плюс, а э́то равно́.",
       "de": "Das ist plus, und das ist gleich.",
-      "info": "„Плюс“ = plus. „Равно́“ = ist gleich. Beim Sprechen ersetzt oft eine kurze Pause das „равно́“: два плюс три – пять."
+      "info": "„Плюс“ = plus. „Равно́“ = ist gleich. Beim Sprechen ersetzt oft eine kurze Pause das „равно́“: два плюс три – пять.",
+      "teile": [
+       {
+        "ru": "Э́то плюс",
+        "de": "das ist plus",
+        "erkl": "ohne Wort für „ist“; плюс ist der Name des Zeichens"
+       },
+       {
+        "ru": "а",
+        "de": "und",
+        "erkl": "stellt das zweite Zeichen daneben"
+       },
+       {
+        "ru": "э́то равно́",
+        "de": "das ist gleich",
+        "erkl": "равно́ ist der Name des Zeichens „=“"
+       }
+      ]
      },
      {
       "id": "frage1",
@@ -1112,7 +1632,19 @@
       "stimme": "weiblich",
       "ru": "Ско́лько бу́дет два плюс три?",
       "de": "Wie viel ist zwei plus drei?",
-      "info": "„Ско́лько бу́дет …?“ = Wie viel ist …? (wörtlich: Wie viel wird sein?)"
+      "info": "„Ско́лько бу́дет …?“ = Wie viel ist …? (wörtlich: Wie viel wird sein?)",
+      "teile": [
+       {
+        "ru": "Ско́лько бу́дет",
+        "de": "wie viel ist",
+        "erkl": "wörtlich „wie viel wird sein“; бу́дет ist die Zukunft von быть"
+       },
+       {
+        "ru": "два плюс три",
+        "de": "zwei plus drei",
+        "erkl": "Zahlen in der Grundform, плюс ändert nichts daran"
+       }
+      ]
      },
      {
       "id": "antwort1",
@@ -1123,7 +1655,19 @@
       "stimme": "weiblich",
       "ru": "Два плюс три – пять.",
       "de": "Zwei plus drei ist fünf.",
-      "info": "Ein „ist“ braucht Russisch in der Gegenwart nicht; an seiner Stelle steht in der Schrift ein Gedankenstrich."
+      "info": "Ein „ist“ braucht Russisch in der Gegenwart nicht; an seiner Stelle steht in der Schrift ein Gedankenstrich.",
+      "teile": [
+       {
+        "ru": "Два плюс три",
+        "de": "zwei plus drei",
+        "erkl": "die Rechnung, Grundformen"
+       },
+       {
+        "ru": "пять",
+        "de": "ist fünf",
+        "erkl": "das Ergebnis; der Gedankenstrich davor steht für „ist“"
+       }
+      ]
      },
      {
       "id": "lob",
@@ -1134,7 +1678,24 @@
       "stimme": "weiblich",
       "ru": "Пра́вильно, Ма́ша! Молоде́ц!",
       "de": "Richtig, Mascha! Gut gemacht!",
-      "info": "„Пра́вильно“ = richtig. „Молоде́ц“ sagt man zu Jungen und zu Mädchen."
+      "info": "„Пра́вильно“ = richtig. „Молоде́ц“ sagt man zu Jungen und zu Mädchen.",
+      "teile": [
+       {
+        "ru": "Пра́вильно",
+        "de": "richtig",
+        "erkl": "Lob für die Antwort"
+       },
+       {
+        "ru": "Ма́ша",
+        "de": "Mascha",
+        "erkl": "Anrede; Kurzform von Мари́я"
+       },
+       {
+        "ru": "Молоде́ц",
+        "de": "gut gemacht",
+        "erkl": "wörtlich „Prachtkerl“, für Jungen und Mädchen"
+       }
+      ]
      },
      {
       "id": "frage2",
@@ -1145,7 +1706,24 @@
       "stimme": "weiblich",
       "ru": "Ми́ша, ско́лько бу́дет четы́ре плюс четы́ре?",
       "de": "Mischa, wie viel ist vier plus vier?",
-      "info": "Nach dem Namen macht man eine kleine Pause – so ruft die Lehrerin ein Kind auf."
+      "info": "Nach dem Namen macht man eine kleine Pause – so ruft die Lehrerin ein Kind auf.",
+      "teile": [
+       {
+        "ru": "Ми́ша",
+        "de": "Mischa",
+        "erkl": "Anrede: so ruft man ein Kind auf"
+       },
+       {
+        "ru": "ско́лько бу́дет",
+        "de": "wie viel ist",
+        "erkl": "wörtlich „wie viel wird sein“"
+       },
+       {
+        "ru": "четы́ре плюс четы́ре",
+        "de": "vier plus vier",
+        "erkl": "Zahlen in der Grundform"
+       }
+      ]
      },
      {
       "id": "falsch",
@@ -1156,7 +1734,14 @@
       "stimme": "maennlich",
       "ru": "Семь!",
       "de": "Sieben! (falsch)",
-      "info": "Verzählt – gleich rechnen wir gemeinsam nach."
+      "info": "Verzählt – gleich rechnen wir gemeinsam nach.",
+      "teile": [
+       {
+        "ru": "Семь",
+        "de": "sieben",
+        "erkl": "falsches Ergebnis: vier plus vier ist во́семь (acht), nicht семь"
+       }
+      ]
      },
      {
       "id": "nachzaehlen",
@@ -1167,7 +1752,24 @@
       "stimme": "weiblich",
       "ru": "Дава́й посчита́ем я́блоки вме́сте.",
       "de": "Lass uns die Äpfel zusammen zählen.",
-      "info": "„Дава́й“ + Verb = Lass uns … (zu einer Person, die man duzt). „Вме́сте“ = zusammen."
+      "info": "„Дава́й“ + Verb = Lass uns … (zu einer Person, die man duzt). „Вме́сте“ = zusammen.",
+      "teile": [
+       {
+        "ru": "Дава́й посчита́ем",
+        "de": "lass uns zählen",
+        "erkl": "дава́й + „wir“-Form = Vorschlag; посчита́ть ist vollendet: bis zum Ergebnis"
+       },
+       {
+        "ru": "я́блоки",
+        "de": "die Äpfel",
+        "erkl": "Akkusativ Plural, denn wen oder was?; wie der Nominativ: я́блоко → я́блоки"
+       },
+       {
+        "ru": "вме́сте",
+        "de": "zusammen",
+        "erkl": "wie zählen wir?"
+       }
+      ]
      },
      {
       "id": "acht",
@@ -1178,7 +1780,24 @@
       "stimme": "maennlich",
       "ru": "Ой! Четы́ре плюс четы́ре – во́семь.",
       "de": "Oh! Vier plus vier ist acht.",
-      "info": "„Ой“ sagt man, wenn man sich erschrickt oder einen Fehler bemerkt."
+      "info": "„Ой“ sagt man, wenn man sich erschrickt oder einen Fehler bemerkt.",
+      "teile": [
+       {
+        "ru": "Ой",
+        "de": "oh!",
+        "erkl": "Ausruf, wenn man seinen Fehler bemerkt"
+       },
+       {
+        "ru": "Четы́ре плюс четы́ре",
+        "de": "vier plus vier",
+        "erkl": "die Rechnung"
+       },
+       {
+        "ru": "во́семь",
+        "de": "ist acht",
+        "erkl": "das Ergebnis; der Gedankenstrich steht für „ist“"
+       }
+      ]
      },
      {
       "id": "anja",
@@ -1189,7 +1808,19 @@
       "stimme": "weiblich",
       "ru": "У А́ни три я́блока.",
       "de": "Anja hat drei Äpfel.",
-      "info": "„Haben“ sagt man mit „у“ + Genitiv: у А́ни (bei Anja). Nach 3: я́блока (Genitiv Singular)."
+      "info": "„Haben“ sagt man mit „у“ + Genitiv: у А́ни (bei Anja). Nach 3: я́блока (Genitiv Singular).",
+      "teile": [
+       {
+        "ru": "У А́ни",
+        "de": "Anja hat",
+        "erkl": "wörtlich „bei Anja“: Genitiv, denn so verlangt es у: А́ня → А́ни"
+       },
+       {
+        "ru": "три я́блока",
+        "de": "drei Äpfel",
+        "erkl": "Genitiv Singular nach три: я́блоко → я́блока"
+       }
+      ]
      },
      {
       "id": "mama",
@@ -1200,7 +1831,34 @@
       "stimme": "weiblich",
       "ru": "Ма́ма даёт ей ещё два я́блока.",
       "de": "Mama gibt ihr noch zwei Äpfel.",
-      "info": "„Ей“ = ihr (Dativ, denn wem?). „Ещё“ = noch. Nach 2: я́блока."
+      "info": "„Ей“ = ihr (Dativ, denn wem?). „Ещё“ = noch. Nach 2: я́блока.",
+      "teile": [
+       {
+        "ru": "Ма́ма",
+        "de": "Mama",
+        "erkl": "Nominativ, das Subjekt (wer?)"
+       },
+       {
+        "ru": "даёт",
+        "de": "gibt",
+        "erkl": "von дава́ть; unvollendet, denn es passiert gerade"
+       },
+       {
+        "ru": "ей",
+        "de": "ihr",
+        "erkl": "Dativ, denn wem?: она́ → ей"
+       },
+       {
+        "ru": "ещё",
+        "de": "noch",
+        "erkl": "zusätzlich zu den drei"
+       },
+       {
+        "ru": "два я́блока",
+        "de": "zwei Äpfel",
+        "erkl": "nach два der Genitiv Singular: я́блока"
+       }
+      ]
      },
      {
       "id": "wieviel",
@@ -1211,7 +1869,29 @@
       "stimme": "weiblich",
       "ru": "Ско́лько тепе́рь я́блок у А́ни?",
       "de": "Wie viele Äpfel hat Anja jetzt?",
-      "info": "Nach „ско́лько“ steht der Genitiv Plural: я́блок (ohne Endung)."
+      "info": "Nach „ско́лько“ steht der Genitiv Plural: я́блок (ohne Endung).",
+      "teile": [
+       {
+        "ru": "Ско́лько",
+        "de": "wie viele",
+        "erkl": "Fragewort; das zugehörige я́блок steht etwas später"
+       },
+       {
+        "ru": "тепе́рь",
+        "de": "jetzt",
+        "erkl": "nach der Veränderung"
+       },
+       {
+        "ru": "я́блок",
+        "de": "Äpfel",
+        "erkl": "Genitiv Plural, denn so verlangt es ско́лько"
+       },
+       {
+        "ru": "у А́ни",
+        "de": "hat Anja",
+        "erkl": "wörtlich „bei Anja“: Genitiv nach у"
+       }
+      ]
      },
      {
       "id": "fuenf",
@@ -1222,7 +1902,19 @@
       "stimme": "weiblich",
       "ru": "У меня́ пять я́блок!",
       "de": "Ich habe fünf Äpfel!",
-      "info": "„У меня́“ = ich habe. Ab 5: я́блок (Genitiv Plural)."
+      "info": "„У меня́“ = ich habe. Ab 5: я́блок (Genitiv Plural).",
+      "teile": [
+       {
+        "ru": "У меня́",
+        "de": "ich habe",
+        "erkl": "wörtlich „bei mir“: Genitiv, denn so verlangt es у: я → меня́"
+       },
+       {
+        "ru": "пять я́блок",
+        "de": "fünf Äpfel",
+        "erkl": "nach пять der Genitiv Plural: я́блок"
+       }
+      ]
      },
      {
       "id": "ende",
@@ -1233,7 +1925,29 @@
       "stimme": "weiblich",
       "ru": "Отли́чно! Тепе́рь вы уме́ете скла́дывать.",
       "de": "Ausgezeichnet! Jetzt könnt ihr addieren.",
-      "info": "„Уме́ть“ = etwas können, weil man es gelernt hat."
+      "info": "„Уме́ть“ = etwas können, weil man es gelernt hat.",
+      "teile": [
+       {
+        "ru": "Отли́чно",
+        "de": "ausgezeichnet",
+        "erkl": "starkes Lob"
+       },
+       {
+        "ru": "Тепе́рь",
+        "de": "jetzt",
+        "erkl": "nach dieser Stunde"
+       },
+       {
+        "ru": "вы уме́ете",
+        "de": "könnt ihr",
+        "erkl": "von уме́ть; zu вы gehört die Endung -ете"
+       },
+       {
+        "ru": "скла́дывать",
+        "de": "addieren",
+        "erkl": "Grundform, denn nach уме́ть steht der Infinitiv; unvollendet: eine Fähigkeit"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -1355,7 +2069,19 @@
       "stimme": "weiblich",
       "ru": "Сего́дня мы вычита́ем.",
       "de": "Heute ziehen wir ab.",
-      "info": "„Вычита́ть“ = abziehen, subtrahieren. „Вычита́ние“ = die Subtraktion."
+      "info": "„Вычита́ть“ = abziehen, subtrahieren. „Вычита́ние“ = die Subtraktion.",
+      "teile": [
+       {
+        "ru": "Сего́дня",
+        "de": "heute",
+        "erkl": "gesprochen „сево́дня“"
+       },
+       {
+        "ru": "мы вычита́ем",
+        "de": "ziehen wir ab",
+        "erkl": "von вычита́ть (unvollendet: womit man sich beschäftigt); zu мы gehört -ем"
+       }
+      ]
      },
      {
       "id": "zeichen",
@@ -1366,7 +2092,19 @@
       "stimme": "weiblich",
       "ru": "Э́то ми́нус: мы что́-то убира́ем.",
       "de": "Das ist minus: Wir nehmen etwas weg.",
-      "info": "„Убира́ть“ = wegräumen, wegnehmen. „Что́-то“ = etwas."
+      "info": "„Убира́ть“ = wegräumen, wegnehmen. „Что́-то“ = etwas.",
+      "teile": [
+       {
+        "ru": "Э́то ми́нус",
+        "de": "das ist minus",
+        "erkl": "ohne Wort für „ist“"
+       },
+       {
+        "ru": "мы что́-то убира́ем",
+        "de": "wir nehmen etwas weg",
+        "erkl": "что́-то (etwas) ist Akkusativ, denn was?; убира́ем von убира́ть"
+       }
+      ]
      },
      {
       "id": "tisch",
@@ -1377,7 +2115,19 @@
       "stimme": "weiblich",
       "ru": "На столе́ семь я́блок.",
       "de": "Auf dem Tisch sind sieben Äpfel.",
-      "info": "„На столе́“: Präpositiv, denn wo? – Endung „-е“. Nach 7: я́блок (Genitiv Plural)."
+      "info": "„На столе́“: Präpositiv, denn wo? – Endung „-е“. Nach 7: я́блок (Genitiv Plural).",
+      "teile": [
+       {
+        "ru": "На столе́",
+        "de": "auf dem Tisch",
+        "erkl": "Präpositiv, denn wo?: стол → на столе́"
+       },
+       {
+        "ru": "семь я́блок",
+        "de": "sind sieben Äpfel",
+        "erkl": "„sind“ entfällt; nach семь der Genitiv Plural: я́блок"
+       }
+      ]
      },
      {
       "id": "nimmt",
@@ -1388,7 +2138,24 @@
       "stimme": "weiblich",
       "ru": "Пе́тя берёт два я́блока.",
       "de": "Petja nimmt zwei Äpfel.",
-      "info": "„Берёт“ kommt von „брать“ (nehmen). Nach 2: я́блока."
+      "info": "„Берёт“ kommt von „брать“ (nehmen). Nach 2: я́блока.",
+      "teile": [
+       {
+        "ru": "Пе́тя",
+        "de": "Petja",
+        "erkl": "Nominativ, das Subjekt (wer?)"
+       },
+       {
+        "ru": "берёт",
+        "de": "nimmt",
+        "erkl": "von брать; unvollendet, denn er tut es gerade"
+       },
+       {
+        "ru": "два я́блока",
+        "de": "zwei Äpfel",
+        "erkl": "nach два der Genitiv Singular: я́блока"
+       }
+      ]
      },
      {
       "id": "rest",
@@ -1399,7 +2166,19 @@
       "stimme": "weiblich",
       "ru": "Ско́лько я́блок оста́лось?",
       "de": "Wie viele Äpfel sind übrig geblieben?",
-      "info": "„Оста́лось“ = ist übrig geblieben. Nach „ско́лько“ und Zahlen ab 5 steht es in der sächlichen Form."
+      "info": "„Оста́лось“ = ist übrig geblieben. Nach „ско́лько“ und Zahlen ab 5 steht es in der sächlichen Form.",
+      "teile": [
+       {
+        "ru": "Ско́лько я́блок",
+        "de": "wie viele Äpfel",
+        "erkl": "Genitiv Plural, denn so verlangt es ско́лько"
+       },
+       {
+        "ru": "оста́лось",
+        "de": "sind übrig geblieben",
+        "erkl": "Vergangenheit von оста́ться (vollendet: Ergebnis); nach Mengen sächliche Form auf -ось"
+       }
+      ]
      },
      {
       "id": "anja",
@@ -1410,7 +2189,19 @@
       "stimme": "weiblich",
       "ru": "Оста́лось пять я́блок.",
       "de": "Es sind fünf Äpfel übrig.",
-      "info": "Wortstellung: erst „оста́лось“, dann die Zahl und das Ding."
+      "info": "Wortstellung: erst „оста́лось“, dann die Zahl und das Ding.",
+      "teile": [
+       {
+        "ru": "Оста́лось",
+        "de": "es sind übrig",
+        "erkl": "wörtlich „es blieb“; bei Mengen sächliche Form"
+       },
+       {
+        "ru": "пять я́блок",
+        "de": "fünf Äpfel",
+        "erkl": "nach пять der Genitiv Plural: я́блок"
+       }
+      ]
      },
      {
       "id": "satz",
@@ -1421,7 +2212,24 @@
       "stimme": "weiblich",
       "ru": "Пра́вильно! Семь ми́нус два – пять.",
       "de": "Richtig! Sieben minus zwei ist fünf.",
-      "info": "Wie beim Plus: In der Gegenwart braucht man kein Wort für „ist“."
+      "info": "Wie beim Plus: In der Gegenwart braucht man kein Wort für „ist“.",
+      "teile": [
+       {
+        "ru": "Пра́вильно",
+        "de": "richtig",
+        "erkl": "Lob für die Antwort"
+       },
+       {
+        "ru": "Семь ми́нус два",
+        "de": "sieben minus zwei",
+        "erkl": "die Rechnung, Grundformen"
+       },
+       {
+        "ru": "пять",
+        "de": "ist fünf",
+        "erkl": "der Gedankenstrich davor steht für „ist“"
+       }
+      ]
      },
      {
       "id": "frage2",
@@ -1432,7 +2240,24 @@
       "stimme": "weiblich",
       "ru": "А ско́лько бу́дет де́сять ми́нус четы́ре?",
       "de": "Und wie viel ist zehn minus vier?",
-      "info": "„А“ am Satzanfang leitet zur nächsten Frage über: „Und …?“"
+      "info": "„А“ am Satzanfang leitet zur nächsten Frage über: „Und …?“",
+      "teile": [
+       {
+        "ru": "А",
+        "de": "und",
+        "erkl": "leitet zur nächsten Aufgabe über"
+       },
+       {
+        "ru": "ско́лько бу́дет",
+        "de": "wie viel ist",
+        "erkl": "wörtlich „wie viel wird sein“"
+       },
+       {
+        "ru": "де́сять ми́нус четы́ре",
+        "de": "zehn minus vier",
+        "erkl": "Zahlen in der Grundform, ми́нус ändert nichts daran"
+       }
+      ]
      },
      {
       "id": "falsch",
@@ -1443,7 +2268,14 @@
       "stimme": "maennlich",
       "ru": "Пять!",
       "de": "Fünf! (falsch)",
-      "info": "Knapp daneben – wir zeichnen die Aufgabe."
+      "info": "Knapp daneben – wir zeichnen die Aufgabe.",
+      "teile": [
+       {
+        "ru": "Пять",
+        "de": "fünf",
+        "erkl": "falsches Ergebnis: zehn minus vier ist шесть (sechs), nicht пять"
+       }
+      ]
      },
      {
       "id": "streichen",
@@ -1454,7 +2286,29 @@
       "stimme": "weiblich",
       "ru": "Не совсе́м. Зачеркни́ четы́ре и посчита́й.",
       "de": "Nicht ganz. Streich vier durch und zähl.",
-      "info": "„Не совсе́м“ = nicht ganz (freundliche Korrektur). „Зачеркни́“, „посчита́й“: Aufforderungen an ein Kind (du)."
+      "info": "„Не совсе́м“ = nicht ganz (freundliche Korrektur). „Зачеркни́“, „посчита́й“: Aufforderungen an ein Kind (du).",
+      "teile": [
+       {
+        "ru": "Не совсе́м",
+        "de": "nicht ganz",
+        "erkl": "не = nicht, совсе́м = ganz"
+       },
+       {
+        "ru": "Зачеркни́",
+        "de": "streich durch",
+        "erkl": "Aufforderung an „du“, von зачеркну́ть (vollendet: einmal, ganz)"
+       },
+       {
+        "ru": "четы́ре",
+        "de": "vier",
+        "erkl": "Akkusativ, denn was streichen?; sieht aus wie die Grundform"
+       },
+       {
+        "ru": "и посчита́й",
+        "de": "und zähl",
+        "erkl": "zweite Aufforderung an „du“, von посчита́ть (vollendet)"
+       }
+      ]
      },
      {
       "id": "sechs",
@@ -1465,7 +2319,19 @@
       "stimme": "maennlich",
       "ru": "Шесть! Оста́лось шесть.",
       "de": "Sechs! Sechs sind übrig.",
-      "info": "Jetzt stimmt es: 10 − 4 = 6."
+      "info": "Jetzt stimmt es: 10 − 4 = 6.",
+      "teile": [
+       {
+        "ru": "Шесть",
+        "de": "sechs",
+        "erkl": "die richtige Antwort"
+       },
+       {
+        "ru": "Оста́лось шесть",
+        "de": "sechs sind übrig",
+        "erkl": "wörtlich „es blieb sechs“: bei Mengen sächliche Form"
+       }
+      ]
      },
      {
       "id": "mascha",
@@ -1476,7 +2342,19 @@
       "stimme": "weiblich",
       "ru": "А де́вять ми́нус де́вять?",
       "de": "Und neun minus neun?",
-      "info": "Hier fehlt „ско́лько бу́дет“: Nur die Stimme geht nach oben, und so wird es zur Frage."
+      "info": "Hier fehlt „ско́лько бу́дет“: Nur die Stimme geht nach oben, und so wird es zur Frage.",
+      "teile": [
+       {
+        "ru": "А",
+        "de": "und",
+        "erkl": "leitet die nächste Aufgabe ein"
+       },
+       {
+        "ru": "де́вять ми́нус де́вять",
+        "de": "neun minus neun",
+        "erkl": "Grundformen; die Stimme macht daraus eine Frage"
+       }
+      ]
      },
      {
       "id": "null",
@@ -1487,7 +2365,19 @@
       "stimme": "maennlich",
       "ru": "Ноль! Ничего́ не оста́лось.",
       "de": "Null! Nichts ist übrig geblieben.",
-      "info": "„Ничего́ не“: Russisch verneint doppelt – „nichts nicht übrig geblieben“."
+      "info": "„Ничего́ не“: Russisch verneint doppelt – „nichts nicht übrig geblieben“.",
+      "teile": [
+       {
+        "ru": "Ноль",
+        "de": "null",
+        "erkl": "das Ergebnis"
+       },
+       {
+        "ru": "Ничего́ не оста́лось",
+        "de": "nichts ist übrig geblieben",
+        "erkl": "ничего́ ist Genitiv von ничто́; bei Verneinung bleibt не zusätzlich stehen"
+       }
+      ]
      },
      {
       "id": "ende",
@@ -1498,7 +2388,19 @@
       "stimme": "weiblich",
       "ru": "Молодцы́! Вы хорошо́ счита́ете.",
       "de": "Prima! Ihr rechnet gut.",
-      "info": "„Счита́ть“ heißt zählen und auch rechnen. „Хорошо́“ = gut."
+      "info": "„Счита́ть“ heißt zählen und auch rechnen. „Хорошо́“ = gut.",
+      "teile": [
+       {
+        "ru": "Молодцы́",
+        "de": "prima",
+        "erkl": "Lob an mehrere"
+       },
+       {
+        "ru": "Вы хорошо́ счита́ете",
+        "de": "ihr rechnet gut",
+        "erkl": "счита́ете von счита́ть mit -ете zu вы; хорошо́ = gut (wie?)"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -1620,7 +2522,19 @@
       "stimme": "weiblich",
       "ru": "Де́ти, кото́рый сейча́с час?",
       "de": "Kinder, wie spät ist es jetzt?",
-      "info": "„Кото́рый час?“ = Wie spät ist es? (wörtlich: Welche Stunde?). Im Alltag hört man auch „Ско́лько вре́мени?“."
+      "info": "„Кото́рый час?“ = Wie spät ist es? (wörtlich: Welche Stunde?). Im Alltag hört man auch „Ско́лько вре́мени?“.",
+      "teile": [
+       {
+        "ru": "Де́ти",
+        "de": "Kinder",
+        "erkl": "Anrede; Mehrzahl von ребёнок"
+       },
+       {
+        "ru": "кото́рый сейча́с час",
+        "de": "wie spät ist es jetzt",
+        "erkl": "wörtlich „welche Stunde ist jetzt?“; кото́рый ist männlich wie час"
+       }
+      ]
      },
      {
       "id": "zeiger",
@@ -1631,7 +2545,19 @@
       "stimme": "weiblich",
       "ru": "Вот часы́. Э́то стре́лки.",
       "de": "Hier ist eine Uhr. Das sind die Zeiger.",
-      "info": "„Часы́“ (Uhr) gibt es nur im Plural. „Стре́лка“ = Zeiger, wörtlich auch „Pfeilchen“."
+      "info": "„Часы́“ (Uhr) gibt es nur im Plural. „Стре́лка“ = Zeiger, wörtlich auch „Pfeilchen“.",
+      "teile": [
+       {
+        "ru": "Вот часы́",
+        "de": "hier ist eine Uhr",
+        "erkl": "часы́ gibt es als „Uhr“ nur in der Mehrzahl"
+       },
+       {
+        "ru": "Э́то стре́лки",
+        "de": "das sind die Zeiger",
+        "erkl": "Nominativ Plural nach э́то; Einzahl: стре́лка"
+       }
+      ]
      },
      {
       "id": "eins",
@@ -1642,7 +2568,19 @@
       "stimme": "weiblich",
       "ru": "Сейча́с час.",
       "de": "Jetzt ist es ein Uhr.",
-      "info": "„Час“ = Stunde. Bei ein Uhr lässt man „оди́н“ meistens weg."
+      "info": "„Час“ = Stunde. Bei ein Uhr lässt man „оди́н“ meistens weg.",
+      "teile": [
+       {
+        "ru": "Сейча́с",
+        "de": "jetzt ist es",
+        "erkl": "wörtlich „jetzt“; „ist es“ entfällt"
+       },
+       {
+        "ru": "час",
+        "de": "ein Uhr",
+        "erkl": "Nominativ; „eins“ lässt man weg"
+       }
+      ]
      },
      {
       "id": "zwei",
@@ -1653,7 +2591,19 @@
       "stimme": "weiblich",
       "ru": "А тепе́рь два часа́.",
       "de": "Und jetzt ist es zwei Uhr.",
-      "info": "Nach 2, 3, 4 steht der Genitiv Singular: два часа́."
+      "info": "Nach 2, 3, 4 steht der Genitiv Singular: два часа́.",
+      "teile": [
+       {
+        "ru": "А тепе́рь",
+        "de": "und jetzt",
+        "erkl": "а führt weiter, тепе́рь = jetzt (nach einer Änderung)"
+       },
+       {
+        "ru": "два часа́",
+        "de": "zwei Uhr",
+        "erkl": "Genitiv Singular, denn so verlangt es два: час → часа́"
+       }
+      ]
      },
      {
       "id": "drei",
@@ -1664,7 +2614,19 @@
       "stimme": "weiblich",
       "ru": "Три часа́! Четы́ре часа́!",
       "de": "Drei Uhr! Vier Uhr!",
-      "info": "Auch nach 3 und 4: часа́, betont auf der Endung."
+      "info": "Auch nach 3 und 4: часа́, betont auf der Endung.",
+      "teile": [
+       {
+        "ru": "Три часа́",
+        "de": "drei Uhr",
+        "erkl": "Genitiv Singular nach три: часа́"
+       },
+       {
+        "ru": "Четы́ре часа́",
+        "de": "vier Uhr",
+        "erkl": "auch nach четы́ре часа́, betont hinten"
+       }
+      ]
      },
      {
       "id": "frage",
@@ -1675,7 +2637,19 @@
       "stimme": "weiblich",
       "ru": "Ми́ша, кото́рый час?",
       "de": "Mischa, wie spät ist es?",
-      "info": "Die kurze Frage ohne „сейча́с“ ist sehr üblich."
+      "info": "Die kurze Frage ohne „сейча́с“ ist sehr üblich.",
+      "teile": [
+       {
+        "ru": "Ми́ша",
+        "de": "Mischa",
+        "erkl": "Anrede"
+       },
+       {
+        "ru": "кото́рый час",
+        "de": "wie spät ist es",
+        "erkl": "wörtlich „welche Stunde?“; Nominativ, ohne „ist“"
+       }
+      ]
      },
      {
       "id": "irrtum",
@@ -1686,7 +2660,19 @@
       "stimme": "maennlich",
       "ru": "Пять часа́.",
       "de": "Fünf Uhr. (mit Fehler)",
-      "info": "Die Zahl stimmt – aber ab 5 ändert sich die Form von „час“."
+      "info": "Die Zahl stimmt – aber ab 5 ändert sich die Form von „час“.",
+      "teile": [
+       {
+        "ru": "Пять",
+        "de": "fünf",
+        "erkl": "die Zahl stimmt"
+       },
+       {
+        "ru": "часа́",
+        "de": "Uhr (falsche Form)",
+        "erkl": "falsch: часа́ passt nur nach 2, 3, 4; nach пять braucht man den Genitiv Plural часо́в"
+       }
+      ]
      },
      {
       "id": "richtig",
@@ -1697,7 +2683,19 @@
       "stimme": "weiblich",
       "ru": "Почти́! Пять часо́в.",
       "de": "Fast! Fünf Uhr.",
-      "info": "Ab 5 steht der Genitiv Plural, Endung „-ов“: пять часо́в."
+      "info": "Ab 5 steht der Genitiv Plural, Endung „-ов“: пять часо́в.",
+      "teile": [
+       {
+        "ru": "Почти́",
+        "de": "fast",
+        "erkl": "freundliche Korrektur"
+       },
+       {
+        "ru": "Пять часо́в",
+        "de": "fünf Uhr",
+        "erkl": "Genitiv Plural, denn so verlangt es пять: час → часо́в"
+       }
+      ]
      },
      {
       "id": "sieben",
@@ -1708,7 +2706,19 @@
       "stimme": "weiblich",
       "ru": "А э́то семь часо́в.",
       "de": "Und das ist sieben Uhr.",
-      "info": "Von 5 bis 20 immer „часо́в“."
+      "info": "Von 5 bis 20 immer „часо́в“.",
+      "teile": [
+       {
+        "ru": "А э́то",
+        "de": "und das ist",
+        "erkl": "а führt weiter; „ist“ entfällt"
+       },
+       {
+        "ru": "семь часо́в",
+        "de": "sieben Uhr",
+        "erkl": "nach семь der Genitiv Plural: часо́в"
+       }
+      ]
      },
      {
       "id": "acht",
@@ -1719,7 +2729,24 @@
       "stimme": "weiblich",
       "ru": "В во́семь часо́в начина́ется уро́к.",
       "de": "Um acht Uhr beginnt der Unterricht.",
-      "info": "„Um … Uhr“ = „в“ + Akkusativ (denn wann?): в во́семь часо́в."
+      "info": "„Um … Uhr“ = „в“ + Akkusativ (denn wann?): в во́семь часо́в.",
+      "teile": [
+       {
+        "ru": "В во́семь часо́в",
+        "de": "um acht Uhr",
+        "erkl": "в + Akkusativ, denn wann?; часо́в steht wegen во́семь im Genitiv Plural"
+       },
+       {
+        "ru": "начина́ется",
+        "de": "beginnt",
+        "erkl": "von начина́ться; -ся, weil der Unterricht „sich beginnt“; unvollendet: regelmäßig"
+       },
+       {
+        "ru": "уро́к",
+        "de": "der Unterricht",
+        "erkl": "Nominativ, das Subjekt (was beginnt?)"
+       }
+      ]
      },
      {
       "id": "mittag",
@@ -1730,7 +2757,24 @@
       "stimme": "maennlich",
       "ru": "А в двена́дцать мы обе́даем!",
       "de": "Und um zwölf essen wir zu Mittag!",
-      "info": "„Обе́дать“ = zu Mittag essen. „Часо́в“ darf man weglassen, wenn klar ist, dass es die Uhrzeit ist."
+      "info": "„Обе́дать“ = zu Mittag essen. „Часо́в“ darf man weglassen, wenn klar ist, dass es die Uhrzeit ist.",
+      "teile": [
+       {
+        "ru": "А",
+        "de": "und",
+        "erkl": "führt weiter zur nächsten Uhrzeit"
+       },
+       {
+        "ru": "в двена́дцать",
+        "de": "um zwölf",
+        "erkl": "в + Akkusativ, denn wann?"
+       },
+       {
+        "ru": "мы обе́даем",
+        "de": "essen wir zu Mittag",
+        "erkl": "von обе́дать; zu мы gehört -ем"
+       }
+      ]
      },
      {
       "id": "regel",
@@ -1741,7 +2785,24 @@
       "stimme": "weiblich",
       "ru": "Час, два часа́, пять часо́в.",
       "de": "Ein Uhr, zwei Uhr, fünf Uhr.",
-      "info": "Merke: 1 → час; 2, 3, 4 → часа́; 5 bis 12 → часо́в."
+      "info": "Merke: 1 → час; 2, 3, 4 → часа́; 5 bis 12 → часо́в.",
+      "teile": [
+       {
+        "ru": "Час",
+        "de": "ein Uhr",
+        "erkl": "bei 1 die Grundform"
+       },
+       {
+        "ru": "два часа́",
+        "de": "zwei Uhr",
+        "erkl": "nach 2 der Genitiv Singular"
+       },
+       {
+        "ru": "пять часо́в",
+        "de": "fünf Uhr",
+        "erkl": "nach 5 der Genitiv Plural"
+       }
+      ]
      },
      {
       "id": "halb",
@@ -1752,7 +2813,19 @@
       "stimme": "weiblich",
       "ru": "А э́то полови́на пе́рвого.",
       "de": "Und das ist halb eins.",
-      "info": "Nur ein Ausblick: „die Hälfte der ersten (Stunde)“. „Пе́рвого“ ist Genitiv (Hälfte wovon?), Endung „-ого“."
+      "info": "Nur ein Ausblick: „die Hälfte der ersten (Stunde)“. „Пе́рвого“ ist Genitiv (Hälfte wovon?), Endung „-ого“.",
+      "teile": [
+       {
+        "ru": "А э́то",
+        "de": "und das ist",
+        "erkl": "„ist“ entfällt"
+       },
+       {
+        "ru": "полови́на пе́рвого",
+        "de": "halb eins",
+        "erkl": "wörtlich „Hälfte der ersten“: пе́рвого ist Genitiv (wovon?), gesprochen „пе́рвово“"
+       }
+      ]
      },
      {
       "id": "ende",
@@ -1763,7 +2836,19 @@
       "stimme": "weiblich",
       "ru": "Сейча́с двена́дцать три́дцать!",
       "de": "Jetzt ist es zwölf Uhr dreißig!",
-      "info": "Am Anfang darf man die Zeit einfach als zwei Zahlen sagen: Stunde und Minuten."
+      "info": "Am Anfang darf man die Zeit einfach als zwei Zahlen sagen: Stunde und Minuten.",
+      "teile": [
+       {
+        "ru": "Сейча́с",
+        "de": "jetzt ist es",
+        "erkl": "„ist es“ entfällt"
+       },
+       {
+        "ru": "двена́дцать три́дцать",
+        "de": "zwölf Uhr dreißig",
+        "erkl": "erst die Stunde, dann die Minuten, beides als bloße Zahl"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -1885,7 +2970,19 @@
       "stimme": "weiblich",
       "ru": "Смотри́те! Что э́то?",
       "de": "Schaut! Was ist das?",
-      "info": "„Что?“ = was? Man spricht es [schto]. „Э́то“ = das, dies."
+      "info": "„Что?“ = was? Man spricht es [schto]. „Э́то“ = das, dies.",
+      "teile": [
+       {
+        "ru": "Смотри́те",
+        "de": "schaut",
+        "erkl": "Aufforderung an mehrere, von смотре́ть"
+       },
+       {
+        "ru": "Что э́то",
+        "de": "was ist das",
+        "erkl": "что = was (bei Dingen); ohne Wort für „ist“"
+       }
+      ]
      },
      {
       "id": "yabloko",
@@ -1896,7 +2993,19 @@
       "stimme": "weiblich",
       "ru": "Э́то я́блоко.",
       "de": "Das ist ein Apfel.",
-      "info": "Nach „э́то“ steht der Nominativ, die Grundform: я́блоко. Einen Artikel (ein, der) gibt es im Russischen nicht."
+      "info": "Nach „э́то“ steht der Nominativ, die Grundform: я́блоко. Einen Artikel (ein, der) gibt es im Russischen nicht.",
+      "teile": [
+       {
+        "ru": "Э́то",
+        "de": "das ist",
+        "erkl": "ohne Wort für „ist“"
+       },
+       {
+        "ru": "я́блоко",
+        "de": "ein Apfel",
+        "erkl": "Nominativ nach э́то; sächlich, Endung -о"
+       }
+      ]
      },
      {
       "id": "ist",
@@ -1907,7 +3016,34 @@
       "stimme": "weiblich",
       "ru": "По-неме́цки «das ist», по-ру́сски — про́сто «э́то».",
       "de": "Auf Deutsch „das ist“, auf Russisch einfach „э́то“.",
-      "info": "In der Gegenwart fehlt das Wort „ist“: Э́то я́блоко = Das (ist ein) Apfel."
+      "info": "In der Gegenwart fehlt das Wort „ist“: Э́то я́блоко = Das (ist ein) Apfel.",
+      "teile": [
+       {
+        "ru": "По-неме́цки",
+        "de": "auf Deutsch",
+        "erkl": "wie, in welcher Sprache?; mit Bindestrich, ändert sich nie"
+       },
+       {
+        "ru": "«das ist»",
+        "de": "„das ist“",
+        "erkl": "die deutschen Wörter"
+       },
+       {
+        "ru": "по-ру́сски",
+        "de": "auf Russisch",
+        "erkl": "wie, in welcher Sprache?"
+       },
+       {
+        "ru": "про́сто",
+        "de": "einfach",
+        "erkl": "nur ein Wort genügt"
+       },
+       {
+        "ru": "«э́то»",
+        "de": "„э́то“",
+        "erkl": "heißt „das“ und zugleich „das ist“"
+       }
+      ]
      },
      {
       "id": "stol",
@@ -1918,7 +3054,24 @@
       "stimme": "maennlich",
       "ru": "Э́то стол, а э́то стул.",
       "de": "Das ist ein Tisch, und das ist ein Stuhl.",
-      "info": "„А“ = und / aber – es stellt zwei Dinge gegenüber."
+      "info": "„А“ = und / aber – es stellt zwei Dinge gegenüber.",
+      "teile": [
+       {
+        "ru": "Э́то стол",
+        "de": "das ist ein Tisch",
+        "erkl": "Nominativ nach э́то; стол ist männlich"
+       },
+       {
+        "ru": "а",
+        "de": "und",
+        "erkl": "stellt den zweiten Gegenstand daneben"
+       },
+       {
+        "ru": "э́то стул",
+        "de": "das ist ein Stuhl",
+        "erkl": "wieder Nominativ; стул ist männlich"
+       }
+      ]
      },
      {
       "id": "ktoeto",
@@ -1929,7 +3082,19 @@
       "stimme": "weiblich",
       "ru": "А кто э́то?",
       "de": "Und wer ist das?",
-      "info": "„Кто?“ = wer? Man fragt so nach Menschen und Tieren."
+      "info": "„Кто?“ = wer? Man fragt so nach Menschen und Tieren.",
+      "teile": [
+       {
+        "ru": "А",
+        "de": "und",
+        "erkl": "leitet die neue Frage ein"
+       },
+       {
+        "ru": "кто э́то",
+        "de": "wer ist das",
+        "erkl": "кто = wer (Menschen und Tiere); ohne „ist“"
+       }
+      ]
      },
      {
       "id": "koshka",
@@ -1940,7 +3105,14 @@
       "stimme": "maennlich",
       "ru": "Э́то ко́шка!",
       "de": "Das ist eine Katze!",
-      "info": "Auch hier der Nominativ nach „э́то“: ко́шка."
+      "info": "Auch hier der Nominativ nach „э́то“: ко́шка.",
+      "teile": [
+       {
+        "ru": "Э́то ко́шка",
+        "de": "das ist eine Katze",
+        "erkl": "Nominativ nach э́то; ко́шка ist weiblich (-а)"
+       }
+      ]
      },
      {
       "id": "spalten",
@@ -1951,7 +3123,29 @@
       "stimme": "weiblich",
       "ru": "Лю́ди и живо́тные — «кто?». Ве́щи — «что?».",
       "de": "Menschen und Tiere: „wer?“. Dinge: „was?“.",
-      "info": "Im Russischen sind Menschen und Tiere „belebt“: Man fragt „Кто э́то?“. Bei Dingen und Pflanzen fragt man „Что э́то?“."
+      "info": "Im Russischen sind Menschen und Tiere „belebt“: Man fragt „Кто э́то?“. Bei Dingen und Pflanzen fragt man „Что э́то?“.",
+      "teile": [
+       {
+        "ru": "Лю́ди и живо́тные",
+        "de": "Menschen und Tiere",
+        "erkl": "Nominativ Plural; лю́ди ist die Mehrzahl von челове́к"
+       },
+       {
+        "ru": "«кто?»",
+        "de": "„wer?“",
+        "erkl": "so fragt man nach Lebewesen; der Gedankenstrich heißt: dazu gehört"
+       },
+       {
+        "ru": "Ве́щи",
+        "de": "Dinge",
+        "erkl": "Nominativ Plural von вещь"
+       },
+       {
+        "ru": "«что?»",
+        "de": "„was?“",
+        "erkl": "so fragt man nach Dingen"
+       }
+      ]
      },
      {
       "id": "mama",
@@ -1962,7 +3156,24 @@
       "stimme": "weiblich",
       "ru": "Кто э́то? Э́то моя́ ма́ма.",
       "de": "Wer ist das? Das ist meine Mama.",
-      "info": "„Моя́“ = meine (vor weiblichen Wörtern). Mehr dazu in der nächsten Stunde."
+      "info": "„Моя́“ = meine (vor weiblichen Wörtern). Mehr dazu in der nächsten Stunde.",
+      "teile": [
+       {
+        "ru": "Кто э́то",
+        "de": "wer ist das",
+        "erkl": "кто, denn es geht um einen Menschen"
+       },
+       {
+        "ru": "Э́то",
+        "de": "das ist",
+        "erkl": "ohne Wort für „ist“"
+       },
+       {
+        "ru": "моя́ ма́ма",
+        "de": "meine Mama",
+        "erkl": "Nominativ; ма́ма ist weiblich, darum моя́"
+       }
+      ]
      },
      {
       "id": "hund",
@@ -1973,7 +3184,19 @@
       "stimme": "weiblich",
       "ru": "Ми́ша, э́то ко́шка?",
       "de": "Mischa, ist das eine Katze?",
-      "info": "Die Frage hat dieselbe Wortstellung wie die Aussage – nur die Stimme geht bei „ко́шка“ hoch."
+      "info": "Die Frage hat dieselbe Wortstellung wie die Aussage – nur die Stimme geht bei „ко́шка“ hoch.",
+      "teile": [
+       {
+        "ru": "Ми́ша",
+        "de": "Mischa",
+        "erkl": "Anrede"
+       },
+       {
+        "ru": "э́то ко́шка",
+        "de": "ist das eine Katze",
+        "erkl": "wie die Aussage, nur geht die Stimme bei ко́шка hoch"
+       }
+      ]
      },
      {
       "id": "net",
@@ -1984,7 +3207,24 @@
       "stimme": "maennlich",
       "ru": "Нет, э́то не ко́шка. Э́то соба́ка!",
       "de": "Nein, das ist keine Katze. Das ist ein Hund!",
-      "info": "„Нет“ = nein. „Не“ steht direkt vor dem Wort, das verneint wird: не ко́шка = keine Katze."
+      "info": "„Нет“ = nein. „Не“ steht direkt vor dem Wort, das verneint wird: не ко́шка = keine Katze.",
+      "teile": [
+       {
+        "ru": "Нет",
+        "de": "nein",
+        "erkl": "Antwort auf die Frage"
+       },
+       {
+        "ru": "э́то не ко́шка",
+        "de": "das ist keine Katze",
+        "erkl": "не steht direkt vor dem verneinten Wort"
+       },
+       {
+        "ru": "Э́то соба́ка",
+        "de": "das ist ein Hund",
+        "erkl": "Nominativ nach э́то; соба́ка ist weiblich"
+       }
+      ]
      },
      {
       "id": "direktor",
@@ -1995,7 +3235,19 @@
       "stimme": "maennlich",
       "ru": "А что э́то? Э́то дире́ктор!",
       "de": "Und was ist das? Das ist der Direktor!",
-      "info": "Petja fragt nach dem Direktor mit „что“ – als wäre er ein Ding."
+      "info": "Petja fragt nach dem Direktor mit „что“ – als wäre er ein Ding.",
+      "teile": [
+       {
+        "ru": "А что э́то",
+        "de": "und was ist das",
+        "erkl": "falsches Fragewort: nach einem Menschen fragt man mit кто, nicht mit что"
+       },
+       {
+        "ru": "Э́то дире́ктор",
+        "de": "das ist der Direktor",
+        "erkl": "Nominativ nach э́то"
+       }
+      ]
      },
      {
       "id": "kto",
@@ -2006,7 +3258,29 @@
       "stimme": "weiblich",
       "ru": "Пе́тя! Дире́ктор — не стол! Кто э́то?",
       "de": "Petja! Der Direktor ist kein Tisch! Wer ist das?",
-      "info": "Für Menschen immer „кто?“: Кто э́то? – Э́то дире́ктор."
+      "info": "Für Menschen immer „кто?“: Кто э́то? – Э́то дире́ктор.",
+      "teile": [
+       {
+        "ru": "Пе́тя",
+        "de": "Petja",
+        "erkl": "Anrede"
+       },
+       {
+        "ru": "Дире́ктор",
+        "de": "der Direktor",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "не стол",
+        "de": "ist kein Tisch",
+        "erkl": "не = kein; der Gedankenstrich steht für „ist“"
+       },
+       {
+        "ru": "Кто э́то",
+        "de": "wer ist das",
+        "erkl": "so ist es richtig: кто, denn ein Mensch"
+       }
+      ]
      },
      {
       "id": "klass",
@@ -2017,7 +3291,19 @@
       "stimme": "weiblich",
       "ru": "А э́то наш класс!",
       "de": "Und das ist unsere Klasse!",
-      "info": "„Наш класс“ = unsere Klasse. „Класс“ ist im Russischen männlich."
+      "info": "„Наш класс“ = unsere Klasse. „Класс“ ist im Russischen männlich.",
+      "teile": [
+       {
+        "ru": "А э́то",
+        "de": "und das ist",
+        "erkl": "„ist“ entfällt"
+       },
+       {
+        "ru": "наш класс",
+        "de": "unsere Klasse",
+        "erkl": "Nominativ; класс ist männlich, darum наш"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -2139,7 +3425,19 @@
       "stimme": "weiblich",
       "ru": "Сего́дня: он, она́ и оно́.",
       "de": "Heute: er, sie und es.",
-      "info": "Jedes russische Hauptwort ist männlich (он), weiblich (она́) oder sächlich (оно́). Merke: Ein Stuhl ist „er“, nicht „es“."
+      "info": "Jedes russische Hauptwort ist männlich (он), weiblich (она́) oder sächlich (оно́). Merke: Ein Stuhl ist „er“, nicht „es“.",
+      "teile": [
+       {
+        "ru": "Сего́дня",
+        "de": "heute",
+        "erkl": "gesprochen „сево́дня“"
+       },
+       {
+        "ru": "он, она́ и оно́",
+        "de": "er, sie und es",
+        "erkl": "die drei Wörter für die drei Geschlechter; и = und"
+       }
+      ]
      },
      {
       "id": "stol",
@@ -2150,7 +3448,24 @@
       "stimme": "weiblich",
       "ru": "Стол — он. Мой стол.",
       "de": "Der Tisch ist männlich. Mein Tisch.",
-      "info": "Ein Mitlaut am Ende: männlich. „Мой“ = mein (männlich)."
+      "info": "Ein Mitlaut am Ende: männlich. „Мой“ = mein (männlich).",
+      "teile": [
+       {
+        "ru": "Стол",
+        "de": "der Tisch",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "он",
+        "de": "ist männlich",
+        "erkl": "wörtlich „er“; der Gedankenstrich steht für „ist“"
+       },
+       {
+        "ru": "Мой стол",
+        "de": "mein Tisch",
+        "erkl": "мой ist die männliche Form, passend zu стол"
+       }
+      ]
      },
      {
       "id": "kniga",
@@ -2161,7 +3476,24 @@
       "stimme": "weiblich",
       "ru": "Кни́га — она́. Моя́ кни́га.",
       "de": "Das Buch ist weiblich. Mein Buch.",
-      "info": "Endung -а oder -я: weiblich. „Моя́“ = mein(e) vor weiblichen Wörtern."
+      "info": "Endung -а oder -я: weiblich. „Моя́“ = mein(e) vor weiblichen Wörtern.",
+      "teile": [
+       {
+        "ru": "Кни́га",
+        "de": "das Buch",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "она́",
+        "de": "ist weiblich",
+        "erkl": "wörtlich „sie“, wegen der Endung -а"
+       },
+       {
+        "ru": "Моя́ кни́га",
+        "de": "mein Buch",
+        "erkl": "моя́ ist die weibliche Form, passend zu кни́га"
+       }
+      ]
      },
      {
       "id": "okno",
@@ -2172,7 +3504,24 @@
       "stimme": "maennlich",
       "ru": "Окно́ — оно́. Моё окно́.",
       "de": "Das Fenster ist sächlich. Mein Fenster.",
-      "info": "Endung -о oder -е: sächlich. „Моё“ = mein vor sächlichen Wörtern."
+      "info": "Endung -о oder -е: sächlich. „Моё“ = mein vor sächlichen Wörtern.",
+      "teile": [
+       {
+        "ru": "Окно́",
+        "de": "das Fenster",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "оно́",
+        "de": "ist sächlich",
+        "erkl": "wörtlich „es“, wegen der Endung -о"
+       },
+       {
+        "ru": "Моё окно́",
+        "de": "mein Fenster",
+        "erkl": "моё ist die sächliche Form, passend zu окно́"
+       }
+      ]
      },
      {
       "id": "endung",
@@ -2183,7 +3532,14 @@
       "stimme": "weiblich",
       "ru": "Смотри́те на после́днюю бу́кву!",
       "de": "Schaut auf den letzten Buchstaben!",
-      "info": "Mitlaut oder -й: он (стол, чай). -а, -я: она́ (кни́га, неде́ля). -о, -е, -ё: оно́ (окно́, мо́ре). Auch Wörter auf -мя sind sächlich (и́мя = Name)."
+      "info": "Mitlaut oder -й: он (стол, чай). -а, -я: она́ (кни́га, неде́ля). -о, -е, -ё: оно́ (окно́, мо́ре). Auch Wörter auf -мя sind sächlich (и́мя = Name).",
+      "teile": [
+       {
+        "ru": "Смотри́те на после́днюю бу́кву",
+        "de": "schaut auf den letzten Buchstaben",
+        "erkl": "смотре́ть на + Akkusativ, denn wohin?: после́дняя бу́ква → после́днюю бу́кву"
+       }
+      ]
      },
      {
       "id": "dom",
@@ -2194,7 +3550,24 @@
       "stimme": "maennlich",
       "ru": "Дом — он. Мой дом!",
       "de": "Das Haus ist männlich. Mein Haus!",
-      "info": "„Дом“ endet auf den Mitlaut м, also männlich."
+      "info": "„Дом“ endet auf den Mitlaut м, also männlich.",
+      "teile": [
+       {
+        "ru": "Дом",
+        "de": "das Haus",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "он",
+        "de": "ist männlich",
+        "erkl": "wörtlich „er“, weil дом auf einen Mitlaut endet"
+       },
+       {
+        "ru": "Мой дом",
+        "de": "mein Haus",
+        "erkl": "мой, denn дом ist männlich"
+       }
+      ]
      },
      {
       "id": "ruchka",
@@ -2205,7 +3578,24 @@
       "stimme": "weiblich",
       "ru": "Где моя́ ру́чка? Вот она́!",
       "de": "Wo ist mein Stift? Da ist er!",
-      "info": "„Ру́чка“ endet auf -а, deshalb steht dafür „она́“ – auch wenn man auf Deutsch „der Stift“ sagt."
+      "info": "„Ру́чка“ endet auf -а, deshalb steht dafür „она́“ – auch wenn man auf Deutsch „der Stift“ sagt.",
+      "teile": [
+       {
+        "ru": "Где",
+        "de": "wo",
+        "erkl": "Frage nach dem Ort"
+       },
+       {
+        "ru": "моя́ ру́чка",
+        "de": "mein Stift",
+        "erkl": "Nominativ; ру́чка ist weiblich, darum моя́"
+       },
+       {
+        "ru": "Вот она́",
+        "de": "da ist er",
+        "erkl": "вот zeigt hin; она́ (sie), weil ру́чка weiblich ist"
+       }
+      ]
      },
      {
       "id": "fehler",
@@ -2216,7 +3606,19 @@
       "stimme": "maennlich",
       "ru": "А э́то моя́ я́блоко!",
       "de": "Und das ist mein Apfel! (mit Fehler)",
-      "info": "Mischa irrt sich: „я́блоко“ endet auf -о."
+      "info": "Mischa irrt sich: „я́блоко“ endet auf -о.",
+      "teile": [
+       {
+        "ru": "А э́то",
+        "de": "und das ist",
+        "erkl": "„ist“ entfällt"
+       },
+       {
+        "ru": "моя́ я́блоко",
+        "de": "mein Apfel (falsche Form)",
+        "erkl": "falsch: моя́ ist weiblich, я́блоко aber sächlich (-о); richtig: моё я́блоко"
+       }
+      ]
      },
      {
       "id": "moyo",
@@ -2227,7 +3629,24 @@
       "stimme": "weiblich",
       "ru": "Не «моя́», а «моё я́блоко», Ми́ша.",
       "de": "Nicht „моя́“, sondern „моё я́блоко“, Mischa.",
-      "info": "Endung -о → sächlich → моё я́блоко. „Не …, а …“ = nicht …, sondern …"
+      "info": "Endung -о → sächlich → моё я́блоко. „Не …, а …“ = nicht …, sondern …",
+      "teile": [
+       {
+        "ru": "Не «моя́»",
+        "de": "nicht „моя́“",
+        "erkl": "не verneint die falsche Form"
+       },
+       {
+        "ru": "а «моё я́блоко»",
+        "de": "sondern „mein Apfel“",
+        "erkl": "а = sondern; моё, denn я́блоко ist sächlich"
+       },
+       {
+        "ru": "Ми́ша",
+        "de": "Mischa",
+        "erkl": "Anrede"
+       }
+      ]
      },
      {
       "id": "papa",
@@ -2238,7 +3657,24 @@
       "stimme": "maennlich",
       "ru": "А па́па? Па́па — она́?!",
       "de": "Und Papa? Ist Papa eine „sie“?!",
-      "info": "„Па́па“ endet auf -а wie ein weibliches Wort."
+      "info": "„Па́па“ endet auf -а wie ein weibliches Wort.",
+      "teile": [
+       {
+        "ru": "А па́па",
+        "de": "und Papa?",
+        "erkl": "а knüpft eine neue Frage an"
+       },
+       {
+        "ru": "Па́па",
+        "de": "ist Papa",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "она́",
+        "de": "eine „sie“",
+        "erkl": "falsch vermutet: па́па endet zwar auf -а, ist aber männlich"
+       }
+      ]
      },
      {
       "id": "papa2",
@@ -2249,7 +3685,34 @@
       "stimme": "weiblich",
       "ru": "Нет! Па́па — мужчи́на: он, мой па́па.",
       "de": "Nein! Papa ist ein Mann: „er“, mein Papa.",
-      "info": "Bei Menschen entscheidet das natürliche Geschlecht: па́па, дя́дя (Onkel), де́душка (Opa) sind männlich, obwohl sie auf -а/-я enden."
+      "info": "Bei Menschen entscheidet das natürliche Geschlecht: па́па, дя́дя (Onkel), де́душка (Opa) sind männlich, obwohl sie auf -а/-я enden.",
+      "teile": [
+       {
+        "ru": "Нет",
+        "de": "nein",
+        "erkl": "Petja irrt sich"
+       },
+       {
+        "ru": "Па́па",
+        "de": "Papa",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "мужчи́на",
+        "de": "ist ein Mann",
+        "erkl": "Nominativ hinter dem Gedankenstrich („ist“); trotz -а männlich"
+       },
+       {
+        "ru": "он",
+        "de": "„er“",
+        "erkl": "also das männliche Wort"
+       },
+       {
+        "ru": "мой па́па",
+        "de": "mein Papa",
+        "erkl": "мой (männlich), denn hier zählt das natürliche Geschlecht"
+       }
+      ]
      },
      {
       "id": "weich",
@@ -2260,7 +3723,24 @@
       "stimme": "weiblich",
       "ru": "Слова́ на мя́гкий знак на́до запо́мнить.",
       "de": "Wörter mit Weichheitszeichen am Ende muss man sich merken.",
-      "info": "„Мя́гкий знак“ heißt das Weichheitszeichen ь. Es verrät das Geschlecht nicht: Wörter auf -ь sind männlich oder weiblich. „На́до“ = man muss."
+      "info": "„Мя́гкий знак“ heißt das Weichheitszeichen ь. Es verrät das Geschlecht nicht: Wörter auf -ь sind männlich oder weiblich. „На́до“ = man muss.",
+      "teile": [
+       {
+        "ru": "Слова́",
+        "de": "Wörter",
+        "erkl": "Akkusativ Plural, denn was muss man sich merken?; wie der Nominativ: сло́во → слова́"
+       },
+       {
+        "ru": "на мя́гкий знак",
+        "de": "auf Weichheitszeichen",
+        "erkl": "на + Akkusativ = „endend auf“; wie der Nominativ, weil Sache"
+       },
+       {
+        "ru": "на́до запо́мнить",
+        "de": "muss man sich merken",
+        "erkl": "на́до + Infinitiv = „man muss“; запо́мнить ist vollendet: einmal und behalten"
+       }
+      ]
      },
      {
       "id": "dver",
@@ -2271,7 +3751,29 @@
       "stimme": "weiblich",
       "ru": "Дверь — она́, а день — он.",
       "de": "Die Tür ist weiblich, der Tag ist männlich.",
-      "info": "Weiblich: дверь, ночь, тетра́дь. Männlich: день, слова́рь. Wörter auf -ь deshalb immer mit Geschlecht lernen."
+      "info": "Weiblich: дверь, ночь, тетра́дь. Männlich: день, слова́рь. Wörter auf -ь deshalb immer mit Geschlecht lernen.",
+      "teile": [
+       {
+        "ru": "Дверь",
+        "de": "die Tür",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "она́",
+        "de": "ist weiblich",
+        "erkl": "wörtlich „sie“"
+       },
+       {
+        "ru": "а день",
+        "de": "der Tag aber",
+        "erkl": "а stellt gegenüber; день = Tag"
+       },
+       {
+        "ru": "он",
+        "de": "ist männlich",
+        "erkl": "wörtlich „er“, obwohl auch день auf -ь endet"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -2398,7 +3900,19 @@
       "stimme": "weiblich",
       "ru": "Вот стол. А вот столы́!",
       "de": "Hier ist ein Tisch. Und hier sind Tische!",
-      "info": "Männliche Wörter bekommen im Plural meistens -ы: стол → столы́. Die Betonung wandert hier auf das Ende."
+      "info": "Männliche Wörter bekommen im Plural meistens -ы: стол → столы́. Die Betonung wandert hier auf das Ende.",
+      "teile": [
+       {
+        "ru": "Вот стол",
+        "de": "hier ist ein Tisch",
+        "erkl": "вот zeigt hin; Einzahl, Grundform"
+       },
+       {
+        "ru": "А вот столы́",
+        "de": "und hier sind Tische",
+        "erkl": "Nominativ Plural: стол → столы́"
+       }
+      ]
      },
      {
       "id": "lampa",
@@ -2409,7 +3923,19 @@
       "stimme": "weiblich",
       "ru": "Ла́мпа — ла́мпы.",
       "de": "Eine Lampe – Lampen.",
-      "info": "Weibliche Wörter: -а wird zu -ы (ла́мпа → ла́мпы)."
+      "info": "Weibliche Wörter: -а wird zu -ы (ла́мпа → ла́мпы).",
+      "teile": [
+       {
+        "ru": "Ла́мпа",
+        "de": "eine Lampe",
+        "erkl": "Nominativ Singular"
+       },
+       {
+        "ru": "ла́мпы",
+        "de": "Lampen",
+        "erkl": "Nominativ Plural: -а wird zu -ы"
+       }
+      ]
      },
      {
       "id": "okno",
@@ -2420,7 +3946,19 @@
       "stimme": "weiblich",
       "ru": "Окно́ — о́кна.",
       "de": "Ein Fenster – Fenster.",
-      "info": "Sächliche Wörter: -о wird zu -а (окно́ → о́кна). Die Betonung springt nach vorn."
+      "info": "Sächliche Wörter: -о wird zu -а (окно́ → о́кна). Die Betonung springt nach vorn.",
+      "teile": [
+       {
+        "ru": "Окно́",
+        "de": "ein Fenster",
+        "erkl": "Nominativ Singular"
+       },
+       {
+        "ru": "о́кна",
+        "de": "Fenster (Mehrzahl)",
+        "erkl": "Nominativ Plural: -о wird zu -а, Betonung vorne"
+       }
+      ]
      },
      {
       "id": "fehler",
@@ -2431,7 +3969,19 @@
       "stimme": "maennlich",
       "ru": "Кни́га — кни́гы!",
       "de": "Ein Buch – „knigy“!",
-      "info": "Mischa hat die -ы-Regel angewendet – aber nach г geht das nicht."
+      "info": "Mischa hat die -ы-Regel angewendet – aber nach г geht das nicht.",
+      "teile": [
+       {
+        "ru": "Кни́га",
+        "de": "ein Buch",
+        "erkl": "Nominativ Singular"
+       },
+       {
+        "ru": "кни́гы",
+        "de": "„knigy“ (falsch)",
+        "erkl": "falsch: nach г schreibt man nie ы; richtig ist кни́ги"
+       }
+      ]
      },
      {
       "id": "igi",
@@ -2442,7 +3992,34 @@
       "stimme": "weiblich",
       "ru": "Нет, Ми́ша: по́сле «гэ» пи́шется «и». Кни́ги!",
       "de": "Nein, Mischa: Nach „г“ schreibt man „и“. Bücher!",
-      "info": "Nach г, к, х, ж, ч, ш, щ schreibt man nie „ы“, immer „и“: кни́ги."
+      "info": "Nach г, к, х, ж, ч, ш, щ schreibt man nie „ы“, immer „и“: кни́ги.",
+      "teile": [
+       {
+        "ru": "Нет",
+        "de": "nein",
+        "erkl": "Mischa hat einen Fehler gemacht"
+       },
+       {
+        "ru": "Ми́ша",
+        "de": "Mischa",
+        "erkl": "Anrede"
+       },
+       {
+        "ru": "по́сле «гэ»",
+        "de": "nach „г“",
+        "erkl": "nach по́сле steht der Genitiv; der Buchstabenname гэ ändert sich aber nicht"
+       },
+       {
+        "ru": "пи́шется «и»",
+        "de": "schreibt man „и“",
+        "erkl": "wörtlich „schreibt sich“, von писа́ться"
+       },
+       {
+        "ru": "Кни́ги",
+        "de": "Bücher",
+        "erkl": "Nominativ Plural, richtig mit и"
+       }
+      ]
      },
      {
       "id": "regel",
@@ -2453,7 +4030,24 @@
       "stimme": "weiblich",
       "ru": "По́сле «гэ», «ка», «ха», «жэ», «че», «ша», «ща» пи́шется «и».",
       "de": "Nach г, к, х, ж, ч, ш, щ schreibt man „и“.",
-      "info": "Gesprochen werden die Namen der Buchstaben г, к, х, ж, ч, ш, щ. „Пи́шется“ = man schreibt. Diese Rechtschreibregel gilt überall im Russischen, nicht nur im Plural."
+      "info": "Gesprochen werden die Namen der Buchstaben г, к, х, ж, ч, ш, щ. „Пи́шется“ = man schreibt. Diese Rechtschreibregel gilt überall im Russischen, nicht nur im Plural.",
+      "teile": [
+       {
+        "ru": "По́сле",
+        "de": "nach",
+        "erkl": "verlangt den Genitiv; die Buchstabennamen ändern sich aber nicht"
+       },
+       {
+        "ru": "«гэ», «ка», «ха», «жэ», «че», «ша», «ща»",
+        "de": "г, к, х, ж, ч, ш, щ",
+        "erkl": "die Namen der sieben Buchstaben"
+       },
+       {
+        "ru": "пи́шется «и»",
+        "de": "schreibt man „и“",
+        "erkl": "wörtlich „schreibt sich и“, von писа́ться"
+       }
+      ]
      },
      {
       "id": "ruchki",
@@ -2464,7 +4058,29 @@
       "stimme": "maennlich",
       "ru": "Ру́чка — ру́чки, нож — ножи́.",
       "de": "Stift – Stifte, Messer – Messer.",
-      "info": "Nach к (ру́чки) und nach ж (ножи́) schreibt man „и“ – auch wenn man [naschý] hört."
+      "info": "Nach к (ру́чки) und nach ж (ножи́) schreibt man „и“ – auch wenn man [naschý] mit stimmhaftem „sch“ wie in „Garage“ hört.",
+      "teile": [
+       {
+        "ru": "Ру́чка",
+        "de": "Stift",
+        "erkl": "Nominativ Singular"
+       },
+       {
+        "ru": "ру́чки",
+        "de": "Stifte",
+        "erkl": "Nominativ Plural: nach к steht и"
+       },
+       {
+        "ru": "нож",
+        "de": "Messer (eines)",
+        "erkl": "Nominativ Singular"
+       },
+       {
+        "ru": "ножи́",
+        "de": "Messer (mehrere)",
+        "erkl": "Nominativ Plural: nach ж steht и; die Betonung geht ans Ende"
+       }
+      ]
      },
      {
       "id": "dver",
@@ -2475,7 +4091,29 @@
       "stimme": "weiblich",
       "ru": "Дверь — две́ри, неде́ля — неде́ли.",
       "de": "Tür – Türen, Woche – Wochen.",
-      "info": "Wörter auf -ь und -я (und -й) bekommen -и: две́ри, неде́ли, музе́и. Sächliche auf -е bekommen -я: мо́ре → моря́."
+      "info": "Wörter auf -ь und -я (und -й) bekommen -и: две́ри, неде́ли, музе́и. Sächliche auf -е bekommen -я: мо́ре → моря́.",
+      "teile": [
+       {
+        "ru": "Дверь",
+        "de": "Tür",
+        "erkl": "Nominativ Singular"
+       },
+       {
+        "ru": "две́ри",
+        "de": "Türen",
+        "erkl": "Nominativ Plural: -ь wird zu -и"
+       },
+       {
+        "ru": "неде́ля",
+        "de": "Woche",
+        "erkl": "Nominativ Singular"
+       },
+       {
+        "ru": "неде́ли",
+        "de": "Wochen",
+        "erkl": "Nominativ Plural: -я wird zu -и"
+       }
+      ]
      },
      {
       "id": "yabloko",
@@ -2486,7 +4124,19 @@
       "stimme": "weiblich",
       "ru": "Я́блоко — я́блоки!",
       "de": "Ein Apfel – Äpfel!",
-      "info": "Ausnahme: Eigentlich bekäme ein sächliches Wort -а, aber es heißt я́блоки."
+      "info": "Ausnahme: Eigentlich bekäme ein sächliches Wort -а, aber es heißt я́блоки.",
+      "teile": [
+       {
+        "ru": "Я́блоко",
+        "de": "ein Apfel",
+        "erkl": "Nominativ Singular, sächlich"
+       },
+       {
+        "ru": "я́блоки",
+        "de": "Äpfel",
+        "erkl": "Nominativ Plural mit -и: eine Ausnahme"
+       }
+      ]
      },
      {
       "id": "stul",
@@ -2497,7 +4147,19 @@
       "stimme": "weiblich",
       "ru": "А стул? Сту́лья!",
       "de": "Und der Stuhl? Stühle!",
-      "info": "Weitere Sonderformen: стул → сту́лья, брат → бра́тья, друг → друзья́."
+      "info": "Weitere Sonderformen: стул → сту́лья, брат → бра́тья, друг → друзья́.",
+      "teile": [
+       {
+        "ru": "А стул",
+        "de": "und der Stuhl?",
+        "erkl": "а leitet die Frage ein; Nominativ Singular"
+       },
+       {
+        "ru": "Сту́лья",
+        "de": "Stühle",
+        "erkl": "Nominativ Plural, Sonderform auf -ья"
+       }
+      ]
      },
      {
       "id": "doma",
@@ -2508,7 +4170,29 @@
       "stimme": "weiblich",
       "ru": "Дом — дома́, го́род — города́.",
       "de": "Haus – Häuser, Stadt – Städte.",
-      "info": "Einige männliche Wörter bekommen betontes -а́: дома́, города́, глаза́ (Augen)."
+      "info": "Einige männliche Wörter bekommen betontes -а́: дома́, города́, глаза́ (Augen).",
+      "teile": [
+       {
+        "ru": "Дом",
+        "de": "Haus",
+        "erkl": "Nominativ Singular"
+       },
+       {
+        "ru": "дома́",
+        "de": "Häuser",
+        "erkl": "Nominativ Plural mit betontem -а́"
+       },
+       {
+        "ru": "го́род",
+        "de": "Stadt",
+        "erkl": "Nominativ Singular, im Russischen männlich"
+       },
+       {
+        "ru": "города́",
+        "de": "Städte",
+        "erkl": "Nominativ Plural mit betontem -а́"
+       }
+      ]
      },
      {
       "id": "deti",
@@ -2519,7 +4203,29 @@
       "stimme": "weiblich",
       "ru": "Оди́н — ребёнок, а мы все — де́ти!",
       "de": "Einer ist ein Kind, wir alle sind Kinder!",
-      "info": "Ganz eigene Pluralwörter: ребёнок → де́ти, челове́к → лю́ди."
+      "info": "Ganz eigene Pluralwörter: ребёнок → де́ти, челове́к → лю́ди.",
+      "teile": [
+       {
+        "ru": "Оди́н",
+        "de": "einer",
+        "erkl": "Nominativ, männlich"
+       },
+       {
+        "ru": "ребёнок",
+        "de": "ist ein Kind",
+        "erkl": "Nominativ hinter dem Gedankenstrich („ist“)"
+       },
+       {
+        "ru": "а мы все",
+        "de": "wir alle aber",
+        "erkl": "а stellt gegenüber; все = alle"
+       },
+       {
+        "ru": "де́ти",
+        "de": "sind Kinder",
+        "erkl": "Nominativ Plural, ganz eigenes Wort zu ребёнок"
+       }
+      ]
      },
      {
       "id": "moi",
@@ -2530,7 +4236,19 @@
       "stimme": "weiblich",
       "ru": "Мой стол — мои́ столы́.",
       "de": "Mein Tisch – meine Tische.",
-      "info": "Im Plural heißt „meine“ für alle Geschlechter „мои́“: мои́ столы́, мои́ кни́ги, мои́ о́кна."
+      "info": "Im Plural heißt „meine“ für alle Geschlechter „мои́“: мои́ столы́, мои́ кни́ги, мои́ о́кна.",
+      "teile": [
+       {
+        "ru": "Мой стол",
+        "de": "mein Tisch",
+        "erkl": "Einzahl: мой (männlich)"
+       },
+       {
+        "ru": "мои́ столы́",
+        "de": "meine Tische",
+        "erkl": "Mehrzahl: мой → мои́, стол → столы́"
+       }
+      ]
      },
      {
       "id": "pirogi",
@@ -2541,7 +4259,19 @@
       "stimme": "maennlich",
       "ru": "Мой пиро́г — мои́ пироги́!",
       "de": "Mein Kuchen – meine Kuchen!",
-      "info": "Nach г wieder „и“: пироги́. Die Betonung liegt am Ende."
+      "info": "Nach г wieder „и“: пироги́. Die Betonung liegt am Ende.",
+      "teile": [
+       {
+        "ru": "Мой пиро́г",
+        "de": "mein Kuchen",
+        "erkl": "Einzahl; пиро́г ist männlich"
+       },
+       {
+        "ru": "мои́ пироги́",
+        "de": "meine Kuchen",
+        "erkl": "Mehrzahl: nach г steht и"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -2663,7 +4393,19 @@
       "stimme": "weiblich",
       "ru": "Что я де́лаю? Я чита́ю.",
       "de": "Was mache ich? Ich lese.",
-      "info": "Das Verb endet je nach Person anders. „Я“ → -ю: я чита́ю. Grundform: чита́ть (lesen)."
+      "info": "Das Verb endet je nach Person anders. „Я“ → -ю: я чита́ю. Grundform: чита́ть (lesen).",
+      "teile": [
+       {
+        "ru": "Что я де́лаю",
+        "de": "was mache ich",
+        "erkl": "что = was; де́лаю von де́лать, zu я gehört -ю"
+       },
+       {
+        "ru": "Я чита́ю",
+        "de": "ich lese",
+        "erkl": "von чита́ть; unvollendet, denn es geschieht gerade"
+       }
+      ]
      },
      {
       "id": "vopros",
@@ -2674,7 +4416,19 @@
       "stimme": "weiblich",
       "ru": "Ми́ша, что ты де́лаешь?",
       "de": "Mischa, was machst du?",
-      "info": "„Что ты де́лаешь?“ = Was machst du? „Ты“ → -ешь: де́лаешь."
+      "info": "„Что ты де́лаешь?“ = Was machst du? „Ты“ → -ешь: де́лаешь.",
+      "teile": [
+       {
+        "ru": "Ми́ша",
+        "de": "Mischa",
+        "erkl": "Anrede"
+       },
+       {
+        "ru": "что ты де́лаешь",
+        "de": "was machst du",
+        "erkl": "де́лаешь von де́лать; zu ты (du) gehört -ешь"
+       }
+      ]
      },
      {
       "id": "tozhe",
@@ -2685,7 +4439,14 @@
       "stimme": "maennlich",
       "ru": "Я то́же чита́ю!",
       "de": "Ich lese auch!",
-      "info": "„То́же“ = auch. Bei „я“ wieder -ю."
+      "info": "„То́же“ = auch. Bei „я“ wieder -ю.",
+      "teile": [
+       {
+        "ru": "Я то́же чита́ю",
+        "de": "ich lese auch",
+        "erkl": "то́же = auch; чита́ю von чита́ть, zu я gehört -ю"
+       }
+      ]
      },
      {
       "id": "komiks",
@@ -2696,7 +4457,24 @@
       "stimme": "weiblich",
       "ru": "Ты чита́ешь ко́микс, Ми́ша!",
       "de": "Du liest einen Comic, Mischa!",
-      "info": "„Ты“ → -ешь: ты чита́ешь. Hinter „чита́ешь“ steht, was man liest (Akkusativ): ко́микс."
+      "info": "„Ты“ → -ешь: ты чита́ешь. Hinter „чита́ешь“ steht, was man liest (Akkusativ): ко́микс.",
+      "teile": [
+       {
+        "ru": "Ты чита́ешь",
+        "de": "du liest",
+        "erkl": "von чита́ть; zu ты gehört -ешь"
+       },
+       {
+        "ru": "ко́микс",
+        "de": "einen Comic",
+        "erkl": "Akkusativ, denn was?; bei Dingen (männlich) wie der Nominativ"
+       },
+       {
+        "ru": "Ми́ша",
+        "de": "Mischa",
+        "erkl": "Anrede am Satzende"
+       }
+      ]
      },
      {
       "id": "on",
@@ -2707,7 +4485,19 @@
       "stimme": "weiblich",
       "ru": "Пе́тя чита́ет. А́ня то́же чита́ет.",
       "de": "Petja liest. Anja liest auch.",
-      "info": "„Он“ (er), „она́“ (sie), „оно́“ (es) → -ет: чита́ет. Ein Name zählt wie „er“ oder „sie“."
+      "info": "„Он“ (er), „она́“ (sie), „оно́“ (es) → -ет: чита́ет. Ein Name zählt wie „er“ oder „sie“.",
+      "teile": [
+       {
+        "ru": "Пе́тя чита́ет",
+        "de": "Petja liest",
+        "erkl": "von чита́ть; Petja ist „er“, darum -ет"
+       },
+       {
+        "ru": "А́ня то́же чита́ет",
+        "de": "Anja liest auch",
+        "erkl": "Anja ist „sie“, auch -ет; то́же = auch"
+       }
+      ]
      },
      {
       "id": "my",
@@ -2718,7 +4508,19 @@
       "stimme": "weiblich",
       "ru": "Мы чита́ем кни́гу.",
       "de": "Wir lesen ein Buch.",
-      "info": "„Мы“ → -ем: чита́ем. „Кни́гу“: Akkusativ, denn was lesen wir? -а wird zu -у."
+      "info": "„Мы“ → -ем: чита́ем. „Кни́гу“: Akkusativ, denn was lesen wir? -а wird zu -у.",
+      "teile": [
+       {
+        "ru": "Мы чита́ем",
+        "de": "wir lesen",
+        "erkl": "von чита́ть; zu мы gehört -ем"
+       },
+       {
+        "ru": "кни́гу",
+        "de": "ein Buch",
+        "erkl": "Akkusativ, denn was?: кни́га → кни́гу"
+       }
+      ]
      },
      {
       "id": "vy",
@@ -2729,7 +4531,19 @@
       "stimme": "weiblich",
       "ru": "Вы чита́ете о́чень хорошо́!",
       "de": "Ihr lest sehr gut!",
-      "info": "„Вы“ (ihr oder höfliches Sie) → Endung -ете: чита́ете."
+      "info": "„Вы“ (ihr oder höfliches Sie) → Endung -ете: чита́ете.",
+      "teile": [
+       {
+        "ru": "Вы чита́ете",
+        "de": "ihr lest",
+        "erkl": "von чита́ть; zu вы gehört -ете"
+       },
+       {
+        "ru": "о́чень хорошо́",
+        "de": "sehr gut",
+        "erkl": "wie lest ihr?"
+       }
+      ]
      },
      {
       "id": "fehler",
@@ -2740,7 +4554,19 @@
       "stimme": "maennlich",
       "ru": "А они́? Они́ чита́ет!",
       "de": "Und sie? Sie „liest“!",
-      "info": "Petja irrt sich: Bei „они́“ (sie, mehrere) braucht man eine andere Endung."
+      "info": "Petja irrt sich: Bei „они́“ (sie, mehrere) braucht man eine andere Endung.",
+      "teile": [
+       {
+        "ru": "А они́",
+        "de": "und sie?",
+        "erkl": "они́ = sie (mehrere)"
+       },
+       {
+        "ru": "Они́ чита́ет",
+        "de": "sie „liest“ (falsch)",
+        "erkl": "falsch: чита́ет gehört zu он oder она́; zu они́ braucht man чита́ют"
+       }
+      ]
      },
      {
       "id": "oni",
@@ -2751,7 +4577,24 @@
       "stimme": "weiblich",
       "ru": "Нет, Пе́тя: они́ чита́ют.",
       "de": "Nein, Petja: sie lesen.",
-      "info": "„Они́“ → -ют: чита́ют. So gehen viele Verben auf -ать: де́лать, ду́мать, знать."
+      "info": "„Они́“ → -ют: чита́ют. So gehen viele Verben auf -ать: де́лать, ду́мать, знать.",
+      "teile": [
+       {
+        "ru": "Нет",
+        "de": "nein",
+        "erkl": "Petja hat einen Fehler gemacht"
+       },
+       {
+        "ru": "Пе́тя",
+        "de": "Petja",
+        "erkl": "Anrede"
+       },
+       {
+        "ru": "они́ чита́ют",
+        "de": "sie lesen",
+        "erkl": "von чита́ть; zu они́ gehört -ют"
+       }
+      ]
      },
      {
       "id": "govor1",
@@ -2762,7 +4605,24 @@
       "stimme": "weiblich",
       "ru": "Тепе́рь «говори́ть»: я говорю́, ты говори́шь.",
       "de": "Jetzt „говори́ть“ (sprechen): ich spreche, du sprichst.",
-      "info": "Zweite Gruppe: я говорю́ (-ю wie bei „чита́ю“), aber ты говори́шь – hier hat die Endung ein „и“ statt „е“."
+      "info": "Zweite Gruppe: я говорю́ (-ю wie bei „чита́ю“), aber ты говори́шь – hier hat die Endung ein „и“ statt „е“.",
+      "teile": [
+       {
+        "ru": "Тепе́рь «говори́ть»",
+        "de": "jetzt „sprechen“",
+        "erkl": "говори́ть ist die Grundform, unvollendet"
+       },
+       {
+        "ru": "я говорю́",
+        "de": "ich spreche",
+        "erkl": "zu я gehört -ю"
+       },
+       {
+        "ru": "ты говори́шь",
+        "de": "du sprichst",
+        "erkl": "zu ты gehört hier -ишь"
+       }
+      ]
      },
      {
       "id": "govor2",
@@ -2773,7 +4633,24 @@
       "stimme": "weiblich",
       "ru": "Он говори́т, мы говори́м, вы говори́те.",
       "de": "Er spricht, wir sprechen, ihr sprecht.",
-      "info": "Endungen: -ит, -им, -ите. Die Betonung liegt auf der Endung."
+      "info": "Endungen: -ит, -им, -ите. Die Betonung liegt auf der Endung.",
+      "teile": [
+       {
+        "ru": "Он говори́т",
+        "de": "er spricht",
+        "erkl": "von говори́ть: Endung -ит"
+       },
+       {
+        "ru": "мы говори́м",
+        "de": "wir sprechen",
+        "erkl": "zu мы gehört -им"
+       },
+       {
+        "ru": "вы говори́те",
+        "de": "ihr sprecht",
+        "erkl": "zu вы gehört -ите"
+       }
+      ]
      },
      {
       "id": "govor3",
@@ -2784,7 +4661,19 @@
       "stimme": "weiblich",
       "ru": "Они́ говоря́т по-ру́сски!",
       "de": "Sie sprechen Russisch!",
-      "info": "„Они́“ → -ят: говоря́т. „По-ру́сски“ = auf Russisch."
+      "info": "„Они́“ → -ят: говоря́т. „По-ру́сски“ = auf Russisch.",
+      "teile": [
+       {
+        "ru": "Они́ говоря́т",
+        "de": "sie sprechen",
+        "erkl": "von говори́ть; zu они́ gehört -ят"
+       },
+       {
+        "ru": "по-ру́сски",
+        "de": "Russisch",
+        "erkl": "wörtlich „auf Russisch“ (wie?); ändert sich nie"
+       }
+      ]
      },
      {
       "id": "petya",
@@ -2795,7 +4684,19 @@
       "stimme": "weiblich",
       "ru": "Пе́тя, что ты де́лаешь?",
       "de": "Petja, was machst du?",
-      "info": "Die Frage für alle Personen: Что вы де́лаете? Что он де́лает?"
+      "info": "Die Frage für alle Personen: Что вы де́лаете? Что он де́лает?",
+      "teile": [
+       {
+        "ru": "Пе́тя",
+        "de": "Petja",
+        "erkl": "Anrede"
+       },
+       {
+        "ru": "что ты де́лаешь",
+        "de": "was machst du",
+        "erkl": "де́лаешь von де́лать mit -ешь zu ты"
+       }
+      ]
      },
      {
       "id": "dumayu",
@@ -2806,7 +4707,19 @@
       "stimme": "maennlich",
       "ru": "Ничего́ не де́лаю. Я ду́маю!",
       "de": "Ich mache nichts. Ich denke nach!",
-      "info": "„Ничего́ не …“ = nichts (mit doppelter Verneinung). „Ду́маю“ geht wie „чита́ю“."
+      "info": "„Ничего́ не …“ = nichts (mit doppelter Verneinung). „Ду́маю“ geht wie „чита́ю“.",
+      "teile": [
+       {
+        "ru": "Ничего́ не де́лаю",
+        "de": "ich mache nichts",
+        "erkl": "ничего́ (Genitiv von ничто́) braucht zusätzlich не; я fehlt, -ю zeigt es"
+       },
+       {
+        "ru": "Я ду́маю",
+        "de": "ich denke nach",
+        "erkl": "von ду́мать; unvollendet, denn er ist gerade dabei"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -2928,7 +4841,19 @@
       "stimme": "weiblich",
       "ru": "Где моя́ кни́га?",
       "de": "Wo ist mein Buch?",
-      "info": "„Где?“ = wo? Auf diese Frage folgt nach в oder на der Präpositiv."
+      "info": "„Где?“ = wo? Auf diese Frage folgt nach в oder на der Präpositiv.",
+      "teile": [
+       {
+        "ru": "Где",
+        "de": "wo",
+        "erkl": "Frage nach dem Ort"
+       },
+       {
+        "ru": "моя́ кни́га",
+        "de": "ist mein Buch",
+        "erkl": "Nominativ, das Subjekt; „ist“ entfällt"
+       }
+      ]
      },
      {
       "id": "nastole",
@@ -2939,7 +4864,19 @@
       "stimme": "weiblich",
       "ru": "Кни́га на столе́!",
       "de": "Das Buch liegt auf dem Tisch!",
-      "info": "Präpositiv, denn wo? Стол → на столе́. „Ist“ oder „liegt“ braucht man nicht."
+      "info": "Präpositiv, denn wo? Стол → на столе́. „Ist“ oder „liegt“ braucht man nicht.",
+      "teile": [
+       {
+        "ru": "Кни́га",
+        "de": "das Buch",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "на столе́",
+        "de": "liegt auf dem Tisch",
+        "erkl": "Präpositiv, denn wo?: стол → на столе́"
+       }
+      ]
      },
      {
       "id": "vstole",
@@ -2950,7 +4887,24 @@
       "stimme": "weiblich",
       "ru": "А тепе́рь кни́га в столе́.",
       "de": "Und jetzt ist das Buch im Tisch (in der Schublade).",
-      "info": "„В“ = in, drinnen. „На“ = auf, obendrauf."
+      "info": "„В“ = in, drinnen. „На“ = auf, obendrauf.",
+      "teile": [
+       {
+        "ru": "А тепе́рь",
+        "de": "und jetzt",
+        "erkl": "а führt weiter; тепе́рь = jetzt (nach einer Änderung)"
+       },
+       {
+        "ru": "кни́га",
+        "de": "ist das Buch",
+        "erkl": "Nominativ, das Subjekt; „ist“ entfällt"
+       },
+       {
+        "ru": "в столе́",
+        "de": "im Tisch",
+        "erkl": "Präpositiv, denn wo?: стол → в столе́; в = drinnen"
+       }
+      ]
      },
      {
       "id": "regel",
@@ -2961,7 +4915,29 @@
       "stimme": "weiblich",
       "ru": "На столе́ — све́рху, в столе́ — внутри́.",
       "de": "„Auf dem Tisch“ ist obendrauf, „im Tisch“ ist drinnen.",
-      "info": "„На“ = auf, obendrauf; „в“ = in, drinnen. Faustregel für Dinge. Nach beiden steht bei „wo?“ der Präpositiv, meist mit der Endung -е. Ausnahmen wie в саду́ (im Garten) oder на полу́ (auf dem Boden) lernt man extra."
+      "info": "„На“ = auf, obendrauf; „в“ = in, drinnen. Faustregel für Dinge. Nach beiden steht bei „wo?“ der Präpositiv, meist mit der Endung -е. Ausnahmen wie в саду́ (im Garten) oder на полу́ (auf dem Boden) lernt man extra.",
+      "teile": [
+       {
+        "ru": "На столе́",
+        "de": "„auf dem Tisch“",
+        "erkl": "Präpositiv, denn wo?; на = auf"
+       },
+       {
+        "ru": "све́рху",
+        "de": "ist obendrauf",
+        "erkl": "Wort für „oben“; der Gedankenstrich steht für „ist“"
+       },
+       {
+        "ru": "в столе́",
+        "de": "„im Tisch“",
+        "erkl": "Präpositiv, denn wo?; в = in"
+       },
+       {
+        "ru": "внутри́",
+        "de": "ist drinnen",
+        "erkl": "Wort für „innen“; ändert sich nie"
+       }
+      ]
      },
      {
       "id": "endung",
@@ -2972,7 +4948,29 @@
       "stimme": "weiblich",
       "ru": "Стол — на столе́, шко́ла — в шко́ле.",
       "de": "Tisch – auf dem Tisch, Schule – in der Schule.",
-      "info": "Männlich: Endung -е anhängen (на столе́). Weiblich auf -а/-я: die Endung wird zu -е (в шко́ле). Sächlich: окно́ → на окне́. Bei männlichen Wörtern auf -й oder -ь ersetzt -е diesen Buchstaben (музе́й → в музе́е)."
+      "info": "Männlich: Endung -е anhängen (на столе́). Weiblich auf -а/-я: die Endung wird zu -е (в шко́ле). Sächlich: окно́ → на окне́. Bei männlichen Wörtern auf -й oder -ь ersetzt -е diesen Buchstaben (музе́й → в музе́е).",
+      "teile": [
+       {
+        "ru": "Стол",
+        "de": "Tisch",
+        "erkl": "Grundform (Nominativ)"
+       },
+       {
+        "ru": "на столе́",
+        "de": "auf dem Tisch",
+        "erkl": "Präpositiv, denn wo?: Endung -е kommt dazu"
+       },
+       {
+        "ru": "шко́ла",
+        "de": "Schule",
+        "erkl": "Grundform (Nominativ)"
+       },
+       {
+        "ru": "в шко́ле",
+        "de": "in der Schule",
+        "erkl": "Präpositiv, denn wo?: -а wird zu -е"
+       }
+      ]
      },
      {
       "id": "shkole",
@@ -2983,7 +4981,19 @@
       "stimme": "maennlich",
       "ru": "Мы в шко́ле!",
       "de": "Wir sind in der Schule!",
-      "info": "Präpositiv, denn wo? Шко́ла → в шко́ле."
+      "info": "Präpositiv, denn wo? Шко́ла → в шко́ле.",
+      "teile": [
+       {
+        "ru": "Мы",
+        "de": "wir sind",
+        "erkl": "Nominativ; „sind“ entfällt"
+       },
+       {
+        "ru": "в шко́ле",
+        "de": "in der Schule",
+        "erkl": "Präpositiv, denn wo?: шко́ла → в шко́ле"
+       }
+      ]
      },
      {
       "id": "fehler",
@@ -2994,7 +5004,19 @@
       "stimme": "maennlich",
       "ru": "А кот то́же в шко́ла!",
       "de": "Und der Kater ist auch in „Schula“!",
-      "info": "Petja hat die Grundform stehen lassen."
+      "info": "Petja hat die Grundform stehen lassen.",
+      "teile": [
+       {
+        "ru": "А кот то́же",
+        "de": "und der Kater ist auch",
+        "erkl": "кот ist das Subjekt; то́же = auch, „ist“ entfällt"
+       },
+       {
+        "ru": "в шко́ла",
+        "de": "in „Schula“ (falsch)",
+        "erkl": "falsch: wo? verlangt den Präpositiv, also в шко́ле"
+       }
+      ]
      },
      {
       "id": "richtig",
@@ -3005,7 +5027,29 @@
       "stimme": "weiblich",
       "ru": "Где? В шко́ле, Пе́тя! Не «в шко́ла».",
       "de": "Wo? In der Schule, Petja! Nicht „в шко́ла“.",
-      "info": "Präpositiv, denn wo? -а wird zu -е: в шко́ле."
+      "info": "Präpositiv, denn wo? -а wird zu -е: в шко́ле.",
+      "teile": [
+       {
+        "ru": "Где",
+        "de": "wo",
+        "erkl": "die Frage, die den Präpositiv verlangt"
+       },
+       {
+        "ru": "В шко́ле",
+        "de": "in der Schule",
+        "erkl": "Präpositiv, denn wo?: шко́ла → в шко́ле"
+       },
+       {
+        "ru": "Пе́тя",
+        "de": "Petja",
+        "erkl": "Anrede"
+       },
+       {
+        "ru": "Не «в шко́ла»",
+        "de": "nicht „в шко́ла“",
+        "erkl": "не weist die falsche Form zurück: die Grundform geht hier nicht"
+       }
+      ]
      },
      {
       "id": "rabota",
@@ -3016,7 +5060,19 @@
       "stimme": "weiblich",
       "ru": "Моя́ ма́ма на рабо́те.",
       "de": "Meine Mama ist bei der Arbeit.",
-      "info": "„На“ steht auch bei Tätigkeiten, offenen Plätzen und manchen anderen Orten: на рабо́те, на уро́ке, на у́лице, на по́чте, на вокза́ле. Das lernt man mit dem Wort."
+      "info": "„На“ steht auch bei Tätigkeiten, offenen Plätzen und manchen anderen Orten: на рабо́те, на уро́ке, на у́лице, на по́чте, на вокза́ле. Das lernt man mit dem Wort.",
+      "teile": [
+       {
+        "ru": "Моя́ ма́ма",
+        "de": "meine Mama",
+        "erkl": "Nominativ; „ist“ entfällt"
+       },
+       {
+        "ru": "на рабо́те",
+        "de": "ist bei der Arbeit",
+        "erkl": "Präpositiv, denn wo?: рабо́та → на рабо́те; bei Arbeit sagt man на"
+       }
+      ]
      },
      {
       "id": "moskva",
@@ -3027,7 +5083,19 @@
       "stimme": "weiblich",
       "ru": "А мой па́па в Москве́.",
       "de": "Und mein Papa ist in Moskau.",
-      "info": "Städte und die meisten Länder stehen mit „в“: Москва́ → в Москве́. Wörter auf -ия bekommen -ии: в Росси́и."
+      "info": "Städte und die meisten Länder stehen mit „в“: Москва́ → в Москве́. Wörter auf -ия bekommen -ии: в Росси́и.",
+      "teile": [
+       {
+        "ru": "А мой па́па",
+        "de": "und mein Papa",
+        "erkl": "па́па ist männlich, darum мой"
+       },
+       {
+        "ru": "в Москве́",
+        "de": "ist in Moskau",
+        "erkl": "Präpositiv, denn wo?: Москва́ → в Москве́"
+       }
+      ]
      },
      {
       "id": "sumka",
@@ -3038,7 +5106,24 @@
       "stimme": "maennlich",
       "ru": "Ой! В су́мке соба́ка!",
       "de": "Huch! In der Tasche ist ein Hund!",
-      "info": "Präpositiv, denn wo? Су́мка → в су́мке. Die Antwort beginnt mit dem Ort: В су́мке …"
+      "info": "Präpositiv, denn wo? Су́мка → в су́мке. Die Antwort beginnt mit dem Ort: В су́мке …",
+      "teile": [
+       {
+        "ru": "Ой",
+        "de": "huch!",
+        "erkl": "Ausruf der Überraschung"
+       },
+       {
+        "ru": "В су́мке",
+        "de": "in der Tasche",
+        "erkl": "Präpositiv, denn wo?: су́мка → в су́мке"
+       },
+       {
+        "ru": "соба́ка",
+        "de": "ist ein Hund",
+        "erkl": "Nominativ, das Subjekt; „ist“ entfällt"
+       }
+      ]
      },
      {
       "id": "tetradi",
@@ -3049,7 +5134,24 @@
       "stimme": "weiblich",
       "ru": "А где твои́ тетра́ди, Пе́тя?",
       "de": "Und wo sind deine Hefte, Petja?",
-      "info": "„Твои́“ = deine (Plural), „тетра́ди“ = die Hefte. Und wo? Weibliche Wörter auf -ь bekommen im Präpositiv -и: тетра́дь → в тетра́ди."
+      "info": "„Твои́“ = deine (Plural), „тетра́ди“ = die Hefte. Und wo? Weibliche Wörter auf -ь bekommen im Präpositiv -и: тетра́дь → в тетра́ди.",
+      "teile": [
+       {
+        "ru": "А где",
+        "de": "und wo sind",
+        "erkl": "где = wo?; „sind“ entfällt"
+       },
+       {
+        "ru": "твои́ тетра́ди",
+        "de": "deine Hefte",
+        "erkl": "Nominativ Plural: тетра́дь → тетра́ди; твой → твои́"
+       },
+       {
+        "ru": "Пе́тя",
+        "de": "Petja",
+        "erkl": "Anrede"
+       }
+      ]
      },
      {
       "id": "doma",
@@ -3060,7 +5162,24 @@
       "stimme": "maennlich",
       "ru": "Тетра́ди до́ма. Они́ отдыха́ют!",
       "de": "Die Hefte sind zu Hause. Sie ruhen sich aus!",
-      "info": "„До́ма“ = zu Hause (ohne в). „В до́ме“ heißt „im Haus“."
+      "info": "„До́ма“ = zu Hause (ohne в). „В до́ме“ heißt „im Haus“.",
+      "teile": [
+       {
+        "ru": "Тетра́ди",
+        "de": "die Hefte",
+        "erkl": "Nominativ Plural, das Subjekt"
+       },
+       {
+        "ru": "до́ма",
+        "de": "sind zu Hause",
+        "erkl": "wo?; festes Wort ohne в"
+       },
+       {
+        "ru": "Они́ отдыха́ют",
+        "de": "sie ruhen sich aus",
+        "erkl": "von отдыха́ть; zu они́ gehört -ют; ohne -ся, obwohl deutsch „sich“"
+       }
+      ]
      }
     ],
     "fragen": [

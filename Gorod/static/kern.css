@@ -751,6 +751,10 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 3px s
         linear-gradient(180deg, #e9dfcb, #d8cbb2);
     animation: rein .45s var(--sanft);
 }
+/* im 3D-Raum steht man selbst in der Kabine: nur das Tastenfeld liegt über dem Bild */
+.aufzug-buehne.im-raum { background: none; pointer-events: none; }
+.aufzug-buehne.im-raum .aufzug-panel { pointer-events: auto; grid-column: 2; }
+.r3.im-lift .r3-orte { display: none; }
 .hochhaus { display: block; height: 100%; max-height: 100%; max-width: 100%; justify-self: center; }
 .hochhaus .etage-nr circle { fill: rgba(255, 255, 255, .85); stroke: #b9ad97; stroke-width: 1.5; transition: fill .2s; }
 .hochhaus .etage-nr text { font: 700 13px var(--schrift-ui); text-anchor: middle; fill: var(--tinte); }
@@ -1006,7 +1010,7 @@ body[data-ansicht="stadt3d"] { overflow: hidden; }
 .s3-tuer .de { font-size: 13px; color: var(--grau); }
 .s3-tuer .los { font: 800 14px var(--schrift-ui); color: #9c6a00; }
 .s3-wort {
-    position: absolute; right: 16px; top: 62px; width: 330px; max-width: calc(100% - 32px); max-height: calc(100% - 330px); overflow: auto; padding: 14px 18px 12px;
+    position: absolute; right: 16px; top: 62px; width: 330px; max-width: calc(100% - 32px); max-height: calc(100% - 200px); overflow: auto; padding: 14px 18px 12px;
     border-radius: 16px; background: rgba(251, 247, 239, .97); box-shadow: 0 8px 28px rgba(0, 0, 0, .28); animation: rein .3s var(--feder); z-index: 3;
 }
 .s3-wort[hidden] { display: none; }
@@ -1501,9 +1505,27 @@ body[data-ansicht="stadt3d"] { overflow: hidden; }
 .kn-info { padding: 14px 16px; border-radius: 14px; background: #fff; box-shadow: inset 0 0 0 1px var(--grau-hell); min-height: 128px; }
 .kn-info.rein { animation: rein .4s var(--sanft); }
 .kn-info p { margin: 6px 0 0; font-size: 15px; line-height: 1.5; }
+.satz-teile { margin: 8px 0 0; }
+.satz-teile > div { display: grid; grid-template-columns: minmax(92px, 32%) 1fr; gap: 12px; padding: 5px 0; border-top: 1px solid var(--grau-hell); }
+.satz-teile > div:first-child { border-top: 0; }
+.satz-teile dt { font: 700 16px/1.35 var(--schrift-ru); }
+.satz-teile dd { margin: 0; font-size: 14.5px; line-height: 1.4; }
+.satz-teile dd b { display: block; }
+.satz-teile dd span { display: block; font-size: 13px; color: var(--grau); }
+/* angetippte Stelle in der Erklärung des ganzen Satzes */
+/* offene Erklärung im Gespräch: das Feld wächst mit, statt sie abzuschneiden */
+.gespraech:has(.gram-box:not([hidden])) { max-height: 620px; }
+.kino-gross .kn-gram { max-height: 58vh; }
+.gb-ganz { margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--grau-hell); font: 600 12.5px var(--schrift-ui); color: var(--grau); }
+.gb-ganz + .satz-teile { margin-top: 2px; }
+.satz-teile > .jetzt { background: #fdf3d9; border-radius: 8px; box-shadow: 0 0 0 5px #fdf3d9; border-top-color: transparent; }
+.wk-ganz, .s3-ganz { text-align: left; }
+.kn-info p.satz-dazu { margin: 8px 0 0; font-size: 14px; }
+.satz-teile + .satz-dazu { padding-top: 8px; border-top: 1px dashed var(--grau-hell); }
+.kn-info { margin-top: 12px; }
 .kn-info-kopf { display: flex; align-items: baseline; gap: 10px; font-size: 13px; color: var(--grau); }
 .kn-info-kopf b { font: 800 20px var(--schrift-titel); color: var(--akzent); }
-.kn-szenen { list-style: none; counter-reset: sz; margin: 14px 0 0; padding: 0; }
+.kn-szenen { list-style: none; counter-reset: sz; margin: 12px 0 0; padding: 0; position: relative; max-height: 346px; overflow-y: auto; }
 .kn-szenen button { display: flex; gap: 10px; width: 100%; padding: 6px 8px; border: 0; background: none; border-radius: 9px; cursor: pointer; text-align: left; color: var(--grau); }
 .kn-szenen button::before { counter-increment: sz; content: counter(sz); flex: none; width: 21px; height: 21px; display: grid; place-items: center; border-radius: 6px; background: var(--grau-hell); font: 700 12px var(--schrift-ui); color: var(--tinte); }
 .kn-szenen .ru { font: 400 15px/1.4 var(--schrift-ru); }

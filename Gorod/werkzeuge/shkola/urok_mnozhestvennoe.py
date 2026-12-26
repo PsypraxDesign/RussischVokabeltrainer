@@ -21,7 +21,7 @@ FILM = dict(
     dict(id="regel", **L, ru="По́сле «гэ», «ка», «ха», «жэ», «че», «ша», «ща» пи́шется «и».", de="Nach г, к, х, ж, ч, ш, щ schreibt man „и“.",
          info="Gesprochen werden die Namen der Buchstaben г, к, х, ж, ч, ш, щ. „Пи́шется“ = man schreibt. Diese Rechtschreibregel gilt überall im Russischen, nicht nur im Plural."),
     dict(id="ruchki", **PE, ru="Ру́чка — ру́чки, нож — ножи́.", de="Stift – Stifte, Messer – Messer.",
-         info="Nach к (ру́чки) und nach ж (ножи́) schreibt man „и“ – auch wenn man [naschý] hört."),
+         info="Nach к (ру́чки) und nach ж (ножи́) schreibt man „и“ – auch wenn man [naschý] mit stimmhaftem „sch“ wie in „Garage“ hört."),
     dict(id="dver", **L, ru="Дверь — две́ри, неде́ля — неде́ли.", de="Tür – Türen, Woche – Wochen.",
          info="Wörter auf -ь und -я (und -й) bekommen -и: две́ри, неде́ли, музе́и. Sächliche auf -е bekommen -я: мо́ре → моря́."),
     dict(id="yabloko", **AN, ru="Я́блоко — я́блоки!", de="Ein Apfel – Äpfel!",

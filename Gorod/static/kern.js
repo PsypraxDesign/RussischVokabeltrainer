@@ -60,7 +60,7 @@
     // satzDe: Übersetzung des ganzen Satzes, in dem das Wort steht. Wie bei den Grammatik-Stellen steht sie
     // groß oben – ein einzelnes Wort („Слу́шаю“ = zuhören) sagt allein oft nicht, was die Phrase heißt
     // („Слу́шаю вас.“ = Was kann ich für Sie tun?). Darunter das Wort, dann klein Grundform und Form.
-    function wortHtml(wort, [grund, de, form], satzDe) {
+    function wortHtml(wort, [grund, de, form], satzDe, ganz = '') {
         const gleich = flachWort(grund) === flachWort(wort);
         const [f, tipp] = formUndTipp(form);
         const ueb = satzDe
@@ -69,12 +69,12 @@
         return `<div class="gb-kopf"><span class="ru">${G.esc(wort)}</span></div>
           ${ueb}
           <p class="gb-wort">${gleich ? '' : `Grundform <b class="ru">${G.esc(grund)}</b> · `}${G.esc(f)}</p>
-          ${tipp ? `<p class="gb-tipp">Tipp: ${G.esc(tipp)}</p>` : ''}`;
+          ${tipp ? `<p class="gb-tipp">Tipp: ${G.esc(tipp)}</p>` : ''}${ganz}`;
     }
     // Zuerst und groß die schlichte Übersetzung, erst darunter die Regel:
     // die Übersetzung der Stelle (Regel-Feld ueb), sonst die des ganzen Satzes (satzDe vom Baustein).
     // Die Bedeutungen der einzelnen Wörter stehen unten in der Wortliste – nie aneinandergereiht oben.
-    function stelleHtml(t, satzDe) {
+    function stelleHtml(t, satzDe, ganz = '') {
         const woerter = t.text.split(WORT_RE).filter((w, i) => i % 2 && wortEintrag(w));
         // Übersetzung zuerst: groß der ganze Satz, darunter klein, was die angetippte Stelle heißt (Regel-Feld ueb).
         // Ohne Satzübersetzung steht die Stelle oben; die Wortbedeutungen stehen nur unten in der Wortliste.
@@ -85,12 +85,50 @@
           ${ueb}
           ${t.titel ? `<div class="gb-regel">Grammatik: ${G.esc(t.titel)}</div>` : ''}
           <div class="gb-erkl">${G.esc(t.erkl).split('\n').map(z => `<p>${z}</p>`).join('')}</div>
-          ${woerter.length ? `<div class="gb-woerter">${woerter.map(w => {
+          ${ganz || (woerter.length ? `<div class="gb-woerter">${woerter.map(w => {
               const [, de, form] = wortEintrag(w);
               return `<span><b class="ru">${G.esc(w)}</b> ${G.esc(de)} <i>${G.esc(formUndTipp(form)[0])}</i></span>`;
-          }).join('')}</div>` : ''}`;
+          }).join('')}</div>` : '')}`;
     }
-    G.grammatikSatz = function (ziel, teile, box, sage, satzDe) {
+
+    // ---- Der ganze Satz, Stück für Stück (Wunsch des Nutzers, 26.12.2026: Erklärungen umfassen immer den ganzen Satz) ----
+    // Aus den Teilen von Grammatik.teile: jede Grammatik-Stelle ein Stück (Regel + Grundform), jedes übrige Wort aus dem Wörterbuch.
+    // von/bis = Wortnummern im Text, satz = laufender Satz (lange Texte zeigen nur den Satz, in dem man tippt).
+    const woerterIn = (text) => text.split(WORT_RE).filter((w, i) => i % 2);
+    const erste = (de) => de.split(';')[0].trim();
+    function stuecke(teile) {
+        const aus = [];
+        let nr = 0, satz = 0;
+        const dazu = (st) => aus.push({ ...st, satz });
+        teile.forEach(t => {
+            if (typeof t !== 'string' && t.erkl) {
+                const w = woerterIn(t.text), e = w.map(wortEintrag);
+                const formen = w.map((x, i) => (e[i] && flachWort(e[i][0]) !== flachWort(x) ? `${e[i][0]} → ${x}` : '')).filter(Boolean);
+                dazu({ ru: t.text, de: t.ueb || e.map(x => (x ? erste(x[1]) : '')).filter(Boolean).join(' + '),
+                       erkl: [t.titel, formen.join(', ')].filter(Boolean).join(' · '), von: nr, bis: nr += w.length });
+                if (/[.!?…]\s*$/.test(t.text)) satz++;
+                return;
+            }
+            (typeof t === 'string' ? t : t.text).split(WORT_RE).forEach((x, i) => {
+                if (!(i % 2)) { if (aus.length && /[.!?…]/.test(x)) satz++; return; }
+                const e = wortEintrag(x);
+                if (e) dazu({ ru: x, de: e[1], erkl: (flachWort(e[0]) === flachWort(x) ? '' : `von ${e[0]} · `) + formUndTipp(e[2])[0], von: nr, bis: nr + 1 });
+                nr++;
+            });
+        });
+        return aus;
+    }
+    // Eigene Stücke aus den Inhalten [{ru, de, erkl}] mit Wortnummern versehen
+    const eigene = (teile) => { let nr = 0; return teile.map(t => ({ ...t, satz: 0, von: nr, bis: nr += woerterIn(t.ru).length })); };
+    function stueckeHtml(liste, wo = -1) {
+        const jetzt = liste.find(t => wo >= t.von && wo < t.bis);
+        if (jetzt && liste.length > 12) liste = liste.filter(t => t.satz === jetzt.satz);
+        return `<dl class="satz-teile">${liste.map(t =>
+            `<div${t === jetzt ? ' class="jetzt"' : ''}><dt class="ru">${G.esc(t.ru)}</dt><dd><b>${G.esc(t.de)}</b>${t.erkl ? `<span>${G.esc(t.erkl)}</span>` : ''}</dd></div>`).join('')}</dl>`;
+    }
+
+    // eigeneTeile: von Hand geschriebene Stücke statt der errechneten; knapp (auch als Funktion): nur die Stelle, denn der ganze Satz steht schon daneben
+    G.grammatikSatz = function (ziel, teile, box, sage, satzDe, { teile: eigeneTeile, knapp } = {}) {
         ziel.innerHTML = '';
         box.innerHTML = '';
         box.hidden = true;
@@ -110,6 +148,8 @@
             // stopPropagation: Die Zeile im Gespräch spielt sonst den ganzen Satz ab
             box.querySelector('.gram-zu').addEventListener('click', (e) => { e.stopPropagation(); zu(); el.focus(); });
             box.hidden = false;
+            const g = box.closest('.gespraech');      // im Gespräch die Erklärung ganz ins Bild holen, nicht nur ihren Anfang
+            if (g) box.scrollIntoView({ block: 'nearest' });
             if (sage) sage(vorlesen);
         };
         const knopf = (el, aktion, titel) => {
@@ -124,21 +164,29 @@
         // Satzübersetzung auch auf der Wortkarte – außer der „Satz“ ist nur dieses eine Wort (Wortschild beim Entdecken)
         const ganzerText = teile.map(t => (typeof t === 'string' ? t : t.text)).join('');
         const nurEinWort = ganzerText.split(WORT_RE).filter((w, i) => i % 2).length < 2;
+        let liste = null, wortNr = 0;
+        const ganzerSatz = (wo) => {
+            if ((typeof knapp === 'function' ? knapp() : knapp) || nurEinWort) return '';
+            liste = liste || (eigeneTeile && eigeneTeile.length ? eigene(eigeneTeile) : stuecke(teile));
+            return liste.length < 2 ? '' : `<div class="gb-ganz">Der ganze Satz</div>${stueckeHtml(liste, wo)}`;
+        };
         const woerterEinfuegen = (text) => text.split(WORT_RE).forEach((teil, i) => {
-            const eintrag = i % 2 ? wortEintrag(teil) : null;
+            const eintrag = i % 2 ? wortEintrag(teil) : null, wo = wortNr;
+            if (i % 2) wortNr++;
             if (!eintrag) { if (teil) ziel.append(teil); return; }
             const w = document.createElement('span');
             w.className = 'wort';
             w.textContent = teil;
-            knopf(w, () => umschalten(w, wortHtml(teil, eintrag, nurEinWort ? '' : satzDe), teil), 'Wort erklären');
+            knopf(w, () => umschalten(w, wortHtml(teil, eintrag, nurEinWort ? '' : satzDe, ganzerSatz(wo)), teil), 'Wort erklären');
             ziel.appendChild(w);
         });
         teile.forEach(t => {
             if (typeof t === 'string' || !t.erkl) { woerterEinfuegen(typeof t === 'string' ? t : t.text); return; }
-            const s = document.createElement('span');
+            const s = document.createElement('span'), wo = wortNr;
+            wortNr += woerterIn(t.text).length;
             s.className = 'gram-stelle';
             s.textContent = t.text;
-            knopf(s, () => umschalten(s, stelleHtml(t, satzDe), t.text), 'Grammatik erklären');
+            knopf(s, () => umschalten(s, stelleHtml(t, satzDe, ganzerSatz(wo)), t.text), 'Grammatik erklären');
             ziel.appendChild(s);
         });
         return antippbar;
@@ -193,12 +241,20 @@
         return b;
     };
 
+    // Erklärung eines GANZEN Satzes ohne Antippen (Wortkarte, Filmtafel): Übersetzung, jedes Stück, dann `dazu`.
+    // teile: eigene Stücke [{ru, de, erkl}]; ohne sie aus Grammatikregeln und Wörterbuch
+    G.satzErklaerung = function (ru, de, teile, dazu, dazuTitel) {
+        const liste = teile && teile.length ? eigene(teile) : stuecke(window.Grammatik ? Grammatik.teile(ru) : [ru]);
+        return `${de ? `<div class="gb-ueb gb-ueb-satz">${G.esc(de)}</div>` : ''}${liste.length ? stueckeHtml(liste) : ''}`
+            + (dazu ? `<p class="satz-dazu"><b>${G.esc(dazuTitel || 'Dazu')}:</b> ${G.esc(dazu)}</p>` : '');
+    };
+
     // Russischen Satz anzeigen; Stellen mit Erklärung findet static/grammatik.js.
     // box: Erklärfeld – ohne Angabe wird eins direkt hinter `anker` (Standard: el) angelegt.
     // de: deutsche Übersetzung des ganzen Satzes – steht in jeder Grammatik-Erklärung oben, wenn die Regel
     // keine eigene Übersetzung der Stelle hat. Bausteine geben sie mit, wo sie sie kennen.
     // stumm: das angetippte Wort nur erklären, nicht vorlesen (Buch im Literaturunterricht: dort liest der Tipp den ganzen Satz)
-    G.satz = function (el, text, { box, anker, stimme, de, stumm } = {}) {
+    G.satz = function (el, text, { box, anker, stimme, de, stumm, teile: eigeneTeile, knapp } = {}) {
         if (!box) {
             const a = anker || el.closest('.wo-frage') || el;
             const naechstes = a.nextElementSibling;
@@ -206,7 +262,7 @@
             if (!box) { box = document.createElement('div'); box.className = 'gram-box'; a.after(box); }
         }
         const teile = window.Grammatik ? Grammatik.teile(text) : [text];
-        const mitStellen = G.grammatikSatz(el, teile, box, stumm ? null : (t) => Stimmen.sage(t, stimme), de || G.satzDe(text));
+        const mitStellen = G.grammatikSatz(el, teile, box, stumm ? null : (t) => Stimmen.sage(t, stimme), de || G.satzDe(text), { teile: eigeneTeile, knapp });
         if (mitStellen && !G.stand.wort_tipp) {
             G.stand.wort_tipp = true;
             G.speichern();

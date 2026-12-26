@@ -412,42 +412,214 @@
       "jahr": "9. Jh.",
       "ru": "По ре́кам плыву́т ладьи́.",
       "de": "Auf den Flüssen fahren Boote.",
-      "info": "Im Osten Europas gab es kaum Straßen, aber große Flüsse. Die Händler und Krieger der Rus fuhren in Holzbooten, auf Russisch ладья́ (heute auch das Wort für die Schachfigur „Turm“). Fast jede frühe Stadt der Rus liegt an einem Fluss."
+      "info": "Im Osten Europas gab es kaum Straßen, aber große Flüsse. Die Händler und Krieger der Rus fuhren in Holzbooten, auf Russisch ладья́ (heute auch das Wort für die Schachfigur „Turm“). Fast jede frühe Stadt der Rus liegt an einem Fluss.",
+      "teile": [
+       {
+        "ru": "По ре́кам",
+        "de": "auf den Flüssen",
+        "erkl": "Dativ Plural, denn по = „auf … entlang“: река́ → по ре́кам"
+       },
+       {
+        "ru": "плыву́т",
+        "de": "fahren (auf dem Wasser)",
+        "erkl": "„sie schwimmen“, von плыть; auch für Boote"
+       },
+       {
+        "ru": "ладьи́",
+        "de": "Boote",
+        "erkl": "Nominativ Plural, das Subjekt; Einzahl: ладья́ (altes Holzboot)"
+       }
+      ]
      },
      {
       "id": "put",
       "jahr": "9.–11. Jh.",
       "ru": "Э́то путь «из варя́г в гре́ки». Он идёт по Днепру́.",
       "de": "Das ist der Weg „von den Warägern zu den Griechen“. Er führt über den Dnepr.",
-      "info": "So nennt die Chronik die Wasserstraße von der Ostsee bis nach Konstantinopel, der Hauptstadt von Byzanz: von Nowgorod nach Süden, über den Dnepr, durch Kiew und das Schwarze Meer. Варя́ги sind die Waräger (Skandinavier), гре́ки die „Griechen“, also die Byzantiner. Grammatik: Er „geht“ (идёт) über den Fluss – по Днепру́ steht mit Dativ."
+      "info": "So nennt die Chronik die Wasserstraße von der Ostsee bis nach Konstantinopel, der Hauptstadt von Byzanz: von Nowgorod nach Süden, über den Dnepr, durch Kiew und das Schwarze Meer. Варя́ги sind die Waräger (Skandinavier), гре́ки die „Griechen“, also die Byzantiner. Grammatik: Er „geht“ (идёт) über den Fluss – по Днепру́ steht mit Dativ.",
+      "teile": [
+       {
+        "ru": "Э́то",
+        "de": "das ist",
+        "erkl": "ein Wort für „ist“ braucht das Russische hier nicht"
+       },
+       {
+        "ru": "путь",
+        "de": "der Weg",
+        "erkl": "Nominativ; путь ist männlich"
+       },
+       {
+        "ru": "«из варя́г",
+        "de": "von den Warägern",
+        "erkl": "Genitiv Plural, denn из = „von … her“: варя́ги → из варя́г"
+       },
+       {
+        "ru": "в гре́ки»",
+        "de": "zu den Griechen",
+        "erkl": "alte Wendung: в + Plural, hier wohin?; heute sagt man „к гре́кам“"
+       },
+       {
+        "ru": "Он идёт",
+        "de": "er führt",
+        "erkl": "он, denn путь ist männlich; wörtlich „er geht“, von идти́"
+       },
+       {
+        "ru": "по Днепру́",
+        "de": "über den Dnepr",
+        "erkl": "Dativ, denn по = „entlang“: Днепр → по Днепру́"
+       }
+      ]
      },
      {
       "id": "rurik",
       "jahr": "862",
       "ru": "Ле́топись расска́зывает: в 862 году́ Рю́рик пришёл в Но́вгород.",
       "de": "Die Chronik erzählt: Im Jahr 862 kam Rjurik nach Nowgorod.",
-      "info": "Das ist die Überlieferung der „Nestorchronik“, aufgeschrieben erst im 12. Jahrhundert. Ob Rjurik eine historische Person war und wie er kam, ist unter Historikern umstritten. Sicher ist: Skandinavier spielten im 9. Jahrhundert eine Rolle in der frühen Rus. Wort des Tages: ле́топись (Chronik) – von ле́то – heute „Sommer“, in alter Zeit „Jahr“."
+      "info": "Das ist die Überlieferung der „Nestorchronik“, aufgeschrieben erst im 12. Jahrhundert. Ob Rjurik eine historische Person war und wie er kam, ist unter Historikern umstritten. Sicher ist: Skandinavier spielten im 9. Jahrhundert eine Rolle in der frühen Rus. Wort des Tages: ле́топись (Chronik) – von ле́то – heute „Sommer“, in alter Zeit „Jahr“.",
+      "teile": [
+       {
+        "ru": "Ле́топись",
+        "de": "die Chronik",
+        "erkl": "Nominativ, das Subjekt; weiblich"
+       },
+       {
+        "ru": "расска́зывает",
+        "de": "erzählt",
+        "erkl": "„sie erzählt“, von расска́зывать"
+       },
+       {
+        "ru": "в 862 году́",
+        "de": "im Jahr 862",
+        "erkl": "Präpositiv, denn wann? (Jahr): год → в году́; lies „в восемьсо́т шестьдеся́т второ́м году́“"
+       },
+       {
+        "ru": "Рю́рик",
+        "de": "Rjurik",
+        "erkl": "Nominativ, das Subjekt (wer?)"
+       },
+       {
+        "ru": "пришёл",
+        "de": "kam",
+        "erkl": "vollendet, von прийти́; männliche Vergangenheit"
+       },
+       {
+        "ru": "в Но́вгород",
+        "de": "nach Nowgorod",
+        "erkl": "Akkusativ, denn wohin?; bei Städten (männlich) wie der Nominativ"
+       }
+      ]
      },
      {
       "id": "oleg",
       "jahr": "882",
       "ru": "В 882 году́ князь Оле́г взял Ки́ев. Ки́ев стал столи́цей.",
       "de": "Im Jahr 882 nahm Fürst Oleg Kiew ein. Kiew wurde die Hauptstadt.",
-      "info": "Nach der Chronik (von dort stammt auch das Jahr 882) vereinte Oleg Nowgorod und Kiew; Kiew am hohen Dneprufer wurde der Mittelpunkt des Reiches. князь ist der Fürst. Grammatik: стал столи́цей – nach стать (werden) steht der Instrumental: „wurde Hauptstadt“."
+      "info": "Nach der Chronik (von dort stammt auch das Jahr 882) vereinte Oleg Nowgorod und Kiew; Kiew am hohen Dneprufer wurde der Mittelpunkt des Reiches. князь ist der Fürst. Grammatik: стал столи́цей – nach стать (werden) steht der Instrumental: „wurde Hauptstadt“.",
+      "teile": [
+       {
+        "ru": "В 882 году́",
+        "de": "im Jahr 882",
+        "erkl": "Präpositiv, denn wann?; lies „в восемьсо́т во́семьдесят второ́м году́“"
+       },
+       {
+        "ru": "князь Оле́г",
+        "de": "Fürst Oleg",
+        "erkl": "Nominativ, das Subjekt (wer?)"
+       },
+       {
+        "ru": "взял",
+        "de": "nahm ein",
+        "erkl": "vollendet, von взять (nehmen); männliche Vergangenheit"
+       },
+       {
+        "ru": "Ки́ев",
+        "de": "Kiew",
+        "erkl": "Akkusativ, denn wen oder was?; sieht aus wie der Nominativ"
+       },
+       {
+        "ru": "Ки́ев",
+        "de": "Kiew",
+        "erkl": "hier Nominativ, das Subjekt des neuen Satzes"
+       },
+       {
+        "ru": "стал",
+        "de": "wurde",
+        "erkl": "vollendet, von стать (werden)"
+       },
+       {
+        "ru": "столи́цей",
+        "de": "(die) Hauptstadt",
+        "erkl": "Instrumental, denn so verlangt es стать: столи́ца → столи́цей"
+       }
+      ]
      },
      {
       "id": "torg",
       "jahr": "10. Jh.",
       "ru": "На ры́нке продаю́т мех, мёд и воск.",
       "de": "Auf dem Markt verkauft man Pelz, Honig und Wachs.",
-      "info": "Das waren die wichtigsten Waren der Rus. Wachs brauchte man für Kerzen, Pelze waren in Byzanz begehrt. Gehandelt wurden auch Menschen: Sklaven gehörten zum Handel der Zeit. продаю́т (man verkauft) – die unpersönliche „man“-Form ist im Russischen die 3. Person Plural."
+      "info": "Das waren die wichtigsten Waren der Rus. Wachs brauchte man für Kerzen, Pelze waren in Byzanz begehrt. Gehandelt wurden auch Menschen: Sklaven gehörten zum Handel der Zeit. продаю́т (man verkauft) – die unpersönliche „man“-Form ist im Russischen die 3. Person Plural.",
+      "teile": [
+       {
+        "ru": "На ры́нке",
+        "de": "auf dem Markt",
+        "erkl": "Präpositiv, denn wo?: ры́нок → на ры́нке (das о fällt weg)"
+       },
+       {
+        "ru": "продаю́т",
+        "de": "verkauft man",
+        "erkl": "„sie verkaufen“ ohne Subjekt = „man“; von продава́ть, unvollendet, weil es üblich war"
+       },
+       {
+        "ru": "мех",
+        "de": "Pelz",
+        "erkl": "Akkusativ, denn wen oder was?; wie der Nominativ"
+       },
+       {
+        "ru": "мёд",
+        "de": "Honig",
+        "erkl": "Akkusativ, denn was verkauft man?; wie der Nominativ"
+       },
+       {
+        "ru": "и воск",
+        "de": "und Wachs",
+        "erkl": "Akkusativ, ebenfalls Objekt; wie der Nominativ"
+       }
+      ]
      },
      {
       "id": "nasledie",
       "jahr": "heute",
       "ru": "Русь — о́бщее насле́дие Белару́си, Росси́и и Украи́ны.",
       "de": "Die Rus ist das gemeinsame Erbe von Belarus, Russland und der Ukraine.",
-      "info": "Die Ostslawen der Kiewer Rus sind die gemeinsamen Vorfahren der heutigen Belarussen, Russen und Ukrainer. Alle drei Länder berufen sich auf dieses Erbe. насле́дие heißt „Erbe“ – wörtlich: das, was man „nach“ jemandem bekommt. Die Rus selbst zerfiel im 12./13. Jahrhundert in viele Fürstentümer."
+      "info": "Die Ostslawen der Kiewer Rus sind die gemeinsamen Vorfahren der heutigen Belarussen, Russen und Ukrainer. Alle drei Länder berufen sich auf dieses Erbe. насле́дие heißt „Erbe“ – wörtlich: das, was man „nach“ jemandem bekommt. Die Rus selbst zerfiel im 12./13. Jahrhundert in viele Fürstentümer.",
+      "teile": [
+       {
+        "ru": "Русь",
+        "de": "die Rus (ist)",
+        "erkl": "Nominativ, das Subjekt; der Gedankenstrich steht für „ist“"
+       },
+       {
+        "ru": "о́бщее насле́дие",
+        "de": "das gemeinsame Erbe",
+        "erkl": "Nominativ; насле́дие ist sächlich, darum о́бщее"
+       },
+       {
+        "ru": "Белару́си",
+        "de": "von Belarus",
+        "erkl": "Genitiv, denn wessen Erbe?: Белару́сь → Белару́си"
+       },
+       {
+        "ru": "Росси́и",
+        "de": "von Russland",
+        "erkl": "Genitiv (wessen?): Росси́я → Росси́и"
+       },
+       {
+        "ru": "и Украи́ны",
+        "de": "und der Ukraine",
+        "erkl": "Genitiv (wessen?): Украи́на → Украи́ны"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -524,35 +696,155 @@
       "jahr": "vor 988",
       "ru": "Ра́ньше славя́не ве́рили в Перу́на. Перу́н — бог гро́ма.",
       "de": "Früher glaubten die Slawen an Perun. Perun ist der Gott des Donners.",
-      "info": "Die Ostslawen verehrten viele Götter der Natur. Perun, der Gott von Donner und Blitz, war der Gott des Fürsten und seiner Krieger. Die Chronik erzählt, Fürst Wladimir habe in Kiew hölzerne Götterbilder aufstellen lassen, Perun mit silbernem Kopf und goldenem Schnurrbart. Ра́ньше heißt „früher“, ве́рить в + Akkusativ „an etwas glauben“."
+      "info": "Die Ostslawen verehrten viele Götter der Natur. Perun, der Gott von Donner und Blitz, war der Gott des Fürsten und seiner Krieger. Die Chronik erzählt, Fürst Wladimir habe in Kiew hölzerne Götterbilder aufstellen lassen, Perun mit silbernem Kopf und goldenem Schnurrbart. Ра́ньше heißt „früher“, ве́рить в + Akkusativ „an etwas glauben“.",
+      "teile": [
+       {
+        "ru": "Ра́ньше",
+        "de": "früher",
+        "erkl": "Zeitangabe (wann?)"
+       },
+       {
+        "ru": "славя́не",
+        "de": "die Slawen",
+        "erkl": "Nominativ Plural, das Subjekt; Einzahl: славяни́н"
+       },
+       {
+        "ru": "ве́рили в Перу́на",
+        "de": "glaubten an Perun",
+        "erkl": "ве́рить в + Akkusativ = glauben an; ein Gott zählt als Person: Перу́н → Перу́на"
+       },
+       {
+        "ru": "Перу́н",
+        "de": "Perun (ist)",
+        "erkl": "Nominativ, das Subjekt; „ist“ entfällt"
+       },
+       {
+        "ru": "бог гро́ма",
+        "de": "der Gott des Donners",
+        "erkl": "гро́ма ist Genitiv (wessen Gott?) von гром"
+       }
+      ]
      },
      {
       "id": "vybor",
       "jahr": "987",
       "ru": "Ле́топись расска́зывает: князь Влади́мир выбира́л ве́ру.",
       "de": "Die Chronik erzählt: Fürst Wladimir wählte einen Glauben.",
-      "info": "Nach der Chronik kamen Gesandte des Islams, des Judentums, des lateinischen Christentums und des byzantinischen Christentums zu Wladimir. Die Gesandten, die in Konstantinopel den Gottesdienst erlebt hatten, berichteten, sie hätten nicht gewusst, ob sie im Himmel oder auf der Erde seien. Das ist eine Erzählung, kein Protokoll: Politik spielte eine große Rolle, denn Wladimir heiratete auch eine Schwester des byzantinischen Kaisers. выбира́л steht im „dauernden“ Aspekt: er war beim Auswählen – er prüfte."
+      "info": "Nach der Chronik kamen Gesandte des Islams, des Judentums, des lateinischen Christentums und des byzantinischen Christentums zu Wladimir. Die Gesandten, die in Konstantinopel den Gottesdienst erlebt hatten, berichteten, sie hätten nicht gewusst, ob sie im Himmel oder auf der Erde seien. Das ist eine Erzählung, kein Protokoll: Politik spielte eine große Rolle, denn Wladimir heiratete auch eine Schwester des byzantinischen Kaisers. выбира́л steht im „dauernden“ Aspekt: er war beim Auswählen – er prüfte.",
+      "teile": [
+       {
+        "ru": "Ле́топись",
+        "de": "die Chronik",
+        "erkl": "Nominativ, das Subjekt; weiblich"
+       },
+       {
+        "ru": "расска́зывает",
+        "de": "erzählt",
+        "erkl": "von расска́зывать"
+       },
+       {
+        "ru": "князь Влади́мир",
+        "de": "Fürst Wladimir",
+        "erkl": "Nominativ, das Subjekt (wer?)"
+       },
+       {
+        "ru": "выбира́л",
+        "de": "wählte (war beim Aussuchen)",
+        "erkl": "unvollendet, denn die Wahl dauerte; von выбира́ть"
+       },
+       {
+        "ru": "ве́ру",
+        "de": "einen Glauben",
+        "erkl": "Akkusativ, denn wen oder was?: ве́ра → ве́ру"
+       }
+      ]
      },
      {
       "id": "kreshchenie",
       "jahr": "988",
       "ru": "В 988 году́ жи́тели Ки́ева крести́лись в Днепре́.",
       "de": "Im Jahr 988 ließen sich die Einwohner Kiews im Dnepr taufen.",
-      "info": "So berichtet die Chronik von der Massentaufe in Kiew. Das Jahr 988 ist das traditionelle Datum (manche Forscher nennen 987 oder 989). Die Götterbilder wurden zerstört; nicht alle Menschen waren freiwillig dabei, und in manchen Gegenden, etwa in Nowgorod, gab es Widerstand. Die Taufe band die Rus an das orthodoxe Christentum von Byzanz. крести́ться heißt „sich taufen lassen“ (-ся = an sich selbst)."
+      "info": "So berichtet die Chronik von der Massentaufe in Kiew. Das Jahr 988 ist das traditionelle Datum (manche Forscher nennen 987 oder 989). Die Götterbilder wurden zerstört; nicht alle Menschen waren freiwillig dabei, und in manchen Gegenden, etwa in Nowgorod, gab es Widerstand. Die Taufe band die Rus an das orthodoxe Christentum von Byzanz. крести́ться heißt „sich taufen lassen“ (-ся = an sich selbst).",
+      "teile": [
+       {
+        "ru": "В 988 году́",
+        "de": "im Jahr 988",
+        "erkl": "Präpositiv, denn wann?; lies „в девятьсо́т во́семьдесят восьмо́м году́“"
+       },
+       {
+        "ru": "жи́тели Ки́ева",
+        "de": "die Einwohner Kiews",
+        "erkl": "жи́тели ist Nominativ Plural (Subjekt); Ки́ева ist Genitiv (wessen?)"
+       },
+       {
+        "ru": "крести́лись",
+        "de": "ließen sich taufen",
+        "erkl": "von крести́ться; -сь = „sich“, Mehrzahl auf -лись"
+       },
+       {
+        "ru": "в Днепре́",
+        "de": "im Dnepr",
+        "erkl": "Präpositiv, denn wo?: Днепр → в Днепре́"
+       }
+      ]
      },
      {
       "id": "sofiya",
       "jahr": "1037",
       "ru": "Яросла́в Му́дрый постро́ил в Ки́еве большо́й собо́р.",
       "de": "Jaroslaw der Weise baute in Kiew eine große Kathedrale.",
-      "info": "Gemeint ist die Sophienkathedrale (Софи́йский собо́р), nach der Chronik 1037 begonnen (manche Forscher datieren früher) und innen mit Mosaiken und Fresken geschmückt; sie steht noch heute. Schon Wladimir hatte um 990 in Kiew die erste Steinkirche der Rus bauen lassen (die Zehntkirche, Десяти́нная це́рковь). Jaroslaw ließ auch Gesetze aufschreiben und Bücher übersetzen, daher „der Weise“. Eine Zeichnung zeigt ihn mit dem Modell der Kirche – so malte man Stifter auf Ikonen."
+      "info": "Gemeint ist die Sophienkathedrale (Софи́йский собо́р), nach der Chronik 1037 begonnen (manche Forscher datieren früher) und innen mit Mosaiken und Fresken geschmückt; sie steht noch heute. Schon Wladimir hatte um 990 in Kiew die erste Steinkirche der Rus bauen lassen (die Zehntkirche, Десяти́нная це́рковь). Jaroslaw ließ auch Gesetze aufschreiben und Bücher übersetzen, daher „der Weise“. Eine Zeichnung zeigt ihn mit dem Modell der Kirche – so malte man Stifter auf Ikonen.",
+      "teile": [
+       {
+        "ru": "Яросла́в Му́дрый",
+        "de": "Jaroslaw der Weise",
+        "erkl": "Nominativ, das Subjekt; му́дрый = weise"
+       },
+       {
+        "ru": "постро́ил",
+        "de": "baute",
+        "erkl": "vollendet, denn der Bau wurde fertig; von постро́ить"
+       },
+       {
+        "ru": "в Ки́еве",
+        "de": "in Kiew",
+        "erkl": "Präpositiv, denn wo?: Ки́ев → в Ки́еве"
+       },
+       {
+        "ru": "большо́й собо́р",
+        "de": "eine große Kathedrale",
+        "erkl": "Akkusativ, denn wen oder was?; bei Dingen (männlich) wie der Nominativ"
+       }
+      ]
      },
      {
       "id": "bukvy",
       "jahr": "11. Jh.",
       "ru": "Мона́хи писа́ли кни́ги кири́ллицей.",
       "de": "Die Mönche schrieben Bücher in kyrillischer Schrift.",
-      "info": "Mit dem Christentum kamen die Kirchenbücher und die kirchenslawische Schriftsprache in die Rus. Die Brüder Kyrill und Method hatten im 9. Jahrhundert für die Slawen eine erste Schrift (die Glagoliza) entwickelt; ihre Schüler schufen später im Bulgarischen Reich, nach griechischem Vorbild, das kyrillische Alphabet, das du heute noch liest. Die ersten Buchstaben hießen аз, бу́ки, ве́ди – daher „Alphabet“ auf Russisch: а́збука. кири́ллицей steht im Instrumental: „mit der Kyrilliza, in Kyrilliza“."
+      "info": "Mit dem Christentum kamen die Kirchenbücher und die kirchenslawische Schriftsprache in die Rus. Die Brüder Kyrill und Method hatten im 9. Jahrhundert für die Slawen eine erste Schrift (die Glagoliza) entwickelt; ihre Schüler schufen später im Bulgarischen Reich, nach griechischem Vorbild, das kyrillische Alphabet, das du heute noch liest. Die ersten Buchstaben hießen аз, бу́ки, ве́ди – daher „Alphabet“ auf Russisch: а́збука. кири́ллицей steht im Instrumental: „mit der Kyrilliza, in Kyrilliza“.",
+      "teile": [
+       {
+        "ru": "Мона́хи",
+        "de": "die Mönche",
+        "erkl": "Nominativ Plural, das Subjekt; Einzahl: мона́х"
+       },
+       {
+        "ru": "писа́ли",
+        "de": "schrieben",
+        "erkl": "unvollendet, denn sie taten es immer wieder; von писа́ть"
+       },
+       {
+        "ru": "кни́ги",
+        "de": "Bücher",
+        "erkl": "Akkusativ Plural, denn wen oder was?; Einzahl: кни́га"
+       },
+       {
+        "ru": "кири́ллицей",
+        "de": "in kyrillischer Schrift",
+        "erkl": "Instrumental, denn womit schreibt man?: кири́ллица → кири́ллицей"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -629,42 +921,209 @@
       "jahr": "1237",
       "ru": "В 1237 году́ из сте́пи пришли́ монго́лы. Их хан — Баты́й.",
       "de": "Im Jahr 1237 kamen die Mongolen aus der Steppe. Ihr Khan war Batu.",
-      "info": "Batu war ein Enkel Dschingis Khans und führte das große Reiterheer nach Westen. Die Mongolen kämpften zu Pferd, schnell und in guter Ordnung. степь (die Steppe) ist weiblich, daher „из сте́пи“ (aus der Steppe). Das Wort наше́ствие im Filmtitel heißt „Einfall, Invasion“."
+      "info": "Batu war ein Enkel Dschingis Khans und führte das große Reiterheer nach Westen. Die Mongolen kämpften zu Pferd, schnell und in guter Ordnung. степь (die Steppe) ist weiblich, daher „из сте́пи“ (aus der Steppe). Das Wort наше́ствие im Filmtitel heißt „Einfall, Invasion“.",
+      "teile": [
+       {
+        "ru": "В 1237 году́",
+        "de": "im Jahr 1237",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча две́сти три́дцать седьмо́м году́“"
+       },
+       {
+        "ru": "из сте́пи",
+        "de": "aus der Steppe",
+        "erkl": "Genitiv, denn so verlangt es из (woher?): степь → из сте́пи"
+       },
+       {
+        "ru": "пришли́",
+        "de": "kamen",
+        "erkl": "vollendet, von прийти́; Mehrzahl"
+       },
+       {
+        "ru": "монго́лы",
+        "de": "die Mongolen",
+        "erkl": "Nominativ Plural, das Subjekt; steht hier hinter dem Verb"
+       },
+       {
+        "ru": "Их хан",
+        "de": "ihr Khan (war)",
+        "erkl": "их = „ihr“ (von den Mongolen), ändert sich nie; „war“ entfällt hier"
+       },
+       {
+        "ru": "Баты́й",
+        "de": "Batu",
+        "erkl": "Nominativ; so heißt Batu auf Russisch"
+       }
+      ]
      },
      {
       "id": "ryazan",
       "jahr": "1237–1240",
       "ru": "Зимо́й они́ сожгли́ Ряза́нь, а в 1240 году́ — Ки́ев.",
       "de": "Im Winter brannten sie Rjasan nieder, und im Jahr 1240 Kiew.",
-      "info": "Rjasan fiel im Dezember 1237. Viele Städte der Rus wurden geplündert und niedergebrannt, viele Menschen starben oder wurden verschleppt. Kiew fiel im Dezember 1240; seine Sophienkathedrale blieb erhalten. Der Film zeigt kein Gemetzel, nur das Feuer – die Wirklichkeit war weit grausamer. сожгли́ kommt von сжечь, „verbrennen“."
+      "info": "Rjasan fiel im Dezember 1237. Viele Städte der Rus wurden geplündert und niedergebrannt, viele Menschen starben oder wurden verschleppt. Kiew fiel im Dezember 1240; seine Sophienkathedrale blieb erhalten. Der Film zeigt kein Gemetzel, nur das Feuer – die Wirklichkeit war weit grausamer. сожгли́ kommt von сжечь, „verbrennen“.",
+      "teile": [
+       {
+        "ru": "Зимо́й",
+        "de": "im Winter",
+        "erkl": "Instrumental ohne Präposition, denn wann?: зима́ → зимо́й"
+       },
+       {
+        "ru": "они́ сожгли́",
+        "de": "brannten sie nieder",
+        "erkl": "vollendet, von сжечь (verbrennen); Mehrzahl"
+       },
+       {
+        "ru": "Ряза́нь",
+        "de": "Rjasan",
+        "erkl": "Akkusativ, denn wen oder was?; weiblich auf -ь, wie der Nominativ"
+       },
+       {
+        "ru": "а в 1240 году́",
+        "de": "und im Jahr 1240",
+        "erkl": "а führt Neues ein; Präpositiv (wann?); lies „в ты́сяча две́сти сороково́м году́“"
+       },
+       {
+        "ru": "Ки́ев",
+        "de": "Kiew",
+        "erkl": "Akkusativ, denn was noch?; das Verb сожгли́ denkt man sich dazu"
+       }
+      ]
      },
      {
       "id": "nevsky",
       "jahr": "1242",
       "ru": "В 1242 году́ Алекса́ндр Не́вский победи́л ры́царей на Чудско́м о́зере.",
       "de": "Im Jahr 1242 besiegte Alexander Newski die Ritter auf dem Peipussee.",
-      "info": "Alexander, Fürst von Nowgorod, schlug Ritter des Livländischen Ordens aus dem Westen auf dem zugefrorenen Peipussee („Schlacht auf dem Eis“). Die Mongolen waren das nicht. Gegen die Horde wählte Alexander einen anderen Weg: Er zahlte Tribut und suchte Frieden. Historiker streiten, wie groß die Schlacht war; dass das Eis unter den Rittern brach, ist wohl eine spätere Legende."
+      "info": "Alexander, Fürst von Nowgorod, schlug Ritter des Livländischen Ordens aus dem Westen auf dem zugefrorenen Peipussee („Schlacht auf dem Eis“). Die Mongolen waren das nicht. Gegen die Horde wählte Alexander einen anderen Weg: Er zahlte Tribut und suchte Frieden. Historiker streiten, wie groß die Schlacht war; dass das Eis unter den Rittern brach, ist wohl eine spätere Legende.",
+      "teile": [
+       {
+        "ru": "В 1242 году́",
+        "de": "im Jahr 1242",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча две́сти со́рок второ́м году́“"
+       },
+       {
+        "ru": "Алекса́ндр Не́вский",
+        "de": "Alexander Newski",
+        "erkl": "Nominativ, das Subjekt; Не́вский = „der von der Newa“"
+       },
+       {
+        "ru": "победи́л",
+        "de": "besiegte",
+        "erkl": "vollendet, von победи́ть"
+       },
+       {
+        "ru": "ры́царей",
+        "de": "die Ritter",
+        "erkl": "Akkusativ Plural, denn wen?; bei Personen wie der Genitiv: ры́царь → ры́царей"
+       },
+       {
+        "ru": "на Чудско́м о́зере",
+        "de": "auf dem Peipussee",
+        "erkl": "Präpositiv, denn wo?: Чудско́е о́зеро → на Чудско́м о́зере"
+       }
+      ]
      },
      {
       "id": "dan",
       "jahr": "1240–1480",
       "ru": "Ру́сские князья́ плати́ли дань Золото́й Орде́.",
       "de": "Die russischen Fürsten zahlten der Goldenen Horde Tribut.",
-      "info": "Die Goldene Horde hieß der Mongolenstaat im Westen. Rund 240 Jahre mussten die Fürsten der Rus dem Khan Tribut zahlen und sich von ihm ihre Herrschaft bestätigen lassen (ярлы́к). Die Kirche behielt ihre Selbstständigkeit. Moskau wurde mächtig, weil seine Fürsten den Tribut für den Khan einsammelten. Grammatik: плати́ть дань Орде́ – wem zahlen? Dativ (Орде́)."
+      "info": "Die Goldene Horde hieß der Mongolenstaat im Westen. Rund 240 Jahre mussten die Fürsten der Rus dem Khan Tribut zahlen und sich von ihm ihre Herrschaft bestätigen lassen (ярлы́к). Die Kirche behielt ihre Selbstständigkeit. Moskau wurde mächtig, weil seine Fürsten den Tribut für den Khan einsammelten. Grammatik: плати́ть дань Орде́ – wem zahlen? Dativ (Орде́).",
+      "teile": [
+       {
+        "ru": "Ру́сские князья́",
+        "de": "die russischen Fürsten",
+        "erkl": "Nominativ Plural, das Subjekt; Einzahl: князь"
+       },
+       {
+        "ru": "плати́ли",
+        "de": "zahlten",
+        "erkl": "unvollendet, denn immer wieder; von плати́ть"
+       },
+       {
+        "ru": "дань",
+        "de": "Tribut",
+        "erkl": "Akkusativ, denn wen oder was?; weiblich auf -ь, wie der Nominativ"
+       },
+       {
+        "ru": "Золото́й Орде́",
+        "de": "der Goldenen Horde",
+        "erkl": "Dativ, denn wem?: Золота́я Орда́ → Золото́й Орде́"
+       }
+      ]
      },
      {
       "id": "kulikovo",
       "jahr": "1380",
       "ru": "В 1380 году́ Дми́трий Донско́й победи́л на Кулико́вом по́ле.",
       "de": "Im Jahr 1380 siegte Dmitri Donskoi auf dem Kulikowo-Feld.",
-      "info": "Der Moskauer Großfürst Dmitri schlug am Don das Heer des Heerführers Mamai; daher sein Beiname Донско́й, „der vom Don“. Der Sieg war ein großes Zeichen: Die Horde war nicht unbesiegbar. Die Abhängigkeit endete aber noch nicht – schon 1382 brannte Khan Tochtamysch Moskau nieder. на Кулико́вом по́ле: на + Präpositiv antwortet auf „wo?“ – auf dem Kulikowo-Feld."
+      "info": "Der Moskauer Großfürst Dmitri schlug am Don das Heer des Heerführers Mamai; daher sein Beiname Донско́й, „der vom Don“. Der Sieg war ein großes Zeichen: Die Horde war nicht unbesiegbar. Die Abhängigkeit endete aber noch nicht – schon 1382 brannte Khan Tochtamysch Moskau nieder. на Кулико́вом по́ле: на + Präpositiv antwortet auf „wo?“ – auf dem Kulikowo-Feld.",
+      "teile": [
+       {
+        "ru": "В 1380 году́",
+        "de": "im Jahr 1380",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча три́ста восьмидеся́том году́“"
+       },
+       {
+        "ru": "Дми́трий Донско́й",
+        "de": "Dmitri Donskoi",
+        "erkl": "Nominativ, das Subjekt; Донско́й = „der vom Don“"
+       },
+       {
+        "ru": "победи́л",
+        "de": "siegte",
+        "erkl": "vollendet, von победи́ть; hier ohne Objekt"
+       },
+       {
+        "ru": "на Кулико́вом по́ле",
+        "de": "auf dem Kulikowo-Feld",
+        "erkl": "Präpositiv, denn wo?: Кулико́во по́ле → на Кулико́вом по́ле"
+       }
+      ]
      },
      {
       "id": "ugra",
       "jahr": "1480",
       "ru": "В 1480 году́ Ива́н Тре́тий стоя́л с а́рмией у реки́ Угры́. Орда́ ушла́.",
       "de": "Im Jahr 1480 stand Iwan III. mit seiner Armee am Fluss Ugra. Die Horde zog ab.",
-      "info": "Iwan III. zahlte keinen Tribut mehr. Khan Achmat zog heran, aber an der Ugra kam es zu keiner Schlacht: Die Heere standen sich wochenlang gegenüber, im November zog die Horde ab. Dieses „Stehen an der Ugra“ gilt als Ende der Herrschaft der Horde über die Rus (das Wort и́го heißt „Joch“). Moskau war nun das Zentrum eines wachsenden Reiches."
+      "info": "Iwan III. zahlte keinen Tribut mehr. Khan Achmat zog heran, aber an der Ugra kam es zu keiner Schlacht: Die Heere standen sich wochenlang gegenüber, im November zog die Horde ab. Dieses „Stehen an der Ugra“ gilt als Ende der Herrschaft der Horde über die Rus (das Wort и́го heißt „Joch“). Moskau war nun das Zentrum eines wachsenden Reiches.",
+      "teile": [
+       {
+        "ru": "В 1480 году́",
+        "de": "im Jahr 1480",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча четы́реста восьмидеся́том году́“"
+       },
+       {
+        "ru": "Ива́н Тре́тий",
+        "de": "Iwan III.",
+        "erkl": "Nominativ, das Subjekt; wörtlich „Iwan der Dritte“"
+       },
+       {
+        "ru": "стоя́л",
+        "de": "stand",
+        "erkl": "unvollendet: ein Zustand, der andauerte; von стоя́ть"
+       },
+       {
+        "ru": "с а́рмией",
+        "de": "mit seiner Armee",
+        "erkl": "Instrumental, denn с = „mit“: а́рмия → с а́рмией"
+       },
+       {
+        "ru": "у реки́ Угры́",
+        "de": "am Fluss Ugra",
+        "erkl": "Genitiv, denn so verlangt es у (bei, an): река́ Угра́ → у реки́ Угры́"
+       },
+       {
+        "ru": "Орда́",
+        "de": "die Horde",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "ушла́",
+        "de": "zog ab",
+        "erkl": "vollendet, von уйти́; weiblich wegen Орда́"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -741,42 +1200,249 @@
       "jahr": "1240",
       "ru": "В 1240 году́ шве́ды вошли́ в Неву́. Алекса́ндр их победи́л.",
       "de": "Im Jahr 1240 fuhren die Schweden in die Newa. Alexander besiegte sie.",
-      "info": "Alexander, Sohn des Fürsten Jaroslaw, war damals Fürst von Nowgorod und etwa zwanzig Jahre alt. Die Schlacht an der Newa ist in der Nowgoroder Chronik bezeugt. Der Beiname „Newski“ („der von der Newa“) ist erst in späteren Quellen zu finden. Неву́ ist die Akkusativform von Нева́ – man fährt „в Неву́“."
+      "info": "Alexander, Sohn des Fürsten Jaroslaw, war damals Fürst von Nowgorod und etwa zwanzig Jahre alt. Die Schlacht an der Newa ist in der Nowgoroder Chronik bezeugt. Der Beiname „Newski“ („der von der Newa“) ist erst in späteren Quellen zu finden. Неву́ ist die Akkusativform von Нева́ – man fährt „в Неву́“.",
+      "teile": [
+       {
+        "ru": "В 1240 году́",
+        "de": "im Jahr 1240",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча две́сти сороково́м году́“"
+       },
+       {
+        "ru": "шве́ды",
+        "de": "die Schweden",
+        "erkl": "Nominativ Plural, das Subjekt; Einzahl: швед"
+       },
+       {
+        "ru": "вошли́",
+        "de": "fuhren hinein",
+        "erkl": "vollendet, von войти́; wörtlich „sie gingen hinein“"
+       },
+       {
+        "ru": "в Неву́",
+        "de": "in die Newa",
+        "erkl": "Akkusativ, denn wohin?: Нева́ → в Неву́"
+       },
+       {
+        "ru": "Алекса́ндр",
+        "de": "Alexander",
+        "erkl": "Nominativ, das Subjekt (wer siegt?)"
+       },
+       {
+        "ru": "их победи́л",
+        "de": "besiegte sie",
+        "erkl": "их ist Akkusativ (wen?) von они́; победи́ть ist vollendet"
+       }
+      ]
      },
      {
       "id": "pskov",
       "jahr": "1240",
       "ru": "Ры́цари из Ливо́нии взя́ли Псков.",
       "de": "Ritter aus Livland nahmen Pskow ein.",
-      "info": "Die Ritter gehörten zum Livländischen Orden, einem Zweig des Deutschen Ordens im heutigen Lettland und Estland. Pskow, die Nachbarstadt von Nowgorod, ging 1240 an sie verloren – laut Chronik mit Hilfe von Pskower Adligen, die sich mit dem Orden verständigten. Livland (Ливо́ния) liegt im Baltikum."
+      "info": "Die Ritter gehörten zum Livländischen Orden, einem Zweig des Deutschen Ordens im heutigen Lettland und Estland. Pskow, die Nachbarstadt von Nowgorod, ging 1240 an sie verloren – laut Chronik mit Hilfe von Pskower Adligen, die sich mit dem Orden verständigten. Livland (Ливо́ния) liegt im Baltikum.",
+      "teile": [
+       {
+        "ru": "Ры́цари",
+        "de": "Ritter",
+        "erkl": "Nominativ Plural, das Subjekt; Einzahl: ры́царь"
+       },
+       {
+        "ru": "из Ливо́нии",
+        "de": "aus Livland",
+        "erkl": "Genitiv, denn so verlangt es из (woher?): Ливо́ния → из Ливо́нии"
+       },
+       {
+        "ru": "взя́ли",
+        "de": "nahmen ein",
+        "erkl": "vollendet, von взять (nehmen); Mehrzahl"
+       },
+       {
+        "ru": "Псков",
+        "de": "Pskow",
+        "erkl": "Akkusativ, denn wen oder was?; sieht aus wie der Nominativ"
+       }
+      ]
      },
      {
       "id": "vozvrat",
       "jahr": "1242",
       "ru": "Новгоро́дцы попроси́ли Алекса́ндра верну́ться. Он освободи́л Псков.",
       "de": "Die Nowgoroder baten Alexander, zurückzukehren. Er befreite Pskow.",
-      "info": "Alexander hatte sich mit den Nowgoroder Adligen zerstritten und die Stadt verlassen. Als die Gefahr wuchs, riefen sie ihn zurück. Sein Heer bestand aus Nowgorodern und Männern aus Susdal, die sein Bruder Andrei schickte. Nach der Befreiung Pskows zog er gegen den Orden weiter."
+      "info": "Alexander hatte sich mit den Nowgoroder Adligen zerstritten und die Stadt verlassen. Als die Gefahr wuchs, riefen sie ihn zurück. Sein Heer bestand aus Nowgorodern und Männern aus Susdal, die sein Bruder Andrei schickte. Nach der Befreiung Pskows zog er gegen den Orden weiter.",
+      "teile": [
+       {
+        "ru": "Новгоро́дцы",
+        "de": "die Nowgoroder",
+        "erkl": "Nominativ Plural, das Subjekt; Einzahl: новгоро́дец"
+       },
+       {
+        "ru": "попроси́ли",
+        "de": "baten",
+        "erkl": "vollendet, von попроси́ть"
+       },
+       {
+        "ru": "Алекса́ндра",
+        "de": "Alexander",
+        "erkl": "Akkusativ, denn wen bittet man?; bei Personen wie der Genitiv"
+       },
+       {
+        "ru": "верну́ться",
+        "de": "zurückzukehren",
+        "erkl": "Infinitiv, denn worum bittet man?; vollendet, -ся gehört zum Verb"
+       },
+       {
+        "ru": "Он освободи́л",
+        "de": "er befreite",
+        "erkl": "vollendet, von освободи́ть"
+       },
+       {
+        "ru": "Псков",
+        "de": "Pskow",
+        "erkl": "Akkusativ, denn wen oder was?; wie der Nominativ"
+       }
+      ]
      },
      {
       "id": "led",
       "jahr": "1242",
       "ru": "Весно́й 1242 го́да ру́сские и ры́цари вста́ли на льду́ Чудско́го о́зера. Би́тва была́ тяжёлая. Ры́цари отступи́ли.",
       "de": "Im Frühjahr 1242 standen die Russen und die Ritter auf dem Eis des Peipussees. Die Schlacht war schwer. Die Ritter zogen sich zurück.",
-      "info": "Gegen Alexander standen Ritter des Ordens, Truppen des Bischofs von Dorpat und Esten. Die Chronik nennt sie „die Deutschen und die Tschuden“. Wie viele Menschen starben, geben die Quellen sehr unterschiedlich an; die Nowgoroder Chronik und die deutsche Reimchronik widersprechen sich. Dass Ritter durchs Eis brachen, steht nicht in den ältesten Quellen. Wo genau die „Schlacht auf dem Eis“ stattfand, ist unklar."
+      "info": "Gegen Alexander standen Ritter des Ordens, Truppen des Bischofs von Dorpat und Esten. Die Chronik nennt sie „die Deutschen und die Tschuden“. Wie viele Menschen starben, geben die Quellen sehr unterschiedlich an; die Nowgoroder Chronik und die deutsche Reimchronik widersprechen sich. Dass Ritter durchs Eis brachen, steht nicht in den ältesten Quellen. Wo genau die „Schlacht auf dem Eis“ stattfand, ist unklar.",
+      "teile": [
+       {
+        "ru": "Весно́й 1242 го́да",
+        "de": "im Frühjahr 1242",
+        "erkl": "весно́й: Instrumental (wann?); Jahr im Genitiv: „ты́сяча две́сти со́рок второ́го го́да“"
+       },
+       {
+        "ru": "ру́сские",
+        "de": "die Russen",
+        "erkl": "Nominativ Plural, das Subjekt"
+       },
+       {
+        "ru": "и ры́цари",
+        "de": "und die Ritter",
+        "erkl": "ebenfalls Subjekt, Nominativ Plural"
+       },
+       {
+        "ru": "вста́ли",
+        "de": "stellten sich auf",
+        "erkl": "vollendet, von встать (sich hinstellen); Mehrzahl"
+       },
+       {
+        "ru": "на льду́",
+        "de": "auf dem Eis",
+        "erkl": "Präpositiv, denn wo?; лёд hat hier die Sonderendung -у́: на льду́"
+       },
+       {
+        "ru": "Чудско́го о́зера",
+        "de": "des Peipussees",
+        "erkl": "Genitiv, denn wessen Eis?: Чудско́е о́зеро → Чудско́го о́зера"
+       },
+       {
+        "ru": "Би́тва",
+        "de": "die Schlacht",
+        "erkl": "Nominativ, das Subjekt; weiblich"
+       },
+       {
+        "ru": "была́ тяжёлая",
+        "de": "war schwer",
+        "erkl": "была́ und тяжёлая sind weiblich wegen би́тва"
+       },
+       {
+        "ru": "Ры́цари",
+        "de": "die Ritter",
+        "erkl": "Nominativ Plural, das Subjekt"
+       },
+       {
+        "ru": "отступи́ли",
+        "de": "zogen sich zurück",
+        "erkl": "vollendet, von отступи́ть; Mehrzahl auf -ли"
+       }
+      ]
      },
      {
       "id": "orda",
       "jahr": "1263",
       "ru": "Алекса́ндр е́здил к хану́ в Орду́. В 1263 году́ он у́мер.",
       "de": "Alexander reiste zum Khan in die Horde. Im Jahr 1263 starb er.",
-      "info": "Gegen die Mongolen kämpfte Alexander nicht. Er reiste mehrmals zum Khan der Goldenen Horde und hielt so Überfälle von Nowgorod fern; Kritiker sagen, er habe sich damit der Horde gebeugt. Er starb auf der Rückreise. Die orthodoxe Kirche erklärte ihn später zum Heiligen."
+      "info": "Gegen die Mongolen kämpfte Alexander nicht. Er reiste mehrmals zum Khan der Goldenen Horde und hielt so Überfälle von Nowgorod fern; Kritiker sagen, er habe sich damit der Horde gebeugt. Er starb auf der Rückreise. Die orthodoxe Kirche erklärte ihn später zum Heiligen.",
+      "teile": [
+       {
+        "ru": "Алекса́ндр",
+        "de": "Alexander",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "е́здил",
+        "de": "reiste (hin und zurück)",
+        "erkl": "е́здить = fahren und wiederkommen (oder mehrmals)"
+       },
+       {
+        "ru": "к хану́",
+        "de": "zum Khan",
+        "erkl": "Dativ, denn so verlangt es к (zu wem?): хан → к хану́"
+       },
+       {
+        "ru": "в Орду́",
+        "de": "in die Horde",
+        "erkl": "Akkusativ, denn wohin?: Орда́ → в Орду́"
+       },
+       {
+        "ru": "В 1263 году́",
+        "de": "im Jahr 1263",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча две́сти шестьдеся́т тре́тьем году́“"
+       },
+       {
+        "ru": "он у́мер",
+        "de": "starb er",
+        "erkl": "vollendet, von умере́ть; männliche Form (eine Frau: умерла́)"
+       }
+      ]
      },
      {
       "id": "kino",
       "jahr": "1938",
       "ru": "В 1938 году́ Эйзенште́йн снял фильм об Алекса́ндре Не́вском. Му́зыку написа́л Проко́фьев.",
       "de": "Im Jahr 1938 drehte Eisenstein einen Film über Alexander Newski. Die Musik schrieb Prokofjew.",
-      "info": "Der Film entstand unter Stalin und zeigt die Ritter als Feinde Russlands – auch im Blick auf Hitler-Deutschland. Das Bild, wie Ritter im Eis versinken, hat der Film berühmt gemacht. Nach dem deutsch-sowjetischen Pakt 1939 wurde er zurückgezogen, 1941 kam er wieder in die Kinos. Wer „Newski“ sagt, denkt oft an diese Bilder und nicht an die Chroniken."
+      "info": "Der Film entstand unter Stalin und zeigt die Ritter als Feinde Russlands – auch im Blick auf Hitler-Deutschland. Das Bild, wie Ritter im Eis versinken, hat der Film berühmt gemacht. Nach dem deutsch-sowjetischen Pakt 1939 wurde er zurückgezogen, 1941 kam er wieder in die Kinos. Wer „Newski“ sagt, denkt oft an diese Bilder und nicht an die Chroniken.",
+      "teile": [
+       {
+        "ru": "В 1938 году́",
+        "de": "im Jahr 1938",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча девятьсо́т три́дцать восьмо́м году́“"
+       },
+       {
+        "ru": "Эйзенште́йн",
+        "de": "Eisenstein",
+        "erkl": "Nominativ, das Subjekt (wer?)"
+       },
+       {
+        "ru": "снял фильм",
+        "de": "drehte einen Film",
+        "erkl": "снять фильм = einen Film drehen; фильм ist Akkusativ (was?)"
+       },
+       {
+        "ru": "об Алекса́ндре Не́вском",
+        "de": "über Alexander Newski",
+        "erkl": "Präpositiv, denn о = „über“ (vor Vokal: об): Алекса́ндре Не́вском"
+       },
+       {
+        "ru": "Му́зыку",
+        "de": "die Musik",
+        "erkl": "Akkusativ, denn wen oder was?: му́зыка → му́зыку; steht zur Betonung vorne"
+       },
+       {
+        "ru": "написа́л",
+        "de": "schrieb",
+        "erkl": "vollendet, denn das Werk ist fertig; von написа́ть"
+       },
+       {
+        "ru": "Проко́фьев",
+        "de": "Prokofjew",
+        "erkl": "Nominativ, das Subjekt (wer?)"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -853,42 +1519,194 @@
       "jahr": "15.–16. Jh.",
       "ru": "Москва́ собира́ла ру́сские зе́мли.",
       "de": "Moskau sammelte die russischen Länder.",
-      "info": "Vom 15. bis ins 16. Jahrhundert brachte Moskau Twer, Nowgorod und viele andere Fürstentümer unter seine Herrschaft; man spricht vom „Sammeln der Länder“ (собира́ние земе́ль). Das geschah oft mit Gewalt. Unter Iwan IV. wuchs das Reich nach Osten und Südosten bis an die Wolga und das Kaspische Meer."
+      "info": "Vom 15. bis ins 16. Jahrhundert brachte Moskau Twer, Nowgorod und viele andere Fürstentümer unter seine Herrschaft; man spricht vom „Sammeln der Länder“ (собира́ние земе́ль). Das geschah oft mit Gewalt. Unter Iwan IV. wuchs das Reich nach Osten und Südosten bis an die Wolga und das Kaspische Meer.",
+      "teile": [
+       {
+        "ru": "Москва́",
+        "de": "Moskau",
+        "erkl": "Nominativ, das Subjekt; weiblich"
+       },
+       {
+        "ru": "собира́ла",
+        "de": "sammelte",
+        "erkl": "unvollendet, denn es dauerte lange; weibliche Form von собира́ть"
+       },
+       {
+        "ru": "ру́сские зе́мли",
+        "de": "die russischen Länder",
+        "erkl": "Akkusativ Plural, denn wen oder was?; Einzahl: земля́"
+       }
+      ]
      },
      {
       "id": "krone",
       "jahr": "1547",
       "ru": "В 1547 году́ Ива́н Четвёртый стал царём.",
       "de": "Im Jahr 1547 wurde Iwan IV. zum Zaren.",
-      "info": "Der 16-jährige Großfürst ließ sich als Erster zum Zaren krönen, in der Mariä-Entschlafens-Kathedrale des Kreml; Metropolit Makarios setzte ihm die Krone auf. царь kommt von „Caesar“. Der Beiname Гро́зный hängt mit гроза́ („Gewitter“) zusammen und bedeutet eher „der Gestrenge, Furchteinflößende“ als „der Schreckliche“. стал царём: nach стать („werden“) steht der Instrumental."
+      "info": "Der 16-jährige Großfürst ließ sich als Erster zum Zaren krönen, in der Mariä-Entschlafens-Kathedrale des Kreml; Metropolit Makarios setzte ihm die Krone auf. царь kommt von „Caesar“. Der Beiname Гро́зный hängt mit гроза́ („Gewitter“) zusammen und bedeutet eher „der Gestrenge, Furchteinflößende“ als „der Schreckliche“. стал царём: nach стать („werden“) steht der Instrumental.",
+      "teile": [
+       {
+        "ru": "В 1547 году́",
+        "de": "im Jahr 1547",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча пятьсо́т со́рок седьмо́м году́“"
+       },
+       {
+        "ru": "Ива́н Четвёртый",
+        "de": "Iwan IV.",
+        "erkl": "Nominativ, das Subjekt; wörtlich „Iwan der Vierte“"
+       },
+       {
+        "ru": "стал",
+        "de": "wurde",
+        "erkl": "vollendet, von стать (werden)"
+       },
+       {
+        "ru": "царём",
+        "de": "zum Zaren",
+        "erkl": "Instrumental, denn so verlangt es стать: царь → царём"
+       }
+      ]
      },
      {
       "id": "kazan",
       "jahr": "1552",
       "ru": "В 1552 году́ ру́сские взя́ли Каза́нь.",
       "de": "Im Jahr 1552 nahmen die Russen Kasan ein.",
-      "info": "Kasan war die Hauptstadt eines tatarischen Khanats an der Wolga. Mit der Eroberung kam die Wolga unter russische Herrschaft; sie war mit großer Gewalt verbunden, viele Einwohner kamen um. 1556 folgte Astrachan. Seitdem lebten Tataren und andere muslimische Völker im Reich, das so zum Vielvölkerstaat wurde."
+      "info": "Kasan war die Hauptstadt eines tatarischen Khanats an der Wolga. Mit der Eroberung kam die Wolga unter russische Herrschaft; sie war mit großer Gewalt verbunden, viele Einwohner kamen um. 1556 folgte Astrachan. Seitdem lebten Tataren und andere muslimische Völker im Reich, das so zum Vielvölkerstaat wurde.",
+      "teile": [
+       {
+        "ru": "В 1552 году́",
+        "de": "im Jahr 1552",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча пятьсо́т пятьдеся́т второ́м году́“"
+       },
+       {
+        "ru": "ру́сские",
+        "de": "die Russen",
+        "erkl": "Nominativ Plural, das Subjekt"
+       },
+       {
+        "ru": "взя́ли",
+        "de": "nahmen ein",
+        "erkl": "vollendet, von взять (nehmen)"
+       },
+       {
+        "ru": "Каза́нь",
+        "de": "Kasan",
+        "erkl": "Akkusativ, denn wen oder was?; weiblich auf -ь, wie der Nominativ"
+       }
+      ]
      },
      {
       "id": "sobor",
       "jahr": "1555–1561",
       "ru": "В Москве́ постро́или собо́р Васи́лия Блаже́нного.",
       "de": "In Moskau baute man die Basilius-Kathedrale.",
-      "info": "Die bunte Kirche am Roten Platz entstand zur Erinnerung an den Sieg bei Kasan; ihr eigentlicher Name ist Покро́вский собо́р (Mariä-Schutz-Kathedrale). Der „selige Basilius“ (юро́дивый, ein „Narr in Christo“) ist in einer Seitenkapelle begraben. Die Geschichte, der Zar habe die Baumeister blenden lassen, ist eine Legende ohne Beleg. постро́или ohne Subjekt: „man baute“."
+      "info": "Die bunte Kirche am Roten Platz entstand zur Erinnerung an den Sieg bei Kasan; ihr eigentlicher Name ist Покро́вский собо́р (Mariä-Schutz-Kathedrale). Der „selige Basilius“ (юро́дивый, ein „Narr in Christo“) ist in einer Seitenkapelle begraben. Die Geschichte, der Zar habe die Baumeister blenden lassen, ist eine Legende ohne Beleg. постро́или ohne Subjekt: „man baute“.",
+      "teile": [
+       {
+        "ru": "В Москве́",
+        "de": "in Moskau",
+        "erkl": "Präpositiv, denn wo?: Москва́ → в Москве́"
+       },
+       {
+        "ru": "постро́или",
+        "de": "baute man",
+        "erkl": "„sie“-Form ohne Subjekt = „man“; vollendet, von постро́ить"
+       },
+       {
+        "ru": "собо́р",
+        "de": "die Kathedrale",
+        "erkl": "Akkusativ, denn wen oder was?; wie der Nominativ"
+       },
+       {
+        "ru": "Васи́лия Блаже́нного",
+        "de": "des seligen Basilius",
+        "erkl": "Genitiv, denn wessen Kathedrale?: Васи́лий Блаже́нный → Васи́лия Блаже́нного"
+       }
+      ]
      },
      {
       "id": "opritschnina",
       "jahr": "1565–1572",
       "ru": "Чёрные вса́дники е́здили по стране́. Лю́ди боя́лись.",
       "de": "Schwarze Reiter ritten durch das Land. Die Menschen hatten Angst.",
-      "info": "1565 schuf Iwan die Опри́чнина: ein Sonderbereich mit eigener Truppe, den Опри́чники in schwarzer Kleidung (Hundekopf und Besen am Sattel: den Zaren „bewachen“ und Verrat „ausfegen“). Sie überfielen Bojaren, Klöster und Städte; in Nowgorod starben 1570 Tausende. Der Film zeigt nur die Angst, nicht das Töten. е́здили (immer wieder unterwegs sein) – ein Verb der Bewegung."
+      "info": "1565 schuf Iwan die Опри́чнина: ein Sonderbereich mit eigener Truppe, den Опри́чники in schwarzer Kleidung (Hundekopf und Besen am Sattel: den Zaren „bewachen“ und Verrat „ausfegen“). Sie überfielen Bojaren, Klöster und Städte; in Nowgorod starben 1570 Tausende. Der Film zeigt nur die Angst, nicht das Töten. е́здили (immer wieder unterwegs sein) – ein Verb der Bewegung.",
+      "teile": [
+       {
+        "ru": "Чёрные вса́дники",
+        "de": "schwarze Reiter",
+        "erkl": "Nominativ Plural, das Subjekt; Einzahl: вса́дник"
+       },
+       {
+        "ru": "е́здили",
+        "de": "ritten (umher)",
+        "erkl": "е́здить = hin und her, immer wieder; auch für Reiter"
+       },
+       {
+        "ru": "по стране́",
+        "de": "durch das Land",
+        "erkl": "Dativ, denn по = „durch, umher in“: страна́ → по стране́"
+       },
+       {
+        "ru": "Лю́ди",
+        "de": "die Menschen",
+        "erkl": "Nominativ Plural; die Einzahl heißt челове́к"
+       },
+       {
+        "ru": "боя́лись",
+        "de": "hatten Angst",
+        "erkl": "unvollendet: ein dauernder Zustand; von боя́ться"
+       }
+      ]
      },
      {
       "id": "nachfolger",
       "jahr": "1581",
       "ru": "В 1581 году́ у́мер ста́рший сын царя́. Дина́стия Рю́риковичей ко́нчилась по́зже.",
       "de": "Im Jahr 1581 starb der älteste Sohn des Zaren. Die Dynastie der Rjurikiden endete später.",
-      "info": "Der Thronfolger Iwan starb im November 1581; nach der Überlieferung nach einem Streit mit dem Vater, der ihn schlug – Historiker diskutieren die Umstände. Iwan IV. starb 1584, sein kränklicher Sohn Fjodor starb 1598 ohne Thronerben: Mit ihm endete die Dynastie, die seit Rjurik (862) herrschte. Danach kam die „Zeit der Wirren“ (Сму́та)."
+      "info": "Der Thronfolger Iwan starb im November 1581; nach der Überlieferung nach einem Streit mit dem Vater, der ihn schlug – Historiker diskutieren die Umstände. Iwan IV. starb 1584, sein kränklicher Sohn Fjodor starb 1598 ohne Thronerben: Mit ihm endete die Dynastie, die seit Rjurik (862) herrschte. Danach kam die „Zeit der Wirren“ (Сму́та).",
+      "teile": [
+       {
+        "ru": "В 1581 году́",
+        "de": "im Jahr 1581",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча пятьсо́т во́семьдесят пе́рвом году́“"
+       },
+       {
+        "ru": "у́мер",
+        "de": "starb",
+        "erkl": "vollendet, von умере́ть; männliche Form"
+       },
+       {
+        "ru": "ста́рший сын",
+        "de": "der älteste Sohn",
+        "erkl": "Nominativ, das Subjekt; steht hier hinter dem Verb"
+       },
+       {
+        "ru": "царя́",
+        "de": "des Zaren",
+        "erkl": "Genitiv, denn wessen Sohn?: царь → царя́"
+       },
+       {
+        "ru": "Дина́стия",
+        "de": "die Dynastie",
+        "erkl": "Nominativ, das Subjekt; weiblich"
+       },
+       {
+        "ru": "Рю́риковичей",
+        "de": "der Rjurikiden",
+        "erkl": "Genitiv Plural, denn wessen Dynastie?; Einzahl: Рю́рикович"
+       },
+       {
+        "ru": "ко́нчилась",
+        "de": "endete",
+        "erkl": "vollendet, von ко́нчиться; weiblich wegen дина́стия"
+       },
+       {
+        "ru": "по́зже",
+        "de": "später",
+        "erkl": "Steigerung von по́здно (spät)"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -965,42 +1783,224 @@
       "jahr": "1598",
       "ru": "В 1598 году́ у́мер царь Фёдор. У него́ не́ было сы́на.",
       "de": "Im Jahr 1598 starb Zar Fjodor. Er hatte keinen Sohn.",
-      "info": "Seine einzige Tochter war schon als Kleinkind gestorben. Mit Fjodor endete die alte Dynastie der Rjurikiden, die seit Rjurik (862) geherrscht hatte. Das Wort „царь“ ist der Titel des Herrschers: Zar."
+      "info": "Seine einzige Tochter war schon als Kleinkind gestorben. Mit Fjodor endete die alte Dynastie der Rjurikiden, die seit Rjurik (862) geherrscht hatte. Das Wort „царь“ ist der Titel des Herrschers: Zar.",
+      "teile": [
+       {
+        "ru": "В 1598 году́",
+        "de": "im Jahr 1598",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча пятьсо́т девяно́сто восьмо́м году́“"
+       },
+       {
+        "ru": "у́мер",
+        "de": "starb",
+        "erkl": "vollendet, von умере́ть; männliche Form"
+       },
+       {
+        "ru": "царь Фёдор",
+        "de": "Zar Fjodor",
+        "erkl": "Nominativ, das Subjekt (wer?)"
+       },
+       {
+        "ru": "У него́",
+        "de": "er (hatte)",
+        "erkl": "Genitiv, denn so verlangt es у (bei): он → у него́, gesprochen „нево́“"
+       },
+       {
+        "ru": "не́ было",
+        "de": "(hatte) keinen",
+        "erkl": "„es gab nicht“; in der Verneinung immer бы́ло, betont auf не́"
+       },
+       {
+        "ru": "сы́на",
+        "de": "Sohn",
+        "erkl": "Genitiv, denn was fehlt, steht nach не́ было im Genitiv: сын → сы́на"
+       }
+      ]
      },
      {
       "id": "golod",
       "jahr": "1601",
       "ru": "Три го́да был го́лод. У люде́й не́ было хле́ба.",
       "de": "Drei Jahre lang herrschte Hunger. Die Menschen hatten kein Brot.",
-      "info": "Von 1601 bis 1603 vernichteten Kälte und Regen die Ernte, und sehr viele Menschen starben. „Го́лод“ heißt Hunger, Hungersnot."
+      "info": "Von 1601 bis 1603 vernichteten Kälte und Regen die Ernte, und sehr viele Menschen starben. „Го́лод“ heißt Hunger, Hungersnot.",
+      "teile": [
+       {
+        "ru": "Три го́да",
+        "de": "drei Jahre lang",
+        "erkl": "Akkusativ der Dauer (wie lange?); nach три steht го́да"
+       },
+       {
+        "ru": "был го́лод",
+        "de": "herrschte Hunger",
+        "erkl": "wörtlich „war Hunger“; был ist männlich wegen го́лод"
+       },
+       {
+        "ru": "У люде́й",
+        "de": "die Menschen (hatten)",
+        "erkl": "Genitiv Plural, denn so verlangt es у: лю́ди → у люде́й"
+       },
+       {
+        "ru": "не́ было",
+        "de": "(hatten) kein",
+        "erkl": "„es gab nicht“; in der Verneinung immer бы́ло, betont auf не́"
+       },
+       {
+        "ru": "хле́ба",
+        "de": "Brot",
+        "erkl": "Genitiv, denn was fehlt, steht nach не́ было im Genitiv: хлеб → хле́ба"
+       }
+      ]
      },
      {
       "id": "samozvanets",
       "jahr": "1605",
       "ru": "Пото́м пришёл челове́к и сказа́л: «Я сын Ива́на Гро́зного!»",
       "de": "Dann kam ein Mann und sagte: „Ich bin der Sohn Iwans des Schrecklichen!“",
-      "info": "Der Mann war ein Betrüger, der sich als den früh gestorbenen Zarewitsch Dmitri ausgab: der „Лжедими́трий“ (falsche Dmitri). Mit polnischer Hilfe wurde er 1605 Zar und 1606 getötet; später folgte ein zweiter Falscher Dmitri."
+      "info": "Der Mann war ein Betrüger, der sich als den früh gestorbenen Zarewitsch Dmitri ausgab: der „Лжедими́трий“ (falsche Dmitri). Mit polnischer Hilfe wurde er 1605 Zar und 1606 getötet; später folgte ein zweiter Falscher Dmitri.",
+      "teile": [
+       {
+        "ru": "Пото́м",
+        "de": "dann",
+        "erkl": "Zeitangabe: danach"
+       },
+       {
+        "ru": "пришёл",
+        "de": "kam",
+        "erkl": "vollendet, von прийти́; männliche Vergangenheit"
+       },
+       {
+        "ru": "челове́к",
+        "de": "ein Mann",
+        "erkl": "Nominativ, das Subjekt; wörtlich „ein Mensch“"
+       },
+       {
+        "ru": "и сказа́л",
+        "de": "und sagte",
+        "erkl": "vollendet, von сказа́ть"
+       },
+       {
+        "ru": "«Я сын",
+        "de": "ich bin der Sohn",
+        "erkl": "Nominativ; „bin“ entfällt"
+       },
+       {
+        "ru": "Ива́на Гро́зного!»",
+        "de": "Iwans des Schrecklichen",
+        "erkl": "Genitiv, denn wessen Sohn?: Ива́н Гро́зный → Ива́на Гро́зного (spr. „…во“)"
+       }
+      ]
      },
      {
       "id": "polaki",
       "jahr": "1610",
       "ru": "В Москве́ бы́ли по́льские солда́ты. Они́ жи́ли в Кремле́.",
       "de": "In Moskau waren polnische Soldaten. Sie wohnten im Kreml.",
-      "info": "Ein Teil der Bojaren ließ 1610 polnische Truppen in die Stadt; sie blieben bis 1612. Das Land hatte keinen Zaren und war in großer Not. Polen-Litauen war damals eine Großmacht: Manche von ihnen wollten den polnischen Prinzen Władysław als Zaren, und auch Schweden griff ein. Die Wirren waren also auch ein Machtkampf zwischen Staaten."
+      "info": "Ein Teil der Bojaren ließ 1610 polnische Truppen in die Stadt; sie blieben bis 1612. Das Land hatte keinen Zaren und war in großer Not. Polen-Litauen war damals eine Großmacht: Manche von ihnen wollten den polnischen Prinzen Władysław als Zaren, und auch Schweden griff ein. Die Wirren waren also auch ein Machtkampf zwischen Staaten.",
+      "teile": [
+       {
+        "ru": "В Москве́",
+        "de": "in Moskau",
+        "erkl": "Präpositiv, denn wo?: Москва́ → в Москве́"
+       },
+       {
+        "ru": "бы́ли",
+        "de": "waren",
+        "erkl": "Vergangenheit von быть (sein), Mehrzahl"
+       },
+       {
+        "ru": "по́льские солда́ты",
+        "de": "polnische Soldaten",
+        "erkl": "Nominativ Plural, das Subjekt; Einzahl: солда́т"
+       },
+       {
+        "ru": "Они́ жи́ли",
+        "de": "sie wohnten",
+        "erkl": "unvollendet: ein dauernder Zustand; von жить"
+       },
+       {
+        "ru": "в Кремле́",
+        "de": "im Kreml",
+        "erkl": "Präpositiv, denn wo?: Кремль → в Кремле́"
+       }
+      ]
      },
      {
       "id": "minin",
       "jahr": "1612",
       "ru": "Ми́нин и Пожа́рский собра́ли а́рмию. В 1612 году́ они́ освободи́ли Москву́.",
       "de": "Minin und Poscharski stellten ein Heer auf. Im Jahr 1612 befreiten sie Moskau.",
-      "info": "Kosma Minin war ein Kaufmann aus Nischni Nowgorod, Fürst Dmitri Poscharski ein Heerführer. Das Volk gab Geld und Schmuck für das Heer. „Освободи́ть“ heißt befreien."
+      "info": "Kosma Minin war ein Kaufmann aus Nischni Nowgorod, Fürst Dmitri Poscharski ein Heerführer. Das Volk gab Geld und Schmuck für das Heer. „Освободи́ть“ heißt befreien.",
+      "teile": [
+       {
+        "ru": "Ми́нин и Пожа́рский",
+        "de": "Minin und Poscharski",
+        "erkl": "Nominativ, zwei Personen als Subjekt"
+       },
+       {
+        "ru": "собра́ли",
+        "de": "stellten auf",
+        "erkl": "vollendet, von собра́ть (sammeln); Mehrzahl"
+       },
+       {
+        "ru": "а́рмию",
+        "de": "ein Heer",
+        "erkl": "Akkusativ, denn wen oder was?: а́рмия → а́рмию"
+       },
+       {
+        "ru": "В 1612 году́",
+        "de": "im Jahr 1612",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча шестьсо́т двена́дцатом году́“"
+       },
+       {
+        "ru": "они́ освободи́ли",
+        "de": "befreiten sie",
+        "erkl": "vollendet, von освободи́ть"
+       },
+       {
+        "ru": "Москву́",
+        "de": "Moskau",
+        "erkl": "Akkusativ, denn wen oder was?: Москва́ → Москву́"
+       }
+      ]
      },
      {
       "id": "romanov",
       "jahr": "1613",
       "ru": "В 1613 году́ царём стал Михаи́л Рома́нов. Ему́ бы́ло шестна́дцать лет.",
       "de": "Im Jahr 1613 wurde Michail Romanow Zar. Er war sechzehn Jahre alt.",
-      "info": "Eine Versammlung aus allen Ständen wählte ihn. Seine Familie, die Romanows, herrschte danach über 300 Jahre, bis 1917."
+      "info": "Eine Versammlung aus allen Ständen wählte ihn. Seine Familie, die Romanows, herrschte danach über 300 Jahre, bis 1917.",
+      "teile": [
+       {
+        "ru": "В 1613 году́",
+        "de": "im Jahr 1613",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча шестьсо́т трина́дцатом году́“"
+       },
+       {
+        "ru": "царём",
+        "de": "Zar",
+        "erkl": "Instrumental, denn so verlangt es стать: царь → царём; steht zur Betonung vorne"
+       },
+       {
+        "ru": "стал",
+        "de": "wurde",
+        "erkl": "vollendet, von стать (werden)"
+       },
+       {
+        "ru": "Михаи́л Рома́нов",
+        "de": "Michail Romanow",
+        "erkl": "Nominativ, das Subjekt (wer wurde Zar?)"
+       },
+       {
+        "ru": "Ему́ бы́ло",
+        "de": "er war (… alt)",
+        "erkl": "beim Alter steht die Person im Dativ (он → ему́); бы́ло = „es war“"
+       },
+       {
+        "ru": "шестна́дцать лет",
+        "de": "sechzehn Jahre",
+        "erkl": "nach 5 bis 20 steht лет (Genitiv Plural von год)"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -1077,42 +2077,249 @@
       "jahr": "1697",
       "ru": "В 1697 году́ царь Пётр пое́хал в Голла́ндию. Там он сам стро́ил корабли́.",
       "de": "Im Jahr 1697 reiste Zar Peter nach Holland. Dort baute er selbst Schiffe.",
-      "info": "Peter reiste mit einer großen Gesandtschaft durch Westeuropa und arbeitete in Holland als Zimmermann auf einer Werft. Er wollte vom Westen lernen, vor allem den Schiffbau."
+      "info": "Peter reiste mit einer großen Gesandtschaft durch Westeuropa und arbeitete in Holland als Zimmermann auf einer Werft. Er wollte vom Westen lernen, vor allem den Schiffbau.",
+      "teile": [
+       {
+        "ru": "В 1697 году́",
+        "de": "im Jahr 1697",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча шестьсо́т девяно́сто седьмо́м году́“"
+       },
+       {
+        "ru": "царь Пётр",
+        "de": "Zar Peter",
+        "erkl": "Nominativ, das Subjekt (wer?)"
+       },
+       {
+        "ru": "пое́хал",
+        "de": "reiste",
+        "erkl": "vollendet, von пое́хать (losfahren)"
+       },
+       {
+        "ru": "в Голла́ндию",
+        "de": "nach Holland",
+        "erkl": "Akkusativ, denn wohin?: Голла́ндия → в Голла́ндию"
+       },
+       {
+        "ru": "Там",
+        "de": "dort",
+        "erkl": "Ort (wo?)"
+       },
+       {
+        "ru": "он сам",
+        "de": "er selbst",
+        "erkl": "сам = selbst, männliche Form"
+       },
+       {
+        "ru": "стро́ил",
+        "de": "baute (mit)",
+        "erkl": "unvollendet: die Arbeit selbst zählt; von стро́ить"
+       },
+       {
+        "ru": "корабли́",
+        "de": "Schiffe",
+        "erkl": "Akkusativ Plural, denn wen oder was?; Einzahl: кора́бль"
+       }
+      ]
      },
      {
       "id": "borody",
       "jahr": "1698",
       "ru": "Пётр сам отре́зал боя́рам бо́роды. Кто хоте́л носи́ть бо́роду, до́лжен был плати́ть нало́г.",
       "de": "Peter schnitt den Bojaren eigenhändig die Bärte ab. Wer einen Bart tragen wollte, musste Steuern zahlen.",
-      "info": "Der Bart galt als altrussisch, Peter wollte den westlichen Stil. Die Bartsteuer kam 1705. „Боя́ре“ waren hohe Adlige."
+      "info": "Der Bart galt als altrussisch, Peter wollte den westlichen Stil. Die Bartsteuer kam 1705. „Боя́ре“ waren hohe Adlige.",
+      "teile": [
+       {
+        "ru": "Пётр сам",
+        "de": "Peter eigenhändig",
+        "erkl": "Nominativ, das Subjekt; сам = selbst"
+       },
+       {
+        "ru": "отре́зал",
+        "de": "schnitt ab",
+        "erkl": "vollendet, von отре́зать (betont wie „отре́жу“)"
+       },
+       {
+        "ru": "боя́рам",
+        "de": "den Bojaren",
+        "erkl": "Dativ Plural, denn wem?; Einzahl: боя́рин"
+       },
+       {
+        "ru": "бо́роды",
+        "de": "die Bärte",
+        "erkl": "Akkusativ Plural, denn wen oder was?; Einzahl: борода́"
+       },
+       {
+        "ru": "Кто хоте́л",
+        "de": "wer wollte",
+        "erkl": "nach кто steht die männliche Form; unvollendet, von хоте́ть"
+       },
+       {
+        "ru": "носи́ть бо́роду",
+        "de": "einen Bart tragen",
+        "erkl": "Infinitiv nach хоте́ть; бо́роду ist Akkusativ (was?): борода́ → бо́роду"
+       },
+       {
+        "ru": "до́лжен был плати́ть",
+        "de": "musste zahlen",
+        "erkl": "до́лжен = muss, был macht es zur Vergangenheit; danach Infinitiv"
+       },
+       {
+        "ru": "нало́г",
+        "de": "Steuern",
+        "erkl": "Akkusativ, denn wen oder was?; Einzahl, wörtlich „eine Steuer“"
+       }
+      ]
      },
      {
       "id": "peterburg",
       "jahr": "1703",
       "ru": "В 1703 году́ Пётр основа́л го́род на боло́те. Мно́гие рабо́чие там у́мерли.",
       "de": "Im Jahr 1703 gründete Peter eine Stadt im Sumpf. Viele Arbeiter starben dort.",
-      "info": "Sankt Petersburg entstand an der Newa auf sumpfigem Land, das Russland kurz zuvor von Schweden erobert hatte. Zehntausende Arbeiter, viele davon zwangsverpflichtet, bauten die Stadt unter härtesten Bedingungen; viele starben an Krankheit und Erschöpfung."
+      "info": "Sankt Petersburg entstand an der Newa auf sumpfigem Land, das Russland kurz zuvor von Schweden erobert hatte. Zehntausende Arbeiter, viele davon zwangsverpflichtet, bauten die Stadt unter härtesten Bedingungen; viele starben an Krankheit und Erschöpfung.",
+      "teile": [
+       {
+        "ru": "В 1703 году́",
+        "de": "im Jahr 1703",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча семьсо́т тре́тьем году́“"
+       },
+       {
+        "ru": "Пётр основа́л",
+        "de": "gründete Peter",
+        "erkl": "vollendet, von основа́ть"
+       },
+       {
+        "ru": "го́род",
+        "de": "eine Stadt",
+        "erkl": "Akkusativ, denn wen oder was?; wie der Nominativ"
+       },
+       {
+        "ru": "на боло́те",
+        "de": "im Sumpf",
+        "erkl": "Präpositiv, denn wo?: боло́то → на боло́те; bei боло́то sagt man на"
+       },
+       {
+        "ru": "Мно́гие рабо́чие",
+        "de": "viele Arbeiter",
+        "erkl": "Nominativ Plural, das Subjekt; рабо́чий sieht aus wie ein Adjektiv"
+       },
+       {
+        "ru": "там у́мерли",
+        "de": "starben dort",
+        "erkl": "vollendet, von умере́ть; Mehrzahl"
+       }
+      ]
      },
      {
       "id": "poltava",
       "jahr": "1709",
       "ru": "В 1709 году́ ру́сские победи́ли шве́дов под Полта́вой.",
       "de": "Im Jahr 1709 besiegten die Russen die Schweden bei Poltawa.",
-      "info": "Im Nordischen Krieg (1700–1721) kämpfte Russland gegen Schweden um den Zugang zur Ostsee. Bei Poltawa in der Ukraine schlug Peter das Heer König Karls XII.; danach war Russland die stärkste Macht im Norden."
+      "info": "Im Nordischen Krieg (1700–1721) kämpfte Russland gegen Schweden um den Zugang zur Ostsee. Bei Poltawa in der Ukraine schlug Peter das Heer König Karls XII.; danach war Russland die stärkste Macht im Norden.",
+      "teile": [
+       {
+        "ru": "В 1709 году́",
+        "de": "im Jahr 1709",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча семьсо́т девя́том году́“"
+       },
+       {
+        "ru": "ру́сские",
+        "de": "die Russen",
+        "erkl": "Nominativ Plural, das Subjekt"
+       },
+       {
+        "ru": "победи́ли",
+        "de": "besiegten",
+        "erkl": "vollendet, von победи́ть"
+       },
+       {
+        "ru": "шве́дов",
+        "de": "die Schweden",
+        "erkl": "Akkusativ Plural, denn wen?; bei Personen wie der Genitiv: швед → шве́дов"
+       },
+       {
+        "ru": "под Полта́вой",
+        "de": "bei Poltawa",
+        "erkl": "Instrumental, denn под = „bei, nahe“ (wo?): Полта́ва → под Полта́вой"
+       }
+      ]
      },
      {
       "id": "stolitsa",
       "jahr": "1712",
       "ru": "С 1712 го́да Петербу́рг был столи́цей Росси́и. Го́род стал «окно́м в Евро́пу».",
       "de": "Seit 1712 war Petersburg die Hauptstadt Russlands. Die Stadt wurde zum „Fenster nach Europa“.",
-      "info": "Seit 1712 saß der Hof in Petersburg statt in Moskau. „Окно́“ (Fenster) ist ein Bild: Über die Ostsee kamen Handel, Waren und neue Ideen ins Land."
+      "info": "Seit 1712 saß der Hof in Petersburg statt in Moskau. „Окно́“ (Fenster) ist ein Bild: Über die Ostsee kamen Handel, Waren und neue Ideen ins Land.",
+      "teile": [
+       {
+        "ru": "С 1712 го́да",
+        "de": "seit 1712",
+        "erkl": "Genitiv, denn с = „seit“; lies „с ты́сяча семьсо́т двена́дцатого го́да“"
+       },
+       {
+        "ru": "Петербу́рг был",
+        "de": "war Petersburg",
+        "erkl": "Петербу́рг ist das Subjekt; был = war, männlich"
+       },
+       {
+        "ru": "столи́цей",
+        "de": "die Hauptstadt",
+        "erkl": "Instrumental, denn nach был für eine Zeit lang: столи́ца → столи́цей"
+       },
+       {
+        "ru": "Росси́и",
+        "de": "Russlands",
+        "erkl": "Genitiv, denn wessen Hauptstadt?: Росси́я → Росси́и"
+       },
+       {
+        "ru": "Го́род стал",
+        "de": "die Stadt wurde",
+        "erkl": "го́род ist das Subjekt; стал ist vollendet, von стать"
+       },
+       {
+        "ru": "«окно́м",
+        "de": "zum „Fenster",
+        "erkl": "Instrumental, denn so verlangt es стать: окно́ → окно́м"
+       },
+       {
+        "ru": "в Евро́пу»",
+        "de": "nach Europa“",
+        "erkl": "Akkusativ, denn wohin geht der Blick?: Евро́па → в Евро́пу"
+       }
+      ]
      },
      {
       "id": "imperator",
       "jahr": "1721",
       "ru": "В 1721 году́ Пётр стал импера́тором. Росси́я ста́ла импе́рией.",
       "de": "Im Jahr 1721 wurde Peter Kaiser. Russland wurde ein Kaiserreich.",
-      "info": "Nach dem Frieden von Nystad mit Schweden (1721) nannte der Senat Peter „Vater des Vaterlandes“ und Kaiser. Vorher hieß der Herrscher „царь“."
+      "info": "Nach dem Frieden von Nystad mit Schweden (1721) nannte der Senat Peter „Vater des Vaterlandes“ und Kaiser. Vorher hieß der Herrscher „царь“.",
+      "teile": [
+       {
+        "ru": "В 1721 году́",
+        "de": "im Jahr 1721",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча семьсо́т два́дцать пе́рвом году́“"
+       },
+       {
+        "ru": "Пётр стал",
+        "de": "wurde Peter",
+        "erkl": "vollendet, von стать (werden)"
+       },
+       {
+        "ru": "импера́тором",
+        "de": "Kaiser",
+        "erkl": "Instrumental, denn so verlangt es стать: импера́тор → импера́тором"
+       },
+       {
+        "ru": "Росси́я ста́ла",
+        "de": "Russland wurde",
+        "erkl": "weibliche Form, denn Росси́я ist weiblich"
+       },
+       {
+        "ru": "импе́рией",
+        "de": "ein Kaiserreich",
+        "erkl": "Instrumental, denn so verlangt es стать: импе́рия → импе́рией"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -1189,42 +2396,214 @@
       "jahr": "1744",
       "ru": "Софи́я была́ неме́цкой принце́ссой. В 1744 году́ она́ прие́хала в Росси́ю.",
       "de": "Sophie war eine deutsche Prinzessin. Im Jahr 1744 kam sie nach Russland.",
-      "info": "Sophie von Anhalt-Zerbst wurde 1729 in Stettin geboren. In Russland nahm sie den orthodoxen Glauben und den russischen Namen Jekaterina (deutsch Katharina) an und heiratete 1745 den Thronfolger Peter."
+      "info": "Sophie von Anhalt-Zerbst wurde 1729 in Stettin geboren. In Russland nahm sie den orthodoxen Glauben und den russischen Namen Jekaterina (deutsch Katharina) an und heiratete 1745 den Thronfolger Peter.",
+      "teile": [
+       {
+        "ru": "Софи́я была́",
+        "de": "Sophie war",
+        "erkl": "weibliche Vergangenheit von быть (sein)"
+       },
+       {
+        "ru": "неме́цкой принце́ссой",
+        "de": "eine deutsche Prinzessin",
+        "erkl": "Instrumental, denn nach была́ für einen früheren Zustand: неме́цкая принце́сса"
+       },
+       {
+        "ru": "В 1744 году́",
+        "de": "im Jahr 1744",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча семьсо́т со́рок четвёртом году́“"
+       },
+       {
+        "ru": "она́ прие́хала",
+        "de": "kam sie",
+        "erkl": "vollendet, von прие́хать (angefahren kommen)"
+       },
+       {
+        "ru": "в Росси́ю",
+        "de": "nach Russland",
+        "erkl": "Akkusativ, denn wohin?: Росси́я → в Росси́ю"
+       }
+      ]
      },
      {
       "id": "perevorot",
       "jahr": "1762",
       "ru": "В 1762 году́ солда́ты помогли́ Екатери́не. Она́ ста́ла императри́цей.",
       "de": "Im Jahr 1762 halfen die Soldaten Katharina. Sie wurde Kaiserin.",
-      "info": "Die Garderegimenter stürzten ihren Mann, Kaiser Peter III.; er starb wenige Tage später in Haft, unter nie ganz geklärten Umständen. Katharina trug bei dem Putsch eine Gardeuniform."
+      "info": "Die Garderegimenter stürzten ihren Mann, Kaiser Peter III.; er starb wenige Tage später in Haft, unter nie ganz geklärten Umständen. Katharina trug bei dem Putsch eine Gardeuniform.",
+      "teile": [
+       {
+        "ru": "В 1762 году́",
+        "de": "im Jahr 1762",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча семьсо́т шестьдеся́т второ́м году́“"
+       },
+       {
+        "ru": "солда́ты помогли́",
+        "de": "halfen die Soldaten",
+        "erkl": "vollendet, von помо́чь (helfen); Mehrzahl"
+       },
+       {
+        "ru": "Екатери́не",
+        "de": "Katharina",
+        "erkl": "Dativ, denn помо́чь verlangt wem?: Екатери́на → Екатери́не"
+       },
+       {
+        "ru": "Она́ ста́ла",
+        "de": "sie wurde",
+        "erkl": "vollendet, von стать (werden), weibliche Form"
+       },
+       {
+        "ru": "императри́цей",
+        "de": "Kaiserin",
+        "erkl": "Instrumental, denn so verlangt es стать: императри́ца → императри́цей"
+       }
+      ]
      },
      {
       "id": "voltaire",
       "jahr": "1763",
       "ru": "Она́ писа́ла пи́сьма Вольте́ру и собира́ла карти́ны.",
       "de": "Sie schrieb Briefe an Voltaire und sammelte Gemälde.",
-      "info": "Mit dem französischen Philosophen Voltaire stand sie jahrelang im Briefwechsel. Ihre Gemälde bildeten den Grundstock der Eremitage in Petersburg, heute eines der großen Museen der Welt. Sie verstand sich als „aufgeklärte“ Herrscherin."
+      "info": "Mit dem französischen Philosophen Voltaire stand sie jahrelang im Briefwechsel. Ihre Gemälde bildeten den Grundstock der Eremitage in Petersburg, heute eines der großen Museen der Welt. Sie verstand sich als „aufgeklärte“ Herrscherin.",
+      "teile": [
+       {
+        "ru": "Она́ писа́ла",
+        "de": "sie schrieb",
+        "erkl": "unvollendet, denn immer wieder; von писа́ть"
+       },
+       {
+        "ru": "пи́сьма",
+        "de": "Briefe",
+        "erkl": "Akkusativ Plural, denn wen oder was?; Einzahl: письмо́"
+       },
+       {
+        "ru": "Вольте́ру",
+        "de": "an Voltaire",
+        "erkl": "Dativ, denn wem?: Вольте́р → Вольте́ру"
+       },
+       {
+        "ru": "и собира́ла",
+        "de": "und sammelte",
+        "erkl": "unvollendet: eine Gewohnheit; von собира́ть"
+       },
+       {
+        "ru": "карти́ны",
+        "de": "Gemälde",
+        "erkl": "Akkusativ Plural, denn wen oder was?; Einzahl: карти́на"
+       }
+      ]
      },
      {
       "id": "kolonisty",
       "jahr": "1763",
       "ru": "В 1763 году́ она́ пригласи́ла не́мцев на Во́лгу. Они́ получи́ли зе́млю.",
       "de": "Im Jahr 1763 lud sie Deutsche an die Wolga ein. Sie bekamen Land.",
-      "info": "Ihr Manifest warb um Siedler mit Land, Steuervorteilen und Religionsfreiheit. Tausende deutsche Familien kamen; die „Wolgadeutschen“ lebten dort bis zu ihrer Deportation im Jahr 1941."
+      "info": "Ihr Manifest warb um Siedler mit Land, Steuervorteilen und Religionsfreiheit. Tausende deutsche Familien kamen; die „Wolgadeutschen“ lebten dort bis zu ihrer Deportation im Jahr 1941.",
+      "teile": [
+       {
+        "ru": "В 1763 году́",
+        "de": "im Jahr 1763",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча семьсо́т шестьдеся́т тре́тьем году́“"
+       },
+       {
+        "ru": "она́ пригласи́ла",
+        "de": "lud sie ein",
+        "erkl": "vollendet, von пригласи́ть; weibliche Form"
+       },
+       {
+        "ru": "не́мцев",
+        "de": "Deutsche",
+        "erkl": "Akkusativ Plural, denn wen?; bei Personen wie der Genitiv: не́мец → не́мцев"
+       },
+       {
+        "ru": "на Во́лгу",
+        "de": "an die Wolga",
+        "erkl": "Akkusativ, denn wohin?: Во́лга → на Во́лгу"
+       },
+       {
+        "ru": "Они́ получи́ли",
+        "de": "sie bekamen",
+        "erkl": "vollendet, von получи́ть"
+       },
+       {
+        "ru": "зе́млю",
+        "de": "Land",
+        "erkl": "Akkusativ, denn wen oder was?: земля́ → зе́млю"
+       }
+      ]
      },
      {
       "id": "pugachev",
       "jahr": "1773",
       "ru": "В 1773 году́ Пугачёв повёл крепостны́х на войну́. Но они́ проигра́ли.",
       "de": "Im Jahr 1773 führte Pugatschow Leibeigene in den Krieg. Aber sie verloren.",
-      "info": "„Крепостны́е“ waren Bauern, die dem Gutsherrn gehörten und mit dem Land verkauft werden konnten. Der Aufstand (1773–1775) wurde niedergeschlagen, Pugatschow hingerichtet. Die Leibeigenschaft blieb und wurde unter Katharina sogar härter."
+      "info": "„Крепостны́е“ waren Bauern, die dem Gutsherrn gehörten und mit dem Land verkauft werden konnten. Der Aufstand (1773–1775) wurde niedergeschlagen, Pugatschow hingerichtet. Die Leibeigenschaft blieb und wurde unter Katharina sogar härter.",
+      "teile": [
+       {
+        "ru": "В 1773 году́",
+        "de": "im Jahr 1773",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча семьсо́т се́мьдесят тре́тьем году́“"
+       },
+       {
+        "ru": "Пугачёв повёл",
+        "de": "führte Pugatschow",
+        "erkl": "vollendet, von повести́ (losführen)"
+       },
+       {
+        "ru": "крепостны́х",
+        "de": "Leibeigene",
+        "erkl": "Akkusativ Plural, denn wen?; bei Personen wie der Genitiv: крепостны́е → крепостны́х"
+       },
+       {
+        "ru": "на войну́",
+        "de": "in den Krieg",
+        "erkl": "Akkusativ, denn wohin?: война́ → на войну́"
+       },
+       {
+        "ru": "Но они́",
+        "de": "aber sie",
+        "erkl": "но = aber"
+       },
+       {
+        "ru": "проигра́ли",
+        "de": "verloren",
+        "erkl": "vollendet, von проигра́ть; Mehrzahl auf -ли"
+       }
+      ]
      },
      {
       "id": "rossiya",
       "jahr": "1783",
       "ru": "Росси́я ста́ла бо́льше. Она́ взяла́ Крым и часть По́льши.",
       "de": "Russland wurde größer. Es nahm die Krim und einen Teil Polens.",
-      "info": "1783 wurde das Krim-Khanat eingegliedert; zwischen 1772 und 1795 teilten Russland, Preußen und Österreich Polen unter sich auf, bis der polnische Staat von der Karte verschwand. Die Krim war ein Khanat der Krimtataren unter osmanischem Schutz gewesen; viele Krimtataren verloren ihr Land oder wanderten aus. Die Adelsrepublik Polen-Litauen, einst eine Großmacht, war durch inneren Streit geschwächt; nach der dritten Teilung 1795 gab es bis 1918 keinen polnischen Staat. Für viele Völker bedeutete das den Verlust ihrer Selbstständigkeit."
+      "info": "1783 wurde das Krim-Khanat eingegliedert; zwischen 1772 und 1795 teilten Russland, Preußen und Österreich Polen unter sich auf, bis der polnische Staat von der Karte verschwand. Die Krim war ein Khanat der Krimtataren unter osmanischem Schutz gewesen; viele Krimtataren verloren ihr Land oder wanderten aus. Die Adelsrepublik Polen-Litauen, einst eine Großmacht, war durch inneren Streit geschwächt; nach der dritten Teilung 1795 gab es bis 1918 keinen polnischen Staat. Für viele Völker bedeutete das den Verlust ihrer Selbstständigkeit.",
+      "teile": [
+       {
+        "ru": "Росси́я ста́ла",
+        "de": "Russland wurde",
+        "erkl": "weibliche Form von стать (werden)"
+       },
+       {
+        "ru": "бо́льше",
+        "de": "größer",
+        "erkl": "Steigerung von большо́й (groß); ändert sich nie"
+       },
+       {
+        "ru": "Она́ взяла́",
+        "de": "es nahm",
+        "erkl": "она́, denn Росси́я ist weiblich; vollendet, von взять"
+       },
+       {
+        "ru": "Крым",
+        "de": "die Krim",
+        "erkl": "Akkusativ, denn wen oder was?; auf Russisch männlich, wie der Nominativ"
+       },
+       {
+        "ru": "и часть По́льши",
+        "de": "und einen Teil Polens",
+        "erkl": "часть ist Akkusativ (was?); По́льши ist Genitiv (Teil wovon?)"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -1301,42 +2680,244 @@
       "jahr": "1812",
       "ru": "В ию́не 1812 го́да Наполео́н перешёл грани́цу Росси́и. С ним шла огро́мная а́рмия.",
       "de": "Im Juni 1812 überschritt Napoleon die Grenze Russlands. Mit ihm zog ein riesiges Heer.",
-      "info": "Die „Große Armee“ zählte mehr als eine halbe Million Mann aus vielen Ländern; auch Deutsche, Polen und Italiener marschierten mit. Napoleon wollte Zar Alexander I. zwingen, sich ihm zu fügen."
+      "info": "Die „Große Armee“ zählte mehr als eine halbe Million Mann aus vielen Ländern; auch Deutsche, Polen und Italiener marschierten mit. Napoleon wollte Zar Alexander I. zwingen, sich ihm zu fügen.",
+      "teile": [
+       {
+        "ru": "В ию́не 1812 го́да",
+        "de": "im Juni 1812",
+        "erkl": "ию́не: Präpositiv (wann?); Jahr im Genitiv: „ты́сяча восемьсо́т двена́дцатого го́да“"
+       },
+       {
+        "ru": "Наполео́н перешёл",
+        "de": "überschritt Napoleon",
+        "erkl": "vollendet, von перейти́; пере- = „hinüber“"
+       },
+       {
+        "ru": "грани́цу",
+        "de": "die Grenze",
+        "erkl": "Akkusativ, denn wen oder was?: грани́ца → грани́цу"
+       },
+       {
+        "ru": "Росси́и",
+        "de": "Russlands",
+        "erkl": "Genitiv, denn wessen Grenze?: Росси́я → Росси́и"
+       },
+       {
+        "ru": "С ним",
+        "de": "mit ihm",
+        "erkl": "Instrumental, denn с = „mit“: он → с ним"
+       },
+       {
+        "ru": "шла",
+        "de": "zog",
+        "erkl": "unvollendet: war unterwegs; weibliche Vergangenheit von идти́"
+       },
+       {
+        "ru": "огро́мная а́рмия",
+        "de": "ein riesiges Heer",
+        "erkl": "Nominativ, das Subjekt; steht hier hinter dem Verb"
+       }
+      ]
      },
      {
       "id": "borodino",
       "jahr": "1812",
       "ru": "Под Бородино́м была́ огро́мная би́тва. Ты́сячи солда́т поги́бли с обе́их сторо́н.",
       "de": "Bei Borodino fand eine riesige Schlacht statt. Tausende Soldaten starben auf beiden Seiten.",
-      "info": "Am 7. September 1812 standen sich die Heere unter Kutusow und Napoleon gegenüber. Es war einer der blutigsten Tage der Napoleonischen Kriege; beide Seiten verloren zusammen weit über 60.000 Mann. Keiner siegte klar, doch die Russen gaben danach Moskau auf."
+      "info": "Am 7. September 1812 standen sich die Heere unter Kutusow und Napoleon gegenüber. Es war einer der blutigsten Tage der Napoleonischen Kriege; beide Seiten verloren zusammen weit über 60.000 Mann. Keiner siegte klar, doch die Russen gaben danach Moskau auf.",
+      "teile": [
+       {
+        "ru": "Под Бородино́м",
+        "de": "bei Borodino",
+        "erkl": "Instrumental, denn под = „bei, nahe“ (wo?): Бородино́ → под Бородино́м"
+       },
+       {
+        "ru": "была́",
+        "de": "fand statt",
+        "erkl": "wörtlich „war“; weiblich wegen би́тва"
+       },
+       {
+        "ru": "огро́мная би́тва",
+        "de": "eine riesige Schlacht",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "Ты́сячи",
+        "de": "Tausende",
+        "erkl": "Nominativ Plural, das Subjekt; Einzahl: ты́сяча"
+       },
+       {
+        "ru": "солда́т",
+        "de": "(von) Soldaten",
+        "erkl": "Genitiv Plural, denn Tausende wovon?; sieht aus wie die Einzahl"
+       },
+       {
+        "ru": "поги́бли",
+        "de": "starben (im Kampf)",
+        "erkl": "vollendet, von поги́бнуть = gewaltsam ums Leben kommen"
+       },
+       {
+        "ru": "с обе́их сторо́н",
+        "de": "auf beiden Seiten",
+        "erkl": "Genitiv Plural, denn с = „von … her“; сторона́ ist weiblich, darum обе́их"
+       }
+      ]
      },
      {
       "id": "moskva",
       "jahr": "1812",
       "ru": "Наполео́н вошёл в пусто́й го́род. Москва́ загоре́лась.",
       "de": "Napoleon zog in die leere Stadt ein. Moskau begann zu brennen.",
-      "info": "Die meisten Einwohner waren geflohen, die russische Armee hatte die Stadt geräumt. Wer das Feuer legte, ist bis heute umstritten. Napoleon fand weder Frieden noch Vorräte."
+      "info": "Die meisten Einwohner waren geflohen, die russische Armee hatte die Stadt geräumt. Wer das Feuer legte, ist bis heute umstritten. Napoleon fand weder Frieden noch Vorräte.",
+      "teile": [
+       {
+        "ru": "Наполео́н вошёл",
+        "de": "Napoleon zog ein",
+        "erkl": "vollendet, von войти́ (hineingehen)"
+       },
+       {
+        "ru": "в пусто́й го́род",
+        "de": "in die leere Stadt",
+        "erkl": "Akkusativ, denn wohin?; bei Dingen (männlich) wie der Nominativ"
+       },
+       {
+        "ru": "Москва́",
+        "de": "Moskau",
+        "erkl": "Nominativ, das Subjekt; weiblich"
+       },
+       {
+        "ru": "загоре́лась",
+        "de": "begann zu brennen",
+        "erkl": "vollendet, von загоре́ться; за- = es fing an"
+       }
+      ]
      },
      {
       "id": "otstuplenie",
       "jahr": "1812",
       "ru": "Францу́зы шли наза́д по снегу́. Мно́гие у́мерли от хо́лода и го́лода.",
       "de": "Die Franzosen zogen durch den Schnee zurück. Viele starben an Kälte und Hunger.",
-      "info": "Nach einem Monat in Moskau trat Napoleon im Oktober den Rückzug an. Winter, Hunger, Krankheit und Angriffe russischer Partisanen und Kosaken zerrieben das Heer. „Хо́лод“ heißt Kälte."
+      "info": "Nach einem Monat in Moskau trat Napoleon im Oktober den Rückzug an. Winter, Hunger, Krankheit und Angriffe russischer Partisanen und Kosaken zerrieben das Heer. „Хо́лод“ heißt Kälte.",
+      "teile": [
+       {
+        "ru": "Францу́зы",
+        "de": "die Franzosen",
+        "erkl": "Nominativ Plural, das Subjekt; Einzahl: францу́з"
+       },
+       {
+        "ru": "шли наза́д",
+        "de": "zogen zurück",
+        "erkl": "unvollendet: waren unterwegs; von идти́; наза́д = zurück"
+       },
+       {
+        "ru": "по снегу́",
+        "de": "durch den Schnee",
+        "erkl": "Dativ, denn по = „über, durch“: снег → по снегу́ (auch „по сне́гу“)"
+       },
+       {
+        "ru": "Мно́гие",
+        "de": "viele",
+        "erkl": "Nominativ Plural, das Subjekt: viele (Menschen)"
+       },
+       {
+        "ru": "у́мерли",
+        "de": "starben",
+        "erkl": "vollendet, von умере́ть; Mehrzahl"
+       },
+       {
+        "ru": "от хо́лода",
+        "de": "an Kälte",
+        "erkl": "Genitiv, denn от nennt die Ursache: хо́лод → от хо́лода"
+       },
+       {
+        "ru": "и го́лода",
+        "de": "und Hunger",
+        "erkl": "ebenfalls Genitiv nach от: го́лод → го́лода"
+       }
+      ]
      },
      {
       "id": "berezina",
       "jahr": "1812",
       "ru": "У реки́ Березины́ францу́зы потеря́ли ещё мно́го люде́й. Домо́й верну́лись немно́гие.",
       "de": "An der Beresina verloren die Franzosen noch viele Menschen. Nur wenige kehrten heim.",
-      "info": "Im November 1812 retteten sich Reste der Großen Armee über eilig gebaute Brücken über die Beresina (im heutigen Belarus). Von mehr als einer halben Million Soldaten kam nur ein Bruchteil zurück. Im Deutschen ist „Beresina“ seither ein Wort für eine Katastrophe."
+      "info": "Im November 1812 retteten sich Reste der Großen Armee über eilig gebaute Brücken über die Beresina (im heutigen Belarus). Von mehr als einer halben Million Soldaten kam nur ein Bruchteil zurück. Im Deutschen ist „Beresina“ seither ein Wort für eine Katastrophe.",
+      "teile": [
+       {
+        "ru": "У реки́ Березины́",
+        "de": "an der Beresina",
+        "erkl": "Genitiv, denn so verlangt es у (bei, an): река́ Березина́"
+       },
+       {
+        "ru": "францу́зы потеря́ли",
+        "de": "verloren die Franzosen",
+        "erkl": "vollendet, von потеря́ть (etwas oder jemanden verlieren)"
+       },
+       {
+        "ru": "ещё мно́го",
+        "de": "noch viele",
+        "erkl": "ещё = noch; мно́го = viel, danach Genitiv"
+       },
+       {
+        "ru": "люде́й",
+        "de": "Menschen",
+        "erkl": "Genitiv Plural, denn so verlangt es мно́го: лю́ди → люде́й"
+       },
+       {
+        "ru": "Домо́й",
+        "de": "nach Hause",
+        "erkl": "wohin?; „zu Hause“ (wo?) heißt до́ма"
+       },
+       {
+        "ru": "верну́лись",
+        "de": "kehrten zurück",
+        "erkl": "vollendet, von верну́ться; -сь gehört zum Verb"
+       },
+       {
+        "ru": "немно́гие",
+        "de": "nur wenige",
+        "erkl": "Nominativ Plural, das Subjekt; Gegenteil von мно́гие"
+       }
+      ]
      },
      {
       "id": "parizh",
       "jahr": "1814",
       "ru": "В 1814 году́ ру́сские солда́ты вошли́ в Пари́ж. Наполео́н проигра́л войну́.",
       "de": "Im Jahr 1814 zogen russische Soldaten in Paris ein. Napoleon verlor den Krieg.",
-      "info": "Die Russen verfolgten die geschlagene Armee bis nach Frankreich und nahmen im März 1814 gemeinsam mit Preußen und Österreichern Paris ein. In Russland heißt der Krieg von 1812 „Оте́чественная война́“. Leo Tolstoi erzählt davon in seinem Roman „Война́ и мир“."
+      "info": "Die Russen verfolgten die geschlagene Armee bis nach Frankreich und nahmen im März 1814 gemeinsam mit Preußen und Österreichern Paris ein. In Russland heißt der Krieg von 1812 „Оте́чественная война́“. Leo Tolstoi erzählt davon in seinem Roman „Война́ и мир“.",
+      "teile": [
+       {
+        "ru": "В 1814 году́",
+        "de": "im Jahr 1814",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча восемьсо́т четы́рнадцатом году́“"
+       },
+       {
+        "ru": "ру́сские солда́ты",
+        "de": "russische Soldaten",
+        "erkl": "Nominativ Plural, das Subjekt"
+       },
+       {
+        "ru": "вошли́",
+        "de": "zogen ein",
+        "erkl": "vollendet, von войти́ (hineingehen)"
+       },
+       {
+        "ru": "в Пари́ж",
+        "de": "in Paris",
+        "erkl": "Akkusativ, denn wohin?; wie der Nominativ"
+       },
+       {
+        "ru": "Наполео́н проигра́л",
+        "de": "Napoleon verlor",
+        "erkl": "vollendet, von проигра́ть (ein Spiel, einen Krieg verlieren)"
+       },
+       {
+        "ru": "войну́",
+        "de": "den Krieg",
+        "erkl": "Akkusativ, denn wen oder was?: война́ → войну́"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -1413,42 +2994,234 @@
       "jahr": "vor 1861",
       "ru": "Крепостны́е рабо́тали на по́ле. Земля́ принадлежа́ла поме́щику.",
       "de": "Die Leibeigenen arbeiteten auf dem Feld. Das Land gehörte dem Gutsherrn.",
-      "info": "Leibeigene (крепостны́е) waren an das Land und an ihren Gutsherrn (поме́щик) gebunden. Sie arbeiteten für ihn, durften ohne seine Erlaubnis nicht wegziehen und konnten sogar verkauft werden. Um 1850 war mehr als ein Drittel der Menschen in Russland leibeigen. Das Wort hängt mit крепи́ть = festmachen, binden zusammen."
+      "info": "Leibeigene (крепостны́е) waren an das Land und an ihren Gutsherrn (поме́щик) gebunden. Sie arbeiteten für ihn, durften ohne seine Erlaubnis nicht wegziehen und konnten sogar verkauft werden. Um 1850 war mehr als ein Drittel der Menschen in Russland leibeigen. Das Wort hängt mit крепи́ть = festmachen, binden zusammen.",
+      "teile": [
+       {
+        "ru": "Крепостны́е",
+        "de": "die Leibeigenen",
+        "erkl": "Nominativ Plural, das Subjekt; Einzahl: крепостно́й"
+       },
+       {
+        "ru": "рабо́тали",
+        "de": "arbeiteten",
+        "erkl": "unvollendet: immer, auf Dauer; von рабо́тать"
+       },
+       {
+        "ru": "на по́ле",
+        "de": "auf dem Feld",
+        "erkl": "Präpositiv, denn wo?; по́ле → на по́ле (hier gleiche Form)"
+       },
+       {
+        "ru": "Земля́",
+        "de": "das Land",
+        "erkl": "Nominativ, das Subjekt; weiblich"
+       },
+       {
+        "ru": "принадлежа́ла",
+        "de": "gehörte",
+        "erkl": "unvollendet: ein Zustand; weibliche Form wegen земля́"
+       },
+       {
+        "ru": "поме́щику",
+        "de": "dem Gutsherrn",
+        "erkl": "Dativ, denn wem gehört es?: поме́щик → поме́щику"
+       }
+      ]
      },
      {
       "id": "dekabristy",
       "jahr": "1825",
       "ru": "В 1825 году́ офице́ры вы́шли на пло́щадь. Царь Никола́й I подави́л восста́ние.",
       "de": "Im Jahr 1825 gingen Offiziere auf den Platz. Zar Nikolaus I. schlug den Aufstand nieder.",
-      "info": "Die Dekabristen (декабри́сты, von дека́брь = Dezember) waren junge Offiziere. Sie wollten eine Verfassung und das Ende der Leibeigenschaft. Am 14. Dezember 1825 standen sie mit rund 3000 Soldaten auf dem Senatsplatz in Sankt Petersburg, um das Reiterstandbild Peters des Großen. Der Aufstand wurde noch am selben Tag niedergeschlagen: Fünf Anführer wurden gehängt, viele andere nach Sibirien verbannt. Wort: восста́ние = Aufstand."
+      "info": "Die Dekabristen (декабри́сты, von дека́брь = Dezember) waren junge Offiziere. Sie wollten eine Verfassung und das Ende der Leibeigenschaft. Am 14. Dezember 1825 standen sie mit rund 3000 Soldaten auf dem Senatsplatz in Sankt Petersburg, um das Reiterstandbild Peters des Großen. Der Aufstand wurde noch am selben Tag niedergeschlagen: Fünf Anführer wurden gehängt, viele andere nach Sibirien verbannt. Wort: восста́ние = Aufstand.",
+      "teile": [
+       {
+        "ru": "В 1825 году́",
+        "de": "im Jahr 1825",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча восемьсо́т два́дцать пя́том году́“"
+       },
+       {
+        "ru": "офице́ры вы́шли",
+        "de": "gingen Offiziere hinaus",
+        "erkl": "vollendet, von вы́йти; вы- = „hinaus“"
+       },
+       {
+        "ru": "на пло́щадь",
+        "de": "auf den Platz",
+        "erkl": "Akkusativ, denn wohin?; weiblich auf -ь, wie der Nominativ"
+       },
+       {
+        "ru": "Царь Никола́й I",
+        "de": "Zar Nikolaus I.",
+        "erkl": "Nominativ, das Subjekt; lies „Никола́й Пе́рвый“"
+       },
+       {
+        "ru": "подави́л",
+        "de": "schlug nieder",
+        "erkl": "vollendet, von подави́ть (unterdrücken)"
+       },
+       {
+        "ru": "восста́ние",
+        "de": "den Aufstand",
+        "erkl": "Akkusativ, denn wen oder was?; sächlich, wie der Nominativ"
+       }
+      ]
      },
      {
       "id": "manifest",
       "jahr": "1861",
       "ru": "В 1861 году́ царь Алекса́ндр II дал крестья́нам свобо́ду. Но за зе́млю они́ до́лго плати́ли.",
       "de": "Im Jahr 1861 gab Zar Alexander II. den Bauern die Freiheit. Aber für das Land zahlten sie lange.",
-      "info": "Im Frühjahr 1861 wurde das Manifest in den Kirchen verlesen: Mehr als 20 Millionen Menschen waren nicht mehr Eigentum ihres Gutsherrn. Das Land aber mussten sie ihm über Jahrzehnte abkaufen (Ablösezahlungen); erst 1907 wurden sie ganz gestrichen. Viele Bauern blieben deshalb arm und verschuldet. Alexander II. heißt in Russland Царь-Освободи́тель, „Zar-Befreier“."
+      "info": "Im Frühjahr 1861 wurde das Manifest in den Kirchen verlesen: Mehr als 20 Millionen Menschen waren nicht mehr Eigentum ihres Gutsherrn. Das Land aber mussten sie ihm über Jahrzehnte abkaufen (Ablösezahlungen); erst 1907 wurden sie ganz gestrichen. Viele Bauern blieben deshalb arm und verschuldet. Alexander II. heißt in Russland Царь-Освободи́тель, „Zar-Befreier“.",
+      "teile": [
+       {
+        "ru": "В 1861 году́",
+        "de": "im Jahr 1861",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча восемьсо́т шестьдеся́т пе́рвом году́“"
+       },
+       {
+        "ru": "царь Алекса́ндр II",
+        "de": "Zar Alexander II.",
+        "erkl": "Nominativ, das Subjekt; lies „Алекса́ндр Второ́й“"
+       },
+       {
+        "ru": "дал",
+        "de": "gab",
+        "erkl": "vollendet, von дать (geben)"
+       },
+       {
+        "ru": "крестья́нам",
+        "de": "den Bauern",
+        "erkl": "Dativ Plural, denn wem?; Einzahl: крестья́нин"
+       },
+       {
+        "ru": "свобо́ду",
+        "de": "die Freiheit",
+        "erkl": "Akkusativ, denn wen oder was?: свобо́да → свобо́ду"
+       },
+       {
+        "ru": "Но за зе́млю",
+        "de": "aber für das Land",
+        "erkl": "за = „für“ (bezahlen für) + Akkusativ: земля́ → за зе́млю"
+       },
+       {
+        "ru": "они́ до́лго плати́ли",
+        "de": "zahlten sie lange",
+        "erkl": "unvollendet, denn wie lange?; von плати́ть"
+       }
+      ]
      },
      {
       "id": "attentat",
       "jahr": "1881",
       "ru": "В 1881 году́ террори́сты бро́сили бо́мбу в царя́. Алекса́ндр II у́мер.",
       "de": "Im Jahr 1881 warfen Terroristen eine Bombe auf den Zaren. Alexander II. starb.",
-      "info": "Die Gruppe „Наро́дная во́ля“ (Volkswille) hatte den Zaren schon lange gejagt; am Katharinenkanal in Sankt Petersburg gelang ihr der Anschlag, Alexander II. starb am selben Tag. Sein Sohn Alexander III. nahm viele Reformen zurück. An der Stelle steht heute die Erlöserkirche auf dem Blut."
+      "info": "Die Gruppe „Наро́дная во́ля“ (Volkswille) hatte den Zaren schon lange gejagt; am Katharinenkanal in Sankt Petersburg gelang ihr der Anschlag, Alexander II. starb am selben Tag. Sein Sohn Alexander III. nahm viele Reformen zurück. An der Stelle steht heute die Erlöserkirche auf dem Blut.",
+      "teile": [
+       {
+        "ru": "В 1881 году́",
+        "de": "im Jahr 1881",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча восемьсо́т во́семьдесят пе́рвом году́“"
+       },
+       {
+        "ru": "террори́сты бро́сили",
+        "de": "warfen Terroristen",
+        "erkl": "vollendet, von бро́сить (werfen)"
+       },
+       {
+        "ru": "бо́мбу",
+        "de": "eine Bombe",
+        "erkl": "Akkusativ, denn wen oder was?: бо́мба → бо́мбу"
+       },
+       {
+        "ru": "в царя́",
+        "de": "auf den Zaren",
+        "erkl": "в + Akkusativ = auf ein Ziel; bei Personen wie der Genitiv: царь → царя́"
+       },
+       {
+        "ru": "Алекса́ндр II у́мер",
+        "de": "Alexander II. starb",
+        "erkl": "vollendet, von умере́ть; lies „Алекса́ндр Второ́й“"
+       }
+      ]
      },
      {
       "id": "doroga",
       "jahr": "1891",
       "ru": "В 1891 году́ на́чали стро́ить Транссиби́рскую желе́зную доро́гу. Росли́ фа́брики и города́.",
       "de": "Im Jahr 1891 begann man, die Transsibirische Eisenbahn zu bauen. Fabriken und Städte wuchsen.",
-      "info": "Die Transsib verbindet Moskau mit dem Pazifik bei Wladiwostok, heute rund 9300 Kilometer. Gebaut haben sie Zehntausende Arbeiter, oft unter harten Bedingungen; die ganze Strecke war erst 1916 fertig. Mit Eisenbahn und Fabriken wuchsen Städte und eine Arbeiterschaft, die später in der Revolution eine große Rolle spielte. Wort: желе́зная доро́га = Eisenbahn."
+      "info": "Die Transsib verbindet Moskau mit dem Pazifik bei Wladiwostok, heute rund 9300 Kilometer. Gebaut haben sie Zehntausende Arbeiter, oft unter harten Bedingungen; die ganze Strecke war erst 1916 fertig. Mit Eisenbahn und Fabriken wuchsen Städte und eine Arbeiterschaft, die später in der Revolution eine große Rolle spielte. Wort: желе́зная доро́га = Eisenbahn.",
+      "teile": [
+       {
+        "ru": "В 1891 году́",
+        "de": "im Jahr 1891",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча восемьсо́т девяно́сто пе́рвом году́“"
+       },
+       {
+        "ru": "на́чали стро́ить",
+        "de": "begann man zu bauen",
+        "erkl": "„sie“-Form = „man“; nach нача́ть steht der unvollendete Infinitiv"
+       },
+       {
+        "ru": "Транссиби́рскую",
+        "de": "die Transsibirische",
+        "erkl": "Akkusativ weiblich, passt zu доро́гу"
+       },
+       {
+        "ru": "желе́зную доро́гу",
+        "de": "Eisenbahn",
+        "erkl": "Akkusativ, denn was baut man?: желе́зная доро́га, wörtlich „eiserner Weg“"
+       },
+       {
+        "ru": "Росли́",
+        "de": "(es) wuchsen",
+        "erkl": "unvollendet: nach und nach; von расти́"
+       },
+       {
+        "ru": "фа́брики и города́",
+        "de": "Fabriken und Städte",
+        "erkl": "Nominativ Plural, das Subjekt; Einzahl: фа́брика, го́род"
+       }
+      ]
      },
      {
       "id": "knigi",
       "jahr": "19. Jh.",
       "ru": "Толсто́й, Достое́вский и Че́хов писа́ли вели́кие кни́ги. Их чита́ют во всём ми́ре.",
       "de": "Tolstoi, Dostojewski und Tschechow schrieben große Bücher. Man liest sie auf der ganzen Welt.",
-      "info": "Lew Tolstoi schrieb „Война́ и мир“ (Krieg und Frieden, 1869) und „А́нна Каре́нина“ (1877). Fjodor Dostojewski schrieb „Преступле́ние и наказа́ние“ (Schuld und Sühne, 1866) und „Бра́тья Карама́зовы“ (1880). Anton Tschechow schrieb Erzählungen und Theaterstücke, zuletzt „Вишнёвый сад“ (Der Kirschgarten, 1904)."
+      "info": "Lew Tolstoi schrieb „Война́ и мир“ (Krieg und Frieden, 1869) und „А́нна Каре́нина“ (1877). Fjodor Dostojewski schrieb „Преступле́ние и наказа́ние“ (Schuld und Sühne, 1866) und „Бра́тья Карама́зовы“ (1880). Anton Tschechow schrieb Erzählungen und Theaterstücke, zuletzt „Вишнёвый сад“ (Der Kirschgarten, 1904).",
+      "teile": [
+       {
+        "ru": "Толсто́й",
+        "de": "Tolstoi",
+        "erkl": "Nominativ, Subjekt"
+       },
+       {
+        "ru": "Достое́вский и Че́хов",
+        "de": "Dostojewski und Tschechow",
+        "erkl": "Nominativ, ebenfalls Subjekt"
+       },
+       {
+        "ru": "писа́ли",
+        "de": "schrieben",
+        "erkl": "unvollendet: ihre Tätigkeit; von писа́ть"
+       },
+       {
+        "ru": "вели́кие кни́ги",
+        "de": "große Bücher",
+        "erkl": "Akkusativ Plural, denn wen oder was?; вели́кий = bedeutend"
+       },
+       {
+        "ru": "Их чита́ют",
+        "de": "man liest sie",
+        "erkl": "их: Akkusativ (wen oder was?) von они́; „sie“-Form ohne Subjekt = „man“"
+       },
+       {
+        "ru": "во всём ми́ре",
+        "de": "auf der ganzen Welt",
+        "erkl": "Präpositiv, denn wo?: весь мир → во всём ми́ре"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -1525,42 +3298,239 @@
       "jahr": "1905",
       "ru": "В 1905 году́ рабо́чие пошли́ к царю́ с про́сьбой. Солда́ты стреля́ли в люде́й.",
       "de": "Im Jahr 1905 gingen Arbeiter mit einer Bitte zum Zaren. Soldaten schossen auf die Menschen.",
-      "info": "An einem Sonntag im Januar 1905 zogen Zehntausende Arbeiter mit dem Priester Georgi Gapon zum Winterpalast in Sankt Petersburg. Sie wollten dem Zaren eine Bitte übergeben: bessere Löhne, kürzere Arbeitszeit, Rechte. Soldaten schossen in die Menge. Die Zahl der Toten ist umstritten, offiziell etwa 130, nach Schätzungen mehrere hundert. Der „Blutsonntag“ erschütterte das Vertrauen in den Zaren; es folgte die Revolution von 1905."
+      "info": "An einem Sonntag im Januar 1905 zogen Zehntausende Arbeiter mit dem Priester Georgi Gapon zum Winterpalast in Sankt Petersburg. Sie wollten dem Zaren eine Bitte übergeben: bessere Löhne, kürzere Arbeitszeit, Rechte. Soldaten schossen in die Menge. Die Zahl der Toten ist umstritten, offiziell etwa 130, nach Schätzungen mehrere hundert. Der „Blutsonntag“ erschütterte das Vertrauen in den Zaren; es folgte die Revolution von 1905.",
+      "teile": [
+       {
+        "ru": "В 1905 году́",
+        "de": "im Jahr 1905",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча девятьсо́т пя́том году́“"
+       },
+       {
+        "ru": "рабо́чие пошли́",
+        "de": "gingen Arbeiter",
+        "erkl": "vollendet, von пойти́ (losgehen)"
+       },
+       {
+        "ru": "к царю́",
+        "de": "zum Zaren",
+        "erkl": "Dativ, denn so verlangt es к (zu wem?): царь → к царю́"
+       },
+       {
+        "ru": "с про́сьбой",
+        "de": "mit einer Bitte",
+        "erkl": "Instrumental, denn с = „mit“: про́сьба → с про́сьбой"
+       },
+       {
+        "ru": "Солда́ты",
+        "de": "Soldaten",
+        "erkl": "Nominativ Plural, das Subjekt"
+       },
+       {
+        "ru": "стреля́ли в люде́й",
+        "de": "schossen auf die Menschen",
+        "erkl": "стреля́ть в + Akkusativ = auf jemanden schießen; лю́ди → в люде́й"
+       }
+      ]
      },
      {
       "id": "krieg",
       "jahr": "1914",
       "ru": "В 1914 году́ начала́сь пе́рвая мирова́я война́. Миллио́ны солда́т пошли́ на фронт.",
       "de": "Im Jahr 1914 begann der Erste Weltkrieg. Millionen Soldaten gingen an die Front.",
-      "info": "Russland kämpfte gegen Deutschland und Österreich-Ungarn. Das Heer war schlecht ausgerüstet, es gab große Niederlagen. Fast zwei Millionen russische Soldaten starben; in den Städten wurden Brot und Brennholz knapp. Wort: фронт = Front."
+      "info": "Russland kämpfte gegen Deutschland und Österreich-Ungarn. Das Heer war schlecht ausgerüstet, es gab große Niederlagen. Fast zwei Millionen russische Soldaten starben; in den Städten wurden Brot und Brennholz knapp. Wort: фронт = Front.",
+      "teile": [
+       {
+        "ru": "В 1914 году́",
+        "de": "im Jahr 1914",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча девятьсо́т четы́рнадцатом году́“"
+       },
+       {
+        "ru": "начала́сь",
+        "de": "begann",
+        "erkl": "vollendet, von нача́ться; weiblich wegen война́"
+       },
+       {
+        "ru": "пе́рвая мирова́я война́",
+        "de": "der Erste Weltkrieg",
+        "erkl": "Nominativ, das Subjekt; война́ ist weiblich"
+       },
+       {
+        "ru": "Миллио́ны солда́т",
+        "de": "Millionen Soldaten",
+        "erkl": "миллио́ны ist das Subjekt; солда́т ist Genitiv Plural (wovon?)"
+       },
+       {
+        "ru": "пошли́",
+        "de": "gingen",
+        "erkl": "vollendet, von пойти́ (losgehen)"
+       },
+       {
+        "ru": "на фронт",
+        "de": "an die Front",
+        "erkl": "Akkusativ, denn wohin?; фронт ist männlich"
+       }
+      ]
      },
      {
       "id": "fevral",
       "jahr": "1917",
       "ru": "В феврале́ 1917 го́да же́нщины в Петрогра́де тре́бовали хле́ба. Царь Никола́й II отказа́лся от вла́сти.",
       "de": "Im Februar 1917 forderten die Frauen in Petrograd Brot. Zar Nikolaus II. verzichtete auf die Macht.",
-      "info": "Petrograd hieß Sankt Petersburg seit 1914. Zuerst streikten Arbeiterinnen, dann Hunderttausende; die Soldaten schossen nicht mehr auf die Menge. Wenige Tage später dankte der Zar ab, nach über 300 Jahren Herrschaft der Romanows. Nach dem damals in Russland geltenden Kalender war es noch Februar, nach unserem schon März; darum sagt man „Februarrevolution“. Wort: власть = Macht."
+      "info": "Petrograd hieß Sankt Petersburg seit 1914. Zuerst streikten Arbeiterinnen, dann Hunderttausende; die Soldaten schossen nicht mehr auf die Menge. Wenige Tage später dankte der Zar ab, nach über 300 Jahren Herrschaft der Romanows. Nach dem damals in Russland geltenden Kalender war es noch Februar, nach unserem schon März; darum sagt man „Februarrevolution“. Wort: власть = Macht.",
+      "teile": [
+       {
+        "ru": "В феврале́ 1917 го́да",
+        "de": "im Februar 1917",
+        "erkl": "февра́ль → в феврале́ (wann?); Jahr im Genitiv: „ты́сяча девятьсо́т семна́дцатого го́да“"
+       },
+       {
+        "ru": "же́нщины",
+        "de": "die Frauen",
+        "erkl": "Nominativ Plural, das Subjekt"
+       },
+       {
+        "ru": "в Петрогра́де",
+        "de": "in Petrograd",
+        "erkl": "Präpositiv, denn wo?: Петрогра́д → в Петрогра́де"
+       },
+       {
+        "ru": "тре́бовали",
+        "de": "forderten",
+        "erkl": "unvollendet: es dauerte an; von тре́бовать"
+       },
+       {
+        "ru": "хле́ба",
+        "de": "Brot",
+        "erkl": "Genitiv, denn so verlangt es тре́бовать bei Unbestimmtem: хлеб → хле́ба"
+       },
+       {
+        "ru": "Царь Никола́й II",
+        "de": "Zar Nikolaus II.",
+        "erkl": "Nominativ, das Subjekt; lies „Никола́й Второ́й“"
+       },
+       {
+        "ru": "отказа́лся от вла́сти",
+        "de": "verzichtete auf die Macht",
+        "erkl": "отказа́ться от + Genitiv = verzichten auf: власть → от вла́сти"
+       }
+      ]
      },
      {
       "id": "aurora",
       "jahr": "1917",
       "ru": "В октябре́ 1917 го́да большевики́ с Ле́ниным взя́ли власть. Кре́йсер «Авро́ра» стоя́л на Неве́.",
       "de": "Im Oktober 1917 ergriffen die Bolschewiki mit Lenin die Macht. Der Kreuzer „Aurora“ lag auf der Newa.",
-      "info": "Eine Provisorische Regierung (zuletzt unter Alexander Kerenski) hatte seit dem Februar regiert, aber den Krieg nicht beendet. Die Bolschewiki (von большинство́ = Mehrheit) unter Wladimir Lenin stürzten sie. Nach unserem Kalender war es der 7. November; darum „Oktoberrevolution“. Der Kreuzer „Авро́ра“ lag in Petrograd; ein Schuss von ihm gilt als Signal des Aufstands. Heute ist er ein Museumsschiff in Sankt Petersburg."
+      "info": "Eine Provisorische Regierung (zuletzt unter Alexander Kerenski) hatte seit dem Februar regiert, aber den Krieg nicht beendet. Die Bolschewiki (von большинство́ = Mehrheit) unter Wladimir Lenin stürzten sie. Nach unserem Kalender war es der 7. November; darum „Oktoberrevolution“. Der Kreuzer „Авро́ра“ lag in Petrograd; ein Schuss von ihm gilt als Signal des Aufstands. Heute ist er ein Museumsschiff in Sankt Petersburg.",
+      "teile": [
+       {
+        "ru": "В октябре́ 1917 го́да",
+        "de": "im Oktober 1917",
+        "erkl": "октя́брь → в октябре́ (wann?); Jahr im Genitiv: „…семна́дцатого го́да“"
+       },
+       {
+        "ru": "большевики́ с Ле́ниным",
+        "de": "die Bolschewiki mit Lenin",
+        "erkl": "с = „mit“ + Instrumental: Ле́нин → с Ле́ниным"
+       },
+       {
+        "ru": "взя́ли власть",
+        "de": "ergriffen die Macht",
+        "erkl": "feste Wendung; власть ist Akkusativ (was?); vollendet, von взять"
+       },
+       {
+        "ru": "Кре́йсер «Авро́ра»",
+        "de": "der Kreuzer „Aurora“",
+        "erkl": "Nominativ, das Subjekt; кре́йсер ist männlich"
+       },
+       {
+        "ru": "стоя́л",
+        "de": "lag (vor Anker)",
+        "erkl": "wörtlich „stand“: Schiffe „stehen“ auf Russisch"
+       },
+       {
+        "ru": "на Неве́",
+        "de": "auf der Newa",
+        "erkl": "Präpositiv, denn wo?: Нева́ → на Неве́"
+       }
+      ]
      },
      {
       "id": "zimniy",
       "jahr": "1917",
       "ru": "Но́чью они́ взя́ли Зи́мний дворе́ц. Штурм был небольши́м, поги́бло ма́ло люде́й.",
       "de": "Nachts nahmen sie den Winterpalast. Der Sturm war klein, es starben wenige Menschen.",
-      "info": "Das große Bild vom wilden Sturm stammt aus dem Film „Октя́брь“ von Sergej Eisenstein (1928). In Wirklichkeit drangen Rotgardisten und Soldaten fast ohne Widerstand ein und nahmen die Minister der Provisorischen Regierung fest. Es gab nur wenige Tote. Die Folgen waren dagegen riesig: Es kam der Bürgerkrieg. Wort: штурм = Sturm, Angriff."
+      "info": "Das große Bild vom wilden Sturm stammt aus dem Film „Октя́брь“ von Sergej Eisenstein (1928). In Wirklichkeit drangen Rotgardisten und Soldaten fast ohne Widerstand ein und nahmen die Minister der Provisorischen Regierung fest. Es gab nur wenige Tote. Die Folgen waren dagegen riesig: Es kam der Bürgerkrieg. Wort: штурм = Sturm, Angriff.",
+      "teile": [
+       {
+        "ru": "Но́чью",
+        "de": "nachts",
+        "erkl": "Instrumental ohne Präposition, denn wann?: ночь → но́чью"
+       },
+       {
+        "ru": "они́ взя́ли",
+        "de": "nahmen sie ein",
+        "erkl": "vollendet, von взять (nehmen)"
+       },
+       {
+        "ru": "Зи́мний дворе́ц",
+        "de": "den Winterpalast",
+        "erkl": "Akkusativ, denn wen oder was?; wie der Nominativ; зи́мний = Winter-"
+       },
+       {
+        "ru": "Штурм был",
+        "de": "der Sturm war",
+        "erkl": "штурм ist das Subjekt, männlich"
+       },
+       {
+        "ru": "небольши́м",
+        "de": "klein",
+        "erkl": "Instrumental, denn nach был ist das möglich: небольшо́й → небольши́м"
+       },
+       {
+        "ru": "поги́бло",
+        "de": "es starben",
+        "erkl": "vollendet, von поги́бнуть; nach ма́ло steht die „es“-Form"
+       },
+       {
+        "ru": "ма́ло люде́й",
+        "de": "wenige Menschen",
+        "erkl": "ма́ло verlangt den Genitiv Plural: лю́ди → люде́й"
+       }
+      ]
      },
      {
       "id": "semya",
       "jahr": "1918",
       "ru": "В 1918 году́ большевики́ уби́ли в Екатеринбу́рге бы́вшего царя́ и его́ семью́.",
       "de": "Im Jahr 1918 töteten die Bolschewiki in Jekaterinburg den früheren Zaren und seine Familie.",
-      "info": "In der Nacht zum 17. Juli 1918 wurden im Keller eines Hauses in Jekaterinburg Nikolaus II., seine Frau Alexandra und die fünf Kinder erschossen: Olga, Tatjana, Maria, Anastasia und Alexej. Die Kinder waren zwischen 13 und 22 Jahre alt. Mit ihnen starben vier Bedienstete. Der Befehl kam wohl aus der Führung der Bolschewiki; ein schriftlicher Beleg fehlt, die genauen Umstände werden bis heute diskutiert. Wort: семья́ = Familie."
+      "info": "In der Nacht zum 17. Juli 1918 wurden im Keller eines Hauses in Jekaterinburg Nikolaus II., seine Frau Alexandra und die fünf Kinder erschossen: Olga, Tatjana, Maria, Anastasia und Alexej. Die Kinder waren zwischen 13 und 22 Jahre alt. Mit ihnen starben vier Bedienstete. Der Befehl kam wohl aus der Führung der Bolschewiki; ein schriftlicher Beleg fehlt, die genauen Umstände werden bis heute diskutiert. Wort: семья́ = Familie.",
+      "teile": [
+       {
+        "ru": "В 1918 году́",
+        "de": "im Jahr 1918",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча девятьсо́т восемна́дцатом году́“"
+       },
+       {
+        "ru": "большевики́ уби́ли",
+        "de": "töteten die Bolschewiki",
+        "erkl": "vollendet, von уби́ть"
+       },
+       {
+        "ru": "в Екатеринбу́рге",
+        "de": "in Jekaterinburg",
+        "erkl": "Präpositiv, denn wo?: Екатеринбу́рг → в Екатеринбу́рге"
+       },
+       {
+        "ru": "бы́вшего царя́",
+        "de": "den früheren Zaren",
+        "erkl": "Akkusativ, denn wen?; bei Personen wie der Genitiv: бы́вший царь"
+       },
+       {
+        "ru": "и его́ семью́",
+        "de": "und seine Familie",
+        "erkl": "семью́ ist Akkusativ (wen?) von семья́; его́ = „sein“, gesprochen „ево́“"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -1637,42 +3607,209 @@
       "jahr": "1918",
       "ru": "В 1918 году́ Москва́ опя́ть ста́ла столи́цей. Прави́тельство перее́хало в Кремль.",
       "de": "Im Jahr 1918 wurde Moskau wieder Hauptstadt. Die Regierung zog in den Kreml.",
-      "info": "Seit Peter dem Großen war Sankt Petersburg Hauptstadt. Im März 1918 verlegten die Bolschewiki die Regierung nach Moskau, weil Petrograd zu nah an der Front gegen Deutschland lag. Lenin lebte und arbeitete im Kreml. Wort: столи́ца = Hauptstadt."
+      "info": "Seit Peter dem Großen war Sankt Petersburg Hauptstadt. Im März 1918 verlegten die Bolschewiki die Regierung nach Moskau, weil Petrograd zu nah an der Front gegen Deutschland lag. Lenin lebte und arbeitete im Kreml. Wort: столи́ца = Hauptstadt.",
+      "teile": [
+       {
+        "ru": "В 1918 году́",
+        "de": "im Jahr 1918",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча девятьсо́т восемна́дцатом году́“"
+       },
+       {
+        "ru": "Москва́ опя́ть ста́ла",
+        "de": "wurde Moskau wieder",
+        "erkl": "ста́ла ist weiblich wegen Москва́; опя́ть = wieder"
+       },
+       {
+        "ru": "столи́цей",
+        "de": "Hauptstadt",
+        "erkl": "Instrumental, denn so verlangt es стать: столи́ца → столи́цей"
+       },
+       {
+        "ru": "Прави́тельство",
+        "de": "die Regierung",
+        "erkl": "Nominativ, das Subjekt; sächlich"
+       },
+       {
+        "ru": "перее́хало",
+        "de": "zog um",
+        "erkl": "vollendet, von перее́хать; sächliche Form auf -ло"
+       },
+       {
+        "ru": "в Кремль",
+        "de": "in den Kreml",
+        "erkl": "Akkusativ, denn wohin?; wie der Nominativ"
+       }
+      ]
      },
      {
       "id": "voyna",
       "jahr": "1918",
       "ru": "С 1918 го́да кра́сные воева́ли с бе́лыми. Ру́сские стреля́ли в ру́сских.",
       "de": "Seit 1918 kämpften die Roten gegen die Weißen. Russen schossen auf Russen.",
-      "info": "Im Bürgerkrieg von 1918 bis 1922 kämpften die Rote Armee der Bolschewiki und die Weißen, eine bunte Mischung aus Offizieren, Zarenanhängern und Gegnern der Bolschewiki. Dazu kamen Bauernheere und ausländische Truppen. Mehrere Millionen Menschen starben, durch Kämpfe, Terror auf beiden Seiten, Hunger und Seuchen; Schätzungen reichen von etwa 7 bis 12 Millionen. Wort: гражда́нская война́ = Bürgerkrieg."
+      "info": "Im Bürgerkrieg von 1918 bis 1922 kämpften die Rote Armee der Bolschewiki und die Weißen, eine bunte Mischung aus Offizieren, Zarenanhängern und Gegnern der Bolschewiki. Dazu kamen Bauernheere und ausländische Truppen. Mehrere Millionen Menschen starben, durch Kämpfe, Terror auf beiden Seiten, Hunger und Seuchen; Schätzungen reichen von etwa 7 bis 12 Millionen. Wort: гражда́нская война́ = Bürgerkrieg.",
+      "teile": [
+       {
+        "ru": "С 1918 го́да",
+        "de": "seit 1918",
+        "erkl": "Genitiv, denn с = „seit“; lies „с ты́сяча девятьсо́т восемна́дцатого го́да“"
+       },
+       {
+        "ru": "кра́сные",
+        "de": "die Roten",
+        "erkl": "Nominativ Plural, das Subjekt"
+       },
+       {
+        "ru": "воева́ли",
+        "de": "kämpften (im Krieg)",
+        "erkl": "unvollendet: es dauerte; von воева́ть (Krieg führen)"
+       },
+       {
+        "ru": "с бе́лыми",
+        "de": "gegen die Weißen",
+        "erkl": "Instrumental, denn воева́ть с = Krieg führen mit, gegen"
+       },
+       {
+        "ru": "Ру́сские",
+        "de": "Russen",
+        "erkl": "Nominativ Plural, das Subjekt"
+       },
+       {
+        "ru": "стреля́ли в ру́сских",
+        "de": "schossen auf Russen",
+        "erkl": "стреля́ть в + Akkusativ; bei Personen wie der Genitiv: ру́сских"
+       }
+      ]
      },
      {
       "id": "nep",
       "jahr": "1921",
       "ru": "В 1921 году́ был го́лод. Тогда́ Ле́нин разреши́л ча́стную торго́влю.",
       "de": "Im Jahr 1921 gab es Hunger. Damals erlaubte Lenin den Privathandel.",
-      "info": "Krieg, Dürre und Zwangsabgaben führten 1921/22 an Wolga und Ural zu einer Hungersnot mit rund fünf Millionen Toten. Hilfe kam auch aus dem Ausland, zum Beispiel organisiert von Fridtjof Nansen. Lenin hatte schon im März 1921, nach Bauernaufständen und dem Matrosenaufstand von Kronstadt, die „Neue Ökonomische Politik“ eingeführt (нэп): Kleine Betriebe, Händler und Bauern durften wieder verkaufen, die Wirtschaft erholte sich. Wort: торго́вля = Handel."
+      "info": "Krieg, Dürre und Zwangsabgaben führten 1921/22 an Wolga und Ural zu einer Hungersnot mit rund fünf Millionen Toten. Hilfe kam auch aus dem Ausland, zum Beispiel organisiert von Fridtjof Nansen. Lenin hatte schon im März 1921, nach Bauernaufständen und dem Matrosenaufstand von Kronstadt, die „Neue Ökonomische Politik“ eingeführt (нэп): Kleine Betriebe, Händler und Bauern durften wieder verkaufen, die Wirtschaft erholte sich. Wort: торго́вля = Handel.",
+      "teile": [
+       {
+        "ru": "В 1921 году́",
+        "de": "im Jahr 1921",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча девятьсо́т два́дцать пе́рвом году́“"
+       },
+       {
+        "ru": "был го́лод",
+        "de": "gab es Hunger",
+        "erkl": "wörtlich „war Hunger“; был ist männlich wegen го́лод"
+       },
+       {
+        "ru": "Тогда́",
+        "de": "damals",
+        "erkl": "Zeitangabe (wann?)"
+       },
+       {
+        "ru": "Ле́нин разреши́л",
+        "de": "erlaubte Lenin",
+        "erkl": "vollendet, von разреши́ть"
+       },
+       {
+        "ru": "ча́стную торго́влю",
+        "de": "den Privathandel",
+        "erkl": "Akkusativ, denn wen oder was?: ча́стная торго́вля → ча́стную торго́влю"
+       }
+      ]
      },
      {
       "id": "sssr",
       "jahr": "1922",
       "ru": "В конце́ 1922 го́да четы́ре респу́блики объедини́лись. Так появи́лся СССР.",
       "de": "Ende 1922 schlossen sich vier Republiken zusammen. So entstand die UdSSR.",
-      "info": "Am 30. Dezember 1922 gründeten Russland, die Ukraine, Belarus und Transkaukasien (Georgien, Armenien, Aserbaidschan) die Sowjetunion, russisch Сою́з Сове́тских Социалисти́ческих Респу́блик, kurz СССР. Auf dem Papier waren die Republiken gleichberechtigt; in Wirklichkeit entschied die Kommunistische Partei in Moskau. Später kamen weitere Republiken dazu, am Ende waren es fünfzehn. Wort: сове́т = Rat."
+      "info": "Am 30. Dezember 1922 gründeten Russland, die Ukraine, Belarus und Transkaukasien (Georgien, Armenien, Aserbaidschan) die Sowjetunion, russisch Сою́з Сове́тских Социалисти́ческих Респу́блик, kurz СССР. Auf dem Papier waren die Republiken gleichberechtigt; in Wirklichkeit entschied die Kommunistische Partei in Moskau. Später kamen weitere Republiken dazu, am Ende waren es fünfzehn. Wort: сове́т = Rat.",
+      "teile": [
+       {
+        "ru": "В конце́ 1922 го́да",
+        "de": "Ende 1922",
+        "erkl": "в конце́ (коне́ц, wann?) + Genitiv: „ты́сяча девятьсо́т два́дцать второ́го го́да“"
+       },
+       {
+        "ru": "четы́ре респу́блики",
+        "de": "vier Republiken",
+        "erkl": "nach четы́ре steht der Genitiv Singular: респу́блика → респу́блики"
+       },
+       {
+        "ru": "объедини́лись",
+        "de": "schlossen sich zusammen",
+        "erkl": "vollendet, von объедини́ться; -сь = „sich“"
+       },
+       {
+        "ru": "Так",
+        "de": "so",
+        "erkl": "auf diese Weise"
+       },
+       {
+        "ru": "появи́лся СССР",
+        "de": "entstand die UdSSR",
+        "erkl": "wörtlich „erschien“; СССР ist männlich (сою́з = Union)"
+       }
+      ]
      },
      {
       "id": "lenin",
       "jahr": "1924",
       "ru": "В январе́ 1924 го́да Ле́нин у́мер. Его́ те́ло положи́ли в мавзоле́й на Кра́сной пло́щади.",
       "de": "Im Januar 1924 starb Lenin. Sein Körper wurde in ein Mausoleum auf dem Roten Platz gelegt.",
-      "info": "Lenin starb am 21. Januar 1924 mit 53 Jahren, nach mehreren Schlaganfällen. Hunderttausende nahmen Abschied. Zuerst wurde ein Mausoleum aus Holz gebaut, seit 1930 steht das Mausoleum aus Stein. Lenins Witwe Nadeschda Krupskaja war gegen die Zurschaustellung. Wort: те́ло = Körper, Leichnam."
+      "info": "Lenin starb am 21. Januar 1924 mit 53 Jahren, nach mehreren Schlaganfällen. Hunderttausende nahmen Abschied. Zuerst wurde ein Mausoleum aus Holz gebaut, seit 1930 steht das Mausoleum aus Stein. Lenins Witwe Nadeschda Krupskaja war gegen die Zurschaustellung. Wort: те́ло = Körper, Leichnam.",
+      "teile": [
+       {
+        "ru": "В январе́ 1924 го́да",
+        "de": "im Januar 1924",
+        "erkl": "янва́рь → в январе́ (wann?); Jahr im Genitiv: „…два́дцать четвёртого го́да“"
+       },
+       {
+        "ru": "Ле́нин у́мер",
+        "de": "starb Lenin",
+        "erkl": "vollendet, von умере́ть"
+       },
+       {
+        "ru": "Его́ те́ло",
+        "de": "seinen Körper",
+        "erkl": "Akkusativ, denn wen oder was?; те́ло ist sächlich; его́ gesprochen „ево́“"
+       },
+       {
+        "ru": "положи́ли",
+        "de": "legte man",
+        "erkl": "„sie“-Form ohne Subjekt = „man“; vollendet, von положи́ть"
+       },
+       {
+        "ru": "в мавзоле́й",
+        "de": "in ein Mausoleum",
+        "erkl": "Akkusativ, denn wohin?; wie der Nominativ"
+       },
+       {
+        "ru": "на Кра́сной пло́щади",
+        "de": "auf dem Roten Platz",
+        "erkl": "Präpositiv, denn wo?: Кра́сная пло́щадь → на Кра́сной пло́щади"
+       }
+      ]
      },
      {
       "id": "kampf",
       "jahr": "1924",
       "ru": "Ста́лин и Тро́цкий боро́лись за власть. Ста́лин победи́л.",
       "de": "Stalin und Trotzki kämpften um die Macht. Stalin gewann.",
-      "info": "Stalin war seit 1922 Generalsekretär der Partei; Leo Trotzki hatte als Kriegskommissar die Rote Armee aufgebaut und im Bürgerkrieg geführt. Lenin hatte kurz vor seinem Tod gewarnt, Stalin sei zu grob und habe zu viel Macht. Trotzki wurde 1927 aus der Partei ausgeschlossen, 1929 des Landes verwiesen und 1940 im Exil in Mexiko auf Stalins Befehl ermordet. Wort: власть = Macht."
+      "info": "Stalin war seit 1922 Generalsekretär der Partei; Leo Trotzki hatte als Kriegskommissar die Rote Armee aufgebaut und im Bürgerkrieg geführt. Lenin hatte kurz vor seinem Tod gewarnt, Stalin sei zu grob und habe zu viel Macht. Trotzki wurde 1927 aus der Partei ausgeschlossen, 1929 des Landes verwiesen und 1940 im Exil in Mexiko auf Stalins Befehl ermordet. Wort: власть = Macht.",
+      "teile": [
+       {
+        "ru": "Ста́лин и Тро́цкий",
+        "de": "Stalin und Trotzki",
+        "erkl": "Nominativ, zwei Personen als Subjekt"
+       },
+       {
+        "ru": "боро́лись за власть",
+        "de": "kämpften um die Macht",
+        "erkl": "боро́ться за + Akkusativ = kämpfen um; unvollendet: es dauerte"
+       },
+       {
+        "ru": "Ста́лин победи́л",
+        "de": "Stalin gewann",
+        "erkl": "vollendet, denn der Kampf war entschieden; von победи́ть"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -1749,35 +3886,220 @@
       "jahr": "1929",
       "ru": "Ста́лин объяви́л пятиле́тний план. Росли́ заво́ды, ша́хты и но́вые города́.",
       "de": "Stalin verkündete einen Fünfjahrplan. Fabriken, Bergwerke und neue Städte wuchsen.",
-      "info": "Ab 1928 wollte Stalin das Land in wenigen Jahren zur Industriemacht machen. Riesige Werke entstanden, zum Beispiel in Magnitogorsk. Der Preis war hoch: Gearbeitet wurde in Kälte und Not, viele Bauten errichteten auch Häftlinge. Wort: пятиле́тка = Fünfjahrplan."
+      "info": "Ab 1928 wollte Stalin das Land in wenigen Jahren zur Industriemacht machen. Riesige Werke entstanden, zum Beispiel in Magnitogorsk. Der Preis war hoch: Gearbeitet wurde in Kälte und Not, viele Bauten errichteten auch Häftlinge. Wort: пятиле́тка = Fünfjahrplan.",
+      "teile": [
+       {
+        "ru": "Ста́лин объяви́л",
+        "de": "Stalin verkündete",
+        "erkl": "vollendet, von объяви́ть"
+       },
+       {
+        "ru": "пятиле́тний план",
+        "de": "einen Fünfjahrplan",
+        "erkl": "Akkusativ, denn wen oder was?; wie der Nominativ; пятиле́тний = Fünfjahres-"
+       },
+       {
+        "ru": "Росли́",
+        "de": "(es) wuchsen",
+        "erkl": "unvollendet: nach und nach; von расти́"
+       },
+       {
+        "ru": "заво́ды",
+        "de": "Fabriken",
+        "erkl": "Nominativ Plural, das Subjekt; Einzahl: заво́д (Werk)"
+       },
+       {
+        "ru": "ша́хты",
+        "de": "Bergwerke",
+        "erkl": "Nominativ Plural; Einzahl: ша́хта"
+       },
+       {
+        "ru": "и но́вые города́",
+        "de": "und neue Städte",
+        "erkl": "Nominativ Plural; Einzahl: го́род"
+       }
+      ]
      },
      {
       "id": "kolkhoz",
       "jahr": "1930",
       "ru": "Крестья́н заста́вили отда́ть зе́млю и скот в колхо́зы. Мно́гих сосла́ли в Сиби́рь.",
       "de": "Die Bauern wurden gezwungen, Land und Vieh in die Kolchosen zu geben. Viele wurden nach Sibirien verbannt.",
-      "info": "Bei der Zwangskollektivierung mussten die Bauern ihr Land, ihr Vieh und ihr Gerät in Kollektivwirtschaften (колхо́з) einbringen. Wer sich wehrte oder als reicher Bauer galt („Kulak“, кула́к), wurde enteignet. Rund 1,8 Millionen Menschen wurden 1930 und 1931 in den Norden und nach Sibirien verschleppt. Wort: скот = Vieh."
+      "info": "Bei der Zwangskollektivierung mussten die Bauern ihr Land, ihr Vieh und ihr Gerät in Kollektivwirtschaften (колхо́з) einbringen. Wer sich wehrte oder als reicher Bauer galt („Kulak“, кула́к), wurde enteignet. Rund 1,8 Millionen Menschen wurden 1930 und 1931 in den Norden und nach Sibirien verschleppt. Wort: скот = Vieh.",
+      "teile": [
+       {
+        "ru": "Крестья́н",
+        "de": "die Bauern",
+        "erkl": "Akkusativ Plural, denn wen zwang man?; bei Personen wie der Genitiv"
+       },
+       {
+        "ru": "заста́вили",
+        "de": "zwang man",
+        "erkl": "„sie“-Form ohne Subjekt = „man“; vollendet, von заста́вить"
+       },
+       {
+        "ru": "отда́ть",
+        "de": "abzugeben",
+        "erkl": "Infinitiv nach заста́вить; vollendet"
+       },
+       {
+        "ru": "зе́млю и скот",
+        "de": "Land und Vieh",
+        "erkl": "Akkusativ, denn was abgeben?: земля́ → зе́млю; скот wie der Nominativ"
+       },
+       {
+        "ru": "в колхо́зы",
+        "de": "in die Kolchosen",
+        "erkl": "Akkusativ Plural, denn wohin?; Einzahl: колхо́з"
+       },
+       {
+        "ru": "Мно́гих",
+        "de": "viele",
+        "erkl": "Akkusativ, denn wen?; bei Personen wie der Genitiv: мно́гие → мно́гих"
+       },
+       {
+        "ru": "сосла́ли",
+        "de": "verbannte man",
+        "erkl": "„man“-Form; vollendet, von сосла́ть"
+       },
+       {
+        "ru": "в Сиби́рь",
+        "de": "nach Sibirien",
+        "erkl": "Akkusativ, denn wohin?; Сиби́рь ist weiblich"
+       }
+      ]
      },
      {
       "id": "golod",
       "jahr": "1932",
       "ru": "Был стра́шный го́лод. На Украи́не, в Казахста́не и на Во́лге у́мерли миллио́ны люде́й.",
       "de": "Es gab eine furchtbare Hungersnot. In der Ukraine, in Kasachstan und an der Wolga starben Millionen Menschen.",
-      "info": "1932 und 1933 starben Millionen Menschen an Hunger, nachdem der Staat den Dörfern das Getreide abgenommen hatte; Getreide wurde sogar ins Ausland verkauft. In der Ukraine heißt die Hungersnot Голодомо́р („Tod durch Hunger“). Schätzungen nennen dort etwa 3,5 bis 5 Millionen Tote. In Kasachstan starben rund 1,5 Millionen Menschen, mehr als ein Drittel der Kasachen. Viele Staaten, auch der Deutsche Bundestag (2022), sprechen von einem Völkermord; Historiker streiten darüber, ob er sich gezielt gegen die Ukrainer richtete. Wort: го́лод = Hunger."
+      "info": "1932 und 1933 starben Millionen Menschen an Hunger, nachdem der Staat den Dörfern das Getreide abgenommen hatte; Getreide wurde sogar ins Ausland verkauft. In der Ukraine heißt die Hungersnot Голодомо́р („Tod durch Hunger“). Schätzungen nennen dort etwa 3,5 bis 5 Millionen Tote. In Kasachstan starben rund 1,5 Millionen Menschen, mehr als ein Drittel der Kasachen. Viele Staaten, auch der Deutsche Bundestag (2022), sprechen von einem Völkermord; Historiker streiten darüber, ob er sich gezielt gegen die Ukrainer richtete. Wort: го́лод = Hunger.",
+      "teile": [
+       {
+        "ru": "Был",
+        "de": "es gab",
+        "erkl": "wörtlich „war“; männlich wegen го́лод"
+       },
+       {
+        "ru": "стра́шный го́лод",
+        "de": "eine furchtbare Hungersnot",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "На Украи́не",
+        "de": "in der Ukraine",
+        "erkl": "Präpositiv, denn wo?; bei Украи́на hier на"
+       },
+       {
+        "ru": "в Казахста́не",
+        "de": "in Kasachstan",
+        "erkl": "Präpositiv, denn wo?: Казахста́н → в Казахста́не"
+       },
+       {
+        "ru": "и на Во́лге",
+        "de": "und an der Wolga",
+        "erkl": "Präpositiv, denn wo?: Во́лга → на Во́лге"
+       },
+       {
+        "ru": "у́мерли",
+        "de": "starben",
+        "erkl": "vollendet, von умере́ть; Mehrzahl wegen миллио́ны"
+       },
+       {
+        "ru": "миллио́ны люде́й",
+        "de": "Millionen Menschen",
+        "erkl": "миллио́ны ist das Subjekt; люде́й ist Genitiv Plural (wovon?)"
+       }
+      ]
      },
      {
       "id": "terror",
       "jahr": "1937",
       "ru": "В 1937 году́ начался́ Большо́й терро́р. Но́чью чёрные маши́ны увози́ли люде́й.",
       "de": "Im Jahr 1937 begann der Große Terror. Nachts holten schwarze Autos Menschen ab.",
-      "info": "Die Geheimpolizei NKWD holte Menschen nachts aus ihren Wohnungen. Die Vorwürfe („Spion“, „Volksfeind“) waren erfunden, die Geständnisse oft durch Folter erzwungen. Betroffen waren Arbeiter, Bauern, Ingenieure, Offiziere, Parteifunktionäre, Dichter, Priester. Im Volksmund hießen die Wagen „чёрные во́роны“, schwarze Raben. Wort: терро́р = Terror."
+      "info": "Die Geheimpolizei NKWD holte Menschen nachts aus ihren Wohnungen. Die Vorwürfe („Spion“, „Volksfeind“) waren erfunden, die Geständnisse oft durch Folter erzwungen. Betroffen waren Arbeiter, Bauern, Ingenieure, Offiziere, Parteifunktionäre, Dichter, Priester. Im Volksmund hießen die Wagen „чёрные во́роны“, schwarze Raben. Wort: терро́р = Terror.",
+      "teile": [
+       {
+        "ru": "В 1937 году́",
+        "de": "im Jahr 1937",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча девятьсо́т три́дцать седьмо́м году́“"
+       },
+       {
+        "ru": "начался́",
+        "de": "begann",
+        "erkl": "vollendet, von нача́ться; männlich wegen терро́р"
+       },
+       {
+        "ru": "Большо́й терро́р",
+        "de": "der Große Terror",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "Но́чью",
+        "de": "nachts",
+        "erkl": "Instrumental ohne Präposition, denn wann?: ночь → но́чью"
+       },
+       {
+        "ru": "чёрные маши́ны",
+        "de": "schwarze Autos",
+        "erkl": "Nominativ Plural, das Subjekt"
+       },
+       {
+        "ru": "увози́ли",
+        "de": "holten ab",
+        "erkl": "wörtlich „fuhren weg“; unvollendet, denn immer wieder; von увози́ть"
+       },
+       {
+        "ru": "люде́й",
+        "de": "Menschen",
+        "erkl": "Akkusativ Plural, denn wen?; bei Personen wie der Genitiv"
+       }
+      ]
      },
      {
       "id": "gulag",
       "jahr": "1938",
       "ru": "В 1937 и 1938 года́х расстреля́ли о́коло 700 ты́сяч челове́к. Миллио́ны отпра́вили в лагеря́.",
       "de": "In den Jahren 1937 und 1938 wurden rund 700.000 Menschen erschossen. Millionen schickte man in Lager.",
-      "info": "In nur zwei Jahren wurden etwa 1,6 Millionen Menschen verhaftet und rund 700.000 erschossen. Der ГУЛА́Г (Hauptverwaltung der Lager) war das Lagersystem der Sowjetunion: Zwischen 1930 und 1953 gingen rund 18 Millionen Menschen durch die Lager, über eine Million starben dort an Hunger, Kälte, Krankheit und Zwangsarbeit. Wort: ла́герь = Lager."
+      "info": "In nur zwei Jahren wurden etwa 1,6 Millionen Menschen verhaftet und rund 700.000 erschossen. Der ГУЛА́Г (Hauptverwaltung der Lager) war das Lagersystem der Sowjetunion: Zwischen 1930 und 1953 gingen rund 18 Millionen Menschen durch die Lager, über eine Million starben dort an Hunger, Kälte, Krankheit und Zwangsarbeit. Wort: ла́герь = Lager.",
+      "teile": [
+       {
+        "ru": "В 1937 и 1938 года́х",
+        "de": "in den Jahren 1937 und 1938",
+        "erkl": "Präpositiv Plural (wann?); lies „…три́дцать седьмо́м и три́дцать восьмо́м года́х“"
+       },
+       {
+        "ru": "расстреля́ли",
+        "de": "erschoss man",
+        "erkl": "„sie“-Form ohne Subjekt = „man“; vollendet, von расстреля́ть"
+       },
+       {
+        "ru": "о́коло 700 ты́сяч",
+        "de": "rund 700.000",
+        "erkl": "о́коло verlangt den Genitiv: „о́коло семисо́т ты́сяч“"
+       },
+       {
+        "ru": "челове́к",
+        "de": "Menschen",
+        "erkl": "nach Zahlen heißt der Genitiv Plural челове́к, nicht люде́й"
+       },
+       {
+        "ru": "Миллио́ны",
+        "de": "Millionen",
+        "erkl": "Akkusativ, denn wen schickte man?; wie der Nominativ"
+       },
+       {
+        "ru": "отпра́вили",
+        "de": "schickte man",
+        "erkl": "„man“-Form; vollendet, von отпра́вить"
+       },
+       {
+        "ru": "в лагеря́",
+        "de": "in Lager",
+        "erkl": "Akkusativ Plural, denn wohin?; Einzahl: ла́герь"
+       }
+      ]
      },
      {
       "id": "pamyat",
@@ -1803,6 +4125,43 @@
         "name": "Pawel Florenski",
         "jahre": "1882–1937",
         "text": "Orthodoxer Priester, Philosoph, Mathematiker und Ingenieur – ein Universalgelehrter. Er arbeitete in der Sowjetunion weiter als Wissenschaftler, wurde aber 1933 wegen angeblicher Verschwörung verhaftet und in ein Lager im Fernen Osten, dann auf die Solowezki-Inseln geschickt. 1937 verurteilte man ihn erneut zum Tod; er wurde im Dezember 1937 bei Leningrad erschossen. Sein Grab ist unbekannt. 1958 wurde er rehabilitiert."
+       }
+      ],
+      "teile": [
+       {
+        "ru": "Сего́дня",
+        "de": "heute",
+        "erkl": "Zeitangabe; gesprochen „сево́дня“"
+       },
+       {
+        "ru": "лю́ди по́мнят",
+        "de": "die Menschen erinnern sich an",
+        "erkl": "по́мнить braucht keine Präposition; „sie erinnern sich“"
+       },
+       {
+        "ru": "жертв",
+        "de": "die Opfer",
+        "erkl": "Akkusativ Plural, denn wen?; hier wie bei Personen: же́ртва → жертв"
+       },
+       {
+        "ru": "Мандельшта́ма",
+        "de": "Mandelstam",
+        "erkl": "Akkusativ, denn an wen?; bei Männern wie der Genitiv: Мандельшта́м + -а"
+       },
+       {
+        "ru": "Мейерхо́льда",
+        "de": "Meyerhold",
+        "erkl": "Akkusativ (an wen?): Мейерхо́льд + -а"
+       },
+       {
+        "ru": "Флоре́нского",
+        "de": "Florenski",
+        "erkl": "Akkusativ (an wen?), Endung wie beim Adjektiv: Флоре́нский → Флоре́нского"
+       },
+       {
+        "ru": "и мно́гих други́х",
+        "de": "und viele andere",
+        "erkl": "Akkusativ (an wen?), bei Personen wie der Genitiv: мно́гие други́е"
        }
       ]
      }
@@ -1881,42 +4240,194 @@
       "jahr": "1939",
       "ru": "В 1939 году́ Ги́тлер и Ста́лин заключи́ли догово́р.",
       "de": "1939 schlossen Hitler und Stalin einen Vertrag.",
-      "info": "Im Hitler-Stalin-Pakt vom 23. August 1939 versprachen beide Seiten, einander nicht anzugreifen; unterschrieben haben ihn die Außenminister Ribbentrop und Molotow. In einem geheimen Zusatzprotokoll teilten sie Osteuropa in Einflussgebiete auf: Polen, das Baltikum, Bessarabien. Eine Woche später überfiel Deutschland Polen, am 17. September marschierte die Rote Armee von Osten ein. Wort: догово́р = Vertrag."
+      "info": "Im Hitler-Stalin-Pakt vom 23. August 1939 versprachen beide Seiten, einander nicht anzugreifen; unterschrieben haben ihn die Außenminister Ribbentrop und Molotow. In einem geheimen Zusatzprotokoll teilten sie Osteuropa in Einflussgebiete auf: Polen, das Baltikum, Bessarabien. Eine Woche später überfiel Deutschland Polen, am 17. September marschierte die Rote Armee von Osten ein. Wort: догово́р = Vertrag.",
+      "teile": [
+       {
+        "ru": "В 1939 году́",
+        "de": "im Jahr 1939",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча девятьсо́т три́дцать девя́том году́“"
+       },
+       {
+        "ru": "Ги́тлер и Ста́лин",
+        "de": "Hitler und Stalin",
+        "erkl": "Nominativ, zwei Personen als Subjekt"
+       },
+       {
+        "ru": "заключи́ли",
+        "de": "schlossen",
+        "erkl": "vollendet, von заключи́ть; Mehrzahl"
+       },
+       {
+        "ru": "догово́р",
+        "de": "einen Vertrag",
+        "erkl": "Akkusativ, denn wen oder was?; wie der Nominativ"
+       }
+      ]
      },
      {
       "id": "ueberfall",
       "jahr": "1941",
       "ru": "22 ию́ня 1941 го́да Герма́ния напа́ла на Сове́тский Сою́з.",
       "de": "Am 22. Juni 1941 überfiel Deutschland die Sowjetunion.",
-      "info": "Ohne Kriegserklärung griffen am frühen Morgen mehr als drei Millionen deutsche Soldaten an, auf einer Front von der Ostsee bis zum Schwarzen Meer. Stalin hatte viele Warnungen vor dem Angriff nicht beachtet; in den ersten Monaten starben oder gerieten Millionen Rotarmisten in Gefangenschaft. Deutschland führte den Krieg als Vernichtungskrieg, auch gegen die Zivilbevölkerung. In Russland heißt dieser Krieg „Вели́кая Оте́чественная война́“ (Großer Vaterländischer Krieg). Wort: напа́ла = überfiel."
+      "info": "Ohne Kriegserklärung griffen am frühen Morgen mehr als drei Millionen deutsche Soldaten an, auf einer Front von der Ostsee bis zum Schwarzen Meer. Stalin hatte viele Warnungen vor dem Angriff nicht beachtet; in den ersten Monaten starben oder gerieten Millionen Rotarmisten in Gefangenschaft. Deutschland führte den Krieg als Vernichtungskrieg, auch gegen die Zivilbevölkerung. In Russland heißt dieser Krieg „Вели́кая Оте́чественная война́“ (Großer Vaterländischer Krieg). Wort: напа́ла = überfiel.",
+      "teile": [
+       {
+        "ru": "22 ию́ня 1941 го́да",
+        "de": "am 22. Juni 1941",
+        "erkl": "Genitiv, denn Datum auf „wann?“: „два́дцать второ́го ию́ня … со́рок пе́рвого го́да“"
+       },
+       {
+        "ru": "Герма́ния напа́ла",
+        "de": "überfiel Deutschland",
+        "erkl": "vollendet, von напа́сть; weiblich wegen Герма́ния"
+       },
+       {
+        "ru": "на Сове́тский Сою́з",
+        "de": "die Sowjetunion",
+        "erkl": "напа́сть на + Akkusativ = überfallen; wie der Nominativ"
+       }
+      ]
      },
      {
       "id": "blokada",
       "jahr": "1941",
       "ru": "Блока́да Ленингра́да дли́лась 872 дня. Лю́ди получа́ли 125 грамм хле́ба в день.",
       "de": "Die Blockade Leningrads dauerte 872 Tage. Die Menschen bekamen 125 Gramm Brot am Tag.",
-      "info": "Vom September 1941 bis zum Januar 1944 hielt die deutsche Armee die Stadt eingeschlossen. Im Hungerwinter 1941/42 gab es für viele nur 125 Gramm Brot am Tag, dazu Wasser und Kälte. Die Schätzungen der Toten reichen von gut 600.000 bis über eine Million; die meisten starben an Hunger. Im Radio schlug Tag und Nacht ein Metronom: Solange es tickte, lebte die Stadt. Über das Eis des Ladogasees fuhren Lastwagen und Schlitten, die „Straße des Lebens“."
+      "info": "Vom September 1941 bis zum Januar 1944 hielt die deutsche Armee die Stadt eingeschlossen. Im Hungerwinter 1941/42 gab es für viele nur 125 Gramm Brot am Tag, dazu Wasser und Kälte. Die Schätzungen der Toten reichen von gut 600.000 bis über eine Million; die meisten starben an Hunger. Im Radio schlug Tag und Nacht ein Metronom: Solange es tickte, lebte die Stadt. Über das Eis des Ladogasees fuhren Lastwagen und Schlitten, die „Straße des Lebens“.",
+      "teile": [
+       {
+        "ru": "Блока́да",
+        "de": "die Blockade",
+        "erkl": "Nominativ, das Subjekt; weiblich"
+       },
+       {
+        "ru": "Ленингра́да",
+        "de": "Leningrads",
+        "erkl": "Genitiv, denn wessen Blockade?: Ленингра́д → Ленингра́да"
+       },
+       {
+        "ru": "дли́лась",
+        "de": "dauerte",
+        "erkl": "unvollendet, denn wie lange?; von дли́ться"
+       },
+       {
+        "ru": "872 дня",
+        "de": "872 Tage",
+        "erkl": "letzte Ziffer 2, darum дня; lies „восемьсо́т се́мьдесят два дня“"
+       },
+       {
+        "ru": "Лю́ди получа́ли",
+        "de": "die Menschen bekamen",
+        "erkl": "unvollendet, denn jeden Tag neu; von получа́ть"
+       },
+       {
+        "ru": "125 грамм",
+        "de": "125 Gramm",
+        "erkl": "lies „сто два́дцать пять грамм“; грамм = Genitiv Plural (auch гра́ммов)"
+       },
+       {
+        "ru": "хле́ба",
+        "de": "Brot",
+        "erkl": "Genitiv, denn Gramm wovon?: хлеб → хле́ба"
+       },
+       {
+        "ru": "в день",
+        "de": "am Tag",
+        "erkl": "в + Akkusativ bei „pro Zeit“: день → в день"
+       }
+      ]
      },
      {
       "id": "stalingrad",
       "jahr": "1943",
       "ru": "В Сталингра́де Кра́сная а́рмия окружи́ла неме́цкую а́рмию.",
       "de": "Bei Stalingrad umzingelte die Rote Armee die deutsche Armee.",
-      "info": "Die Schlacht um Stalingrad (heute Wolgograd) dauerte von Sommer 1942 bis Februar 1943. Die Rote Armee schloss die deutsche 6. Armee ein; am 2. Februar 1943 kapitulierte sie. Beide Seiten verloren Hunderttausende, dazu starben viele Zivilisten. Stalingrad gilt als Wendepunkt des Krieges. Wort: окружи́ть = umzingeln, einkreisen."
+      "info": "Die Schlacht um Stalingrad (heute Wolgograd) dauerte von Sommer 1942 bis Februar 1943. Die Rote Armee schloss die deutsche 6. Armee ein; am 2. Februar 1943 kapitulierte sie. Beide Seiten verloren Hunderttausende, dazu starben viele Zivilisten. Stalingrad gilt als Wendepunkt des Krieges. Wort: окружи́ть = umzingeln, einkreisen.",
+      "teile": [
+       {
+        "ru": "В Сталингра́де",
+        "de": "bei Stalingrad",
+        "erkl": "Präpositiv, denn wo?; wörtlich „in Stalingrad“"
+       },
+       {
+        "ru": "Кра́сная а́рмия",
+        "de": "die Rote Armee",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "окружи́ла",
+        "de": "umzingelte",
+        "erkl": "vollendet, von окружи́ть; weiblich wegen а́рмия"
+       },
+       {
+        "ru": "неме́цкую а́рмию",
+        "de": "die deutsche Armee",
+        "erkl": "Akkusativ, denn wen oder was?: неме́цкая а́рмия → неме́цкую а́рмию"
+       }
+      ]
      },
      {
       "id": "berlin",
       "jahr": "1945",
       "ru": "В Берли́не война́ ко́нчилась. 9 ма́я — День Побе́ды.",
       "de": "In Berlin endete der Krieg. Der 9. Mai ist der Tag des Sieges.",
-      "info": "Ende April 1945 kämpfte sich die Rote Armee durch Berlin; am 30. April wurde die Fahne auf dem Reichstag gehisst, Hitler nahm sich das Leben. Die deutsche Kapitulation wurde am späten Abend des 8. Mai unterzeichnet, in Moskau war es da schon der 9. Mai. Darum feiert Russland den Tag des Sieges am 9. Mai, in Deutschland und Westeuropa endet der Krieg am 8. Mai."
+      "info": "Ende April 1945 kämpfte sich die Rote Armee durch Berlin; am 30. April wurde die Fahne auf dem Reichstag gehisst, Hitler nahm sich das Leben. Die deutsche Kapitulation wurde am späten Abend des 8. Mai unterzeichnet, in Moskau war es da schon der 9. Mai. Darum feiert Russland den Tag des Sieges am 9. Mai, in Deutschland und Westeuropa endet der Krieg am 8. Mai.",
+      "teile": [
+       {
+        "ru": "В Берли́не",
+        "de": "in Berlin",
+        "erkl": "Präpositiv, denn wo?: Берли́н → в Берли́не"
+       },
+       {
+        "ru": "война́ ко́нчилась",
+        "de": "endete der Krieg",
+        "erkl": "vollendet, von ко́нчиться; weiblich wegen война́"
+       },
+       {
+        "ru": "9 ма́я",
+        "de": "der 9. Mai (ist)",
+        "erkl": "lies „девя́тое ма́я“: Tag im Nominativ, Monat im Genitiv; „ist“ entfällt"
+       },
+       {
+        "ru": "День Побе́ды",
+        "de": "der Tag des Sieges",
+        "erkl": "Побе́ды ist Genitiv (Tag wessen?) von побе́да"
+       }
+      ]
      },
      {
       "id": "pamyat",
       "jahr": "1945",
       "ru": "Поги́бло о́коло 27 миллио́нов челове́к. Лю́ди по́мнят их.",
       "de": "Etwa 27 Millionen Menschen starben. Die Menschen erinnern sich an sie.",
-      "info": "Die Sowjetunion verlor im Krieg etwa 27 Millionen Menschen, Soldaten und Zivilisten: Russen, Ukrainer, Belarussen, Juden und viele andere Völker. Allein aus Belarus und der Ukraine stammt ein großer Teil der Toten. Millionen starben in Gefangenschaft, bei Hunger und Besatzung; die Juden Europas wurden ermordet. An der Kremlmauer brennt seit 1967 das Ewige Feuer („Ве́чный ого́нь“) am Grab des Unbekannten Soldaten; am 9. Mai legen Menschen dort Blumen nieder und zünden Kerzen an."
+      "info": "Die Sowjetunion verlor im Krieg etwa 27 Millionen Menschen, Soldaten und Zivilisten: Russen, Ukrainer, Belarussen, Juden und viele andere Völker. Allein aus Belarus und der Ukraine stammt ein großer Teil der Toten. Millionen starben in Gefangenschaft, bei Hunger und Besatzung; die Juden Europas wurden ermordet. An der Kremlmauer brennt seit 1967 das Ewige Feuer („Ве́чный ого́нь“) am Grab des Unbekannten Soldaten; am 9. Mai legen Menschen dort Blumen nieder und zünden Kerzen an.",
+      "teile": [
+       {
+        "ru": "Поги́бло",
+        "de": "(es) starben",
+        "erkl": "vollendet, von поги́бнуть; bei Zahlen oft die „es“-Form"
+       },
+       {
+        "ru": "о́коло 27 миллио́нов",
+        "de": "etwa 27 Millionen",
+        "erkl": "о́коло verlangt den Genitiv: „о́коло двадцати́ семи́ миллио́нов“"
+       },
+       {
+        "ru": "челове́к",
+        "de": "Menschen",
+        "erkl": "nach Zahlen heißt der Genitiv Plural челове́к, nicht люде́й"
+       },
+       {
+        "ru": "Лю́ди по́мнят",
+        "de": "die Menschen erinnern sich",
+        "erkl": "von по́мнить (sich erinnern, im Gedächtnis haben)"
+       },
+       {
+        "ru": "их",
+        "de": "an sie",
+        "erkl": "Akkusativ, denn an wen?; по́мнить braucht keine Präposition"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -1993,42 +4504,204 @@
       "jahr": "1953",
       "ru": "Ста́лин у́мер в 1953 году́. Пото́м пришла́ о́ттепель.",
       "de": "Stalin starb 1953. Dann kam das Tauwetter.",
-      "info": "Nach Stalins Tod 1953 wurde Nikita Chruschtschow Parteichef. 1956 verurteilte er in einer Geheimrede Stalins Verbrechen; viele Gefangene kamen aus den Lagern frei, Bücher, Filme und Gedichte wurden freier. Diese Zeit nennt man „о́ттепель“ (Tauwetter) – wie im Frühling, wenn das Eis bricht."
+      "info": "Nach Stalins Tod 1953 wurde Nikita Chruschtschow Parteichef. 1956 verurteilte er in einer Geheimrede Stalins Verbrechen; viele Gefangene kamen aus den Lagern frei, Bücher, Filme und Gedichte wurden freier. Diese Zeit nennt man „о́ттепель“ (Tauwetter) – wie im Frühling, wenn das Eis bricht.",
+      "teile": [
+       {
+        "ru": "Ста́лин у́мер",
+        "de": "Stalin starb",
+        "erkl": "vollendet, von умере́ть"
+       },
+       {
+        "ru": "в 1953 году́",
+        "de": "1953",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча девятьсо́т пятьдеся́т тре́тьем году́“"
+       },
+       {
+        "ru": "Пото́м",
+        "de": "dann",
+        "erkl": "Zeitangabe: danach"
+       },
+       {
+        "ru": "пришла́",
+        "de": "kam",
+        "erkl": "vollendet, von прийти́; weiblich wegen о́ттепель"
+       },
+       {
+        "ru": "о́ттепель",
+        "de": "das Tauwetter",
+        "erkl": "Nominativ, das Subjekt; weiblich auf -ь"
+       }
+      ]
      },
      {
       "id": "sputnik",
       "jahr": "1957",
       "ru": "В 1957 году́ в ко́смос полете́л пе́рвый спу́тник.",
       "de": "1957 flog der erste Satellit ins Weltall.",
-      "info": "Sputnik 1 startete am 4. Oktober 1957: eine glänzende Kugel von 58 Zentimetern, die drei Wochen lang „бип-бип“ funkte; Funkamateure in aller Welt konnten es hören. Im Westen war der Schock groß – es begann der Wettlauf ins All im Kalten Krieg zwischen der Sowjetunion und den USA. 1962 brachte die Kubakrise die Welt an den Rand eines Atomkriegs. Wort: спу́тник = eigentlich „Weggefährte“."
+      "info": "Sputnik 1 startete am 4. Oktober 1957: eine glänzende Kugel von 58 Zentimetern, die drei Wochen lang „бип-бип“ funkte; Funkamateure in aller Welt konnten es hören. Im Westen war der Schock groß – es begann der Wettlauf ins All im Kalten Krieg zwischen der Sowjetunion und den USA. 1962 brachte die Kubakrise die Welt an den Rand eines Atomkriegs. Wort: спу́тник = eigentlich „Weggefährte“.",
+      "teile": [
+       {
+        "ru": "В 1957 году́",
+        "de": "im Jahr 1957",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча девятьсо́т пятьдеся́т седьмо́м году́“"
+       },
+       {
+        "ru": "в ко́смос",
+        "de": "ins Weltall",
+        "erkl": "Akkusativ, denn wohin?; wie der Nominativ"
+       },
+       {
+        "ru": "полете́л",
+        "de": "flog",
+        "erkl": "vollendet, von полете́ть (losfliegen)"
+       },
+       {
+        "ru": "пе́рвый спу́тник",
+        "de": "der erste Satellit",
+        "erkl": "Nominativ, das Subjekt; steht hier hinter dem Verb"
+       }
+      ]
      },
      {
       "id": "start",
       "jahr": "1961",
       "ru": "12 апре́ля 1961 го́да Ю́рий Гага́рин полете́л в ко́смос. Он сказа́л: «Пое́хали!»",
       "de": "Am 12. April 1961 flog Juri Gagarin ins Weltall. Er sagte: „Los geht's!“",
-      "info": "Gagarin, 27 Jahre alt, Sohn einer Kolchosfamilie (der Vater war Zimmermann), startete mit der Rakete Wostok vom Weltraumbahnhof Baikonur in Kasachstan. „Пое́хали!“ (etwa „Los geht's!“) wurde zum berühmten Ausruf. Er war der erste Mensch im Weltall."
+      "info": "Gagarin, 27 Jahre alt, Sohn einer Kolchosfamilie (der Vater war Zimmermann), startete mit der Rakete Wostok vom Weltraumbahnhof Baikonur in Kasachstan. „Пое́хали!“ (etwa „Los geht's!“) wurde zum berühmten Ausruf. Er war der erste Mensch im Weltall.",
+      "teile": [
+       {
+        "ru": "12 апре́ля 1961 го́да",
+        "de": "am 12. April 1961",
+        "erkl": "Genitiv beim Datum (wann?): „двена́дцатого апре́ля … шестьдеся́т пе́рвого го́да“"
+       },
+       {
+        "ru": "Ю́рий Гага́рин",
+        "de": "Juri Gagarin",
+        "erkl": "Nominativ, das Subjekt (wer?)"
+       },
+       {
+        "ru": "полете́л",
+        "de": "flog (los)",
+        "erkl": "vollendet, von полете́ть"
+       },
+       {
+        "ru": "в ко́смос",
+        "de": "ins Weltall",
+        "erkl": "Akkusativ, denn wohin?"
+       },
+       {
+        "ru": "Он сказа́л",
+        "de": "er sagte",
+        "erkl": "vollendet, von сказа́ть"
+       },
+       {
+        "ru": "«Пое́хали!»",
+        "de": "„Los geht's!“",
+        "erkl": "wörtlich „wir sind losgefahren“; fester Ausruf beim Start, von пое́хать"
+       }
+      ]
      },
      {
       "id": "orbit",
       "jahr": "1961",
       "ru": "Он лете́л 108 мину́т. Он уви́дел Зе́млю из ко́смоса.",
       "de": "Er flog 108 Minuten. Er sah die Erde aus dem Weltall.",
-      "info": "Gagarin umkreiste die Erde einmal; der ganze Flug dauerte 108 Minuten. Er beschrieb den Blick auf den blauen Planeten. Die Landung ging nicht in der Kapsel: Er sprang in einigen Kilometern Höhe aus ihr und kam am Fallschirm herunter – das wurde damals verschwiegen. Wort: уви́дел = sah (einmal, mit Ergebnis)."
+      "info": "Gagarin umkreiste die Erde einmal; der ganze Flug dauerte 108 Minuten. Er beschrieb den Blick auf den blauen Planeten. Die Landung ging nicht in der Kapsel: Er sprang in einigen Kilometern Höhe aus ihr und kam am Fallschirm herunter – das wurde damals verschwiegen. Wort: уви́дел = sah (einmal, mit Ergebnis).",
+      "teile": [
+       {
+        "ru": "Он лете́л",
+        "de": "er flog",
+        "erkl": "unvollendet, denn wie lange?; von лете́ть"
+       },
+       {
+        "ru": "108 мину́т",
+        "de": "108 Minuten",
+        "erkl": "lies „сто во́семь мину́т“; nach 8 steht der Genitiv Plural: мину́т"
+       },
+       {
+        "ru": "Он уви́дел",
+        "de": "er sah",
+        "erkl": "vollendet, von уви́деть (erblicken)"
+       },
+       {
+        "ru": "Зе́млю",
+        "de": "die Erde",
+        "erkl": "Akkusativ, denn wen oder was?: Земля́ → Зе́млю"
+       },
+       {
+        "ru": "из ко́смоса",
+        "de": "aus dem Weltall",
+        "erkl": "Genitiv, denn so verlangt es из (woher?): ко́смос → из ко́смоса"
+       }
+      ]
      },
      {
       "id": "tereshkova",
       "jahr": "1963",
       "ru": "В 1963 году́ в ко́смос полете́ла Валенти́на Терешко́ва — пе́рвая же́нщина.",
       "de": "1963 flog Walentina Tereschkowa ins Weltall – die erste Frau.",
-      "info": "Wostok 6 startete am 16. Juni 1963; Tereschkowa umkreiste die Erde fast drei Tage lang, 48-mal. Sie hatte als Arbeiterin in einer Textilfabrik gearbeitet und war Fallschirmspringerin. Die nächste Frau im All flog erst 1982. Wort: же́нщина = Frau."
+      "info": "Wostok 6 startete am 16. Juni 1963; Tereschkowa umkreiste die Erde fast drei Tage lang, 48-mal. Sie hatte als Arbeiterin in einer Textilfabrik gearbeitet und war Fallschirmspringerin. Die nächste Frau im All flog erst 1982. Wort: же́нщина = Frau.",
+      "teile": [
+       {
+        "ru": "В 1963 году́",
+        "de": "im Jahr 1963",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча девятьсо́т шестьдеся́т тре́тьем году́“"
+       },
+       {
+        "ru": "в ко́смос",
+        "de": "ins Weltall",
+        "erkl": "Akkusativ, denn wohin?"
+       },
+       {
+        "ru": "полете́ла",
+        "de": "flog",
+        "erkl": "vollendet, von полете́ть; weibliche Form"
+       },
+       {
+        "ru": "Валенти́на Терешко́ва",
+        "de": "Walentina Tereschkowa",
+        "erkl": "Nominativ, das Subjekt (wer?)"
+       },
+       {
+        "ru": "пе́рвая же́нщина",
+        "de": "die erste Frau",
+        "erkl": "Nominativ, erklärt den Namen; же́нщина ist weiblich, darum пе́рвая"
+       }
+      ]
      },
      {
       "id": "alltag",
       "jahr": "1960-е",
       "ru": "Миллио́ны семе́й получи́ли но́вые кварти́ры. Их называ́ют хрущёвками.",
       "de": "Millionen Familien bekamen neue Wohnungen. Man nennt sie Chruschtschowkas.",
-      "info": "Unter Chruschtschow wurden ab Mitte der 1950er Jahre Millionen billiger Plattenbauten mit fünf Stockwerken gebaut. Viele Familien zogen aus Gemeinschaftswohnungen („коммуна́лки“) in eine eigene kleine Wohnung mit Küche und Bad. Man nennt diese Häuser bis heute „хрущёвки“."
+      "info": "Unter Chruschtschow wurden ab Mitte der 1950er Jahre Millionen billiger Plattenbauten mit fünf Stockwerken gebaut. Viele Familien zogen aus Gemeinschaftswohnungen („коммуна́лки“) in eine eigene kleine Wohnung mit Küche und Bad. Man nennt diese Häuser bis heute „хрущёвки“.",
+      "teile": [
+       {
+        "ru": "Миллио́ны семе́й",
+        "de": "Millionen Familien",
+        "erkl": "миллио́ны ist das Subjekt; семе́й ist Genitiv Plural von семья́"
+       },
+       {
+        "ru": "получи́ли",
+        "de": "bekamen",
+        "erkl": "vollendet, von получи́ть"
+       },
+       {
+        "ru": "но́вые кварти́ры",
+        "de": "neue Wohnungen",
+        "erkl": "Akkusativ Plural, denn wen oder was?; Einzahl: кварти́ра"
+       },
+       {
+        "ru": "Их называ́ют",
+        "de": "man nennt sie",
+        "erkl": "их: Akkusativ (wen oder was?); „sie“-Form ohne Subjekt = „man“"
+       },
+       {
+        "ru": "хрущёвками",
+        "de": "Chruschtschowkas",
+        "erkl": "Instrumental, denn называ́ть + wie? steht im Instrumental: хрущёвка"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -2105,42 +4778,219 @@
       "jahr": "1980-е",
       "ru": "В магази́нах бы́ли пусты́е по́лки. Лю́ди стоя́ли в о́череди.",
       "de": "In den Geschäften waren die Regale leer. Die Leute standen Schlange.",
-      "info": "In der Planwirtschaft legte der Staat fest, was hergestellt wird und was es kostet. Vieles gab es kaum: gute Schuhe, Wurst, Zucker, später fast alles. Man stand oft stundenlang an und trug immer ein Einkaufsnetz bei sich, die „аво́ська“ (von „аво́сь“ = „vielleicht klappt es“). Wort: о́чередь = Warteschlange."
+      "info": "In der Planwirtschaft legte der Staat fest, was hergestellt wird und was es kostet. Vieles gab es kaum: gute Schuhe, Wurst, Zucker, später fast alles. Man stand oft stundenlang an und trug immer ein Einkaufsnetz bei sich, die „аво́ська“ (von „аво́сь“ = „vielleicht klappt es“). Wort: о́чередь = Warteschlange.",
+      "teile": [
+       {
+        "ru": "В магази́нах",
+        "de": "in den Geschäften",
+        "erkl": "Präpositiv Plural, denn wo?: магази́н → в магази́нах"
+       },
+       {
+        "ru": "бы́ли пусты́е",
+        "de": "waren leer",
+        "erkl": "Mehrzahl; пусты́е passt zu по́лки"
+       },
+       {
+        "ru": "по́лки",
+        "de": "die Regale",
+        "erkl": "Nominativ Plural, das Subjekt; Einzahl: по́лка"
+       },
+       {
+        "ru": "Лю́ди стоя́ли",
+        "de": "die Leute standen",
+        "erkl": "unvollendet: es dauerte; von стоя́ть"
+       },
+       {
+        "ru": "в о́череди",
+        "de": "Schlange",
+        "erkl": "Präpositiv, denn wo?: о́чередь → в о́череди, wörtlich „in der Schlange“"
+       }
+      ]
      },
      {
       "id": "glasnost",
       "jahr": "1985",
       "ru": "В 1985 году́ Горбачёв на́чал перестро́йку и гла́сность.",
       "de": "1985 begann Gorbatschow die Perestroika und die Glasnost.",
-      "info": "Michail Gorbatschow wurde 1985 Generalsekretär der Partei. „Перестро́йка“ heißt „Umbau“: Wirtschaft und Staat sollten erneuert werden. „Гла́сность“ heißt „Offenheit“: Zeitungen, Bücher und Filme durften nun über Fehler und über Stalins Verbrechen berichten. Die Reformen weckten große Hoffnungen, lösten aber die Probleme der Wirtschaft zunächst nicht."
+      "info": "Michail Gorbatschow wurde 1985 Generalsekretär der Partei. „Перестро́йка“ heißt „Umbau“: Wirtschaft und Staat sollten erneuert werden. „Гла́сность“ heißt „Offenheit“: Zeitungen, Bücher und Filme durften nun über Fehler und über Stalins Verbrechen berichten. Die Reformen weckten große Hoffnungen, lösten aber die Probleme der Wirtschaft zunächst nicht.",
+      "teile": [
+       {
+        "ru": "В 1985 году́",
+        "de": "im Jahr 1985",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча девятьсо́т во́семьдесят пя́том году́“"
+       },
+       {
+        "ru": "Горбачёв на́чал",
+        "de": "begann Gorbatschow",
+        "erkl": "vollendet, von нача́ть"
+       },
+       {
+        "ru": "перестро́йку",
+        "de": "die Perestroika",
+        "erkl": "Akkusativ, denn wen oder was?: перестро́йка (Umbau) → перестро́йку"
+       },
+       {
+        "ru": "и гла́сность",
+        "de": "und die Glasnost",
+        "erkl": "Akkusativ; weiblich auf -ь, wie der Nominativ; = Offenheit"
+       }
+      ]
      },
      {
       "id": "tschernobyl",
       "jahr": "1986",
       "ru": "В 1986 году́ в Черно́быле случи́лась ава́рия. Лю́ди уе́хали из го́рода.",
       "de": "1986 geschah in Tschernobyl ein Unglück. Die Menschen verließen die Stadt.",
-      "info": "Am 26. April 1986 explodierte Block 4 des Atomkraftwerks Tschernobyl in der Ukraine, damals Teil der Sowjetunion. Die nahe Stadt Prypjat wurde erst am nächsten Tag geräumt; eine radioaktive Wolke zog bis nach Westeuropa; am stärksten verstrahlt wurden Teile von Belarus, der Ukraine und Russlands. Hunderttausende Helfer arbeiteten am Reaktor, viele wurden krank. Dass der Unfall zunächst verschwiegen wurde, erschütterte das Vertrauen in den Staat. Wort: ава́рия = Unfall, Havarie."
+      "info": "Am 26. April 1986 explodierte Block 4 des Atomkraftwerks Tschernobyl in der Ukraine, damals Teil der Sowjetunion. Die nahe Stadt Prypjat wurde erst am nächsten Tag geräumt; eine radioaktive Wolke zog bis nach Westeuropa; am stärksten verstrahlt wurden Teile von Belarus, der Ukraine und Russlands. Hunderttausende Helfer arbeiteten am Reaktor, viele wurden krank. Dass der Unfall zunächst verschwiegen wurde, erschütterte das Vertrauen in den Staat. Wort: ава́рия = Unfall, Havarie.",
+      "teile": [
+       {
+        "ru": "В 1986 году́",
+        "de": "im Jahr 1986",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча девятьсо́т во́семьдесят шесто́м году́“"
+       },
+       {
+        "ru": "в Черно́быле",
+        "de": "in Tschernobyl",
+        "erkl": "Präpositiv, denn wo?: Черно́быль → в Черно́быле"
+       },
+       {
+        "ru": "случи́лась ава́рия",
+        "de": "geschah ein Unglück",
+        "erkl": "vollendet, von случи́ться; ава́рия ist das Subjekt, weiblich"
+       },
+       {
+        "ru": "Лю́ди уе́хали",
+        "de": "die Menschen zogen weg",
+        "erkl": "vollendet, von уе́хать; у- = „weg“"
+       },
+       {
+        "ru": "из го́рода",
+        "de": "aus der Stadt",
+        "erkl": "Genitiv, denn so verlangt es из (woher?): го́род → из го́рода"
+       }
+      ]
      },
      {
       "id": "mauer",
       "jahr": "1989",
       "ru": "В 1989 году́ сове́тские солда́ты верну́лись из Афганиста́на. Па́ла Берли́нская стена́.",
       "de": "1989 kehrten die sowjetischen Soldaten aus Afghanistan zurück. Die Berliner Mauer fiel.",
-      "info": "Die Sowjetunion war im Dezember 1979 in Afghanistan einmarschiert; der Krieg dauerte bis 1989: Rund 15.000 sowjetische Soldaten und sehr viele Afghanen starben. Im Februar 1989 zogen die letzten Truppen ab. Am 9. November 1989 fiel die Berliner Mauer; Gorbatschow schickte keine Panzer, und fast überall in Osteuropa endeten die kommunistischen Regierungen. Wort: стена́ = Mauer, Wand."
+      "info": "Die Sowjetunion war im Dezember 1979 in Afghanistan einmarschiert; der Krieg dauerte bis 1989: Rund 15.000 sowjetische Soldaten und sehr viele Afghanen starben. Im Februar 1989 zogen die letzten Truppen ab. Am 9. November 1989 fiel die Berliner Mauer; Gorbatschow schickte keine Panzer, und fast überall in Osteuropa endeten die kommunistischen Regierungen. Wort: стена́ = Mauer, Wand.",
+      "teile": [
+       {
+        "ru": "В 1989 году́",
+        "de": "im Jahr 1989",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча девятьсо́т во́семьдесят девя́том году́“"
+       },
+       {
+        "ru": "сове́тские солда́ты",
+        "de": "die sowjetischen Soldaten",
+        "erkl": "Nominativ Plural, das Subjekt"
+       },
+       {
+        "ru": "верну́лись",
+        "de": "kehrten zurück",
+        "erkl": "vollendet, von верну́ться"
+       },
+       {
+        "ru": "из Афганиста́на",
+        "de": "aus Afghanistan",
+        "erkl": "Genitiv, denn so verlangt es из (woher?): Афганиста́н → из Афганиста́на"
+       },
+       {
+        "ru": "Па́ла",
+        "de": "(es) fiel",
+        "erkl": "vollendet, von пасть (fallen); weiblich wegen стена́"
+       },
+       {
+        "ru": "Берли́нская стена́",
+        "de": "die Berliner Mauer",
+        "erkl": "Nominativ, das Subjekt; стена́ = Wand, Mauer"
+       }
+      ]
      },
      {
       "id": "putsch",
       "jahr": "1991",
       "ru": "В а́вгусте 1991 го́да та́нки стоя́ли на у́лицах Москвы́. Е́льцин стоя́л на та́нке.",
       "de": "Im August 1991 standen Panzer auf den Straßen Moskaus. Jelzin stand auf einem Panzer.",
-      "info": "Vom 19. bis 21. August 1991 versuchten Hardliner aus Regierung und Armee, Gorbatschow zu entmachten („путч“). Zehntausende Moskauer stellten sich vor das Weiße Haus, den Sitz der russischen Regierung. Boris Jelzin, Präsident Russlands, rief von einem Panzer zum Widerstand auf. Drei Menschen starben; nach drei Tagen scheiterte der Putsch."
+      "info": "Vom 19. bis 21. August 1991 versuchten Hardliner aus Regierung und Armee, Gorbatschow zu entmachten („путч“). Zehntausende Moskauer stellten sich vor das Weiße Haus, den Sitz der russischen Regierung. Boris Jelzin, Präsident Russlands, rief von einem Panzer zum Widerstand auf. Drei Menschen starben; nach drei Tagen scheiterte der Putsch.",
+      "teile": [
+       {
+        "ru": "В а́вгусте 1991 го́да",
+        "de": "im August 1991",
+        "erkl": "а́вгуст → в а́вгусте (wann?); Jahr im Genitiv: „…девяно́сто пе́рвого го́да“"
+       },
+       {
+        "ru": "та́нки стоя́ли",
+        "de": "standen Panzer",
+        "erkl": "unvollendet: ein Zustand; Einzahl: танк"
+       },
+       {
+        "ru": "на у́лицах",
+        "de": "auf den Straßen",
+        "erkl": "Präpositiv Plural, denn wo?: у́лица → на у́лицах"
+       },
+       {
+        "ru": "Москвы́",
+        "de": "Moskaus",
+        "erkl": "Genitiv, denn wessen Straßen?: Москва́ → Москвы́"
+       },
+       {
+        "ru": "Е́льцин стоя́л",
+        "de": "Jelzin stand",
+        "erkl": "unvollendet: ein Zustand; von стоя́ть"
+       },
+       {
+        "ru": "на та́нке",
+        "de": "auf einem Panzer",
+        "erkl": "Präpositiv, denn wo?: танк → на та́нке"
+       }
+      ]
      },
      {
       "id": "flagge",
       "jahr": "1991",
       "ru": "25 декабря́ 1991 го́да над Кремлём спусти́ли кра́сный флаг. Вме́сто СССР появи́лось 15 стран.",
       "de": "Am 25. Dezember 1991 wurde über dem Kreml die rote Fahne eingeholt. Anstelle der UdSSR entstanden 15 Länder.",
-      "info": "Schon am 8. Dezember hatten die Präsidenten Russlands, der Ukraine und Belarus in Belowesch erklärt, die Sowjetunion bestehe nicht mehr. Gorbatschow trat am 25. Dezember 1991 als Präsident der Sowjetunion zurück. Am Abend wurde über dem Kreml die rote Fahne eingeholt und die russische Trikolore gehisst; am 26. Dezember stellte der Oberste Sowjet die Union offiziell ein. Aus der UdSSR wurden 15 unabhängige Staaten, darunter Russland, die Ukraine, Belarus, Kasachstan, Georgien und die baltischen Länder Estland, Lettland und Litauen."
+      "info": "Schon am 8. Dezember hatten die Präsidenten Russlands, der Ukraine und Belarus in Belowesch erklärt, die Sowjetunion bestehe nicht mehr. Gorbatschow trat am 25. Dezember 1991 als Präsident der Sowjetunion zurück. Am Abend wurde über dem Kreml die rote Fahne eingeholt und die russische Trikolore gehisst; am 26. Dezember stellte der Oberste Sowjet die Union offiziell ein. Aus der UdSSR wurden 15 unabhängige Staaten, darunter Russland, die Ukraine, Belarus, Kasachstan, Georgien und die baltischen Länder Estland, Lettland und Litauen.",
+      "teile": [
+       {
+        "ru": "25 декабря́ 1991 го́да",
+        "de": "am 25. Dezember 1991",
+        "erkl": "Genitiv beim Datum (wann?): „два́дцать пя́того декабря́ … девяно́сто пе́рвого го́да“"
+       },
+       {
+        "ru": "над Кремлём",
+        "de": "über dem Kreml",
+        "erkl": "Instrumental, denn над = „über“ (wo?): Кремль → над Кремлём"
+       },
+       {
+        "ru": "спусти́ли",
+        "de": "holte man ein",
+        "erkl": "„sie“-Form ohne Subjekt = „man“; vollendet, von спусти́ть (herunterlassen)"
+       },
+       {
+        "ru": "кра́сный флаг",
+        "de": "die rote Fahne",
+        "erkl": "Akkusativ, denn wen oder was?; wie der Nominativ"
+       },
+       {
+        "ru": "Вме́сто СССР",
+        "de": "anstelle der UdSSR",
+        "erkl": "Genitiv, denn so verlangt es вме́сто; СССР ändert seine Form nicht"
+       },
+       {
+        "ru": "появи́лось",
+        "de": "entstanden",
+        "erkl": "vollendet, von появи́ться; bei Zahlen oft die „es“-Form auf -ось"
+       },
+       {
+        "ru": "15 стран",
+        "de": "15 Länder",
+        "erkl": "lies „пятна́дцать стран“; nach 5 bis 20 Genitiv Plural: страна́ → стран"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -2217,42 +5067,219 @@
       "jahr": "1990-е",
       "ru": "В 1990-е го́ды жить бы́ло тру́дно. Лю́ди продава́ли ве́щи на у́лице.",
       "de": "In den 1990er Jahren war das Leben schwer. Die Leute verkauften ihre Sachen auf der Straße.",
-      "info": "Nach dem Ende der Sowjetunion stiegen die Preise stark, Löhne kamen oft Monate zu spät, viele verloren ihre Ersparnisse. Rentner und Lehrer verkauften Hab und Gut am Straßenrand. Zugleich gab es neue Freiheiten: Reisen, freie Zeitungen, Parteien, Kioske und Läden mit allem. Wenige wurden sehr reich. In Tschetschenien führte Russland 1994–96 und ab 1999 Krieg, in dem Zehntausende Menschen starben. Wort: ве́щи = Sachen, Dinge."
+      "info": "Nach dem Ende der Sowjetunion stiegen die Preise stark, Löhne kamen oft Monate zu spät, viele verloren ihre Ersparnisse. Rentner und Lehrer verkauften Hab und Gut am Straßenrand. Zugleich gab es neue Freiheiten: Reisen, freie Zeitungen, Parteien, Kioske und Läden mit allem. Wenige wurden sehr reich. In Tschetschenien führte Russland 1994–96 und ab 1999 Krieg, in dem Zehntausende Menschen starben. Wort: ве́щи = Sachen, Dinge.",
+      "teile": [
+       {
+        "ru": "В 1990-е го́ды",
+        "de": "in den 1990er Jahren",
+        "erkl": "в + Akkusativ Plural bei Jahrzehnten; lies „в девяно́стые го́ды“"
+       },
+       {
+        "ru": "жить бы́ло тру́дно",
+        "de": "war das Leben schwer",
+        "erkl": "wörtlich „zu leben war schwer“; ohne Subjekt steht бы́ло"
+       },
+       {
+        "ru": "Лю́ди продава́ли",
+        "de": "die Leute verkauften",
+        "erkl": "unvollendet, denn immer wieder; von продава́ть"
+       },
+       {
+        "ru": "ве́щи",
+        "de": "ihre Sachen",
+        "erkl": "Akkusativ Plural, denn wen oder was?; Einzahl: вещь"
+       },
+       {
+        "ru": "на у́лице",
+        "de": "auf der Straße",
+        "erkl": "Präpositiv, denn wo?: у́лица → на у́лице"
+       }
+      ]
      },
      {
       "id": "putin",
       "jahr": "2000",
       "ru": "В 2000 году́ Влади́мир Пу́тин стал президе́нтом. Эконо́мика росла́, но свобо́ды ста́ло ме́ньше.",
       "de": "2000 wurde Wladimir Putin Präsident. Die Wirtschaft wuchs, aber es gab weniger Freiheit.",
-      "info": "Putin blieb Präsident bis 2008, war dann bis 2012 Ministerpräsident (Dmitri Medwedew war Präsident) und ist seit 2012 wieder Präsident; eine Verfassungsänderung 2020 erlaubt ihm, weiter zu regieren. Hohe Öl- und Gaspreise ließen Wirtschaft und Einkommen lange wachsen. Zugleich wurden unabhängige Fernsehsender und Zeitungen geschlossen oder übernommen, Proteste eingeschränkt und Oppositionelle verfolgt: Boris Nemzow wurde 2015 nahe dem Kreml erschossen, Alexej Nawalny starb 2024 in Haft."
+      "info": "Putin blieb Präsident bis 2008, war dann bis 2012 Ministerpräsident (Dmitri Medwedew war Präsident) und ist seit 2012 wieder Präsident; eine Verfassungsänderung 2020 erlaubt ihm, weiter zu regieren. Hohe Öl- und Gaspreise ließen Wirtschaft und Einkommen lange wachsen. Zugleich wurden unabhängige Fernsehsender und Zeitungen geschlossen oder übernommen, Proteste eingeschränkt und Oppositionelle verfolgt: Boris Nemzow wurde 2015 nahe dem Kreml erschossen, Alexej Nawalny starb 2024 in Haft.",
+      "teile": [
+       {
+        "ru": "В 2000 году́",
+        "de": "im Jahr 2000",
+        "erkl": "Präpositiv, denn wann?; lies „в двухты́сячном году́“"
+       },
+       {
+        "ru": "Влади́мир Пу́тин стал",
+        "de": "wurde Wladimir Putin",
+        "erkl": "vollendet, von стать (werden)"
+       },
+       {
+        "ru": "президе́нтом",
+        "de": "Präsident",
+        "erkl": "Instrumental, denn so verlangt es стать: президе́нт → президе́нтом"
+       },
+       {
+        "ru": "Эконо́мика росла́",
+        "de": "die Wirtschaft wuchs",
+        "erkl": "unvollendet: nach und nach; weibliche Form von расти́"
+       },
+       {
+        "ru": "но свобо́ды",
+        "de": "aber Freiheit",
+        "erkl": "Genitiv, denn ме́ньше = weniger wovon?: свобо́да → свобо́ды"
+       },
+       {
+        "ru": "ста́ло ме́ньше",
+        "de": "gab es weniger",
+        "erkl": "wörtlich „es wurde weniger“; „es“-Form, darum ста́ло"
+       }
+      ]
      },
      {
       "id": "ukraina",
       "jahr": "2022",
       "ru": "В 2014 году́ Росси́я заняла́ Крым. 24 февраля́ 2022 го́да она́ напа́ла на Украи́ну.",
       "de": "2014 besetzte Russland die Krim. Am 24. Februar 2022 überfiel es die Ukraine.",
-      "info": "Die Krim gehört völkerrechtlich zur Ukraine. Russlands Besetzung und Annexion 2014 verstößt gegen das Völkerrecht; die UN-Generalversammlung erklärte das Referendum dort für ungültig. Im selben Jahr begann der Krieg im Donbas. Am 24. Februar 2022 griff Russland die ganze Ukraine an, auch die Hauptstadt Kiew. Russland nennt es „militärische Spezialoperation“, tatsächlich ist es ein Angriffskrieg gegen einen Nachbarstaat. Wort: напа́сть = angreifen, überfallen."
+      "info": "Die Krim gehört völkerrechtlich zur Ukraine. Russlands Besetzung und Annexion 2014 verstößt gegen das Völkerrecht; die UN-Generalversammlung erklärte das Referendum dort für ungültig. Im selben Jahr begann der Krieg im Donbas. Am 24. Februar 2022 griff Russland die ganze Ukraine an, auch die Hauptstadt Kiew. Russland nennt es „militärische Spezialoperation“, tatsächlich ist es ein Angriffskrieg gegen einen Nachbarstaat. Wort: напа́сть = angreifen, überfallen.",
+      "teile": [
+       {
+        "ru": "В 2014 году́",
+        "de": "im Jahr 2014",
+        "erkl": "Präpositiv, denn wann?; lies „в две ты́сячи четы́рнадцатом году́“"
+       },
+       {
+        "ru": "Росси́я заняла́",
+        "de": "besetzte Russland",
+        "erkl": "vollendet, von заня́ть; weibliche Form"
+       },
+       {
+        "ru": "Крым",
+        "de": "die Krim",
+        "erkl": "Akkusativ, denn wen oder was?; männlich, wie der Nominativ"
+       },
+       {
+        "ru": "24 февраля́ 2022 го́да",
+        "de": "am 24. Februar 2022",
+        "erkl": "Genitiv beim Datum: „два́дцать четвёртого февраля́ две ты́сячи два́дцать второ́го го́да“"
+       },
+       {
+        "ru": "она́ напа́ла",
+        "de": "überfiel es",
+        "erkl": "она́ = Росси́я (weiblich); vollendet, von напа́сть"
+       },
+       {
+        "ru": "на Украи́ну",
+        "de": "die Ukraine",
+        "erkl": "напа́сть на + Akkusativ = überfallen: Украи́на → на Украи́ну"
+       }
+      ]
      },
      {
       "id": "flucht",
       "jahr": "2022",
       "ru": "Начала́сь больша́я война́. Мно́го люде́й поги́бло, миллио́ны бежа́ли из свои́х домо́в.",
       "de": "Ein großer Krieg begann. Viele Menschen starben, Millionen flohen aus ihren Häusern.",
-      "info": "Städte wie Mariupol, Charkiw und Butscha wurden schwer getroffen. Viele Tausend Zivilisten und sehr viele Soldaten beider Seiten starben; die UNO hatte bis Ende Oktober 2026 fast 18.000 getötete Zivilisten bestätigt, die wirkliche Zahl liegt höher. Millionen Ukrainer, vor allem Frauen und Kinder, verließen das Land, viele weitere flohen innerhalb der Ukraine. Wort: бежа́ть = fliehen, rennen."
+      "info": "Städte wie Mariupol, Charkiw und Butscha wurden schwer getroffen. Viele Tausend Zivilisten und sehr viele Soldaten beider Seiten starben; die UNO hatte bis Ende Oktober 2026 fast 18.000 getötete Zivilisten bestätigt, die wirkliche Zahl liegt höher. Millionen Ukrainer, vor allem Frauen und Kinder, verließen das Land, viele weitere flohen innerhalb der Ukraine. Wort: бежа́ть = fliehen, rennen.",
+      "teile": [
+       {
+        "ru": "Начала́сь",
+        "de": "(es) begann",
+        "erkl": "vollendet, von нача́ться; weiblich wegen война́"
+       },
+       {
+        "ru": "больша́я война́",
+        "de": "ein großer Krieg",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "Мно́го люде́й",
+        "de": "viele Menschen",
+        "erkl": "мно́го verlangt den Genitiv Plural: лю́ди → люде́й"
+       },
+       {
+        "ru": "поги́бло",
+        "de": "starben",
+        "erkl": "vollendet, von поги́бнуть; nach мно́го die „es“-Form"
+       },
+       {
+        "ru": "миллио́ны бежа́ли",
+        "de": "Millionen flohen",
+        "erkl": "von бежа́ть (laufen, fliehen); Mehrzahl wegen миллио́ны"
+       },
+       {
+        "ru": "из свои́х домо́в",
+        "de": "aus ihren Häusern",
+        "erkl": "Genitiv Plural, denn из = „aus“: свои́ дома́ → из свои́х домо́в"
+       }
+      ]
      },
      {
       "id": "wegzug",
       "jahr": "2022",
       "ru": "Мно́гие лю́ди уе́хали из Росси́и. Проти́вников войны́ сажа́ют в тюрьму́.",
       "de": "Viele Menschen verließen Russland. Kriegsgegner werden ins Gefängnis gesteckt.",
-      "info": "Seit 2022 haben Hunderttausende Russland verlassen, viele nach Georgien, Armenien, in die Türkei, nach Kasachstan oder in die EU. Ein Gesetz stellt „Falschinformationen“ über die Armee unter Strafe; wer öffentlich gegen den Krieg spricht, kann zu langer Haft verurteilt werden, und bei Protesten wurden Tausende festgenommen. Ein weißes Blatt Papier wurde zum Zeichen des stillen Protests. Wort: проти́вник = Gegner."
+      "info": "Seit 2022 haben Hunderttausende Russland verlassen, viele nach Georgien, Armenien, in die Türkei, nach Kasachstan oder in die EU. Ein Gesetz stellt „Falschinformationen“ über die Armee unter Strafe; wer öffentlich gegen den Krieg spricht, kann zu langer Haft verurteilt werden, und bei Protesten wurden Tausende festgenommen. Ein weißes Blatt Papier wurde zum Zeichen des stillen Protests. Wort: проти́вник = Gegner.",
+      "teile": [
+       {
+        "ru": "Мно́гие лю́ди",
+        "de": "viele Menschen",
+        "erkl": "Nominativ Plural, das Subjekt"
+       },
+       {
+        "ru": "уе́хали из Росси́и",
+        "de": "verließen Russland",
+        "erkl": "wörtlich „fuhren weg aus“; из + Genitiv (woher?): Росси́и"
+       },
+       {
+        "ru": "Проти́вников",
+        "de": "Gegner",
+        "erkl": "Akkusativ Plural, denn wen?; bei Personen wie der Genitiv: проти́вник"
+       },
+       {
+        "ru": "войны́",
+        "de": "des Krieges",
+        "erkl": "Genitiv, denn wessen Gegner?: война́ → войны́"
+       },
+       {
+        "ru": "сажа́ют в тюрьму́",
+        "de": "steckt man ins Gefängnis",
+        "erkl": "„sie“-Form = „man“; unvollendet, weil wiederholt; wohin?: тюрьма́ → в тюрьму́"
+       }
+      ]
      },
      {
       "id": "most",
       "jahr": "Сего́дня",
       "ru": "Но язы́к и кни́ги остаю́тся. Лю́ди говоря́т друг с дру́гом.",
       "de": "Aber Sprache und Bücher bleiben. Menschen sprechen weiter miteinander.",
-      "info": "Die russische Sprache gehört nicht dem Staat: Sie wird von Menschen in vielen Ländern gesprochen, von Russen, Ukrainern, Belarussen, Georgiern und vielen anderen. Tolstoi, Tschechow und Achmatowa kann jeder lesen. Wer Russisch lernt, kann mit Menschen sprechen, auch mit denen, die gegen den Krieg sind. Dieser Film erzählt nur, was gesichert ist; wie es weitergeht, ist offen."
+      "info": "Die russische Sprache gehört nicht dem Staat: Sie wird von Menschen in vielen Ländern gesprochen, von Russen, Ukrainern, Belarussen, Georgiern und vielen anderen. Tolstoi, Tschechow und Achmatowa kann jeder lesen. Wer Russisch lernt, kann mit Menschen sprechen, auch mit denen, die gegen den Krieg sind. Dieser Film erzählt nur, was gesichert ist; wie es weitergeht, ist offen.",
+      "teile": [
+       {
+        "ru": "Но",
+        "de": "aber",
+        "erkl": "leitet den Gegensatz ein"
+       },
+       {
+        "ru": "язы́к и кни́ги",
+        "de": "Sprache und Bücher",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "остаю́тся",
+        "de": "bleiben",
+        "erkl": "„sie bleiben“, von остава́ться"
+       },
+       {
+        "ru": "Лю́ди говоря́т",
+        "de": "Menschen sprechen (weiter)",
+        "erkl": "unvollendet: es geschieht immer noch; von говори́ть"
+       },
+       {
+        "ru": "друг с дру́гом",
+        "de": "miteinander",
+        "erkl": "feste Wendung; с = „mit“ + Instrumental: друг → с дру́гом"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -2328,42 +5355,194 @@
       "id": "name",
       "ru": "Ра́ньше сло́во «кра́сный» зна́чило «краси́вый».",
       "de": "Früher bedeutete das Wort „rot“ (кра́сный) „schön“.",
-      "info": "Der Rote Platz ist also eigentlich der „schöne Platz“ – der Name ist viel älter als die Sowjetunion. Heute heißt schön краси́вый."
+      "info": "Der Rote Platz ist also eigentlich der „schöne Platz“ – der Name ist viel älter als die Sowjetunion. Heute heißt schön краси́вый.",
+      "teile": [
+       {
+        "ru": "Ра́ньше",
+        "de": "früher",
+        "erkl": "Zeitangabe (wann?)"
+       },
+       {
+        "ru": "сло́во «кра́сный»",
+        "de": "das Wort „rot“",
+        "erkl": "Nominativ, das Subjekt; сло́во ist sächlich"
+       },
+       {
+        "ru": "зна́чило",
+        "de": "bedeutete",
+        "erkl": "unvollendet: ein Zustand; sächlich wegen сло́во"
+       },
+       {
+        "ru": "«краси́вый»",
+        "de": "„schön“",
+        "erkl": "das zitierte Wort bleibt im Nominativ"
+       }
+      ]
      },
      {
       "id": "holz",
       "jahr": "1924",
       "ru": "Ле́нин у́мер в 1924 году́. На пло́щади постро́или мавзоле́й из де́рева.",
       "de": "Lenin starb 1924. Auf dem Platz baute man ein Mausoleum aus Holz.",
-      "info": "Lenin starb am 21. Januar 1924. Sein Leichnam wurde einbalsamiert – gegen den Wunsch seiner Frau Nadeschda Krupskaja. постро́или ohne Subjekt heißt „man baute“."
+      "info": "Lenin starb am 21. Januar 1924. Sein Leichnam wurde einbalsamiert – gegen den Wunsch seiner Frau Nadeschda Krupskaja. постро́или ohne Subjekt heißt „man baute“.",
+      "teile": [
+       {
+        "ru": "Ле́нин у́мер",
+        "de": "Lenin starb",
+        "erkl": "vollendet, von умере́ть"
+       },
+       {
+        "ru": "в 1924 году́",
+        "de": "1924",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча девятьсо́т два́дцать четвёртом году́“"
+       },
+       {
+        "ru": "На пло́щади",
+        "de": "auf dem Platz",
+        "erkl": "Präpositiv, denn wo?: пло́щадь → на пло́щади"
+       },
+       {
+        "ru": "постро́или",
+        "de": "baute man",
+        "erkl": "„sie“-Form ohne Subjekt = „man“; vollendet, von постро́ить"
+       },
+       {
+        "ru": "мавзоле́й",
+        "de": "ein Mausoleum",
+        "erkl": "Akkusativ, denn wen oder was?; wie der Nominativ"
+       },
+       {
+        "ru": "из де́рева",
+        "de": "aus Holz",
+        "erkl": "Genitiv, denn из nennt das Material: де́рево → из де́рева"
+       }
+      ]
      },
      {
       "id": "stein",
       "jahr": "1930",
       "ru": "В 1930 году́ постро́или но́вый мавзоле́й из ка́мня.",
       "de": "1930 baute man ein neues Mausoleum aus Stein.",
-      "info": "Der Architekt Alexej Schtschussew entwarf die Stufenpyramide aus rotem Granit und dunklem Labradorit. из + Genitiv nennt das Material: из де́рева, из ка́мня."
+      "info": "Der Architekt Alexej Schtschussew entwarf die Stufenpyramide aus rotem Granit und dunklem Labradorit. из + Genitiv nennt das Material: из де́рева, из ка́мня.",
+      "teile": [
+       {
+        "ru": "В 1930 году́",
+        "de": "im Jahr 1930",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча девятьсо́т тридца́том году́“"
+       },
+       {
+        "ru": "постро́или",
+        "de": "baute man",
+        "erkl": "„man“-Form; vollendet, von постро́ить"
+       },
+       {
+        "ru": "но́вый мавзоле́й",
+        "de": "ein neues Mausoleum",
+        "erkl": "Akkusativ, denn wen oder was?; wie der Nominativ"
+       },
+       {
+        "ru": "из ка́мня",
+        "de": "aus Stein",
+        "erkl": "Genitiv, denn из nennt das Material: ка́мень → из ка́мня (das е fällt weg)"
+       }
+      ]
      },
      {
       "id": "parad",
       "jahr": "1945",
       "ru": "24 ию́ня 1945 го́да на Кра́сной пло́щади был Пара́д Побе́ды.",
       "de": "Am 24. Juni 1945 fand auf dem Roten Platz die Siegesparade statt.",
-      "info": "Es regnete. Die Staatsführung stand auf der Tribüne des Mausoleums, Soldaten warfen davor erbeutete deutsche Fahnen nieder."
+      "info": "Es regnete. Die Staatsführung stand auf der Tribüne des Mausoleums, Soldaten warfen davor erbeutete deutsche Fahnen nieder.",
+      "teile": [
+       {
+        "ru": "24 ию́ня 1945 го́да",
+        "de": "am 24. Juni 1945",
+        "erkl": "Genitiv beim Datum: „два́дцать четвёртого ию́ня … со́рок пя́того го́да“"
+       },
+       {
+        "ru": "на Кра́сной пло́щади",
+        "de": "auf dem Roten Platz",
+        "erkl": "Präpositiv, denn wo?: Кра́сная пло́щадь → на Кра́сной пло́щади"
+       },
+       {
+        "ru": "был",
+        "de": "fand statt",
+        "erkl": "wörtlich „war“; männlich wegen пара́д"
+       },
+       {
+        "ru": "Пара́д Побе́ды",
+        "de": "die Siegesparade",
+        "erkl": "wörtlich „Parade des Sieges“: Побе́ды ist Genitiv von побе́да"
+       }
+      ]
      },
      {
       "id": "flagge",
       "jahr": "1991",
       "ru": "В 1991 году́ СССР распа́лся, но мавзоле́й оста́лся.",
       "de": "1991 zerfiel die UdSSR, aber das Mausoleum blieb.",
-      "info": "Über dem Kreml wehte nun die weiß-blau-rote Fahne. Bis heute wird gestritten, ob man Lenin begraben soll."
+      "info": "Über dem Kreml wehte nun die weiß-blau-rote Fahne. Bis heute wird gestritten, ob man Lenin begraben soll.",
+      "teile": [
+       {
+        "ru": "В 1991 году́",
+        "de": "im Jahr 1991",
+        "erkl": "Präpositiv, denn wann?; lies „в ты́сяча девятьсо́т девяно́сто пе́рвом году́“"
+       },
+       {
+        "ru": "СССР распа́лся",
+        "de": "zerfiel die UdSSR",
+        "erkl": "vollendet, von распа́сться; männlich (сою́з = Union)"
+       },
+       {
+        "ru": "но мавзоле́й",
+        "de": "aber das Mausoleum",
+        "erkl": "но = aber; мавзоле́й ist das Subjekt"
+       },
+       {
+        "ru": "оста́лся",
+        "de": "blieb",
+        "erkl": "vollendet, von оста́ться; männliche Form"
+       }
+      ]
      },
      {
       "id": "heute",
       "jahr": "Heute",
       "ru": "Сего́дня вход в мавзоле́й беспла́тный, но фотографи́ровать там нельзя́.",
       "de": "Heute ist der Eintritt ins Mausoleum kostenlos, aber fotografieren darf man dort nicht.",
-      "info": "нельзя́ + Infinitiv = man darf nicht. Das Gebäude wird restauriert und ist deshalb nicht immer geöffnet. Dahinter, an der Kremlmauer, liegen Gräber und Urnen, zum Beispiel die von Juri Gagarin."
+      "info": "нельзя́ + Infinitiv = man darf nicht. Das Gebäude wird restauriert und ist deshalb nicht immer geöffnet. Dahinter, an der Kremlmauer, liegen Gräber und Urnen, zum Beispiel die von Juri Gagarin.",
+      "teile": [
+       {
+        "ru": "Сего́дня",
+        "de": "heute",
+        "erkl": "gesprochen „сево́дня“"
+       },
+       {
+        "ru": "вход",
+        "de": "der Eintritt",
+        "erkl": "Nominativ, das Subjekt; auch „Eingang“"
+       },
+       {
+        "ru": "в мавзоле́й",
+        "de": "ins Mausoleum",
+        "erkl": "Akkusativ, denn wohin führt der вход?"
+       },
+       {
+        "ru": "беспла́тный",
+        "de": "(ist) kostenlos",
+        "erkl": "„ist“ entfällt; männlich wegen вход"
+       },
+       {
+        "ru": "но фотографи́ровать",
+        "de": "aber fotografieren",
+        "erkl": "но = aber; Infinitiv, unvollendet, denn нельзя́ verbietet das Tun"
+       },
+       {
+        "ru": "там нельзя́",
+        "de": "darf man dort nicht",
+        "erkl": "нельзя́ = man darf nicht; danach steht der Infinitiv"
+       }
+      ]
      }
     ],
     "fragen": [

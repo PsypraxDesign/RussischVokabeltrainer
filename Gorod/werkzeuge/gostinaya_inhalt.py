@@ -9,8 +9,10 @@ import importlib, json, os, re, sys
 HIER = os.path.dirname(os.path.abspath(__file__))
 B = os.path.join(HIER, "..", "module", "gostinaya")
 SENDUNGEN = ["pogoda", "novosti", "reklama", "zveri", "sport", "lyubov", "detektiv", "kosmolyot"]
-sys.path.insert(0, os.path.join(HIER, "gostinaya"))
+sys.path[:0] = [os.path.join(HIER, "gostinaya"), HIER]
+import satzteile
 fehler = []
+ERKL = satzteile.lies(importlib.import_module("erklaerungen").TEXT)      # jeder Satz vollständig erklärt
 
 
 def film(fid):
@@ -29,6 +31,10 @@ def film(fid):
             fehler.append(f"film {fid}: Bild {bild} fehlt in filme/{fid}.js")
         if not (s.get("ru") and s.get("de")):
             fehler.append(f"film {fid}: Szene {s['id']} ohne ru oder de")
+        dazu = satzteile.einsetzen(ERKL, fid, s, fehler)
+        s.pop("info", None)
+        if dazu:
+            s["info"] = dazu
         szenen.append(s)
     for q in f["fragen"]:
         texte = [q["richtig"][0]] + [x[0] for x in q["falsch"]]
@@ -53,6 +59,7 @@ fehler += [f"woerter: {f}" for f in w.pruefe(w.BLOCK, ids)] + [f"umgebung: {f}" 
 fehler += [f"id '{i}' ist Wort und Drumherum" for i in {x["id"] for x in w.BLOCK} & {x["id"] for x in u.BLOCK}]
 filme = [film(f) for f in SENDUNGEN]
 
+fehler += [f"erklaerungen: {k} gehört zu keiner Szene" for k in ERKL]
 inhalt = {"entdecken_hinweis": "Du bist im Wohnzimmer. Tippe auf den Fernseher, das Sofa, den Kater am Kamin …",
           "woerter": w.BLOCK, "umgebung": u.BLOCK,
           "kino": {"art": "tv", "titel": "Телеви́зор", "titel_de": "Fernsehen",

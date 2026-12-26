@@ -1253,12 +1253,12 @@
             wortBox.innerHTML = `<button class="zu" title="Schließen">✕</button>
                 <div class="kopfzeile"><span class="ru">${G.esc(w.ru)}</span></div>
                 <div class="de">${G.esc(w.de)}</div><div class="genus">${genus}</div>
-                <div class="satz"><span class="ru"></span></div><div class="satz-de">${G.esc(w.satz_de)}</div>
-                <div class="gram"></div>
+                <div class="satz"><span class="ru"></span></div><div class="gram"></div>
+                <div class="s3-ganz">${G.satzErklaerung(w.satz, w.satz_de)}</div>
                 <div class="hinweis">${G.esc(w.hinweis)}</div>
                 <div class="zahl">${st.woerter.length} von ${alle} Wörtern in der Stadt entdeckt</div>`;
             wortBox.querySelector('.kopfzeile').append(G.hoerKnopf(w.ru));
-            G.satz(wortBox.querySelector('.satz .ru'), w.satz, { box: wortBox.querySelector('.gram'), de: w.satz_de });
+            G.satz(wortBox.querySelector('.satz .ru'), w.satz, { box: wortBox.querySelector('.gram'), de: w.satz_de, knapp: true });
             wortBox.querySelector('.satz').append(G.hoerKnopf(w.satz));
             wortBox.querySelector('.zu').addEventListener('click', () => { wortBox.hidden = true; });
             wortBox.hidden = false;

@@ -2,7 +2,7 @@
 
 Plan (Claude-Doc): https://claude.ai/artifact/HqsuTV5UJEyAuCahCwgMrF
 Stand 23.12.2026: Gebäude cafe, dom (Villa), vysotka (seit 31.10. als Lomonossow-Universität, „университе́т“;
-innen weiter Treppenhaus/Aufzug), aeroport (Flughafen), vokzal (Bahnhof), supermarket (Supermarkt), shkola (Schule),
+seit 26.12. innen Foyer, Hörsaal, Aufzug), aeroport (Flughafen), vokzal (Bahnhof), supermarket (Supermarkt), shkola (Schule),
 zhenskaya (Damenmode im GUM), muzhskaya (Herrenmode im GUM; 31.10. von zwei Agenten gebaut), kukhnya (Küche, 19.12.),
 vannaya (Bad mit Morgenroutine, 21.12.), gostinaya (Wohnzimmer mit Fernseher, 22.12.), poezd (Zug von innen, 12.12.), mavzoley (Mausoleum mit Kino, 19.12.).
 
@@ -127,6 +127,10 @@ vannaya (Bad mit Morgenroutine, 21.12.), gostinaya (Wohnzimmer mit Fernseher, 22
   Geschlecht, Plural, Verben, Wo?), beim Entdecken läuft der Unterricht stumm (`raum3d_tafel.js`). Texte `werkzeuge/shkola/urok_<id>.py`, Reihenfolge und Zusammenbau
   `werkzeuge/shkola/stunden.py`, Kreidebilder `module/shkola/filme/<id>.js` (Werkzeug `kreide.js`), Drumherum (39) `werkzeuge/shkola/umgebung.py`; erzeugen mit
   `python -X utf8 werkzeuge/shkola_inhalt.py`, Tafelbilder ansehen mit `film_bilder.js <id> --modul shkola`.
+  Seit 26.12. die **Universität von innen** (`module/vysotka/`) aus Blender (`werkzeuge/uni_blender/`, `LIESMICH.md`: verbindliche Lagen): Foyer, Hörsaal (durch die offene Tür) und
+  Aufzug. In der Stufe „Aufzug“ steht man in der Kabine, die Tür geht auf der jeweiligen Etage auf (`aktion('aufzug' | 'etage' | 'tuer' | 'anzeige')`; ohne 3D weiter das gezeichnete Hochhaus).
+  22 Wörter, 36 Drumherum, Etagen, Klickflächen, Figuren in `werkzeuge/universitet/*.py` → `python -X utf8 werkzeuge/universitet_inhalt.py`. Godot wurde geprüft und verworfen
+  (gleiches Bild, 2–4-mal langsamer, 38 MB): neue Räume bleiben bei three.js.
 - Start: `start_gorod.bat` (App-Fenster per `--app`).
 
 ## Regeln
@@ -152,6 +156,8 @@ vannaya (Bad mit Morgenroutine, 21.12.), gostinaya (Wohnzimmer mit Fernseher, 22
   Fehler steht im `hinweis`), sonst sieht der Nutzer nur die Wortreihe. Prüfen: `node werkzeuge/uebersetzung_pruefen.js`
   (muss „Alles übersetzt.“ melden; zur Laufzeit erzeugte Antworten wie in `rechnen.js` sieht es nicht). Die Wortkarte
   zeigt oben groß die Übersetzung des ganzen Satzes (`satzDe`), darunter „Das Wort: …“.
+- **Erklärungen umfassen immer den ganzen Satz** (Wunsch des Nutzers, 26.12.2026): nie nur ein, zwei Stellen, sondern Übersetzung und dann jedes Stück des Satzes
+  (im Kern automatisch für jeden `G.satz()` und jede Wortkarte; Filme mit eigenen Texten in `werkzeuge/{gostinaya,mavzoley,shkola}/erklaerungen.py`, Pflicht für jede neue Szene). Ein angetippter Satz wird vorgelesen und hält einen laufenden Film an.
 - **Jede Sprechblase hat einen Wiederholen-Knopf** (Wunsch des Nutzers, 22.12.2026): überall, wo eine Figur etwas sagt (Blase im Bild,
   Gesprächszeilen, Weras Blasen), `G.hoerKnopf(text, stimme)` einsetzen; prüfen mit `node werkzeuge/sprechblasen_pruefen.js`.
 - Russische Texte mit Betonungszeichen (U+0301); die Sprachausgabe entfernt sie.

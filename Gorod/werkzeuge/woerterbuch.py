@@ -31,7 +31,9 @@ def texte():
         if isinstance(x, str):
             yield x
         elif isinstance(x, dict):
-            for v in x.values():
+            for k, v in x.items():
+                if k == "erkl" and set(x) == {"ru", "de", "erkl"}:      # Satzstück im Fernsehen: Erklärtext, nicht antippbar
+                    continue
                 yield from lauf(v)
         elif isinstance(x, list):
             for v in x:

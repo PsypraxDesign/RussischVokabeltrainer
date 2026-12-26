@@ -126,6 +126,9 @@
                 sprechKnoepfe(karte);
             }
 
+            // Beispielsatz der Wortkarte: immer ganz erklärt (Übersetzung und jedes Stück)
+            const satzKarte = (ru, de) => `<div class="wk-ganz">${G.satzErklaerung(ru, de)}</div>`;
+
             function zeige(w) {
                 ctx.entmarkiere('gewaehlt');
                 ctx.entmarkiere('tipp');
@@ -133,6 +136,7 @@
                 const neu = !stand.entdeckt.includes(w.id);
                 const r = ctx.raumVon(w);
                 const satz = w.satz || (r ? `${gross(w.ru)} ${r.wo}.` : '');
+                const satzDe = w.satz ? (w.satz_de || G.satzDe(w.satz)) : r ? G.woSatzDe(w.de, w.genus, w.de_zahl, r.wo_de) : '';
                 if (r) {
                     raumZeile.hidden = false;
                     raumZeile.innerHTML = `<span>${G.esc(r.ru)}</span> · ${G.esc(r.etage || '')}`;
@@ -146,9 +150,10 @@
                   <button class="wk-ru sprich" data-text="${G.esc(w.ru)}">${G.esc(w.ru)}<span class="lautsprecher">🔊</span></button>
                   <div class="wk-de">${G.esc(w.de)}</div>
                   ${satz ? `<button class="wk-satz sprich" data-text="${G.esc(satz)}"><span class="ru"></span><span class="lautsprecher">🔊</span></button>` : ''}
+                  ${satz ? satzKarte(satz, satzDe) : ''}
                   ${w.hinweis ? `<div class="wk-hinweis">💡 ${G.esc(w.hinweis)}</div>` : ''}`;
                 const satzKnopf = karte.querySelector('.wk-satz');
-                if (satzKnopf) G.satz(satzKnopf.querySelector('.ru'), satz, { anker: satzKnopf, de: w.satz ? (w.satz_de || G.satzDe(w.satz)) : G.woSatzDe(w.de, w.genus, w.de_zahl, r.wo_de) });
+                if (satzKnopf) G.satz(satzKnopf.querySelector('.ru'), satz, { anker: satzKnopf, de: satzDe, knapp: true });
                 einblenden();
                 sprechKnoepfe(karte);
                 ctx.sage(w.ru);
@@ -185,9 +190,10 @@
                   <button class="wk-ru sprich" data-text="${G.esc(n.ru)}">${G.esc(n.ru)}<span class="lautsprecher">🔊</span></button>
                   <div class="wk-de">${G.esc(n.de)}</div>
                   ${n.satz ? `<button class="wk-satz sprich" data-text="${G.esc(n.satz)}"><span class="ru"></span><span class="lautsprecher">🔊</span></button>` : ''}
+                  ${n.satz ? satzKarte(n.satz, n.satz_de || G.satzDe(n.satz)) : ''}
                   ${n.hinweis ? `<div class="wk-hinweis">💡 ${G.esc(n.hinweis)}</div>` : ''}`;
                 const satzKnopf = karte.querySelector('.wk-satz');
-                if (satzKnopf) G.satz(satzKnopf.querySelector('.ru'), n.satz, { anker: satzKnopf, de: n.satz_de || G.satzDe(n.satz) });
+                if (satzKnopf) G.satz(satzKnopf.querySelector('.ru'), n.satz, { anker: satzKnopf, de: n.satz_de || G.satzDe(n.satz), knapp: true });
                 einblenden();
                 sprechKnoepfe(karte);
                 if (neu || !boden) ctx.sage(n.ru);

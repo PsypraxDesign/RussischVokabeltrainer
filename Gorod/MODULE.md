@@ -50,7 +50,9 @@ Stufenleiste: Module mit mehr als 8 Stufen (Zug: 10) bekommen die Klasse `.stufe
   setzt das Namensschild (nötig bei nicht rechteckigen Räumen wie dem Dachboden).
 - `entdecken_hinweis`: Text im leeren Wimmelbild.
 - `etagen` (für die Stufe `aufzug`, optional): `haus` (Schild am Tastenfeld), `stockwerke` (bis 20),
-  `bewohner[]` {`ru`, `de`} für Sätze wie „Ба́бушка живёт на пя́том этаже́“. Die Stufe legt ein
+  `bewohner[]` {`ru`, `de`} für Sätze wie „Ба́бушка живёт на пя́том этаже́“ oder `ziele[]` {`n`, `ru`, `de`, `schild`, `zeichen`, `farbe`}
+  mit fester Etage, `verb`, `verb_de`, `falle` (Universität). Kann der 3D-Raum Aufzug fahren, steht man in der Kabine
+  (`module/vysotka/raum3d.js`); sonst legt die Stufe ein
   Hochhaus mit Aufzug über das Bild; Ordnungszahlen liefert `Zahlwort.ordinal(n, 'nom'|'praep'|'gen')`.
 - `tafel`: was auf die Kreidetafel im Bild passt, `{ "titel": "Напитки", "arten": ["getraenk"] }`.
 - `dialog`: `start`, `figuren` (`stimme`: `weiblich`/`maennlich`, `name`, `blase` {x, y}
@@ -253,6 +255,11 @@ Stufenleiste: Module mit mehr als 8 Stufen (Zug: 10) bekommen die Klasse `.stufe
   Ergebnis je Film: `stand.kino.<film> {gesehen, sterne}`.
   **Fernsehen** (Stufe `televizor`, Modul `gostinaya`): derselbe Baustein mit `kino.art: 'tv'`; `jahr` ist die Sendezeit („19:00“), eine Szene kann
   `wer {ru, de}` haben (Sprechername im Untertitel). Der Raum liefert dieselben Aktionen (`raum3d_tv.js`), die Hüllen sind Ziele `ziel-film-<id>`.
+  **Jede Erklärung umfasst den ganzen Satz** (Wunsch des Nutzers, 26.12.2026): Szenen im Fernsehen haben `teile[]` {`ru`, `de`, `erkl`}, die zusammen den
+  ganzen Satz ergeben (`werkzeuge/gostinaya/erklaerungen.py`, vom Inhaltsskript geprüft); angezeigt über `G.satzErklaerung(ru, de, teile, dazu)`. Ebenso Kino und Schule
+  (`werkzeuge/mavzoley/erklaerungen.py`, `werkzeuge/shkola/erklaerungen.py`; gemeinsames Lesen und Prüfen: `werkzeuge/satzteile.py`). **In allen anderen Modulen** setzt der Kern die Stücke
+  selbst zusammen (`stuecke` in `kern.js`: Grammatik-Stelle = ein Stück mit Regel und Grundform, übrige Wörter aus dem Wörterbuch): in jedem Erklärfeld von `G.satz()` unter der
+  angetippten Stelle („Der ganze Satz“) und auf jeder Wortkarte. Eigene Stücke über `G.satz(…, { teile })`; `knapp: true`, wenn der ganze Satz schon daneben steht. Satz in der Liste antippen: Bild und Erklärung, einmal vorlesen, **anhalten**; ▶ spielt weiter.
   **Unterricht** (Stufe `urok`, Modul `shkola`): ebenso mit `kino.art: 'urok'`; `jahr` ist die Stundennummer („№ 3“), `filme/index.js` liefert gemeinsame Bilder
   `vorspann`, `titel(c, t, film)` und `schluss`. Der Raum bekommt zusätzlich `aktion('spricht', name | null)`: Das Kind, das antwortet, meldet sich.
 

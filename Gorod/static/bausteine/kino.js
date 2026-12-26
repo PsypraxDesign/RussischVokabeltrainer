@@ -13,7 +13,8 @@
 
 // Fernsehen im Wohnhaus (kino.art: 'tv'): derselbe Baustein, aber Sendungen mit Uhrzeit statt Jahr, Senderbild statt Startband,
 //   Gespräche mit mehreren Stimmen. Szene zusätzlich: wer? {ru, de} (Name vor dem Untertitel), stimme? ('weiblich' | 'maennlich'),
-//   bild? (gemalte Szene, wenn mehrere Sätze im selben Bild spielen – die Zeit läuft dann durch). Die Malfunktion bekommt als
+//   bild? (gemalte Szene, wenn mehrere Sätze im selben Bild spielen – die Zeit läuft dann durch),
+//   teile? [{ru, de, erkl}] erklärt den ganzen Satz Stück für Stück (Pflicht im Fernsehen). Die Malfunktion bekommt als
 //   drittes die Szene: male(c, t, szene). Ein Film darf titel(c, t) und schluss(c, t) selbst malen; film.farbe färbt das Titelbild.
 
 (function () {
@@ -127,7 +128,7 @@
             el,
             zeige(s) {
                 const ru = q('.kn-text .ru'); ru.innerHTML = '';
-                G.satz(ru, s.ru, { box: q('.kn-gram'), de: s.de });
+                G.satz(ru, s.ru, { box: q('.kn-gram'), de: s.de, teile: s.teile, knapp: () => !document.body.classList.contains('kino-gross') });      // sonst steht der ganze Satz schon in der Tafel
                 q('.kn-gram').hidden = true;
                 q('.kn-text .de').textContent = s.de;
                 q('.kn-wer').hidden = !s.wer; q('.kn-wer').textContent = s.wer ? s.wer.ru : ''; q('.kn-wer').title = s.wer ? s.wer.de : '';
@@ -335,8 +336,8 @@
                     <h2>${G.esc(film.ru)}</h2>
                     <p>${G.esc(film.de)}</p>
                   </header>
-                  <div class="kn-info" id="kn-info"><p class="klein">Gleich geht es los. Ein Wort im Untertitel antippen hält den Film an und erklärt es.</p></div>
                   <ol class="kn-szenen">${film.szenen.map((s, n) => `<li><button type="button" data-n="${n}"><span class="ru">${G.esc(s.ru)}</span></button></li>`).join('')}</ol>
+                  <div class="kn-info" id="kn-info"><p class="klein">Gleich geht es los. Ein Satz in der Liste oder ein Wort im Untertitel hält an und wird erklärt.</p></div>
                   <div class="knopf-reihe">
                     <button class="knopf-zweit" id="kn-liste">☰ ${W.viele}</button>
                     <button class="knopf-zweit" id="kn-fragen">Zu den Fragen →</button>
@@ -346,10 +347,20 @@
                 ctx.tafel.querySelectorAll('.kn-szenen button').forEach(b => b.addEventListener('click', () => {
                     if (!lauf) return;
                     if (!lauf.folge.length) { lauf.wunsch = 2 + Number(b.dataset.n); G.toast(W.gleich); return; }      // noch auf dem Weg in den Saal
-                    lauf.offen = false;
-                    if (lauf.pause) { lauf.pause = false; band.pause(false); ctx.buehne.classList.remove('kino-pause'); }
-                    szene(2 + Number(b.dataset.n));
+                    satzHalt(2 + Number(b.dataset.n));
                 }));
+            }
+            // Satz aus der Liste: Bild und Erklärung dazu, einmal vorlesen – und stehen bleiben, bis man ▶ drückt
+            function satzHalt(i) {
+                const l = lauf;
+                Stimmen.stop();
+                l.pause = true; band.pause(true); ctx.buehne.classList.add('kino-pause');
+                szene(i);
+                l.nr++;                                  // die Stimme des Ablaufs schweigt, hier spricht nur der angetippte Satz
+                l.stimme = false; l.offen = true;        // ▶ liest den Satz von vorn und spielt dann weiter
+                l.t = 5; l.ueber = false; l.gezeigt = false;      // Standbild mitten aus der Szene, nicht ihr leerer Anfang
+                const s = l.folge[i];
+                ctx.sage(s.ru, s.stimme);
             }
             // Namen im Untertitel: Antippen zeigt in der Tafel, wer das war (Szenenfeld `personen`: stamm, name, text)
             let aktSzene = null;
@@ -367,11 +378,12 @@
                 aktSzene = s;
                 const info = q('#kn-info');
                 if (!info) return;
-                info.innerHTML = `<div class="kn-info-kopf">${s.jahr ? `<b>${G.esc(s.jahr)}</b>` : ''}<span>${W.info}</span></div><p>${G.esc(s.info || s.de)}</p>`;
+                info.innerHTML = `<div class="kn-info-kopf">${s.jahr ? `<b>${G.esc(s.jahr)}</b>` : ''}<span>Der ganze Satz</span></div>${G.satzErklaerung(s.ru, s.de, s.teile, s.info, W.info)}`;
                 info.classList.remove('rein'); void info.offsetWidth; info.classList.add('rein');
                 ctx.tafel.querySelectorAll('.kn-szenen li').forEach((li, n) => {
                     li.classList.toggle('jetzt', n === s.n);
                     if (n <= s.n) li.classList.add('war');
+                    if (n === s.n) { const ol = li.parentElement; if (li.offsetTop < ol.scrollTop || li.offsetTop + li.offsetHeight > ol.scrollTop + ol.clientHeight) ol.scrollTop = li.offsetTop - ol.clientHeight / 2; }
                 });
             }
 

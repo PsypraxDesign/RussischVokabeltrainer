@@ -1,58 +1,85 @@
 {
- "entdecken_hinweis": "Wer wohnt hier? Tippe auf die Briefkästen, den Aufzug, die Concierge …",
+ "entdecken_hinweis": "Du stehst im Foyer der Universität. Tippe auf die Garderobe, das Drehkreuz, den Stundenplan … und geh durch die offene Tür in den Hörsaal.",
  "woerter": [
   {
-   "id": "dver",
-   "ru": "дверь",
-   "de": "die Haustür",
-   "genus": "f",
-   "hotspot": "hs-dver",
-   "satz": "Дверь закры́та на ключ.",
-   "hinweis": "Подъе́зд – das Treppenhaus mit Eingang"
-  },
-  {
-   "id": "kovrik",
-   "ru": "ко́врик",
-   "de": "die Fußmatte",
+   "id": "student",
+   "ru": "студе́нт",
+   "de": "der Student",
    "genus": "m",
-   "hotspot": "hs-kovrik",
-   "satz": "Ко́врик лежи́т у две́ри."
+   "hotspot": "hs-student",
+   "satz": "Студе́нт сиди́т на скаме́йке.",
+   "satz_de": "Der Student sitzt auf der Bank.",
+   "hinweis": "на скаме́йке – auf der Bank (wo? → Präpositiv, Endung -е)"
   },
   {
-   "id": "domofon",
-   "ru": "домофо́н",
-   "de": "die Gegensprechanlage",
+   "id": "studentka",
+   "ru": "студе́нтка",
+   "de": "die Studentin",
+   "genus": "f",
+   "hotspot": "hs-studentka",
+   "satz": "Студе́нтка смо́трит расписа́ние.",
+   "satz_de": "Die Studentin schaut sich den Stundenplan an.",
+   "hinweis": "-ка macht aus студе́нт die weibliche Form; расписа́ние – Akkusativ (was schaut sie an?), sächlich, darum wie der Nominativ"
+  },
+  {
+   "id": "okhrannik",
+   "ru": "охра́нник",
+   "de": "der Wachmann",
    "genus": "m",
-   "hotspot": "hs-domofon",
-   "satz": "Домофо́н виси́т у две́ри.",
-   "hinweis": "Man wählt die Wohnungsnummer – hier кварти́ра 47."
+   "hotspot": "hs-okhrannik",
+   "satz": "Охра́нник стои́т у вхо́да.",
+   "satz_de": "Der Wachmann steht am Eingang.",
+   "hinweis": "у вхо́да – am Eingang (у + Genitiv, Endung -а); weiblich: охра́нница"
   },
   {
-   "id": "doska",
-   "ru": "доска́ объявле́ний",
-   "de": "das Schwarze Brett",
+   "id": "bilet",
+   "ru": "студе́нческий биле́т",
+   "de": "der Studentenausweis",
+   "genus": "m",
+   "hotspot": "hs-bilet",
+   "satz": "Покажи́те студе́нческий биле́т, пожа́луйста.",
+   "satz_de": "Zeigen Sie bitte den Studentenausweis.",
+   "hinweis": "биле́т ist hier der Ausweis, sonst die Fahr- oder Eintrittskarte; im Alltag sagt man kurz студе́нческий"
+  },
+  {
+   "id": "turniket",
+   "ru": "турнике́т",
+   "de": "das Drehkreuz",
+   "genus": "m",
+   "hotspot": "hs-turniket",
+   "satz": "Мы прохо́дим че́рез турнике́т.",
+   "satz_de": "Wir gehen durch das Drehkreuz.",
+   "hinweis": "че́рез + Akkusativ: hindurch; турнике́т ist unbelebt, darum sieht der Akkusativ aus wie der Nominativ"
+  },
+  {
+   "id": "garderob",
+   "ru": "гардеро́б",
+   "de": "die Garderobe",
+   "genus": "m",
+   "hotspot": "hs-garderob",
+   "satz": "Пальто́ на́до сдать в гардеро́б.",
+   "satz_de": "Den Mantel muss man an der Garderobe abgeben.",
+   "hinweis": "сдать в гардеро́б – an der Garderobe abgeben (wohin? → в + Akkusativ). In Russland gibt man im Winter den Mantel ab, bevor man hineingeht."
+  },
+  {
+   "id": "raspisanie",
+   "ru": "расписа́ние",
+   "de": "der Stundenplan",
+   "genus": "n",
+   "hotspot": "hs-raspisanie",
+   "satz": "Расписа́ние виси́т на стене́.",
+   "satz_de": "Der Stundenplan hängt an der Wand.",
+   "hinweis": "sächlich auf -ие; dasselbe Wort heißt am Bahnhof „Fahrplan“"
+  },
+  {
+   "id": "auditoriya",
+   "ru": "аудито́рия",
+   "de": "der Hörsaal",
    "genus": "f",
-   "hotspot": "hs-doska",
-   "satz": "Доска́ объявле́ний виси́т на стене́.",
-   "hinweis": "объявле́ние – die Bekanntmachung"
-  },
-  {
-   "id": "yashchiki",
-   "ru": "почто́вые я́щики",
-   "de": "die Briefkästen",
-   "genus": "pl",
-   "hotspot": "hs-yashchiki",
-   "satz": "Почто́вые я́щики вися́т на стене́.",
-   "hinweis": "Singular: почто́вый я́щик"
-  },
-  {
-   "id": "konsyerzhka",
-   "ru": "консье́ржка",
-   "de": "die Concierge",
-   "genus": "f",
-   "hotspot": "hs-konsyerzhka",
-   "satz": "Консье́ржка сиди́т и вя́жет.",
-   "hinweis": "In vielen Moskauer Häusern sitzt eine консье́ржка am Eingang – oft strickend."
+   "hotspot": "hs-auditoriya",
+   "satz": "Ле́кция бу́дет в аудито́рии.",
+   "satz_de": "Die Vorlesung findet im Hörsaal statt.",
+   "hinweis": "в аудито́рии – im Hörsaal (wo? → Präpositiv: Wörter auf -ия enden auf -ии); бу́дет – wörtlich „wird sein“ (Zukunft von быть); auch ein Seminarraum heißt аудито́рия"
   },
   {
    "id": "lift",
@@ -60,16 +87,9 @@
    "de": "der Aufzug",
    "genus": "m",
    "hotspot": "hs-lift",
-   "satz": "Лифт е́дет вниз."
-  },
-  {
-   "id": "knopka",
-   "ru": "кно́пка",
-   "de": "der Knopf",
-   "genus": "f",
-   "hotspot": "hs-knopka",
-   "satz": "Нажми́ кно́пку!",
-   "hinweis": "кно́пка вы́зова – der Rufknopf"
+   "satz": "Лифт сейча́с на пе́рвом этаже́.",
+   "satz_de": "Der Aufzug ist gerade im Erdgeschoss.",
+   "hinweis": "на пе́рвом этаже́ – im Erdgeschoss (wo? → на + Präpositiv: Adjektiv -ом, Nomen -е); Russisch zählt das Erdgeschoss mit: пе́рвый эта́ж ist unten"
   },
   {
    "id": "lestnitsa",
@@ -77,33 +97,567 @@
    "de": "die Treppe",
    "genus": "f",
    "hotspot": "hs-lestnitsa",
-   "satz": "Ле́стница ведёт наве́рх."
+   "satz": "Ле́стница ведёт на второ́й эта́ж.",
+   "satz_de": "Die Treppe führt in den ersten Stock.",
+   "hinweis": "на второ́й эта́ж – Akkusativ (wohin? → на + Akkusativ; bei эта́ж gleich wie der Nominativ); второ́й эта́ж = deutscher erster Stock"
+  },
+  {
+   "id": "kolonna",
+   "ru": "коло́нна",
+   "de": "die Säule",
+   "genus": "f",
+   "hotspot": "hs-kolonna",
+   "satz": "Коло́нны в за́ле высо́кие.",
+   "satz_de": "Die Säulen in der Halle sind hoch.",
+   "hinweis": "Mehrzahl коло́нны; в за́ле – in der Halle, im Saal (wo? → Präpositiv, Endung -е)"
+  },
+  {
+   "id": "lyustra",
+   "ru": "лю́стра",
+   "de": "der Kronleuchter",
+   "genus": "f",
+   "hotspot": "hs-lyustra",
+   "satz": "Лю́стра виси́т под потолко́м.",
+   "satz_de": "Der Kronleuchter hängt unter der Decke.",
+   "hinweis": "под потолко́м – unter der Decke (wo? → под + Instrumental, Endung -о́м; das zweite о fällt aus: потоло́к → потолко́м)"
+  },
+  {
+   "id": "byust",
+   "ru": "бюст Ломоно́сова",
+   "de": "die Lomonossow-Büste",
+   "genus": "m",
+   "hotspot": "hs-byust",
+   "satz": "Бюст Ломоно́сова стои́т на ле́стнице.",
+   "satz_de": "Die Lomonossow-Büste steht auf der Treppe.",
+   "hinweis": "Ломоно́сова – Genitiv (wessen Büste?), Endung -а. Michail Lomonossow (1711–1765), Gelehrter und Dichter; nach ihm heißt die Universität."
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "hotspot": "hs-chasy",
+   "satz": "Часы́ пока́зывают де́сять мину́т оди́ннадцатого.",
+   "satz_de": "Die Uhr zeigt zehn Minuten nach zehn.",
+   "hinweis": "часы́ gibt es nur in der Mehrzahl; де́сять мину́т оди́ннадцатого – wörtlich „zehn Minuten der elften (Stunde)“ (Genitiv: wovon die Minuten?, Endung -ого)"
+  },
+  {
+   "id": "professor",
+   "ru": "профе́ссор",
+   "de": "der Professor, die Professorin",
+   "genus": "m",
+   "hotspot": "hs-professor",
+   "satz": "Профе́ссор чита́ет ле́кцию.",
+   "satz_de": "Der Professor hält eine Vorlesung.",
+   "hinweis": "чита́ть ле́кцию – eine Vorlesung halten (wörtlich „lesen“); ле́кцию – Akkusativ (was?), -я wird zu -ю; auch eine Frau heißt профе́ссор"
+  },
+  {
+   "id": "klassdoska",
+   "ru": "доска́",
+   "de": "die Tafel",
+   "genus": "f",
+   "hotspot": "hs-klassdoska",
+   "satz": "Профе́ссор пи́шет на доске́.",
+   "satz_de": "Der Professor schreibt an die Tafel.",
+   "hinweis": "на доске́ – an der Tafel (Präpositiv, Endung -е: Russisch fragt hier „wo?“, Deutsch „wohin?“); Akkusativ: до́ску"
+  },
+  {
+   "id": "kafedra",
+   "ru": "ка́федра",
+   "de": "das Rednerpult",
+   "genus": "f",
+   "hotspot": "hs-kafedra",
+   "satz": "Профе́ссор стои́т за ка́федрой.",
+   "satz_de": "Der Professor steht hinter dem Rednerpult.",
+   "hinweis": "за ка́федрой – hinter dem Pult (wo? → за + Instrumental, Endung -ой); ка́федра heißt auch der Lehrstuhl, also ein Institut der Universität"
+  },
+  {
+   "id": "ryad",
+   "ru": "ряд",
+   "de": "die Reihe",
+   "genus": "m",
+   "hotspot": "hs-ryad",
+   "satz": "Мы сиди́м в пе́рвом ряду́.",
+   "satz_de": "Wir sitzen in der ersten Reihe.",
+   "hinweis": "в пе́рвом ряду́ – in der ersten Reihe (wo? → Präpositiv, hier mit der Sonderendung -у́); Mehrzahl ряды́"
+  },
+  {
+   "id": "ekran",
+   "ru": "экра́н",
+   "de": "die Leinwand, der Bildschirm",
+   "genus": "m",
+   "hotspot": "hs-ekran",
+   "satz": "На экра́не портре́т Ломоно́сова.",
+   "satz_de": "Auf der Leinwand ist ein Porträt von Lomonossow.",
+   "hinweis": "на экра́не – auf der Leinwand (wo? → Präpositiv, Endung -е)"
+  },
+  {
+   "id": "proektor",
+   "ru": "прое́ктор",
+   "de": "der Beamer",
+   "genus": "m",
+   "hotspot": "hs-proektor",
+   "satz": "Прое́ктор виси́т под потолко́м.",
+   "satz_de": "Der Beamer hängt unter der Decke.",
+   "hinweis": "под потолко́м – unter der Decke (wo? → под + Instrumental, Endung -о́м)"
+  },
+  {
+   "id": "mikrofon",
+   "ru": "микрофо́н",
+   "de": "das Mikrofon",
+   "genus": "m",
+   "hotspot": "hs-mikrofon",
+   "satz": "Профе́ссор говори́т в микрофо́н.",
+   "satz_de": "Der Professor spricht ins Mikrofon.",
+   "hinweis": "в микрофо́н – ins Mikrofon (wohin? → в + Akkusativ, bei unbelebten Maskulina wie der Nominativ)"
+  },
+  {
+   "id": "konspekt",
+   "ru": "конспе́кт",
+   "de": "die Mitschrift",
+   "genus": "m",
+   "hotspot": "hs-konspekt",
+   "satz": "Студе́нтка пи́шет конспе́кт.",
+   "satz_de": "Die Studentin schreibt mit.",
+   "hinweis": "писа́ть конспе́кт – mitschreiben, wörtlich „eine Mitschrift schreiben“ (Akkusativ: was?, wie der Nominativ)"
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Boden, der Fußboden",
+   "genus": "m",
+   "satz": "Пол в университе́те из мра́мора.",
+   "satz_de": "Der Boden in der Universität ist aus Marmor.",
+   "hinweis": "из мра́мора – aus Marmor (из + Genitiv, Endung -а); на полу́ – auf dem Boden (wo? → Präpositiv mit Sonderendung -у́)"
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "На стене́ виси́т расписа́ние.",
+   "satz_de": "An der Wand hängt der Stundenplan.",
+   "hinweis": "на стене́ – an der Wand (wo? → Präpositiv, Endung -е); Mehrzahl сте́ны"
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke",
+   "genus": "m",
+   "satz": "Потоло́к здесь о́чень высо́кий.",
+   "satz_de": "Die Decke ist hier sehr hoch.",
+   "hinweis": "на потолке́ – an der Decke (wo? → Präpositiv, Endung -е; das zweite о fällt aus: потоло́к → потолка́)"
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "За окно́м зима́.",
+   "satz_de": "Draußen vor dem Fenster ist Winter.",
+   "hinweis": "за окно́м – hinter dem Fenster, also draußen (wo? → за + Instrumental, Endung -о́м)"
+  },
+  {
+   "id": "batareya",
+   "ru": "батаре́я",
+   "de": "die Heizung, der Heizkörper",
+   "genus": "f",
+   "satz": "Батаре́я под окно́м горя́чая.",
+   "satz_de": "Der Heizkörper unter dem Fenster ist heiß.",
+   "hinweis": "под окно́м – unter dem Fenster (wo? → под + Instrumental); батаре́я heißt auch „Batterie“"
+  },
+  {
+   "id": "vkhod",
+   "ru": "вход",
+   "de": "der Eingang",
+   "genus": "m",
+   "satz": "Встре́тимся у вхо́да!",
+   "satz_de": "Treffen wir uns am Eingang!",
+   "hinweis": "у вхо́да – am Eingang (у + Genitiv); von innen steht darüber ВЫ́ХОД – der Ausgang"
+  },
+  {
+   "id": "vyveska",
+   "ru": "вы́веска",
+   "de": "das Schild",
+   "genus": "f",
+   "satz": "Чита́й вы́веску над две́рью.",
+   "satz_de": "Lies das Schild über der Tür.",
+   "hinweis": "вы́веску – Akkusativ, -а wird zu -у; над две́рью – über der Tür (wo? → над + Instrumental)"
+  },
+  {
+   "id": "kovyor",
+   "ru": "ковёр",
+   "de": "der Teppich",
+   "genus": "m",
+   "satz": "На ле́стнице лежи́т кра́сный ковёр.",
+   "satz_de": "Auf der Treppe liegt ein roter Teppich.",
+   "hinweis": "ё ist immer betont; Mehrzahl ковры́ (das ё fällt aus)"
+  },
+  {
+   "id": "perila",
+   "ru": "пери́ла",
+   "de": "das Geländer",
+   "genus": "pl",
+   "satz": "Держи́тесь за пери́ла!",
+   "satz_de": "Halten Sie sich am Geländer fest!",
+   "hinweis": "nur Mehrzahl; держа́ться за + Akkusativ – sich festhalten an (пери́ла bleibt dabei unverändert)"
+  },
+  {
+   "id": "kartina",
+   "ru": "карти́на",
+   "de": "das Gemälde, das Bild",
+   "genus": "f",
+   "satz": "На карти́не гла́вное зда́ние университе́та.",
+   "satz_de": "Auf dem Bild ist das Hauptgebäude der Universität.",
+   "hinweis": "на карти́не – auf dem Bild (wo? → Präpositiv); университе́та – Genitiv: wessen?"
+  },
+  {
+   "id": "knopka",
+   "ru": "кно́пка",
+   "de": "der Knopf",
+   "genus": "f",
+   "satz": "Нажми́те кно́пку.",
+   "satz_de": "Drücken Sie den Knopf.",
+   "hinweis": "кно́пку – Akkusativ, -а wird zu -у; am Aufzug: кно́пка вы́зова – der Rufknopf"
+  },
+  {
+   "id": "doska",
+   "ru": "доска́ объявле́ний",
+   "de": "das Schwarze Brett",
+   "genus": "f",
+   "satz": "На доске́ объявле́ний мно́го объявле́ний.",
+   "satz_de": "Am Schwarzen Brett sind viele Aushänge.",
+   "hinweis": "объявле́ний – Genitiv Mehrzahl von объявле́ние (Aushang, Anzeige); на доске́ – am Brett (Präpositiv)"
+  },
+  {
+   "id": "skameyka",
+   "ru": "скаме́йка",
+   "de": "die Bank",
+   "genus": "f",
+   "satz": "Скаме́йка стои́т у стены́.",
+   "satz_de": "Die Bank steht an der Wand.",
+   "hinweis": "nur zum Sitzen – die Bank fürs Geld heißt банк; у стены́ – an der Wand (у + Genitiv, Endung -ы)"
+  },
+  {
+   "id": "palto",
+   "ru": "пальто́",
+   "de": "der Mantel, die Mäntel",
+   "genus": "n",
+   "satz": "Пальто́ вися́т в гардеро́бе.",
+   "satz_de": "Die Mäntel hängen in der Garderobe.",
+   "hinweis": "пальто́ ändert sich nie – auch in der Mehrzahl nicht; dass es mehrere sind, zeigt hier nur das Verb вися́т"
+  },
+  {
+   "id": "garderobshchitsa",
+   "ru": "гардеро́бщица",
+   "de": "die Garderobenfrau",
+   "genus": "f",
+   "satz": "Гардеро́бщица даёт мне номеро́к.",
+   "satz_de": "Die Garderobenfrau gibt mir eine Marke.",
+   "hinweis": "номеро́к – die Garderobenmarke; даёт мне – gibt mir (wem? → Dativ)"
+  },
+  {
+   "id": "stoyka",
+   "ru": "сто́йка",
+   "de": "der Tresen",
+   "genus": "f",
+   "satz": "Гардеро́бщица стои́т за сто́йкой.",
+   "satz_de": "Die Garderobenfrau steht hinter dem Tresen.",
+   "hinweis": "за сто́йкой – hinter dem Tresen (wo? → за + Instrumental, Endung -ой)"
+  },
+  {
+   "id": "zerkalo",
+   "ru": "зе́ркало",
+   "de": "der Spiegel",
+   "genus": "n",
+   "satz": "Я смотрю́ в зе́ркало.",
+   "satz_de": "Ich schaue in den Spiegel.",
+   "hinweis": "смотре́ть в зе́ркало – in den Spiegel schauen (wohin? → в + Akkusativ, sächlich wie der Nominativ)"
+  },
+  {
+   "id": "ograzhdenie",
+   "ru": "огражде́ние",
+   "de": "die Absperrung",
+   "genus": "n",
+   "satz": "За огражде́нием нахо́дится вход.",
+   "satz_de": "Hinter der Absperrung befindet sich der Eingang.",
+   "hinweis": "за огражде́нием – hinter der Absperrung (wo? → за + Instrumental, Endung -ем)"
+  },
+  {
+   "id": "stol",
+   "ru": "стол",
+   "de": "der Tisch",
+   "genus": "m",
+   "satz": "Охра́нник стои́т за столо́м.",
+   "satz_de": "Der Wachmann steht hinter dem Tisch.",
+   "hinweis": "за столо́м – hinter dem Tisch oder am Tisch (wo? → за + Instrumental, Endung -о́м)"
+  },
+  {
+   "id": "stul",
+   "ru": "стул",
+   "de": "der Stuhl",
+   "genus": "m",
+   "satz": "Стул стои́т у окна́.",
+   "satz_de": "Der Stuhl steht am Fenster.",
+   "hinweis": "у окна́ – am Fenster (у + Genitiv, Endung -а); Mehrzahl сту́лья"
+  },
+  {
+   "id": "monitor",
+   "ru": "монито́р",
+   "de": "der Bildschirm",
+   "genus": "m",
+   "satz": "Охра́нник смо́трит на монито́р.",
+   "satz_de": "Der Wachmann schaut auf den Bildschirm.",
+   "hinweis": "смотре́ть на + Akkusativ – auf etwas schauen"
+  },
+  {
+   "id": "telefon",
+   "ru": "телефо́н",
+   "de": "das Telefon",
+   "genus": "m",
+   "satz": "На столе́ стои́т кра́сный телефо́н.",
+   "satz_de": "Auf dem Tisch steht ein rotes Telefon.",
+   "hinweis": "на столе́ – auf dem Tisch (wo? → Präpositiv, Endung -е)"
+  },
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die Lampe",
+   "genus": "f",
+   "satz": "Ла́мпа гори́т.",
+   "satz_de": "Die Lampe brennt.",
+   "hinweis": "горе́ть – brennen, leuchten"
+  },
+  {
+   "id": "rastenie",
+   "ru": "расте́ние",
+   "de": "die Pflanze",
+   "genus": "n",
+   "satz": "Расте́ние на́до полива́ть.",
+   "satz_de": "Die Pflanze muss man gießen.",
+   "hinweis": "sächlich auf -ие; на́до + Infinitiv – man muss; расте́ние ist hier Akkusativ (was gießt man?) und sieht aus wie der Nominativ"
+  },
+  {
+   "id": "urna",
+   "ru": "у́рна",
+   "de": "der Abfalleimer",
+   "genus": "f",
+   "satz": "Бро́сьте бума́гу в у́рну.",
+   "satz_de": "Werfen Sie das Papier in den Abfalleimer.",
+   "hinweis": "в у́рну – wohin? → в + Akkusativ, -а wird zu -у; у́рна steht an öffentlichen Orten, zu Hause heißt es ведро́"
+  },
+  {
+   "id": "parta",
+   "ru": "па́рта",
+   "de": "die Schulbank (Sitzbank mit Schreibpult)",
+   "genus": "f",
+   "satz": "Уче́бник лежи́т на па́рте.",
+   "satz_de": "Das Lehrbuch liegt auf der Schulbank.",
+   "hinweis": "на па́рте – auf der Schulbank (wo? → Präpositiv, Endung -е); nicht verwechseln: па́ртия – die Partei"
+  },
+  {
+   "id": "uchebnik",
+   "ru": "уче́бник",
+   "de": "das Lehrbuch",
+   "genus": "m",
+   "satz": "Откро́йте уче́бник!",
+   "satz_de": "Schlagen Sie das Lehrbuch auf!",
+   "hinweis": "уче́бник – Akkusativ (was?), unbelebt, darum wie der Nominativ; откры́ть – öffnen, aufschlagen"
+  },
+  {
+   "id": "stupenka",
+   "ru": "ступе́нька",
+   "de": "die Stufe",
+   "genus": "f",
+   "satz": "Осторо́жно, ступе́нька!",
+   "satz_de": "Vorsicht, Stufe!",
+   "hinweis": "Mehrzahl ступе́ньки; die ganze Treppe heißt ле́стница"
+  },
+  {
+   "id": "mel",
+   "ru": "мел",
+   "de": "die Kreide",
+   "genus": "m",
+   "satz": "Профе́ссор пи́шет ме́лом.",
+   "satz_de": "Der Professor schreibt mit Kreide.",
+   "hinweis": "ме́лом – Instrumental ohne Präposition (womit?), Endung -ом"
+  },
+  {
+   "id": "gubka",
+   "ru": "гу́бка",
+   "de": "der Schwamm",
+   "genus": "f",
+   "satz": "Гу́бка лежи́т у доски́.",
+   "satz_de": "Der Schwamm liegt an der Tafel.",
+   "hinweis": "у доски́ – an der Tafel (у + Genitiv, Endung -и́)"
+  },
+  {
+   "id": "tablitsa",
+   "ru": "табли́ца Менделе́ева",
+   "de": "das Periodensystem",
+   "genus": "f",
+   "satz": "На стене́ виси́т табли́ца Менделе́ева.",
+   "satz_de": "An der Wand hängt das Periodensystem.",
+   "hinweis": "wörtlich „Mendelejews Tabelle“; Менделе́ева – Genitiv (wessen?), Endung -а. Dmitri Mendelejew stellte sie 1869 auf."
+  },
+  {
+   "id": "globus",
+   "ru": "гло́бус",
+   "de": "der Globus",
+   "genus": "m",
+   "satz": "Гло́бус стои́т на шкафу́.",
+   "satz_de": "Der Globus steht auf dem Schrank.",
+   "hinweis": "на шкафу́ – auf dem Schrank (wo? → Präpositiv, hier mit der Sonderendung -у́)"
+  },
+  {
+   "id": "shkaf",
+   "ru": "шкаф",
+   "de": "der Schrank",
+   "genus": "m",
+   "satz": "Кни́ги лежа́т в шкафу́.",
+   "satz_de": "Die Bücher liegen im Schrank.",
+   "hinweis": "в шкафу́ – im Schrank (wo? → Präpositiv mit Sonderendung -у́)"
+  },
+  {
+   "id": "noutbuk",
+   "ru": "ноутбу́к",
+   "de": "der Laptop",
+   "genus": "m",
+   "satz": "Ноутбу́к стои́т на столе́.",
+   "satz_de": "Der Laptop steht auf dem Tisch.",
+   "hinweis": "на столе́ – auf dem Tisch (wo? → Präpositiv, Endung -е)"
+  },
+  {
+   "id": "stakan",
+   "ru": "стака́н",
+   "de": "das Glas",
+   "genus": "m",
+   "satz": "В стака́не вода́.",
+   "satz_de": "Im Glas ist Wasser.",
+   "hinweis": "в стака́не – im Glas (wo? → Präpositiv, Endung -е); „ist“ fällt im Russischen weg"
+  },
+  {
+   "id": "ryukzak",
+   "ru": "рюкза́к",
+   "de": "der Rucksack",
+   "genus": "m",
+   "satz": "Чей э́то рюкза́к?",
+   "satz_de": "Wem gehört dieser Rucksack?",
+   "hinweis": "чей – wessen? (männlich; weiblich чья, sächlich чьё); wörtlich „Wessen Rucksack ist das?“"
   }
  ],
  "etagen": {
-  "haus": "высо́тка",
+  "haus": "МГУ",
   "stockwerke": 12,
-  "bewohner": [
+  "verb": "нахо́дится",
+  "verb_de": "ist",
+  "ziele": [
    {
-    "ru": "Ба́бушка",
-    "de": "Oma"
+    "n": 2,
+    "schild": "Библиотека",
+    "schild_de": "Die Bibliothek",
+    "zeichen": "📚",
+    "farbe": "#7a3b32",
+    "ru": "Библиоте́ка",
+    "de": "Die Bibliothek"
    },
    {
-    "ru": "Дя́дя Ва́ня",
-    "de": "Onkel Wanja"
+    "n": 3,
+    "schild": "Столовая",
+    "schild_de": "Die Mensa",
+    "zeichen": "🍲",
+    "farbe": "#3d7a3a",
+    "ru": "Столо́вая",
+    "de": "Die Mensa"
    },
    {
-    "ru": "Тётя Ма́ша",
-    "de": "Tante Mascha"
+    "n": 4,
+    "schild": "Филологический факультет",
+    "schild_de": "Die Philologische Fakultät",
+    "zeichen": "✒️",
+    "farbe": "#5b3f8c",
+    "ru": "Филологи́ческий факульте́т",
+    "de": "Die Philologische Fakultät"
    },
    {
-    "ru": "Мой друг Макси́м",
-    "de": "Mein Freund Maxim"
+    "n": 5,
+    "schild": "Исторический факультет",
+    "schild_de": "Die Historische Fakultät",
+    "zeichen": "🏺",
+    "farbe": "#8a5a2a",
+    "ru": "Истори́ческий факульте́т",
+    "de": "Die Historische Fakultät"
    },
    {
-    "ru": "Сосе́дка",
-    "de": "Die Nachbarin"
+    "n": 6,
+    "schild": "Химический факультет",
+    "schild_de": "Die Chemische Fakultät",
+    "zeichen": "⚗️",
+    "farbe": "#1f7a78",
+    "ru": "Хими́ческий факульте́т",
+    "de": "Die Chemische Fakultät"
+   },
+   {
+    "n": 7,
+    "schild": "Физический факультет",
+    "schild_de": "Die Physikalische Fakultät",
+    "zeichen": "⚛️",
+    "farbe": "#2c5f9c",
+    "ru": "Физи́ческий факульте́т",
+    "de": "Die Physikalische Fakultät"
+   },
+   {
+    "n": 8,
+    "schild": "Биологический факультет",
+    "schild_de": "Die Biologische Fakultät",
+    "zeichen": "🌿",
+    "farbe": "#4a7a2c",
+    "ru": "Биологи́ческий факульте́т",
+    "de": "Die Biologische Fakultät"
+   },
+   {
+    "n": 9,
+    "schild": "Математический факультет",
+    "schild_de": "Die Mathematische Fakultät",
+    "zeichen": "📐",
+    "farbe": "#30407a",
+    "ru": "Математи́ческий факульте́т",
+    "de": "Die Mathematische Fakultät"
+   },
+   {
+    "n": 10,
+    "schild": "Географический факультет",
+    "schild_de": "Die Geografische Fakultät",
+    "zeichen": "🌍",
+    "farbe": "#2f6f5a",
+    "ru": "Географи́ческий факульте́т",
+    "de": "Die Geografische Fakultät"
+   },
+   {
+    "n": 11,
+    "schild": "Деканат",
+    "schild_de": "Das Dekanat",
+    "zeichen": "🗂️",
+    "farbe": "#6a4a5a",
+    "ru": "Декана́т",
+    "de": "Das Dekanat"
+   },
+   {
+    "n": 12,
+    "schild": "Музей",
+    "schild_de": "Das Universitätsmuseum",
+    "zeichen": "🏛️",
+    "farbe": "#8c6a1e",
+    "ru": "Музе́й университе́та",
+    "de": "Das Universitätsmuseum"
    }
-  ]
+  ],
+  "falle": {
+   "frage": "Professor {name} arbeitet {ort}.",
+   "loesung": "Он рабо́тает",
+   "loesung_de": "Er arbeitet"
+  }
  }
 }

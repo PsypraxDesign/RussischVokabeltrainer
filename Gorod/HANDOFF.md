@@ -2,6 +2,20 @@
 
 **Stand 24.12.2026** – Roter Platz in 3D und beide Modeläden (Blender) neu gebaut, committet (Läden: `werkzeuge/mode_blender/`, `module/zhenskaya|muzhskaya/modell/`, `raum3d*.js` beider Läden, `static/raum3d_modell.js`, `backen.py`; Platz: `static/stadt3d_platz.js`, `static/stadt3d_worte.js`, `werkzeuge/stadt_bilder.js`, `werkzeuge/woerterbuch/teil_34.py`). Davor alles committet bis `bbe49e0`, vier Commits nicht gepusht.
 
+## Neu am 26.12.2026: Universität von innen
+Modul `module/vysotka/`: Foyer, Hörsaal, Aufzugkabine mit Etagenflur, alles aus Blender, three.js. Drei Stufen (Entdecken, Hören, Aufzug), 22 Wörter, 36 Drumherum.
+- Geprüft: Raster 81.600 Tipps, 0 ins Leere; Hinführen 22/22 und 36/36; Aufzug-Stufe eine ganze Runde; ohne 3D weiter das gezeichnete Hochhaus; GT 710 ohne Vsync 1,2–5,0 ms je Bild; Sprachlehrer-Agent.
+- Ton nicht angehört. Urteil des Nutzers offen.
+- Das alte Treppenhaus (Concierge, Briefkästen, Gegensprechanlage, Fußmatte, Haustür) ist damit aus der App; Wörter in Git (`git show HEAD:./module/vysotka/inhalt.json`), Kandidaten für das Wohnhaus.
+- **Godot verworfen** (Entscheidung des Nutzers nach Messung): gleiches Bild, 7,0–8,2 statt 1,9–3,4 ms, Öffnen 3–6,5 s statt 0,5–1,5 s, 38 MB. Das Programm bleibt auf Wunsch des Nutzers installiert, außerhalb des Projekts (`%LOCALAPPDATA%\Programs\Godot`, Vorlagen `%APPDATA%\Godot`).
+- Aufzug-Baustein: Antworten haben jetzt `de`, Hinweise beginnen mit der Übersetzung. Kleinigkeit offen: Karte `pod_instr` markiert „под окно́м горя́чая“ statt nur „под окно́м“.
+
+## Neu am 26.12.2026: Fernsehen – ganzer Satz erklärt, Klick hält an
+- Alle 81 Sätze Stück für Stück erklärt: `werkzeuge/gostinaya/erklaerungen.py` (Inhaltsskript prüft Vollständigkeit). Satz in der Liste antippen: vorlesen, anhalten; ▶ spielt weiter.
+- Ebenso Kino (107) und Schule (137), je von einem Sprachlehrer-Agenten geschrieben. Klick auf einen Satz hält überall an.
+- Alle übrigen Module: Der Kern erklärt automatisch den ganzen Satz aus Grammatikregeln und Wörterbuch (5.737 Sätze geprüft, Lücken nur bei Abkürzungen wie „ст. л.“ und Einzelbuchstaben). Bedeutungen kommen dort aus dem
+  Wörterbuch und können mehrdeutig sein („der Schalter; die Kasse“); wo das stört, eigene `teile` mitgeben.
+
 ## Erledigt (Aufbau jeweils in `CLAUDE.md`)
 - **Metro (24.12.):** Modul `module/metro/` statt der flachen Fahrt-Animation: 13 Stationen, zwei Strecken, Umsteigen. Dateien: `static/bausteine/metro.*`, `werkzeuge/metro*`, `metro_blender/`, `woerterbuch/teil_35.py`, Änderungen in `stadt3d.js`, `raum3d.js`, `raum3d_modell.js`, `kern.*`, `server.py`, `backen.py`, `grammatik_regeln.py`. Beide Strecken und die Nebenwege (Schneller, Anderes Ziel, Umsehen, Stufenwechsel, Bild-Modus, Eingang in der Stadt) im Browser durchgefahren; Der Zug steht beim Öffnen offen da: hineingehen, antippen oder Knopf im Raum → Abfahrt (Wunsch des Nutzers). Durchsagen auf den Bahnsteigen (`metro/durchsagen.py`, `woerterbuch/teil_36.py`; Wunsch des Nutzers), mit Lautsprecherklang (`static/lautsprecher.js`). Hinführen 35/35; richtiges Wort 95 %; Sprachlehrer-Agent. Ansagen mit Lautsprecherklang vom Nutzer bestätigt („funktioniert“).
 - **Roter Platz:** alle Bauten mit Relief, neue Figuren, Tauben, Bänke, Blumen; 41 Wörter antippbar; Bildzeit wie vorher (13–16 ms bei 1440×800 auf der GT 710). Urteil des Nutzers offen.

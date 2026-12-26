@@ -503,7 +503,23 @@
       "stimme": "weiblich",
       "ru": "До́брый ве́чер! Э́то прогно́з пого́ды.",
       "de": "Guten Abend! Das ist der Wetterbericht.",
-      "info": "„Прогно́з пого́ды“ = Wettervorhersage. „Пого́да“ (Wetter) steht immer im Singular."
+      "teile": [
+       {
+        "ru": "До́брый ве́чер",
+        "de": "Guten Abend",
+        "erkl": "fester Gruß; ве́чер ist männlich, darum до́брый"
+       },
+       {
+        "ru": "Э́то",
+        "de": "das ist",
+        "erkl": "ein Wort für „ist“ braucht das Russische hier nicht"
+       },
+       {
+        "ru": "прогно́з пого́ды",
+        "de": "der Wetterbericht",
+        "erkl": "wörtlich „Prognose des Wetters“: пого́ды ist Genitiv (wessen?) von пого́да"
+       }
+      ]
      },
      {
       "id": "sputnik",
@@ -514,7 +530,23 @@
       "stimme": "weiblich",
       "ru": "Смотри́те: над Росси́ей мно́го облако́в.",
       "de": "Schauen Sie: Über Russland sind viele Wolken.",
-      "info": "„Мно́го“ verlangt den Genitiv Plural: мно́го облако́в (viele Wolken). „Над“ + Instrumental: над Росси́ей."
+      "teile": [
+       {
+        "ru": "Смотри́те",
+        "de": "schauen Sie",
+        "erkl": "Aufforderung an „Sie“ oder „ihr“, von смотре́ть"
+       },
+       {
+        "ru": "над Росси́ей",
+        "de": "über Russland",
+        "erkl": "Instrumental, denn над = „über“ (wo?): Росси́я → Росси́ей"
+       },
+       {
+        "ru": "мно́го облако́в",
+        "de": "viele Wolken",
+        "erkl": "Genitiv Plural, denn so verlangt es мно́го: о́блако → облако́в"
+       }
+      ]
      },
      {
       "id": "moskva",
@@ -526,7 +558,28 @@
       "stimme": "weiblich",
       "ru": "Сего́дня в Москве́ идёт снег: ми́нус пять гра́дусов.",
       "de": "Heute schneit es in Moskau: minus fünf Grad.",
-      "info": "Nach 5 bis 20 steht „гра́дусов“ (Genitiv Plural). „В“ + Präpositiv: в Москве́ (wo?). „Идёт снег“ = es schneit (wörtlich: Schnee geht)."
+      "teile": [
+       {
+        "ru": "Сего́дня",
+        "de": "heute",
+        "erkl": "gesprochen „сево́дня“"
+       },
+       {
+        "ru": "в Москве́",
+        "de": "in Moskau",
+        "erkl": "Präpositiv, denn wo?: Москва́ → в Москве́"
+       },
+       {
+        "ru": "идёт снег",
+        "de": "es schneit",
+        "erkl": "wörtlich „Schnee geht“; снег ist das Subjekt"
+       },
+       {
+        "ru": "ми́нус пять гра́дусов",
+        "de": "minus fünf Grad",
+        "erkl": "nach 5 bis 20 steht der Genitiv Plural: гра́дусов"
+       }
+      ]
      },
      {
       "id": "piter",
@@ -538,7 +591,28 @@
       "stimme": "weiblich",
       "ru": "В Санкт-Петербу́рге идёт дождь. Там плюс два гра́дуса.",
       "de": "In Sankt Petersburg regnet es. Dort sind es plus zwei Grad.",
-      "info": "Nach 2, 3, 4 steht „гра́дуса“ (Genitiv Singular): два гра́дуса. „Идёт дождь“ = es regnet."
+      "teile": [
+       {
+        "ru": "В Санкт-Петербу́рге",
+        "de": "in Sankt Petersburg",
+        "erkl": "Präpositiv, denn wo?: Endung -е; Санкт bleibt gleich"
+       },
+       {
+        "ru": "идёт дождь",
+        "de": "es regnet",
+        "erkl": "wörtlich „Regen geht“"
+       },
+       {
+        "ru": "Там",
+        "de": "dort",
+        "erkl": "Ort (wo?)"
+       },
+       {
+        "ru": "плюс два гра́дуса",
+        "de": "plus zwei Grad",
+        "erkl": "nach 2, 3, 4 steht der Genitiv Singular: гра́дуса"
+       }
+      ]
      },
      {
       "id": "sochi",
@@ -550,7 +624,28 @@
       "stimme": "weiblich",
       "ru": "А в Со́чи со́лнце! Плюс двена́дцать гра́дусов.",
       "de": "Und in Sotschi scheint die Sonne! Plus zwölf Grad.",
-      "info": "„Со́чи“ wird nicht dekliniert: в Со́чи. Zwölf ist eine „Teen“-Zahl: wie bei 5–20 steht „гра́дусов“."
+      "teile": [
+       {
+        "ru": "А",
+        "de": "und, dagegen",
+        "erkl": "stellt gegenüber: dort Regen, hier Sonne"
+       },
+       {
+        "ru": "в Со́чи",
+        "de": "in Sotschi",
+        "erkl": "Präpositiv, denn wo?; Со́чи ändert seine Form nie"
+       },
+       {
+        "ru": "со́лнце",
+        "de": "Sonne",
+        "erkl": "Nominativ; „scheint“ lässt man weg. Das л spricht man nicht: „со́нце“"
+       },
+       {
+        "ru": "Плюс двена́дцать гра́дусов",
+        "de": "plus zwölf Grad",
+        "erkl": "nach 5 bis 20 steht der Genitiv Plural: гра́дусов"
+       }
+      ]
      },
      {
       "id": "novosibirsk",
@@ -562,7 +657,23 @@
       "stimme": "weiblich",
       "ru": "В Новосиби́рске о́чень хо́лодно: ми́нус два́дцать пять гра́дусов.",
       "de": "In Nowosibirsk ist es sehr kalt: minus fünfundzwanzig Grad.",
-      "info": "„Хо́лодно“ = es ist kalt (ohne Subjekt). Bei 25 entscheidet die letzte Zahl: пять → „гра́дусов“."
+      "teile": [
+       {
+        "ru": "В Новосиби́рске",
+        "de": "in Nowosibirsk",
+        "erkl": "Präpositiv, denn wo?: Endung -е"
+       },
+       {
+        "ru": "о́чень хо́лодно",
+        "de": "es ist sehr kalt",
+        "erkl": "хо́лодно steht allein, ohne „es ist“; о́чень = sehr"
+       },
+       {
+        "ru": "ми́нус два́дцать пять гра́дусов",
+        "de": "minus fünfundzwanzig Grad",
+        "erkl": "die letzte Zahl entscheidet: nach пять steht гра́дусов (Genitiv Plural)"
+       }
+      ]
      },
      {
       "id": "vladivostok",
@@ -574,7 +685,28 @@
       "stimme": "weiblich",
       "ru": "Во Владивосто́ке ду́ет си́льный ве́тер. Ми́нус де́вять гра́дусов.",
       "de": "In Wladiwostok weht ein starker Wind. Minus neun Grad.",
-      "info": "„В“ wird vor „Вл-“ zu „во“: во Владивосто́ке. „Ду́ет ве́тер“ = der Wind weht."
+      "teile": [
+       {
+        "ru": "Во Владивосто́ке",
+        "de": "in Wladiwostok",
+        "erkl": "Präpositiv, denn wo?; vor „Вл-“ wird в zu во"
+       },
+       {
+        "ru": "ду́ет",
+        "de": "es weht",
+        "erkl": "„er weht“, von дуть (wehen)"
+       },
+       {
+        "ru": "си́льный ве́тер",
+        "de": "ein starker Wind",
+        "erkl": "Nominativ, das Subjekt; ве́тер ist männlich, darum си́льный"
+       },
+       {
+        "ru": "Ми́нус де́вять гра́дусов",
+        "de": "minus neun Grad",
+        "erkl": "nach 5 bis 20 steht der Genitiv Plural: гра́дусов"
+       }
+      ]
      },
      {
       "id": "zavtra",
@@ -585,7 +717,33 @@
       "stimme": "weiblich",
       "ru": "А за́втра в Москве́ бу́дет со́лнечно: ми́нус три гра́дуса.",
       "de": "Und morgen wird es in Moskau sonnig: minus drei Grad.",
-      "info": "„Бу́дет“ = es wird sein (Zukunft von быть). „Сего́дня“ = heute, „за́втра“ = morgen."
+      "teile": [
+       {
+        "ru": "А",
+        "de": "und, dagegen",
+        "erkl": "stellt „morgen“ dem „heute“ gegenüber"
+       },
+       {
+        "ru": "за́втра",
+        "de": "morgen",
+        "erkl": "Zeitangabe (wann?)"
+       },
+       {
+        "ru": "в Москве́",
+        "de": "in Moskau",
+        "erkl": "Präpositiv, denn wo?: Москва́ → в Москве́"
+       },
+       {
+        "ru": "бу́дет со́лнечно",
+        "de": "wird es sonnig sein",
+        "erkl": "бу́дет ist die Zukunft von быть (sein); со́лнечно = sonnig"
+       },
+       {
+        "ru": "ми́нус три гра́дуса",
+        "de": "minus drei Grad",
+        "erkl": "nach 2, 3, 4 steht der Genitiv Singular: гра́дуса"
+       }
+      ]
      },
      {
       "id": "zont",
@@ -597,7 +755,28 @@
       "stimme": "weiblich",
       "ru": "Но на вся́кий слу́чай возьми́те зонт!",
       "de": "Aber nehmen Sie sicherheitshalber einen Schirm mit!",
-      "info": "„Возьми́те“ ist der höfliche Imperativ von взять (nehmen, vollendet zu брать). „На вся́кий слу́чай“ = für alle Fälle."
+      "teile": [
+       {
+        "ru": "Но",
+        "de": "aber",
+        "erkl": "leitet den Gegensatz ein"
+       },
+       {
+        "ru": "на вся́кий слу́чай",
+        "de": "sicherheitshalber, für alle Fälle",
+        "erkl": "feste Wendung, wörtlich „für jeden Fall“"
+       },
+       {
+        "ru": "возьми́те",
+        "de": "nehmen Sie (mit)",
+        "erkl": "höfliche Aufforderung von взять (nehmen)"
+       },
+       {
+        "ru": "зонт",
+        "de": "einen Schirm",
+        "erkl": "Akkusativ, denn wen oder was?; bei Dingen (männlich) wie der Nominativ"
+       }
+      ]
      },
      {
       "id": "oy",
@@ -609,7 +788,23 @@
       "stimme": "weiblich",
       "ru": "Ой! В сту́дии идёт дождь!",
       "de": "Oh! Im Studio regnet es!",
-      "info": "Derselbe Satz wie bei den Städten: идёт дождь – nur diesmal „в сту́дии“ (im Studio)."
+      "teile": [
+       {
+        "ru": "Ой",
+        "de": "oh!",
+        "erkl": "Ausruf der Überraschung"
+       },
+       {
+        "ru": "В сту́дии",
+        "de": "im Studio",
+        "erkl": "Präpositiv, denn wo?: Wörter auf -ия enden auf -ии (сту́дия → в сту́дии)"
+       },
+       {
+        "ru": "идёт дождь",
+        "de": "es regnet",
+        "erkl": "wörtlich „Regen geht“"
+       }
+      ]
      },
      {
       "id": "sasha",
@@ -621,7 +816,23 @@
       "stimme": "maennlich",
       "ru": "Извини́те, я полива́ю цветы́!",
       "de": "Entschuldigung, ich gieße die Blumen!",
-      "info": "„Извини́те“ = Entschuldigung (höflich). „Полива́ть“ = gießen, „цветы́“ = Blumen (Plural)."
+      "teile": [
+       {
+        "ru": "Извини́те",
+        "de": "Entschuldigung",
+        "erkl": "wörtlich „entschuldigen Sie“, höflich"
+       },
+       {
+        "ru": "я полива́ю",
+        "de": "ich gieße (gerade)",
+        "erkl": "von полива́ть; unvollendet, denn es passiert gerade"
+       },
+       {
+        "ru": "цветы́",
+        "de": "die Blumen",
+        "erkl": "Akkusativ Plural, denn wen oder was?; Einzahl: цвето́к"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -724,7 +935,23 @@
       "stimme": "maennlich",
       "ru": "До́брый ве́чер! Э́то «Но́вости».",
       "de": "Guten Abend! Das sind die Nachrichten.",
-      "info": "„Но́вости“ (Nachrichten) gibt es nur im Plural: э́ти но́вости. Die Anführungszeichen « » sind die russischen."
+      "teile": [
+       {
+        "ru": "До́брый ве́чер",
+        "de": "Guten Abend",
+        "erkl": "fester Gruß; ве́чер ist männlich, darum до́брый"
+       },
+       {
+        "ru": "Э́то",
+        "de": "das sind",
+        "erkl": "э́то bleibt auch bei Mehrzahl gleich, „sind“ entfällt"
+       },
+       {
+        "ru": "Но́вости",
+        "de": "die Nachrichten",
+        "erkl": "Nominativ Plural; die Einzahl но́вость heißt „Neuigkeit“"
+       }
+      ]
      },
      {
       "id": "park0",
@@ -736,7 +963,28 @@
       "stimme": "weiblich",
       "ru": "Сего́дня в го́роде откры́ли но́вый парк.",
       "de": "Heute hat man in der Stadt einen neuen Park eröffnet.",
-      "info": "„Откры́ли“ ohne Subjekt (3. Person Plural) heißt „man hat eröffnet“. „В го́роде“: Präpositiv, wo?"
+      "teile": [
+       {
+        "ru": "Сего́дня",
+        "de": "heute",
+        "erkl": "gesprochen „сево́дня“"
+       },
+       {
+        "ru": "в го́роде",
+        "de": "in der Stadt",
+        "erkl": "Präpositiv, denn wo?: го́род → в го́роде"
+       },
+       {
+        "ru": "откры́ли",
+        "de": "hat man eröffnet",
+        "erkl": "„sie“-Form ohne Subjekt = „man“; vollendet, von откры́ть"
+       },
+       {
+        "ru": "но́вый парк",
+        "de": "einen neuen Park",
+        "erkl": "Akkusativ, denn wen oder was?; bei Dingen (männlich) wie der Nominativ"
+       }
+      ]
      },
      {
       "id": "park1",
@@ -747,7 +995,28 @@
       "stimme": "weiblich",
       "ru": "Я здесь, в но́вом па́рке. Пе́рвые го́сти — у́тки!",
       "de": "Ich bin hier im neuen Park. Die ersten Gäste sind Enten!",
-      "info": "„В па́рке“: Präpositiv auf -е, denn wo? Die Betonung bleibt auf парк-. „Го́сти“ = Gäste (Plural von гость)."
+      "teile": [
+       {
+        "ru": "Я здесь",
+        "de": "ich bin hier",
+        "erkl": "„bin“ entfällt im Russischen"
+       },
+       {
+        "ru": "в но́вом па́рке",
+        "de": "im neuen Park",
+        "erkl": "Präpositiv, denn wo?: но́вый парк → в но́вом па́рке"
+       },
+       {
+        "ru": "Пе́рвые го́сти",
+        "de": "die ersten Gäste",
+        "erkl": "Nominativ Plural; Einzahl: гость (Gast)"
+       },
+       {
+        "ru": "у́тки",
+        "de": "sind Enten",
+        "erkl": "der Gedankenstrich steht für „sind“; Einzahl: у́тка"
+       }
+      ]
      },
      {
       "id": "metro1",
@@ -759,7 +1028,28 @@
       "stimme": "weiblich",
       "ru": "Кот Бори́с сам пое́хал на метро́.",
       "de": "Kater Boris ist ganz allein mit der Metro gefahren.",
-      "info": "„Пое́хал“ = losgefahren (vollendeter Aspekt). „На метро́“: das Wort метро́ wird nicht dekliniert. „Сам“ = selbst, allein."
+      "teile": [
+       {
+        "ru": "Кот Бори́с",
+        "de": "Kater Boris",
+        "erkl": "Nominativ, das Subjekt (wer?)"
+       },
+       {
+        "ru": "сам",
+        "de": "selbst, ganz allein",
+        "erkl": "männliche Form, denn кот ist männlich"
+       },
+       {
+        "ru": "пое́хал",
+        "de": "ist (los)gefahren",
+        "erkl": "vollendet, von пое́хать; männliche Vergangenheit"
+       },
+       {
+        "ru": "на метро́",
+        "de": "mit der Metro",
+        "erkl": "Präpositiv, denn на + Fahrzeug = womit fährt man?; метро́ ändert seine Form nie"
+       }
+      ]
      },
      {
       "id": "metro2",
@@ -771,7 +1061,28 @@
       "stimme": "weiblich",
       "ru": "Он сиде́л у окна́. Лю́ди смотре́ли на него́.",
       "de": "Er saß am Fenster. Die Leute sahen ihn an.",
-      "info": "„У окна́“ = am Fenster (у + Genitiv). „На него́“: смотре́ть на + Akkusativ; nach Präposition bekommt он ein н-: на него́."
+      "teile": [
+       {
+        "ru": "Он сиде́л",
+        "de": "er saß",
+        "erkl": "unvollendet: ein Zustand, der andauerte; von сиде́ть"
+       },
+       {
+        "ru": "у окна́",
+        "de": "am Fenster",
+        "erkl": "Genitiv, denn so verlangt es у (bei, an): окно́ → у окна́"
+       },
+       {
+        "ru": "Лю́ди",
+        "de": "die Leute",
+        "erkl": "Nominativ Plural; die Einzahl heißt челове́к"
+       },
+       {
+        "ru": "смотре́ли на него́",
+        "de": "sahen ihn an",
+        "erkl": "смотре́ть на + Akkusativ = ansehen; nach einer Präposition bekommt его́ ein н-: на него́, gesprochen „нево́“"
+       }
+      ]
      },
      {
       "id": "hozyayka",
@@ -783,7 +1094,28 @@
       "stimme": "maennlich",
       "ru": "Хозя́йка ждала́ его́ на ста́нции с ры́бой.",
       "de": "Sein Frauchen wartete an der Station mit einem Fisch auf ihn.",
-      "info": "„С ры́бой“ = mit (einem) Fisch: с + Instrumental. „Ждать“ + Genitiv oder Akkusativ: ждала́ его́ = sie wartete auf ihn."
+      "teile": [
+       {
+        "ru": "Хозя́йка",
+        "de": "sein Frauchen",
+        "erkl": "„die Besitzerin“ des Katers; Nominativ (wer?)"
+       },
+       {
+        "ru": "ждала́ его́",
+        "de": "wartete auf ihn",
+        "erkl": "ждать steht ohne Präposition mit Akkusativ: ждала́ (wen?) его́, gesprochen „ево́“"
+       },
+       {
+        "ru": "на ста́нции",
+        "de": "an der Station",
+        "erkl": "Präpositiv, denn wo?: ста́нция → на ста́нции"
+       },
+       {
+        "ru": "с ры́бой",
+        "de": "mit einem Fisch",
+        "erkl": "Instrumental, denn с = „mit“: ры́ба → с ры́бой"
+       }
+      ]
      },
      {
       "id": "blin1",
@@ -795,7 +1127,29 @@
       "stimme": "maennlich",
       "ru": "На ры́нке испекли́ са́мую большу́ю го́ру блино́в.",
       "de": "Auf dem Markt hat man den größten Berg Bliny gebacken.",
-      "info": "„Са́мый большо́й“ = der größte (Superlativ mit са́мый). „Гора́ блино́в“: блино́в ist Genitiv Plural, wie „ein Berg von Bliny“. Блины́ (Bliny) sind dünne Pfannkuchen."
+      "teile": [
+       {
+        "ru": "На ры́нке",
+        "de": "auf dem Markt",
+        "erkl": "Präpositiv, denn wo?: ры́нок → на ры́нке (das о fällt weg)"
+       },
+       {
+        "ru": "испекли́",
+        "de": "hat man gebacken",
+        "erkl": "„sie“-Form ohne Subjekt = „man“; vollendet, von испе́чь"
+       },
+       {
+        "ru": "са́мую большу́ю го́ру",
+        "de": "den größten Berg",
+        "erkl": "Akkusativ, denn wen oder was?: гора́ → го́ру; са́мый + Adjektiv = „der … ste“"
+       },
+       {
+        "ru": "блино́в",
+        "de": "(von) Bliny",
+        "erkl": "Genitiv Plural, denn ein Berg wovon?: блин → блино́в"
+       }
+      ],
+      "info": "Блины́ sind dünne Pfannkuchen."
      },
      {
       "id": "blin2",
@@ -807,7 +1161,33 @@
       "stimme": "maennlich",
       "ru": "Три ты́сячи блино́в — и всё съе́ли за час!",
       "de": "Dreitausend Bliny – und alles wurde in einer Stunde aufgegessen!",
-      "info": "Nach „три ты́сячи“ steht der Genitiv Plural: блино́в. „Съе́ли за час“ = in einer Stunde aufgegessen (Zeitdauer mit за)."
+      "teile": [
+       {
+        "ru": "Три ты́сячи",
+        "de": "dreitausend",
+        "erkl": "nach три steht der Genitiv Singular: ты́сяча → ты́сячи"
+       },
+       {
+        "ru": "блино́в",
+        "de": "Bliny",
+        "erkl": "Genitiv Plural, denn so verlangt es ты́сяча: блин → блино́в"
+       },
+       {
+        "ru": "и всё",
+        "de": "und alles",
+        "erkl": "всё = alles"
+       },
+       {
+        "ru": "съе́ли",
+        "de": "hat man aufgegessen",
+        "erkl": "„sie“-Form ohne Subjekt = „man“; vollendet, von съесть"
+       },
+       {
+        "ru": "за час",
+        "de": "in einer Stunde",
+        "erkl": "за + Akkusativ: so lange hat es gedauert, bis es fertig war"
+       }
+      ]
      },
      {
       "id": "lebed1",
@@ -819,7 +1199,28 @@
       "stimme": "weiblich",
       "ru": "Внима́ние! На доро́ге стои́т бе́лый ле́бедь.",
       "de": "Achtung! Auf der Straße steht ein weißer Schwan.",
-      "info": "„Стои́т“ heißt „steht“ (aufrecht). „На доро́ге“: Präpositiv, wo? „Ле́бедь“ ist männlich, deshalb бе́лый."
+      "teile": [
+       {
+        "ru": "Внима́ние",
+        "de": "Achtung",
+        "erkl": "wörtlich „Aufmerksamkeit“"
+       },
+       {
+        "ru": "На доро́ге",
+        "de": "auf der Straße",
+        "erkl": "Präpositiv, denn wo?: доро́га → на доро́ге"
+       },
+       {
+        "ru": "стои́т",
+        "de": "steht",
+        "erkl": "„er steht“, von стоя́ть"
+       },
+       {
+        "ru": "бе́лый ле́бедь",
+        "de": "ein weißer Schwan",
+        "erkl": "Nominativ, das Subjekt; ле́бедь ist männlich, darum бе́лый"
+       }
+      ]
      },
      {
       "id": "lebed2",
@@ -831,7 +1232,28 @@
       "stimme": "weiblich",
       "ru": "Маши́ны ждут: ле́бедь не хо́чет уходи́ть!",
       "de": "Die Autos warten: Der Schwan will nicht weggehen!",
-      "info": "„Маши́ны ждут“ = die Autos warten (3. Person Plural von ждать). „Не хо́чет уходи́ть“: nach хоте́ть steht der Infinitiv."
+      "teile": [
+       {
+        "ru": "Маши́ны",
+        "de": "die Autos",
+        "erkl": "Nominativ Plural von маши́на"
+       },
+       {
+        "ru": "ждут",
+        "de": "warten",
+        "erkl": "„sie warten“, von ждать"
+       },
+       {
+        "ru": "ле́бедь",
+        "de": "der Schwan",
+        "erkl": "Nominativ, das Subjekt des zweiten Teils"
+       },
+       {
+        "ru": "не хо́чет уходи́ть",
+        "de": "will nicht weggehen",
+        "erkl": "nach хоте́ть (wollen) steht der Infinitiv: уходи́ть"
+       }
+      ]
      },
      {
       "id": "final",
@@ -843,7 +1265,33 @@
       "stimme": "maennlich",
       "ru": "Ле́бедь уже́ ушёл домо́й. До за́втра!",
       "de": "Der Schwan ist schon nach Hause gegangen. Bis morgen!",
-      "info": "„Ушёл“ = ist weggegangen (vollendet). „Домо́й“ = nach Hause (wohin?), „до за́втра“ = bis morgen."
+      "teile": [
+       {
+        "ru": "Ле́бедь",
+        "de": "der Schwan",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "уже́",
+        "de": "schon",
+        "erkl": "Zeitangabe"
+       },
+       {
+        "ru": "ушёл",
+        "de": "ist weggegangen",
+        "erkl": "vollendet, von уйти́; männliche Vergangenheit (eine Frau: ушла́)"
+       },
+       {
+        "ru": "домо́й",
+        "de": "nach Hause",
+        "erkl": "wohin?; „zu Hause“ (wo?) heißt до́ма"
+       },
+       {
+        "ru": "До за́втра",
+        "de": "bis morgen",
+        "erkl": "Abschiedsgruß: до = „bis“"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -946,7 +1394,24 @@
       "stimme": "maennlich",
       "ru": "Хо́чется пить? Пей квас «Бульк»!",
       "de": "Hast du Durst? Trink Kwass „Bulk“!",
-      "info": "„Хо́чется пить“ = man hat Durst (wörtlich: es wünscht sich zu trinken). „Пей!“ ist der Imperativ von пить. Kwass ist ein Getränk aus Brot."
+      "teile": [
+       {
+        "ru": "Хо́чется пить",
+        "de": "hast du Durst?",
+        "erkl": "wörtlich „es möchte sich trinken“, ohne Person; пить = trinken"
+       },
+       {
+        "ru": "Пей",
+        "de": "trink!",
+        "erkl": "Aufforderung an „du“, von пить"
+       },
+       {
+        "ru": "квас «Бульк»",
+        "de": "Kwass „Bulk“",
+        "erkl": "Akkusativ, denn wen oder was?; „бульк“ klingt wie unser „Gluck“"
+       }
+      ],
+      "info": "Kwass ist ein Getränk aus Brot."
      },
      {
       "id": "kvas2",
@@ -958,7 +1423,23 @@
       "stimme": "maennlich",
       "ru": "Он вкусне́е лимона́да и холодне́е зимы́!",
       "de": "Er ist leckerer als Limonade und kälter als der Winter!",
-      "info": "Der Komparativ endet meist auf -ее: вку́сный → вкусне́е, холо́дный → холодне́е. Das Verglichene steht im Genitiv: лимона́да, зимы́."
+      "teile": [
+       {
+        "ru": "Он",
+        "de": "er",
+        "erkl": "der Kwass: квас ist männlich"
+       },
+       {
+        "ru": "вкусне́е лимона́да",
+        "de": "leckerer als Limonade",
+        "erkl": "вку́сный → вкусне́е; womit man vergleicht, steht im Genitiv: лимона́да"
+       },
+       {
+        "ru": "и холодне́е зимы́",
+        "de": "und kälter als der Winter",
+        "erkl": "холо́дный → холодне́е; Genitiv: зима́ → зимы́"
+       }
+      ]
      },
      {
       "id": "akciya1",
@@ -969,7 +1450,23 @@
       "stimme": "maennlich",
       "ru": "То́лько сего́дня втора́я буты́лка беспла́тно!",
       "de": "Nur heute ist die zweite Flasche gratis!",
-      "info": "„То́лько сего́дня“ = nur heute, ein Klassiker der Werbung. „Беспла́тно“ = kostenlos. „Втора́я“ ist weiblich, weil буты́лка weiblich ist."
+      "teile": [
+       {
+        "ru": "То́лько сего́дня",
+        "de": "nur heute",
+        "erkl": "то́лько = nur; сего́дня spricht man „сево́дня“"
+       },
+       {
+        "ru": "втора́я буты́лка",
+        "de": "die zweite Flasche",
+        "erkl": "Nominativ, das Subjekt; буты́лка ist weiblich, darum втора́я"
+       },
+       {
+        "ru": "беспла́тно",
+        "de": "(ist) kostenlos",
+        "erkl": "„ist“ entfällt"
+       }
+      ]
      },
      {
       "id": "pyatno1",
@@ -981,7 +1478,18 @@
       "stimme": "maennlich",
       "ru": "Ой, како́е огро́мное пятно́!",
       "de": "Oh, was für ein riesiger Fleck!",
-      "info": "„Пятно́“ (Fleck) ist sächlich, darum „како́е огро́мное“. „Ой!“ ist der Ausruf bei Schreck oder Schmerz."
+      "teile": [
+       {
+        "ru": "Ой",
+        "de": "oh!",
+        "erkl": "Ausruf des Schrecks"
+       },
+       {
+        "ru": "како́е огро́мное пятно́",
+        "de": "was für ein riesiger Fleck",
+        "erkl": "Ausruf mit како́й; пятно́ ist sächlich, darum како́е огро́мное"
+       }
+      ]
      },
      {
       "id": "pyatno2",
@@ -993,7 +1501,23 @@
       "stimme": "weiblich",
       "ru": "Не плачь! Бери́ порошо́к «Медве́дь»!",
       "de": "Weine nicht! Nimm das Pulver „Medwed“!",
-      "info": "Verneinter Imperativ mit imperfektivem Verb: не плачь! „Бери́“ ist der Imperativ von брать (nehmen). Медве́дь = der Bär."
+      "teile": [
+       {
+        "ru": "Не плачь",
+        "de": "weine nicht",
+        "erkl": "Verbot an „du“: не + unvollendetes Verb, von пла́кать"
+       },
+       {
+        "ru": "Бери́",
+        "de": "nimm",
+        "erkl": "Aufforderung an „du“, von брать"
+       },
+       {
+        "ru": "порошо́к «Медве́дь»",
+        "de": "das Waschpulver „Bär“",
+        "erkl": "Akkusativ, denn wen oder was?; медве́дь = Bär"
+       }
+      ]
      },
      {
       "id": "medved1",
@@ -1005,7 +1529,23 @@
       "stimme": "weiblich",
       "ru": "Он стира́ет быстре́е, чем ты ду́маешь!",
       "de": "Er wäscht schneller, als du denkst!",
-      "info": "Komparativ: бы́стро → быстре́е. Nach „чем“ steht ein ganzer Satz: чем ты ду́маешь = als du denkst."
+      "teile": [
+       {
+        "ru": "Он стира́ет",
+        "de": "er wäscht",
+        "erkl": "Wäsche waschen: стира́ть"
+       },
+       {
+        "ru": "быстре́е",
+        "de": "schneller",
+        "erkl": "Steigerung von бы́стро (schnell)"
+       },
+       {
+        "ru": "чем ты ду́маешь",
+        "de": "als du denkst",
+        "erkl": "чем = „als“ beim Vergleich, danach ein ganzer Satz; von ду́мать"
+       }
+      ]
      },
      {
       "id": "medved2",
@@ -1017,7 +1557,28 @@
       "stimme": "weiblich",
       "ru": "А кто стира́ет? Медве́дь, коне́чно!",
       "de": "Und wer wäscht? Der Bär, natürlich!",
-      "info": "„Кто“ (wer) steht mit dem Verb in der 3. Person Singular: кто стира́ет? „Коне́чно“ spricht man „коне́шно“."
+      "teile": [
+       {
+        "ru": "А кто",
+        "de": "und wer",
+        "erkl": "nach кто steht das Verb in der „er“-Form"
+       },
+       {
+        "ru": "стира́ет",
+        "de": "wäscht",
+        "erkl": "von стира́ть (Wäsche waschen)"
+       },
+       {
+        "ru": "Медве́дь",
+        "de": "der Bär",
+        "erkl": "Nominativ, denn wer?"
+       },
+       {
+        "ru": "коне́чно",
+        "de": "natürlich",
+        "erkl": "gesprochen „коне́шно“"
+       }
+      ]
      },
      {
       "id": "divan1",
@@ -1029,7 +1590,23 @@
       "stimme": "maennlich",
       "ru": "Ты уста́л? Купи́ дива́н «Лень».",
       "de": "Bist du müde? Kauf das Sofa „Faulheit“.",
-      "info": "„Купи́“ ist der Imperativ von купи́ть (kaufen). „Лень“ = Faulheit, Trägheit; das Wort ist weiblich."
+      "teile": [
+       {
+        "ru": "Ты уста́л",
+        "de": "bist du müde?",
+        "erkl": "wörtlich „bist du müde geworden“; zu einer Frau: ты уста́ла"
+       },
+       {
+        "ru": "Купи́",
+        "de": "kauf!",
+        "erkl": "Aufforderung an „du“, von купи́ть"
+       },
+       {
+        "ru": "дива́н «Лень»",
+        "de": "das Sofa „Faulheit“",
+        "erkl": "Akkusativ, denn wen oder was?; лень = Faulheit"
+       }
+      ]
      },
      {
       "id": "divan2",
@@ -1041,7 +1618,23 @@
       "stimme": "maennlich",
       "ru": "Он мя́гче о́блака и удо́бнее посте́ли.",
       "de": "Er ist weicher als eine Wolke und bequemer als ein Bett.",
-      "info": "Unregelmäßiger Komparativ: мя́гкий → мя́гче. Regelmäßig: удо́бный → удо́бнее. Danach der Genitiv: о́блака (von о́блако), посте́ли."
+      "teile": [
+       {
+        "ru": "Он",
+        "de": "es (das Sofa)",
+        "erkl": "дива́н ist männlich, darum он"
+       },
+       {
+        "ru": "мя́гче о́блака",
+        "de": "weicher als eine Wolke",
+        "erkl": "мя́гкий → мя́гче (unregelmäßig, gesprochen „мя́хче“); Vergleich im Genitiv: о́блако → о́блака"
+       },
+       {
+        "ru": "и удо́бнее посте́ли",
+        "de": "und bequemer als ein Bett",
+        "erkl": "удо́бный → удо́бнее; Genitiv: посте́ль → посте́ли"
+       }
+      ]
      },
      {
       "id": "dostavka1",
@@ -1052,7 +1645,28 @@
       "stimme": "maennlich",
       "ru": "Доста́вка за́втра. Сего́дня нам лень.",
       "de": "Lieferung morgen. Heute haben wir keine Lust.",
-      "info": "„Нам лень“ = wir haben keine Lust (wörtlich: uns ist Faulheit). Die Person steht im Dativ: мне лень, тебе́ лень, нам лень."
+      "teile": [
+       {
+        "ru": "Доста́вка",
+        "de": "die Lieferung",
+        "erkl": "Nominativ; „ist“ entfällt"
+       },
+       {
+        "ru": "за́втра",
+        "de": "morgen",
+        "erkl": "Zeitangabe (wann?)"
+       },
+       {
+        "ru": "Сего́дня",
+        "de": "heute",
+        "erkl": "gesprochen „сево́дня“"
+       },
+       {
+        "ru": "нам лень",
+        "de": "haben wir keine Lust",
+        "erkl": "wörtlich „uns ist Faulheit“; die Person steht im Dativ: мы → нам"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -1150,52 +1764,284 @@
       "bild": "baerin",
       "ru": "Весно́й медве́дица выхо́дит из берло́ги с медвежа́тами.",
       "de": "Im Frühling kommt die Bärin mit ihren Jungen aus der Höhle.",
-      "info": "„Берло́га“ ist die Winterhöhle des Bären. Die Jungen werden mitten im Winter in der Höhle geboren und sind im Frühling schon einige Monate alt. Die Jahreszeiten stehen ohne Präposition im Instrumental: весно́й, ле́том, о́сенью, зимо́й."
+      "teile": [
+       {
+        "ru": "Весно́й",
+        "de": "im Frühling",
+        "erkl": "Instrumental ohne Präposition, denn wann?: весна́ → весно́й"
+       },
+       {
+        "ru": "медве́дица",
+        "de": "die Bärin",
+        "erkl": "Nominativ, das Subjekt; der Bär: медве́дь"
+       },
+       {
+        "ru": "выхо́дит",
+        "de": "kommt heraus",
+        "erkl": "„sie geht hinaus“, von выходи́ть"
+       },
+       {
+        "ru": "из берло́ги",
+        "de": "aus der Höhle",
+        "erkl": "Genitiv, denn so verlangt es из (woher?): берло́га → из берло́ги"
+       },
+       {
+        "ru": "с медвежа́тами",
+        "de": "mit ihren Jungen",
+        "erkl": "Instrumental Plural, denn с = „mit“; Einzahl: медвежо́нок"
+       }
+      ],
+      "info": "Die Jungen werden mitten im Winter in der Höhle geboren."
      },
      {
       "id": "medvezhata",
       "bild": "baerin",
       "ru": "Медвежа́та игра́ют, а ма́ма и́щет пи́щу.",
       "de": "Die Bärenjungen spielen, und die Mutter sucht Futter.",
-      "info": "„А“ stellt die beiden gegenüber: die einen spielen, die andere sucht. Иска́ть (suchen): я ищу́, ты и́щешь, она́ и́щет. „Пи́щу“ ist der Akkusativ von „пи́ща“ (Nahrung, Futter)."
+      "teile": [
+       {
+        "ru": "Медвежа́та",
+        "de": "die Bärenjungen",
+        "erkl": "Nominativ Plural; Einzahl: медвежо́нок"
+       },
+       {
+        "ru": "игра́ют",
+        "de": "spielen",
+        "erkl": "„sie spielen“, von игра́ть"
+       },
+       {
+        "ru": "а ма́ма",
+        "de": "und die Mutter (dagegen)",
+        "erkl": "а stellt gegenüber: die einen spielen, die andere sucht"
+       },
+       {
+        "ru": "и́щет",
+        "de": "sucht",
+        "erkl": "„sie sucht“, von иска́ть (ich suche: я ищу́)"
+       },
+       {
+        "ru": "пи́щу",
+        "de": "Futter",
+        "erkl": "Akkusativ, denn wen oder was?: пи́ща → пи́щу"
+       }
+      ]
      },
      {
       "id": "los",
       "ru": "Ле́том лось стои́т в реке́ и ест расте́ния.",
       "de": "Im Sommer steht der Elch im Fluss und frisst Pflanzen.",
-      "info": "Elche fressen im Sommer gern Wasserpflanzen und tauchen dafür den Kopf tief ins Wasser. „В реке́“: в + Präpositiv antwortet auf „wo?“. „Ест“ gehört zu есть (essen, fressen): я ем, ты ешь, он ест."
+      "teile": [
+       {
+        "ru": "Ле́том",
+        "de": "im Sommer",
+        "erkl": "Instrumental ohne Präposition, denn wann?: ле́то → ле́том"
+       },
+       {
+        "ru": "лось",
+        "de": "der Elch",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "стои́т",
+        "de": "steht",
+        "erkl": "von стоя́ть"
+       },
+       {
+        "ru": "в реке́",
+        "de": "im Fluss",
+        "erkl": "Präpositiv, denn wo?: река́ → в реке́"
+       },
+       {
+        "ru": "и ест",
+        "de": "und frisst",
+        "erkl": "„er isst“, von есть (essen); ich esse: я ем"
+       },
+       {
+        "ru": "расте́ния",
+        "de": "Pflanzen",
+        "erkl": "Akkusativ Plural, denn wen oder was?; Einzahl: расте́ние"
+       }
+      ],
+      "info": "Elche fressen im Sommer gern Wasserpflanzen und tauchen dafür den Kopf ins Wasser."
      },
      {
       "id": "ezh",
       "ru": "О́сенью ёж ест о́чень мно́го: ему́ ну́жен жир на зи́му.",
       "de": "Im Herbst frisst der Igel viel: Er braucht Fett für den Winter.",
-      "info": "Igel fressen sich im Herbst Fett an und halten dann Winterschlaf. „Ему́ ну́жен жир“ heißt wörtlich „Ihm ist Fett nötig“ – ну́жен richtet sich nach dem Wort жир (männlich)."
+      "teile": [
+       {
+        "ru": "О́сенью",
+        "de": "im Herbst",
+        "erkl": "Instrumental ohne Präposition, denn wann?: о́сень → о́сенью"
+       },
+       {
+        "ru": "ёж",
+        "de": "der Igel",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "ест о́чень мно́го",
+        "de": "frisst sehr viel",
+        "erkl": "ест = „er isst“, von есть; о́чень = sehr"
+       },
+       {
+        "ru": "ему́ ну́жен жир",
+        "de": "er braucht Fett",
+        "erkl": "wörtlich „ihm ist Fett nötig“: Person im Dativ (ему́), ну́жен richtet sich nach жир (männlich)"
+       },
+       {
+        "ru": "на зи́му",
+        "de": "für den Winter",
+        "erkl": "Akkusativ, denn für welche Zeit?: зима́ → на зи́му"
+       }
+      ],
+      "info": "Igel fressen sich im Herbst Fett an und halten dann Winterschlaf."
      },
      {
       "id": "zayats",
-      "ru": "К зиме́ за́яц стано́вится бе́лым, и на сне́гу его́ не ви́дно.",
+      "ru": "К зиме́ за́яц стано́вится бе́лым, и на снегу́ его́ не ви́дно.",
       "de": "Zum Winter wird der Hase weiß, und im Schnee sieht man ihn nicht.",
-      "info": "Der Schneehase wechselt im Herbst sein graubraunes Sommerfell gegen ein weißes Winterfell; nur die Ohrspitzen bleiben dunkel. „Станови́ться + Instrumental“ heißt „werden“: er wird weiß – стано́вится бе́лым. „На сне́гу“: Sonderendung -у́ statt -е (wo?). „Ви́дно“ = man sieht."
+      "teile": [
+       {
+        "ru": "К зиме́",
+        "de": "zum Winter hin",
+        "erkl": "Dativ, denn so verlangt es к: зима́ → к зиме́"
+       },
+       {
+        "ru": "за́яц",
+        "de": "der Hase",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "стано́вится бе́лым",
+        "de": "wird weiß",
+        "erkl": "станови́ться (werden) steht mit Instrumental: бе́лый → бе́лым"
+       },
+       {
+        "ru": "и на снегу́",
+        "de": "und auf dem Schnee",
+        "erkl": "Präpositiv, denn wo?; снег hat hier die Sonderendung -у́"
+       },
+       {
+        "ru": "его́ не ви́дно",
+        "de": "sieht man ihn nicht",
+        "erkl": "Genitiv, denn so verlangt es не ви́дно (nicht zu sehen): его́ (gesprochen „ево́“); ви́дно = „man sieht“"
+       }
+      ],
+      "info": "Nur die Ohrspitzen des Schneehasen bleiben dunkel."
      },
      {
       "id": "lisa1",
       "bild": "lisa",
       "ru": "Зимо́й лиса́ слу́шает и ждёт. Мышь под сне́гом!",
       "de": "Im Winter lauscht der Fuchs und wartet. Unter dem Schnee ist eine Maus!",
-      "info": "Füchse hören Mäuse unter dem Schnee und stürzen sich dann mit einem Sprung hinein. Ждать (warten): я жду, ты ждёшь, он ждёт. „Под сне́гом“: под + Instrumental heißt „unter“ (wo?)."
+      "teile": [
+       {
+        "ru": "Зимо́й",
+        "de": "im Winter",
+        "erkl": "Instrumental ohne Präposition, denn wann?: зима́ → зимо́й"
+       },
+       {
+        "ru": "лиса́",
+        "de": "der Fuchs",
+        "erkl": "Nominativ, das Subjekt; auf Russisch weiblich"
+       },
+       {
+        "ru": "слу́шает",
+        "de": "lauscht",
+        "erkl": "von слу́шать (hören, zuhören)"
+       },
+       {
+        "ru": "и ждёт",
+        "de": "und wartet",
+        "erkl": "von ждать; ich warte: я жду"
+       },
+       {
+        "ru": "Мышь",
+        "de": "eine Maus",
+        "erkl": "Nominativ, das Subjekt; „ist“ entfällt"
+       },
+       {
+        "ru": "под сне́гом",
+        "de": "unter dem Schnee",
+        "erkl": "Instrumental, denn под = „unter“ (wo?): снег → под сне́гом"
+       }
+      ]
      },
      {
       "id": "lisa2",
       "bild": "lisa",
       "ru": "Лиса́ пры́гает в снег, но мышь убега́ет.",
       "de": "Der Fuchs springt in den Schnee, aber die Maus rennt davon.",
-      "info": "„Пры́гать в + Akkusativ“ heißt „hineinspringen“ (wohin?). Убега́ть = weglaufen, davonrennen. Oft entkommt die Maus: Dem Fuchs gelingt längst nicht jeder Sprung."
+      "teile": [
+       {
+        "ru": "Лиса́",
+        "de": "der Fuchs",
+        "erkl": "Nominativ, das Subjekt; auf Russisch weiblich"
+       },
+       {
+        "ru": "пры́гает",
+        "de": "springt",
+        "erkl": "von пры́гать"
+       },
+       {
+        "ru": "в снег",
+        "de": "in den Schnee",
+        "erkl": "Akkusativ, denn wohin?"
+       },
+       {
+        "ru": "но мышь",
+        "de": "aber die Maus",
+        "erkl": "но = aber; мышь ist weiblich"
+       },
+       {
+        "ru": "убега́ет",
+        "de": "rennt davon",
+        "erkl": "von убега́ть; у- = „weg“"
+       }
+      ]
      },
      {
       "id": "noch",
       "ru": "Зимо́й сова́ но́чью не спит, а медве́дь спит в берло́ге.",
       "de": "Im Winter schläft die Eule nachts nicht, aber der Bär schläft in der Höhle.",
-      "info": "Eulen jagen nachts; ihr weiches Gefieder macht den Flug fast lautlos. Der Bär hält Winterruhe. „Не спит“: die Verneinung steht direkt vor dem Verb. Спать (schlafen): я сплю, ты спишь, он спит."
+      "teile": [
+       {
+        "ru": "Зимо́й",
+        "de": "im Winter",
+        "erkl": "Instrumental ohne Präposition, denn wann?: зима́ → зимо́й"
+       },
+       {
+        "ru": "сова́",
+        "de": "die Eule",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "но́чью",
+        "de": "nachts",
+        "erkl": "Instrumental ohne Präposition, denn wann?: ночь → но́чью"
+       },
+       {
+        "ru": "не спит",
+        "de": "schläft nicht",
+        "erkl": "не steht direkt vor dem Verb; von спать, ich schlafe: я сплю"
+       },
+       {
+        "ru": "а медве́дь",
+        "de": "der Bär dagegen",
+        "erkl": "а stellt die beiden gegenüber"
+       },
+       {
+        "ru": "спит",
+        "de": "schläft",
+        "erkl": "von спать"
+       },
+       {
+        "ru": "в берло́ге",
+        "de": "in der Höhle",
+        "erkl": "Präpositiv, denn wo?: берло́га → в берло́ге"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -1298,7 +2144,29 @@
       "stimme": "maennlich",
       "ru": "Сего́дня игра́ют «Медве́ди» и «Во́лки»!",
       "de": "Heute spielen die „Bären“ und die „Wölfe“!",
-      "info": "Die beiden Mannschaften sind erfunden. Beim Eishockey stehen sechs Spieler je Team auf dem Eis: fünf Feldspieler und ein Torwart (врата́рь)."
+      "teile": [
+       {
+        "ru": "Сего́дня",
+        "de": "heute",
+        "erkl": "gesprochen „сево́дня“"
+       },
+       {
+        "ru": "игра́ют",
+        "de": "spielen",
+        "erkl": "„sie spielen“, von игра́ть"
+       },
+       {
+        "ru": "«Медве́ди»",
+        "de": "die „Bären“",
+        "erkl": "Nominativ Plural, das Subjekt; Einzahl: медве́дь"
+       },
+       {
+        "ru": "и «Во́лки»",
+        "de": "und die „Wölfe“",
+        "erkl": "Nominativ Plural; Einzahl: волк"
+       }
+      ],
+      "info": "Die beiden Mannschaften sind erfunden."
      },
      {
       "id": "anpfiff2",
@@ -1310,7 +2178,23 @@
       "stimme": "maennlich",
       "ru": "Они́ игра́ют в хокке́й. Нача́ло игры́!",
       "de": "Sie spielen Eishockey. Das Spiel beginnt!",
-      "info": "„Игра́ть в + Akkusativ“ steht bei Spielen und Sportarten: игра́ть в хокке́й, в футбо́л, в ша́хматы. „Нача́ло игры́“ = der Beginn des Spiels (игры́ ist der Genitiv von игра́)."
+      "teile": [
+       {
+        "ru": "Они́",
+        "de": "sie",
+        "erkl": "Mehrzahl: die beiden Mannschaften"
+       },
+       {
+        "ru": "игра́ют в хокке́й",
+        "de": "spielen Eishockey",
+        "erkl": "bei Sportarten: игра́ть в + Akkusativ"
+       },
+       {
+        "ru": "Нача́ло игры́",
+        "de": "das Spiel beginnt",
+        "erkl": "wörtlich „Beginn des Spiels“: игры́ ist Genitiv (wessen?) von игра́"
+       }
+      ]
      },
      {
       "id": "angriff",
@@ -1321,7 +2205,28 @@
       "stimme": "maennlich",
       "ru": "«Медве́ди» атаку́ют и забива́ют гол! Оди́н — ноль!",
       "de": "Die „Bären“ greifen an und schießen ein Tor! Eins zu null!",
-      "info": "„Забива́ют“ (unvollendet) schildert, was gerade geschieht; ist das Tor gefallen, sagt man „заби́ли гол“ (vollendet: заби́ть). Der Spielstand wird mit Strich gesprochen: „оди́н — ноль“ = 1:0. Im Eishockey spielt man mit einer Scheibe (ша́йба), nicht mit einem Ball."
+      "teile": [
+       {
+        "ru": "«Медве́ди»",
+        "de": "die „Bären“",
+        "erkl": "Nominativ Plural, das Subjekt"
+       },
+       {
+        "ru": "атаку́ют",
+        "de": "greifen an",
+        "erkl": "„sie greifen an“, von атакова́ть"
+       },
+       {
+        "ru": "и забива́ют гол",
+        "de": "und schießen ein Tor",
+        "erkl": "unvollendet, denn es passiert gerade; гол ist Akkusativ (wen oder was?)"
+       },
+       {
+        "ru": "Оди́н — ноль",
+        "de": "eins zu null",
+        "erkl": "so spricht man den Spielstand 1:0"
+       }
+      ]
      },
      {
       "id": "zeitlupe",
@@ -1332,7 +2237,28 @@
       "stimme": "weiblich",
       "ru": "Смотри́те ещё раз: «Медве́ди» забива́ют гол.",
       "de": "Schauen Sie noch einmal: Die „Bären“ schießen ein Tor.",
-      "info": "Die Zeitlupe (Wiederholung) zeigt dieselbe Szene noch einmal, nur langsamer. „Ещё раз“ = noch einmal. „Смотри́те“ ist die höfliche Aufforderung (Sie/ihr) zu смотре́ть."
+      "teile": [
+       {
+        "ru": "Смотри́те",
+        "de": "schauen Sie",
+        "erkl": "Aufforderung an „Sie“ oder „ihr“, von смотре́ть"
+       },
+       {
+        "ru": "ещё раз",
+        "de": "noch einmal",
+        "erkl": "ещё = noch, раз = Mal"
+       },
+       {
+        "ru": "«Медве́ди»",
+        "de": "die „Bären“",
+        "erkl": "Nominativ Plural, das Subjekt"
+       },
+       {
+        "ru": "забива́ют гол",
+        "de": "schießen ein Tor",
+        "erkl": "von забива́ть; гол ist Akkusativ (wen oder was?)"
+       }
+      ]
      },
      {
       "id": "konter",
@@ -1343,7 +2269,33 @@
       "stimme": "maennlich",
       "ru": "Но «Во́лки» не спят: они́ то́же забива́ют! Оди́н — оди́н!",
       "de": "Aber die „Wölfe“ schlafen nicht: Sie treffen auch! Eins zu eins!",
-      "info": "„Не спать“ heißt hier „nicht schlafen“ im übertragenen Sinn: wach und bereit sein. „То́же“ = auch. 1:1 spricht man „оди́н — оди́н“."
+      "teile": [
+       {
+        "ru": "Но «Во́лки»",
+        "de": "aber die „Wölfe“",
+        "erkl": "но = aber; Nominativ Plural"
+       },
+       {
+        "ru": "не спят",
+        "de": "schlafen nicht",
+        "erkl": "„sie passen auf“, bildlich; von спать"
+       },
+       {
+        "ru": "они́ то́же",
+        "de": "sie … auch",
+        "erkl": "то́же = auch"
+       },
+       {
+        "ru": "забива́ют",
+        "de": "treffen, schießen ein Tor",
+        "erkl": "das Wort гол lässt man im Sport oft weg"
+       },
+       {
+        "ru": "Оди́н — оди́н",
+        "de": "eins zu eins",
+        "erkl": "so spricht man den Spielstand 1:1"
+       }
+      ]
      },
      {
       "id": "vratar",
@@ -1354,7 +2306,33 @@
       "stimme": "maennlich",
       "ru": "Како́й бросо́к! Но врата́рь «Волко́в» ло́вит ша́йбу!",
       "de": "Was für ein Schuss! Aber der Torwart der „Wölfe“ fängt die Scheibe!",
-      "info": "Der Torwart trägt Maske, Fanghandschuh und dicke Beinschoner. „Како́й бросо́к!“ ist ein Ausruf: „Was für ein Schuss!“ „Волко́в“ ist der Genitiv Plural von волк (Wolf): „der Torwart von den Wölfen“."
+      "teile": [
+       {
+        "ru": "Како́й бросо́к",
+        "de": "was für ein Schuss!",
+        "erkl": "Ausruf mit како́й; бросо́к ist männlich"
+       },
+       {
+        "ru": "Но врата́рь",
+        "de": "aber der Torwart",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "«Волко́в»",
+        "de": "der „Wölfe“",
+        "erkl": "Genitiv Plural, denn wessen Torwart?: волк → волко́в"
+       },
+       {
+        "ru": "ло́вит",
+        "de": "fängt",
+        "erkl": "„er fängt“, von лови́ть"
+       },
+       {
+        "ru": "ша́йбу",
+        "de": "die Scheibe, den Puck",
+        "erkl": "Akkusativ, denn wen oder was?: ша́йба → ша́йбу"
+       }
+      ]
      },
      {
       "id": "fin1",
@@ -1366,7 +2344,23 @@
       "stimme": "maennlich",
       "ru": "Оста́лось всего́ семь секу́нд!",
       "de": "Es sind nur noch sieben Sekunden übrig!",
-      "info": "„Оста́лось“ (es ist übrig geblieben) steht bei Zahlen ab fünf im Neutrum: оста́лось семь секу́нд. Nach diesen Zahlen folgt der Genitiv Plural: семь секу́нд."
+      "teile": [
+       {
+        "ru": "Оста́лось",
+        "de": "es sind … übrig",
+        "erkl": "wörtlich „es ist geblieben“; bei Zahlen ab fünf steht das Verb in der „es“-Form"
+       },
+       {
+        "ru": "всего́",
+        "de": "nur, insgesamt nur",
+        "erkl": "gesprochen „всево́“"
+       },
+       {
+        "ru": "семь секу́нд",
+        "de": "sieben Sekunden",
+        "erkl": "nach 5 bis 20 steht der Genitiv Plural: секу́нда → секу́нд"
+       }
+      ]
      },
      {
       "id": "fin2",
@@ -1378,7 +2372,28 @@
       "stimme": "maennlich",
       "ru": "Бросо́к — и «Медве́ди» забива́ют! Два — оди́н!",
       "de": "Schuss, und die „Bären“ treffen! Zwei zu eins!",
-      "info": "2:1 spricht man „два — оди́н“. Im Eishockey zählt ein Tor nur, wenn die Scheibe vor dem Ende der Spielzeit die Linie überquert hat."
+      "teile": [
+       {
+        "ru": "Бросо́к",
+        "de": "ein Schuss",
+        "erkl": "Nominativ; ein Verb ist nicht nötig, das macht es spannend"
+       },
+       {
+        "ru": "и «Медве́ди»",
+        "de": "und die „Bären“",
+        "erkl": "Nominativ Plural, das Subjekt"
+       },
+       {
+        "ru": "забива́ют",
+        "de": "treffen",
+        "erkl": "„sie schießen ein Tor“; гол ist weggelassen"
+       },
+       {
+        "ru": "Два — оди́н",
+        "de": "zwei zu eins",
+        "erkl": "so spricht man den Spielstand 2:1"
+       }
+      ]
      },
      {
       "id": "sieg1",
@@ -1390,7 +2405,28 @@
       "stimme": "maennlich",
       "ru": "Игра́ зако́нчена: «Медве́ди» вы́играли!",
       "de": "Das Spiel ist zu Ende: Die „Bären“ haben gewonnen!",
-      "info": "Вы́играть (gewinnen) ist vollendet: вы́играли = „haben gewonnen“. Das Gegenteil ist проигра́ть (verlieren). „Зако́нчена“ = beendet (Kurzform von зако́нченный)."
+      "teile": [
+       {
+        "ru": "Игра́",
+        "de": "das Spiel",
+        "erkl": "Nominativ, das Subjekt; weiblich"
+       },
+       {
+        "ru": "зако́нчена",
+        "de": "ist beendet",
+        "erkl": "Kurzform, weiblich wegen игра́; „ist“ entfällt"
+       },
+       {
+        "ru": "«Медве́ди»",
+        "de": "die „Bären“",
+        "erkl": "Nominativ Plural, das Subjekt"
+       },
+       {
+        "ru": "вы́играли",
+        "de": "haben gewonnen",
+        "erkl": "vollendet, von вы́играть; Mehrzahl auf -ли"
+       }
+      ]
      },
      {
       "id": "schluss",
@@ -1402,7 +2438,28 @@
       "stimme": "weiblich",
       "ru": "«Во́лки» проигра́ли, но игра́ли хорошо́.",
       "de": "Die „Wölfe“ haben verloren, aber gut gespielt.",
-      "info": "„Проигра́ть“ = verlieren (ein Spiel). Diese Mannschaft spielte gut: игра́ли хорошо́. „Но“ = aber."
+      "teile": [
+       {
+        "ru": "«Во́лки»",
+        "de": "die „Wölfe“",
+        "erkl": "Nominativ Plural, das Subjekt"
+       },
+       {
+        "ru": "проигра́ли",
+        "de": "haben verloren",
+        "erkl": "vollendet, von проигра́ть; Gegenteil: вы́играли"
+       },
+       {
+        "ru": "но игра́ли",
+        "de": "aber (sie) spielten",
+        "erkl": "но = aber; unvollendet, denn es geht um das Wie"
+       },
+       {
+        "ru": "хорошо́",
+        "de": "gut",
+        "erkl": "auf die Frage „wie?“; „gut“ als Eigenschaft (was für ein?): хоро́ший"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -1500,7 +2557,33 @@
       "bild": "kafe",
       "ru": "В Москве́ шёл снег. Ле́на ждала́ Андре́я в кафе́.",
       "de": "In Moskau schneite es. Lena wartete im Café auf Andrej.",
-      "info": "ждать + Akkusativ: Ле́на ждала́ Андре́я (auf wen?). Das Wort кафе́ ändert sich nie: в кафе́."
+      "teile": [
+       {
+        "ru": "В Москве́",
+        "de": "in Moskau",
+        "erkl": "Präpositiv, denn wo?: Москва́ → в Москве́"
+       },
+       {
+        "ru": "шёл снег",
+        "de": "schneite es",
+        "erkl": "wörtlich „Schnee ging“; Vergangenheit von идёт снег"
+       },
+       {
+        "ru": "Ле́на",
+        "de": "Lena",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "ждала́ Андре́я",
+        "de": "wartete auf Andrej",
+        "erkl": "ждать steht ohne Präposition mit Akkusativ (wen?): Андре́й → Андре́я (bei Personen wie der Genitiv)"
+       },
+       {
+        "ru": "в кафе́",
+        "de": "im Café",
+        "erkl": "Präpositiv, denn wo?; кафе́ ändert seine Form nie"
+       }
+      ]
      },
      {
       "id": "opazdyvaet",
@@ -1512,7 +2595,23 @@
       "stimme": "weiblich",
       "ru": "Где он? Он опя́ть опа́здывает!",
       "de": "Wo ist er? Er kommt schon wieder zu spät!",
-      "info": "опа́здывать heißt „zu spät kommen“, опя́ть „schon wieder“. Das ist Soap-Sprache: Lena ist empört, aber noch verliebt."
+      "teile": [
+       {
+        "ru": "Где он",
+        "de": "wo ist er?",
+        "erkl": "„ist“ entfällt"
+       },
+       {
+        "ru": "Он опя́ть",
+        "de": "er … schon wieder",
+        "erkl": "опя́ть = wieder, hier verärgert"
+       },
+       {
+        "ru": "опа́здывает",
+        "de": "kommt zu spät",
+        "erkl": "„er verspätet sich“, von опа́здывать"
+       }
+      ]
      },
      {
       "id": "privet",
@@ -1524,7 +2623,23 @@
       "stimme": "maennlich",
       "ru": "Приве́т, Ле́на! Извини́, я опозда́л.",
       "de": "Hallo, Lena! Entschuldige, ich bin zu spät gekommen.",
-      "info": "Vergangenheit: Ein Mann sagt я опозда́л, eine Frau я опозда́ла. Извини́ ist die Du-Form von „Entschuldigung“."
+      "teile": [
+       {
+        "ru": "Приве́т, Ле́на",
+        "de": "hallo, Lena",
+        "erkl": "Gruß unter Leuten, die sich duzen"
+       },
+       {
+        "ru": "Извини́",
+        "de": "entschuldige",
+        "erkl": "du-Form; höflich: извини́те"
+       },
+       {
+        "ru": "я опозда́л",
+        "de": "ich bin zu spät gekommen",
+        "erkl": "vollendet, von опозда́ть; eine Frau sagt: я опозда́ла"
+       }
+      ]
      },
      {
       "id": "foto",
@@ -1536,7 +2651,23 @@
       "stimme": "weiblich",
       "ru": "Кто э́та же́нщина на фо́то?",
       "de": "Wer ist diese Frau auf dem Foto?",
-      "info": "Das Wort фо́то ist sächlich und ändert sich nie: на фо́то. Die Frau heißt же́нщина, deshalb э́та (diese, weiblich)."
+      "teile": [
+       {
+        "ru": "Кто",
+        "de": "wer (ist)",
+        "erkl": "„ist“ entfällt"
+       },
+       {
+        "ru": "э́та же́нщина",
+        "de": "diese Frau",
+        "erkl": "Nominativ; же́нщина ist weiblich, darum э́та"
+       },
+       {
+        "ru": "на фо́то",
+        "de": "auf dem Foto",
+        "erkl": "Präpositiv, denn wo?; фо́то ändert seine Form nie"
+       }
+      ]
      },
      {
       "id": "ne_to",
@@ -1548,14 +2679,56 @@
       "stimme": "maennlich",
       "ru": "Э́то не то, что ты ду́маешь!",
       "de": "Das ist nicht das, was du denkst!",
-      "info": "Ein fester Satz, den man in jeder Soap hört: не то, что … = „nicht das, was …“."
+      "teile": [
+       {
+        "ru": "Э́то",
+        "de": "das ist",
+        "erkl": "„ist“ entfällt"
+       },
+       {
+        "ru": "не то, что",
+        "de": "nicht das, was",
+        "erkl": "feste Verbindung: то, что = „das, was“; что spricht man „што“"
+       },
+       {
+        "ru": "ты ду́маешь",
+        "de": "du denkst",
+        "erkl": "von ду́мать"
+       }
+      ]
      },
      {
       "id": "most",
       "bild": "most",
       "ru": "Ле́на ушла́ из кафе́ и пла́кала на мосту́.",
       "de": "Lena verließ das Café und weinte auf der Brücke.",
-      "info": "на мосту́: Präpositiv (wo?) von мост – die Endung -у́ ist betont, eine Besonderheit bei einigen männlichen Wörtern (в саду́, в лесу́, на мосту́)."
+      "teile": [
+       {
+        "ru": "Ле́на",
+        "de": "Lena",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "ушла́",
+        "de": "ging weg",
+        "erkl": "vollendet, von уйти́; ein Mann: ушёл"
+       },
+       {
+        "ru": "из кафе́",
+        "de": "aus dem Café",
+        "erkl": "Genitiv, denn woher? (из = „aus“); кафе́ ändert seine Form nie"
+       },
+       {
+        "ru": "и пла́кала",
+        "de": "und weinte",
+        "erkl": "unvollendet: es dauerte an; von пла́кать"
+       },
+       {
+        "ru": "на мосту́",
+        "de": "auf der Brücke",
+        "erkl": "Präpositiv, denn wo?; мост hat hier die Sonderendung -у́"
+       }
+      ]
      },
      {
       "id": "sestra",
@@ -1567,7 +2740,28 @@
       "stimme": "maennlich",
       "ru": "Ле́на, подожди́! Э́то моя́ сестра́!",
       "de": "Lena, warte! Das ist meine Schwester!",
-      "info": "подожди́ ist der Befehl „warte“ (an eine Person, die man duzt). моя́ сестра́: моя́ steht bei weiblichen Wörtern."
+      "teile": [
+       {
+        "ru": "Ле́на",
+        "de": "Lena",
+        "erkl": "Anrede"
+       },
+       {
+        "ru": "подожди́",
+        "de": "warte!",
+        "erkl": "Aufforderung an „du“, von подожда́ть"
+       },
+       {
+        "ru": "Э́то",
+        "de": "das ist",
+        "erkl": "„ist“ entfällt"
+       },
+       {
+        "ru": "моя́ сестра́",
+        "de": "meine Schwester",
+        "erkl": "Nominativ; сестра́ ist weiblich, darum моя́"
+       }
+      ]
      },
      {
       "id": "glupaya",
@@ -1579,7 +2773,23 @@
       "stimme": "weiblich",
       "ru": "Сестра́? Ой, кака́я я глу́пая!",
       "de": "Die Schwester? Oh, wie dumm ich bin!",
-      "info": "Sagt eine Frau etwas über sich, steht die weibliche Form: я глу́пая (ein Mann: я глу́пый)."
+      "teile": [
+       {
+        "ru": "Сестра́",
+        "de": "die Schwester?",
+        "erkl": "Nominativ; Lena fragt erstaunt nach"
+       },
+       {
+        "ru": "Ой",
+        "de": "oh!",
+        "erkl": "Ausruf der Überraschung"
+       },
+       {
+        "ru": "кака́я я глу́пая",
+        "de": "wie dumm ich bin!",
+        "erkl": "Ausruf mit како́й; weiblich, denn eine Frau spricht (ein Mann: како́й я глу́пый)"
+       }
+      ]
      },
      {
       "id": "cvety",
@@ -1591,14 +2801,51 @@
       "stimme": "maennlich",
       "ru": "Э́ти цветы́ для тебя́. Я люблю́ тебя́!",
       "de": "Diese Blumen sind für dich. Ich liebe dich!",
-      "info": "для тебя́ = „für dich“: nach для steht der Genitiv, und der Genitiv von ты ist тебя́. Bei люблю́ steht der Akkusativ, der genauso aussieht: тебя́."
+      "teile": [
+       {
+        "ru": "Э́ти цветы́",
+        "de": "diese Blumen (sind)",
+        "erkl": "Nominativ Plural; Einzahl: э́тот цвето́к"
+       },
+       {
+        "ru": "для тебя́",
+        "de": "für dich",
+        "erkl": "Genitiv, denn so verlangt es для: ты → тебя́"
+       },
+       {
+        "ru": "Я люблю́",
+        "de": "ich liebe",
+        "erkl": "von люби́ть; nur bei „ich“ kommt ein л dazu"
+       },
+       {
+        "ru": "тебя́",
+        "de": "dich",
+        "erkl": "Akkusativ, denn wen?; sieht aus wie der Genitiv"
+       }
+      ]
      },
      {
       "id": "prodolzhenie",
       "bild": "final",
       "ru": "Но вдруг зазвони́л телефо́н. Продолже́ние сле́дует …",
       "de": "Aber plötzlich klingelte das Telefon. Fortsetzung folgt …",
-      "info": "вдруг = „plötzlich“. Продолже́ние сле́дует … steht am Ende jeder Folge, die mit einem Cliffhanger endet."
+      "teile": [
+       {
+        "ru": "Но вдруг",
+        "de": "aber plötzlich",
+        "erkl": "но = aber, вдруг = plötzlich"
+       },
+       {
+        "ru": "зазвони́л телефо́н",
+        "de": "klingelte das Telefon",
+        "erkl": "vollendet, von зазвони́ть; за- = es fing an zu klingeln"
+       },
+       {
+        "ru": "Продолже́ние сле́дует",
+        "de": "Fortsetzung folgt",
+        "erkl": "fester Schluss jeder Serienfolge; von сле́довать (folgen)"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -1677,7 +2924,23 @@
       "stimme": "maennlich",
       "ru": "Но́чью шёл дождь. Зазвони́л телефо́н.",
       "de": "In der Nacht regnete es. Das Telefon klingelte.",
-      "info": "Inspektor Lomow erzählt selbst (so spricht man im Film noir). но́чью = „nachts“; шёл дождь = „es regnete“ (wörtlich: „Regen ging“)."
+      "teile": [
+       {
+        "ru": "Но́чью",
+        "de": "in der Nacht",
+        "erkl": "Instrumental ohne Präposition, denn wann?: ночь → но́чью"
+       },
+       {
+        "ru": "шёл дождь",
+        "de": "regnete es",
+        "erkl": "wörtlich „Regen ging“; Vergangenheit von идёт дождь"
+       },
+       {
+        "ru": "Зазвони́л телефо́н",
+        "de": "das Telefon klingelte",
+        "erkl": "vollendet, von зазвони́ть; за- = es fing an zu klingeln"
+       }
+      ]
      },
      {
       "id": "torta",
@@ -1689,7 +2952,28 @@
       "stimme": "weiblich",
       "ru": "Инспе́ктор, кто́-то съел мой торт!",
       "de": "Inspektor, jemand hat meine Torte gegessen!",
-      "info": "кто́-то = „jemand“. съел ist die Vergangenheit von съесть („aufessen“, einmalig und fertig). Мой торт: торт ist männlich."
+      "teile": [
+       {
+        "ru": "Инспе́ктор",
+        "de": "Inspektor",
+        "erkl": "Anrede"
+       },
+       {
+        "ru": "кто́-то",
+        "de": "jemand",
+        "erkl": "-то: eine bestimmte, aber unbekannte Person"
+       },
+       {
+        "ru": "съел",
+        "de": "hat aufgegessen",
+        "erkl": "vollendet, von съесть; nach кто́-то steht die männliche Form"
+       },
+       {
+        "ru": "мой торт",
+        "de": "meine Torte",
+        "erkl": "Akkusativ, denn wen oder was?; торт ist auf Russisch männlich, darum мой"
+       }
+      ]
      },
      {
       "id": "kuhnya",
@@ -1697,7 +2981,28 @@
       "stimme": "maennlich",
       "ru": "На столе́ — пуста́я таре́лка, кро́шки и ви́шня.",
       "de": "Auf dem Tisch: ein leerer Teller, Krümel und eine Kirsche.",
-      "info": "Die rote Kirsche ist die erste Spur. пуста́я („leer“) gehört zu таре́лка (weiblich) – deshalb die Endung -ая."
+      "teile": [
+       {
+        "ru": "На столе́",
+        "de": "auf dem Tisch (sind)",
+        "erkl": "Präpositiv, denn wo?: стол → на столе́; der Gedankenstrich steht für das Verb"
+       },
+       {
+        "ru": "пуста́я таре́лка",
+        "de": "ein leerer Teller",
+        "erkl": "Nominativ; таре́лка ist weiblich, darum пуста́я"
+       },
+       {
+        "ru": "кро́шки",
+        "de": "Krümel",
+        "erkl": "Nominativ Plural; Einzahl: кро́шка"
+       },
+       {
+        "ru": "и ви́шня",
+        "de": "und eine Kirsche",
+        "erkl": "Nominativ; ви́шня ist weiblich"
+       }
+      ]
      },
      {
       "id": "vopros",
@@ -1709,7 +3014,33 @@
       "stimme": "maennlich",
       "ru": "Бори́с, где ты был? Ве́ра, где ты была́? Ми́ша?",
       "de": "Boris, wo warst du? Vera, wo warst du? Mischa?",
-      "info": "Ein Mann: ты был. Eine Frau: ты была́. Das Verb „sein“ hat in der Vergangenheit eine männliche und eine weibliche Form."
+      "teile": [
+       {
+        "ru": "Бори́с",
+        "de": "Boris",
+        "erkl": "Anrede"
+       },
+       {
+        "ru": "где ты был",
+        "de": "wo warst du?",
+        "erkl": "zu einem Mann: был, Vergangenheit von быть (sein)"
+       },
+       {
+        "ru": "Ве́ра",
+        "de": "Vera",
+        "erkl": "Anrede"
+       },
+       {
+        "ru": "где ты была́",
+        "de": "wo warst du?",
+        "erkl": "zu einer Frau: была́"
+       },
+       {
+        "ru": "Ми́ша",
+        "de": "Mischa?",
+        "erkl": "Anrede; die Frage „wo warst du?“ denkt man sich dazu"
+       }
+      ]
      },
      {
       "id": "boris",
@@ -1721,7 +3052,28 @@
       "stimme": "maennlich",
       "ru": "Я был в библиоте́ке. Я чита́л кни́гу.",
       "de": "Ich war in der Bibliothek. Ich las ein Buch.",
-      "info": "Das Alibi nennt den Ort mit в + Präpositiv (wo?): в библиоте́ке. чита́л ist die männliche Vergangenheit von чита́ть."
+      "teile": [
+       {
+        "ru": "Я был",
+        "de": "ich war",
+        "erkl": "so sagt es ein Mann; von быть (sein)"
+       },
+       {
+        "ru": "в библиоте́ке",
+        "de": "in der Bibliothek",
+        "erkl": "Präpositiv, denn wo?: библиоте́ка → в библиоте́ке"
+       },
+       {
+        "ru": "Я чита́л",
+        "de": "ich las",
+        "erkl": "unvollendet: es dauerte an; männliche Form von чита́ть"
+       },
+       {
+        "ru": "кни́гу",
+        "de": "ein Buch",
+        "erkl": "Akkusativ, denn wen oder was?: кни́га → кни́гу"
+       }
+      ]
      },
      {
       "id": "vera",
@@ -1733,7 +3085,28 @@
       "stimme": "weiblich",
       "ru": "Я была́ в магази́не. Я покупа́ла хлеб.",
       "de": "Ich war im Laden. Ich kaufte Brot.",
-      "info": "Eine Frau sagt я была́ und я покупа́ла (Endung -а). покупа́ла beschreibt, was sie gerade tat (unvollendet)."
+      "teile": [
+       {
+        "ru": "Я была́",
+        "de": "ich war",
+        "erkl": "so sagt es eine Frau; von быть (sein)"
+       },
+       {
+        "ru": "в магази́не",
+        "de": "im Laden",
+        "erkl": "Präpositiv, denn wo?: магази́н → в магази́не"
+       },
+       {
+        "ru": "Я покупа́ла",
+        "de": "ich kaufte",
+        "erkl": "unvollendet: sie war gerade dabei; weibliche Form von покупа́ть"
+       },
+       {
+        "ru": "хлеб",
+        "de": "Brot",
+        "erkl": "Akkusativ, denn wen oder was?; bei Dingen (männlich) wie der Nominativ"
+       }
+      ]
      },
      {
       "id": "misha",
@@ -1745,7 +3118,23 @@
       "stimme": "maennlich",
       "ru": "Я гуля́л во дворе́ с соба́кой.",
       "de": "Ich bin im Hof mit dem Hund spazieren gegangen.",
-      "info": "во дворе́: vor manchen Konsonantenhäufungen (wie дв-) wird в zu во. с соба́кой = „mit dem Hund“ (Instrumental: mit wem?)."
+      "teile": [
+       {
+        "ru": "Я гуля́л",
+        "de": "ich ging spazieren",
+        "erkl": "unvollendet: es dauerte an; männliche Form von гуля́ть"
+       },
+       {
+        "ru": "во дворе́",
+        "de": "im Hof",
+        "erkl": "Präpositiv, denn wo?: двор → во дворе́; vor „дв-“ wird в zu во"
+       },
+       {
+        "ru": "с соба́кой",
+        "de": "mit dem Hund",
+        "erkl": "Instrumental, denn с = „mit“: соба́ка → с соба́кой"
+       }
+      ]
      },
      {
       "id": "proverka",
@@ -1757,7 +3146,33 @@
       "stimme": "maennlich",
       "ru": "Я прове́рил все а́либи. Все говори́ли пра́вду.",
       "de": "Ich habe alle Alibis überprüft. Alle sagten die Wahrheit.",
-      "info": "все = „alle“. говори́ли ist die Mehrzahl der Vergangenheit: für mehrere Personen immer -ли."
+      "teile": [
+       {
+        "ru": "Я прове́рил",
+        "de": "ich habe überprüft",
+        "erkl": "vollendet, also fertig; männliche Form von прове́рить"
+       },
+       {
+        "ru": "все а́либи",
+        "de": "alle Alibis",
+        "erkl": "Akkusativ, denn wen oder was?; а́либи ändert seine Form nie"
+       },
+       {
+        "ru": "Все",
+        "de": "alle",
+        "erkl": "hier „alle Leute“, das Subjekt"
+       },
+       {
+        "ru": "говори́ли",
+        "de": "sagten",
+        "erkl": "unvollendet, von говори́ть; Mehrzahl auf -ли"
+       },
+       {
+        "ru": "пра́вду",
+        "de": "die Wahrheit",
+        "erkl": "Akkusativ, denn wen oder was?: пра́вда → пра́вду"
+       }
+      ]
      },
      {
       "id": "kto",
@@ -1769,7 +3184,28 @@
       "stimme": "maennlich",
       "ru": "Кто был но́чью на ку́хне? То́лько я.",
       "de": "Wer war nachts in der Küche? Nur ich.",
-      "info": "Die Auflösung beginnt: Wer keinen Zeugen hat, ist selbst verdächtig. на ку́хне: на + Präpositiv (wo?)."
+      "teile": [
+       {
+        "ru": "Кто был",
+        "de": "wer war",
+        "erkl": "nach кто steht immer die männliche Form: был"
+       },
+       {
+        "ru": "но́чью",
+        "de": "nachts",
+        "erkl": "Instrumental ohne Präposition, denn wann?: ночь → но́чью"
+       },
+       {
+        "ru": "на ку́хне",
+        "de": "in der Küche",
+        "erkl": "Präpositiv, denn wo?: ку́хня → на ку́хне; bei ку́хня sagt man meist на"
+       },
+       {
+        "ru": "То́лько я",
+        "de": "nur ich",
+        "erkl": "то́лько = nur"
+       }
+      ]
      },
      {
       "id": "zerkalo",
@@ -1781,7 +3217,28 @@
       "stimme": "maennlich",
       "ru": "У кого́ крем на уса́х? У меня́!",
       "de": "Wer hat Creme am Schnurrbart? Ich!",
-      "info": "у кого́ = „bei wem“ (Genitiv von кто). Mit у … drückt man „haben“ aus: у меня́ = „ich habe“. усы́ (Schnurrbart) steht meist in der Mehrzahl: на уса́х."
+      "teile": [
+       {
+        "ru": "У кого́",
+        "de": "wer hat?",
+        "erkl": "Genitiv, denn so verlangt es у (bei): кто → у кого́, gesprochen „каво́“; wörtlich „bei wem (ist)?“"
+       },
+       {
+        "ru": "крем",
+        "de": "Creme",
+        "erkl": "Nominativ: Was man hat, ist im Russischen das Subjekt"
+       },
+       {
+        "ru": "на уса́х",
+        "de": "am Schnurrbart",
+        "erkl": "Präpositiv, denn wo?; усы́ (Schnurrbart) steht in der Mehrzahl: на уса́х"
+       },
+       {
+        "ru": "У меня́",
+        "de": "ich!",
+        "erkl": "Genitiv, denn so verlangt es у (bei): я → у меня́; wörtlich „bei mir“"
+       }
+      ]
      },
      {
       "id": "final",
@@ -1793,7 +3250,28 @@
       "stimme": "weiblich",
       "ru": "Ничего́, инспе́ктор. Я испекла́ ещё оди́н торт.",
       "de": "Macht nichts, Inspektor. Ich habe noch eine Torte gebacken.",
-      "info": "Ничего́ heißt hier „macht nichts“. ещё оди́н = „noch einer“. испекла́: Vergangenheit einer Frau (Mann: испёк)."
+      "teile": [
+       {
+        "ru": "Ничего́",
+        "de": "macht nichts",
+        "erkl": "wörtlich „nichts“; gesprochen „ничево́“"
+       },
+       {
+        "ru": "инспе́ктор",
+        "de": "Inspektor",
+        "erkl": "Anrede"
+       },
+       {
+        "ru": "Я испекла́",
+        "de": "ich habe gebacken",
+        "erkl": "vollendet, von испе́чь; so sagt es eine Frau (ein Mann: испёк)"
+       },
+       {
+        "ru": "ещё оди́н торт",
+        "de": "noch eine Torte",
+        "erkl": "Akkusativ, denn wen oder was?; торт ist männlich, darum оди́н"
+       }
+      ]
      }
     ],
     "fragen": [
@@ -1896,7 +3374,23 @@
       "stimme": "maennlich",
       "ru": "Капита́н! Я получи́л стра́нный сигна́л.",
       "de": "Kapitän! Ich habe ein seltsames Signal empfangen.",
-      "info": "Scharik ist der Bordroboter, deshalb männlich: я получи́л. стра́нный сигна́л: сигна́л ist männlich, darum die Endung -ый."
+      "teile": [
+       {
+        "ru": "Капита́н",
+        "de": "Kapitän",
+        "erkl": "Anrede"
+       },
+       {
+        "ru": "Я получи́л",
+        "de": "ich habe empfangen",
+        "erkl": "vollendet, von получи́ть; männlich, denn der Roboter Scharik spricht"
+       },
+       {
+        "ru": "стра́нный сигна́л",
+        "de": "ein seltsames Signal",
+        "erkl": "Akkusativ, denn wen oder was?; bei Dingen (männlich) wie der Nominativ"
+       }
+      ]
      },
      {
       "id": "zvuk",
@@ -1908,7 +3402,24 @@
       "stimme": "weiblich",
       "ru": "Включи́те звук, Ша́рик.",
       "de": "Schalten Sie den Ton ein, Scharik.",
-      "info": "Включи́те ist die höfliche Befehlsform (Sie). Auf Russisch heißt auch eine Kapitänin капита́н – eine eigene weibliche Form gibt es für den Rang nicht."
+      "teile": [
+       {
+        "ru": "Включи́те",
+        "de": "schalten Sie ein",
+        "erkl": "höfliche Aufforderung, von включи́ть"
+       },
+       {
+        "ru": "звук",
+        "de": "den Ton",
+        "erkl": "Akkusativ, denn wen oder was?; bei Dingen (männlich) wie der Nominativ"
+       },
+       {
+        "ru": "Ша́рик",
+        "de": "Scharik",
+        "erkl": "Anrede; so heißt der Bordroboter"
+       }
+      ],
+      "info": "Auch eine Kapitänin heißt auf Russisch капита́н."
      },
      {
       "id": "quelle",
@@ -1920,7 +3431,33 @@
       "stimme": "maennlich",
       "ru": "Сигна́л идёт с плане́ты. Она́ о́чень бли́зко.",
       "de": "Das Signal kommt von einem Planeten. Er ist ganz nah.",
-      "info": "с плане́ты = „von dem Planeten her“ (с + Genitiv: woher?). Она́, weil плане́та auf Russisch weiblich ist."
+      "teile": [
+       {
+        "ru": "Сигна́л",
+        "de": "das Signal",
+        "erkl": "Nominativ, das Subjekt"
+       },
+       {
+        "ru": "идёт",
+        "de": "kommt",
+        "erkl": "wörtlich „geht“; ein Signal „geht“ auf Russisch, von идти́"
+       },
+       {
+        "ru": "с плане́ты",
+        "de": "von einem Planeten",
+        "erkl": "Genitiv, denn woher? (с = „von … her“): плане́та → с плане́ты"
+       },
+       {
+        "ru": "Она́",
+        "de": "er (der Planet)",
+        "erkl": "плане́та ist auf Russisch weiblich, darum она́"
+       },
+       {
+        "ru": "о́чень бли́зко",
+        "de": "(ist) ganz nah",
+        "erkl": "о́чень = sehr, бли́зко = nah; „ist“ entfällt"
+       }
+      ]
      },
      {
       "id": "kurs",
@@ -1932,14 +3469,51 @@
       "stimme": "weiblich",
       "ru": "Курс на плане́ту! Мы сади́мся.",
       "de": "Kurs auf den Planeten! Wir landen.",
-      "info": "на плане́ту: Akkusativ (wohin?). сади́ться heißt „sich setzen“ – auch ein Schiff „setzt sich“ auf den Boden, also „landet“."
+      "teile": [
+       {
+        "ru": "Курс",
+        "de": "Kurs",
+        "erkl": "Kommando ohne Verb"
+       },
+       {
+        "ru": "на плане́ту",
+        "de": "auf den Planeten",
+        "erkl": "Akkusativ, denn wohin?: плане́та → на плане́ту"
+       },
+       {
+        "ru": "Мы сади́мся",
+        "de": "wir landen",
+        "erkl": "wörtlich „wir setzen uns“, von сади́ться"
+       }
+      ]
      },
      {
       "id": "posadka",
       "bild": "landung",
       "ru": "Кора́бль сел на кра́сную плане́ту. Бы́ло ти́хо.",
       "de": "Das Schiff landete auf dem roten Planeten. Es war still.",
-      "info": "кра́сную плане́ту: Akkusativ weiblich (wohin?). Кора́бль ist männlich, deshalb сел. Бы́ло ти́хо = „es war still“."
+      "teile": [
+       {
+        "ru": "Кора́бль",
+        "de": "das Schiff",
+        "erkl": "Nominativ, das Subjekt; auf Russisch männlich"
+       },
+       {
+        "ru": "сел",
+        "de": "landete",
+        "erkl": "wörtlich „setzte sich“; vollendet, von сесть, männlich wegen кора́бль"
+       },
+       {
+        "ru": "на кра́сную плане́ту",
+        "de": "auf dem roten Planeten",
+        "erkl": "Akkusativ, denn das Russische fragt hier wohin?: кра́сная плане́та → на кра́сную плане́ту"
+       },
+       {
+        "ru": "Бы́ло ти́хо",
+        "de": "es war still",
+        "erkl": "ohne Subjekt steht die „es“-Form: бы́ло; ти́хо = still"
+       }
+      ]
      },
      {
       "id": "kto",
@@ -1951,7 +3525,28 @@
       "stimme": "maennlich",
       "ru": "Смотри́те! Кто́-то идёт к нам.",
       "de": "Seht mal! Jemand kommt zu uns.",
-      "info": "к нам = „zu uns“ (к + Dativ von мы). Смотри́те! spricht mehrere Personen an (Ihr/Sie)."
+      "teile": [
+       {
+        "ru": "Смотри́те",
+        "de": "seht mal!",
+        "erkl": "Aufforderung an mehrere (oder an „Sie“), von смотре́ть; zu einer Person: смотри́"
+       },
+       {
+        "ru": "Кто́-то",
+        "de": "jemand",
+        "erkl": "-то: Es ist jemand da, aber man weiß nicht, wer"
+       },
+       {
+        "ru": "идёт",
+        "de": "kommt",
+        "erkl": "„er geht“, von идти́; nach кто́-то steht die „er“-Form. Geht jemand auf uns zu, sagt das Deutsche „kommt“"
+       },
+       {
+        "ru": "к нам",
+        "de": "zu uns",
+        "erkl": "Dativ, denn so verlangt es к (zu wem?): мы → к нам"
+       }
+      ]
      },
      {
       "id": "privet",
@@ -1963,7 +3558,28 @@
       "stimme": "weiblich",
       "ru": "Здра́вствуйте, го́сти! Я до́лго вас ждала́.",
       "de": "Guten Tag, Gäste! Ich habe lange auf euch gewartet.",
-      "info": "ждать + Akkusativ: ждала́ вас (auf wen?). Sula spricht als Frau: ждала́ (ein Mann: ждал)."
+      "teile": [
+       {
+        "ru": "Здра́вствуйте",
+        "de": "guten Tag",
+        "erkl": "höflicher Gruß, auch an mehrere; das erste в spricht man nicht"
+       },
+       {
+        "ru": "го́сти",
+        "de": "(liebe) Gäste",
+        "erkl": "Anrede, Nominativ Plural; Einzahl: гость"
+       },
+       {
+        "ru": "Я до́лго",
+        "de": "ich … lange",
+        "erkl": "до́лго = lange (wie lange?)"
+       },
+       {
+        "ru": "вас ждала́",
+        "de": "habe auf euch gewartet",
+        "erkl": "ждать steht ohne Präposition mit Akkusativ (wen?): вы → вас; eine Frau sagt ждала́"
+       }
+      ]
      },
      {
       "id": "chto",
@@ -1975,7 +3591,23 @@
       "stimme": "weiblich",
       "ru": "Мы то́же ра́ды! Что вы хоти́те?",
       "de": "Wir freuen uns auch! Was möchten Sie?",
-      "info": "ра́ды = „froh, erfreut“ (Mehrzahl, weil „wir“). Что вы хоти́те? ist höflich: вы = Sie."
+      "teile": [
+       {
+        "ru": "Мы то́же ра́ды",
+        "de": "wir freuen uns auch",
+        "erkl": "wörtlich „wir sind auch froh“; ра́ды ist Mehrzahl (ein Mann: рад, eine Frau: ра́да)"
+       },
+       {
+        "ru": "Что",
+        "de": "was",
+        "erkl": "Akkusativ, denn wen oder was?; gesprochen „што“"
+       },
+       {
+        "ru": "вы хоти́те",
+        "de": "möchten Sie",
+        "erkl": "вы = Sie; von хоте́ть (wollen)"
+       }
+      ]
      },
      {
       "id": "borshch",
@@ -1987,7 +3619,34 @@
       "stimme": "weiblich",
       "ru": "Хочу́ борщ! Ра́дио сказа́ло: э́то о́чень вку́сно.",
       "de": "Ich möchte Borschtsch! Das Radio sagte: Das ist sehr lecker.",
-      "info": "борщ ist die rote Suppe aus Roter Bete. Ра́дио ist sächlich und ändert sich nie, darum сказа́ло."
+      "teile": [
+       {
+        "ru": "Хочу́",
+        "de": "ich möchte",
+        "erkl": "von хоте́ть; я kann wegfallen, die Endung -у zeigt „ich“"
+       },
+       {
+        "ru": "борщ",
+        "de": "Borschtsch",
+        "erkl": "Akkusativ, denn wen oder was?; bei Dingen (männlich) wie der Nominativ"
+       },
+       {
+        "ru": "Ра́дио сказа́ло",
+        "de": "das Radio sagte",
+        "erkl": "vollendet, von сказа́ть; ра́дио ist sächlich, darum -ло"
+       },
+       {
+        "ru": "э́то",
+        "de": "das ist",
+        "erkl": "„ist“ entfällt"
+       },
+       {
+        "ru": "о́чень вку́сно",
+        "de": "sehr lecker",
+        "erkl": "nach э́то steht die Form auf -о: вку́сно"
+       }
+      ],
+      "info": "Борщ ist die rote Suppe aus Roter Bete."
      },
      {
       "id": "final",
@@ -1999,7 +3658,28 @@
       "stimme": "maennlich",
       "ru": "У меня́ есть свёкла и капу́ста. Борщ бу́дет!",
       "de": "Ich habe Rote Bete und Kohl. Es gibt Borschtsch!",
-      "info": "у меня́ есть = „ich habe“. Борщ бу́дет! heißt wörtlich „Borschtsch wird sein“ – ein Versprechen."
+      "teile": [
+       {
+        "ru": "У меня́ есть",
+        "de": "ich habe",
+        "erkl": "Genitiv, denn so verlangt es у (bei): я → у меня́; wörtlich „bei mir gibt es“"
+       },
+       {
+        "ru": "свёкла",
+        "de": "Rote Bete",
+        "erkl": "Nominativ: Was man hat, ist im Russischen das Subjekt"
+       },
+       {
+        "ru": "и капу́ста",
+        "de": "und Kohl",
+        "erkl": "Nominativ, ebenfalls Subjekt"
+       },
+       {
+        "ru": "Борщ бу́дет",
+        "de": "es gibt Borschtsch!",
+        "erkl": "wörtlich „Borschtsch wird sein“; бу́дет ist die Zukunft von быть"
+       }
+      ]
      }
     ],
     "fragen": [

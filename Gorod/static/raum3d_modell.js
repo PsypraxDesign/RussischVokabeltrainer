@@ -113,7 +113,8 @@ export function stelleAuf(k, daten, geteilt = {}) {
         kasten: (name) => (wagen.find(q => q.name === name) || {}).kasten,      // Spiegelkasten (rVon, rBis, rAuge) – fährt mit, wenn sich das Modell bewegt
         // Rundumbilder aufnehmen, wenn der Raum fertig steht; augen = { wagen7: [x, y, z], … }
         // weit = Sichtweite der Aufnahme; kasten = { halle: [[x1, y1, z1], [x2, y2, z2]] } für große Räume (dann auch schärfer)
-        spiegelungen(augen = {}, { weit = 40, kasten = {} } = {}) {
+        // vor(name) = vor jeder Aufnahme: ein- und ausblenden, was nicht zugleich zu sehen ist (Universität: Foyer oder Etage)
+        spiegelungen(augen = {}, { weit = 40, kasten = {}, vor = null } = {}) {
             const ziele = [];
             wagen.forEach(q => {
                 const ziel = new THREE.WebGLCubeRenderTarget(kasten[q.name] ? 256 : 128, { type: THREE.HalfFloatType, generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter });
@@ -121,6 +122,7 @@ export function stelleAuf(k, daten, geteilt = {}) {
                 kam.position.fromArray(augen[q.name] || q.kopf.mitte);
                 if (kasten[q.name]) { q.kasten.rVon.value.fromArray(kasten[q.name][0]); q.kasten.rBis.value.fromArray(kasten[q.name][1]); q.kasten.rAuge.value.copy(kam.position); }
                 kam.updateMatrixWorld();
+                if (vor) vor(q.name);
                 kam.update(renderer, szene);
                 ziele.push([q, ziel]);
             });

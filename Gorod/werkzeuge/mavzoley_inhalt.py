@@ -19,6 +19,11 @@ def lade(name):
     return m
 
 
+sys.path.insert(0, HIER)
+import satzteile
+ERKL = satzteile.lies(lade("erklaerungen").TEXT)      # jeder Satz vollständig erklärt
+
+
 def eintrag(zeile, hotspot=False):
     i, ru, de, genus, satz, hinweis, satz_de = zeile
     d = dict(id=i, ru=ru, de=de, genus=genus, satz=satz, satz_de=satz_de)
@@ -40,6 +45,7 @@ def film(fid):
             fehler.append(f"Szene {s['id']} fehlt in filme/{fid}.js")
         if not (s.get("ru") and s.get("de")):
             fehler.append(f"Szene {s['id']}: ru oder de fehlt")
+        satzteile.einsetzen(ERKL, fid, s, fehler)
     fragen = []
     for q in f["fragen"]:
         texte = [q["richtig"][0]] + [x[0] for x in q["falsch"]]
@@ -73,6 +79,9 @@ for fid in REIHE:
     f, n = film(fid)
     filme.append(f)
     fehler += n
+for k in ERKL:
+    print(f"FEHLER erklaerungen: {k} gehört zu keiner Szene")
+    fehler += 1
 inhalt = {
   "entdecken_hinweis": "Du bist im Mausoleum. Tippe auf den Sarkophag, die Wache, die Leinwand …",
   "woerter": [eintrag(z, True) for z in raum.W],
