@@ -1,8 +1,8 @@
 # Übergabe Gorod
 
-**Stand 27.12.2026 (22:20)** – Letzter Commit `f89bfaa` (lokal, noch nicht gepusht). Seither rund 250 geänderte oder neue Einträge in `git status`, **nichts davon committet**; Commit nur auf Wunsch des Nutzers. Laufender Auftrag: „setze jetzt alle vereinbarten ziele um und höre nicht auf, bevor sie erreicht sind“.
+**Stand 27.12.2026 (22:20)** – Alles committet bis `2947f2f` auf dem Branch `gorod-50-orte` (von `master` abgezweigt), **nicht gepusht**. Danach entstandene Änderungen: `git status`. Laufender Auftrag: „setze jetzt alle vereinbarten ziele um und höre nicht auf, bevor sie erreicht sind“.
 
-## Erledigt seit dem Commit
+## Erledigt seit `f89bfaa`
 - **29 Räume** (Wohnhaus, Kreml, Basilius, Poliklinik/Polizei, GUM-Läden, Hotel) und **20 weitere Orte** (St. Petersburg, Bolschoi, Borodino, Tankstelle, Murmansk, Psychologische Fakultät), Aufzählung in `CLAUDE.md`: endgültiges Licht, gemessen, Bilder angesehen. Alle Fahrten durchgespielt.
 - **Autofahrt:** echte Kurven, russische Ansage sofort sichtbar, Motorgeräusch. **Kater im U-Boot:** Hinführen endet nicht mehr vor der Wand.
 - **Murmansk zu Fuß:** neuer Raum `prichal` (Pier) zwischen `kpp` und `podlodka`. **Verhör** (`dopros` in `kpp`) mit Geheimakte; am Ende geht der Schlagbaum auf (`loese` in `raum3d_modell.js`, Aktion `schranke`), nur dann kommt man hindurch. `kpp` danach nachgemessen: 0 ins Leere, 94,4 %, Hinführen 60/60.
