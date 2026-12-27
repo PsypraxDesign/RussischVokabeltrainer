@@ -315,7 +315,7 @@ def ferne():
     for x, rx, h in ((-3.0, 4.5, 3.6), (6.0, 4.0, 3.0), (15.5, 4.0, 3.4)):
         with ding('gora', frei=True, plus=0.0):
             kpp.haufen(x, -0.6, -34.5, rx, h, 0.6, 'kp_fern', 3)
-    for x, br, hh in ((15.4, 1.0, 1.7), (16.7, 1.2, 1.2), (-6.4, 0.9, 1.4)):
+    for x, br, hh in ((8.7, 1.0, 3.1), (9.9, 1.1, 2.5), (-6.4, 0.9, 1.4)):
         with ding('doma', frei=True, plus=0.0):
             kiste('dunkel', x, -0.45, -33.85, x + br, hh, -33.3, r=0.01)
             for a in range(int(br / 0.3)):
@@ -357,6 +357,10 @@ class Schiff:
 
     def stab(s, mat, punkte, r, seg=6):
         rohr(mat, [(s.p(u, v)[0], y, s.p(u, v)[1]) for u, y, v in punkte], r, seg=seg)
+
+    def teil(s):
+        """Jedes Bauteil einzeln: sonst wäre das ganze Schiff ein Klickquader, hinter dem Geschütz und Mast verschwinden."""
+        return ding(s.wort, frei=True, plus=0.0)
 
     def rumpf(s, mat, y1, y2, breite=1.0, bug=0.26):
         b, l = s.b * breite, s.l
@@ -426,7 +430,7 @@ def rettungsboot(s, u, y, v):
 
 def name_am_bug(s, wort, feld, u, y, breite):
     with ding(wort, frei=True, plus=0.0):
-        v = s.b + 0.03
+        v = s.b * 1.04 + 0.025                                             # vor der Bordwand, sonst flimmert die Schrift weg
         (xa, za), (xb, zb) = s.p(u - breite / 2, v), s.p(u + breite / 2, v)
         if s.richtung == 'w':
             x1, x2 = min(xa, xb), max(xa, xb)
@@ -442,50 +446,98 @@ def name_am_bug(s, wort, feld, u, y, breite):
 def flotte():
     # Kreuzer: groß und grau, quer hinter dem U-Boot
     s = Schiff('kreyser', 1.0, -31.2, 14.0, 0.95, 'w')
-    with ding('kreyser', frei=True, plus=0.0):
-        s.rumpf('dunkel', -0.45, -0.1); s.rumpf('ms_grau', -0.1, 1.0, 1.02)
-        s.kasten('ms_hell', 3.2, -0.7, 1.0, 9.8, 0.7, 1.75, r=0.05); s.kasten('ms_grau', 5.6, -0.55, 1.75, 8.8, 0.55, 2.5, r=0.05)
+    with s.teil():
+        s.rumpf('ms_grau', -0.1, 1.0, 1.02)
+    with s.teil():
+        s.rumpf('dunkel', -0.45, -0.1)
+    with s.teil():
+        s.kasten('ms_hell', 3.2, -0.7, 1.0, 9.8, 0.7, 1.75, r=0.05)
+    with s.teil():
+        s.kasten('ms_grau', 5.6, -0.55, 1.75, 8.8, 0.55, 2.5, r=0.05)
+    with s.teil():
         s.kasten('ms_hell', 6.6, -0.45, 2.5, 8.2, 0.45, 3.05, r=0.08)
-        s.kasten('ms_grau', 4.0, -0.3, 1.75, 5.0, 0.3, 2.9, r=0.18); s.kasten('dunkel', 3.98, -0.32, 2.9, 5.02, 0.32, 3.08, r=0.05)
-        s.kasten('kp_schnee', 6.65, -0.47, 3.05, 8.15, 0.47, 3.11, r=0.02); s.kasten('kp_schnee', 3.3, -0.72, 1.75, 5.4, 0.72, 1.8, r=0.02)
-        s.fenster(6.7, 8.1, 2.72, 0.45, 6); s.fenster(5.8, 8.6, 2.05, 0.55, 9); s.fenster(3.5, 9.5, 1.3, 0.7, 14)
+    with s.teil():
+        s.kasten('ms_grau', 4.0, -0.3, 1.75, 5.0, 0.3, 2.9, r=0.18)
+    with s.teil():
+        s.kasten('dunkel', 3.98, -0.32, 2.9, 5.02, 0.32, 3.08, r=0.05)
+    with s.teil():
+        s.kasten('kp_schnee', 6.65, -0.47, 3.05, 8.15, 0.47, 3.11, r=0.02)
+    with s.teil():
+        s.kasten('kp_schnee', 3.3, -0.72, 1.75, 5.4, 0.72, 1.8, r=0.02)
+    with s.teil():
+        s.fenster(6.7, 8.1, 2.72, 0.45, 6)
+    with s.teil():
+        s.fenster(5.8, 8.6, 2.05, 0.55, 9)
+    with s.teil():
+        s.fenster(3.5, 9.5, 1.3, 0.7, 14)
     bullaugen(s, 1.6, 10.6, 0.5, 14)
-    name_am_bug(s, 'kreyser', 'n_kreyser', 9.6, 0.55, 1.9)
+    name_am_bug(s, 'kreyser', 'n_kreyser', 9.3, 0.55, 1.9)
     geschuetz(s, 11.2, 1.0, 1); geschuetz(s, 1.8, 1.0, -1)
     mast(s, 7.4, 3.05, 2.3); radar(s, 6.0, 2.85); rettungsboot(s, 3.6, 1.86, 0.55)
-    eiszapfen(s, 1.8, 8.4, 0.98, 1.0, 24)
+    eiszapfen(s, 1.8, 8.1, 0.98, 1.0, 24)
     # Eisbrecher: rot und weiß, rechts hinter dem Turm
     s = Schiff('ledokol', 16.0, -27.4, 5.4, 0.8, 'w')
-    with ding('ledokol', frei=True, plus=0.0):
-        s.rumpf('dunkel', -0.45, -0.05, 1.0, 0.18); s.rumpf('kp_rot', -0.05, 0.85, 1.04, 0.18)
-        s.kasten('weiss', 0.7, -0.62, 0.85, 3.6, 0.62, 1.55, r=0.07); s.kasten('weiss', 1.7, -0.52, 1.55, 3.3, 0.52, 2.15, r=0.1)
-        s.kasten('ms_orange', 0.95, -0.28, 1.55, 1.5, 0.28, 2.6, r=0.14); s.kasten('dunkel', 0.93, -0.3, 2.6, 1.52, 0.3, 2.74, r=0.04)
+    with s.teil():
+        s.rumpf('kp_rot', -0.05, 0.85, 1.04, 0.18)
+    with s.teil():
+        s.rumpf('dunkel', -0.45, -0.05, 1.0, 0.18)
+    with s.teil():
+        s.kasten('weiss', 0.7, -0.62, 0.85, 3.6, 0.62, 1.55, r=0.07)
+    with s.teil():
+        s.kasten('weiss', 1.7, -0.52, 1.55, 3.3, 0.52, 2.15, r=0.1)
+    with s.teil():
+        s.kasten('ms_orange', 0.95, -0.28, 1.55, 1.5, 0.28, 2.6, r=0.14)
+    with s.teil():
+        s.kasten('dunkel', 0.93, -0.3, 2.6, 1.52, 0.3, 2.74, r=0.04)
+    with s.teil():
         s.kasten('kp_schnee', 1.75, -0.54, 2.15, 3.25, 0.54, 2.21, r=0.02)
-        s.fenster(1.8, 3.2, 1.78, 0.52, 6, 0.2, 0.17); s.fenster(0.9, 3.4, 1.1, 0.62, 7)
+    with s.teil():
+        s.fenster(1.8, 3.2, 1.78, 0.52, 6, 0.2, 0.17)
+    with s.teil():
+        s.fenster(0.9, 3.4, 1.1, 0.62, 7)
     bullaugen(s, 0.7, 3.8, 0.45, 6)
     name_am_bug(s, 'ledokol', 'n_ledokol', 3.5, 0.08, 1.5)
     mast(s, 2.9, 2.15, 1.4, False); rettungsboot(s, 0.8, 1.66, 0.55); eiszapfen(s, 0.5, 4.2, 0.83, 0.86, 16)
     # Korvette: hell, eigener Liegeplatz östlich vom Pier
     s = Schiff('korvet', 14.3, -16.8, 8.6, 0.95, 'sw')
-    with ding('korvet', frei=True, plus=0.0):
-        s.rumpf('dunkel', -0.45, -0.12, 1.0, 0.32); s.rumpf('ms_hell', -0.12, 0.72, 1.03, 0.32)
-        s.kasten('ms_grau', 1.4, -0.68, 0.72, 5.4, 0.68, 1.42, r=0.14); s.kasten('ms_hell', 3.3, -0.55, 1.42, 4.9, 0.55, 2.02, r=0.16)
+    with s.teil():
+        s.rumpf('ms_hell', -0.12, 0.72, 1.03, 0.32)
+    with s.teil():
+        s.rumpf('dunkel', -0.45, -0.12, 1.0, 0.32)
+    with s.teil():
+        s.kasten('ms_grau', 1.4, -0.68, 0.72, 5.4, 0.68, 1.42, r=0.14)
+    with s.teil():
+        s.kasten('ms_hell', 3.3, -0.55, 1.42, 4.9, 0.55, 2.02, r=0.16)
+    with s.teil():
         s.kasten('ms_grau', 1.9, -0.3, 1.42, 2.6, 0.3, 2.1, r=0.14)
-        s.kasten('kp_schnee', 3.4, -0.5, 2.02, 4.8, 0.5, 2.08, r=0.02); s.kasten('kp_schnee', 6.1, -0.45, 0.72, 6.9, 0.45, 0.76, r=0.02)
-        s.fenster(3.45, 4.75, 1.66, 0.55, 5, 0.18, 0.18); s.fenster(1.7, 5.2, 0.98, 0.68, 8)
+    with s.teil():
+        s.kasten('kp_schnee', 3.4, -0.5, 2.02, 4.8, 0.5, 2.08, r=0.02)
+    with s.teil():
+        s.kasten('kp_schnee', 6.1, -0.45, 0.72, 6.9, 0.45, 0.76, r=0.02)
+    with s.teil():
+        s.fenster(3.45, 4.75, 1.66, 0.55, 5, 0.18, 0.18)
+    with s.teil():
+        s.fenster(1.7, 5.2, 0.98, 0.68, 8)
     bullaugen(s, 1.0, 5.6, 0.34, 8)
-    name_am_bug(s, 'korvet', 'n_korvet', 5.5, 0.36, 1.5)
-    geschuetz(s, 6.3, 0.72, 1); mast(s, 3.9, 2.02, 1.9); radar(s, 2.6, 2.35, 0.3); rettungsboot(s, 0.8, 0.84, 0.45); eiszapfen(s, 0.6, 4.5, 0.7, 0.99, 16)
+    name_am_bug(s, 'korvet', 'n_korvet', 5.0, 0.36, 1.5)
+    geschuetz(s, 6.3, 0.72, 1); mast(s, 3.9, 2.02, 1.9); radar(s, 2.6, 2.35, 0.3); rettungsboot(s, 0.8, 0.84, 0.45); eiszapfen(s, 0.6, 4.1, 0.7, 0.99, 16)
     # Wachboot: klein, türkis, westlich vom Pier und ganz nah
     s = Schiff('storozhevik', -0.4, -16.6, 5.8, 0.8, 'so')
-    with ding('storozhevik', frei=True, plus=0.0):
-        s.rumpf('dunkel', -0.45, -0.15, 1.0, 0.34); s.rumpf('ms_gruen', -0.15, 0.48, 1.04, 0.34)
-        s.kasten('weiss', 1.3, -0.52, 0.48, 3.2, 0.52, 1.18, r=0.16); s.kasten('ms_gruen', 1.5, -0.45, 1.18, 2.7, 0.45, 1.34, r=0.06)
+    with s.teil():
+        s.rumpf('ms_gruen', -0.15, 0.48, 1.04, 0.34)
+    with s.teil():
+        s.rumpf('dunkel', -0.45, -0.15, 1.0, 0.34)
+    with s.teil():
+        s.kasten('weiss', 1.3, -0.52, 0.48, 3.2, 0.52, 1.18, r=0.16)
+    with s.teil():
+        s.kasten('ms_gruen', 1.5, -0.45, 1.18, 2.7, 0.45, 1.34, r=0.06)
+    with s.teil():
         s.kasten('kp_schnee', 1.55, -0.43, 1.34, 2.65, 0.43, 1.39, r=0.02)
+    with s.teil():
         s.fenster(1.5, 3.0, 0.78, 0.52, 4, 0.22, 0.22)
     bullaugen(s, 0.8, 3.6, 0.2, 4)
-    name_am_bug(s, 'storozhevik', 'n_kater', 3.6, 0.1, 1.3)
-    geschuetz(s, 4.0, 0.48, 1); mast(s, 2.0, 1.34, 1.2); rettungsboot(s, 0.65, 0.6, 0.3); eiszapfen(s, 0.4, 2.8, 0.46, 0.84, 10)
+    name_am_bug(s, 'storozhevik', 'n_kater', 2.9, 0.1, 1.3)
+    geschuetz(s, 4.0, 0.48, 1); mast(s, 2.0, 1.34, 1.2); rettungsboot(s, 0.65, 0.6, 0.3); eiszapfen(s, 0.4, 2.1, 0.46, 0.84, 8)
     for s2, u in ((Schiff('', 14.3, -16.8, 8.6, 0.95, 'sw'), 0), (Schiff('', -0.4, -16.6, 5.8, 0.8, 'so'), 0)):    # Positionslichter
         with ding('lampochka', frei=True, plus=0.02):
             for v, m in ((0.45, 'ms_pos_g'), (-0.45, 'ms_pos_r')):
@@ -493,14 +545,23 @@ def flotte():
                 kugel(m, 0.06, x, 0.86, z, seg=8, ringe=6)
     # Flugzeugträger: ferner Umriss am Horizont
     s = Schiff('avianosets', 11.8, -32.8, 5.4, 0.55, 'w')
-    with ding('avianosets', frei=True, plus=0.05):
+    with s.teil():
         s.rumpf('ms_fern', -0.45, 1.15, 0.9, 0.2)
+    with s.teil():
         s.kasten('dunkel', -0.1, -0.75, 1.15, 5.3, 0.75, 1.35, r=0.03)
+    with s.teil():
         s.kasten('ms_fern', 1.3, -0.35, 1.35, 2.3, 0.1, 2.3, r=0.06)
+    with s.teil():
         s.stab('dunkel', [(1.8, 2.3, -0.1), (1.8, 3.0, -0.1)], 0.04)
-        s.fenster(1.35, 2.25, 1.95, 0.1, 4, 0.1, 0.1); s.fenster(0.3, 4.8, 1.23, 0.75, 12, 0.05, 0.08)
-        for u in (3.0, 3.9):
-            s.kasten('ms_grau', u - 0.3, 0.1, 1.35, u + 0.3, 0.2, 1.47, r=0.03); s.kasten('ms_grau', u - 0.06, -0.2, 1.38, u + 0.12, 0.5, 1.42, r=0.01)
+    with s.teil():
+        s.fenster(1.35, 2.25, 1.95, 0.1, 4, 0.1, 0.1)
+    with s.teil():
+        s.fenster(0.3, 4.8, 1.23, 0.75, 12, 0.05, 0.08)
+    for u in (3.0, 3.9):
+        with s.teil():
+            s.kasten('ms_grau', u - 0.3, 0.1, 1.35, u + 0.3, 0.2, 1.47, r=0.03)
+        with s.teil():
+            s.kasten('ms_grau', u - 0.06, -0.2, 1.38, u + 0.12, 0.5, 1.42, r=0.01)
 
 
 def hubschrauber():

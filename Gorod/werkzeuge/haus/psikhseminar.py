@@ -71,7 +71,7 @@ U = [(p, n, "Porträt: " + d, "m", f"Э́то портре́т {g}. {r}", f"Das 
 
 # Am Stammplatz steht der Student genau vor der westlichen Porträtspalte (Wygotski, Rubinstein): der Ortsknopf schaut deshalb
 # schräg an ihm vorbei; in den Lektionen über diese beiden tritt er beiseite, und man steht gerade davor.
-PORTRAET_ORT = dict(x=2.55, z=-1.15, dreh=2.48, neig=0.0)
+PORTRAET_ORT = dict(x=2.75, z=-0.85, dreh=2.04, neig=0.06)
 LEKTION_ORT = dict(x=1.25, z=-1.75, dreh=pi, neig=0.02)
 STUDENT_BEISEITE = dict(x=6.2, z=-3.9, ry=-pi / 2, weg=False)
 

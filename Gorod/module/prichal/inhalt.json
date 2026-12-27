@@ -737,7 +737,12 @@
    "rubka": 4,
    "mayak": 4,
    "gora": 3,
-   "doma": 3,
+   "doma": {
+    "x": 4.4,
+    "z": -19.6,
+    "dreh": -0.36,
+    "neig": 0.03
+   },
    "kreyser": {
     "x": 4.0,
     "z": -20.0,
@@ -801,7 +806,7 @@
    "ru": "Доро́га в мете́ль",
    "de": "Der Weg im Schneesturm",
    "zeichen": "🌨️",
-   "thema": "идти́ · дойти́ · перейти́ · до + Genitiv",
+   "thema": "идти́ · дойти́ · пройти́ · перейти́ · до + Genitiv",
    "szenen": [
     {
      "ru": "Начина́ется мете́ль.",
@@ -842,7 +847,7 @@
      "blick": "bochka"
     },
     {
-     "ru": "Тепе́рь на́до перейти́ че́рез прича́л.",
+     "ru": "Тепе́рь на́до пройти́ по прича́лу.",
      "de": "Jetzt müssen wir über den Pier gehen.",
      "ort": {
       "x": 6,
@@ -907,22 +912,22 @@
      ]
     },
     {
-     "ru": "Че́рез что на́до перейти́?",
+     "ru": "По чему́ на́до пройти́?",
      "de": "Worüber muss man gehen?",
      "richtig": {
-      "ru": "Че́рез прича́л.",
+      "ru": "По прича́лу.",
       "de": "Über den Pier."
      },
      "falsch": [
       {
-       "ru": "Че́рез лес.",
+       "ru": "По ле́су.",
        "de": "Durch den Wald.",
        "hinweis": "Durch den Wald geht man hier nicht."
       },
       {
-       "ru": "Че́рез фьорд.",
-       "de": "Über den Fjord.",
-       "hinweis": "Zu Fuß geht das nicht."
+       "ru": "По льду.",
+       "de": "Über das Eis.",
+       "hinweis": "Vom Eis ist nicht die Rede."
       }
      ]
     },
@@ -1313,7 +1318,7 @@
      "blick": "avianosets"
     },
     {
-     "ru": "Матро́сы пьют чай и ждут весну́.",
+     "ru": "Матро́сы пьют чай и ждут весны́.",
      "de": "Die Matrosen trinken Tee und warten auf den Frühling.",
      "wer": "matros"
     }
@@ -1658,7 +1663,7 @@
     },
     {
      "id": "prichal10",
-     "ru": "Откро́йте люк пошире́.",
+     "ru": "Откро́йте люк поши́ре.",
      "de": "Öffnen Sie die Luke weiter.",
      "ziel": "ziel-u-kryshka",
      "hinweis": "Der runde Deckel.",
@@ -1982,7 +1987,7 @@
      },
      "falsch": [
       {
-       "text": "мо́ста",
+       "text": "моста́",
        "de": "der Brücke",
        "hinweis": "че́рез verlangt den Akkusativ."
       },
@@ -2117,7 +2122,7 @@
      "auch": [
       "К ло́дке идём мы."
      ],
-     "erkl": "к ло́дке – Dativ."
+     "erkl": "к ло́дке – Dativ, denn к verlangt ihn."
     },
     {
      "ru": "Иди́те до фонаря́.",
@@ -2126,7 +2131,7 @@
       "фона́рь"
      ],
      "auch": [],
-     "erkl": "до фонаря́ – Genitiv."
+     "erkl": "до фонаря́ – Genitiv, denn до verlangt ihn."
     },
     {
      "ru": "Кот перешёл че́рез трап.",
@@ -2137,7 +2142,7 @@
      "auch": [
       "Че́рез трап перешёл кот."
      ],
-     "erkl": "че́рез трап – Akkusativ."
+     "erkl": "че́рез трап – Akkusativ, denn че́рез verlangt ihn."
     },
     {
      "ru": "Мы идём по прича́лу.",
@@ -2148,7 +2153,7 @@
      "auch": [
       "По прича́лу мы идём."
      ],
-     "erkl": "по прича́лу – Dativ."
+     "erkl": "по прича́лу – Dativ, denn по (entlang) verlangt ihn."
     },
     {
      "ru": "Матро́с ждёт нас у тра́па.",
@@ -2159,7 +2164,7 @@
      "auch": [
       "У тра́па нас ждёт матро́с."
      ],
-     "erkl": "у тра́па – Genitiv."
+     "erkl": "у тра́па – Genitiv, denn у (bei) verlangt ihn."
     },
     {
      "ru": "Мы вошли́ в люк.",

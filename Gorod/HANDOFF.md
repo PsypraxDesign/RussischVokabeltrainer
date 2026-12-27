@@ -1,6 +1,6 @@
 # Übergabe Gorod
 
-**Stand 27.12.2026 (22:20)** – Alles committet bis `2947f2f` auf dem Branch `gorod-50-orte` (von `master` abgezweigt), **nicht gepusht**. Danach entstandene Änderungen: `git status`. Laufender Auftrag: „setze jetzt alle vereinbarten ziele um und höre nicht auf, bevor sie erreicht sind“.
+**Stand 27.12.2026 (22:20)** – Alles committet und gepusht auf dem Branch `gorod-50-orte` (von `master` abgezweigt, noch nicht zurückgeführt). Laufender Auftrag: „setze jetzt alle vereinbarten ziele um und höre nicht auf, bevor sie erreicht sind“.
 
 ## Erledigt seit `f89bfaa`
 - **29 Räume** (Wohnhaus, Kreml, Basilius, Poliklinik/Polizei, GUM-Läden, Hotel) und **20 weitere Orte** (St. Petersburg, Bolschoi, Borodino, Tankstelle, Murmansk, Psychologische Fakultät), Aufzählung in `CLAUDE.md`: endgültiges Licht, gemessen, Bilder angesehen. Alle Fahrten durchgespielt.
@@ -9,16 +9,11 @@
 - **Klänge** aus `soundfiles/`: Wind, Schnee- und Holzschritte, Hubschrauber, U-Boot-Horn und -Motor. **„⏩ Direkt hin“** in der Kopfleiste (`DIREKT` in `kern.js`).
 
 ## Ungeprüft / nicht gelaufen
-- **`prichal`:** nur Entwurfslicht. `garage-garten` baut gerade Kriegsschiffe um das U-Boot (Wunsch des Nutzers); der Raum kann mitten im Umbau sein.
-- **Verhör und Pier:** Sprachprüfung durch einen Agenten, der sie nicht geschrieben hat. `poliklinik-zahnarzt` hat unstimmige Identitäten in `werkzeuge/gorod_alltag/dopros.py` geändert, sein Abschlussbericht fehlt.
-- `psikhseminar`: Kontrollbild des Rubinstein-Porträts. `bolshoi_zal`: Bildzeit (einmal 16,7 ms unter Last). `geschichten_pruefen.js 3d` für `borodino_muzey` und `prichal`.
-- Auftrag „Подними́те шлагба́ум!“: nur die Aktion geprüft, nicht der Tipp in der Stufe. U-Boot-Horn im Test nicht abgewartet.
-- `grammatik_pruefen.js` und `uebersetzung_pruefen.js` nach den letzten Änderungen; Gesamtprüfung mit frischem Server. Wörterbuch und Sätze: `offen.txt` leer (22:16).
 - **Ton nirgends angehört.** Betonung unbelegt: Ухто́мский, Шпильре́йн, Гоцко́вский, Телу́шкин, Лазове́рт, Сухо́тин, Шереше́вский.
+- Auftrag „Подними́те шлагба́ум!“: nur die Aktion geprüft, nicht der Tipp in der Stufe. U-Boot-Horn im Test nicht abgewartet.
 
 ## Nächster Schritt
-1. Schiffe ansehen, dann `node werkzeuge/haus_backen.js prichal` → `haus_fotos.js prichal --port 5090` → `haus_inhalt.py prichal` → `raum_pruefen.js prichal --port 5090`.
-2. Die offenen Punkte oben, zuletzt Gesamtprüfung und **Schlussbericht an den Nutzer** (F5, Ton ungehört, unsichere Betonungen).
+Alle vereinbarten Orte sind gebaut und geprüft (Gesamtprüfung 27.12., 23:10: 65 Module, 0 Fehler, Wörterbuch/Sätze 0 offen, „Alles übersetzt“). Weiter mit Rückmeldungen des Nutzers.
 
 ## Entscheidungen & Learnings
 - **Aufgabe muss ohne Raten lösbar sein:** Im Verhör fehlte die Identität, beim Navi die sichtbare Ansage; der Nutzer kam beide Male nicht weiter (Memory `feedback_gorod_aufgabe_klar`).

@@ -90,13 +90,13 @@ REISE = [
 AUFTRAG = [
     sage(S, "Тепе́рь – ва́ше зада́ние.", "Jetzt zu Ihrem Auftrag."),
     frage(S, "Куда́ вы идёте?", "Wohin gehen Sie?",
-          [a("На подво́дную ло́дку.", "Zum U-Boot.", "lodka"), a("На прича́л.", "Zum Anleger.", "prichal")],
+          [a("На подво́дную ло́дку.", "Zum U-Boot.", "lodka"), a("На прича́л.", "Zum Pier.", "prichal")],
           [f("На подво́дной ло́дке.", "Auf dem U-Boot.", "на подво́дную ло́дку – Akkusativ, denn wohin? «на … ло́дке» heißt wo.")], merke="kuda"),
     frage(L, "Заче́м вы туда́ идёте?", "Wozu gehen Sie dorthin?",
           [a("Я несу́ реце́пт борща́.", "Ich bringe ein Borschtsch-Rezept.", "recept"),
            a("Я хочу́ снима́ть сия́ние.", "Ich will das Polarlicht fotografieren.", "siyanie"),
            a("Я бу́ду игра́ть на гармо́ни.", "Ich werde Ziehharmonika spielen.", "garmon", ("Гармо́нь на моро́зе? Ну-ну.", "Ziehharmonika im Frost? Soso."))],
-          [f("Я несу́ реце́пт борщ.", "Ich bringe Rezept Borschtsch.", "реце́пт борща́ – Genitiv, denn wessen Rezept? борщ → борща́.")], merke="zachem"),
+          [f("Я несу́ реце́пт борщ.", "Ich bringe Rezept Borschtsch.", "реце́пт борща́ – Genitiv, denn ein Rezept wovon? борщ → борща́.")], merke="zachem"),
     frage(S, "К кому́ вы идёте?", "Zu wem gehen Sie?",
           [a("К ко́ку Бори́су.", "Zum Koch Boris.", "kok"), a("К капита́ну Моро́зову.", "Zu Kapitän Morosow.", "kapitan"),
            a("К коту́ Ми́чману.", "Zum Kater Mitschman.", "kot", ("Кот – ва́жный челове́к.", "Der Kater ist ein wichtiger Mann."))],
@@ -172,6 +172,6 @@ DOPROS = dict(
     ende=[dict(wer="serezha", ru="Всё в поря́дке.", de="Alles in Ordnung."), dict(wer="lida", ru="Ла́дно. Печа́ть я поста́влю.", de="Na gut. Den Stempel setze ich."),
           dict(wer="serezha", auf=True, ru="Шлагба́ум откры́т. Проходи́те!", de="Die Schranke ist offen. Gehen Sie durch!")],
     stempel=dict(ru="ПРОВЕ́РЕНО", de="geprüft"),
-    ziele=[dict(modul="prichal", ru="Пешко́м на прича́л", de="zu Fuß zum Anleger", satz="Я иду́ на прича́л.", satz_de="Ich gehe zum Anleger."),
+    ziele=[dict(modul="prichal", ru="Пешко́м на прича́л", de="zu Fuß zum Pier", satz="Я иду́ на прича́л.", satz_de="Ich gehe zum Pier."),
            dict(modul="podlodka", ru="Пешко́м на подво́дную ло́дку", de="zu Fuß zum U-Boot", satz="Я иду́ на подво́дную ло́дку.", satz_de="Ich gehe zum U-Boot.")],
 )

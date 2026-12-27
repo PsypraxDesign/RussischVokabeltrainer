@@ -75,7 +75,7 @@ MONAT_G = wahl("января", "февраля", "марта", "апреля", "
                "ноября", "декабря")
 
 LOC2 = wahl("саду", "лесу", "шкафу", "аэропорту", "полу", "краю", "углу", "мосту", "году", "снегу", "берегу",
-            "носу", "рту", "порту", "бою", "ряду")
+            "носу", "рту", "порту", "бою", "ряду", "борту")
 SUBST_ADJ = wahl("ванной", "столовой", "гостиной", "прихожей", "детской", "мастерской", "учительской", "кладовой", "примерочной",
                  "набережной")
 # Faustregel zum Geschlecht – für Possessiv und Adjektiv, damit falsche Antworten („Мой фами́лия“) nicht bestätigt werden
@@ -613,7 +613,7 @@ regel("praep_u", rf"(?<prae>в|во|на)\s+(?<np>{ADJP2}{LOC2})", "Präpositiv 
                 "в следующем году": "im nächsten Jahr", "в лесу": "im Wald", "в шкафу": "im Schrank",
                 "в аэропорту": "am Flughafen", "на мосту": "auf der Brücke", "в краю": "im Land", "в углу": "in der Ecke",
                 "на берегу": "am Ufer", "в снегу": "im Schnee", "в порту": "im Hafen", "на краю": "am Rand",
-                "на носу": "auf der Nase", "в рту": "im Mund", "в ряду": "in der Reihe", "в первом ряду": "in der ersten Reihe"}})
+                "на носу": "auf der Nase", "на борту": "an Bord", "в рту": "im Mund", "в ряду": "in der Reihe", "в первом ряду": "in der ersten Reihe"}})
 regel("na_hodu", r"на\s+ходу", "на ходу́ = während der Fahrt, im Gehen",
       "Feste Wendung von ход (Gang, Fahrt): на ходу́ = während der Fahrt oder im Gehen: пры́гать на ходу́ (während der Fahrt abspringen).\n"
       "Das betonte -у́ ist hier eine Form des Präpositivs – kein Akkusativ und kein „wohin?“.",
@@ -627,7 +627,7 @@ regel("subst_adj", rf"(?<prae>в|во|на)\s+(?<np>{ADJP}{SUBST_ADJ})", "Nomen 
                  "набережной": "an der Uferstraße"}})
 
 # смотреть на + Akkusativ: „worauf?“, nicht „wohin?“ – vor на_akk_m, sonst gilt dessen Wohin-Erklärung
-regel("smotret_na", rf"(?:смотрит|смотрят|смотрю|смотрим|смотришь|смотрите|смотреть|смотри)\s+на\s+(?<np>{ADJP}{W})", "смотре́ть на + Akkusativ",
+regel("smotret_na", rf"(?:смотрит|смотрят|смотрю|смотрим|смотришь|смотрите|смотреть|смотри|посмотрите|посмотри)\s+на\s+(?<np>{ADJP}{W})", "смотре́ть на + Akkusativ",
       "смотре́ть (schauen) verlangt на mit dem Akkusativ: смотре́ть на монито́р = auf den Bildschirm schauen, смотре́ть на табло́ = auf die Anzeigetafel schauen.\n"
       "Das ist keine Bewegung: на + Akkusativ heißt hier „worauf?“. Bei männlichen Sachen sieht der Akkusativ aus wie der Nominativ.\nHier: {L}")
 # „Слова́ на мя́гкий знак“: Wörter mit dieser Endung – kein „wohin?“, vor на_akk_m
@@ -707,13 +707,13 @@ regel("na_mahlzeit", r"на\s+(?<m>завтрак|обед|ужин)", "на + M
       "Alle drei sind männlich, deshalb sieht der Akkusativ aus wie der Nominativ.\n"
       "Was es zu essen gibt, erfragt man mit что: Что у вас на обе́д? = Was gibt es bei euch zu Mittag?",
       ueb="{de.m}", de={"m": {"завтрак": "zum Frühstück", "обед": "zu Mittag", "ужин": "zum Abendessen"}})
-regel("k_essen", r"(?:к|ко)\s+(?<sp>чаю|кофе|супу|картошке|мясу|рыбе|блинам|борщу)", "к + Dativ: dazu (beim Essen)",
+regel("k_essen", r"(?<!ведут )(?:к|ко)\s+(?<sp>чаю|кофе|супу|картошке|мясу|рыбе|блинам|борщу)", "к + Dativ: dazu (beim Essen)",
       "к mit dem Dativ nennt, wozu man etwas isst oder trinkt: к ча́ю = zum Tee, к су́пу = zur Suppe, к карто́шке = zu den Kartoffeln.\n"
       "Dativ-Endungen: männlich/sächlich -у/-ю, weiblich -е/-и, Plural -ам/-ям. ко́фе bleibt unverändert.\nHier: {L}",
       ueb="{de.sp}", de={"sp": {"чаю": "zum Tee", "кофе": "zum Kaffee", "супу": "zur Suppe", "картошке": "zu den Kartoffeln",
                               "мясу": "zum Fleisch", "рыбе": "zum Fisch", "блинам": "zu den Blini", "борщу": "zum Borschtsch"}})
 # на + unveränderliches Wort, на чём, feste Wendungen: kein „wohin?“ – vor на_akk_m / на_akk_f
-regel("igrat_na", r"(?:играет|играют|играю|играем|играешь|играете|играть|играл|играла|играли)\s+на\s+(?:пианино|рояле|гитаре|скрипке|балалайке)", "игра́ть на + Präpositiv: ein Instrument spielen",
+regel("igrat_na", r"(?:играет|играют|играю|играем|играешь|играете|играть|играл|играла|играли)\s+на\s+(?:пианино|рояле|гитаре|скрипке|балалайке|гармони|гармошке)", "игра́ть на + Präpositiv: ein Instrument spielen",
       "Bei Instrumenten steht игра́ть на mit dem Präpositiv: игра́ть на гита́ре = Gitarre spielen.\n"
       "пиани́но ändert seine Form nie, deshalb sieht man den Fall nicht: игра́ть на пиани́но = Klavier spielen.\n"
       "Bei Spielen und Sport heißt es игра́ть в + Akkusativ: игра́ть в хокке́й.")
@@ -1344,7 +1344,7 @@ regel("beiname", r"(?:иван|петр|василий|николай|алекс
 regel("papa_rimskij", r"папа\s+римский", "па́па ри́мский = der Papst",
       "Feste Bezeichnung, wörtlich „römischer Papa“: па́па ри́мский = der Papst. Das Adjektiv steht hier hinter dem Nomen. па́па ist männlich, obwohl es auf -а endet.",
       ueb="der Papst")
-regel("praedikativ", r"(?<np>" + KEINWORT + r"(?!(?:написал|написала|дает|моют|бывает|выбирает|думают|ловят|работал|руководили|управлять|развил|свечу|чем|считает|владычицей|быть|стать|насыпь|насыпьте|насыпают|называют|говорят|говорит|выбирают|звонили|послушаем|любит|люблю|покорми|двигайте|значит|номер|номера|очень|тоже|так|совсем|мне|тебе|вам|ему|ей|нам|им|же|только|потом|спасибо|колонны|поезда)(?![\p{L}]))(?![\p{L}-]*(?:ой|ую|юю|ого|его|ому|ему|ыми|ими|ых|их)(?![\p{L}]))[\p{L}-]{2,})\s+(?:(?<wem>мне|тебе|вам|ему|ей|нам|им)\s+)?(?:очень\s+)?(?!(?:детская|столовая|прихожая|мастерская|гостиная|ванная|кладовая|больничный|гравий|попугая|чая|заранее|полезнее|калорийнее|важнее|ручкой|отвёрткой|отверткой|пилой|лопатой|салфеткой|водой|рукой|линейкой|парой|скорой|думой|дмитрий|василий|геннадий|евгений|григорий|аркадий|анатолий|виталий|юрий|покой|невский|донской|достоевский|толстой|грозный|стравинский|нижинский|мусоргский|чайковский|бессмертный|священная|быстрее|пирожное|метлой|действие|мудрый|великая|великий|первый|принцессой|спичкой|собой|гораздо|отношений|ложкой|скалкой|лопаткой|вилкой|тряпкой|губкой|крышкой|ножкой|щёткой|щеткой|мышкой|[\p{L}]*(?:ани|яни|ени|ти)е|[\p{L}]*ций)(?![\p{L}]))(?<adj>[\p{L}]+(?:ый|ий|ой|ая|яя|ое|ее|ые|ие))(?=\s*[.!?]|$)", "Adjektiv als Aussage",
+regel("praedikativ", r"(?<np>" + KEINWORT + r"(?!(?:написал|написала|дает|моют|бывает|выбирает|думают|ловят|работал|руководили|управлять|развил|свечу|чем|считает|владычицей|быть|стать|насыпь|насыпьте|насыпают|называют|говорят|говорит|говорил|говорили|выбирают|звонили|послушаем|любит|люблю|покорми|двигайте|значит|номер|номера|очень|тоже|так|совсем|мне|тебе|вам|ему|ей|нам|им|же|только|потом|спасибо|колонны|поезда)(?![\p{L}]))(?![\p{L}-]*(?:ой|ую|юю|ого|его|ому|ему|ыми|ими|ых|их)(?![\p{L}]))[\p{L}-]{2,})\s+(?:(?<wem>мне|тебе|вам|ему|ей|нам|им)\s+)?(?:очень\s+)?(?!(?:детская|столовая|прихожая|мастерская|гостиная|ванная|кладовая|больничный|гравий|попугая|чая|заранее|полезнее|калорийнее|важнее|ручкой|отвёрткой|отверткой|пилой|лопатой|салфеткой|водой|рукой|линейкой|парой|скорой|думой|дмитрий|василий|геннадий|евгений|григорий|аркадий|анатолий|виталий|юрий|покой|невский|донской|достоевский|толстой|грозный|стравинский|нижинский|мусоргский|чайковский|бессмертный|священная|быстрее|пирожное|метлой|действие|мудрый|великая|великий|первый|принцессой|спичкой|собой|гораздо|отношений|ложкой|скалкой|лопаткой|вилкой|тряпкой|губкой|крышкой|ножкой|щёткой|щеткой|мышкой|[\p{L}]*(?:ани|яни|ени|ти)е|[\p{L}]*ций)(?![\p{L}]))(?<adj>[\p{L}]+(?:ый|ий|ой|ая|яя|ое|ее|ые|ие))(?=\s*[.!?]|$)", "Adjektiv als Aussage",
       "Nomen + Adjektiv ohne „ist“: Стол кру́глый = Der Tisch ist rund. Im Präsens fällt „sein“ weg.\n"
       "Das Adjektiv richtet sich trotzdem nach dem Nomen: стол кру́глый (m), ку́ртка тёплая (f), окно́ большо́е (n), бана́ны жёлтые (Pl).\n"
       "?wem: {wem} (Dativ) = für mich/dich …: Он мне большо́й = Er ist mir (zu) groß. Genauer sagt man mit der Kurzform: Он мне вели́к.\n"

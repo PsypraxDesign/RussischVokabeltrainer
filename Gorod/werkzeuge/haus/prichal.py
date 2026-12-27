@@ -93,7 +93,7 @@ RAUM = dict(helligkeit=4.5, raster=1.5, boden="sneg", boeden=[["voda", -20, -45,
           dict(ru="У лю́ка", de="An der Luke", x=6.0, z=-22.7, dreh=0.12, neig=-0.62),
           dict(ru="Вид на ло́дку", de="Blick aufs Boot", x=4.6, z=-18.7, dreh=-0.4, neig=-0.02),
           dict(ru="Вид на корабли́", de="Blick auf die Schiffe", x=6.0, z=-18.6, dreh=0.0, neig=0.03)],
-    ansicht=dict(lodka=6, rubka=4, mayak=4, gora=3, doma=3, kreyser=dict(x=4.0, z=-20.0, dreh=0.25, neig=0.05), ledokol=dict(x=7.6, z=-19.4, dreh=-0.85, neig=0.0), korvet=dict(x=7.2, z=-15.5, dreh=-1.57, neig=0.0),
+    ansicht=dict(lodka=6, rubka=4, mayak=4, gora=3, doma=dict(x=4.4, z=-19.6, dreh=-0.36, neig=0.03), kreyser=dict(x=4.0, z=-20.0, dreh=0.25, neig=0.05), ledokol=dict(x=7.6, z=-19.4, dreh=-0.85, neig=0.0), korvet=dict(x=7.2, z=-15.5, dreh=-1.57, neig=0.0),
                 storozhevik=dict(x=4.9, z=-16.7, dreh=1.45, neig=-0.08), avianosets=dict(x=4.4, z=-19.6, dreh=-0.42, neig=0.02), pushka=dict(x=5.9, z=-20.3, dreh=0.69, neig=0.0), siyanie=2, nebo=2, luna=2, voda=3, prichal=2, vertolet=3),
     figuren=dict(matros=dict(name="Матро́с Ко́ля", stimme="maennlich", haar="#8a6a3c", oben="#1f2f4a", hose="#1a1f2a", x=3.7, z=-19.6, ry=0.8, wort="matros")))
 
@@ -107,7 +107,7 @@ def _s(ru, de, **mehr):
 
 
 GESCHICHTEN = [
-    dict(id="metel", ru="Доро́га в мете́ль", de="Der Weg im Schneesturm", zeichen="🌨️", thema="идти́ · дойти́ · перейти́ · до + Genitiv",
+    dict(id="metel", ru="Доро́га в мете́ль", de="Der Weg im Schneesturm", zeichen="🌨️", thema="идти́ · дойти́ · пройти́ · перейти́ · до + Genitiv",
          szenen=[
              _s("Начина́ется мете́ль.", "Ein Schneesturm beginnt.", blick="nebo"),
              _s("Мы идём от шлагба́ума к мо́рю.", "Wir gehen von der Schranke zum Meer.", ort=_o(6, -1.5, 6, 1.0, -8)),
@@ -115,7 +115,7 @@ GESCHICHTEN = [
              _s("Наконе́ц мы дошли́ до фонаря́.", "Endlich sind wir bis zur Laterne gekommen.", blick="fonar"),
              _s("От фонаря́ мы идём до скаме́йки.", "Von der Laterne gehen wir bis zur Bank.", blick="skameika"),
              _s("Мы обошли́ бо́чку и вы́шли на бе́рег.", "Wir sind um das Fass herumgegangen und ans Ufer gekommen.", blick="bochka"),
-             _s("Тепе́рь на́до перейти́ че́рез прича́л.", "Jetzt müssen wir über den Pier gehen.", ort=_o(6, -12, 6, 0.5, -20)),
+             _s("Тепе́рь на́до пройти́ по прича́лу.", "Jetzt müssen wir über den Pier gehen.", ort=_o(6, -12, 6, 0.5, -20)),
              _s("Мы медле́нно перешли́ че́рез трап.", "Wir sind langsam über den Steg gegangen.", blick="trap"),
              _s("Вот и ло́дка. Мы пришли́!", "Da ist das Boot. Wir sind angekommen!", blick="lodka"),
          ],
@@ -124,8 +124,8 @@ GESCHICHTEN = [
               [("От вокза́ла.", "Vom Bahnhof.", "Vom Bahnhof ist nicht die Rede."), ("От мая́ка.", "Vom Leuchtturm.", "Lies den zweiten Satz.")]),
              ("До чего́ они́ сна́чала дошли́?", "Bis wohin sind sie zuerst gekommen?", ("До фонаря́.", "Bis zur Laterne."),
               [("До я́коря.", "Bis zum Anker.", "Der Anker kommt nicht vor."), ("До мая́ка.", "Bis zum Leuchtturm.", "Der Leuchtturm steht drüben am Fjord.")]),
-             ("Че́рез что на́до перейти́?", "Worüber muss man gehen?", ("Че́рез прича́л.", "Über den Pier."),
-              [("Че́рез лес.", "Durch den Wald.", "Durch den Wald geht man hier nicht."), ("Че́рез фьорд.", "Über den Fjord.", "Zu Fuß geht das nicht.")]),
+             ("По чему́ на́до пройти́?", "Worüber muss man gehen?", ("По прича́лу.", "Über den Pier."),
+              [("По ле́су.", "Durch den Wald.", "Durch den Wald geht man hier nicht."), ("По льду.", "Über das Eis.", "Vom Eis ist nicht die Rede.")]),
              ("Куда́ они́ пришли́?", "Wo sind sie angekommen?", ("К ло́дке.", "Beim Boot."),
               [("К бу́дке.", "Beim Wachhäuschen.", "Von dort sind sie losgegangen."), ("К по́езду.", "Beim Zug.", "Lies den letzten Satz.")]),
          ], ordnen=[1, 4, 6, 7, 9]),
@@ -184,7 +184,7 @@ GESCHICHTEN.append(dict(id="port", ru="Корабли́ в порту́", de="Sc
         _s("Кра́сный ледоко́л лома́ет лёд.", "Der rote Eisbrecher bricht das Eis.", blick="ledokol"),
         _s("Без него́ корабли́ не пройду́т.", "Ohne ihn kommen die Schiffe nicht durch.", blick="led"),
         _s("Далеко́ стои́т авиано́сец.", "Weit draußen liegt ein Flugzeugträger.", blick="avianosets"),
-        _s("Матро́сы пьют чай и ждут весну́.", "Die Matrosen trinken Tee und warten auf den Frühling.", wer="matros"),
+        _s("Матро́сы пьют чай и ждут весны́.", "Die Matrosen trinken Tee und warten auf den Frühling.", wer="matros"),
     ],
     fragen=[
         ("Како́й кора́бль стои́т за ло́дкой?", "Welches Schiff liegt hinter dem Boot?", ("Кре́йсер.", "Der Kreuzer."),
@@ -207,7 +207,7 @@ AUFTRAG = dict(stufe="Am Steg", titel="На прича́ле", text="Matrose Kol
     dict(ru="Прове́рьте кана́т.", de="Prüfen Sie das Tau.", ziel="kanat", hinweis="Vom Poller zum Boot.", danach=("Де́ржит кре́пко.", "Hält fest."), falsch=dict(set="Das ist das Fischernetz.")),
     dict(ru="Посмотри́те на но́мер ло́дки.", de="Schauen Sie sich die Nummer des Bootes an.", ziel="nomer", hinweis="Weiß am Turm.", danach=("Пятьдеся́т оди́н.", "Einundfünfzig."), falsch=dict(tablichka="Das ist ein Schild an Land.")),
     dict(ru="Перейди́те че́рез трап!", de="Gehen Sie über den Steg!", ziel="trap", hinweis="че́рез + Akkusativ.", danach=("Осторо́жно!", "Vorsicht!"), falsch=dict(prichal="Das ist der Pier. Der Steg führt zum Boot.")),
-    dict(ru="Откро́йте люк пошире́.", de="Öffnen Sie die Luke weiter.", ziel="kryshka", hinweis="Der runde Deckel.", danach=("Там тепло́!", "Drinnen ist es warm!"), falsch=dict(lyuk="Das ist die Öffnung. Zieh am Deckel.")),
+    dict(ru="Откро́йте люк поши́ре.", de="Öffnen Sie die Luke weiter.", ziel="kryshka", hinweis="Der runde Deckel.", danach=("Там тепло́!", "Drinnen ist es warm!"), falsch=dict(lyuk="Das ist die Öffnung. Zieh am Deckel.")),
     dict(ru="Расчи́стите тропи́нку!", de="Räumen Sie den Pfad frei!", ziel="lopata", hinweis="Womit? Mit der Schaufel.", danach=("Тепе́рь ви́дно.", "Jetzt sieht man ihn."), falsch=dict(tropinka="Das ist der Pfad. Womit räumst du ihn?")),
     dict(ru="Покажи́те ледоко́л!", de="Zeigen Sie den Eisbrecher!", ziel="ledokol", hinweis="Rot mit weißem Aufbau.", danach=("Он лома́ет лёд.", "Er bricht das Eis."), falsch=dict(kreyser="Das ist der große graue Kreuzer.")),
     dict(ru="Найди́те рада́р.", de="Finden Sie das Radar.", ziel="radar", hinweis="Eine weiße Schüssel über dem Deck.", danach=("Он всё ви́дит.", "Es sieht alles."), falsch=dict(antenna="Das ist die Antenne des U-Boots.")),
@@ -244,7 +244,7 @@ UEBUNGEN = [
     dict(id="wohin", titel="Wohin mit к, до und че́рез?", zeichen="🧭", art="luecke", regel=REGEL_WOHIN, runde=8, aufgaben=[
         _l("Мы идём к …", "Wir gehen zum Boot.", "ло́дке", "к + Dativ: ло́дка → ло́дке.", ("ло́дку", "das Boot (Akkusativ)", "к verlangt den Dativ."), ("ло́дки", "des Bootes", "Genitiv steht nach до, nicht nach к.")),
         _l("Мы дошли́ до …", "Wir sind bis zum Steg gegangen.", "тра́па", "до + Genitiv: трап → тра́па.", ("тра́пу", "dem Steg", "до verlangt den Genitiv."), ("трап", "der Steg", "Nach до steht nicht die Grundform.")),
-        _l("Мы идём че́рез …", "Wir gehen über die Brücke.", "мост", "че́рез + Akkusativ; unbelebt: unverändert.", ("мо́ста", "der Brücke", "че́рез verlangt den Akkusativ."), ("мосту́", "auf der Brücke", "Das steht nach на.")),
+        _l("Мы идём че́рез …", "Wir gehen über die Brücke.", "мост", "че́рез + Akkusativ; unbelebt: unverändert.", ("моста́", "der Brücke", "че́рез verlangt den Akkusativ."), ("мосту́", "auf der Brücke", "Das steht nach на.")),
         _l("Кот идёт по …", "Der Kater geht den Pfad entlang.", "тропи́нке", "по + Dativ.", ("тропи́нку", "den Pfad", "по (entlang) verlangt den Dativ."), ("тропи́нки", "des Pfades", "Genitiv passt nicht nach по.")),
         _l("Подойди́те к …", "Gehen Sie zum Anker.", "я́корю", "я́корь ist männlich: Dativ я́корю.", ("я́коря", "des Ankers", "Das wäre nach до."), ("я́корем", "mit dem Anker", "Das ist der Instrumental.")),
         _l("Мы прошли́ ми́мо …", "Wir sind am Eimer vorbeigegangen.", "ведра́", "ми́мо + Genitiv: ведро́ → ведра́.", ("ведру́", "dem Eimer", "ми́мо verlangt den Genitiv."), ("ведро́м", "mit dem Eimer", "Das ist der Instrumental.")),
@@ -252,11 +252,11 @@ UEBUNGEN = [
         _l("От шлагба́ума до …", "Von der Schranke bis zum Meer.", "мо́ря", "до + Genitiv: мо́ре → мо́ря.", ("мо́рю", "dem Meer", "Dativ steht nach к."), ("мо́ре", "das Meer", "Nach до steht der Genitiv.")),
     ]),
     dict(id="bauen", titel="Sag den Weg", zeichen="🧩", art="bauen", runde=6, regel=REGEL_WOHIN, aufgaben=[
-        dict(ru="Мы идём к ло́дке.", de="Wir gehen zum Boot.", dazu=["ло́дку"], auch=["К ло́дке идём мы."], erkl="к ло́дке – Dativ."),
-        dict(ru="Иди́те до фонаря́.", de="Gehen Sie bis zur Laterne.", dazu=["фона́рь"], auch=[], erkl="до фонаря́ – Genitiv."),
-        dict(ru="Кот перешёл че́рез трап.", de="Der Kater ist über den Steg gegangen.", dazu=["тра́пу"], auch=["Че́рез трап перешёл кот."], erkl="че́рез трап – Akkusativ."),
-        dict(ru="Мы идём по прича́лу.", de="Wir gehen den Pier entlang.", dazu=["прича́ле"], auch=["По прича́лу мы идём."], erkl="по прича́лу – Dativ."),
-        dict(ru="Матро́с ждёт нас у тра́па.", de="Der Matrose erwartet uns am Steg.", dazu=["трап"], auch=["У тра́па нас ждёт матро́с."], erkl="у тра́па – Genitiv."),
+        dict(ru="Мы идём к ло́дке.", de="Wir gehen zum Boot.", dazu=["ло́дку"], auch=["К ло́дке идём мы."], erkl="к ло́дке – Dativ, denn к verlangt ihn."),
+        dict(ru="Иди́те до фонаря́.", de="Gehen Sie bis zur Laterne.", dazu=["фона́рь"], auch=[], erkl="до фонаря́ – Genitiv, denn до verlangt ihn."),
+        dict(ru="Кот перешёл че́рез трап.", de="Der Kater ist über den Steg gegangen.", dazu=["тра́пу"], auch=["Че́рез трап перешёл кот."], erkl="че́рез трап – Akkusativ, denn че́рез verlangt ihn."),
+        dict(ru="Мы идём по прича́лу.", de="Wir gehen den Pier entlang.", dazu=["прича́ле"], auch=["По прича́лу мы идём."], erkl="по прича́лу – Dativ, denn по (entlang) verlangt ihn."),
+        dict(ru="Матро́с ждёт нас у тра́па.", de="Der Matrose erwartet uns am Steg.", dazu=["трап"], auch=["У тра́па нас ждёт матро́с."], erkl="у тра́па – Genitiv, denn у (bei) verlangt ihn."),
         dict(ru="Мы вошли́ в люк.", de="Wir sind durch die Luke hineingegangen.", dazu=["лю́ке"], auch=["В люк вошли́ мы."], erkl="в люк – Akkusativ, denn wohin?"),
     ]),
 ]
