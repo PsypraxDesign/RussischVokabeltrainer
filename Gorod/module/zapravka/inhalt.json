@@ -1,0 +1,2246 @@
+{
+ "entdecken_hinweis": "Schau dich an der Tankstelle um. Tippe alles an: Jedes Ding hat einen Namen. Zurück geht es mit dem Auto (Stufe „Losfahren“).",
+ "woerter": [
+  {
+   "id": "kolonka",
+   "ru": "коло́нка",
+   "de": "die Zapfsäule",
+   "genus": "f",
+   "hotspot": "hs-kolonka",
+   "satz": "Маши́на стои́т у тре́тьей коло́нки.",
+   "satz_de": "Das Auto steht an der dritten Säule.",
+   "hinweis": "у коло́нки – Genitiv nach у: коло́нка → коло́нки."
+  },
+  {
+   "id": "pistolet",
+   "ru": "пистоле́т",
+   "de": "die Zapfpistole",
+   "genus": "m",
+   "hotspot": "hs-pistolet",
+   "satz": "Вста́вьте пистоле́т в бак.",
+   "satz_de": "Stecken Sie die Zapfpistole in den Tank.",
+   "hinweis": "пистоле́т – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "shlang",
+   "ru": "шланг",
+   "de": "der Schlauch",
+   "genus": "m",
+   "hotspot": "hs-shlang",
+   "satz": "Из коло́нки идёт дли́нный шланг.",
+   "satz_de": "Aus der Säule kommt ein langer Schlauch.",
+   "hinweis": "из коло́нки – Genitiv nach из."
+  },
+  {
+   "id": "bak",
+   "ru": "бак",
+   "de": "der Tank",
+   "genus": "m",
+   "hotspot": "hs-bak",
+   "satz": "Бак почти́ пусто́й.",
+   "satz_de": "Der Tank ist fast leer.",
+   "hinweis": "бак ist männlich, daher пусто́й."
+  },
+  {
+   "id": "tablo",
+   "ru": "табло́ с це́нами",
+   "de": "die Preistafel",
+   "genus": "n",
+   "hotspot": "hs-tablo",
+   "satz": "На табло́ це́ны за литр.",
+   "satz_de": "Auf der Tafel stehen die Preise pro Liter.",
+   "hinweis": "на табло́ – Präpositiv; табло́ ändert sich nie. с це́нами – Instrumental Plural."
+  },
+  {
+   "id": "kassa",
+   "ru": "ка́сса",
+   "de": "die Kasse",
+   "genus": "f",
+   "hotspot": "hs-kassa",
+   "satz": "Снача́ла заплати́те на ка́ссе.",
+   "satz_de": "Zahlen Sie zuerst an der Kasse.",
+   "hinweis": "на ка́ссе – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "chek",
+   "ru": "чек",
+   "de": "der Kassenbon",
+   "genus": "m",
+   "hotspot": "hs-chek",
+   "satz": "Не забу́дьте чек.",
+   "satz_de": "Vergessen Sie den Bon nicht.",
+   "hinweis": "чек – Akkusativ, männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "karta",
+   "ru": "термина́л для ка́рты",
+   "de": "das Kartenlesegerät",
+   "genus": "m",
+   "hotspot": "hs-karta",
+   "satz": "Приложи́те ка́рту к термина́лу.",
+   "satz_de": "Halten Sie die Karte an das Gerät.",
+   "hinweis": "ка́рту – Akkusativ; к термина́лу – Dativ nach к."
+  },
+  {
+   "id": "kofe",
+   "ru": "ко́фе",
+   "de": "der Kaffee",
+   "genus": "m",
+   "hotspot": "hs-kofe",
+   "satz": "Мне, пожа́луйста, оди́н ко́фе.",
+   "satz_de": "Für mich bitte einen Kaffee.",
+   "hinweis": "ко́фе ist männlich und ändert sich nie: оди́н горя́чий ко́фе."
+  },
+  {
+   "id": "kofemashina",
+   "ru": "кофемаши́на",
+   "de": "die Kaffeemaschine",
+   "genus": "f",
+   "hotspot": "hs-kofemashina",
+   "satz": "Кофемаши́на стои́т у ка́ссы.",
+   "satz_de": "Die Kaffeemaschine steht bei der Kasse.",
+   "hinweis": "у ка́ссы – Genitiv nach у."
+  },
+  {
+   "id": "moyka",
+   "ru": "автомо́йка",
+   "de": "die Autowaschanlage",
+   "genus": "f",
+   "hotspot": "hs-moyka",
+   "satz": "Пое́дем на автомо́йку.",
+   "satz_de": "Fahren wir in die Waschanlage.",
+   "hinweis": "на автомо́йку – Akkusativ, denn wohin? Endung -а → -у."
+  },
+  {
+   "id": "nasos",
+   "ru": "компре́ссор",
+   "de": "der Luftkompressor",
+   "genus": "m",
+   "hotspot": "hs-nasos",
+   "satz": "Накача́й ши́ны компре́ссором.",
+   "satz_de": "Pump die Reifen mit dem Kompressor auf.",
+   "hinweis": "компре́ссором – Instrumental, denn womit?"
+  },
+  {
+   "id": "naves",
+   "ru": "наве́с",
+   "de": "das Vordach",
+   "genus": "m",
+   "hotspot": "hs-naves",
+   "satz": "Под наве́сом су́хо.",
+   "satz_de": "Unter dem Dach ist es trocken.",
+   "hinweis": "под наве́сом – Instrumental nach под, denn wo?"
+  },
+  {
+   "id": "zapravshchik",
+   "ru": "запра́вщик",
+   "de": "der Tankwart",
+   "genus": "m",
+   "hotspot": "hs-zapravshchik",
+   "satz": "Запра́вщик налива́ет бензи́н.",
+   "satz_de": "Der Tankwart füllt Benzin ein.",
+   "hinweis": "Person: männlich und belebt – Akkusativ запра́вщика."
+  },
+  {
+   "id": "maslo",
+   "ru": "ма́сло",
+   "de": "das Motoröl",
+   "genus": "n",
+   "hotspot": "hs-maslo",
+   "satz": "Прове́рьте ма́сло в мото́ре.",
+   "satz_de": "Prüfen Sie das Öl im Motor.",
+   "hinweis": "ма́сло ist sächlich; в мото́ре – Präpositiv."
+  },
+  {
+   "id": "mashina",
+   "ru": "маши́на",
+   "de": "das Auto",
+   "genus": "f",
+   "hotspot": "hs-mashina",
+   "satz": "Па́па мо́ет маши́ну.",
+   "satz_de": "Papa wäscht das Auto.",
+   "hinweis": "маши́ну – Akkusativ, denn was wäscht er? Endung -а → -у."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "asfalt",
+   "ru": "асфа́льт",
+   "de": "der Asphalt",
+   "genus": "m",
+   "satz": "Асфа́льт мо́крый.",
+   "satz_de": "Der Asphalt ist nass.",
+   "hinweis": "асфа́льт ist männlich."
+  },
+  {
+   "id": "trava",
+   "ru": "трава́",
+   "de": "das Gras",
+   "genus": "f",
+   "satz": "За забо́ром трава́.",
+   "satz_de": "Hinter dem Zaun ist Gras.",
+   "hinweis": "за забо́ром – Instrumental nach за, denn wo?"
+  },
+  {
+   "id": "nebo",
+   "ru": "не́бо",
+   "de": "der Himmel",
+   "genus": "n",
+   "satz": "Не́бо се́рое.",
+   "satz_de": "Der Himmel ist grau.",
+   "hinweis": "не́бо ist sächlich, daher се́рое."
+  },
+  {
+   "id": "derevo",
+   "ru": "де́рево",
+   "de": "der Baum",
+   "genus": "n",
+   "satz": "За забо́ром высо́кое де́рево.",
+   "satz_de": "Hinter dem Zaun steht ein hoher Baum.",
+   "hinweis": "де́рево ist sächlich."
+  },
+  {
+   "id": "zabor",
+   "ru": "забо́р",
+   "de": "der Zaun",
+   "genus": "m",
+   "satz": "Маши́на стои́т не у забо́ра.",
+   "satz_de": "Das Auto steht nicht am Zaun.",
+   "hinweis": "у забо́ра – Genitiv nach у."
+  },
+  {
+   "id": "stolb",
+   "ru": "столб",
+   "de": "der Pfeiler",
+   "genus": "m",
+   "satz": "Наве́с де́ржат два столба́.",
+   "satz_de": "Das Dach wird von zwei Pfeilern getragen.",
+   "hinweis": "два столба́ – nach 2 steht der Genitiv Einzahl."
+  },
+  {
+   "id": "vyveska",
+   "ru": "вы́веска",
+   "de": "das Schild (mit Namen)",
+   "genus": "f",
+   "satz": "На вы́веске напи́сано «Запра́вка».",
+   "satz_de": "Auf dem Schild steht „Tankstelle“.",
+   "hinweis": "на вы́веске – Präpositiv, denn wo?"
+  },
+  {
+   "id": "znak",
+   "ru": "знак",
+   "de": "das Verbots- oder Hinweisschild",
+   "genus": "m",
+   "satz": "Э́тот знак зна́чит: не кури́ть.",
+   "satz_de": "Dieses Schild heißt: Rauchen verboten.",
+   "hinweis": "знак ist männlich."
+  },
+  {
+   "id": "ostrovok",
+   "ru": "острово́к",
+   "de": "die Insel unter den Säulen",
+   "genus": "m",
+   "satz": "Коло́нки стоя́т на островке́.",
+   "satz_de": "Die Säulen stehen auf der Insel.",
+   "hinweis": "на островке́ – Präpositiv; das о in -ок fällt aus."
+  },
+  {
+   "id": "shchetki",
+   "ru": "щётки мо́йки",
+   "de": "die Bürsten der Waschanlage",
+   "genus": "pl",
+   "satz": "Щётки кру́тятся.",
+   "satz_de": "Die Bürsten drehen sich.",
+   "hinweis": "щётки – Mehrzahl von щётка."
+  },
+  {
+   "id": "magazin",
+   "ru": "магази́н",
+   "de": "der Laden",
+   "genus": "m",
+   "satz": "Ка́сса в магази́не.",
+   "satz_de": "Die Kasse ist im Laden.",
+   "hinweis": "в магази́не – Präpositiv, denn wo?"
+  },
+  {
+   "id": "polka",
+   "ru": "по́лка",
+   "de": "das Regal",
+   "genus": "f",
+   "satz": "Чи́псы лежа́т на по́лке.",
+   "satz_de": "Die Chips liegen im Regal.",
+   "hinweis": "на по́лке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "chipsy",
+   "ru": "чи́псы",
+   "de": "die Chips",
+   "genus": "pl",
+   "satz": "Возьми́ чи́псы в доро́гу.",
+   "satz_de": "Nimm Chips für die Fahrt mit.",
+   "hinweis": "в доро́гу – Akkusativ: für die Fahrt."
+  },
+  {
+   "id": "shokolad",
+   "ru": "шокола́д",
+   "de": "die Schokolade",
+   "genus": "m",
+   "satz": "Купи́ мне шокола́д.",
+   "satz_de": "Kauf mir eine Schokolade.",
+   "hinweis": "мне – Dativ, denn wem?"
+  },
+  {
+   "id": "pechenye",
+   "ru": "пече́нье",
+   "de": "die Kekse",
+   "genus": "n",
+   "satz": "Пече́нье вку́сное.",
+   "satz_de": "Die Kekse sind lecker.",
+   "hinweis": "пече́нье ist im Russischen Einzahl und sächlich."
+  },
+  {
+   "id": "voda",
+   "ru": "вода́ в буты́лках",
+   "de": "die Wasserflaschen",
+   "genus": "f",
+   "satz": "Возьми́ буты́лку воды́.",
+   "satz_de": "Nimm eine Flasche Wasser.",
+   "hinweis": "буты́лку воды́ – Akkusativ + Genitiv: Flasche wovon?"
+  },
+  {
+   "id": "prilavok",
+   "ru": "прила́вок",
+   "de": "die Theke",
+   "genus": "m",
+   "satz": "Чек лежи́т на прила́вке.",
+   "satz_de": "Der Bon liegt auf der Theke.",
+   "hinweis": "на прила́вке – Präpositiv; das о in -ок fällt aus."
+  },
+  {
+   "id": "dengi",
+   "ru": "де́ньги",
+   "de": "das Geld",
+   "genus": "pl",
+   "satz": "Вот ва́ши де́ньги.",
+   "satz_de": "Hier ist Ihr Geld.",
+   "hinweis": "де́ньги gibt es nur in der Mehrzahl."
+  },
+  {
+   "id": "vedro",
+   "ru": "ведро́",
+   "de": "der Eimer",
+   "genus": "n",
+   "satz": "В ведре́ вода́ для стёкол.",
+   "satz_de": "Im Eimer ist Wasser für die Scheiben.",
+   "hinweis": "в ведре́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "shchetka",
+   "ru": "щётка для стёкол",
+   "de": "die Scheibenbürste mit Stiel",
+   "genus": "f",
+   "satz": "Помо́й стекло́ щёткой.",
+   "satz_de": "Wasch die Scheibe mit der Bürste.",
+   "hinweis": "щёткой – Instrumental, denn womit? стёкол – Genitiv Plural nach для."
+  },
+  {
+   "id": "urna",
+   "ru": "у́рна",
+   "de": "der Abfalleimer",
+   "genus": "f",
+   "satz": "Брось чек в у́рну.",
+   "satz_de": "Wirf den Bon in den Abfalleimer.",
+   "hinweis": "в у́рну – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "ognetushitel",
+   "ru": "огнетуши́тель",
+   "de": "der Feuerlöscher",
+   "genus": "m",
+   "satz": "Огнетуши́тель всегда́ ря́дом.",
+   "satz_de": "Der Feuerlöscher ist immer in der Nähe.",
+   "hinweis": "огнетуши́тель ist männlich (auf -ь)."
+  },
+  {
+   "id": "yashchik",
+   "ru": "я́щик с песко́м",
+   "de": "die Sandkiste",
+   "genus": "m",
+   "satz": "В я́щике песо́к.",
+   "satz_de": "In der Kiste ist Sand.",
+   "hinweis": "с песко́м – Instrumental: womit gefüllt?"
+  },
+  {
+   "id": "skameyka",
+   "ru": "скаме́йка",
+   "de": "die Bank zum Sitzen",
+   "genus": "f",
+   "satz": "Ма́ма сиди́т на скаме́йке.",
+   "satz_de": "Mama sitzt auf der Bank.",
+   "hinweis": "на скаме́йке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "fonar",
+   "ru": "фона́рь",
+   "de": "die Laterne",
+   "genus": "m",
+   "satz": "Ве́чером гори́т фона́рь.",
+   "satz_de": "Am Abend brennt die Laterne.",
+   "hinweis": "фона́рь ist männlich (auf -ь)."
+  },
+  {
+   "id": "papa",
+   "ru": "па́па",
+   "de": "der Papa",
+   "genus": "m",
+   "satz": "Па́па пла́тит за бензи́н.",
+   "satz_de": "Papa bezahlt das Benzin.",
+   "hinweis": "за бензи́н – Akkusativ nach за (bezahlen für)."
+  },
+  {
+   "id": "kassir",
+   "ru": "касси́р",
+   "de": "die Kassiererin",
+   "genus": "m",
+   "satz": "Касси́р даёт чек.",
+   "satz_de": "Die Kassiererin gibt den Bon.",
+   "hinweis": "касси́р ist grammatisch männlich, auch für eine Frau."
+  },
+  {
+   "id": "koleso",
+   "ru": "колесо́",
+   "de": "das Rad",
+   "genus": "n",
+   "satz": "У маши́ны четы́ре колеса́.",
+   "satz_de": "Das Auto hat vier Räder.",
+   "hinweis": "четы́ре колеса́ – nach 2, 3, 4 steht der Genitiv Einzahl: колесо́ → колеса́."
+  },
+  {
+   "id": "fara",
+   "ru": "фа́ра",
+   "de": "der Scheinwerfer",
+   "genus": "f",
+   "satz": "Ле́вая фа́ра не гори́т.",
+   "satz_de": "Der linke Scheinwerfer brennt nicht.",
+   "hinweis": "ле́вая – weibliches Adjektiv auf -ая, denn фа́ра ist weiblich."
+  },
+  {
+   "id": "bamper",
+   "ru": "ба́мпер",
+   "de": "die Stoßstange",
+   "genus": "m",
+   "satz": "Ба́мпер блести́т.",
+   "satz_de": "Die Stoßstange glänzt.",
+   "hinweis": "ба́мпер ist männlich: блестя́щий ба́мпер."
+  },
+  {
+   "id": "nomer",
+   "ru": "но́мер",
+   "de": "das Nummernschild",
+   "genus": "m",
+   "satz": "На но́мере три ци́фры.",
+   "satz_de": "Auf dem Nummernschild stehen drei Ziffern.",
+   "hinweis": "на но́мере – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "kapot",
+   "ru": "капо́т",
+   "de": "die Motorhaube",
+   "genus": "m",
+   "satz": "Па́па открыва́ет капо́т.",
+   "satz_de": "Papa öffnet die Motorhaube.",
+   "hinweis": "капо́т – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "rul",
+   "ru": "руль",
+   "de": "das Lenkrad",
+   "genus": "m",
+   "satz": "Ко́ля кру́тит руль.",
+   "satz_de": "Kolja dreht am Lenkrad.",
+   "hinweis": "руль – Akkusativ, denn was dreht er? Männlich (auf -ь!): мой руль. Genitiv: руля́."
+  },
+  {
+   "id": "sidenye",
+   "ru": "сиде́нье",
+   "de": "der Sitz",
+   "genus": "n",
+   "satz": "На сиде́нье лежи́т ка́рта.",
+   "satz_de": "Auf dem Sitz liegt eine Karte.",
+   "hinweis": "на сиде́нье – Präpositiv. Wörter auf -ье behalten oft -ье: на сиде́нье."
+  },
+  {
+   "id": "dver_mashiny",
+   "ru": "дверь маши́ны",
+   "de": "die Autotür",
+   "genus": "f",
+   "satz": "Закро́й дверь маши́ны.",
+   "satz_de": "Mach die Autotür zu.",
+   "hinweis": "маши́ны – Genitiv, denn wessen Tür? Endung -а → -ы."
+  },
+  {
+   "id": "zerkalo",
+   "ru": "зе́ркало",
+   "de": "der Seitenspiegel",
+   "genus": "n",
+   "satz": "Па́па смо́трит в зе́ркало.",
+   "satz_de": "Papa schaut in den Spiegel.",
+   "hinweis": "в зе́ркало – Akkusativ, denn wohin schaut er?"
+  },
+  {
+   "id": "bagazhnik",
+   "ru": "бага́жник",
+   "de": "der Kofferraum",
+   "genus": "m",
+   "satz": "Чемода́н лежи́т в бага́жнике.",
+   "satz_de": "Der Koffer liegt im Kofferraum.",
+   "hinweis": "в бага́жнике – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "chemodan",
+   "ru": "чемода́н",
+   "de": "der Koffer",
+   "genus": "m",
+   "satz": "Чемода́н о́чень тяжёлый.",
+   "satz_de": "Der Koffer ist sehr schwer.",
+   "hinweis": "тяжёлый – männliches Adjektiv auf -ый, denn чемода́н ist männlich."
+  },
+  {
+   "id": "arbuz",
+   "ru": "арбу́з",
+   "de": "die Wassermelone",
+   "genus": "m",
+   "satz": "Мы везём арбу́з на да́чу.",
+   "satz_de": "Wir bringen eine Wassermelone auf die Datsche.",
+   "hinweis": "арбу́з – Akkusativ, denn was? на да́чу – Akkusativ, denn wohin?"
+  }
+ ],
+ "raum": {
+  "helligkeit": 1.3,
+  "start": {
+   "x": 4.2,
+   "z": -0.6,
+   "dreh": 0.0,
+   "neig": -0.14
+  },
+  "orte": [
+   {
+    "x": 4.2,
+    "z": -0.6,
+    "dreh": 0.0,
+    "neig": -0.14,
+    "ru": "Вся запра́вка",
+    "de": "Die ganze Tankstelle"
+   },
+   {
+    "x": 5.6,
+    "z": -4.9,
+    "dreh": 0.35,
+    "neig": -0.2,
+    "ru": "Коло́нки",
+    "de": "Zapfsäulen"
+   },
+   {
+    "x": 3.4,
+    "z": -3.4,
+    "dreh": 0.0,
+    "neig": -0.28,
+    "ru": "Маши́на",
+    "de": "Auto"
+   },
+   {
+    "x": 9.6,
+    "z": -6.2,
+    "dreh": 0.0,
+    "neig": -0.18,
+    "ru": "Ка́сса",
+    "de": "Kasse"
+   },
+   {
+    "x": 2.55,
+    "z": -7.45,
+    "dreh": 0.19,
+    "neig": 0.2,
+    "ru": "Автомо́йка",
+    "de": "Waschanlage"
+   },
+   {
+    "x": 2.2,
+    "z": -0.7,
+    "dreh": 0.35,
+    "neig": -0.4,
+    "ru": "Во́здух и вода́",
+    "de": "Luft und Wasser"
+   },
+   {
+    "x": 9.6,
+    "z": -0.6,
+    "dreh": -0.5,
+    "neig": 0.0,
+    "ru": "Табло́",
+    "de": "Preistafel"
+   }
+  ],
+  "spiegel": [
+   6.0,
+   1.5,
+   -6.0
+  ],
+  "himmel": true,
+  "boden": "asfalt",
+  "figuren": {
+   "zapravshchik": {
+    "name": "запра́вщик Оле́г",
+    "stimme": "maennlich",
+    "haar": "#4a3628",
+    "oben": "#e07a2f",
+    "hose": "#2f3a4a",
+    "x": 7.0,
+    "z": -6.9,
+    "ry": -0.9
+   },
+   "kassir": {
+    "name": "Све́та",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#c9963f",
+    "oben": "#1f8a5b",
+    "hose": "#3a3f4a",
+    "x": 9.4,
+    "z": -9.75,
+    "ry": 0.0
+   },
+   "papa": {
+    "name": "Андре́й",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#7d93ab",
+    "hose": "#3a3f4a",
+    "x": 6.3,
+    "z": -4.1,
+    "ry": -2.4
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "bak",
+   "ru": "По́лный бак!",
+   "de": "Voll tanken!",
+   "zeichen": "⛽",
+   "thema": "литр – ли́тра – ли́тров; an der Kasse zahlen",
+   "szenen": [
+    {
+     "ru": "Андре́й приезжа́ет на запра́вку.",
+     "de": "Andrej kommt an der Tankstelle an.",
+     "ort": 0,
+     "licht": "morgen",
+     "figuren": {
+      "papa": {
+       "x": 4.3,
+       "z": -4.2,
+       "ry": 3.141592653589793
+      }
+     }
+    },
+    {
+     "ru": "Он ста́вит маши́ну у тре́тьей коло́нки.",
+     "de": "Er stellt das Auto an die dritte Säule.",
+     "blick": "kolonka"
+    },
+    {
+     "ru": "До́брый день! Ско́лько вам бензи́на?",
+     "de": "Guten Tag! Wie viel Benzin möchten Sie?",
+     "wer": "zapravshchik"
+    },
+    {
+     "ru": "По́лный бак, пожа́луйста!",
+     "de": "Volltanken, bitte!",
+     "wer": "papa",
+     "blick": "bak"
+    },
+    {
+     "ru": "Снача́ла заплати́те на ка́ссе.",
+     "de": "Zahlen Sie zuerst an der Kasse.",
+     "wer": "zapravshchik",
+     "blick": "kassa"
+    },
+    {
+     "ru": "Андре́й идёт в магази́н к ка́ссе.",
+     "de": "Andrej geht in den Laden zur Kasse.",
+     "ort": 3,
+     "figuren": {
+      "papa": {
+       "x": 9.0,
+       "z": -8.2,
+       "ry": 3.141592653589793
+      }
+     }
+    },
+    {
+     "ru": "Тре́тья коло́нка, два́дцать оди́н литр.",
+     "de": "Dritte Säule, einundzwanzig Liter.",
+     "wer": "papa"
+    },
+    {
+     "ru": "Па́па пла́тит ка́ртой и берёт чек.",
+     "de": "Papa bezahlt mit Karte und nimmt den Bon.",
+     "blick": "chek"
+    },
+    {
+     "ru": "Запра́вщик вставля́ет пистоле́т в бак.",
+     "de": "Der Tankwart steckt die Zapfpistole in den Tank.",
+     "ort": 1,
+     "figuren": {
+      "zapravshchik": {
+       "x": 6.2,
+       "z": -7.4,
+       "ry": -1.2
+      }
+     }
+    },
+    {
+     "ru": "Ой! Бак уже́ по́лный, а ли́тров то́лько пятна́дцать.",
+     "de": "Oh! Der Tank ist schon voll, aber es sind erst fünfzehn Liter.",
+     "wer": "zapravshchik"
+    },
+    {
+     "ru": "Зна́чит, в ба́ке ещё был бензи́н!",
+     "de": "Also war noch Benzin im Tank!",
+     "wer": "papa",
+     "figuren": {
+      "papa": {
+       "x": 6.3,
+       "z": -4.1,
+       "ry": -2.4
+      }
+     }
+    },
+    {
+     "ru": "Иди́те на ка́ссу: вам верну́т де́ньги.",
+     "de": "Gehen Sie zur Kasse: Man gibt Ihnen das Geld zurück.",
+     "wer": "zapravshchik",
+     "blick": "dengi"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Где стои́т маши́на?",
+     "de": "Wo steht das Auto?",
+     "richtig": {
+      "ru": "У тре́тьей коло́нки.",
+      "de": "An der dritten Säule."
+     },
+     "falsch": [
+      {
+       "ru": "У пе́рвой коло́нки.",
+       "de": "An der ersten Säule.",
+       "hinweis": "Lies den zweiten Satz: Welche Nummer wird genannt?"
+      },
+      {
+       "ru": "У мо́йки.",
+       "de": "An der Waschanlage.",
+       "hinweis": "Gewaschen wird heute nicht."
+      }
+     ]
+    },
+    {
+     "ru": "Что Андре́й де́лает снача́ла?",
+     "de": "Was macht Andrej zuerst an der Tankstelle?",
+     "richtig": {
+      "ru": "Пла́тит на ка́ссе.",
+      "de": "Er bezahlt an der Kasse."
+     },
+     "falsch": [
+      {
+       "ru": "Сам налива́ет бензи́н.",
+       "de": "Er füllt selbst Benzin ein.",
+       "hinweis": "Einfüllen macht hier der Tankwart – und erst später."
+      },
+      {
+       "ru": "Пьёт ко́фе.",
+       "de": "Er trinkt Kaffee.",
+       "hinweis": "Vom Kaffee ist keine Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько ли́тров вошло́ в бак?",
+     "de": "Wie viele Liter gingen in den Tank?",
+     "richtig": {
+      "ru": "Пятна́дцать ли́тров.",
+      "de": "Fünfzehn Liter."
+     },
+     "falsch": [
+      {
+       "ru": "Два́дцать оди́н литр.",
+       "de": "Einundzwanzig Liter.",
+       "hinweis": "Das hat Andrej bezahlt. Frag nach dem, was in den Tank passte."
+      },
+      {
+       "ru": "Три́дцать ли́тров.",
+       "de": "Dreißig Liter.",
+       "hinweis": "Diese Zahl kommt nicht vor."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ Андре́й идёт на ка́ссу ещё раз?",
+     "de": "Warum geht Andrej noch einmal zur Kasse?",
+     "richtig": {
+      "ru": "Ему́ верну́т де́ньги.",
+      "de": "Er bekommt Geld zurück."
+     },
+     "falsch": [
+      {
+       "ru": "Он забы́л чек.",
+       "de": "Er hat den Bon vergessen.",
+       "hinweis": "Den Bon hat er genommen."
+      },
+      {
+       "ru": "Он хо́чет воды́.",
+       "de": "Er will Wasser.",
+       "hinweis": "Vom Wasser ist nicht die Rede."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    4,
+    6,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "kakaya",
+   "ru": "Кака́я коло́нка?",
+   "de": "Welche Säule?",
+   "zeichen": "🔢",
+   "thema": "Ordnungszahlen: пе́рвая, втора́я, тре́тья",
+   "szenen": [
+    {
+     "ru": "Андре́й стои́т на ка́ссе и ду́мает.",
+     "de": "Andrej steht an der Kasse und überlegt.",
+     "ort": 3,
+     "licht": null,
+     "figuren": {
+      "papa": {
+       "x": 9.0,
+       "z": -8.2,
+       "ry": 3.141592653589793
+      }
+     }
+    },
+    {
+     "ru": "Кака́я у вас коло́нка?",
+     "de": "Welche Säule haben Sie?",
+     "wer": "kassir"
+    },
+    {
+     "ru": "Втора́я. И́ли нет… пе́рвая?",
+     "de": "Die zweite. Oder nein … die erste?",
+     "wer": "papa"
+    },
+    {
+     "ru": "Посмотри́те в окно́, пожа́луйста.",
+     "de": "Sehen Sie bitte hinaus.",
+     "wer": "kassir"
+    },
+    {
+     "ru": "Андре́й выхо́дит и счита́ет коло́нки.",
+     "de": "Andrej geht hinaus und zählt die Säulen.",
+     "ort": 1,
+     "figuren": {
+      "papa": {
+       "x": 5.0,
+       "z": -5.0,
+       "ry": 3.141592653589793
+      }
+     }
+    },
+    {
+     "ru": "Пе́рвая, втора́я, тре́тья.",
+     "de": "Erste, zweite, dritte.",
+     "wer": "papa",
+     "blick": "kolonka"
+    },
+    {
+     "ru": "Маши́на стои́т у тре́тьей коло́нки.",
+     "de": "Das Auto steht an der dritten Säule.",
+     "blick": "mashina"
+    },
+    {
+     "ru": "А кто же стои́т у второ́й?",
+     "de": "Und wer steht an der zweiten?",
+     "wer": "papa"
+    },
+    {
+     "ru": "Никого́: там уже́ пусто́.",
+     "de": "Niemand: Dort ist es schon leer.",
+     "wer": "zapravshchik"
+    },
+    {
+     "ru": "Андре́й бежи́т обра́тно на ка́ссу.",
+     "de": "Andrej läuft zurück zur Kasse.",
+     "ort": 3,
+     "figuren": {
+      "papa": {
+       "x": 9.0,
+       "z": -8.2,
+       "ry": 3.141592653589793
+      }
+     }
+    },
+    {
+     "ru": "Тре́тья! Тре́тья коло́нка!",
+     "de": "Die dritte! Säule drei!",
+     "wer": "papa"
+    },
+    {
+     "ru": "Спаси́бо, что прове́рили, — говори́т Све́та.",
+     "de": "Danke, dass Sie nachgesehen haben, sagt Sweta.",
+     "blick": "kassir"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что спра́шивает касси́р?",
+     "de": "Was fragt die Kassiererin?",
+     "richtig": {
+      "ru": "Кака́я коло́нка?",
+      "de": "Welche Säule?"
+     },
+     "falsch": [
+      {
+       "ru": "Како́й бензи́н?",
+       "de": "Welches Benzin?",
+       "hinweis": "Nach der Sorte wird hier nicht gefragt."
+      },
+      {
+       "ru": "Ско́лько ли́тров?",
+       "de": "Wie viele Liter?",
+       "hinweis": "Nach Litern wird nicht gefragt. Lies den zweiten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лает Андре́й во дворе́?",
+     "de": "Was macht Andrej draußen?",
+     "richtig": {
+      "ru": "Счита́ет коло́нки.",
+      "de": "Er zählt die Säulen."
+     },
+     "falsch": [
+      {
+       "ru": "Мо́ет маши́ну.",
+       "de": "Er wäscht das Auto.",
+       "hinweis": "Gewaschen wird nichts."
+      },
+      {
+       "ru": "Пьёт ко́фе.",
+       "de": "Er trinkt Kaffee.",
+       "hinweis": "Er trinkt nichts, er zählt."
+      }
+     ]
+    },
+    {
+     "ru": "У како́й коло́нки стои́т маши́на?",
+     "de": "An welcher Säule steht das Auto?",
+     "richtig": {
+      "ru": "У тре́тьей.",
+      "de": "An der dritten."
+     },
+     "falsch": [
+      {
+       "ru": "У второ́й.",
+       "de": "An der zweiten.",
+       "hinweis": "Dort steht niemand."
+      },
+      {
+       "ru": "У пе́рвой.",
+       "de": "An der ersten.",
+       "hinweis": "Lies den siebten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Кто стои́т у второ́й коло́нки?",
+     "de": "Wer steht an der zweiten Säule?",
+     "richtig": {
+      "ru": "Никого́.",
+      "de": "Niemand."
+     },
+     "falsch": [
+      {
+       "ru": "Запра́вщик.",
+       "de": "Der Tankwart.",
+       "hinweis": "Der Tankwart sagt es nur."
+      },
+      {
+       "ru": "Грузови́к.",
+       "de": "Ein Lastwagen.",
+       "hinweis": "Ein Lastwagen kommt nicht vor."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    5,
+    7,
+    11
+   ]
+  },
+  {
+   "id": "kofe",
+   "ru": "Ко́фе в доро́гу",
+   "de": "Kaffee für unterwegs",
+   "zeichen": "☕",
+   "thema": "Wohin und wo? – und: einen Kaffee, bitte",
+   "szenen": [
+    {
+     "ru": "Па́па запра́вил маши́ну и захоте́л ко́фе.",
+     "de": "Papa hat getankt und möchte einen Kaffee.",
+     "ort": 3,
+     "licht": "abend",
+     "figuren": {
+      "papa": {
+       "x": 10.6,
+       "z": -8.0,
+       "ry": 3.141592653589793
+      }
+     }
+    },
+    {
+     "ru": "Оди́н ко́фе, пожа́луйста, и шокола́д.",
+     "de": "Einen Kaffee bitte, und eine Schokolade.",
+     "wer": "papa",
+     "blick": "kofemashina"
+    },
+    {
+     "ru": "Вам большо́й и́ли ма́ленький?",
+     "de": "Einen großen oder einen kleinen?",
+     "wer": "kassir"
+    },
+    {
+     "ru": "Большо́й! Нам е́хать далеко́.",
+     "de": "Einen großen! Wir haben weit zu fahren.",
+     "wer": "papa"
+    },
+    {
+     "ru": "Кофемаши́на шуми́т и выпуска́ет пар.",
+     "de": "Die Kaffeemaschine lärmt und dampft.",
+     "blick": "kofemashina"
+    },
+    {
+     "ru": "Андре́й берёт стака́н и идёт к маши́не.",
+     "de": "Andrej nimmt den Becher und geht zum Auto.",
+     "ort": 2,
+     "figuren": {
+      "papa": {
+       "x": 4.1,
+       "z": -4.8,
+       "ry": 2.7
+      }
+     }
+    },
+    {
+     "ru": "Он ста́вит ко́фе на кры́шу маши́ны.",
+     "de": "Er stellt den Kaffee aufs Autodach.",
+     "blick": "mashina"
+    },
+    {
+     "ru": "Андре́й сади́тся и заво́дит мото́р.",
+     "de": "Andrej steigt ein und lässt den Motor an.",
+     "figuren": {
+      "papa": {
+       "x": 3.35,
+       "z": -6.1,
+       "ry": -1.5707963267948966,
+       "sitzt": true,
+       "beine": true
+      }
+     }
+    },
+    {
+     "ru": "Стой! Ваш ко́фе на кры́ше!",
+     "de": "Halt! Ihr Kaffee ist auf dem Dach!",
+     "wer": "zapravshchik"
+    },
+    {
+     "ru": "Андре́й выхо́дит и смеётся.",
+     "de": "Andrej steigt aus und lacht.",
+     "figuren": {
+      "papa": {
+       "x": 3.5,
+       "z": -4.2,
+       "ry": -0.3
+      }
+     }
+    },
+    {
+     "ru": "Тепе́рь ко́фе холо́дный, зато́ весь на ме́сте.",
+     "de": "Jetzt ist der Kaffee kalt, dafür ist er noch ganz da.",
+     "wer": "papa"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что хо́чет купи́ть па́па?",
+     "de": "Was möchte Papa kaufen?",
+     "richtig": {
+      "ru": "Ко́фе и шокола́д.",
+      "de": "Kaffee und Schokolade."
+     },
+     "falsch": [
+      {
+       "ru": "Ко́фе и пече́нье.",
+       "de": "Kaffee und Kekse.",
+       "hinweis": "Lies den zweiten Satz."
+      },
+      {
+       "ru": "Чай и чи́псы.",
+       "de": "Tee und Chips.",
+       "hinweis": "Weder Tee noch Chips."
+      }
+     ]
+    },
+    {
+     "ru": "Како́й ко́фе берёт па́па?",
+     "de": "Was für einen Kaffee nimmt Papa?",
+     "richtig": {
+      "ru": "Большо́й.",
+      "de": "Einen großen."
+     },
+     "falsch": [
+      {
+       "ru": "Ма́ленький.",
+       "de": "Einen kleinen.",
+       "hinweis": "Er hat noch weit zu fahren."
+      },
+      {
+       "ru": "Холо́дный.",
+       "de": "Einen kalten.",
+       "hinweis": "Kalt wird er erst am Ende."
+      }
+     ]
+    },
+    {
+     "ru": "Где стои́т ко́фе, когда́ па́па сади́тся в маши́ну?",
+     "de": "Wo steht der Kaffee, als Papa einsteigt?",
+     "richtig": {
+      "ru": "На кры́ше маши́ны.",
+      "de": "Auf dem Autodach."
+     },
+     "falsch": [
+      {
+       "ru": "На сиде́нье.",
+       "de": "Auf dem Sitz.",
+       "hinweis": "Dort wäre er sicher. Lies den siebten Satz."
+      },
+      {
+       "ru": "На прила́вке.",
+       "de": "Auf der Theke.",
+       "hinweis": "Von der Theke hat er ihn mitgenommen."
+      }
+     ]
+    },
+    {
+     "ru": "Кто кричи́т «Стой!»?",
+     "de": "Wer ruft „Halt!“?",
+     "richtig": {
+      "ru": "Запра́вщик.",
+      "de": "Der Tankwart."
+     },
+     "falsch": [
+      {
+       "ru": "Касси́р.",
+       "de": "Die Kassiererin.",
+       "hinweis": "Sie ist im Laden."
+      },
+      {
+       "ru": "Ко́ля.",
+       "de": "Kolja.",
+       "hinweis": "Kolja ist nicht mitgefahren."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    5,
+    7,
+    9,
+    11
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-kolonka": {
+    "ru": "коло́нка",
+    "de": "die Zapfsäule"
+   },
+   "ziel-u-pistolet": {
+    "ru": "пистоле́т",
+    "de": "die Zapfpistole"
+   },
+   "ziel-u-shlang": {
+    "ru": "шланг",
+    "de": "der Schlauch"
+   },
+   "ziel-u-bak": {
+    "ru": "бак",
+    "de": "der Tank"
+   },
+   "ziel-u-tablo": {
+    "ru": "табло́ с це́нами",
+    "de": "die Preistafel"
+   },
+   "ziel-u-kassa": {
+    "ru": "ка́сса",
+    "de": "die Kasse"
+   },
+   "ziel-u-chek": {
+    "ru": "чек",
+    "de": "der Kassenbon"
+   },
+   "ziel-u-kofe": {
+    "ru": "ко́фе",
+    "de": "der Kaffee"
+   },
+   "ziel-u-kofemashina": {
+    "ru": "кофемаши́на",
+    "de": "die Kaffeemaschine"
+   },
+   "ziel-u-moyka": {
+    "ru": "автомо́йка",
+    "de": "die Autowaschanlage"
+   },
+   "ziel-u-nasos": {
+    "ru": "компре́ссор",
+    "de": "der Luftkompressor"
+   },
+   "ziel-u-maslo": {
+    "ru": "ма́сло",
+    "de": "das Motoröl"
+   },
+   "ziel-u-shchetki": {
+    "ru": "щётки мо́йки",
+    "de": "die Bürsten der Waschanlage"
+   },
+   "ziel-u-prilavok": {
+    "ru": "прила́вок",
+    "de": "die Theke"
+   },
+   "ziel-u-dengi": {
+    "ru": "де́ньги",
+    "de": "das Geld"
+   },
+   "ziel-u-vedro": {
+    "ru": "ведро́",
+    "de": "der Eimer"
+   },
+   "ziel-u-shchetka": {
+    "ru": "щётка для стёкол",
+    "de": "die Scheibenbürste mit Stiel"
+   },
+   "ziel-u-urna": {
+    "ru": "у́рна",
+    "de": "der Abfalleimer"
+   },
+   "ziel-u-ognetushitel": {
+    "ru": "огнетуши́тель",
+    "de": "der Feuerlöscher"
+   },
+   "ziel-u-yashchik": {
+    "ru": "я́щик с песко́м",
+    "de": "die Sandkiste"
+   },
+   "ziel-u-koleso": {
+    "ru": "колесо́",
+    "de": "das Rad"
+   },
+   "ziel-u-bagazhnik": {
+    "ru": "бага́жник",
+    "de": "der Kofferraum"
+   }
+  },
+  "zadaniya": {
+   "titel": "Richtig tanken",
+   "text": "Andrej braucht Hilfe an der Tankstelle. Hör zu und tippe das Richtige an – in der ersten Runde in der richtigen Reihenfolge.",
+   "runde": 7,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "zapravka01",
+     "ru": "Посмотри́ це́ны на табло́.",
+     "de": "Sieh dir die Preise auf der Tafel an.",
+     "ziel": "ziel-u-tablo",
+     "hinweis": "Die hohe Tafel vorne rechts.",
+     "danach": {
+      "ru": "Бензи́н до́рого сто́ит.",
+      "de": "Benzin ist teuer."
+     }
+    },
+    {
+     "id": "zapravka02",
+     "ru": "Заплати́ на ка́ссе.",
+     "de": "Zahl an der Kasse.",
+     "ziel": "ziel-u-kassa",
+     "hinweis": "на ка́ссе – im Laden, auf der Theke.",
+     "falsch": {
+      "ziel-u-prilavok": "Das ist die ganze Theke. Gesucht ist die Kasse darauf."
+     },
+     "danach": {
+      "ru": "Тре́тья коло́нка, два́дцать ли́тров.",
+      "de": "Dritte Säule, zwanzig Liter."
+     }
+    },
+    {
+     "id": "zapravka03",
+     "ru": "Возьми́ чек.",
+     "de": "Nimm den Bon.",
+     "ziel": "ziel-u-chek",
+     "hinweis": "Der kleine weiße Zettel auf der Theke.",
+     "falsch": {
+      "ziel-u-dengi": "Das ist Geld. чек ist der Kassenzettel."
+     },
+     "danach": {
+      "ru": "Чек у меня́.",
+      "de": "Ich habe den Bon."
+     }
+    },
+    {
+     "id": "zapravka04",
+     "ru": "Подойди́ к тре́тьей коло́нке.",
+     "de": "Geh zur dritten Säule.",
+     "ziel": "ziel-u-kolonka",
+     "hinweis": "тре́тья = dritte. Die Säulen tragen Nummern.",
+     "danach": {
+      "ru": "Вот она́, тре́тья.",
+      "de": "Da ist sie, die dritte."
+     }
+    },
+    {
+     "id": "zapravka05",
+     "ru": "Откро́й бак.",
+     "de": "Öffne den Tank.",
+     "ziel": "ziel-u-bak",
+     "hinweis": "Die kleine runde Klappe hinten am Auto, auf der Seite der Säulen.",
+     "falsch": {
+      "ziel-u-bagazhnik": "Das ist der Kofferraum, nicht der Tank."
+     },
+     "danach": {
+      "ru": "Бак откры́т.",
+      "de": "Der Tank ist offen."
+     }
+    },
+    {
+     "id": "zapravka06",
+     "ru": "Вста́вь пистоле́т в бак.",
+     "de": "Steck die Zapfpistole in den Tank.",
+     "ziel": "ziel-u-pistolet",
+     "hinweis": "Der Griff mit dem Schlauch an der Säule.",
+     "falsch": {
+      "ziel-u-shlang": "Das ist der Schlauch. Gesucht ist der Griff, den man in den Tank steckt."
+     },
+     "danach": {
+      "ru": "Бензи́н идёт.",
+      "de": "Das Benzin läuft."
+     }
+    },
+    {
+     "id": "zapravka07",
+     "ru": "Прове́рь ма́сло.",
+     "de": "Prüf das Öl.",
+     "ziel": "ziel-u-maslo",
+     "hinweis": "Die gelben Flaschen im Laden.",
+     "danach": {
+      "ru": "Ма́сло в поря́дке.",
+      "de": "Das Öl ist in Ordnung."
+     }
+    },
+    {
+     "id": "zapravka08",
+     "ru": "Накача́й колесо́. Где компре́ссор?",
+     "de": "Pump den Reifen auf. Wo ist der Kompressor?",
+     "ziel": "ziel-u-nasos",
+     "hinweis": "Der gelbe Kasten vorne links.",
+     "falsch": {
+      "ziel-u-koleso": "Das ist das Rad selbst. Gesucht ist das Gerät für die Luft."
+     },
+     "danach": {
+      "ru": "Ши́ны твёрдые.",
+      "de": "Die Reifen sind hart."
+     }
+    },
+    {
+     "id": "zapravka09",
+     "ru": "Помо́й стекло́. Возьми́ щётку.",
+     "de": "Wasch die Scheibe. Nimm die Bürste.",
+     "ziel": "ziel-u-shchetka",
+     "hinweis": "Die Bürste mit Stiel neben dem Eimer.",
+     "falsch": {
+      "ziel-u-shchetki": "Das sind die großen Bürsten der Waschanlage."
+     },
+     "danach": {
+      "ru": "Стекло́ чи́стое.",
+      "de": "Die Scheibe ist sauber."
+     }
+    },
+    {
+     "id": "zapravka10",
+     "ru": "Купи́ ко́фе. Где кофемаши́на?",
+     "de": "Kauf Kaffee. Wo ist die Kaffeemaschine?",
+     "ziel": "ziel-u-kofemashina",
+     "hinweis": "Rechts im Laden.",
+     "falsch": {
+      "ziel-u-kofe": "Das ist schon der fertige Kaffee im Becher."
+     },
+     "danach": {
+      "ru": "Ко́фе гото́в.",
+      "de": "Der Kaffee ist fertig."
+     }
+    },
+    {
+     "id": "zapravka11",
+     "ru": "Вы́брось чек в у́рну.",
+     "de": "Wirf den Bon in den Abfalleimer.",
+     "ziel": "ziel-u-urna",
+     "hinweis": "Der grüne Eimer bei den Säulen.",
+     "falsch": {
+      "ziel-u-vedro": "Im Eimer ist Wasser für die Scheiben."
+     },
+     "danach": {
+      "ru": "Чи́сто!",
+      "de": "Sauber!"
+     }
+    },
+    {
+     "id": "zapravka12",
+     "ru": "Пое́дем на автомо́йку. Где она́?",
+     "de": "Fahren wir in die Waschanlage. Wo ist sie?",
+     "ziel": "ziel-u-moyka",
+     "hinweis": "Hinter den Säulen links, mit Schild.",
+     "danach": {
+      "ru": "Маши́на блести́т!",
+      "de": "Das Auto glänzt!"
+     }
+    },
+    {
+     "id": "zapravka13",
+     "ru": "Бензи́н проли́лся! Возьми́ песо́к.",
+     "de": "Benzin ist verschüttet! Nimm Sand.",
+     "ziel": "ziel-u-yashchik",
+     "hinweis": "Die rote Kiste beim rechten Pfeiler.",
+     "falsch": {
+      "ziel-u-ognetushitel": "Der Feuerlöscher ist für Feuer. Für Verschüttetes nimmt man Sand."
+     },
+     "danach": {
+      "ru": "Споко́йно, мы убра́ли.",
+      "de": "Ganz ruhig, wir haben es beseitigt."
+     }
+    },
+    {
+     "id": "zapravka14",
+     "ru": "Где огнетуши́тель? Покажи́.",
+     "de": "Wo ist der Feuerlöscher? Zeig ihn.",
+     "ziel": "ziel-u-ognetushitel",
+     "hinweis": "Rot, hinten beim rechten Pfeiler.",
+     "danach": {
+      "ru": "Хорошо́, он здесь.",
+      "de": "Gut, er ist da."
+     }
+    }
+   ],
+   "folgen": [
+    [
+     "zapravka01",
+     "zapravka02",
+     "zapravka03",
+     "zapravka04",
+     "zapravka05",
+     "zapravka06",
+     "zapravka11"
+    ],
+    [
+     "zapravka08",
+     "zapravka09",
+     "zapravka10",
+     "zapravka07",
+     "zapravka12",
+     "zapravka14",
+     "zapravka13"
+    ]
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "kassa",
+   "titel": "An der Kasse: Liter und Säule",
+   "zeichen": "⛽",
+   "art": "luecke",
+   "regel": "<p><b>Wie viel?</b> Nach der Zahl richtet sich die Form:</p><table><tr><th>Zahl</th><th>Form</th></tr><tr><td>1, 21, 31 …</td><td><b>литр</b></td></tr><tr><td>2, 3, 4, 22 …</td><td><b>ли́тра</b></td></tr><tr><td>5–20, 25–30 …</td><td><b>ли́тров</b></td></tr></table><p><b>Welche?</b> – Ordnungszahlen sind Adjektive: <b>пе́рвая, втора́я, тре́тья</b> коло́нка; an der Säule: <b>у тре́тьей коло́нки</b> (Genitiv).</p><p><b>Wohin?</b> на запра́вку (Akkusativ). <b>Wo?</b> на запра́вке (Präpositiv).</p>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "Два́дцать … бензи́на, пожа́луйста.",
+     "de": "Zwanzig Liter Benzin, bitte.",
+     "richtig": {
+      "text": "ли́тров",
+      "erkl": "ли́тров – Genitiv Mehrzahl, denn nach 5–20 (auch 20).",
+      "de": "Zwanzig Liter Benzin, bitte."
+     },
+     "falsch": [
+      {
+       "text": "ли́тра",
+       "de": "Liter (nach 2, 3, 4)",
+       "hinweis": "ли́тра steht nach 2, 3 und 4. два́дцать ist 20."
+      },
+      {
+       "text": "литр",
+       "de": "ein Liter",
+       "hinweis": "литр steht nach 1, 21, 31 …"
+      }
+     ]
+    },
+    {
+     "text": "Три … бензи́на, пожа́луйста.",
+     "de": "Drei Liter Benzin, bitte.",
+     "richtig": {
+      "text": "ли́тра",
+      "erkl": "ли́тра – Genitiv Einzahl, denn nach 2, 3, 4.",
+      "de": "Drei Liter Benzin, bitte."
+     },
+     "falsch": [
+      {
+       "text": "ли́тров",
+       "de": "Liter (nach 5 und mehr)",
+       "hinweis": "ли́тров steht ab fünf."
+      },
+      {
+       "text": "литр",
+       "de": "ein Liter",
+       "hinweis": "литр steht nach 1, 21, 31 …"
+      }
+     ]
+    },
+    {
+     "text": "Два́дцать оди́н …",
+     "de": "Einundzwanzig Liter.",
+     "richtig": {
+      "text": "литр",
+      "erkl": "литр – Nominativ, denn das letzte Zahlwort ist оди́н.",
+      "de": "Einundzwanzig Liter."
+     },
+     "falsch": [
+      {
+       "text": "ли́тра",
+       "de": "Liter (nach 2, 3, 4)",
+       "hinweis": "ли́тра steht nach 2, 3, 4. Hier endet die Zahl auf оди́н."
+      },
+      {
+       "text": "ли́тров",
+       "de": "Liter (nach 5 und mehr)",
+       "hinweis": "Bei …оди́н kommt wieder die Grundform."
+      }
+     ]
+    },
+    {
+     "text": "Запра́вьте маши́ну у … коло́нки.",
+     "de": "Tanken Sie das Auto an der dritten Säule.",
+     "richtig": {
+      "text": "тре́тьей",
+      "erkl": "тре́тьей – Genitiv nach у, weiblich: -ьей.",
+      "de": "Tanken Sie das Auto an der dritten Säule."
+     },
+     "falsch": [
+      {
+       "text": "тре́тья",
+       "de": "die dritte",
+       "hinweis": "Das ist der Nominativ. Nach у steht der Genitiv."
+      },
+      {
+       "text": "тре́тью",
+       "de": "die dritte (Akk.)",
+       "hinweis": "Das ist der Akkusativ. у verlangt den Genitiv."
+      }
+     ],
+     "blick": "kolonka"
+    },
+    {
+     "text": "Втора́я и́ли … коло́нка?",
+     "de": "Die zweite oder die dritte Säule?",
+     "richtig": {
+      "text": "тре́тья",
+      "erkl": "тре́тья – Nominativ, weiblich, denn коло́нка ist weiblich.",
+      "de": "Die zweite oder die dritte Säule?"
+     },
+     "falsch": [
+      {
+       "text": "тре́тий",
+       "de": "der dritte",
+       "hinweis": "тре́тий ist männlich. коло́нка ist weiblich."
+      },
+      {
+       "text": "тре́тье",
+       "de": "das dritte",
+       "hinweis": "тре́тье ist sächlich."
+      }
+     ]
+    },
+    {
+     "text": "Мы е́дем на …",
+     "de": "Wir fahren zur Tankstelle.",
+     "richtig": {
+      "text": "запра́вку",
+      "erkl": "запра́вку – Akkusativ, denn wohin? Endung -а → -у.",
+      "de": "Wir fahren zur Tankstelle."
+     },
+     "falsch": [
+      {
+       "text": "запра́вке",
+       "de": "an der Tankstelle",
+       "hinweis": "Präpositiv antwortet auf wo? Hier ist wohin? gefragt."
+      },
+      {
+       "text": "запра́вка",
+       "de": "die Tankstelle",
+       "hinweis": "Nach на bei wohin? steht der Akkusativ."
+      }
+     ]
+    },
+    {
+     "text": "Па́па стои́т на …",
+     "de": "Papa steht an der Tankstelle.",
+     "richtig": {
+      "text": "запра́вке",
+      "erkl": "запра́вке – Präpositiv, denn wo? Endung -а → -е.",
+      "de": "Papa steht an der Tankstelle."
+     },
+     "falsch": [
+      {
+       "text": "запра́вку",
+       "de": "zur Tankstelle",
+       "hinweis": "Akkusativ antwortet auf wohin? Hier ist wo? gefragt."
+      },
+      {
+       "text": "запра́вки",
+       "de": "der Tankstelle",
+       "hinweis": "Das ist der Genitiv. на + wo? verlangt den Präpositiv."
+      }
+     ]
+    },
+    {
+     "text": "Заплати́ за бензи́н на …",
+     "de": "Bezahl das Benzin an der Kasse.",
+     "richtig": {
+      "text": "ка́ссе",
+      "erkl": "ка́ссе – Präpositiv, denn wo? Endung -а → -е.",
+      "de": "Bezahl das Benzin an der Kasse."
+     },
+     "falsch": [
+      {
+       "text": "ка́ссу",
+       "de": "zur Kasse",
+       "hinweis": "на ка́ссу wäre wohin? Hier: wo bezahlt man?"
+      },
+      {
+       "text": "ка́сса",
+       "de": "die Kasse",
+       "hinweis": "Nach на steht bei wo? der Präpositiv."
+      }
+     ],
+     "blick": "kassa"
+    },
+    {
+     "text": "Мне оди́н … ко́фе.",
+     "de": "Für mich einen großen Kaffee.",
+     "richtig": {
+      "text": "большо́й",
+      "erkl": "большо́й – ко́фе ist männlich, Akkusativ unbelebt wie Nominativ.",
+      "de": "Für mich einen großen Kaffee."
+     },
+     "falsch": [
+      {
+       "text": "большу́ю",
+       "de": "eine große",
+       "hinweis": "ко́фе ist männlich."
+      },
+      {
+       "text": "большо́е",
+       "de": "ein großes",
+       "hinweis": "Im Alltag hört man das, richtig ist aber männlich: большо́й ко́фе."
+      }
+     ],
+     "blick": "kofe"
+    }
+   ]
+  },
+  {
+   "id": "bau",
+   "titel": "Sätze an der Tankstelle",
+   "zeichen": "🧩",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p>Lege den Satz aus den Wörtern. <b>Куда́?</b> на запра́вку, в бак (Akkusativ) – <b>где?</b> на запра́вке, в ба́ке (Präpositiv).</p>",
+   "aufgaben": [
+    {
+     "ru": "Вста́вьте пистоле́т в бак.",
+     "de": "Stecken Sie die Zapfpistole in den Tank.",
+     "dazu": [
+      "ба́ке"
+     ],
+     "erkl": "в бак – Akkusativ, denn wohin?"
+    },
+    {
+     "ru": "Пое́дем на запра́вку.",
+     "de": "Fahren wir zur Tankstelle.",
+     "dazu": [
+      "запра́вке"
+     ],
+     "erkl": "на запра́вку – Akkusativ, denn wohin? Endung -а → -у."
+    },
+    {
+     "ru": "Маши́на стои́т у тре́тьей коло́нки.",
+     "de": "Das Auto steht an der dritten Säule.",
+     "dazu": [
+      "тре́тья"
+     ],
+     "auch": [
+      "У тре́тьей коло́нки стои́т маши́на."
+     ],
+     "erkl": "у тре́тьей коло́нки – Genitiv nach у."
+    },
+    {
+     "ru": "Снача́ла заплати́те на ка́ссе.",
+     "de": "Zahlen Sie zuerst an der Kasse.",
+     "dazu": [
+      "ка́ссу"
+     ],
+     "auch": [
+      "Заплати́те снача́ла на ка́ссе."
+     ],
+     "erkl": "на ка́ссе – Präpositiv, denn wo?"
+    },
+    {
+     "ru": "Па́па прове́рил ма́сло и ши́ны.",
+     "de": "Papa hat das Öl und die Reifen geprüft.",
+     "dazu": [
+      "ши́ну"
+     ],
+     "auch": [
+      "Па́па прове́рил ши́ны и ма́сло."
+     ],
+     "erkl": "ма́сло, ши́ны – Akkusativ, denn was? Unbelebt: wie im Nominativ."
+    },
+    {
+     "ru": "Заглуши́ мото́р, пожа́луйста.",
+     "de": "Stell bitte den Motor ab.",
+     "dazu": [
+      "мото́ра"
+     ],
+     "auch": [
+      "Пожа́луйста, заглуши́ мото́р."
+     ],
+     "erkl": "мото́р – Akkusativ, männlich und unbelebt: wie im Nominativ."
+    },
+    {
+     "ru": "Мы дое́хали до запра́вки.",
+     "de": "Wir sind bis zur Tankstelle gekommen.",
+     "dazu": [
+      "запра́вку"
+     ],
+     "erkl": "до запра́вки – Genitiv nach до, Endung -а → -и."
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Lämpchen, Reifen, Öl",
+   "zeichen": "🚨",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Wenn am Armaturenbrett etwas leuchtet: <b>Что гори́т?</b> Lerne die Wörter für Lämpchen, Reifen und Öl.</p>",
+   "aufgaben": [
+    {
+     "titel": "Was leuchtet?",
+     "paare": [
+      [
+       "ла́мпочка бензи́на",
+       "das Benzin wird knapp"
+      ],
+      [
+       "ла́мпочка ма́сла",
+       "zu wenig Öl"
+      ],
+      [
+       "ла́мпочка аккумуля́тора",
+       "die Batterie lädt nicht"
+      ],
+      [
+       "ла́мпочка ремня́",
+       "nicht angeschnallt"
+      ],
+      [
+       "ла́мпочка ручника́",
+       "die Handbremse ist an"
+      ]
+     ]
+    },
+    {
+     "titel": "Was tun?",
+     "paare": [
+      [
+       "прове́рить ма́сло",
+       "Öl prüfen"
+      ],
+      [
+       "накача́ть ши́ны",
+       "Reifen aufpumpen"
+      ],
+      [
+       "заглуши́ть мото́р",
+       "Motor abstellen"
+      ],
+      [
+       "запра́вить бак",
+       "volltanken"
+      ],
+      [
+       "помы́ть стекло́",
+       "Scheibe waschen"
+      ]
+     ]
+    },
+    {
+     "titel": "Sorten",
+     "paare": [
+      [
+       "девяно́сто второ́й",
+       "Benzin 92"
+      ],
+      [
+       "девяно́сто пя́тый",
+       "Benzin 95"
+      ],
+      [
+       "ДТ",
+       "Diesel"
+      ],
+      [
+       "по́лный бак",
+       "Tank voll"
+      ],
+      [
+       "на ты́сячу рубле́й",
+       "für tausend Rubel"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "avto": {
+  "titel": "Пое́хали домо́й!",
+  "titel_de": "Mit dem Auto nach Hause",
+  "knopf": {
+   "ru": "Пое́хали домо́й!",
+   "de": "Fahren wir nach Hause!"
+  },
+  "text": "Zurück zur Garage. Hör gut zu und achte auf die Ampel und den Spiegel.",
+  "landschaft": "stadt",
+  "wagen": "auto",
+  "start": "zapravka",
+  "wer": {
+   "papa": [
+    "Андре́й",
+    "Andrej, Beifahrer"
+   ],
+   "navi": [
+    "Навига́тор",
+    "Navigationsgerät"
+   ],
+   "mama": [
+    "Ве́ра",
+    "Wera"
+   ]
+  },
+  "worte": {
+   "rul": [
+    "руль",
+    "das Lenkrad",
+    "Держи́ руль обе́ими рука́ми.",
+    "Halte das Lenkrad mit beiden Händen."
+   ],
+   "remen": [
+    "реме́нь",
+    "der Sicherheitsgurt",
+    "Пристегни́ реме́нь.",
+    "Schnall den Gurt an."
+   ],
+   "klyuch": [
+    "ключ",
+    "der Zündschlüssel",
+    "Поверни́ ключ.",
+    "Dreh den Schlüssel."
+   ],
+   "gaz": [
+    "газ",
+    "das Gaspedal",
+    "Нажми́ на газ.",
+    "Gib Gas."
+   ],
+   "tormoz": [
+    "то́рмоз",
+    "die Bremse",
+    "Нажми́ на то́рмоз.",
+    "Tritt auf die Bremse."
+   ],
+   "zerkalo": [
+    "зе́ркало",
+    "der Spiegel",
+    "Посмотри́ в зе́ркало.",
+    "Schau in den Spiegel."
+   ],
+   "pribory": [
+    "прибо́ры",
+    "die Anzeigen am Armaturenbrett",
+    "Прибо́ры пока́зывают ско́рость.",
+    "Die Anzeigen zeigen die Geschwindigkeit."
+   ],
+   "navigator": [
+    "навига́тор",
+    "das Navi",
+    "Навига́тор пока́зывает доро́гу.",
+    "Das Navi zeigt den Weg."
+   ],
+   "steklo": [
+    "лобово́е стекло́",
+    "die Windschutzscheibe",
+    "Лобово́е стекло́ чи́стое.",
+    "Die Windschutzscheibe ist sauber."
+   ],
+   "panel": [
+    "прибо́рная пане́ль",
+    "das Armaturenbrett",
+    "На прибо́рной пане́ли гори́т ла́мпочка.",
+    "Am Armaturenbrett leuchtet ein Lämpchen."
+   ],
+   "doroga": [
+    "доро́га",
+    "die Straße",
+    "Доро́га пряма́я и широ́кая.",
+    "Die Straße ist gerade und breit."
+   ],
+   "nebo": [
+    "не́бо",
+    "der Himmel",
+    "Не́бо голубо́е.",
+    "Der Himmel ist blau."
+   ],
+   "oblako": [
+    "о́блако",
+    "die Wolke",
+    "На не́бе бе́лое о́блако.",
+    "Am Himmel ist eine weiße Wolke."
+   ],
+   "trava": [
+    "трава́",
+    "das Gras",
+    "Трава́ зелёная.",
+    "Das Gras ist grün."
+   ],
+   "dom": [
+    "дом",
+    "das Haus",
+    "Сле́ва стои́т высо́кий дом.",
+    "Links steht ein hohes Haus."
+   ],
+   "derevo": [
+    "де́рево",
+    "der Baum",
+    "У доро́ги расту́т дере́вья.",
+    "An der Straße wachsen Bäume."
+   ],
+   "fonar": [
+    "фона́рь",
+    "die Straßenlaterne",
+    "Фона́рь стои́т у доро́ги.",
+    "Die Laterne steht an der Straße."
+   ],
+   "ostanovka": [
+    "остано́вка",
+    "die Haltestelle",
+    "Лю́ди ждут на остано́вке.",
+    "Die Leute warten an der Haltestelle."
+   ],
+   "mashina": [
+    "маши́на",
+    "das Auto",
+    "Навстре́чу е́дет маши́на.",
+    "Ein Auto kommt entgegen."
+   ],
+   "svetofor": [
+    "светофо́р",
+    "die Ampel",
+    "На светофо́ре кра́сный свет.",
+    "Die Ampel ist rot."
+   ],
+   "znak60": [
+    "знак «шестьдеся́т»",
+    "das Schild „60“",
+    "Э́тот знак ограни́чивает ско́рость.",
+    "Dieses Schild begrenzt die Geschwindigkeit."
+   ],
+   "perekhod": [
+    "пешехо́дный перехо́д",
+    "der Zebrastreifen",
+    "Пе́ред перехо́дом на́до тормози́ть.",
+    "Vor dem Zebrastreifen muss man bremsen."
+   ],
+   "peshekhod": [
+    "пешехо́д",
+    "der Fußgänger",
+    "Пешехо́д перехо́дит доро́гу.",
+    "Ein Fußgänger überquert die Straße."
+   ],
+   "zapravka": [
+    "запра́вка",
+    "die Tankstelle",
+    "Спра́ва запра́вка.",
+    "Rechts ist eine Tankstelle."
+   ],
+   "garazh": [
+    "гара́ж",
+    "die Garage",
+    "Маши́на стои́т в гараже́.",
+    "Das Auto steht in der Garage."
+   ],
+   "vorota": [
+    "воро́та",
+    "das Tor",
+    "Воро́та открыва́ются.",
+    "Das Tor geht auf."
+   ],
+   "tserkov": [
+    "це́рковь",
+    "die Kirche",
+    "У це́ркви поверни́те нале́во.",
+    "Biegen Sie an der Kirche links ab."
+   ],
+   "kiosk": [
+    "кио́ск",
+    "der Kiosk",
+    "По́сле кио́ска поверни́те напра́во.",
+    "Biegen Sie nach dem Kiosk rechts ab."
+   ],
+   "gruzovik": [
+    "грузови́к",
+    "der Lastwagen",
+    "Впереди́ е́дет грузови́к.",
+    "Vor uns fährt ein Lastwagen."
+   ],
+   "passazhir": [
+    "пассажи́р",
+    "der Fahrgast",
+    "Пассажи́р ждёт авто́бус.",
+    "Ein Fahrgast wartet auf den Bus."
+   ],
+   "ventilyatsiya": [
+    "вентиля́ция",
+    "die Lüftung",
+    "Вентиля́ция ду́ет тёплым во́здухом.",
+    "Die Lüftung bläst warme Luft."
+   ],
+   "ruchka": [
+    "ру́чка две́ри",
+    "der Türgriff",
+    "Не тро́гай ру́чку две́ри на ходу́.",
+    "Fass während der Fahrt den Türgriff nicht an."
+   ],
+   "talisman": [
+    "талисма́н",
+    "der Glücksbringer",
+    "На зе́ркале виси́т талисма́н.",
+    "Am Spiegel hängt ein Glücksbringer."
+   ],
+   "perekryostok": [
+    "перекрёсток",
+    "die Kreuzung",
+    "На перекрёстке поверни́ напра́во.",
+    "Bieg an der Kreuzung rechts ab."
+   ]
+  },
+  "schritte": [
+   {
+    "art": "sage",
+    "wer": "papa",
+    "ru": "Бак по́лный. Пое́дем домо́й!",
+    "de": "Der Tank ist voll. Fahren wir nach Hause!",
+    "m": 0
+   },
+   {
+    "art": "tat",
+    "wer": "papa",
+    "ru": "Пристегни́сь!",
+    "de": "Schnall dich an!",
+    "ziel": "remen",
+    "hinweis": "пристегну́ться = sich anschnallen. Tippe auf den Gurt.",
+    "m": 0
+   },
+   {
+    "art": "tat",
+    "wer": "papa",
+    "ru": "Заведи́ мото́р.",
+    "de": "Lass den Motor an.",
+    "ziel": "klyuch",
+    "hinweis": "Den Motor lässt man mit dem Schlüssel an.",
+    "m": 0
+   },
+   {
+    "art": "tat",
+    "wer": "papa",
+    "ru": "Выезжа́й с запра́вки.",
+    "de": "Fahr von der Tankstelle herunter.",
+    "ziel": "gaz",
+    "hinweis": "выезжа́ть = hinausfahren. Zum Fahren braucht man das Gas.",
+    "m": 0
+   },
+   {
+    "art": "wahl",
+    "wer": "navi",
+    "ru": "Поверни́те нале́во.",
+    "de": "Biegen Sie links ab.",
+    "richtung": "links",
+    "m": 40
+   },
+   {
+    "art": "wahl",
+    "wer": "navi",
+    "ru": "Поезжа́йте пря́мо.",
+    "de": "Fahren Sie geradeaus.",
+    "richtung": "gerade",
+    "m": 80
+   },
+   {
+    "art": "tat",
+    "wer": "papa",
+    "ru": "Кра́сный свет! Тормози́.",
+    "de": "Rot! Brems.",
+    "ziel": "tormoz",
+    "hinweis": "тормози́ = bremse! – von то́рмоз, die Bremse.",
+    "m": 70,
+    "ampel": "rot"
+   },
+   {
+    "art": "tat",
+    "wer": "papa",
+    "ru": "Зелёный свет. Мо́жно е́хать.",
+    "de": "Grünes Licht. Du kannst fahren.",
+    "ziel": "gaz",
+    "hinweis": "Jetzt darf man fahren – dafür braucht man das Gas.",
+    "m": 0,
+    "ampel": "gruen"
+   },
+   {
+    "art": "frage",
+    "wer": "papa",
+    "ru": "Мы уже́ дое́хали до остано́вки. Посмотри́ в зе́ркало: за на́ми е́дет маши́на?",
+    "de": "Wir sind schon bis zur Haltestelle gekommen. Schau in den Spiegel: Fährt hinter uns ein Auto?",
+    "m": 60,
+    "antworten": [
+     {
+      "ru": "Да, за на́ми е́дет маши́на.",
+      "de": "Ja, hinter uns fährt ein Auto.",
+      "ok": true,
+      "hinweis": ""
+     },
+     {
+      "ru": "Нет, за на́ми никого́ нет.",
+      "de": "Nein, hinter uns ist niemand.",
+      "ok": false,
+      "hinweis": "Schau noch einmal in den Spiegel oben in der Mitte: Dort ist ein Auto."
+     },
+     {
+      "ru": "Да, пе́ред на́ми е́дет трамва́й.",
+      "de": "Ja, vor uns fährt eine Straßenbahn.",
+      "ok": false,
+      "hinweis": "Gefragt ist «за на́ми» – hinter uns. «пе́ред на́ми» heißt vor uns."
+     }
+    ],
+    "hinten": true
+   },
+   {
+    "art": "wahl",
+    "wer": "navi",
+    "ru": "По́сле кио́ска поверни́те напра́во.",
+    "de": "Biegen Sie nach dem Kiosk rechts ab.",
+    "richtung": "rechts",
+    "m": 50,
+    "merkmal": "kiosk"
+   },
+   {
+    "art": "sage",
+    "wer": "papa",
+    "ru": "Вот наш дом. Заезжа́й в гара́ж.",
+    "de": "Da ist unser Haus. Fahr in die Garage.",
+    "m": 70
+   },
+   {
+    "art": "ankunft",
+    "wer": "papa",
+    "ru": "Мы до́ма! Выходи́.",
+    "de": "Wir sind zu Hause! Steig aus.",
+    "m": 20,
+    "am": "am_ziel_haus"
+   }
+  ],
+  "dinge": [
+   {
+    "typ": "zapravka",
+    "s": 16,
+    "seite": 1
+   },
+   {
+    "typ": "kreuzung",
+    "s": 53,
+    "seite": 0
+   },
+   {
+    "typ": "svetofor",
+    "s": 233,
+    "seite": 1
+   },
+   {
+    "typ": "kreuzung",
+    "s": 345,
+    "seite": 0
+   },
+   {
+    "typ": "kiosk",
+    "s": 341,
+    "seite": 1
+   },
+   {
+    "typ": "am_ziel_haus",
+    "s": 447,
+    "seite": 0
+   }
+  ],
+  "ziel": {
+   "modul": "garazh",
+   "knopf": {
+    "ru": "Вы́йти из маши́ны",
+    "de": "Aussteigen"
+   },
+   "satz": "Мы прие́хали домо́й.",
+   "satz_de": "Wir sind nach Hause gekommen."
+  }
+ }
+}

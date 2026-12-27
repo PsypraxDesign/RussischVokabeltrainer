@@ -363,6 +363,910 @@
    "hinweis": "wörtlich: „unter dem Ellbogen“ (под + ло́коть)"
   }
  ],
+ "poezdka": {
+  "titel": "Куда́ вы е́дете?",
+  "titel_de": "Wohin fahren Sie?",
+  "text": "Ein Nachtzug mit Abteil oder ein Tageszug mit Sitzplatz: Beide fahren über Twer und Bologoje.",
+  "zuege": [
+   {
+    "id": "nacht",
+    "ru": "Ночно́й по́езд",
+    "de": "Nachtzug, Schlafwagen im Kupé",
+    "icon": "🌙",
+    "wagen": 7,
+    "hin": [
+     {
+      "art": "sage",
+      "wer": "erzaehler",
+      "ru": "Ве́чер. Ваш по́езд идёт из Москвы́ в Санкт-Петербу́рг.",
+      "de": "Abend. Ihr Zug fährt von Moskau nach Sankt Petersburg.",
+      "ort": "tambur",
+      "licht": "abend",
+      "halt": "moskva"
+     },
+     {
+      "art": "frage",
+      "wer": "provodnitsa",
+      "ru": "До́брый ве́чер! Ваш биле́т и па́спорт, пожа́луйста.",
+      "de": "Guten Abend! Ihre Fahrkarte und Ihren Pass bitte.",
+      "antworten": [
+       {
+        "ru": "Вот мой биле́т и па́спорт.",
+        "de": "Hier sind meine Fahrkarte und mein Pass.",
+        "ok": true
+       },
+       {
+        "ru": "Вот моего́ биле́та и па́спорта.",
+        "de": "Hier meiner Fahrkarte und meines Passes.",
+        "ok": false,
+        "hinweis": "Nominativ, denn nach вот steht das Ding, das man zeigt: мой биле́т, nicht моего́ биле́та (das ist Genitiv)."
+       },
+       {
+        "ru": "Ско́лько сто́ит чай?",
+        "de": "Was kostet der Tee?",
+        "ok": false,
+        "hinweis": "Die Schaffnerin will zuerst Fahrkarte und Pass sehen: Вот мой биле́т."
+       }
+      ]
+     },
+     {
+      "art": "sage",
+      "wer": "provodnitsa",
+      "ru": "Спаси́бо. Ва́ше купе́ – второ́е. Проходи́те!",
+      "de": "Danke. Ihr Abteil ist das zweite. Gehen Sie durch!",
+      "ort": "gang"
+     },
+     {
+      "art": "sage",
+      "wer": "durchsage",
+      "ru": "По́езд отправля́ется. Провожа́ющие, вы́йдите из ваго́на!",
+      "de": "Der Zug fährt ab. Begleitpersonen, verlassen Sie den Wagen!",
+      "halt": "moskva"
+     },
+     {
+      "art": "sage",
+      "wer": "erzaehler",
+      "ru": "Но́чью по́езд е́дет че́рез Тверь и Болого́е.",
+      "de": "In der Nacht fährt der Zug über Twer und Bologoje.",
+      "ort": "abteil",
+      "licht": "nacht",
+      "halt": ""
+     },
+     {
+      "art": "frage",
+      "wer": "sosed",
+      "ru": "Вы то́же е́дете в Петербу́рг?",
+      "de": "Fahren Sie auch nach Petersburg?",
+      "antworten": [
+       {
+        "ru": "Да, я е́ду в Петербу́рг.",
+        "de": "Ja, ich fahre nach Petersburg.",
+        "ok": true
+       },
+       {
+        "ru": "Да, я е́ду в Петербу́рге.",
+        "de": "Ja, ich fahre in Petersburg.",
+        "ok": false,
+        "hinweis": "Akkusativ, denn wohin? в Петербу́рг (ohne Endung). в Петербу́рге ist Präpositiv und heißt: wo."
+       },
+       {
+        "ru": "Да, я е́ду из Петербу́рга.",
+        "de": "Ja, ich fahre aus Petersburg.",
+        "ok": false,
+        "hinweis": "Genitiv nach из heißt woher. Gefragt ist wohin: в Петербу́рг."
+       }
+      ]
+     },
+     {
+      "art": "sage",
+      "wer": "sosed",
+      "ru": "Я е́ду из Москвы́ в Петербу́рг, к сестре́.",
+      "de": "Ich fahre von Moskau nach Petersburg, zu meiner Schwester."
+     },
+     {
+      "art": "frage",
+      "wer": "provodnitsa",
+      "ru": "Чай? Чёрный и́ли зелёный?",
+      "de": "Tee? Schwarzen oder grünen?",
+      "antworten": [
+       {
+        "ru": "Чёрный, пожа́луйста.",
+        "de": "Schwarzen bitte.",
+        "ok": true
+       },
+       {
+        "ru": "Зелёный, пожа́луйста.",
+        "de": "Grünen bitte.",
+        "ok": true
+       },
+       {
+        "ru": "Чёрная, пожа́луйста.",
+        "de": "Die schwarze bitte.",
+        "ok": false,
+        "hinweis": "чай ist männlich, darum die männliche Endung -ый: чёрный чай. чёрная wäre weiblich."
+       }
+      ],
+      "ort": "abteil"
+     },
+     {
+      "art": "sage",
+      "wer": "durchsage",
+      "ru": "Ста́нция Тверь. Стоя́нка две мину́ты.",
+      "de": "Station Twer. Aufenthalt zwei Minuten.",
+      "halt": "tver"
+     },
+     {
+      "art": "frage",
+      "wer": "sosed",
+      "ru": "Кака́я э́то ста́нция?",
+      "de": "Welche Station ist das?",
+      "antworten": [
+       {
+        "ru": "Э́то Тверь.",
+        "de": "Das ist Twer.",
+        "ok": true
+       },
+       {
+        "ru": "Э́то Болого́е.",
+        "de": "Das ist Bologoje.",
+        "ok": false,
+        "hinweis": "Lies das Schild am Bahnsteig: ТВЕРЬ. Болого́е kommt erst später."
+       },
+       {
+        "ru": "Э́то в Твери́.",
+        "de": "Das ist in Twer.",
+        "ok": false,
+        "hinweis": "Nominativ, denn э́то nennt das Ding selbst: Э́то Тверь. в Твери́ heißt „in Twer“."
+       }
+      ]
+     },
+     {
+      "art": "sage",
+      "wer": "erzaehler",
+      "ru": "Мы прое́хали Тверь и е́дем да́льше.",
+      "de": "Wir sind an Twer vorbei und fahren weiter.",
+      "halt": ""
+     },
+     {
+      "art": "sage",
+      "wer": "durchsage",
+      "ru": "Ста́нция Болого́е. Стоя́нка две мину́ты.",
+      "de": "Station Bologoje. Aufenthalt zwei Minuten.",
+      "halt": "bologoe"
+     },
+     {
+      "art": "frage",
+      "wer": "provodnitsa",
+      "ru": "Вы хоти́те вы́йти на платфо́рму?",
+      "de": "Möchten Sie auf den Bahnsteig aussteigen?",
+      "antworten": [
+       {
+        "ru": "Нет, спаси́бо. Стоя́нка о́чень коро́ткая.",
+        "de": "Nein, danke. Der Aufenthalt ist sehr kurz.",
+        "ok": true
+       },
+       {
+        "ru": "Да, на мину́ту.",
+        "de": "Ja, für eine Minute.",
+        "ok": true
+       },
+       {
+        "ru": "Нет, я вы́йду в Болого́м за́втра ве́чером из до́ма.",
+        "de": "Nein, ich steige morgen Abend von zu Hause in Bologoje aus.",
+        "ok": false,
+        "hinweis": "Der Satz passt nicht zur Frage. Kurz genügt: Нет, спаси́бо."
+       }
+      ],
+      "ort": "tambur"
+     },
+     {
+      "art": "sage",
+      "wer": "provodnitsa",
+      "ru": "До́брое у́тро! Встава́йте, мы подъезжа́ем к Петербу́ргу.",
+      "de": "Guten Morgen! Stehen Sie auf, wir nähern uns Petersburg.",
+      "ort": "abteil",
+      "licht": "morgen",
+      "halt": ""
+     },
+     {
+      "art": "frage",
+      "wer": "provodnitsa",
+      "ru": "Сда́йте, пожа́луйста, бельё.",
+      "de": "Geben Sie bitte die Bettwäsche ab.",
+      "antworten": [
+       {
+        "ru": "Вот бельё, пожа́луйста.",
+        "de": "Hier ist die Bettwäsche, bitte.",
+        "ok": true
+       },
+       {
+        "ru": "Да́йте, пожа́луйста, бельё.",
+        "de": "Geben Sie mir bitte Bettwäsche.",
+        "ok": false,
+        "hinweis": "да́йте heißt „geben Sie (mir)“, сда́йте „geben Sie ab“. Morgens gibt man die Wäsche ab."
+       },
+       {
+        "ru": "Вот бельём.",
+        "de": "Hier mit der Wäsche.",
+        "ok": false,
+        "hinweis": "Nominativ nach вот: бельё. бельём ist Instrumental."
+       }
+      ]
+     },
+     {
+      "art": "frage",
+      "wer": "provodnitsa",
+      "ru": "Мы прие́дем че́рез полчаса́.",
+      "de": "Wir kommen in einer halben Stunde an.",
+      "antworten": [
+       {
+        "ru": "Хорошо́, я гото́в.",
+        "de": "Gut, ich bin bereit.",
+        "ok": true
+       },
+       {
+        "ru": "Хорошо́, полчаса́ наза́д.",
+        "de": "Gut, vor einer halben Stunde.",
+        "ok": false,
+        "hinweis": "че́рез полчаса́ = in einer halben Stunde (Zukunft); наза́д hieße „vor“ (Vergangenheit)."
+       },
+       {
+        "ru": "Как жаль, мы уже́ прие́хали.",
+        "de": "Wie schade, wir sind schon da.",
+        "ok": false,
+        "hinweis": "прие́дем ist Zukunft (wir werden ankommen), прие́хали Vergangenheit. Wir sind noch unterwegs."
+       }
+      ]
+     },
+     {
+      "art": "ankunft",
+      "wer": "durchsage",
+      "ru": "Наш по́езд при́был на Моско́вский вокза́л в Санкт-Петербу́рге.",
+      "de": "Unser Zug ist am Moskauer Bahnhof in Sankt Petersburg angekommen.",
+      "ort": "tambur",
+      "licht": "tag",
+      "halt": "spb"
+     }
+    ],
+    "zurueck": [
+     {
+      "art": "sage",
+      "wer": "erzaehler",
+      "ru": "Но́чь. Вы е́дете обра́тно из Петербу́рга в Москву́.",
+      "de": "Nacht. Sie fahren zurück von Petersburg nach Moskau.",
+      "ort": "abteil",
+      "licht": "nacht",
+      "halt": "spb"
+     },
+     {
+      "art": "sage",
+      "wer": "durchsage",
+      "ru": "По́езд отправля́ется. Счастли́вого пути́!",
+      "de": "Der Zug fährt ab. Gute Reise!",
+      "halt": ""
+     },
+     {
+      "art": "frage",
+      "wer": "sosed",
+      "ru": "Вам понра́вился Петербу́рг?",
+      "de": "Hat Ihnen Petersburg gefallen?",
+      "antworten": [
+       {
+        "ru": "Да, о́чень понра́вился.",
+        "de": "Ja, sehr.",
+        "ok": true
+       },
+       {
+        "ru": "Да, о́чень понра́вилась.",
+        "de": "Ja, sehr (weiblich).",
+        "ok": false,
+        "hinweis": "Петербу́рг ist männlich, darum понра́вился ohne -а."
+       },
+       {
+        "ru": "Да, я понра́вился Петербу́ргу.",
+        "de": "Ja, ich habe Petersburg gefallen.",
+        "ok": false,
+        "hinweis": "Nominativ ist das, was gefällt: Мне понра́вился Петербу́рг. Die Person steht im Dativ."
+       }
+      ]
+     },
+     {
+      "art": "sage",
+      "wer": "durchsage",
+      "ru": "Ста́нция Болого́е. Стоя́нка две мину́ты.",
+      "de": "Station Bologoje. Aufenthalt zwei Minuten.",
+      "halt": "bologoe"
+     },
+     {
+      "art": "sage",
+      "wer": "erzaehler",
+      "ru": "Мы прое́хали Болого́е и Тверь.",
+      "de": "Wir sind an Bologoje und Twer vorbei.",
+      "halt": ""
+     },
+     {
+      "art": "sage",
+      "wer": "provodnitsa",
+      "ru": "До́брое у́тро! Сда́йте бельё, мы ско́ро прие́дем в Москву́.",
+      "de": "Guten Morgen! Geben Sie die Bettwäsche ab, wir kommen bald in Moskau an.",
+      "licht": "morgen"
+     },
+     {
+      "art": "ankunft",
+      "wer": "durchsage",
+      "ru": "Наш по́езд при́был на Ленингра́дский вокза́л в Москве́.",
+      "de": "Unser Zug ist am Leningrader Bahnhof in Moskau angekommen.",
+      "ort": "tambur",
+      "licht": "tag",
+      "halt": "moskva"
+     }
+    ]
+   },
+   {
+    "id": "tag",
+    "ru": "Дневно́й по́езд",
+    "de": "Tageszug, Sitzwagen",
+    "icon": "☀️",
+    "wagen": 9,
+    "hin": [
+     {
+      "art": "sage",
+      "wer": "erzaehler",
+      "ru": "У́тро. Дневно́й по́езд идёт из Москвы́ в Санкт-Петербу́рг.",
+      "de": "Morgen. Der Tageszug fährt von Moskau nach Sankt Petersburg.",
+      "ort": "sitz",
+      "licht": "tag",
+      "halt": "moskva"
+     },
+     {
+      "art": "frage",
+      "wer": "provodnitsa",
+      "ru": "Здра́вствуйте! Ваш биле́т, пожа́луйста.",
+      "de": "Guten Tag! Ihre Fahrkarte bitte.",
+      "antworten": [
+       {
+        "ru": "Вот мой биле́т.",
+        "de": "Hier ist meine Fahrkarte.",
+        "ok": true
+       },
+       {
+        "ru": "Вот моя́ биле́т.",
+        "de": "Hier ist meine (weiblich) Fahrkarte.",
+        "ok": false,
+        "hinweis": "биле́т ist männlich, darum мой. моя́ passt zu weiblichen Wörtern."
+       },
+       {
+        "ru": "Где мой ваго́н?",
+        "de": "Wo ist mein Wagen?",
+        "ok": false,
+        "hinweis": "Sie sitzen schon im Wagen. Jetzt wird die Fahrkarte kontrolliert."
+       }
+      ]
+     },
+     {
+      "art": "sage",
+      "wer": "durchsage",
+      "ru": "По́езд отправля́ется. Счастли́вого пути́!",
+      "de": "Der Zug fährt ab. Gute Reise!",
+      "halt": ""
+     },
+     {
+      "art": "frage",
+      "wer": "sosed",
+      "ru": "Ско́лько вре́мени е́хать до Петербу́рга?",
+      "de": "Wie lange fährt man bis Petersburg?",
+      "antworten": [
+       {
+        "ru": "О́коло четырёх часо́в.",
+        "de": "Etwa vier Stunden.",
+        "ok": true
+       },
+       {
+        "ru": "О́коло четы́ре часа́.",
+        "de": "Etwa vier Stunden (falsche Form).",
+        "ok": false,
+        "hinweis": "Genitiv nach о́коло: о́коло четырёх часо́в, nicht четы́ре часа́."
+       },
+       {
+        "ru": "В четы́ре часа́.",
+        "de": "Um vier Uhr.",
+        "ok": false,
+        "hinweis": "в четы́ре часа́ ist ein Zeitpunkt (um vier). Gefragt ist die Dauer: о́коло четырёх часо́в."
+       }
+      ]
+     },
+     {
+      "art": "frage",
+      "wer": "provodnitsa",
+      "ru": "Что вы бу́дете пить: чай и́ли ко́фе?",
+      "de": "Was möchten Sie trinken: Tee oder Kaffee?",
+      "antworten": [
+       {
+        "ru": "Чай, пожа́луйста.",
+        "de": "Tee bitte.",
+        "ok": true
+       },
+       {
+        "ru": "Ко́фе, пожа́луйста.",
+        "de": "Kaffee bitte.",
+        "ok": true
+       },
+       {
+        "ru": "Нет ча́я.",
+        "de": "Es gibt keinen Tee.",
+        "ok": false,
+        "hinweis": "Genitiv nach нет: нет ча́я heißt „es gibt keinen Tee“. Gefragt ist, was Sie trinken möchten: Чай, пожа́луйста."
+       }
+      ]
+     },
+     {
+      "art": "sage",
+      "wer": "durchsage",
+      "ru": "Ста́нция Тверь. Тверь стои́т на Во́лге.",
+      "de": "Station Twer. Twer liegt an der Wolga.",
+      "halt": "tver"
+     },
+     {
+      "art": "frage",
+      "wer": "sosed",
+      "ru": "Вы здесь выхо́дите?",
+      "de": "Steigen Sie hier aus?",
+      "antworten": [
+       {
+        "ru": "Нет, я е́ду в Петербу́рг.",
+        "de": "Nein, ich fahre nach Petersburg.",
+        "ok": true
+       },
+       {
+        "ru": "Нет, я выхожу́ в Петербу́рг.",
+        "de": "Nein, ich steige nach Petersburg aus.",
+        "ok": false,
+        "hinweis": "Präpositiv, denn wo steigen Sie aus? в Петербу́рге. в Петербу́рг (Akkusativ) heißt „nach“."
+       },
+       {
+        "ru": "Да, э́то Петербу́рг.",
+        "de": "Ja, das ist Petersburg.",
+        "ok": false,
+        "hinweis": "Am Schild steht ТВЕРЬ, nicht Petersburg."
+       }
+      ]
+     },
+     {
+      "art": "sage",
+      "wer": "erzaehler",
+      "ru": "По́езд проезжа́ет Вы́шний Волочёк и лес.",
+      "de": "Der Zug fährt an Wyschni Wolotschok und am Wald vorbei.",
+      "halt": ""
+     },
+     {
+      "art": "sage",
+      "wer": "durchsage",
+      "ru": "Ста́нция Болого́е. Э́то приме́рно полови́на пути́.",
+      "de": "Station Bologoje. Das ist etwa die Hälfte der Strecke.",
+      "halt": "bologoe"
+     },
+     {
+      "art": "sage",
+      "wer": "sosed",
+      "ru": "Мы прое́хали полови́ну пути́!",
+      "de": "Wir haben die Hälfte des Weges geschafft!"
+     },
+     {
+      "art": "sage",
+      "wer": "erzaehler",
+      "ru": "По́езд идёт че́рез Окуло́вку и Чу́дово.",
+      "de": "Der Zug fährt über Okulowka und Tschudowo.",
+      "halt": ""
+     },
+     {
+      "art": "frage",
+      "wer": "durchsage",
+      "ru": "Уважа́емые пассажи́ры! Мы подъезжа́ем к Санкт-Петербу́ргу. Не забыва́йте свои́ ве́щи!",
+      "de": "Sehr geehrte Fahrgäste! Wir nähern uns Sankt Petersburg. Vergessen Sie Ihr Gepäck nicht!",
+      "antworten": [
+       {
+        "ru": "Мой рюкза́к здесь.",
+        "de": "Mein Rucksack ist hier.",
+        "ok": true
+       },
+       {
+        "ru": "Моя́ рюкза́к здесь.",
+        "de": "Meine (weiblich) Rucksack ist hier.",
+        "ok": false,
+        "hinweis": "рюкза́к ist männlich: мой рюкза́к."
+       },
+       {
+        "ru": "Я забы́л прие́хать.",
+        "de": "Ich habe vergessen anzukommen.",
+        "ok": false,
+        "hinweis": "Das passt nicht. Man kontrolliert das Gepäck: Мой рюкза́к здесь."
+       }
+      ]
+     },
+     {
+      "art": "ankunft",
+      "wer": "durchsage",
+      "ru": "Наш по́езд при́был на Моско́вский вокза́л в Санкт-Петербу́рге.",
+      "de": "Unser Zug ist am Moskauer Bahnhof in Sankt Petersburg angekommen.",
+      "halt": "spb"
+     }
+    ],
+    "zurueck": [
+     {
+      "art": "sage",
+      "wer": "erzaehler",
+      "ru": "Вы е́дете из Петербу́рга в Москву́.",
+      "de": "Sie fahren von Petersburg nach Moskau.",
+      "ort": "sitz",
+      "licht": "tag",
+      "halt": "spb"
+     },
+     {
+      "art": "sage",
+      "wer": "durchsage",
+      "ru": "По́езд отправля́ется.",
+      "de": "Der Zug fährt ab.",
+      "halt": ""
+     },
+     {
+      "art": "sage",
+      "wer": "durchsage",
+      "ru": "Ста́нция Болого́е.",
+      "de": "Station Bologoje.",
+      "halt": "bologoe"
+     },
+     {
+      "art": "frage",
+      "wer": "sosed",
+      "ru": "А тепе́рь мы е́дем че́рез Тверь?",
+      "de": "Und jetzt fahren wir über Twer?",
+      "antworten": [
+       {
+        "ru": "Да, че́рез Тверь в Москву́.",
+        "de": "Ja, über Twer nach Moskau.",
+        "ok": true
+       },
+       {
+        "ru": "Да, че́рез Твери́.",
+        "de": "Ja, über Twer (falsche Form).",
+        "ok": false,
+        "hinweis": "Akkusativ nach че́рез: че́рез Тверь. твери́ wäre Genitiv oder Dativ."
+       },
+       {
+        "ru": "Нет, мы идём пешко́м.",
+        "de": "Nein, wir gehen zu Fuß.",
+        "ok": false,
+        "hinweis": "Sie sitzen im Zug: мы е́дем."
+       }
+      ]
+     },
+     {
+      "art": "sage",
+      "wer": "durchsage",
+      "ru": "Ста́нция Тверь.",
+      "de": "Station Twer.",
+      "halt": "tver"
+     },
+     {
+      "art": "ankunft",
+      "wer": "durchsage",
+      "ru": "Наш по́езд при́был на Ленингра́дский вокза́л в Москве́.",
+      "de": "Unser Zug ist am Leningrader Bahnhof in Moskau angekommen.",
+      "halt": "moskva"
+     }
+    ]
+   },
+   {
+    "id": "arktika",
+    "ru": "Секре́тное зада́ние: Му́рманск",
+    "de": "Geheimauftrag: mit der „Arktika“ in die Polarnacht",
+    "icon": "❄️",
+    "wagen": 7,
+    "hin": [
+     {
+      "art": "sage",
+      "wer": "erzaehler",
+      "ru": "Но́вое зада́ние! Ваш по́езд «А́рктика» идёт в Му́рманск.",
+      "de": "Ein neuer Auftrag! Ihr Zug „Arktika“ fährt nach Murmansk.",
+      "ort": "tambur",
+      "licht": "abend",
+      "halt": "moskva"
+     },
+     {
+      "art": "frage",
+      "wer": "provodnitsa",
+      "ru": "Ваш биле́т, пожа́луйста.",
+      "de": "Ihre Fahrkarte bitte.",
+      "antworten": [
+       {
+        "ru": "Вот мой биле́т.",
+        "de": "Hier ist meine Fahrkarte.",
+        "ok": true
+       },
+       {
+        "ru": "Вот моего́ биле́та.",
+        "de": "Hier meiner Fahrkarte.",
+        "ok": false,
+        "hinweis": "Nominativ, denn nach вот steht das Ding, das man zeigt: мой биле́т. моего́ биле́та ist Genitiv."
+       },
+       {
+        "ru": "У меня́ нет вре́мени.",
+        "de": "Ich habe keine Zeit.",
+        "ok": false,
+        "hinweis": "Die Schaffnerin will die Fahrkarte sehen: Вот мой биле́т."
+       }
+      ]
+     },
+     {
+      "art": "sage",
+      "wer": "agent",
+      "ru": "Вот конве́рт. В нём ваш осо́бый про́пуск. Береги́те его́!",
+      "de": "Hier ist ein Umschlag. Darin ist Ihr Sonder-Passierschein. Passen Sie gut auf ihn auf!",
+      "ort": "abteil",
+      "licht": "nacht",
+      "halt": ""
+     },
+     {
+      "art": "sage",
+      "wer": "sosed",
+      "ru": "Е́хать бу́дем до́лго: о́коло тридцати́ пяти́ часо́в.",
+      "de": "Wir werden lange fahren: ungefähr fünfunddreißig Stunden."
+     },
+     {
+      "art": "frage",
+      "wer": "sosed",
+      "ru": "Куда́ вы е́дете?",
+      "de": "Wohin fahren Sie?",
+      "antworten": [
+       {
+        "ru": "Я е́ду в Му́рманск.",
+        "de": "Ich fahre nach Murmansk.",
+        "ok": true
+       },
+       {
+        "ru": "Я е́ду в Му́рманске.",
+        "de": "Ich fahre in Murmansk.",
+        "ok": false,
+        "hinweis": "Akkusativ, denn wohin? в Му́рманск (ohne Endung). в Му́рманске ist Präpositiv und heißt: wo."
+       },
+       {
+        "ru": "Я е́ду из Му́рманска.",
+        "de": "Ich fahre aus Murmansk.",
+        "ok": false,
+        "hinweis": "Genitiv nach из heißt woher. Gefragt ist wohin: в Му́рманск."
+       }
+      ]
+     },
+     {
+      "art": "sage",
+      "wer": "durchsage",
+      "ru": "Ста́нция Петрозаво́дск. Стоя́нка три́дцать мину́т.",
+      "de": "Station Petrosawodsk. Aufenthalt dreißig Minuten.",
+      "licht": "morgen",
+      "halt": "petrozavodsk"
+     },
+     {
+      "art": "sage",
+      "wer": "erzaehler",
+      "ru": "Мы е́дем да́льше. За окно́м зи́мний лес и снег.",
+      "de": "Wir fahren weiter. Draußen sind Winterwald und Schnee.",
+      "licht": "tag",
+      "halt": ""
+     },
+     {
+      "art": "sage",
+      "wer": "provodnitsa",
+      "ru": "Внима́ние! Мы пересека́ем Поля́рный круг.",
+      "de": "Achtung! Wir überqueren den Polarkreis."
+     },
+     {
+      "art": "sage",
+      "wer": "sosed",
+      "ru": "Здесь уже́ поля́рная ночь. Со́лнца почти́ нет.",
+      "de": "Hier ist schon Polarnacht. Von der Sonne ist fast nichts zu sehen.",
+      "licht": "polar"
+     },
+     {
+      "art": "frage",
+      "wer": "sosed",
+      "ru": "Что э́то на не́бе?",
+      "de": "Was ist das am Himmel?",
+      "antworten": [
+       {
+        "ru": "Э́то поля́рное сия́ние.",
+        "de": "Das ist Polarlicht.",
+        "ok": true
+       },
+       {
+        "ru": "Э́то со́лнце.",
+        "de": "Das ist die Sonne.",
+        "ok": false,
+        "hinweis": "Es ist Polarnacht: Die Sonne ist nicht zu sehen. Die bunten Bänder sind сия́ние."
+       },
+       {
+        "ru": "Э́то фона́рь.",
+        "de": "Das ist eine Laterne.",
+        "ok": false,
+        "hinweis": "Eine Laterne steht am Bahnsteig. Am Himmel leuchtet поля́рное сия́ние."
+       }
+      ]
+     },
+     {
+      "art": "ankunft",
+      "wer": "durchsage",
+      "ru": "Наш по́езд при́был в Му́рманск. На вокза́ле вас ждёт води́тель Ва́ня.",
+      "de": "Unser Zug ist in Murmansk angekommen. Am Bahnhof wartet Fahrer Wanja auf Sie.",
+      "halt": "murmansk"
+     }
+    ],
+    "winter": true,
+    "halte": [
+     "moskva",
+     "petrozavodsk",
+     "murmansk"
+    ],
+    "ziel": {
+     "modul": "kpp",
+     "stufe": "avto",
+     "ru": "К маши́не",
+     "de": "Zum Geländewagen",
+     "satz": "Я иду́ к маши́не.",
+     "satz_de": "Ich gehe zum Auto."
+    },
+    "draussen": [
+     [
+      "снег",
+      "der Schnee",
+      "За окно́м снег."
+     ],
+     [
+      "лес",
+      "der Wald",
+      "За окно́м лес."
+     ],
+     [
+      "поля́рное сия́ние",
+      "das Polarlicht",
+      "В не́бе поля́рное сия́ние."
+     ],
+     [
+      "со́пка",
+      "der runde Berg (im Norden)",
+      "Вдали́ видна́ со́пка."
+     ]
+    ],
+    "bahnsteig": [
+     [
+      "платфо́рма",
+      "der Bahnsteig",
+      "По́езд стои́т у платфо́рмы."
+     ],
+     [
+      "моро́з",
+      "der Frost",
+      "На у́лице моро́з."
+     ],
+     [
+      "снег",
+      "der Schnee",
+      "На платфо́рме лежи́т снег."
+     ],
+     [
+      "фона́рь",
+      "die Laterne",
+      "На платфо́рме гори́т фона́рь."
+     ]
+    ]
+   }
+  ],
+  "halte": [
+   "moskva",
+   "tver",
+   "bologoe",
+   "spb"
+  ],
+  "halte_ru": {
+   "moskva": {
+    "ru": "Москва́",
+    "de": "Moskau"
+   },
+   "tver": {
+    "ru": "Тверь",
+    "de": "Twer"
+   },
+   "bologoe": {
+    "ru": "Болого́е",
+    "de": "Bologoje"
+   },
+   "spb": {
+    "ru": "Санкт-Петербу́рг",
+    "de": "Sankt Petersburg"
+   },
+   "petrozavodsk": {
+    "ru": "Петрозаво́дск",
+    "de": "Petrosawodsk"
+   },
+   "kandalaksha": {
+    "ru": "Кандала́кша",
+    "de": "Kandalakscha"
+   },
+   "murmansk": {
+    "ru": "Му́рманск",
+    "de": "Murmansk"
+   }
+  },
+  "wer": {
+   "erzaehler": [
+    "",
+    "Unterwegs"
+   ],
+   "provodnitsa": [
+    "Проводни́ца",
+    "Schaffnerin"
+   ],
+   "sosed": [
+    "Сосе́д",
+    "Mitreisender"
+   ],
+   "durchsage": [
+    "Объявле́ние",
+    "Durchsage"
+   ],
+   "agent": [
+    "Незнако́мец",
+    "Ein Unbekannter"
+   ]
+  },
+  "bahnsteig": [
+   [
+    "платфо́рма",
+    "der Bahnsteig",
+    "По́езд стои́т у платфо́рмы."
+   ],
+   [
+    "ста́нция",
+    "die Station",
+    "Э́то ста́нция."
+   ],
+   [
+    "табли́чка",
+    "das Schild",
+    "На табли́чке – назва́ние ста́нции."
+   ],
+   [
+    "фона́рь",
+    "die Laterne",
+    "На платфо́рме гори́т фона́рь."
+   ]
+  ],
+  "draussen": [
+   [
+    "лес",
+    "der Wald",
+    "За окно́м лес."
+   ],
+   [
+    "по́ле",
+    "das Feld",
+    "Мы проезжа́ем по́ле."
+   ],
+   [
+    "дере́вня",
+    "das Dorf",
+    "Вдали́ дере́вня."
+   ],
+   [
+    "берёза",
+    "die Birke",
+    "За окно́м берёза."
+   ],
+   [
+    "не́бо",
+    "der Himmel",
+    "Не́бо над ле́сом."
+   ]
+  ]
+ },
  "woerter": [
   {
    "id": "provodnitsa",

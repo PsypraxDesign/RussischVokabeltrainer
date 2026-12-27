@@ -1,0 +1,49 @@
+{
+  "titel": {
+    "ru": "Кабине́т психо́лога",
+    "de": "Beratungszimmer"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в кабине́т психо́лога.",
+  "satz_hin_de": "Ich gehe ins Beratungszimmer.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "dialog",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Zimmer vorbereiten",
+    "istoriya": "Lektionen",
+    "dialog": "Termin vereinbaren"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🛋️",
+      "text": "Die Stehlampe geht an …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "psikhfak",
+      "zeichen": "🧠",
+      "ru": "На психологи́ческий факульте́т",
+      "de": "Psychologische Fakultät: Galerie und Bibliothek"
+    },
+    {
+      "id": "psikhlab",
+      "zeichen": "🔬",
+      "ru": "В лаборато́рию",
+      "de": "Psychologisches Labor"
+    }
+  ],
+  "farbe": "#3f8a8a",
+  "breite": 250
+}

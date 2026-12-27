@@ -1,0 +1,2327 @@
+{
+ "entdecken_hinweis": "Du bist in der Notaufnahme. Draußen steht der Rettungswagen. Tippe alles an: Jedes Ding hat einen Namen.",
+ "woerter": [
+  {
+   "id": "kushetka",
+   "ru": "куше́тка",
+   "de": "die Behandlungsliege",
+   "genus": "f",
+   "hotspot": "hs-kushetka",
+   "satz": "Пацие́нт сиди́т на куше́тке.",
+   "satz_de": "Der Patient sitzt auf der Liege.",
+   "hinweis": "на куше́тке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "shirma",
+   "ru": "ши́рма",
+   "de": "der Wandschirm",
+   "genus": "f",
+   "hotspot": "hs-shirma",
+   "satz": "За ши́рмой ти́хо.",
+   "satz_de": "Hinter dem Wandschirm ist es still.",
+   "hinweis": "за ши́рмой – Instrumental, denn за (hinter) bei „wo?“. Endung -а → -ой."
+  },
+  {
+   "id": "rentgen",
+   "ru": "рентге́н",
+   "de": "das Röntgenbild",
+   "genus": "m",
+   "hotspot": "hs-rentgen",
+   "satz": "Врач смо́трит на рентге́н.",
+   "satz_de": "Der Arzt schaut auf das Röntgenbild.",
+   "hinweis": "на рентге́н – Akkusativ, denn wohin schaut er? Männlich unbelebt: unverändert."
+  },
+  {
+   "id": "gips",
+   "ru": "гипс",
+   "de": "der Gips",
+   "genus": "m",
+   "hotspot": "hs-gips",
+   "satz": "Де́душке накла́дывают гипс.",
+   "satz_de": "Dem Großvater wird ein Gips angelegt.",
+   "hinweis": "де́душке – Dativ, denn wem? гипс – Akkusativ, denn was?"
+  },
+  {
+   "id": "bint",
+   "ru": "бинт",
+   "de": "der Verband",
+   "genus": "m",
+   "hotspot": "hs-bint",
+   "satz": "Медсестра́ берёт чи́стый бинт.",
+   "satz_de": "Die Schwester nimmt einen sauberen Verband.",
+   "hinweis": "чи́стый бинт – Akkusativ, denn was? Männlich unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "kostyli",
+   "ru": "костыли́",
+   "de": "die Krücken",
+   "genus": "pl",
+   "hotspot": "hs-kostyli",
+   "satz": "Он хо́дит на костыля́х.",
+   "satz_de": "Er geht an Krücken.",
+   "hinweis": "на костыля́х – Präpositiv Mehrzahl: ходи́ть на костыля́х ist eine feste Wendung. Einzahl: косты́ль."
+  },
+  {
+   "id": "kolyaska",
+   "ru": "кре́сло-коля́ска",
+   "de": "der Rollstuhl",
+   "genus": "n",
+   "hotspot": "hs-kolyaska",
+   "satz": "Ма́льчика везу́т в кре́сле-коля́ске.",
+   "satz_de": "Den Jungen fährt man im Rollstuhl.",
+   "hinweis": "в кре́сле-коля́ске – Präpositiv, denn worin? Beide Teile ändern sich."
+  },
+  {
+   "id": "nosilki",
+   "ru": "носи́лки",
+   "de": "die Trage",
+   "genus": "pl",
+   "hotspot": "hs-nosilki",
+   "satz": "Пострада́вшего несу́т на носи́лках.",
+   "satz_de": "Den Verletzten trägt man auf einer Trage.",
+   "hinweis": "носи́лки gibt es nur in der Mehrzahl: на носи́лках."
+  },
+  {
+   "id": "skoraya",
+   "ru": "ско́рая по́мощь",
+   "de": "der Rettungswagen",
+   "genus": "f",
+   "hotspot": "hs-skoraya",
+   "satz": "Ско́рая по́мощь уже́ прие́хала.",
+   "satz_de": "Der Rettungswagen ist schon da.",
+   "hinweis": "ско́рая – Adjektiv, weiblich, weil по́мощь weiblich ist. Man sagt kurz ско́рая."
+  },
+  {
+   "id": "telefon",
+   "ru": "телефо́н",
+   "de": "das Telefon",
+   "genus": "m",
+   "hotspot": "hs-telefon",
+   "satz": "Вы́зовите врача́ по телефо́ну.",
+   "satz_de": "Rufen Sie den Arzt per Telefon.",
+   "hinweis": "по телефо́ну – Dativ, denn по (per) verlangt ihn."
+  },
+  {
+   "id": "kapelnitsa",
+   "ru": "ка́пельница",
+   "de": "der Tropf",
+   "genus": "f",
+   "hotspot": "hs-kapelnitsa",
+   "satz": "Медсестра́ ста́вит ка́пельницу.",
+   "satz_de": "Die Schwester legt einen Tropf an.",
+   "hinweis": "ка́пельницу – Akkusativ, denn was? Endung -а → -у."
+  },
+  {
+   "id": "monitor",
+   "ru": "монито́р",
+   "de": "der Monitor",
+   "genus": "m",
+   "hotspot": "hs-monitor",
+   "satz": "Монито́р пока́зывает пульс.",
+   "satz_de": "Der Monitor zeigt den Puls.",
+   "hinweis": "пульс – Akkusativ, denn was zeigt er? Unbelebt: unverändert."
+  },
+  {
+   "id": "aptechka",
+   "ru": "апте́чка",
+   "de": "der Verbandskasten",
+   "genus": "f",
+   "hotspot": "hs-aptechka",
+   "satz": "Бинт лежи́т в апте́чке.",
+   "satz_de": "Der Verband liegt im Verbandskasten.",
+   "hinweis": "в апте́чке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "tonometr",
+   "ru": "тоно́метр",
+   "de": "das Blutdruckmessgerät",
+   "genus": "m",
+   "hotspot": "hs-tonometr",
+   "satz": "Тоно́метр измеря́ет давле́ние.",
+   "satz_de": "Das Gerät misst den Blutdruck.",
+   "hinweis": "давле́ние – Akkusativ, denn was misst es? Sächlich: wie im Nominativ."
+  },
+  {
+   "id": "gradusnik",
+   "ru": "гра́дусник",
+   "de": "das Thermometer",
+   "genus": "m",
+   "hotspot": "hs-gradusnik",
+   "satz": "Поста́вьте гра́дусник под мы́шку.",
+   "satz_de": "Stecken Sie das Thermometer unter die Achsel.",
+   "hinweis": "под мы́шку – Akkusativ, denn wohin? под мы́шкой wäre „wo?“."
+  },
+  {
+   "id": "paket_lda",
+   "ru": "паке́т со льдом",
+   "de": "der Eisbeutel",
+   "genus": "m",
+   "hotspot": "hs-paket_lda",
+   "satz": "Приложи́те паке́т со льдом.",
+   "satz_de": "Legen Sie einen Eisbeutel auf.",
+   "hinweis": "со льдом – Instrumental, denn с (mit). лёд → льдом, das ё fällt aus; vor zwei Konsonanten с → со."
+  },
+  {
+   "id": "plastyr",
+   "ru": "пла́стырь",
+   "de": "das Pflaster",
+   "genus": "m",
+   "hotspot": "hs-plastyr",
+   "satz": "Накле́йте пла́стырь.",
+   "satz_de": "Kleben Sie ein Pflaster auf.",
+   "hinweis": "пла́стырь – Akkusativ, denn was? Männlich unbelebt: unverändert."
+  },
+  {
+   "id": "tabletki",
+   "ru": "табле́тки",
+   "de": "die Tabletten",
+   "genus": "pl",
+   "hotspot": "hs-tabletki",
+   "satz": "Табле́тки даёт то́лько врач.",
+   "satz_de": "Tabletten gibt nur der Arzt.",
+   "hinweis": "табле́тки – Akkusativ Mehrzahl, denn was? Unbelebt: wie im Nominativ."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "podushka",
+   "ru": "поду́шка",
+   "de": "das Kissen",
+   "genus": "f",
+   "satz": "Голова́ лежи́т на поду́шке.",
+   "satz_de": "Der Kopf liegt auf dem Kissen.",
+   "hinweis": "на поду́шке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "stolik",
+   "ru": "сто́лик",
+   "de": "der Instrumentenwagen",
+   "genus": "m",
+   "satz": "На сто́лике лежи́т термо́метр.",
+   "satz_de": "Auf dem Wagen liegt ein Thermometer.",
+   "hinweis": "на сто́лике – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "stetoskop",
+   "ru": "стетоско́п",
+   "de": "das Stethoskop",
+   "genus": "m",
+   "satz": "Врач слу́шает стетоско́пом.",
+   "satz_de": "Der Arzt hört mit dem Stethoskop ab.",
+   "hinweis": "стетоско́пом – Instrumental, denn womit? Ohne Präposition."
+  },
+  {
+   "id": "tumbochka",
+   "ru": "ту́мбочка",
+   "de": "der Schrankwagen",
+   "genus": "f",
+   "satz": "Монито́р стои́т на ту́мбочке.",
+   "satz_de": "Der Monitor steht auf dem Schränkchen.",
+   "hinweis": "на ту́мбочке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "stol",
+   "ru": "стол",
+   "de": "der Tisch",
+   "genus": "m",
+   "satz": "Медсестра́ сиди́т за столо́м.",
+   "satz_de": "Die Schwester sitzt am Tisch.",
+   "hinweis": "за столо́м – Instrumental, denn за (an) bei „wo?“."
+  },
+  {
+   "id": "stul",
+   "ru": "стул",
+   "de": "der Stuhl",
+   "genus": "m",
+   "satz": "Лю́ди ждут на сту́льях.",
+   "satz_de": "Die Leute warten auf den Stühlen.",
+   "hinweis": "на сту́льях – Präpositiv Mehrzahl: стул → сту́лья."
+  },
+  {
+   "id": "kompyuter",
+   "ru": "компью́тер",
+   "de": "der Computer",
+   "genus": "m",
+   "satz": "Медсестра́ смо́трит в компью́тер.",
+   "satz_de": "Die Schwester schaut in den Computer.",
+   "hinweis": "в компью́тер – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "karta_bolezni",
+   "ru": "ка́рта пацие́нта",
+   "de": "die Patientenakte",
+   "genus": "f",
+   "satz": "Врач открыва́ет ка́рту пацие́нта.",
+   "satz_de": "Der Arzt schlägt die Patientenakte auf.",
+   "hinweis": "ка́рту – Akkusativ, denn was? пацие́нта – Genitiv, denn wessen Akte?"
+  },
+  {
+   "id": "rakovina",
+   "ru": "ра́ковина",
+   "de": "das Waschbecken",
+   "genus": "f",
+   "satz": "Ру́ки мо́ют в ра́ковине.",
+   "satz_de": "Die Hände wäscht man im Waschbecken.",
+   "hinweis": "в ра́ковине – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "mylo",
+   "ru": "дозато́р мы́ла",
+   "de": "der Seifenspender",
+   "genus": "m",
+   "satz": "Из дозато́ра течёт мы́ло.",
+   "satz_de": "Aus dem Spender kommt Seife.",
+   "hinweis": "мы́ла – Genitiv, denn Spender wovon? из дозато́ра – Genitiv, denn из verlangt ihn."
+  },
+  {
+   "id": "polotentse",
+   "ru": "бума́жные полоте́нца",
+   "de": "die Papierhandtücher",
+   "genus": "pl",
+   "satz": "Возьми́те бума́жное полоте́нце.",
+   "satz_de": "Nehmen Sie ein Papierhandtuch.",
+   "hinweis": "полоте́нце – Akkusativ, denn was? Sächlich: unverändert."
+  },
+  {
+   "id": "plakat",
+   "ru": "плака́т",
+   "de": "das Plakat",
+   "genus": "m",
+   "satz": "На плака́те номера́ ско́рой.",
+   "satz_de": "Auf dem Plakat stehen die Nummern des Notdienstes.",
+   "hinweis": "на плака́те – Präpositiv, denn wo? ско́рой – Genitiv, denn wessen Nummern?"
+  },
+  {
+   "id": "plakat_ruki",
+   "ru": "плака́т о чистоте́",
+   "de": "das Hygiene-Plakat",
+   "genus": "m",
+   "satz": "Плака́т про́сит: «Мо́йте ру́ки!»",
+   "satz_de": "Das Plakat bittet: „Waschen Sie die Hände!“",
+   "hinweis": "о чистоте́ – Präpositiv, denn о (über): чистота́ → чистоте́."
+  },
+  {
+   "id": "urna",
+   "ru": "у́рна",
+   "de": "der Mülleimer",
+   "genus": "f",
+   "satz": "Вы́бросьте бинт в у́рну.",
+   "satz_de": "Werfen Sie den Verband in den Mülleimer.",
+   "hinweis": "в у́рну – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "tsvetok",
+   "ru": "де́рево в ка́дке",
+   "de": "der Kübelbaum",
+   "genus": "n",
+   "satz": "Ря́дом с две́рью стои́т де́рево.",
+   "satz_de": "Neben der Tür steht ein Baum im Kübel.",
+   "hinweis": "в ка́дке – Präpositiv, denn wo? ря́дом с – neben, danach Instrumental."
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "satz": "Часы́ пока́зывают три.",
+   "satz_de": "Die Uhr zeigt drei.",
+   "hinweis": "часы́ gibt es als Uhr nur in der Mehrzahl."
+  },
+  {
+   "id": "kalendar",
+   "ru": "календа́рь",
+   "de": "der Kalender",
+   "genus": "m",
+   "satz": "На календаре́ дека́брь.",
+   "satz_de": "Auf dem Kalender ist Dezember.",
+   "hinweis": "на календаре́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка",
+   "de": "das Schild",
+   "genus": "f",
+   "satz": "На табли́чке напи́сано: «Травмпу́нкт».",
+   "satz_de": "Auf dem Schild steht: „Unfallambulanz“.",
+   "hinweis": "на табли́чке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "vesy",
+   "ru": "весы́",
+   "de": "die Waage",
+   "genus": "pl",
+   "satz": "Ребёнка ста́вят на весы́.",
+   "satz_de": "Man stellt das Kind auf die Waage.",
+   "hinweis": "на весы́ – Akkusativ, denn wohin? весы́ gibt es nur in der Mehrzahl."
+  },
+  {
+   "id": "halat",
+   "ru": "хала́т",
+   "de": "der Kittel",
+   "genus": "m",
+   "satz": "Бе́лый хала́т виси́т на стене́.",
+   "satz_de": "Der weiße Kittel hängt an der Wand.",
+   "hinweis": "на стене́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "perchatki",
+   "ru": "перча́тки",
+   "de": "die Handschuhe",
+   "genus": "pl",
+   "satz": "Врач надева́ет перча́тки.",
+   "satz_de": "Der Arzt zieht die Handschuhe an.",
+   "hinweis": "перча́тки – Akkusativ Mehrzahl, denn was? Unbelebt."
+  },
+  {
+   "id": "maska",
+   "ru": "ма́ска",
+   "de": "die Mundschutzmaske",
+   "genus": "f",
+   "satz": "Наде́ньте ма́ску.",
+   "satz_de": "Setzen Sie die Maske auf.",
+   "hinweis": "ма́ску – Akkusativ, denn was? Endung -а → -у."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "За окно́м ско́рая по́мощь.",
+   "satz_de": "Vor dem Fenster steht der Rettungswagen.",
+   "hinweis": "за окно́м – Instrumental, denn за (hinter) bei „wo?“."
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "Подоко́нник бе́лый и широ́кий.",
+   "satz_de": "Die Fensterbank ist weiß und breit.",
+   "hinweis": "männlich: бе́лый, широ́кий."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Закро́йте дверь, пожа́луйста.",
+   "satz_de": "Machen Sie bitte die Tür zu.",
+   "hinweis": "дверь – Akkusativ, denn was? Weiblich auf -ь: unverändert."
+  },
+  {
+   "id": "batareya",
+   "ru": "батаре́я",
+   "de": "der Heizkörper",
+   "genus": "f",
+   "satz": "Батаре́я под подоко́нником тёплая.",
+   "satz_de": "Der Heizkörper ist warm.",
+   "hinweis": "под подоко́нником – Instrumental, denn под bei „wo?“."
+  },
+  {
+   "id": "lyustra",
+   "ru": "свети́льник",
+   "de": "die Deckenleuchte",
+   "genus": "m",
+   "satz": "Свети́льник гори́т я́рко.",
+   "satz_de": "Die Leuchte brennt hell.",
+   "hinweis": "я́рко – Adverb: wie?"
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель у две́ри.",
+   "satz_de": "Der Schalter ist an der Tür.",
+   "hinweis": "у две́ри – Genitiv, denn у verlangt ihn."
+  },
+  {
+   "id": "rozetka",
+   "ru": "розе́тка",
+   "de": "die Steckdose",
+   "genus": "f",
+   "satz": "Монито́р включён в розе́тку.",
+   "satz_de": "Der Monitor ist eingesteckt.",
+   "hinweis": "в розе́тку – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "На стене́ часы́.",
+   "satz_de": "An der Wand ist eine Uhr.",
+   "hinweis": "на стене́ – Präpositiv, denn wo? Endung -а́ → -е́."
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (oben)",
+   "genus": "m",
+   "satz": "На потолке́ свети́льники.",
+   "satz_de": "An der Decke sind Leuchten.",
+   "hinweis": "на потолке́ – Präpositiv, denn wo? Das о fällt aus."
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Fußboden",
+   "genus": "m",
+   "satz": "Пол чи́стый и ско́льзкий.",
+   "satz_de": "Der Boden ist sauber und rutschig.",
+   "hinweis": "männlich: чи́стый, ско́льзкий."
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Пли́нтус бе́лый.",
+   "satz_de": "Die Fußleiste ist weiß.",
+   "hinweis": "männlich: бе́лый пли́нтус."
+  },
+  {
+   "id": "vrach",
+   "ru": "врач",
+   "de": "die Ärztin",
+   "genus": "m",
+   "satz": "Врач спра́шивает: «Где боли́т?»",
+   "satz_de": "Die Ärztin fragt: „Wo tut es weh?“",
+   "hinweis": "врач ist auch für Frauen männlich: врач сказа́ла (Verb weiblich)."
+  },
+  {
+   "id": "medsestra",
+   "ru": "медсестра́",
+   "de": "die Krankenschwester",
+   "genus": "f",
+   "satz": "Медсестра́ запо́лняет ка́рту.",
+   "satz_de": "Die Schwester füllt die Akte aus.",
+   "hinweis": "ка́рту – Akkusativ, denn was?"
+  },
+  {
+   "id": "dedushka",
+   "ru": "де́душка",
+   "de": "der Großvater",
+   "genus": "m",
+   "satz": "Де́душка упа́л на лёд.",
+   "satz_de": "Großvater ist auf das Eis gestürzt.",
+   "hinweis": "на лёд – Akkusativ, denn wohin fiel er? де́душка endet auf -а, ist aber männlich."
+  },
+  {
+   "id": "devushka",
+   "ru": "де́вушка",
+   "de": "die junge Frau",
+   "genus": "f",
+   "satz": "У де́вушки боли́т рука́.",
+   "satz_de": "Die junge Frau hat Schmerzen im Arm.",
+   "hinweis": "у де́вушки – Genitiv, denn у verlangt ihn. рука́ – Nominativ, denn sie tut weh."
+  }
+ ],
+ "raum": {
+  "start": {
+   "x": 3.8,
+   "z": -1.3,
+   "dreh": 0.0,
+   "neig": -0.12
+  },
+  "orte": [
+   {
+    "x": 3.8,
+    "z": -1.3,
+    "dreh": 0.0,
+    "neig": -0.12,
+    "ru": "Весь поко́й",
+    "de": "ganzer Raum"
+   },
+   {
+    "x": 2.6,
+    "z": -2.8,
+    "dreh": 1.5707963267948966,
+    "neig": -0.25,
+    "ru": "Куше́тка",
+    "de": "Behandlungsliege"
+   },
+   {
+    "x": 3.8,
+    "z": -3.4,
+    "dreh": 0,
+    "neig": 0.0,
+    "ru": "Окно́ и ско́рая",
+    "de": "Fenster mit Rettungswagen"
+   },
+   {
+    "x": 4.7,
+    "z": -3.2,
+    "dreh": -1.5707963267948966,
+    "neig": -0.2,
+    "ru": "Гипс и рентге́н",
+    "de": "Gipsplatz und Röntgenbild"
+   },
+   {
+    "x": 4.8,
+    "z": -2.4,
+    "dreh": -2.5,
+    "neig": -0.25,
+    "ru": "Регистрату́ра",
+    "de": "Anmeldung und Tür"
+   },
+   {
+    "x": 2.0,
+    "z": -1.0,
+    "dreh": 1.5707963267948966,
+    "neig": -0.2,
+    "ru": "Ра́ковина",
+    "de": "Waschbecken"
+   }
+  ],
+  "spiegel": [
+   3.7,
+   1.5,
+   -2.5
+  ],
+  "figuren": {
+   "vrach": {
+    "name": "Мари́на Ви́кторовна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#4a2c1c",
+    "oben": "#f2f4f2",
+    "hose": "#3f5f5a",
+    "x": 1.17,
+    "z": -3.05,
+    "ry": -1.5707963267948966
+   },
+   "dedushka": {
+    "name": "Ива́н Ильи́ч",
+    "stimme": "maennlich",
+    "haar": "#d8d5ce",
+    "oben": "#7a6a4a",
+    "hose": "#4a4238",
+    "x": 0.56,
+    "z": -2.85,
+    "ry": 1.5707963267948966,
+    "sitzt": true,
+    "beine": true,
+    "podest": 0.15
+   },
+   "medsestra": {
+    "name": "Оле́ся",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#b88a4a",
+    "oben": "#7fb0a6",
+    "hose": "#4a5f68",
+    "x": 6.4,
+    "z": -0.3,
+    "ry": 3.141592653589793
+   },
+   "devushka": {
+    "name": "Ли́за",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a4a2a",
+    "oben": "#c9566a",
+    "hose": "#46506a",
+    "x": 4.66,
+    "z": -0.34,
+    "ry": 3.141592653589793
+   },
+   "andrey": {
+    "name": "Андре́й",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#7d93ab",
+    "hose": "#3a3f4a",
+    "x": 3.0,
+    "z": -2.6,
+    "ry": -1.5,
+    "weg": true
+   },
+   "masha": {
+    "name": "Ма́ша",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a5a30",
+    "oben": "#d8a23f",
+    "hose": "#4f6f8f",
+    "gross": 0.78,
+    "x": 3.0,
+    "z": -2.2,
+    "ry": -1.5,
+    "weg": true
+   },
+   "mama": {
+    "name": "Ве́ра",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#6b4226",
+    "oben": "#d9a7a0",
+    "hose": "#4a4f66",
+    "x": 3.4,
+    "z": -2.0,
+    "ry": -1.5,
+    "weg": true
+   },
+   "kolya": {
+    "name": "Ко́ля",
+    "stimme": "weiblich",
+    "haar": "#a8743e",
+    "oben": "#5f9a6a",
+    "hose": "#4a6a94",
+    "gross": 0.68,
+    "x": 3.0,
+    "z": -2.0,
+    "ry": -1.5,
+    "weg": true
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "led",
+   "ru": "Лёд на Кра́сной пло́щади",
+   "de": "Glatteis auf dem Roten Platz",
+   "zeichen": "🧊",
+   "thema": "Sturz, Rettungswagen, Röntgen, Gips",
+   "szenen": [
+    {
+     "ru": "Ива́н Ильи́ч гуля́ет по Кра́сной пло́щади.",
+     "de": "Iwan Iljitsch geht auf dem Roten Platz spazieren.",
+     "blick": "okno",
+     "figuren": {
+      "dedushka": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Он хо́чет сфотографи́ровать собо́р.",
+     "de": "Er möchte die Kathedrale fotografieren.",
+     "blick": "okno"
+    },
+    {
+     "ru": "Но на земле́ ско́льзкий лёд!",
+     "de": "Aber auf dem Boden ist glattes Eis!",
+     "blick": "paket_lda",
+     "figuren": {
+      "dedushka": {
+       "x": 3.2,
+       "z": -2.45,
+       "ry": 0,
+       "sitzt": false,
+       "beine": false,
+       "podest": 0
+      },
+      "vrach": {
+       "weg": true
+      }
+     },
+     "ort": {
+      "x": 3.2,
+      "z": -0.95,
+      "auf": {
+       "x": 3.2,
+       "y": 1.0,
+       "z": -2.45
+      }
+     }
+    },
+    {
+     "ru": "Ой! Де́душка упа́л на лёд.",
+     "de": "Oh! Großvater ist auf das Eis gestürzt.",
+     "blick": "pol",
+     "figuren": {
+      "dedushka": {
+       "x": 3.1,
+       "z": -2.45,
+       "ry": 0,
+       "sitzt": true,
+       "beine": false,
+       "podest": -0.34
+      }
+     },
+     "ort": {
+      "x": 3.1,
+      "z": -0.95,
+      "auf": {
+       "x": 3.1,
+       "y": 0.45,
+       "z": -2.45
+      }
+     }
+    },
+    {
+     "ru": "Я не могу́ встать, боли́т рука́!",
+     "de": "Ich kann nicht aufstehen, der Arm tut weh!",
+     "wer": "dedushka",
+     "figuren": {
+      "dedushka": {
+       "x": 3.1,
+       "z": -2.45,
+       "ry": 0,
+       "sitzt": true,
+       "beine": false,
+       "podest": -0.34
+      }
+     },
+     "ort": {
+      "x": 3.1,
+      "z": -0.95,
+      "auf": {
+       "x": 3.1,
+       "y": 0.45,
+       "z": -2.45
+      }
+     }
+    },
+    {
+     "ru": "Прохо́жий звони́т в ско́рую по́мощь.",
+     "de": "Ein Passant ruft den Rettungsdienst.",
+     "blick": "telefon",
+     "figuren": {
+      "andrey": {
+       "x": 3.75,
+       "z": -2.35,
+       "ry": -0.3,
+       "arme": "vor",
+       "weg": false
+      }
+     },
+     "ort": {
+      "x": 3.2,
+      "z": -0.95,
+      "auf": {
+       "x": 3.2,
+       "y": 1.0,
+       "z": -2.45
+      }
+     }
+    },
+    {
+     "ru": "Маши́на приезжа́ет че́рез де́сять мину́т.",
+     "de": "Der Wagen kommt nach zehn Minuten.",
+     "blick": "skoraya",
+     "figuren": {
+      "andrey": {
+       "weg": true
+      },
+      "dedushka": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "В приёмном поко́е врач смо́трит ру́ку.",
+     "de": "In der Notaufnahme sieht die Ärztin den Arm an.",
+     "blick": "vrach",
+     "figuren": {
+      "dedushka": {},
+      "vrach": {}
+     }
+    },
+    {
+     "ru": "Сде́лаем рентге́н. Не дви́гайтесь!",
+     "de": "Wir machen ein Röntgenbild. Nicht bewegen!",
+     "wer": "vrach",
+     "blick": "rentgen"
+    },
+    {
+     "ru": "Вот перело́м. Ну́жен гипс.",
+     "de": "Da ist der Bruch. Es braucht einen Gips.",
+     "wer": "vrach",
+     "blick": "rentgen"
+    },
+    {
+     "ru": "А фотогра́фию собо́ра я сде́лал?",
+     "de": "Und habe ich das Foto von der Kathedrale gemacht?",
+     "wer": "dedushka",
+     "blick": "gips",
+     "figuren": {
+      "vrach": {
+       "x": 1.4,
+       "z": -3.6,
+       "ry": 0.1
+      }
+     },
+     "ort": {
+      "x": 2.55,
+      "z": -2.75,
+      "auf": {
+       "x": 0.9,
+       "y": 1.1,
+       "z": -3.2
+      }
+     }
+    },
+    {
+     "ru": "Нет. Зато́ у вас есть фо́то ва́шей руки́!",
+     "de": "Nein. Dafür haben Sie ein Foto von Ihrem Arm!",
+     "wer": "vrach",
+     "blick": "rentgen",
+     "ort": {
+      "x": 2.55,
+      "z": -2.75,
+      "auf": {
+       "x": 0.9,
+       "y": 1.1,
+       "z": -3.2
+      }
+     }
+    },
+    {
+     "ru": "Де́душка смеётся: ру́ка краси́вее собо́ра.",
+     "de": "Großvater lacht: Der Arm sei schöner als die Kathedrale.",
+     "blick": "dedushka"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Где упа́л де́душка?",
+     "de": "Wo ist der Großvater gestürzt?",
+     "richtig": {
+      "ru": "На льду на пло́щади.",
+      "de": "Auf dem Eis auf dem Platz."
+     },
+     "falsch": [
+      {
+       "ru": "До́ма на ле́стнице.",
+       "de": "Zu Hause auf der Treppe.",
+       "hinweis": "Er war unterwegs zum Fotografieren."
+      },
+      {
+       "ru": "В метро́.",
+       "de": "In der Metro.",
+       "hinweis": "Er war draußen auf einem großen Platz."
+      }
+     ]
+    },
+    {
+     "ru": "Что у него́ боли́т?",
+     "de": "Was tut ihm weh?",
+     "richtig": {
+      "ru": "Рука́.",
+      "de": "Der Arm."
+     },
+     "falsch": [
+      {
+       "ru": "Голова́.",
+       "de": "Der Kopf.",
+       "hinweis": "Er sagt, was er nicht kann und warum."
+      },
+      {
+       "ru": "Нога́.",
+       "de": "Das Bein.",
+       "hinweis": "Es ist der andere Körperteil."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лает врач?",
+     "de": "Was macht die Ärztin?",
+     "richtig": {
+      "ru": "Рентге́н.",
+      "de": "Ein Röntgenbild."
+     },
+     "falsch": [
+      {
+       "ru": "Уко́л.",
+       "de": "Eine Spritze.",
+       "hinweis": "Davon ist hier keine Rede."
+      },
+      {
+       "ru": "Опера́цию.",
+       "de": "Eine Operation.",
+       "hinweis": "Der Bruch wird anders versorgt."
+      }
+     ]
+    },
+    {
+     "ru": "Что врач говори́т в шу́тку?",
+     "de": "Was sagt die Ärztin im Scherz?",
+     "richtig": {
+      "ru": "У него́ есть фо́то его́ руки́.",
+      "de": "Er hat ein Foto von seinem Arm."
+     },
+     "falsch": [
+      {
+       "ru": "Собо́р упа́л.",
+       "de": "Die Kathedrale ist eingestürzt.",
+       "hinweis": "So etwas passiert hier nicht."
+      },
+      {
+       "ru": "Де́душка без очко́в.",
+       "de": "Großvater hat keine Brille.",
+       "hinweis": "Von einer Brille ist keine Rede."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    4,
+    6,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "pchela",
+   "ru": "Пчела́ и мали́на",
+   "de": "Die Biene und die Himbeeren",
+   "zeichen": "🐝",
+   "thema": "Bienenstich und Allergie",
+   "quellen": [
+    [
+     "mos.ru: как вызвать скорую или неотложную помощь",
+     "https://www.mos.ru/otvet-zdorovie/kak-vyzvat-na-dom-vracha-skoruyu-ili-neotlozhnuyu-pomosch/"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Ле́том Ма́ша е́ла мали́ну в саду́.",
+     "de": "Im Sommer aß Mascha Himbeeren im Garten.",
+     "blick": "okno",
+     "figuren": {
+      "masha": {
+       "x": 2.9,
+       "z": -2.35,
+       "ry": 0,
+       "weg": false
+      },
+      "dedushka": {
+       "weg": true
+      },
+      "devushka": {
+       "weg": true
+      },
+      "vrach": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Ей на ру́ку се́ла пчела́.",
+     "de": "Eine Biene setzte sich auf ihre Hand.",
+     "blick": "plastyr",
+     "figuren": {
+      "masha": {
+       "x": 2.9,
+       "z": -2.35,
+       "ry": 0,
+       "arme": "vor",
+       "weg": false
+      }
+     },
+     "ort": {
+      "x": 2.9,
+      "z": -0.95,
+      "auf": {
+       "x": 2.9,
+       "y": 1.0,
+       "z": -2.35
+      }
+     }
+    },
+    {
+     "ru": "Ай! Она́ меня́ ужа́лила!",
+     "de": "Aua! Sie hat mich gestochen!",
+     "wer": "masha",
+     "ort": {
+      "x": 2.9,
+      "z": -0.95,
+      "auf": {
+       "x": 2.9,
+       "y": 1.0,
+       "z": -2.35
+      }
+     }
+    },
+    {
+     "ru": "Ру́ка бы́стро распуха́ет.",
+     "de": "Die Hand schwillt schnell an.",
+     "blick": "paket_lda",
+     "ort": {
+      "x": 2.9,
+      "z": -0.95,
+      "auf": {
+       "x": 2.9,
+       "y": 1.0,
+       "z": -2.35
+      }
+     }
+    },
+    {
+     "ru": "Ма́ма звони́т в ско́рую: сто три.",
+     "de": "Mama ruft den Notruf an: hundertdrei.",
+     "blick": "telefon",
+     "figuren": {
+      "mama": {
+       "x": 3.65,
+       "z": -2.35,
+       "ry": -0.2,
+       "arme": "vor",
+       "weg": false
+      }
+     },
+     "ort": {
+      "x": 3.25,
+      "z": -0.9,
+      "auf": {
+       "x": 3.25,
+       "y": 1.1,
+       "z": -2.35
+      }
+     }
+    },
+    {
+     "ru": "Медсестра́ спра́шивает: у Ма́ши есть аллерги́я?",
+     "de": "Die Schwester fragt: Hat Mascha eine Allergie?",
+     "blick": "medsestra",
+     "figuren": {
+      "mama": {
+       "x": 3.65,
+       "z": -2.35,
+       "ry": -0.2,
+       "weg": false
+      }
+     },
+     "ort": {
+      "x": 5.45,
+      "z": -1.8,
+      "auf": {
+       "x": 6.38,
+       "y": 1.0,
+       "z": -0.3
+      }
+     }
+    },
+    {
+     "ru": "Да, на пчёл и на клубни́ку.",
+     "de": "Ja, gegen Bienen und gegen Erdbeeren.",
+     "wer": "mama"
+    },
+    {
+     "ru": "Врач де́лает Ма́ше уко́л.",
+     "de": "Die Ärztin gibt Mascha eine Spritze.",
+     "blick": "stolik",
+     "figuren": {
+      "vrach": {
+       "x": 2.2,
+       "z": -2.7,
+       "ry": 0.6,
+       "arme": "vor"
+      },
+      "masha": {
+       "x": 2.9,
+       "z": -2.35,
+       "ry": -0.4,
+       "arme": "vor",
+       "weg": false
+      }
+     },
+     "ort": {
+      "x": 2.65,
+      "z": -0.9,
+      "auf": {
+       "x": 2.6,
+       "y": 1.22,
+       "z": -2.4
+      }
+     }
+    },
+    {
+     "ru": "Приложи́те лёд и жди́те полчаса́.",
+     "de": "Legen Sie Eis auf und warten Sie eine halbe Stunde.",
+     "wer": "vrach",
+     "blick": "paket_lda",
+     "ort": {
+      "x": 2.65,
+      "z": -0.9,
+      "auf": {
+       "x": 2.6,
+       "y": 1.22,
+       "z": -2.4
+      }
+     }
+    },
+    {
+     "ru": "Че́рез полчаса́ рука́ уже́ не боли́т.",
+     "de": "Nach einer halben Stunde tut die Hand nicht mehr weh.",
+     "blick": "kushetka",
+     "figuren": {
+      "vrach": {
+       "x": 2.2,
+       "z": -2.7,
+       "ry": 0.6
+      },
+      "masha": {
+       "x": 2.9,
+       "z": -2.35,
+       "ry": 0,
+       "weg": false
+      }
+     },
+     "ort": {
+      "x": 2.65,
+      "z": -0.9,
+      "auf": {
+       "x": 2.6,
+       "y": 1.22,
+       "z": -2.4
+      }
+     }
+    },
+    {
+     "ru": "Ма́ша спра́шивает: «А где пчела́?»",
+     "de": "Mascha fragt: „Und wo ist die Biene?“",
+     "ort": {
+      "x": 2.65,
+      "z": -0.9,
+      "auf": {
+       "x": 2.6,
+       "y": 1.22,
+       "z": -2.4
+      }
+     }
+    },
+    {
+     "ru": "Пчела́ до́ма. Она́ то́же отдыха́ет.",
+     "de": "Die Biene ist zu Hause. Sie ruht sich auch aus.",
+     "wer": "mama"
+    },
+    {
+     "ru": "Ма́ша смеётся и ест пече́нье.",
+     "de": "Mascha lacht und isst einen Keks.",
+     "ort": {
+      "x": 2.65,
+      "z": -0.9,
+      "auf": {
+       "x": 2.6,
+       "y": 1.22,
+       "z": -2.4
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кто ужа́лил Ма́шу?",
+     "de": "Wer hat Mascha gestochen?",
+     "richtig": {
+      "ru": "Пчела́.",
+      "de": "Eine Biene."
+     },
+     "falsch": [
+      {
+       "ru": "Кома́р.",
+       "de": "Eine Mücke.",
+       "hinweis": "Es war ein Insekt, das Honig macht."
+      },
+      {
+       "ru": "Кот.",
+       "de": "Der Kater.",
+       "hinweis": "Katzen stechen nicht."
+      }
+     ]
+    },
+    {
+     "ru": "Куда́ звони́т ма́ма?",
+     "de": "Wo ruft die Mama an?",
+     "richtig": {
+      "ru": "В ско́рую, сто три.",
+      "de": "Beim Rettungsdienst, 103."
+     },
+     "falsch": [
+      {
+       "ru": "В поли́цию.",
+       "de": "Bei der Polizei.",
+       "hinweis": "Es geht um die Gesundheit."
+      },
+      {
+       "ru": "В шко́лу.",
+       "de": "In der Schule.",
+       "hinweis": "Die Schule hat damit nichts zu tun."
+      }
+     ]
+    },
+    {
+     "ru": "На что у Ма́ши аллерги́я?",
+     "de": "Wogegen ist Mascha allergisch?",
+     "richtig": {
+      "ru": "На пчёл и клубни́ку.",
+      "de": "Gegen Bienen und Erdbeeren."
+     },
+     "falsch": [
+      {
+       "ru": "На мали́ну.",
+       "de": "Gegen Himbeeren.",
+       "hinweis": "Himbeeren isst sie gerade. Die Mutter nennt anderes."
+      },
+      {
+       "ru": "На молоко́.",
+       "de": "Gegen Milch.",
+       "hinweis": "Milch wird nicht erwähnt."
+      }
+     ]
+    },
+    {
+     "ru": "Что прикла́дывают к руке́?",
+     "de": "Was legt man auf die Hand?",
+     "richtig": {
+      "ru": "Лёд.",
+      "de": "Eis."
+     },
+     "falsch": [
+      {
+       "ru": "Гипс.",
+       "de": "Gips.",
+       "hinweis": "Ein Gips braucht man bei einem Bruch."
+      },
+      {
+       "ru": "Мы́ло.",
+       "de": "Seife.",
+       "hinweis": "Seife steht nicht in der Geschichte."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  {
+   "id": "zvonok",
+   "ru": "Как пра́вильно звони́ть",
+   "de": "Richtig den Notruf anrufen",
+   "zeichen": "📞",
+   "thema": "Der Notruf: кто, что, где",
+   "quellen": [
+    [
+     "mos.ru: как вызвать скорую или неотложную помощь",
+     "https://www.mos.ru/otvet-zdorovie/kak-vyzvat-na-dom-vracha-skoruyu-ili-neotlozhnuyu-pomosch/"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Ко́ля ви́дит: кот на де́реве не мо́жет слезть!",
+     "de": "Kolja sieht: Der Kater auf dem Baum kann nicht herunter!",
+     "blick": "okno",
+     "figuren": {
+      "kolya": {
+       "x": 2.9,
+       "z": -2.25,
+       "ry": 0,
+       "weg": false
+      },
+      "dedushka": {
+       "weg": true
+      },
+      "devushka": {
+       "weg": true
+      },
+      "vrach": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Ко́ля берёт телефо́н и набира́ет сто двена́дцать.",
+     "de": "Kolja nimmt das Telefon und wählt hundertzwölf.",
+     "blick": "telefon",
+     "figuren": {
+      "kolya": {
+       "x": 2.9,
+       "z": -2.25,
+       "ry": 0,
+       "arme": "vor",
+       "weg": false
+      }
+     },
+     "ort": {
+      "x": 2.9,
+      "z": -0.95,
+      "auf": {
+       "x": 2.9,
+       "y": 0.9,
+       "z": -2.25
+      }
+     }
+    },
+    {
+     "ru": "Слу́жба спасе́ния, слу́шаю вас.",
+     "de": "Rettungsdienst, ich höre.",
+     "wer": "medsestra"
+    },
+    {
+     "ru": "Алло́! Меня́ зову́т Ко́ля, мне пять лет.",
+     "de": "Hallo! Ich heiße Kolja, ich bin fünf.",
+     "wer": "kolya"
+    },
+    {
+     "ru": "Что случи́лось, Ко́ля?",
+     "de": "Was ist passiert, Kolja?",
+     "wer": "medsestra"
+    },
+    {
+     "ru": "Наш кот на де́реве. Он пла́чет.",
+     "de": "Unser Kater ist auf dem Baum. Er weint.",
+     "wer": "kolya"
+    },
+    {
+     "ru": "Где э́то? Назови́те а́дрес.",
+     "de": "Wo ist das? Nennen Sie die Adresse.",
+     "wer": "medsestra"
+    },
+    {
+     "ru": "У́лица Берёзовая, дом де́сять, во дворе́.",
+     "de": "Birkenstraße, Haus zehn, im Hof.",
+     "wer": "kolya",
+     "blick": "tablichka"
+    },
+    {
+     "ru": "Кто-нибу́дь ещё есть ря́дом?",
+     "de": "Ist noch jemand in der Nähe?",
+     "wer": "medsestra"
+    },
+    {
+     "ru": "Ма́ма! Иди́ сюда́, они́ спра́шивают!",
+     "de": "Mama! Komm her, die fragen!",
+     "wer": "kolya",
+     "figuren": {
+      "mama": {
+       "x": 3.65,
+       "z": -2.3,
+       "ry": -0.2,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Ма́ма берёт тру́бку и смеётся.",
+     "de": "Mama nimmt den Hörer und lacht.",
+     "blick": "telefon",
+     "figuren": {
+      "mama": {
+       "x": 3.55,
+       "z": -2.3,
+       "ry": -0.2,
+       "arme": "vor",
+       "weg": false
+      }
+     },
+     "ort": {
+      "x": 3.25,
+      "z": -0.9,
+      "auf": {
+       "x": 3.25,
+       "y": 1.22,
+       "z": -2.3
+      }
+     }
+    },
+    {
+     "ru": "Кот уже́ до́ма. Извини́те, пожа́луйста!",
+     "de": "Der Kater ist schon zu Hause. Entschuldigen Sie bitte!",
+     "wer": "mama"
+    },
+    {
+     "ru": "Ничего́. Э́то хоро́ший звоно́к: кто, что, где.",
+     "de": "Macht nichts. Das war ein guter Anruf: wer, was, wo.",
+     "wer": "medsestra"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Како́й но́мер набира́ет Ко́ля?",
+     "de": "Welche Nummer wählt Kolja?",
+     "richtig": {
+      "ru": "Сто двена́дцать.",
+      "de": "Hundertzwölf."
+     },
+     "falsch": [
+      {
+       "ru": "Сто два.",
+       "de": "Hundertzwei.",
+       "hinweis": "Kolja hat eine längere Zahl gewählt."
+      },
+      {
+       "ru": "Сто три.",
+       "de": "Hundertdrei.",
+       "hinweis": "Die Nummer in dieser Geschichte ist eine andere."
+      }
+     ]
+    },
+    {
+     "ru": "Где кот?",
+     "de": "Wo ist der Kater?",
+     "richtig": {
+      "ru": "На де́реве.",
+      "de": "Auf dem Baum."
+     },
+     "falsch": [
+      {
+       "ru": "Под куше́ткой.",
+       "de": "Unter der Liege.",
+       "hinweis": "Es geht um etwas Hohes."
+      },
+      {
+       "ru": "В коридо́ре.",
+       "de": "Im Flur.",
+       "hinweis": "Er ist draußen und hoch oben."
+      }
+     ]
+    },
+    {
+     "ru": "Что спра́шивают снача́ла?",
+     "de": "Was fragt man zuerst?",
+     "richtig": {
+      "ru": "Что случи́лось.",
+      "de": "Was passiert ist."
+     },
+     "falsch": [
+      {
+       "ru": "Ско́лько лет коту́.",
+       "de": "Wie alt der Kater ist.",
+       "hinweis": "Um das Alter geht es nicht."
+      },
+      {
+       "ru": "Где ключи́.",
+       "de": "Wo die Schlüssel sind.",
+       "hinweis": "Schlüssel sind hier nicht gefragt."
+      }
+     ]
+    },
+    {
+     "ru": "Что случи́лось в конце́?",
+     "de": "Was ist am Ende?",
+     "richtig": {
+      "ru": "Кот уже́ до́ма.",
+      "de": "Der Kater ist schon zu Hause."
+     },
+     "falsch": [
+      {
+       "ru": "Кот в больни́це.",
+       "de": "Der Kater ist im Krankenhaus.",
+       "hinweis": "Ihm ist nichts passiert."
+      },
+      {
+       "ru": "Ско́рая прие́хала.",
+       "de": "Der Wagen ist gekommen.",
+       "hinweis": "Es brauchte ihn gar nicht."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    3,
+    5,
+    7,
+    12
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-kushetka": {
+    "ru": "куше́тка",
+    "de": "die Behandlungsliege"
+   },
+   "ziel-u-rentgen": {
+    "ru": "рентге́н",
+    "de": "das Röntgenbild"
+   },
+   "ziel-u-gips": {
+    "ru": "гипс",
+    "de": "der Gips"
+   },
+   "ziel-u-bint": {
+    "ru": "бинт",
+    "de": "der Verband"
+   },
+   "ziel-u-kostyli": {
+    "ru": "костыли́",
+    "de": "die Krücken"
+   },
+   "ziel-u-kolyaska": {
+    "ru": "кре́сло-коля́ска",
+    "de": "der Rollstuhl"
+   },
+   "ziel-u-nosilki": {
+    "ru": "носи́лки",
+    "de": "die Trage"
+   },
+   "ziel-u-skoraya": {
+    "ru": "ско́рая по́мощь",
+    "de": "der Rettungswagen"
+   },
+   "ziel-u-telefon": {
+    "ru": "телефо́н",
+    "de": "das Telefon"
+   },
+   "ziel-u-monitor": {
+    "ru": "монито́р",
+    "de": "der Monitor"
+   },
+   "ziel-u-tonometr": {
+    "ru": "тоно́метр",
+    "de": "das Blutdruckmessgerät"
+   },
+   "ziel-u-gradusnik": {
+    "ru": "гра́дусник",
+    "de": "das Thermometer"
+   },
+   "ziel-u-paket_lda": {
+    "ru": "паке́т со льдом",
+    "de": "der Eisbeutel"
+   },
+   "ziel-u-plastyr": {
+    "ru": "пла́стырь",
+    "de": "das Pflaster"
+   },
+   "ziel-u-stetoskop": {
+    "ru": "стетоско́п",
+    "de": "das Stethoskop"
+   },
+   "ziel-u-rakovina": {
+    "ru": "ра́ковина",
+    "de": "das Waschbecken"
+   },
+   "ziel-u-mylo": {
+    "ru": "дозато́р мы́ла",
+    "de": "der Seifenspender"
+   },
+   "ziel-u-plakat": {
+    "ru": "плака́т",
+    "de": "das Plakat"
+   },
+   "ziel-u-plakat_ruki": {
+    "ru": "плака́т о чистоте́",
+    "de": "das Hygiene-Plakat"
+   },
+   "ziel-u-perchatki": {
+    "ru": "перча́тки",
+    "de": "die Handschuhe"
+   },
+   "ziel-u-maska": {
+    "ru": "ма́ска",
+    "de": "die Mundschutzmaske"
+   }
+  },
+  "zadaniya": {
+   "titel": "Notruf und Hilfe",
+   "text": "Die Ärztin braucht dich. Hör genau zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "neotlozhka01",
+     "ru": "Позвони́те по телефо́ну: сто двена́дцать!",
+     "de": "Rufen Sie an: hundertzwölf!",
+     "ziel": "ziel-u-telefon",
+     "hinweis": "Das rote Telefon auf dem Tisch.",
+     "falsch": {
+      "ziel-u-monitor": "Das ist der Monitor. Man kann nicht damit telefonieren."
+     },
+     "danach": {
+      "ru": "Алло́, слу́жба спасе́ния!",
+      "de": "Hallo, Rettungsdienst!"
+     }
+    },
+    {
+     "id": "neotlozhka02",
+     "ru": "Посмотри́те на плака́т: како́й но́мер ско́рой?",
+     "de": "Schauen Sie auf das Plakat: Welche Nummer hat der Rettungsdienst?",
+     "ziel": "ziel-u-plakat",
+     "hinweis": "An der Wand bei den Stühlen.",
+     "falsch": {
+      "ziel-u-plakat_ruki": "Das ist das Plakat über das Händewaschen."
+     },
+     "danach": {
+      "ru": "Сто три и сто двена́дцать.",
+      "de": "Hundertdrei und hundertzwölf."
+     }
+    },
+    {
+     "id": "neotlozhka03",
+     "ru": "Встре́тьте маши́ну ско́рой по́мощи.",
+     "de": "Empfangen Sie den Rettungswagen.",
+     "ziel": "ziel-u-skoraya",
+     "hinweis": "Draußen vor dem Fenster.",
+     "falsch": {
+      "ziel-u-nosilki": "Die Trage ist im Raum, der Wagen ist draußen."
+     },
+     "danach": {
+      "ru": "Они́ уже́ здесь!",
+      "de": "Sie sind schon da!"
+     }
+    },
+    {
+     "id": "neotlozhka04",
+     "ru": "Принеси́те носи́лки!",
+     "de": "Bringen Sie die Trage!",
+     "ziel": "ziel-u-nosilki",
+     "hinweis": "Sie steht am Fenster und hat Räder.",
+     "falsch": {
+      "ziel-u-kolyaska": "Das ist der Rollstuhl. Die Trage ist zum Liegen."
+     },
+     "danach": {
+      "ru": "Спаси́бо, клади́те его́.",
+      "de": "Danke, legen Sie ihn hin."
+     }
+    },
+    {
+     "id": "neotlozhka05",
+     "ru": "Ся́дьте на куше́тку.",
+     "de": "Setzen Sie sich auf die Liege.",
+     "ziel": "ziel-u-kushetka",
+     "hinweis": "на куше́тку – Akkusativ, denn wohin?",
+     "falsch": {
+      "ziel-u-nosilki": "Die Trage ist zum Tragen. Gesucht ist die Liege."
+     },
+     "danach": {
+      "ru": "Хорошо́. Покажи́те ру́ку.",
+      "de": "Gut. Zeigen Sie die Hand."
+     }
+    },
+    {
+     "id": "neotlozhka06",
+     "ru": "Приложи́те лёд.",
+     "de": "Legen Sie das Eis auf.",
+     "ziel": "ziel-u-paket_lda",
+     "hinweis": "Ein blauer Beutel auf dem Wagen.",
+     "falsch": {
+      "ziel-u-tonometr": "Das ist das Blutdruckmessgerät."
+     },
+     "danach": {
+      "ru": "Тепе́рь не так боли́т.",
+      "de": "Jetzt tut es nicht mehr so weh."
+     }
+    },
+    {
+     "id": "neotlozhka07",
+     "ru": "Накле́йте пла́стырь.",
+     "de": "Kleben Sie das Pflaster auf.",
+     "ziel": "ziel-u-plastyr",
+     "hinweis": "Die gelbe Schachtel auf dem Wagen.",
+     "falsch": {
+      "ziel-u-bint": "Das ist der Verband, nicht das Pflaster."
+     },
+     "danach": {
+      "ru": "Гото́во!",
+      "de": "Fertig!"
+     }
+    },
+    {
+     "id": "neotlozhka08",
+     "ru": "Изме́рьте давле́ние.",
+     "de": "Messen Sie den Blutdruck.",
+     "ziel": "ziel-u-tonometr",
+     "hinweis": "Das Gerät mit der Manschette.",
+     "falsch": {
+      "ziel-u-gradusnik": "Damit misst man die Temperatur."
+     },
+     "danach": {
+      "ru": "Сто два́дцать на во́семьдесят.",
+      "de": "Hundertzwanzig zu achtzig."
+     }
+    },
+    {
+     "id": "neotlozhka09",
+     "ru": "Да́йте мне гра́дусник.",
+     "de": "Geben Sie mir das Thermometer.",
+     "ziel": "ziel-u-gradusnik",
+     "hinweis": "Ein weißer Stab auf dem Wagen.",
+     "falsch": {
+      "ziel-u-stetoskop": "Das ist das Stethoskop."
+     },
+     "danach": {
+      "ru": "Три́дцать шесть и шесть.",
+      "de": "36,6."
+     }
+    },
+    {
+     "id": "neotlozhka10",
+     "ru": "Принеси́те бинт.",
+     "de": "Bringen Sie den Verband.",
+     "ziel": "ziel-u-bint",
+     "hinweis": "Die weißen Rollen am Gipsplatz.",
+     "falsch": {
+      "ziel-u-gips": "Das ist der Gipseimer. Der Verband sind die kleinen Rollen."
+     },
+     "danach": {
+      "ru": "Спаси́бо.",
+      "de": "Danke."
+     }
+    },
+    {
+     "id": "neotlozhka11",
+     "ru": "Посмотри́те на рентге́н.",
+     "de": "Schauen Sie auf das Röntgenbild.",
+     "ziel": "ziel-u-rentgen",
+     "hinweis": "Leuchtkasten an der Wand.",
+     "falsch": {
+      "ziel-u-monitor": "Das ist der Monitor mit dem Puls."
+     },
+     "danach": {
+      "ru": "Ви́дите перело́м?",
+      "de": "Sehen Sie den Bruch?"
+     }
+    },
+    {
+     "id": "neotlozhka12",
+     "ru": "Возьми́те костыли́.",
+     "de": "Nehmen Sie die Krücken.",
+     "ziel": "ziel-u-kostyli",
+     "hinweis": "Sie lehnen an der Wand.",
+     "falsch": {
+      "ziel-u-kolyaska": "Das ist der Rollstuhl."
+     },
+     "danach": {
+      "ru": "Ходи́те осторо́жно!",
+      "de": "Gehen Sie vorsichtig!"
+     }
+    },
+    {
+     "id": "neotlozhka13",
+     "ru": "Помо́йте ру́ки.",
+     "de": "Waschen Sie die Hände.",
+     "ziel": "ziel-u-rakovina",
+     "hinweis": "Tippe das Waschbecken an.",
+     "falsch": {
+      "ziel-u-mylo": "Das ist der Seifenspender. Waschen kann man sich am Becken."
+     },
+     "danach": {
+      "ru": "Тепе́рь ру́ки чи́стые.",
+      "de": "Jetzt sind die Hände sauber."
+     }
+    },
+    {
+     "id": "neotlozhka14",
+     "ru": "Наде́ньте перча́тки.",
+     "de": "Ziehen Sie die Handschuhe an.",
+     "ziel": "ziel-u-perchatki",
+     "hinweis": "Die blaue Schachtel am Gipsplatz.",
+     "falsch": {
+      "ziel-u-maska": "Das ist die Maske für den Mund."
+     },
+     "danach": {
+      "ru": "Отли́чно.",
+      "de": "Ausgezeichnet."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "travmy",
+   "titel": "Was ist verletzt?",
+   "zeichen": "🩹",
+   "art": "luecke",
+   "runde": 8,
+   "regel": "<p><b>Er hat sich … gebrochen</b>: <b>Он слома́л ру́ку.</b> Das Körperteil steht im <b>Akkusativ</b>: рука́ → ру́ку, нога́ → но́гу, нос → нос.</p><p>„Mir tut … weh“: <b>у меня́ боли́т</b> + <b>Nominativ</b>.</p>",
+   "aufgaben": [
+    {
+     "text": "Де́душка слома́л …. (рука́)",
+     "de": "Großvater hat sich den Arm gebrochen.",
+     "richtig": {
+      "text": "ру́ку",
+      "erkl": "Akkusativ, denn was? Endung -а́ → -у.",
+      "de": "Großvater hat sich den Arm gebrochen."
+     },
+     "falsch": [
+      {
+       "text": "рука́",
+       "de": "der Arm",
+       "hinweis": "Das ist der Nominativ."
+      },
+      {
+       "text": "руки́",
+       "de": "des Arms, Arme",
+       "hinweis": "Genitiv oder Mehrzahl, gefragt ist der Akkusativ Einzahl."
+      }
+     ],
+     "blick": "gips"
+    },
+    {
+     "text": "Ма́льчик слома́л …. (нога́)",
+     "de": "Der Junge hat sich das Bein gebrochen.",
+     "richtig": {
+      "text": "но́гу",
+      "erkl": "Akkusativ: -а́ → -у, die Betonung wandert.",
+      "de": "Der Junge hat sich das Bein gebrochen."
+     },
+     "falsch": [
+      {
+       "text": "нога́",
+       "de": "das Bein",
+       "hinweis": "Nach слома́л steht der Akkusativ."
+      },
+      {
+       "text": "ноге́",
+       "de": "dem Bein, auf dem Bein",
+       "hinweis": "Das ist Dativ/Präpositiv."
+      }
+     ],
+     "blick": "rentgen"
+    },
+    {
+     "text": "Ма́ша уда́рила …. (коле́но)",
+     "de": "Mascha hat sich das Knie angeschlagen.",
+     "richtig": {
+      "text": "коле́но",
+      "erkl": "Sächlich: Akkusativ wie Nominativ.",
+      "de": "Mascha hat sich das Knie angeschlagen."
+     },
+     "falsch": [
+      {
+       "text": "коле́ну",
+       "de": "dem Knie",
+       "hinweis": "Das ist der Dativ."
+      },
+      {
+       "text": "коле́на",
+       "de": "des Knies",
+       "hinweis": "Das ist der Genitiv."
+      }
+     ],
+     "blick": "plastyr"
+    },
+    {
+     "text": "Ко́ля поре́зал …. (па́лец)",
+     "de": "Kolja hat sich in den Finger geschnitten.",
+     "richtig": {
+      "text": "па́лец",
+      "erkl": "Männlich unbelebt: Akkusativ wie Nominativ.",
+      "de": "Kolja hat sich in den Finger geschnitten."
+     },
+     "falsch": [
+      {
+       "text": "па́льца",
+       "de": "des Fingers",
+       "hinweis": "Genitiv passt hier nicht."
+      },
+      {
+       "text": "па́льцу",
+       "de": "dem Finger",
+       "hinweis": "Das ist der Dativ."
+      }
+     ],
+     "blick": "bint"
+    },
+    {
+     "text": "У меня́ боли́т …. (спина́)",
+     "de": "Mir tut der Rücken weh.",
+     "richtig": {
+      "text": "спина́",
+      "erkl": "Was tut weh? Das Körperteil ist Subjekt: Nominativ.",
+      "de": "Mir tut der Rücken weh."
+     },
+     "falsch": [
+      {
+       "text": "спи́ну",
+       "de": "den Rücken",
+       "hinweis": "боли́т braucht den Nominativ, nicht den Akkusativ."
+      },
+      {
+       "text": "спине́",
+       "de": "am Rücken",
+       "hinweis": "Das ist Präpositiv."
+      }
+     ],
+     "blick": "kushetka"
+    },
+    {
+     "text": "У де́душки боля́т …. (нога́)",
+     "de": "Großvater tun die Beine weh.",
+     "richtig": {
+      "text": "но́ги",
+      "erkl": "боля́т ist Mehrzahl: Nominativ Mehrzahl но́ги.",
+      "de": "Großvater tun die Beine weh."
+     },
+     "falsch": [
+      {
+       "text": "нога́",
+       "de": "das Bein",
+       "hinweis": "Zu боля́т gehört die Mehrzahl."
+      },
+      {
+       "text": "но́гу",
+       "de": "das Bein (Akk.)",
+       "hinweis": "Kein Akkusativ nach боли́т."
+      }
+     ],
+     "blick": "kostyli"
+    },
+    {
+     "text": "Он уши́б …. (голова́)",
+     "de": "Er hat sich den Kopf gestoßen.",
+     "richtig": {
+      "text": "го́лову",
+      "erkl": "Weiblich: Akkusativ -у, Betonung auf го́-.",
+      "de": "Er hat sich den Kopf gestoßen."
+     },
+     "falsch": [
+      {
+       "text": "голова́",
+       "de": "der Kopf",
+       "hinweis": "Nach уши́б steht der Akkusativ."
+      },
+      {
+       "text": "голово́й",
+       "de": "mit dem Kopf",
+       "hinweis": "Instrumental heißt „womit?“."
+      }
+     ],
+     "blick": "paket_lda"
+    }
+   ]
+  },
+  {
+   "id": "kuda",
+   "titel": "Wohin und wo?",
+   "zeichen": "🧭",
+   "art": "luecke",
+   "runde": 7,
+   "regel": "<p><b>Wohin?</b> <b>на</b> / <b>в</b> + <b>Akkusativ</b>: упа́л на лёд.</p><p><b>Wo?</b> <b>на</b> / <b>в</b> + <b>Präpositiv</b>: лежи́т на льду.</p><p>Manche Wörter haben im Präpositiv die Endung <b>-у</b>: на льду, в саду́, на полу́.</p>",
+   "aufgaben": [
+    {
+     "text": "Де́душка упа́л на …. (лёд)",
+     "de": "Großvater ist aufs Eis gefallen.",
+     "richtig": {
+      "text": "лёд",
+      "erkl": "Wohin? Akkusativ: männlich unbelebt wie der Nominativ.",
+      "de": "Großvater ist aufs Eis gefallen."
+     },
+     "falsch": [
+      {
+       "text": "льду",
+       "de": "auf dem Eis",
+       "hinweis": "Das ist „wo?“. Er ist erst hingefallen."
+      },
+      {
+       "text": "льдо́м",
+       "de": "mit Eis",
+       "hinweis": "Instrumental passt nicht zu на."
+      }
+     ],
+     "blick": "pol"
+    },
+    {
+     "text": "Он лежи́т на …. (лёд)",
+     "de": "Er liegt auf dem Eis.",
+     "richtig": {
+      "text": "льду",
+      "erkl": "Wo? Präpositiv auf -у: на льду.",
+      "de": "Er liegt auf dem Eis."
+     },
+     "falsch": [
+      {
+       "text": "лёд",
+       "de": "das Eis",
+       "hinweis": "на лёд wäre „wohin?“."
+      },
+      {
+       "text": "льдом",
+       "de": "mit Eis",
+       "hinweis": "на verlangt hier keinen Instrumental."
+      }
+     ],
+     "blick": "pol"
+    },
+    {
+     "text": "Медсестра́ кладёт бинт в …. (апте́чка)",
+     "de": "Die Schwester legt den Verband in den Verbandskasten.",
+     "richtig": {
+      "text": "апте́чку",
+      "erkl": "Wohin? Akkusativ: -а → -у.",
+      "de": "Die Schwester legt den Verband in den Verbandskasten."
+     },
+     "falsch": [
+      {
+       "text": "апте́чке",
+       "de": "im Kasten",
+       "hinweis": "Das ist „wo?“."
+      },
+      {
+       "text": "апте́чки",
+       "de": "des Kastens",
+       "hinweis": "Genitiv passt nicht zu в „wohin“."
+      }
+     ],
+     "blick": "aptechka"
+    },
+    {
+     "text": "Бинт лежи́т в …. (апте́чка)",
+     "de": "Der Verband liegt im Verbandskasten.",
+     "richtig": {
+      "text": "апте́чке",
+      "erkl": "Wo? Präpositiv: -а → -е.",
+      "de": "Der Verband liegt im Verbandskasten."
+     },
+     "falsch": [
+      {
+       "text": "апте́чку",
+       "de": "in den Kasten",
+       "hinweis": "Das wäre „wohin?“."
+      },
+      {
+       "text": "апте́чка",
+       "de": "der Kasten",
+       "hinweis": "Nach в steht kein Nominativ."
+      }
+     ],
+     "blick": "aptechka"
+    },
+    {
+     "text": "Пацие́нт ся́дет на …. (стул)",
+     "de": "Der Patient setzt sich auf den Stuhl.",
+     "richtig": {
+      "text": "стул",
+      "erkl": "Wohin? Akkusativ: unbelebt wie Nominativ.",
+      "de": "Der Patient setzt sich auf den Stuhl."
+     },
+     "falsch": [
+      {
+       "text": "сту́ле",
+       "de": "auf dem Stuhl",
+       "hinweis": "Das ist „wo?“."
+      },
+      {
+       "text": "сту́ла",
+       "de": "des Stuhls",
+       "hinweis": "на verlangt hier keinen Genitiv."
+      }
+     ],
+     "blick": "stul"
+    },
+    {
+     "text": "Ско́рая стои́т под …. (окно́)",
+     "de": "Der Rettungswagen steht unter dem Fenster.",
+     "richtig": {
+      "text": "окно́м",
+      "erkl": "под bei „wo?“: Instrumental, -о → -ом.",
+      "de": "Der Rettungswagen steht unter dem Fenster."
+     },
+     "falsch": [
+      {
+       "text": "окно́",
+       "de": "das Fenster",
+       "hinweis": "под окно́ wäre „wohin?“."
+      },
+      {
+       "text": "окне́",
+       "de": "am Fenster",
+       "hinweis": "под verlangt den Instrumental."
+      }
+     ],
+     "blick": "okno"
+    },
+    {
+     "text": "Боль в …. (рука́)",
+     "de": "Schmerz im Arm.",
+     "richtig": {
+      "text": "руке́",
+      "erkl": "в + Präpositiv, denn wo? Endung -а́ → -е́.",
+      "de": "Schmerz im Arm."
+     },
+     "falsch": [
+      {
+       "text": "ру́ку",
+       "de": "in den Arm",
+       "hinweis": "Das wäre „wohin?“."
+      },
+      {
+       "text": "руки́",
+       "de": "des Arms",
+       "hinweis": "Genitiv nach в passt nicht."
+      }
+     ],
+     "blick": "vrach"
+    }
+   ]
+  },
+  {
+   "id": "imperativ",
+   "titel": "Anweisungen (Sie-Form)",
+   "zeichen": "🗣️",
+   "art": "bauen",
+   "runde": 8,
+   "regel": "<p>Die höfliche Anweisung endet auf <b>-те</b>: дыши́ → <b>дыши́те</b>, сядь → <b>ся́дьте</b>, откро́й → <b>откро́йте</b>.</p><p>Verneinung: <b>не дыши́те</b>.</p>",
+   "aufgaben": [
+    {
+     "ru": "Ся́дьте на куше́тку.",
+     "de": "Setzen Sie sich auf die Liege.",
+     "dazu": [
+      "сядь"
+     ],
+     "erkl": "Ся́дьте – Sie-Form. на куше́тку – wohin? Akkusativ."
+    },
+    {
+     "ru": "Откро́йте рот.",
+     "de": "Öffnen Sie den Mund.",
+     "dazu": [
+      "откро́й"
+     ],
+     "erkl": "Откро́йте – höflich; откро́й wäre „du“."
+    },
+    {
+     "ru": "Дыши́те глубоко́.",
+     "de": "Atmen Sie tief ein.",
+     "dazu": [
+      "ды́шит"
+     ],
+     "auch": [
+      "Глубоко́ дыши́те."
+     ],
+     "erkl": "Дыши́те – Anweisung in der Sie-Form."
+    },
+    {
+     "ru": "Не дви́гайте руко́й.",
+     "de": "Bewegen Sie den Arm nicht.",
+     "dazu": [
+      "ру́ку"
+     ],
+     "auch": [
+      "Руко́й не дви́гайте."
+     ],
+     "erkl": "дви́гать steht mit dem Instrumental: руко́й (womit?)."
+    },
+    {
+     "ru": "Подожди́те в коридо́ре.",
+     "de": "Warten Sie im Flur.",
+     "dazu": [
+      "коридо́р"
+     ],
+     "auch": [
+      "В коридо́ре подожди́те."
+     ],
+     "erkl": "в коридо́ре – Präpositiv, denn wo?"
+    },
+    {
+     "ru": "Расскажи́те, что случи́лось.",
+     "de": "Erzählen Sie, was passiert ist.",
+     "dazu": [
+      "расскажи́"
+     ],
+     "erkl": "Расскажи́те ist die Sie-Form (erzählen Sie), расскажи́ die du-Form (erzähl)."
+    },
+    {
+     "ru": "Ляг на куше́тку, Ма́ша.",
+     "de": "Leg dich auf die Liege, Mascha.",
+     "dazu": [
+      "ля́гте"
+     ],
+     "namen": [
+      "Ма́ша"
+     ],
+     "auch": [
+      "Ма́ша, ляг на куше́тку."
+     ],
+     "erkl": "Kinder spricht man mit du an: ляг, ohne -те."
+    },
+    {
+     "ru": "Не бо́йтесь, всё хорошо́.",
+     "de": "Haben Sie keine Angst, alles ist gut.",
+     "dazu": [
+      "бо́йся"
+     ],
+     "auch": [
+      "Всё хорошо́, не бо́йтесь."
+     ],
+     "erkl": "бо́йтесь ist die Sie-Form (haben Sie Angst), боя́ться die Grundform (sich fürchten)."
+    }
+   ]
+  },
+  {
+   "id": "notruf",
+   "titel": "Der Notruf",
+   "zeichen": "🚨",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Beim Notruf sagt man <b>кто</b> (wer), <b>что</b> (was) und <b>где</b> (wo). Man legt erst auf, wenn die Zentrale es sagt.</p><p>Ordne Frage und Antwort zu.</p>",
+   "aufgaben": [
+    {
+     "titel": "Die Fragen der Zentrale",
+     "paare": [
+      [
+       "Что случи́лось?",
+       "Was ist passiert?"
+      ],
+      [
+       "Где вы?",
+       "Wo sind Sie?"
+      ],
+      [
+       "Как вас зову́т?",
+       "Wie heißen Sie?"
+      ],
+      [
+       "Ско́лько лет пострада́вшему?",
+       "Wie alt ist der Verletzte?"
+      ],
+      [
+       "Он в созна́нии?",
+       "Ist er bei Bewusstsein?"
+      ]
+     ]
+    },
+    {
+     "titel": "Die Antworten",
+     "paare": [
+      [
+       "Челове́к упа́л на лёд.",
+       "Jemand ist aufs Eis gestürzt."
+      ],
+      [
+       "Кра́сная пло́щадь, у музе́я.",
+       "Roter Platz, beim Museum."
+      ],
+      [
+       "Меня́ зову́т Андре́й.",
+       "Ich heiße Andrej."
+      ],
+      [
+       "Ему́ со́рок лет.",
+       "Er ist vierzig Jahre alt."
+      ],
+      [
+       "Да, он говори́т.",
+       "Ja, er spricht."
+      ]
+     ]
+    },
+    {
+     "titel": "Wichtige Wörter",
+     "paare": [
+      [
+       "пострада́вший",
+       "der Verletzte"
+      ],
+      [
+       "а́дрес",
+       "die Adresse"
+      ],
+      [
+       "по́мощь",
+       "die Hilfe"
+      ],
+      [
+       "слу́жба спасе́ния",
+       "der Rettungsdienst"
+      ],
+      [
+       "ждать",
+       "warten"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

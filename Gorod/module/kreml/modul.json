@@ -1,0 +1,53 @@
+{
+  "titel": {
+    "ru": "Моско́вский Кремль",
+    "de": "Der Moskauer Kreml"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в Кремль.",
+  "satz_hin_de": "Ich gehe in den Kreml.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Rätsel der Reiseführerin",
+    "istoriya": "Lektionen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🏰",
+      "text": "Die Glocken werden poliert …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": false,
+  "nebenan": [
+    {
+      "id": "dvorets",
+      "zeichen": "🏛️",
+      "ru": "Во дворе́ц",
+      "de": "Kremlpalast: Staat und Verfassung"
+    },
+    {
+      "id": "pressa",
+      "zeichen": "🎙️",
+      "ru": "В пресс-центр",
+      "de": "Pressesaal"
+    },
+    {
+      "id": "khram",
+      "zeichen": "⛪",
+      "ru": "К хра́му",
+      "de": "vor der Basilius-Kathedrale"
+    }
+  ],
+  "farbe": "#a63d32",
+  "breite": 250
+}

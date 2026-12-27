@@ -1,0 +1,2030 @@
+{
+ "entdecken_hinweis": "Schau dich im Frühstückssaal um. Tippe alles an: Jedes Ding hat einen Namen.",
+ "woerter": [
+  {
+   "id": "bufet",
+   "ru": "шве́дский стол",
+   "de": "das Büfett",
+   "genus": "m",
+   "hotspot": "hs-bufet",
+   "satz": "Шве́дский стол нахо́дится у стены́.",
+   "satz_de": "Das Büfett steht an der Wand.",
+   "hinweis": "Wörtlich „schwedischer Tisch“: so heißt das Büfett auf Russisch."
+  },
+  {
+   "id": "kasha",
+   "ru": "ка́ша",
+   "de": "der Brei",
+   "genus": "f",
+   "hotspot": "hs-kasha",
+   "satz": "Я ем ка́шу с мёдом.",
+   "satz_de": "Ich esse Brei mit Honig.",
+   "hinweis": "ка́шу – Akkusativ, denn was? с мёдом – Instrumental."
+  },
+  {
+   "id": "bliny",
+   "ru": "блины́",
+   "de": "die Blini (dünne Pfannkuchen)",
+   "genus": "pl",
+   "hotspot": "hs-bliny",
+   "satz": "Блины́ ещё горя́чие.",
+   "satz_de": "Die Blini sind noch heiß.",
+   "hinweis": "Einzahl: блин. горя́чие – Mehrzahl."
+  },
+  {
+   "id": "syrniki",
+   "ru": "сы́рники",
+   "de": "die Quarkpuffer",
+   "genus": "pl",
+   "hotspot": "hs-syrniki",
+   "satz": "Сы́рники со смета́ной о́чень вку́сные.",
+   "satz_de": "Quarkpuffer mit saurer Sahne sind sehr lecker.",
+   "hinweis": "со смета́ной – со statt с vor Konsonantenfolge."
+  },
+  {
+   "id": "smetana",
+   "ru": "смета́на",
+   "de": "die saure Sahne",
+   "genus": "f",
+   "hotspot": "hs-smetana",
+   "satz": "Возьми́те смета́ну!",
+   "satz_de": "Nehmen Sie saure Sahne!",
+   "hinweis": "смета́ну – Akkusativ, denn was? Endung -а → -у."
+  },
+  {
+   "id": "varenye",
+   "ru": "варе́нье",
+   "de": "die Marmelade",
+   "genus": "n",
+   "hotspot": "hs-varenye",
+   "satz": "Варе́нье из ви́шни.",
+   "satz_de": "Kirschmarmelade.",
+   "hinweis": "из ви́шни – из + Genitiv: aus Kirschen."
+  },
+  {
+   "id": "yaytso",
+   "ru": "я́йца",
+   "de": "die Eier",
+   "genus": "pl",
+   "hotspot": "hs-yaytso",
+   "satz": "Два яйца́ вкруту́ю.",
+   "satz_de": "Zwei hartgekochte Eier.",
+   "hinweis": "яйцо́ (Einzahl), я́йца (Mehrzahl); два яйца́ – Genitiv Einzahl."
+  },
+  {
+   "id": "kolbasa",
+   "ru": "колбаса́",
+   "de": "die Wurst",
+   "genus": "f",
+   "hotspot": "hs-kolbasa",
+   "satz": "Ло́мтик колбасы́, пожа́луйста.",
+   "satz_de": "Eine Scheibe Wurst, bitte.",
+   "hinweis": "ло́мтик колбасы́ – Genitiv: eine Scheibe „von“ Wurst."
+  },
+  {
+   "id": "syr",
+   "ru": "сыр",
+   "de": "der Käse",
+   "genus": "m",
+   "hotspot": "hs-syr",
+   "satz": "Бутербро́д с сы́ром.",
+   "satz_de": "Ein Brot mit Käse.",
+   "hinweis": "с сы́ром – Instrumental, denn womit?"
+  },
+  {
+   "id": "khleb",
+   "ru": "хлеб",
+   "de": "das Brot",
+   "genus": "m",
+   "hotspot": "hs-khleb",
+   "satz": "Мо́жно хлеб?",
+   "satz_de": "Kann ich Brot haben?",
+   "hinweis": "хлеб – Akkusativ wie Nominativ."
+  },
+  {
+   "id": "sok",
+   "ru": "сок",
+   "de": "der Saft",
+   "genus": "m",
+   "hotspot": "hs-sok",
+   "satz": "Апельси́новый сок, пожа́луйста.",
+   "satz_de": "Orangensaft, bitte.",
+   "hinweis": "апельси́новый – vom Wort апельси́н."
+  },
+  {
+   "id": "kofemashina",
+   "ru": "кофемаши́на",
+   "de": "der Kaffeeautomat",
+   "genus": "f",
+   "hotspot": "hs-kofemashina",
+   "satz": "Кофемаши́на стои́т спра́ва.",
+   "satz_de": "Der Kaffeeautomat steht rechts.",
+   "hinweis": "спра́ва – rechts (wo?)."
+  },
+  {
+   "id": "tarelka",
+   "ru": "таре́лка",
+   "de": "der Teller",
+   "genus": "f",
+   "hotspot": "hs-tarelka",
+   "satz": "Возьми́те чи́стую таре́лку.",
+   "satz_de": "Nehmen Sie einen sauberen Teller.",
+   "hinweis": "чи́стую таре́лку – Adjektiv und Nomen im Akkusativ weiblich."
+  },
+  {
+   "id": "vilka",
+   "ru": "ви́лка",
+   "de": "die Gabel",
+   "genus": "f",
+   "hotspot": "hs-vilka",
+   "satz": "У меня́ нет ви́лки.",
+   "satz_de": "Ich habe keine Gabel.",
+   "hinweis": "нет ви́лки – Genitiv nach нет."
+  },
+  {
+   "id": "lozhka",
+   "ru": "ло́жка",
+   "de": "der Löffel",
+   "genus": "f",
+   "hotspot": "hs-lozhka",
+   "satz": "Ка́шу едя́т ло́жкой.",
+   "satz_de": "Brei isst man mit dem Löffel.",
+   "hinweis": "ло́жкой – Instrumental, denn womit?"
+  },
+  {
+   "id": "ofitsiant",
+   "ru": "официа́нт",
+   "de": "der Kellner",
+   "genus": "m",
+   "hotspot": "hs-ofitsiant",
+   "satz": "Официа́нт несёт ко́фе.",
+   "satz_de": "Der Kellner bringt Kaffee.",
+   "hinweis": "ко́фе ist männlich und wird nicht gebeugt."
+  },
+  {
+   "id": "povar",
+   "ru": "по́вар",
+   "de": "der Koch",
+   "genus": "m",
+   "hotspot": "hs-povar",
+   "satz": "По́вар печёт блины́.",
+   "satz_de": "Der Koch backt Blini.",
+   "hinweis": "печь – backen: я пеку́, он печёт."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "stolik",
+   "ru": "ту́мба для напи́тков",
+   "de": "der Getränketisch",
+   "genus": "f",
+   "satz": "Кофемаши́на стои́т на ту́мбе.",
+   "satz_de": "Der Kaffeeautomat steht auf dem Schränkchen.",
+   "hinweis": "для напи́тков – für die Getränke: для + Genitiv."
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Boden",
+   "genus": "m",
+   "satz": "Пол блести́т.",
+   "satz_de": "Der Boden glänzt.",
+   "hinweis": "блести́т – von блесте́ть."
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke",
+   "genus": "m",
+   "satz": "Потоло́к высо́кий.",
+   "satz_de": "Die Decke ist hoch.",
+   "hinweis": "высо́кий – hoch."
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "Карти́на виси́т на стене́.",
+   "satz_de": "Das Bild hängt an der Wand.",
+   "hinweis": "на стене́ – Präpositiv."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "За окно́м идёт снег.",
+   "satz_de": "Draußen schneit es.",
+   "hinweis": "за окно́м – Instrumental bei „wo?“."
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "На подоко́ннике пу́сто.",
+   "satz_de": "Auf der Fensterbank ist nichts.",
+   "hinweis": "пу́сто – leer."
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Пли́нтус из де́рева.",
+   "satz_de": "Die Leiste ist aus Holz.",
+   "hinweis": "из де́рева – из + Genitiv."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Вход че́рез э́ту дверь.",
+   "satz_de": "Der Eingang ist durch diese Tür.",
+   "hinweis": "че́рез + Akkusativ."
+  },
+  {
+   "id": "shtory",
+   "ru": "што́ры",
+   "de": "die Vorhänge",
+   "genus": "pl",
+   "satz": "Што́ры си́ние.",
+   "satz_de": "Die Vorhänge sind blau.",
+   "hinweis": "си́ние – Mehrzahl von си́ний."
+  },
+  {
+   "id": "stol",
+   "ru": "стол",
+   "de": "der Tisch",
+   "genus": "m",
+   "satz": "На столе́ лежи́т ска́терть.",
+   "satz_de": "Auf dem Tisch liegt eine Tischdecke.",
+   "hinweis": "на столе́ – Präpositiv."
+  },
+  {
+   "id": "stul",
+   "ru": "стул",
+   "de": "der Stuhl",
+   "genus": "m",
+   "satz": "Э́тот стул за́нят?",
+   "satz_de": "Ist dieser Stuhl besetzt?",
+   "hinweis": "за́нят – Kurzform von за́нятый."
+  },
+  {
+   "id": "skatert",
+   "ru": "ска́терть",
+   "de": "die Tischdecke",
+   "genus": "f",
+   "satz": "Ска́терть бе́лая.",
+   "satz_de": "Die Tischdecke ist weiß.",
+   "hinweis": "ска́терть ist weiblich (-ь)."
+  },
+  {
+   "id": "salfetka",
+   "ru": "салфе́тка",
+   "de": "die Serviette",
+   "genus": "f",
+   "satz": "Положи́те салфе́тку на коле́ни.",
+   "satz_de": "Legen Sie die Serviette auf den Schoß.",
+   "hinweis": "на коле́ни – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "nozh",
+   "ru": "нож",
+   "de": "das Messer",
+   "genus": "m",
+   "satz": "Ре́жьте хлеб ножо́м.",
+   "satz_de": "Schneiden Sie das Brot mit dem Messer.",
+   "hinweis": "ножо́м – Instrumental; Betonung am Ende."
+  },
+  {
+   "id": "moloko",
+   "ru": "молоко́",
+   "de": "die Milch",
+   "genus": "n",
+   "satz": "Ко́фе с молоко́м.",
+   "satz_de": "Kaffee mit Milch.",
+   "hinweis": "с молоко́м – Instrumental."
+  },
+  {
+   "id": "frukty",
+   "ru": "фру́кты",
+   "de": "das Obst",
+   "genus": "pl",
+   "satz": "Фру́кты лежа́т в ва́зе.",
+   "satz_de": "Das Obst liegt in der Schale.",
+   "hinweis": "в ва́зе – Präpositiv."
+  },
+  {
+   "id": "med",
+   "ru": "мёд",
+   "de": "der Honig",
+   "genus": "m",
+   "satz": "Блины́ с мёдом.",
+   "satz_de": "Blini mit Honig.",
+   "hinweis": "мёд → мёдом: ё bleibt."
+  },
+  {
+   "id": "sakharnitsa",
+   "ru": "са́харница",
+   "de": "die Zuckerdose",
+   "genus": "f",
+   "satz": "Переда́йте, пожа́луйста, са́харницу.",
+   "satz_de": "Reichen Sie mir bitte die Zuckerdose.",
+   "hinweis": "са́харницу – Akkusativ, denn was?"
+  },
+  {
+   "id": "samovar",
+   "ru": "самова́р",
+   "de": "der Samowar",
+   "genus": "m",
+   "satz": "Самова́р уже́ горя́чий.",
+   "satz_de": "Der Samowar ist schon heiß.",
+   "hinweis": "горя́чий passt zu männlich."
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка",
+   "de": "das Schildchen",
+   "genus": "f",
+   "satz": "Табли́чки пока́зывают, что где.",
+   "satz_de": "Die Schildchen zeigen, was wo ist.",
+   "hinweis": "что где – was wo."
+  },
+  {
+   "id": "stakan",
+   "ru": "стака́н",
+   "de": "das Glas",
+   "genus": "m",
+   "satz": "Нале́йте сок в стака́н.",
+   "satz_de": "Gießen Sie Saft ins Glas.",
+   "hinweis": "в стака́н – wohin?"
+  },
+  {
+   "id": "chashka",
+   "ru": "ча́шка",
+   "de": "die Tasse",
+   "genus": "f",
+   "satz": "Ча́шка ко́фе.",
+   "satz_de": "Eine Tasse Kaffee.",
+   "hinweis": "ча́шка ко́фе – Genitiv, ко́фе ändert sich nicht."
+  },
+  {
+   "id": "solonka",
+   "ru": "соло́нка и пе́речница",
+   "de": "die Salz- und Pfefferstreuer",
+   "genus": "f",
+   "satz": "Соль — в соло́нке.",
+   "satz_de": "Das Salz ist im Streuer.",
+   "hinweis": "в соло́нке – Präpositiv."
+  },
+  {
+   "id": "vaza",
+   "ru": "ва́за",
+   "de": "die Vase",
+   "genus": "f",
+   "satz": "Цветы́ стоя́т в ва́зе.",
+   "satz_de": "Die Blumen stehen in der Vase.",
+   "hinweis": "в ва́зе – Präpositiv."
+  },
+  {
+   "id": "tsvety",
+   "ru": "цветы́",
+   "de": "die Blumen",
+   "genus": "pl",
+   "satz": "Цветы́ на ка́ждом столе́.",
+   "satz_de": "Blumen auf jedem Tisch.",
+   "hinweis": "на ка́ждом столе́ – Präpositiv."
+  },
+  {
+   "id": "palma",
+   "ru": "па́льма",
+   "de": "die Palme",
+   "genus": "f",
+   "satz": "Па́льма стои́т в углу́.",
+   "satz_de": "Die Palme steht in der Ecke.",
+   "hinweis": "в углу́ – Lokativ."
+  },
+  {
+   "id": "rastenie",
+   "ru": "расте́ние",
+   "de": "die Pflanze",
+   "genus": "n",
+   "satz": "Расте́ние у две́ри.",
+   "satz_de": "Die Pflanze an der Tür.",
+   "hinweis": "у две́ри – Genitiv."
+  },
+  {
+   "id": "lyustra",
+   "ru": "лю́стра",
+   "de": "die Hängelampe",
+   "genus": "f",
+   "satz": "Над столо́м виси́т лю́стра.",
+   "satz_de": "Über dem Tisch hängt eine Lampe.",
+   "hinweis": "над столо́м – Instrumental."
+  },
+  {
+   "id": "svetilnik",
+   "ru": "свети́льник",
+   "de": "die Deckenlampe",
+   "genus": "m",
+   "satz": "Свети́льник над буфе́том.",
+   "satz_de": "Die Lampe über dem Büfett.",
+   "hinweis": "над буфе́том – Instrumental."
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "satz": "Часы́ пока́зывают во́семь.",
+   "satz_de": "Die Uhr zeigt acht.",
+   "hinweis": "часы́ gibt es nur in der Mehrzahl."
+  },
+  {
+   "id": "kartina",
+   "ru": "карти́на",
+   "de": "das Bild",
+   "genus": "f",
+   "satz": "На карти́не самова́р.",
+   "satz_de": "Auf dem Bild ist ein Samowar.",
+   "hinweis": "на карти́не – Präpositiv."
+  },
+  {
+   "id": "vyveska",
+   "ru": "вы́веска «За́втрак»",
+   "de": "das Frühstücksschild",
+   "genus": "f",
+   "satz": "За́втрак с семи́ до полови́ны оди́ннадцатого.",
+   "satz_de": "Frühstück von sieben bis halb elf.",
+   "hinweis": "с … до + Genitiv: семи́, полови́ны."
+  },
+  {
+   "id": "menyu",
+   "ru": "меню́ на доске́",
+   "de": "die Tafel mit dem Menü",
+   "genus": "n",
+   "satz": "Сего́дня в меню́ сы́рники.",
+   "satz_de": "Heute gibt es Quarkpuffer.",
+   "hinweis": "меню́ ist sächlich und wird nicht gebeugt."
+  },
+  {
+   "id": "stoyka",
+   "ru": "сто́йка у вхо́да",
+   "de": "der Empfangstisch",
+   "genus": "f",
+   "satz": "У вхо́да стои́т сто́йка.",
+   "satz_de": "Am Eingang steht ein Empfangstisch.",
+   "hinweis": "у вхо́да – Genitiv."
+  },
+  {
+   "id": "spisok",
+   "ru": "спи́сок номеро́в",
+   "de": "die Zimmerliste",
+   "genus": "m",
+   "satz": "Ваш но́мер есть в спи́ске.",
+   "satz_de": "Ihre Zimmernummer steht auf der Liste.",
+   "hinweis": "в спи́ске – спи́сок verliert das о: спи́ске. номеро́в – Genitiv Mehrzahl."
+  },
+  {
+   "id": "zvonok",
+   "ru": "звоно́к",
+   "de": "die Klingel",
+   "genus": "m",
+   "satz": "Позвони́те в звоно́к.",
+   "satz_de": "Klingeln Sie.",
+   "hinweis": "в звоно́к – Akkusativ."
+  },
+  {
+   "id": "nadpis",
+   "ru": "на́дпись над две́рью",
+   "de": "das Schild über der Tür",
+   "genus": "f",
+   "satz": "Над две́рью на́дпись: «Назови́те но́мер ко́мнаты».",
+   "satz_de": "Über der Tür steht: „Nennen Sie die Zimmernummer“.",
+   "hinweis": "над две́рью – Instrumental."
+  },
+  {
+   "id": "urna",
+   "ru": "у́рна",
+   "de": "der Abfalleimer",
+   "genus": "f",
+   "satz": "Бро́сьте салфе́тку в у́рну.",
+   "satz_de": "Werfen Sie die Serviette in den Eimer.",
+   "hinweis": "в у́рну – wohin?"
+  },
+  {
+   "id": "ognetushitel",
+   "ru": "огнетуши́тель",
+   "de": "der Feuerlöscher",
+   "genus": "m",
+   "satz": "Огнетуши́тель у стены́.",
+   "satz_de": "Der Feuerlöscher an der Wand.",
+   "hinweis": "у стены́ – Genitiv."
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Где выключа́тель?",
+   "satz_de": "Wo ist der Schalter?",
+   "hinweis": "Fragen mit где stehen mit Nominativ."
+  },
+  {
+   "id": "rozetka",
+   "ru": "розе́тка",
+   "de": "die Steckdose",
+   "genus": "f",
+   "satz": "Розе́тка у окна́.",
+   "satz_de": "Die Steckdose ist am Fenster.",
+   "hinweis": "у окна́ – Genitiv."
+  },
+  {
+   "id": "batareya",
+   "ru": "батаре́я",
+   "de": "die Heizung",
+   "genus": "f",
+   "satz": "Батаре́я тёплая.",
+   "satz_de": "Die Heizung ist warm.",
+   "hinweis": "тёплая – warm."
+  },
+  {
+   "id": "karniz",
+   "ru": "карни́з",
+   "de": "die Gardinenstange",
+   "genus": "m",
+   "satz": "Карни́з блести́т.",
+   "satz_de": "Die Stange glänzt.",
+   "hinweis": "блести́т – von блесте́ть."
+  },
+  {
+   "id": "anna",
+   "ru": "го́стья",
+   "de": "der Gast (eine Frau)",
+   "genus": "f",
+   "satz": "Го́стья пьёт ко́фе.",
+   "satz_de": "Die Gästin trinkt Kaffee.",
+   "hinweis": "пить: я пью, она́ пьёт."
+  }
+ ],
+ "raum": {
+  "helligkeit": 1.3,
+  "start": {
+   "x": 4.7,
+   "z": -0.9,
+   "dreh": 0,
+   "neig": -0.1
+  },
+  "boden": "pol",
+  "orte": [
+   {
+    "x": 4.7,
+    "z": -0.9,
+    "dreh": 0,
+    "neig": -0.1,
+    "ru": "Весь зал",
+    "de": "ganzer Saal"
+   },
+   {
+    "x": 3.0,
+    "z": -5.0,
+    "dreh": 0,
+    "neig": -0.3,
+    "ru": "Шве́дский стол",
+    "de": "Büfett links"
+   },
+   {
+    "x": 6.8,
+    "z": -5.0,
+    "dreh": 0,
+    "neig": -0.3,
+    "ru": "Напи́тки",
+    "de": "Getränke am Büfett"
+   },
+   {
+    "x": 8.3,
+    "z": -5.0,
+    "dreh": -1.5707963267948966,
+    "neig": -0.2,
+    "ru": "Кофемаши́на",
+    "de": "Kaffeeautomat"
+   },
+   {
+    "x": 4.0,
+    "z": -2.2,
+    "dreh": 0.2,
+    "neig": -0.3,
+    "ru": "Сто́лики",
+    "de": "Tische"
+   },
+   {
+    "x": 5.3,
+    "z": -2.3,
+    "dreh": 2.691592653589793,
+    "neig": -0.15,
+    "ru": "Вход",
+    "de": "Eingang"
+   }
+  ],
+  "spiegel": [
+   5.0,
+   1.5,
+   -4.0
+  ],
+  "figuren": {
+   "ofitsiant": {
+    "name": "И́горь",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#1c1e22",
+    "hose": "#1c1e22",
+    "x": 6.6,
+    "z": -2.4,
+    "ry": -1.5707963267948966
+   },
+   "povar": {
+    "name": "Да́рья",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#5a3a24",
+    "oben": "#f4f2ec",
+    "hose": "#33363c",
+    "x": 2.9,
+    "z": -7.6,
+    "ry": 0
+   },
+   "anna": {
+    "name": "А́нна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#c9a35a",
+    "oben": "#2f6a62",
+    "hose": "#4f6f8f",
+    "x": 1.75,
+    "z": -4.3,
+    "ry": 1.5707963267948966,
+    "sitzt": true,
+    "beine": true
+   },
+   "petrov": {
+    "name": "Господи́н Петро́в",
+    "stimme": "maennlich",
+    "haar": "#4a3424",
+    "oben": "#f6f5f0",
+    "hose": "#d5a488",
+    "latz": "#f6f5f0",
+    "kragen": "#cfcabd",
+    "x": 4.7,
+    "z": -1.2,
+    "ry": 3.141592653589793,
+    "weg": true
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "nomer_ist",
+   "ru": "Из како́го вы но́мера?",
+   "de": "Welche Zimmernummer haben Sie?",
+   "zeichen": "🔢",
+   "thema": "Die Zimmernummer am Eingang nennen",
+   "szenen": [
+    {
+     "ru": "Шесто́го декабря́ А́нна идёт на за́втрак.",
+     "de": "Am sechsten Dezember geht Anna zum Frühstück.",
+     "ort": 0,
+     "licht": "morgen",
+     "figuren": {
+      "anna": {
+       "x": 4.7,
+       "z": -3.2,
+       "ry": 3.141592653589793,
+       "sitzt": false,
+       "weg": false
+      },
+      "petrov": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "У вхо́да стои́т официа́нт.",
+     "de": "Am Eingang steht der Kellner.",
+     "blick": "ofitsiant",
+     "figuren": {
+      "ofitsiant": {
+       "x": 5.9,
+       "z": -1.3,
+       "ry": 3.141592653589793
+      }
+     }
+    },
+    {
+     "ru": "До́брое у́тро! Из како́го вы но́мера?",
+     "de": "Guten Morgen! Aus welchem Zimmer sind Sie?",
+     "wer": "ofitsiant"
+    },
+    {
+     "ru": "Из три́ста пя́того.",
+     "de": "Aus dem 305.",
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 5.0,
+       "z": -1.3,
+       "ry": 1.5707963267948966,
+       "sitzt": false,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Официа́нт и́щет но́мер в спи́ске.",
+     "de": "Der Kellner sucht die Nummer in der Liste.",
+     "blick": "spisok"
+    },
+    {
+     "ru": "Да, за́втрак включён.",
+     "de": "Ja, das Frühstück ist inbegriffen.",
+     "wer": "ofitsiant",
+     "blick": "spisok"
+    },
+    {
+     "ru": "Сади́тесь, где хоти́те.",
+     "de": "Setzen Sie sich, wo Sie möchten.",
+     "wer": "ofitsiant"
+    },
+    {
+     "ru": "А́нна выбира́ет стол у окна́.",
+     "de": "Anna wählt einen Tisch am Fenster.",
+     "blick": "stol",
+     "figuren": {
+      "anna": {
+       "x": 1.75,
+       "z": -4.3,
+       "ry": 1.5707963267948966,
+       "sitzt": true,
+       "beine": true,
+       "weg": false
+      },
+      "ofitsiant": {
+       "x": 6.6,
+       "z": -2.4,
+       "ry": -1.5707963267948966
+      }
+     }
+    },
+    {
+     "ru": "Ко́фе и́ли чай?",
+     "de": "Kaffee oder Tee?",
+     "wer": "ofitsiant",
+     "figuren": {
+      "ofitsiant": {
+       "x": 3.5,
+       "z": -4.3,
+       "ry": -1.5707963267948966
+      }
+     }
+    },
+    {
+     "ru": "Ко́фе с молоко́м, пожа́луйста.",
+     "de": "Kaffee mit Milch, bitte.",
+     "wer": "anna"
+    },
+    {
+     "ru": "Молоко́ на столе́, ко́фе сейча́с принесу́.",
+     "de": "Die Milch steht bereit, den Kaffee bringe ich gleich.",
+     "wer": "ofitsiant",
+     "blick": "moloko"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Из како́го но́мера А́нна?",
+     "de": "Aus welchem Zimmer ist Anna?",
+     "richtig": {
+      "ru": "Из три́ста пя́того.",
+      "de": "Aus dem 305."
+     },
+     "falsch": [
+      {
+       "ru": "Из три́ста пятна́дцатого.",
+       "de": "Aus dem 315.",
+       "hinweis": "пя́того ist „fünften“, пятна́дцатого „fünfzehnten“."
+      },
+      {
+       "ru": "Из пятьсо́т тре́тьего.",
+       "de": "Aus dem 503.",
+       "hinweis": "503 ist das Zimmer von Herrn Petrow."
+      }
+     ]
+    },
+    {
+     "ru": "Что вхо́дит в це́ну но́мера?",
+     "de": "Was ist im Zimmerpreis enthalten?",
+     "richtig": {
+      "ru": "За́втрак.",
+      "de": "Das Frühstück."
+     },
+     "falsch": [
+      {
+       "ru": "Обе́д.",
+       "de": "Das Mittagessen.",
+       "hinweis": "Gefragt ist das Frühstück."
+      },
+      {
+       "ru": "Ми́ни-ба́р.",
+       "de": "Die Minibar.",
+       "hinweis": "Die Minibar kostet extra."
+      }
+     ]
+    },
+    {
+     "ru": "Что зака́зывает А́нна?",
+     "de": "Was bestellt Anna?",
+     "richtig": {
+      "ru": "Ко́фе с молоко́м.",
+      "de": "Kaffee mit Milch."
+     },
+     "falsch": [
+      {
+       "ru": "Чай с лимо́ном.",
+       "de": "Tee mit Zitrone.",
+       "hinweis": "Anna wählt Kaffee."
+      },
+      {
+       "ru": "Сок.",
+       "de": "Saft.",
+       "hinweis": "Den Saft holt sie vom Büfett."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    5,
+    8,
+    10
+   ]
+  },
+  {
+   "id": "bufet_ist",
+   "ru": "Шве́дский стол",
+   "de": "Am Büfett",
+   "zeichen": "🥞",
+   "thema": "Essen nehmen: Akkusativ und Genitiv",
+   "szenen": [
+    {
+     "ru": "А́нна подхо́дит к шве́дскому столу́.",
+     "de": "Anna geht zum Büfett.",
+     "ort": 1,
+     "figuren": {
+      "anna": {
+       "x": 2.3,
+       "z": -5.6,
+       "ry": 3.141592653589793,
+       "sitzt": false,
+       "weg": false
+      },
+      "petrov": {
+       "weg": true
+      },
+      "povar": {
+       "x": 2.9,
+       "z": -7.6,
+       "ry": 0
+      }
+     }
+    },
+    {
+     "ru": "Она́ берёт чи́стую таре́лку.",
+     "de": "Sie nimmt einen sauberen Teller.",
+     "blick": "tarelka"
+    },
+    {
+     "ru": "Здесь ка́ша, блины́ и сы́рники.",
+     "de": "Hier gibt es Brei, Blini und Quarkpuffer.",
+     "blick": "bliny"
+    },
+    {
+     "ru": "Возьми́те блины́! Они́ то́лько что из сковоро́дки.",
+     "de": "Nehmen Sie Blini! Sie kommen gerade aus der Pfanne.",
+     "wer": "povar",
+     "blick": "bliny"
+    },
+    {
+     "ru": "Спаси́бо! А с чем их едя́т?",
+     "de": "Danke! Und womit isst man sie?",
+     "wer": "anna"
+    },
+    {
+     "ru": "Со смета́ной, с мёдом и́ли с варе́ньем.",
+     "de": "Mit saurer Sahne, Honig oder Marmelade.",
+     "wer": "povar",
+     "blick": "smetana"
+    },
+    {
+     "ru": "А́нна кладёт себе́ два блина́ и ло́жку мёда.",
+     "de": "Anna legt sich zwei Blini und einen Löffel Honig auf.",
+     "blick": "med"
+    },
+    {
+     "ru": "Пото́м она́ налива́ет стака́н со́ка.",
+     "de": "Dann gießt sie sich ein Glas Saft ein.",
+     "ort": 2,
+     "figuren": {
+      "anna": {
+       "x": 7.1,
+       "z": -5.6,
+       "ry": 3.141592653589793,
+       "sitzt": false,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Мо́жно ещё яйцо́?",
+     "de": "Darf ich noch ein Ei nehmen?",
+     "wer": "anna",
+     "blick": "yaytso"
+    },
+    {
+     "ru": "Коне́чно, бери́те ско́лько хоти́те!",
+     "de": "Natürlich, nehmen Sie so viel Sie wollen!",
+     "wer": "povar"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кто сове́тует блины́?",
+     "de": "Wer empfiehlt die Blini?",
+     "richtig": {
+      "ru": "По́вар.",
+      "de": "Die Köchin."
+     },
+     "falsch": [
+      {
+       "ru": "Официа́нт.",
+       "de": "Der Kellner.",
+       "hinweis": "Die Köchin backt sie."
+      },
+      {
+       "ru": "Администра́тор.",
+       "de": "Die Empfangsdame.",
+       "hinweis": "Die ist in der Halle."
+      }
+     ]
+    },
+    {
+     "ru": "Что кладёт себе́ А́нна?",
+     "de": "Was legt sich Anna auf?",
+     "richtig": {
+      "ru": "Два блина́ и ло́жку мёда.",
+      "de": "Zwei Blini und einen Löffel Honig."
+     },
+     "falsch": [
+      {
+       "ru": "Три сы́рника и колбасу́.",
+       "de": "Drei Quarkpuffer und Wurst.",
+       "hinweis": "Lies den siebten Satz."
+      },
+      {
+       "ru": "Ка́шу и хлеб.",
+       "de": "Brei und Brot.",
+       "hinweis": "Sie nimmt Blini."
+      }
+     ]
+    },
+    {
+     "ru": "Что налива́ет А́нна?",
+     "de": "Was schenkt Anna ein?",
+     "richtig": {
+      "ru": "Стака́н со́ка.",
+      "de": "Ein Glas Saft."
+     },
+     "falsch": [
+      {
+       "ru": "Ча́шку ча́я.",
+       "de": "Eine Tasse Tee.",
+       "hinweis": "Lies den achten Satz."
+      },
+      {
+       "ru": "Стака́н воды́.",
+       "de": "Ein Glas Wasser.",
+       "hinweis": "Es ist Saft."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "halat_ist",
+   "ru": "В хала́те на за́втрак",
+   "de": "Im Bademantel zum Frühstück",
+   "zeichen": "🧖",
+   "thema": "Ein komischer Fall: Kleidung und в + Präpositiv",
+   "szenen": [
+    {
+     "ru": "Вдруг вхо́дит господи́н Петро́в.",
+     "de": "Plötzlich kommt Herr Petrow herein.",
+     "ort": 5,
+     "licht": "morgen",
+     "figuren": {
+      "petrov": {
+       "x": 4.7,
+       "z": -1.2,
+       "ry": 3.141592653589793,
+       "weg": false
+      },
+      "anna": {
+       "x": 1.75,
+       "z": -4.3,
+       "ry": 1.5707963267948966,
+       "sitzt": true,
+       "beine": true,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Он в бе́лом хала́те и та́почках!",
+     "de": "Er trägt einen weißen Bademantel und Hausschuhe!",
+     "ort": 5
+    },
+    {
+     "ru": "Го́сти смо́трят на него́ и улыба́ются.",
+     "de": "Die Gäste schauen ihn an und lächeln.",
+     "blick": "ofitsiant"
+    },
+    {
+     "ru": "Господи́н Петро́в, вы из како́го но́мера?",
+     "de": "Herr Petrow, aus welchem Zimmer sind Sie?",
+     "wer": "ofitsiant",
+     "figuren": {
+      "ofitsiant": {
+       "x": 6.0,
+       "z": -1.4,
+       "ry": -1.5707963267948966
+      }
+     }
+    },
+    {
+     "ru": "Из пятьсо́т тре́тьего, там сейча́с мо́ют пол.",
+     "de": "Aus dem 503, dort wird gerade der Boden gewischt.",
+     "wer": "petrov"
+    },
+    {
+     "ru": "А оде́жда оста́лась в но́мере!",
+     "de": "Und meine Sachen sind im Zimmer geblieben!",
+     "wer": "petrov"
+    },
+    {
+     "ru": "Ничего́, сы́рники вку́сные в любо́м костю́ме.",
+     "de": "Macht nichts, Quarkpuffer schmecken in jedem Aufzug.",
+     "wer": "ofitsiant",
+     "blick": "syrniki"
+    },
+    {
+     "ru": "Петро́в берёт сра́зу пять сы́рников.",
+     "de": "Petrow nimmt gleich fünf Quarkpuffer.",
+     "figuren": {
+      "petrov": {
+       "x": 5.1,
+       "z": -5.6,
+       "ry": 3.141592653589793,
+       "weg": false
+      }
+     },
+     "blick": "syrniki"
+    },
+    {
+     "ru": "По́вар смеётся: пять? Прия́тного аппети́та!",
+     "de": "Die Köchin lacht: Fünf? Guten Appetit!",
+     "blick": "povar"
+    },
+    {
+     "ru": "Зато́ мне о́чень удо́бно!",
+     "de": "Dafür ist es sehr bequem!",
+     "wer": "petrov",
+     "blick": "syrniki"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "В чём господи́н Петро́в?",
+     "de": "Was hat Herr Petrow an?",
+     "richtig": {
+      "ru": "В хала́те и та́почках.",
+      "de": "Bademantel und Hausschuhe."
+     },
+     "falsch": [
+      {
+       "ru": "В костю́ме.",
+       "de": "Einen Anzug.",
+       "hinweis": "Die Sachen sind im Zimmer."
+      },
+      {
+       "ru": "В пальто́.",
+       "de": "Einen Mantel.",
+       "hinweis": "Lies den zweiten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ он в хала́те?",
+     "de": "Warum ist er im Bademantel?",
+     "richtig": {
+      "ru": "Его́ оде́жда оста́лась в но́мере.",
+      "de": "Seine Kleidung ist im Zimmer."
+     },
+     "falsch": [
+      {
+       "ru": "Он идёт в бассе́йн.",
+       "de": "Er geht ins Schwimmbad.",
+       "hinweis": "Lies den fünften und sechsten Satz."
+      },
+      {
+       "ru": "Ему́ жа́рко.",
+       "de": "Ihm ist heiß.",
+       "hinweis": "Davon ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько сы́рников он берёт?",
+     "de": "Wie viele Quarkpuffer nimmt er?",
+     "richtig": {
+      "ru": "Пять.",
+      "de": "Fünf."
+     },
+     "falsch": [
+      {
+       "ru": "Два.",
+       "de": "Zwei.",
+       "hinweis": "Lies den achten Satz."
+      },
+      {
+       "ru": "Пятна́дцать.",
+       "de": "Fünfzehn.",
+       "hinweis": "пять ist 5, пятна́дцать 15."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    5,
+    8,
+    10
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-kasha": {
+    "ru": "ка́ша",
+    "de": "der Brei"
+   },
+   "ziel-u-syrniki": {
+    "ru": "сы́рники",
+    "de": "die Quarkpuffer"
+   },
+   "ziel-u-smetana": {
+    "ru": "смета́на",
+    "de": "die saure Sahne"
+   },
+   "ziel-u-varenye": {
+    "ru": "варе́нье",
+    "de": "die Marmelade"
+   },
+   "ziel-u-syr": {
+    "ru": "сыр",
+    "de": "der Käse"
+   },
+   "ziel-u-khleb": {
+    "ru": "хлеб",
+    "de": "das Brot"
+   },
+   "ziel-u-sok": {
+    "ru": "сок",
+    "de": "der Saft"
+   },
+   "ziel-u-kofemashina": {
+    "ru": "кофемаши́на",
+    "de": "der Kaffeeautomat"
+   },
+   "ziel-u-tarelka": {
+    "ru": "таре́лка",
+    "de": "der Teller"
+   },
+   "ziel-u-vilka": {
+    "ru": "ви́лка",
+    "de": "die Gabel"
+   },
+   "ziel-u-lozhka": {
+    "ru": "ло́жка",
+    "de": "der Löffel"
+   },
+   "ziel-u-stol": {
+    "ru": "стол",
+    "de": "der Tisch"
+   },
+   "ziel-u-stul": {
+    "ru": "стул",
+    "de": "der Stuhl"
+   },
+   "ziel-u-skatert": {
+    "ru": "ска́терть",
+    "de": "die Tischdecke"
+   },
+   "ziel-u-salfetka": {
+    "ru": "салфе́тка",
+    "de": "die Serviette"
+   },
+   "ziel-u-nozh": {
+    "ru": "нож",
+    "de": "das Messer"
+   },
+   "ziel-u-moloko": {
+    "ru": "молоко́",
+    "de": "die Milch"
+   },
+   "ziel-u-med": {
+    "ru": "мёд",
+    "de": "der Honig"
+   },
+   "ziel-u-samovar": {
+    "ru": "самова́р",
+    "de": "der Samowar"
+   },
+   "ziel-u-stakan": {
+    "ru": "стака́н",
+    "de": "das Glas"
+   },
+   "ziel-u-vyveska": {
+    "ru": "вы́веска «За́втрак»",
+    "de": "das Frühstücksschild"
+   },
+   "ziel-u-menyu": {
+    "ru": "меню́ на доске́",
+    "de": "die Tafel mit dem Menü"
+   },
+   "ziel-u-spisok": {
+    "ru": "спи́сок номеро́в",
+    "de": "die Zimmerliste"
+   },
+   "ziel-u-zvonok": {
+    "ru": "звоно́к",
+    "de": "die Klingel"
+   },
+   "ziel-u-urna": {
+    "ru": "у́рна",
+    "de": "der Abfalleimer"
+   }
+  },
+  "zadaniya": {
+   "titel": "Am Büfett",
+   "text": "Das Frühstück beginnt. Hör zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "restoran_gost01",
+     "ru": "Возьми́те чи́стую таре́лку.",
+     "de": "Nehmen Sie einen sauberen Teller.",
+     "ziel": "ziel-u-tarelka",
+     "hinweis": "Der Stapel rechts auf dem Büfett oder auf dem Tisch.",
+     "falsch": {
+      "ziel-u-skatert": "Das ist die Tischdecke."
+     },
+     "danach": {
+      "ru": "Тепе́рь накла́дывайте!",
+      "de": "Jetzt können Sie auflegen!"
+     }
+    },
+    {
+     "id": "restoran_gost02",
+     "ru": "Нале́йте себе́ сок.",
+     "de": "Gießen Sie sich Saft ein.",
+     "ziel": "ziel-u-sok",
+     "hinweis": "Die orange und die rote Kanne.",
+     "falsch": {
+      "ziel-u-moloko": "Das ist die Milch.",
+      "ziel-u-stakan": "Das ist das Glas. Gesucht ist der Saft."
+     },
+     "danach": {
+      "ru": "Апельси́новый и́ли тома́тный?",
+      "de": "Orange oder Tomate?"
+     }
+    },
+    {
+     "id": "restoran_gost03",
+     "ru": "Положи́те себе́ ка́шу.",
+     "de": "Nehmen Sie sich Brei.",
+     "ziel": "ziel-u-kasha",
+     "hinweis": "Im großen Topf links.",
+     "falsch": {
+      "ziel-u-syrniki": "Das sind die Quarkpuffer."
+     },
+     "danach": {
+      "ru": "Горя́чая!",
+      "de": "Heiß!"
+     }
+    },
+    {
+     "id": "restoran_gost04",
+     "ru": "Нама́жьте блины́ мёдом.",
+     "de": "Bestreichen Sie die Blini mit Honig.",
+     "ziel": "ziel-u-med",
+     "hinweis": "мёдом – womit? Das Glas mit Deckel.",
+     "falsch": {
+      "ziel-u-varenye": "Das ist die Marmelade.",
+      "ziel-u-smetana": "Das ist die saure Sahne."
+     },
+     "danach": {
+      "ru": "Сла́дко!",
+      "de": "Süß!"
+     }
+    },
+    {
+     "id": "restoran_gost05",
+     "ru": "Возьми́те ло́жку для ка́ши.",
+     "de": "Nehmen Sie den Löffel für den Brei.",
+     "ziel": "ziel-u-lozhka",
+     "hinweis": "Er steckt im Breitopf.",
+     "falsch": {
+      "ziel-u-vilka": "Das sind die Gabeln."
+     },
+     "danach": {
+      "ru": "Накла́дывайте ка́шу!",
+      "de": "Legen Sie Brei auf!"
+     }
+    },
+    {
+     "id": "restoran_gost06",
+     "ru": "Переда́йте мне хлеб.",
+     "de": "Reichen Sie mir das Brot.",
+     "ziel": "ziel-u-khleb",
+     "hinweis": "Im Korb.",
+     "falsch": {
+      "ziel-u-syr": "Das ist der Käse."
+     },
+     "danach": {
+      "ru": "Спаси́бо!",
+      "de": "Danke!"
+     }
+    },
+    {
+     "id": "restoran_gost07",
+     "ru": "Сде́лайте себе́ ко́фе.",
+     "de": "Machen Sie sich Kaffee.",
+     "ziel": "ziel-u-kofemashina",
+     "hinweis": "Die schwarze Maschine rechts.",
+     "falsch": {
+      "ziel-u-samovar": "Das ist der Samowar: für Tee."
+     },
+     "danach": {
+      "ru": "Капучи́но гото́в.",
+      "de": "Der Cappuccino ist fertig."
+     }
+    },
+    {
+     "id": "restoran_gost08",
+     "ru": "Нале́йте воды́ из самова́ра.",
+     "de": "Gießen Sie Wasser aus dem Samowar ein.",
+     "ziel": "ziel-u-samovar",
+     "hinweis": "Der goldene Kessel neben dem Kaffeeautomaten.",
+     "falsch": {
+      "ziel-u-kofemashina": "Das ist der Kaffeeautomat."
+     },
+     "danach": {
+      "ru": "Кипя́ток!",
+      "de": "Kochendes Wasser!"
+     }
+    },
+    {
+     "id": "restoran_gost09",
+     "ru": "Посмотри́те в меню́, что сего́дня.",
+     "de": "Sehen Sie im Menü nach, was es heute gibt.",
+     "ziel": "ziel-u-menyu",
+     "hinweis": "Die dunkle Tafel rechts an der Wand.",
+     "falsch": {
+      "ziel-u-vyveska": "Das ist das Schild ЗАВТРАК."
+     },
+     "danach": {
+      "ru": "Сего́дня сы́рники!",
+      "de": "Heute Quarkpuffer!"
+     }
+    },
+    {
+     "id": "restoran_gost10",
+     "ru": "Назови́те но́мер у вхо́да.",
+     "de": "Nennen Sie am Eingang Ihre Zimmernummer.",
+     "ziel": "ziel-u-spisok",
+     "hinweis": "Die Liste auf dem Tisch am Eingang.",
+     "falsch": {
+      "ziel-u-zvonok": "Das ist die Klingel. Gesucht ist die Zimmerliste."
+     },
+     "danach": {
+      "ru": "Три́ста пять. Проходи́те!",
+      "de": "305. Bitte treten Sie ein!"
+     }
+    },
+    {
+     "id": "restoran_gost11",
+     "ru": "Ся́дьте за стол у окна́.",
+     "de": "Setzen Sie sich an den Tisch am Fenster.",
+     "ziel": "ziel-u-stol",
+     "hinweis": "за стол – wohin? Die runden Tische.",
+     "falsch": {
+      "ziel-u-stul": "Das ist der Stuhl. Gesucht ist der Tisch."
+     },
+     "danach": {
+      "ru": "Прия́тного аппети́та!",
+      "de": "Guten Appetit!"
+     }
+    },
+    {
+     "id": "restoran_gost12",
+     "ru": "Положи́те салфе́тку на коле́ни.",
+     "de": "Legen Sie die Serviette auf den Schoß.",
+     "ziel": "ziel-u-salfetka",
+     "hinweis": "Das blaue Tuch neben dem Teller.",
+     "falsch": {
+      "ziel-u-skatert": "Das ist die Tischdecke."
+     },
+     "danach": {
+      "ru": "Культу́рно!",
+      "de": "Sehr gesittet!"
+     }
+    },
+    {
+     "id": "restoran_gost13",
+     "ru": "Возьми́те нож и ре́жьте сыр.",
+     "de": "Nehmen Sie das Messer und schneiden Sie den Käse.",
+     "ziel": "ziel-u-nozh",
+     "hinweis": "Rechts neben dem Teller.",
+     "falsch": {
+      "ziel-u-vilka": "Das ist die Gabel.",
+      "ziel-u-syr": "Das ist der Käse, nicht das Messer."
+     },
+     "danach": {
+      "ru": "Осторо́жно!",
+      "de": "Vorsicht!"
+     }
+    },
+    {
+     "id": "restoran_gost14",
+     "ru": "Вы́бросьте салфе́тку в у́рну.",
+     "de": "Werfen Sie die Serviette in den Eimer.",
+     "ziel": "ziel-u-urna",
+     "hinweis": "Am Eingang.",
+     "falsch": {
+      "ziel-u-tarelka": "Das ist der Teller."
+     },
+     "danach": {
+      "ru": "Спаси́бо!",
+      "de": "Danke!"
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "menge",
+   "titel": "Wie viel davon?",
+   "zeichen": "🥄",
+   "art": "luecke",
+   "runde": 8,
+   "regel": "<p><b>Menge + Genitiv:</b> ло́жка <b>мёда</b>, стака́н <b>со́ка</b>, ча́шка <b>ча́я</b>, ло́мтик <b>колбасы́</b>. Nach <b>2, 3, 4</b> Genitiv Einzahl, ab <b>5</b> Genitiv Mehrzahl: два блина́, пять <b>сы́рников</b>.</p>",
+   "aufgaben": [
+    {
+     "text": "Ло́жку …, пожа́луйста.",
+     "de": "Einen Löffel Honig, bitte.",
+     "richtig": {
+      "text": "мёда",
+      "erkl": "Menge + Genitiv: мёда.",
+      "de": "Einen Löffel Honig, bitte."
+     },
+     "falsch": [
+      {
+       "text": "мёд",
+       "de": "der Honig",
+       "hinweis": "Nach ло́жку (eine Menge) steht der Genitiv."
+      },
+      {
+       "text": "мёдом",
+       "de": "mit Honig",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ],
+     "blick": "med"
+    },
+    {
+     "text": "Стака́н … — и бо́льше ничего́.",
+     "de": "Ein Glas Saft und sonst nichts.",
+     "richtig": {
+      "text": "со́ка",
+      "erkl": "стака́н + Genitiv: со́ка.",
+      "de": "Ein Glas Saft und sonst nichts."
+     },
+     "falsch": [
+      {
+       "text": "сок",
+       "de": "der Saft",
+       "hinweis": "Genitiv nach стака́н."
+      },
+      {
+       "text": "со́ком",
+       "de": "mit Saft",
+       "hinweis": "Instrumental passt nicht."
+      }
+     ],
+     "blick": "sok"
+    },
+    {
+     "text": "Мне два …, пожа́луйста.",
+     "de": "Zwei Blini für mich, bitte.",
+     "richtig": {
+      "text": "блина́",
+      "erkl": "Nach два: Genitiv Einzahl.",
+      "de": "Zwei Blini für mich, bitte."
+     },
+     "falsch": [
+      {
+       "text": "блины́",
+       "de": "die Blini",
+       "hinweis": "Nach 2 steht der Genitiv Einzahl."
+      },
+      {
+       "text": "блино́в",
+       "de": "Blini (ab 5)",
+       "hinweis": "блино́в steht ab 5."
+      }
+     ],
+     "blick": "bliny"
+    },
+    {
+     "text": "Пять …, пожа́луйста!",
+     "de": "Fünf Quarkpuffer, bitte!",
+     "richtig": {
+      "text": "сы́рников",
+      "erkl": "Ab 5: Genitiv Mehrzahl.",
+      "de": "Fünf Quarkpuffer, bitte!"
+     },
+     "falsch": [
+      {
+       "text": "сы́рника",
+       "de": "Quarkpuffer (2–4)",
+       "hinweis": "Nach 5 die Mehrzahlform."
+      },
+      {
+       "text": "сы́рники",
+       "de": "die Quarkpuffer",
+       "hinweis": "Nach Zahlen ab 5: Genitiv Mehrzahl."
+      }
+     ],
+     "blick": "syrniki"
+    },
+    {
+     "text": "Мне ча́шку ….",
+     "de": "Mir bitte eine Tasse Tee.",
+     "richtig": {
+      "text": "ча́я",
+      "erkl": "ча́шка + Genitiv: ча́я.",
+      "de": "Mir bitte eine Tasse Tee."
+     },
+     "falsch": [
+      {
+       "text": "чай",
+       "de": "der Tee",
+       "hinweis": "Nach ча́шка steht der Genitiv."
+      },
+      {
+       "text": "ча́ем",
+       "de": "mit Tee",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ],
+     "blick": "chashka"
+    },
+    {
+     "text": "Ло́мтик …, пожа́луйста.",
+     "de": "Eine Scheibe Wurst, bitte.",
+     "richtig": {
+      "text": "колбасы́",
+      "erkl": "Menge + Genitiv: колбасы́.",
+      "de": "Eine Scheibe Wurst, bitte."
+     },
+     "falsch": [
+      {
+       "text": "колбаса́",
+       "de": "die Wurst",
+       "hinweis": "Nach ло́мтик steht der Genitiv."
+      },
+      {
+       "text": "колбасу́",
+       "de": "die Wurst (Akk.)",
+       "hinweis": "Genitiv, nicht Akkusativ."
+      }
+     ],
+     "blick": "kolbasa"
+    },
+    {
+     "text": "Ско́лько … у вас есть?",
+     "de": "Wie viele Eier haben Sie?",
+     "richtig": {
+      "text": "яи́ц",
+      "erkl": "ско́лько + Genitiv Mehrzahl: яи́ц.",
+      "de": "Wie viele Eier haben Sie?"
+     },
+     "falsch": [
+      {
+       "text": "я́йца",
+       "de": "die Eier",
+       "hinweis": "Nach ско́лько steht der Genitiv."
+      },
+      {
+       "text": "яйцо́",
+       "de": "das Ei",
+       "hinweis": "Genitiv Mehrzahl: яи́ц."
+      }
+     ],
+     "blick": "yaytso"
+    },
+    {
+     "text": "Нале́йте чуть-чу́ть ….",
+     "de": "Gießen Sie ein bisschen Milch ein.",
+     "richtig": {
+      "text": "молока́",
+      "erkl": "Menge + Genitiv: молока́.",
+      "de": "Gießen Sie ein bisschen Milch ein."
+     },
+     "falsch": [
+      {
+       "text": "молоко́",
+       "de": "die Milch",
+       "hinweis": "Nach einer Menge: Genitiv."
+      },
+      {
+       "text": "молоко́м",
+       "de": "mit Milch",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ],
+     "blick": "moloko"
+    }
+   ]
+  },
+  {
+   "id": "nehmen",
+   "titel": "Ich nehme …",
+   "zeichen": "🍽️",
+   "art": "luecke",
+   "runde": 8,
+   "regel": "<p><b>Was nehme ich?</b> Akkusativ: <b>берём</b> <b>ка́шу</b>, блины́, <b>смета́ну</b>. Weiblich -а → <b>-у</b>; männlich und sächlich unbelebt wie Nominativ.</p>",
+   "aufgaben": [
+    {
+     "text": "Я беру́ ….",
+     "de": "Ich nehme Brei.",
+     "richtig": {
+      "text": "ка́шу",
+      "erkl": "Akkusativ: -а → -у.",
+      "de": "Ich nehme Brei."
+     },
+     "falsch": [
+      {
+       "text": "ка́ша",
+       "de": "der Brei",
+       "hinweis": "Was nehme ich? Akkusativ."
+      },
+      {
+       "text": "ка́шей",
+       "de": "mit Brei",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ],
+     "blick": "kasha"
+    },
+    {
+     "text": "Возьми́те …!",
+     "de": "Nehmen Sie saure Sahne!",
+     "richtig": {
+      "text": "смета́ну",
+      "erkl": "Akkusativ -у.",
+      "de": "Nehmen Sie saure Sahne!"
+     },
+     "falsch": [
+      {
+       "text": "смета́на",
+       "de": "die saure Sahne",
+       "hinweis": "Akkusativ nach возьми́те."
+      },
+      {
+       "text": "смета́ной",
+       "de": "mit saurer Sahne",
+       "hinweis": "Das ist der Instrumental. Gefragt ist: was nehmen? Akkusativ."
+      }
+     ],
+     "blick": "smetana"
+    },
+    {
+     "text": "Сы́рники … смета́ной.",
+     "de": "Quarkpuffer mit saurer Sahne.",
+     "richtig": {
+      "text": "со",
+      "erkl": "Vor смета́ной steht со statt с, weil das Wort mit zwei Konsonanten beginnt.",
+      "de": "Quarkpuffer mit saurer Sahne."
+     },
+     "falsch": [
+      {
+       "text": "с",
+       "de": "mit",
+       "hinweis": "Vor «смета́ной» steht со."
+      },
+      {
+       "text": "без",
+       "de": "ohne",
+       "hinweis": "без verlangt den Genitiv."
+      }
+     ],
+     "blick": "smetana"
+    },
+    {
+     "text": "Ко́фе … молоко́м.",
+     "de": "Kaffee mit Milch.",
+     "richtig": {
+      "text": "с",
+      "erkl": "с + Instrumental.",
+      "de": "Kaffee mit Milch."
+     },
+     "falsch": [
+      {
+       "text": "без",
+       "de": "ohne",
+       "hinweis": "без verlangt den Genitiv: без молока́."
+      },
+      {
+       "text": "из",
+       "de": "aus",
+       "hinweis": "из verlangt den Genitiv."
+      }
+     ],
+     "blick": "moloko"
+    },
+    {
+     "text": "Ко́фе без ….",
+     "de": "Kaffee ohne Zucker.",
+     "richtig": {
+      "text": "са́хара",
+      "erkl": "без + Genitiv: са́хара.",
+      "de": "Kaffee ohne Zucker."
+     },
+     "falsch": [
+      {
+       "text": "са́хар",
+       "de": "der Zucker",
+       "hinweis": "без verlangt den Genitiv."
+      },
+      {
+       "text": "са́харом",
+       "de": "mit Zucker",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ],
+     "blick": "sakharnitsa"
+    },
+    {
+     "text": "Петро́в в ….",
+     "de": "Petrow ist im Bademantel.",
+     "richtig": {
+      "text": "хала́те",
+      "erkl": "в + Präpositiv.",
+      "de": "Petrow ist im Bademantel."
+     },
+     "falsch": [
+      {
+       "text": "хала́т",
+       "de": "der Bademantel",
+       "hinweis": "в + Präpositiv."
+      },
+      {
+       "text": "хала́ту",
+       "de": "dem Bademantel (Dativ)",
+       "hinweis": "в verlangt hier den Präpositiv."
+      }
+     ],
+     "blick": "dver"
+    },
+    {
+     "text": "Переда́йте, пожа́луйста, ….",
+     "de": "Reichen Sie bitte das Salz.",
+     "richtig": {
+      "text": "соль",
+      "erkl": "соль: Akkusativ wie Nominativ (weiblich auf -ь).",
+      "de": "Reichen Sie bitte das Salz."
+     },
+     "falsch": [
+      {
+       "text": "солёный",
+       "de": "salzig",
+       "hinweis": "Das ist ein Eigenschaftswort. Gesucht ist das Salz: соль."
+      },
+      {
+       "text": "со́лью",
+       "de": "mit Salz",
+       "hinweis": "Instrumental."
+      }
+     ],
+     "blick": "solonka"
+    },
+    {
+     "text": "Мне ещё оди́н ….",
+     "de": "Für mich noch ein belegtes Brot.",
+     "richtig": {
+      "text": "бутербро́д",
+      "erkl": "Akkusativ männlich unbelebt = Nominativ.",
+      "de": "Für mich noch ein belegtes Brot."
+     },
+     "falsch": [
+      {
+       "text": "бутербро́да",
+       "de": "eines Brotes",
+       "hinweis": "Das Brot ist unbelebt: Der Akkusativ ist wie der Nominativ."
+      },
+      {
+       "text": "бутербро́дом",
+       "de": "mit dem belegten Brot",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ],
+     "blick": "khleb"
+    }
+   ]
+  },
+  {
+   "id": "fragen",
+   "titel": "Beim Frühstück fragen",
+   "zeichen": "🗣️",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p><b>Womit / worin?</b> с + Instrumental: ко́фе с молоко́м, блины́ с <b>мёдом</b>. Kleidung: в <b>хала́те</b> (Präpositiv).</p>",
+   "aufgaben": [
+    {
+     "ru": "Из како́го вы но́мера?",
+     "de": "Aus welchem Zimmer sind Sie?",
+     "dazu": [
+      "како́й"
+     ],
+     "erkl": "из + Genitiv: како́го но́мера."
+    },
+    {
+     "ru": "Э́то ме́сто за́нято?",
+     "de": "Ist dieser Platz besetzt?",
+     "dazu": [
+      "за́нят"
+     ],
+     "erkl": "ме́сто ist sächlich: за́нято."
+    },
+    {
+     "ru": "Мо́жно ещё ко́фе, пожа́луйста?",
+     "de": "Noch einen Kaffee, bitte?",
+     "dazu": [
+      "чёрная"
+     ],
+     "erkl": "ко́фе ist männlich und unveränderlich."
+    },
+    {
+     "ru": "Переда́йте, пожа́луйста, са́харницу.",
+     "de": "Reichen Sie mir bitte die Zuckerdose.",
+     "dazu": [
+      "са́харница"
+     ],
+     "erkl": "Akkusativ: са́харницу."
+    },
+    {
+     "ru": "До како́го ча́са за́втрак?",
+     "de": "Bis wie viel Uhr gibt es Frühstück?",
+     "dazu": [
+      "како́й"
+     ],
+     "erkl": "до + Genitiv: како́го ча́са."
+    },
+    {
+     "ru": "Где мо́жно взять я́йца?",
+     "de": "Wo kann ich Eier bekommen?",
+     "dazu": [
+      "куда́"
+     ],
+     "erkl": "где – wo?"
+    },
+    {
+     "ru": "Всё о́чень вку́сно, спаси́бо!",
+     "de": "Alles ist sehr lecker, danke!",
+     "dazu": [
+      "вку́сный"
+     ],
+     "erkl": "вку́сно – unpersönlich, sächlich."
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Wörter am Büfett",
+   "zeichen": "🍳",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Die Wörter rund ums Frühstück. Tippe links ein russisches und rechts das passende deutsche Wort an.</p>",
+   "aufgaben": [
+    {
+     "titel": "Speisen",
+     "paare": [
+      [
+       "ка́ша",
+       "der Brei"
+      ],
+      [
+       "блины́",
+       "die Blini"
+      ],
+      [
+       "сы́рники",
+       "die Quarkpuffer"
+      ],
+      [
+       "колбаса́",
+       "die Wurst"
+      ],
+      [
+       "сыр",
+       "der Käse"
+      ]
+     ]
+    },
+    {
+     "titel": "Dazu",
+     "paare": [
+      [
+       "смета́на",
+       "die saure Sahne"
+      ],
+      [
+       "мёд",
+       "der Honig"
+      ],
+      [
+       "варе́нье",
+       "die Marmelade"
+      ],
+      [
+       "са́хар",
+       "der Zucker"
+      ],
+      [
+       "соль",
+       "das Salz"
+      ]
+     ]
+    },
+    {
+     "titel": "Besteck und Geschirr",
+     "paare": [
+      [
+       "таре́лка",
+       "der Teller"
+      ],
+      [
+       "ви́лка",
+       "die Gabel"
+      ],
+      [
+       "ло́жка",
+       "der Löffel"
+      ],
+      [
+       "нож",
+       "das Messer"
+      ],
+      [
+       "стака́н",
+       "das Glas"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

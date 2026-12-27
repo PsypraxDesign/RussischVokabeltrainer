@@ -1,0 +1,2133 @@
+{
+ "entdecken_hinweis": "Schau dich bei Mascha und Kolja um. Tippe alles an: Jedes Ding hat einen Namen.",
+ "woerter": [
+  {
+   "id": "myach",
+   "ru": "мяч",
+   "de": "der Ball",
+   "genus": "m",
+   "hotspot": "hs-myach",
+   "satz": "Де́ти игра́ют в мяч.",
+   "satz_de": "Die Kinder spielen Ball.",
+   "hinweis": "в мяч – Akkusativ, denn игра́ть в nennt das Spiel. Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "kukla",
+   "ru": "ку́кла",
+   "de": "die Puppe",
+   "genus": "f",
+   "hotspot": "hs-kukla",
+   "satz": "Ма́ша игра́ет с ку́клой.",
+   "satz_de": "Mascha spielt mit der Puppe.",
+   "hinweis": "с ку́клой – Instrumental, denn игра́ть с: womit spielt sie? Endung -а → -ой."
+  },
+  {
+   "id": "mishka",
+   "ru": "ми́шка",
+   "de": "der Teddybär",
+   "genus": "m",
+   "hotspot": "hs-mishka",
+   "satz": "Ко́ля обнима́ет ми́шку.",
+   "satz_de": "Kolja umarmt den Teddy.",
+   "hinweis": "ми́шку – Akkusativ, denn wen? ми́шка ist männlich, endet aber auf -а und beugt sich wie ein weibliches Wort: -а → -у."
+  },
+  {
+   "id": "knigi",
+   "ru": "кни́ги",
+   "de": "die Bücher",
+   "genus": "pl",
+   "hotspot": "hs-knigi",
+   "satz": "Кни́ги стоя́т на по́лке.",
+   "satz_de": "Die Bücher stehen im Regal.",
+   "hinweis": "кни́ги – Mehrzahl von кни́га. на по́лке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "kubiki",
+   "ru": "ку́бики",
+   "de": "die Bauklötze",
+   "genus": "pl",
+   "hotspot": "hs-kubiki",
+   "satz": "Ма́ша стро́ит ба́шню из ку́биков.",
+   "satz_de": "Mascha baut einen Turm aus Bauklötzen.",
+   "hinweis": "из ку́биков – Genitiv Mehrzahl, denn из (aus) verlangt ihn. Endung -ов. ба́шню – Akkusativ, denn was baut sie?"
+  },
+  {
+   "id": "poezd",
+   "ru": "по́езд",
+   "de": "der (Spielzeug-)Zug",
+   "genus": "m",
+   "hotspot": "hs-poezd",
+   "satz": "Ко́ля игра́ет с по́ездом.",
+   "satz_de": "Kolja spielt mit dem Zug.",
+   "hinweis": "с по́ездом – Instrumental, denn игра́ть с: womit? Endung -ом."
+  },
+  {
+   "id": "domik",
+   "ru": "ку́кольный до́мик",
+   "de": "das Puppenhaus",
+   "genus": "m",
+   "hotspot": "hs-domik",
+   "satz": "Ку́кла живёт в ку́кольном до́мике.",
+   "satz_de": "Die Puppe wohnt im Puppenhaus.",
+   "hinweis": "в ку́кольном до́мике – Präpositiv, denn wo? Adjektiv -ом, Hauptwort -е."
+  },
+  {
+   "id": "krovat",
+   "ru": "крова́ть",
+   "de": "das Bett",
+   "genus": "f",
+   "hotspot": "hs-krovat",
+   "satz": "Ко́ля спит на ни́жней крова́ти.",
+   "satz_de": "Kolja schläft im unteren Bett.",
+   "hinweis": "на крова́ти – Präpositiv, denn wo? Weiblich auf -ь: Endung -и. Hier ein Etagenbett: ни́жняя (untere) und ве́рхняя (obere) крова́ть."
+  },
+  {
+   "id": "stol",
+   "ru": "стол",
+   "de": "der Tisch",
+   "genus": "m",
+   "hotspot": "hs-stol",
+   "satz": "На столе́ лежа́т карандаши́.",
+   "satz_de": "Auf dem Tisch liegen Buntstifte.",
+   "hinweis": "на столе́ – Präpositiv, denn wo? Endung -е́ mit Betonung am Ende."
+  },
+  {
+   "id": "karandashi",
+   "ru": "карандаши́",
+   "de": "die Buntstifte",
+   "genus": "pl",
+   "hotspot": "hs-karandashi",
+   "satz": "Ма́ша рису́ет карандаша́ми.",
+   "satz_de": "Mascha zeichnet mit Buntstiften.",
+   "hinweis": "карандаша́ми – Instrumental Mehrzahl, denn womit? Endung -ами. Einzahl: каранда́ш."
+  },
+  {
+   "id": "risunok",
+   "ru": "рису́нок",
+   "de": "die Zeichnung",
+   "genus": "m",
+   "hotspot": "hs-risunok",
+   "satz": "Ма́ша пока́зывает ма́ме рису́нок.",
+   "satz_de": "Mascha zeigt Mama die Zeichnung.",
+   "hinweis": "ма́ме – Dativ, denn wem? рису́нок – Akkusativ, denn was? Unbelebt: wie im Nominativ. Beim Beugen fällt das о weg: рису́нка."
+  },
+  {
+   "id": "loshadka",
+   "ru": "лоша́дка",
+   "de": "das Schaukelpferd",
+   "genus": "f",
+   "hotspot": "hs-loshadka",
+   "satz": "Ко́ля кача́ется на лоша́дке.",
+   "satz_de": "Kolja schaukelt auf dem Pferdchen.",
+   "hinweis": "на лоша́дке – Präpositiv, denn wo? Endung -а → -е. лоша́дка ist die Verkleinerung von ло́шадь (Pferd)."
+  },
+  {
+   "id": "slon",
+   "ru": "слон",
+   "de": "der Elefant",
+   "genus": "m",
+   "hotspot": "hs-slon",
+   "satz": "Ма́ша лю́бит своего́ слона́.",
+   "satz_de": "Mascha liebt ihren Elefanten.",
+   "hinweis": "слона́ – Akkusativ, denn wen? Belebt und männlich: wie im Genitiv, Endung -а́. Auch ein Stofftier zählt hier als belebt."
+  },
+  {
+   "id": "mashinka",
+   "ru": "маши́нка",
+   "de": "das Spielzeugauto",
+   "genus": "f",
+   "hotspot": "hs-mashinka",
+   "satz": "Ко́ля игра́ет в маши́нки.",
+   "satz_de": "Kolja spielt mit Autos.",
+   "hinweis": "игра́ть в маши́нки – Akkusativ Mehrzahl: so heißt das Spiel „Autos spielen“. Ein bestimmtes Auto in der Hand: игра́ть с маши́нкой."
+  },
+  {
+   "id": "zmey",
+   "ru": "возду́шный змей",
+   "de": "der Drachen (zum Fliegenlassen)",
+   "genus": "m",
+   "hotspot": "hs-zmey",
+   "satz": "Ле́том мы запуска́ем возду́шного зме́я.",
+   "satz_de": "Im Sommer lassen wir den Drachen steigen.",
+   "hinweis": "зме́я – Akkusativ, denn was? змей (eigentlich „Schlange, Drache“) gilt als belebt: wie im Genitiv, Endung -я. ле́том – im Sommer: Instrumental der Zeit."
+  },
+  {
+   "id": "baraban",
+   "ru": "бараба́н",
+   "de": "die Trommel",
+   "genus": "m",
+   "hotspot": "hs-baraban",
+   "satz": "Ко́ля гро́мко игра́ет на бараба́не.",
+   "satz_de": "Kolja trommelt laut.",
+   "hinweis": "игра́ть на + Präpositiv: ein Instrument spielen. на бараба́не – Endung -е. (Spiele dagegen: игра́ть в + Akkusativ.)"
+  },
+  {
+   "id": "globus",
+   "ru": "гло́бус",
+   "de": "der Globus",
+   "genus": "m",
+   "hotspot": "hs-globus",
+   "satz": "Ма́ша и́щет на гло́бусе Москву́.",
+   "satz_de": "Mascha sucht auf dem Globus Moskau.",
+   "hinweis": "на гло́бусе – Präpositiv, denn wo? Endung -е. Москву́ – Akkusativ, denn was sucht sie?"
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "odeyalo",
+   "ru": "одея́ло",
+   "de": "die Bettdecke",
+   "genus": "n",
+   "satz": "Ко́ля пря́чется под одея́лом.",
+   "satz_de": "Kolja versteckt sich unter der Decke.",
+   "hinweis": "под одея́лом – Instrumental, denn под (unter) bei „wo?“ verlangt ihn. Endung -о → -ом."
+  },
+  {
+   "id": "podushka",
+   "ru": "поду́шка",
+   "de": "das Kissen",
+   "genus": "f",
+   "satz": "Поду́шка бе́лая и мя́гкая.",
+   "satz_de": "Das Kissen ist weiß und weich.",
+   "hinweis": "бе́лая, мя́гкая – weibliche Adjektive auf -ая, denn поду́шка ist weiblich."
+  },
+  {
+   "id": "lesenka",
+   "ru": "ле́сенка",
+   "de": "die kleine Leiter",
+   "genus": "f",
+   "satz": "Ма́ша ле́зет наве́рх по ле́сенке.",
+   "satz_de": "Mascha klettert die Leiter hinauf.",
+   "hinweis": "по ле́сенке – по + Dativ: die Leiter entlang. Endung -а → -е. Verkleinerung von ле́стница."
+  },
+  {
+   "id": "stulchik",
+   "ru": "сту́льчик",
+   "de": "das Stühlchen",
+   "genus": "m",
+   "satz": "Ко́ля сиди́т на сту́льчике.",
+   "satz_de": "Kolja sitzt auf dem Stühlchen.",
+   "hinweis": "на сту́льчике – Präpositiv, denn wo? Endung -е. -чик macht klein: стул → сту́льчик."
+  },
+  {
+   "id": "bumaga",
+   "ru": "бума́га",
+   "de": "das Papier",
+   "genus": "f",
+   "satz": "Ма́ша рису́ет на бума́ге.",
+   "satz_de": "Mascha zeichnet auf Papier.",
+   "hinweis": "на бума́ге – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "kraski",
+   "ru": "кра́ски",
+   "de": "die Farben (der Malkasten)",
+   "genus": "pl",
+   "satz": "Ко́ля рису́ет кра́сками.",
+   "satz_de": "Kolja malt mit Wasserfarben.",
+   "hinweis": "кра́сками – Instrumental Mehrzahl, denn womit? Endung -ами. Einzahl: кра́ска."
+  },
+  {
+   "id": "polka",
+   "ru": "по́лка",
+   "de": "das Regalbrett, das Regal",
+   "genus": "f",
+   "satz": "Игру́шки лежа́т на по́лке.",
+   "satz_de": "Die Spielsachen liegen im Regal.",
+   "hinweis": "на по́лке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "samolyot",
+   "ru": "самолёт",
+   "de": "das (Spielzeug-)Flugzeug",
+   "genus": "m",
+   "satz": "Ко́ля игра́ет с самолётом.",
+   "satz_de": "Kolja spielt mit dem Flugzeug.",
+   "hinweis": "с самолётом – Instrumental, denn игра́ть с: womit? Endung -ом."
+  },
+  {
+   "id": "robot",
+   "ru": "ро́бот",
+   "de": "der Roboter",
+   "genus": "m",
+   "satz": "У Ко́ли есть ро́бот.",
+   "satz_de": "Kolja hat einen Roboter.",
+   "hinweis": "у Ко́ли – Genitiv, denn „haben“ heißt у + Genitiv. ро́бот есть – Nominativ."
+  },
+  {
+   "id": "puf",
+   "ru": "пуф",
+   "de": "der Sitzsack, das Sitzkissen",
+   "genus": "m",
+   "satz": "Ма́ша чита́ет, сидя́ на пу́фе.",
+   "satz_de": "Mascha liest auf dem Sitzkissen.",
+   "hinweis": "на пу́фе – Präpositiv, denn wo? Endung -е. сидя́ – „im Sitzen“."
+  },
+  {
+   "id": "flazhki",
+   "ru": "флажки́",
+   "de": "die Wimpel(kette)",
+   "genus": "pl",
+   "satz": "На стене́ вися́т флажки́.",
+   "satz_de": "An der Wand hängen Wimpel.",
+   "hinweis": "на стене́ – Präpositiv, denn wo? флажки́ ist die Mehrzahl von флажо́к (Fähnchen)."
+  },
+  {
+   "id": "kartina",
+   "ru": "карти́на",
+   "de": "das Bild",
+   "genus": "f",
+   "satz": "На карти́не вся семья́.",
+   "satz_de": "Auf dem Bild ist die ganze Familie.",
+   "hinweis": "на карти́не – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "azbuka",
+   "ru": "а́збука",
+   "de": "die ABC-Tafel",
+   "genus": "f",
+   "satz": "Ко́ля у́чит бу́квы по а́збуке.",
+   "satz_de": "Kolja lernt die Buchstaben mit der ABC-Tafel.",
+   "hinweis": "по а́збуке – по + Dativ: anhand der Tafel. Endung -а → -е. бу́квы – Akkusativ Mehrzahl, denn was?"
+  },
+  {
+   "id": "rostomer",
+   "ru": "ростоме́р",
+   "de": "die Messlatte (für die Körpergröße)",
+   "genus": "m",
+   "satz": "Ма́ма измеря́ет Ко́лю ростоме́ром.",
+   "satz_de": "Mama misst Kolja mit der Messlatte.",
+   "hinweis": "Ко́лю – Akkusativ, denn wen? ростоме́ром – Instrumental, denn womit? Endung -ом."
+  },
+  {
+   "id": "sunduk",
+   "ru": "сунду́к",
+   "de": "die Spielzeugtruhe",
+   "genus": "m",
+   "satz": "Убери́ игру́шки в сунду́к!",
+   "satz_de": "Räum die Spielsachen in die Truhe!",
+   "hinweis": "в сунду́к – Akkusativ, denn wohin? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "nochnik",
+   "ru": "ночни́к",
+   "de": "das Nachtlicht",
+   "genus": "m",
+   "satz": "Ночни́к гори́т всю ночь.",
+   "satz_de": "Das Nachtlicht brennt die ganze Nacht.",
+   "hinweis": "всю ночь – Akkusativ, denn wie lange? Von ночь – Nacht: ночни́к."
+  },
+  {
+   "id": "noski",
+   "ru": "носки́",
+   "de": "die Socken",
+   "genus": "pl",
+   "satz": "Носки́ опя́ть лежа́т на полу́.",
+   "satz_de": "Die Socken liegen schon wieder auf dem Boden.",
+   "hinweis": "на полу́ – Präpositiv, denn wo? Sonderendung -у́. Einzahl: носо́к."
+  },
+  {
+   "id": "tapochki",
+   "ru": "та́почки",
+   "de": "die Hausschuhe",
+   "genus": "pl",
+   "satz": "Ма́ша и́щет свои́ та́почки.",
+   "satz_de": "Mascha sucht ihre Hausschuhe.",
+   "hinweis": "свои́ та́почки – Akkusativ Mehrzahl, denn was? Unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "kovyor",
+   "ru": "ковёр",
+   "de": "der Spielteppich",
+   "genus": "m",
+   "satz": "Де́ти игра́ют на ковре́.",
+   "satz_de": "Die Kinder spielen auf dem Teppich.",
+   "hinweis": "на ковре́ – Präpositiv, denn wo? Beim Beugen wird aus ковёр ковр-: ковре́."
+  },
+  {
+   "id": "lyustra",
+   "ru": "лю́стра",
+   "de": "die Deckenlampe",
+   "genus": "f",
+   "satz": "Лю́стра виси́т над ковро́м.",
+   "satz_de": "Die Lampe hängt über dem Teppich.",
+   "hinweis": "над ковро́м – Instrumental, denn над (über) verlangt ihn. Endung -о́м."
+  },
+  {
+   "id": "oboi",
+   "ru": "обо́и",
+   "de": "die Tapete",
+   "genus": "pl",
+   "satz": "На обо́ях ма́ленькие звёзды.",
+   "satz_de": "Auf der Tapete sind kleine Sterne.",
+   "hinweis": "на обо́ях – Präpositiv Mehrzahl, denn wo? обо́и gibt es nur in der Mehrzahl."
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Fußboden",
+   "genus": "m",
+   "satz": "Ку́бики лежа́т на полу́.",
+   "satz_de": "Die Bauklötze liegen auf dem Boden.",
+   "hinweis": "на полу́ – Präpositiv, denn wo? Sonderendung -у́."
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (oben)",
+   "genus": "m",
+   "satz": "Ла́мпа виси́т под потолко́м.",
+   "satz_de": "Die Lampe hängt unter der Decke.",
+   "hinweis": "под потолко́м – Instrumental, denn под bei „wo?“. Das о fällt aus: потоло́к → потолко́м."
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Пли́нтус бе́лый.",
+   "satz_de": "Die Fußleiste ist weiß.",
+   "hinweis": "männlich: бе́лый пли́нтус."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "Ко́ля смо́трит в окно́.",
+   "satz_de": "Kolja schaut aus dem Fenster.",
+   "hinweis": "смотре́ть в окно́ – wörtlich „ins Fenster schauen“: Akkusativ, denn wohin?"
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "Ко́шка лю́бит сиде́ть на подоко́ннике.",
+   "satz_de": "Die Katze sitzt gern auf der Fensterbank.",
+   "hinweis": "на подоко́ннике – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Закро́й, пожа́луйста, дверь.",
+   "satz_de": "Mach bitte die Tür zu.",
+   "hinweis": "дверь – Akkusativ, denn was? Weiblich auf -ь: unverändert."
+  },
+  {
+   "id": "batareya",
+   "ru": "батаре́я",
+   "de": "der Heizkörper",
+   "genus": "f",
+   "satz": "Носки́ со́хнут на батаре́е.",
+   "satz_de": "Die Socken trocknen auf der Heizung.",
+   "hinweis": "на батаре́е – Präpositiv, denn wo? Endung -я → -е."
+  },
+  {
+   "id": "karniz",
+   "ru": "карни́з",
+   "de": "die Gardinenstange",
+   "genus": "m",
+   "satz": "Што́ры вися́т на карни́зе.",
+   "satz_de": "Die Vorhänge hängen an der Stange.",
+   "hinweis": "на карни́зе – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "shtory",
+   "ru": "што́ры",
+   "de": "die Vorhänge",
+   "genus": "pl",
+   "satz": "Ма́ма задёргивает што́ры.",
+   "satz_de": "Mama zieht die Vorhänge zu.",
+   "hinweis": "што́ры – Akkusativ Mehrzahl, denn was? Unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель у две́ри.",
+   "satz_de": "Der Lichtschalter ist an der Tür.",
+   "hinweis": "у две́ри – Genitiv, denn у (bei, an) verlangt ihn: дверь → две́ри."
+  },
+  {
+   "id": "rozetka",
+   "ru": "розе́тка",
+   "de": "die Steckdose",
+   "genus": "f",
+   "satz": "Не тро́гай розе́тку!",
+   "satz_de": "Fass die Steckdose nicht an!",
+   "hinweis": "розе́тку – Akkusativ, denn was? Endung -а → -у."
+  },
+  {
+   "id": "devochka",
+   "ru": "де́вочка",
+   "de": "das Mädchen",
+   "genus": "f",
+   "satz": "Де́вочку зову́т Ма́ша.",
+   "satz_de": "Das Mädchen heißt Mascha.",
+   "hinweis": "де́вочку – Akkusativ, denn wen (nennt man so)? Endung -а → -у."
+  },
+  {
+   "id": "malchik",
+   "ru": "ма́льчик",
+   "de": "der Junge",
+   "genus": "m",
+   "satz": "Ма́льчика зову́т Ко́ля.",
+   "satz_de": "Der Junge heißt Kolja.",
+   "hinweis": "ма́льчика – Akkusativ, denn wen (nennt man so)? Lebewesen und männlich: wie im Genitiv, Endung -а."
+  }
+ ],
+ "raum": {
+  "helligkeit": 1.25,
+  "start": {
+   "x": 1.0,
+   "z": -0.55,
+   "dreh": -0.55,
+   "neig": -0.28
+  },
+  "orte": [
+   {
+    "x": 1.0,
+    "z": -0.55,
+    "dreh": -0.55,
+    "neig": -0.28,
+    "ru": "Вся де́тская",
+    "de": "ganzes Zimmer"
+   },
+   {
+    "x": 2.3,
+    "z": -2.3,
+    "dreh": 1.1,
+    "neig": -0.1,
+    "ru": "Крова́ти",
+    "de": "Etagenbett"
+   },
+   {
+    "x": 2.6,
+    "z": -2.3,
+    "dreh": 0,
+    "neig": -0.35,
+    "ru": "Стол у окна́",
+    "de": "Maltisch"
+   },
+   {
+    "x": 2.8,
+    "z": -2.3,
+    "dreh": -0.62,
+    "neig": -0.22,
+    "ru": "Ку́кольный до́мик",
+    "de": "Puppenhaus"
+   },
+   {
+    "x": 2.3,
+    "z": -1.8,
+    "dreh": -1.6707963267948966,
+    "neig": -0.2,
+    "ru": "Игру́шки",
+    "de": "Regal und Schaukelpferd"
+   },
+   {
+    "x": 2.3,
+    "z": -0.55,
+    "dreh": 0,
+    "neig": -0.55,
+    "ru": "Желе́зная доро́га",
+    "de": "Eisenbahn"
+   },
+   {
+    "x": 2.7,
+    "z": -2.3,
+    "dreh": 3.141592653589793,
+    "neig": -0.15,
+    "ru": "Сунду́к и карти́нки",
+    "de": "Truhe und Bilder"
+   }
+  ],
+  "spiegel": [
+   2.4,
+   1.4,
+   -1.8
+  ],
+  "figuren": {
+   "masha": {
+    "name": "Ма́ша",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a5a30",
+    "oben": "#d8a23f",
+    "hose": "#4f6f8f",
+    "gross": 0.78,
+    "wort": "devochka",
+    "x": 2.28,
+    "z": -3.43,
+    "ry": 3.141592653589793,
+    "sitzt": true,
+    "beine": true,
+    "podest": -0.04
+   },
+   "kolya": {
+    "name": "Ко́ля",
+    "stimme": "weiblich",
+    "haar": "#a8743e",
+    "oben": "#5f9a6a",
+    "hose": "#4a6a94",
+    "gross": 0.68,
+    "wort": "malchik",
+    "x": 0.55,
+    "z": -2.05,
+    "ry": 1.5707963267948966,
+    "sitzt": true,
+    "beine": true,
+    "podest": 0.05
+   },
+   "mama": {
+    "name": "Ве́ра",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#6b4226",
+    "oben": "#d9a7a0",
+    "hose": "#4a4f66",
+    "x": 1.3,
+    "z": -1.1,
+    "ry": 2.5132741228718345,
+    "weg": true
+   },
+   "babushka": {
+    "name": "Ни́на Петро́вна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#c9c4bc",
+    "oben": "#8a6f9a",
+    "hose": "#5a4a58",
+    "x": 1.02,
+    "z": -3.4,
+    "ry": 1.5707963267948966,
+    "sitzt": true,
+    "beine": true,
+    "weg": true
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "pryatki",
+   "ru": "Пря́тки",
+   "de": "Verstecken",
+   "zeichen": "🙈",
+   "thema": "Suchen: под, за, на + Fall",
+   "szenen": [
+    {
+     "ru": "Ма́ша и Ко́ля игра́ют в пря́тки.",
+     "de": "Mascha und Kolja spielen Verstecken.",
+     "blick": "devochka",
+     "figuren": {
+      "masha": {
+       "sitzt": false,
+       "podest": 0,
+       "x": 1.7,
+       "z": -2.9,
+       "ry": 0.7
+      },
+      "kolya": {
+       "sitzt": false,
+       "podest": 0,
+       "x": 2.5,
+       "z": -2.0,
+       "ry": -2.4
+      }
+     }
+    },
+    {
+     "ru": "Ма́ша стои́т у окна́ и счита́ет.",
+     "de": "Mascha steht am Fenster und zählt.",
+     "blick": "okno",
+     "figuren": {
+      "masha": {
+       "sitzt": false,
+       "podest": 0,
+       "x": 2.55,
+       "z": -3.3,
+       "ry": 3.141592653589793
+      },
+      "kolya": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Раз, два, три… Я иду́ иска́ть!",
+     "de": "Eins, zwei, drei … Ich komme!",
+     "wer": "masha",
+     "figuren": {
+      "masha": {
+       "sitzt": false,
+       "podest": 0,
+       "x": 2.55,
+       "z": -3.25,
+       "ry": 0
+      }
+     }
+    },
+    {
+     "ru": "Где Ко́ля? Под крова́тью?",
+     "de": "Wo ist Kolja? Unter dem Bett?",
+     "wer": "masha",
+     "figuren": {
+      "masha": {
+       "sitzt": false,
+       "podest": 0,
+       "x": 1.75,
+       "z": -2.8,
+       "ry": 0.35
+      }
+     }
+    },
+    {
+     "ru": "Нет, под крова́тью то́лько носки́.",
+     "de": "Nein, unter dem Bett sind nur Socken.",
+     "blick": "noski"
+    },
+    {
+     "ru": "Мо́жет быть, он за ку́кольным до́миком?",
+     "de": "Vielleicht ist er hinter dem Puppenhaus?",
+     "wer": "masha",
+     "figuren": {
+      "masha": {
+       "sitzt": false,
+       "podest": 0,
+       "x": 3.2,
+       "z": -2.9,
+       "ry": 0.15
+      }
+     }
+    },
+    {
+     "ru": "Нет, там сиди́т то́лько ку́кла.",
+     "de": "Nein, dort sitzt nur die Puppe.",
+     "blick": "kukla"
+    },
+    {
+     "ru": "Вдруг Ма́ша слы́шит: кто́-то храпи́т.",
+     "de": "Plötzlich hört Mascha: Jemand schnarcht.",
+     "blick": "devochka",
+     "figuren": {
+      "masha": {
+       "sitzt": false,
+       "podest": 0,
+       "x": 2.4,
+       "z": -2.5,
+       "ry": -1.9
+      }
+     }
+    },
+    {
+     "ru": "Э́то Ко́ля. Он спит с ми́шкой!",
+     "de": "Es ist Kolja. Er schläft mit dem Teddy!",
+     "blick": "mishka",
+     "figuren": {
+      "kolya": {
+       "weg": false,
+       "x": 0.62,
+       "z": -3.2,
+       "ry": 1.5707963267948966,
+       "sitzt": true,
+       "beine": true,
+       "podest": 1.12
+      },
+      "masha": {
+       "sitzt": false,
+       "podest": 0,
+       "x": 1.6,
+       "z": -2.6,
+       "ry": -1.8707963267948966
+      }
+     }
+    },
+    {
+     "ru": "Ко́ля, просыпа́йся! Ты проигра́л!",
+     "de": "Kolja, wach auf! Du hast verloren!",
+     "wer": "masha",
+     "figuren": {
+      "kolya": {
+       "sitzt": false,
+       "podest": 0,
+       "x": 1.4,
+       "z": -3.2,
+       "ry": 1.3707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Нет, я вы́играл! Ты до́лго меня́ иска́ла.",
+     "de": "Nein, ich habe gewonnen! Du hast mich lange gesucht.",
+     "wer": "kolya",
+     "figuren": {
+      "masha": {
+       "sitzt": false,
+       "podest": 0,
+       "x": 2.0,
+       "z": -2.55,
+       "ry": -1.8707963267948966
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Во что игра́ют де́ти?",
+     "de": "Was spielen die Kinder?",
+     "richtig": {
+      "ru": "Они́ игра́ют в пря́тки.",
+      "de": "Sie spielen Verstecken."
+     },
+     "falsch": [
+      {
+       "ru": "Они́ игра́ют в мяч.",
+       "de": "Sie spielen Ball.",
+       "hinweis": "Ein Ball liegt im Zimmer, aber am Anfang zählt jemand und sucht danach."
+      },
+      {
+       "ru": "Они́ игра́ют в ша́хматы.",
+       "de": "Sie spielen Schach.",
+       "hinweis": "Beim Schach muss niemand zählen und niemanden suchen."
+      }
+     ]
+    },
+    {
+     "ru": "Что лежи́т под крова́тью?",
+     "de": "Was liegt unter dem Bett?",
+     "richtig": {
+      "ru": "Там носки́.",
+      "de": "Dort sind Socken."
+     },
+     "falsch": [
+      {
+       "ru": "Там Ко́ля.",
+       "de": "Dort ist Kolja.",
+       "hinweis": "Mascha vermutet ihn dort, findet aber etwas anderes."
+      },
+      {
+       "ru": "Там ку́кла.",
+       "de": "Dort ist die Puppe.",
+       "hinweis": "Die Puppe sitzt an einem anderen Ort."
+      }
+     ]
+    },
+    {
+     "ru": "С кем спит Ко́ля?",
+     "de": "Mit wem schläft Kolja?",
+     "richtig": {
+      "ru": "Он спит с ми́шкой.",
+      "de": "Er schläft mit dem Teddy."
+     },
+     "falsch": [
+      {
+       "ru": "Он спит с ку́клой.",
+       "de": "Er schläft mit der Puppe.",
+       "hinweis": "Die Puppe sitzt beim Puppenhaus."
+      },
+      {
+       "ru": "Он спит с кото́м.",
+       "de": "Er schläft mit dem Kater.",
+       "hinweis": "Vom Kater ist hier nicht die Rede. Denk an Koljas Stofftier."
+      }
+     ]
+    },
+    {
+     "ru": "Кто, по слова́м Ко́ли, вы́играл?",
+     "de": "Wer hat laut Kolja gewonnen?",
+     "richtig": {
+      "ru": "Вы́играл Ко́ля.",
+      "de": "Kolja hat gewonnen."
+     },
+     "falsch": [
+      {
+       "ru": "Вы́играла Ма́ша.",
+       "de": "Mascha hat gewonnen.",
+       "hinweis": "Das glaubt Mascha. Gefragt ist, was Kolja sagt."
+      },
+      {
+       "ru": "Никто́ не вы́играл.",
+       "de": "Niemand hat gewonnen.",
+       "hinweis": "Kolja widerspricht Mascha sehr deutlich und nennt einen Sieger."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    6,
+    9,
+    11
+   ]
+  },
+  {
+   "id": "bashnya",
+   "ru": "Ба́шня и по́езд",
+   "de": "Der Turm und der Zug",
+   "zeichen": "🚂",
+   "thema": "Streiten und sich versöhnen",
+   "szenen": [
+    {
+     "ru": "Ма́ша стро́ит из ку́биков высо́кую ба́шню.",
+     "de": "Mascha baut aus Bauklötzen einen hohen Turm.",
+     "blick": "kubiki",
+     "figuren": {
+      "masha": {
+       "sitzt": false,
+       "podest": 0,
+       "x": 3.6,
+       "z": -2.0,
+       "ry": 0
+      },
+      "kolya": {
+       "sitzt": false,
+       "podest": 0,
+       "x": 1.6,
+       "z": -2.6,
+       "ry": 0.8
+      }
+     }
+    },
+    {
+     "ru": "Ко́ля игра́ет с по́ездом.",
+     "de": "Kolja spielt mit dem Zug.",
+     "figuren": {
+      "kolya": {
+       "kamera": [
+        3.3,
+        -0.9,
+        1.8,
+        0.7,
+        -2.4
+       ],
+       "sitzt": false,
+       "podest": 0,
+       "x": 1.6,
+       "z": -2.4,
+       "ry": 0.5
+      }
+     }
+    },
+    {
+     "ru": "Вдруг по́езд въезжа́ет пря́мо в ба́шню.",
+     "de": "Plötzlich fährt der Zug mitten in den Turm.",
+     "blick": "kubiki"
+    },
+    {
+     "ru": "Все ку́бики лежа́т на полу́!",
+     "de": "Alle Klötze liegen auf dem Boden!",
+     "figuren": {
+      "kolya": {
+       "kamera": [
+        3.3,
+        -0.9,
+        2.0,
+        0.6,
+        -2.4
+       ],
+       "sitzt": false,
+       "podest": 0,
+       "x": 1.6,
+       "z": -2.4,
+       "ry": 0.5
+      }
+     }
+    },
+    {
+     "ru": "Ты слома́л мою́ ба́шню!",
+     "de": "Du hast meinen Turm kaputt gemacht!",
+     "wer": "masha",
+     "figuren": {
+      "masha": {
+       "sitzt": false,
+       "podest": 0,
+       "x": 3.2,
+       "z": -2.3,
+       "ry": -1.4
+      },
+      "kolya": {
+       "sitzt": false,
+       "podest": 0,
+       "x": 2.0,
+       "z": -2.3,
+       "ry": 1.4
+      }
+     }
+    },
+    {
+     "ru": "Я не наро́чно!",
+     "de": "Das war keine Absicht!",
+     "wer": "kolya"
+    },
+    {
+     "ru": "Я с тобо́й бо́льше не игра́ю!",
+     "de": "Mit dir spiele ich nicht mehr!",
+     "wer": "masha"
+    },
+    {
+     "ru": "Ко́ле о́чень гру́стно.",
+     "de": "Kolja ist sehr traurig.",
+     "blick": "malchik",
+     "figuren": {
+      "masha": {
+       "sitzt": false,
+       "podest": 0,
+       "x": 3.0,
+       "z": -3.0,
+       "ry": 0
+      }
+     }
+    },
+    {
+     "ru": "Пото́м он берёт ку́бики и стро́ит вокза́л.",
+     "de": "Dann nimmt er die Klötze und baut einen Bahnhof.",
+     "blick": "kubiki",
+     "figuren": {
+      "kolya": {
+       "sitzt": false,
+       "podest": 0,
+       "x": 2.9,
+       "z": -1.9,
+       "ry": 0.9
+      }
+     }
+    },
+    {
+     "ru": "Смотри́, Ма́ша! Э́то вокза́л для тебя́.",
+     "de": "Schau, Mascha! Das ist ein Bahnhof für dich.",
+     "wer": "kolya",
+     "figuren": {
+      "kolya": {
+       "sitzt": false,
+       "podest": 0,
+       "x": 2.8,
+       "z": -2.0,
+       "ry": -0.3
+      },
+      "masha": {
+       "sitzt": false,
+       "podest": 0,
+       "x": 2.7,
+       "z": -2.9,
+       "ry": 0.1
+      }
+     }
+    },
+    {
+     "ru": "А кто в нём живёт?",
+     "de": "Und wer wohnt darin?",
+     "wer": "masha"
+    },
+    {
+     "ru": "Ми́шка. Он тепе́рь нача́льник вокза́ла.",
+     "de": "Der Teddy. Er ist jetzt der Bahnhofsvorsteher.",
+     "wer": "kolya",
+     "blick": "mishka"
+    },
+    {
+     "ru": "Ма́ша смеётся, и они́ игра́ют вме́сте.",
+     "de": "Mascha lacht, und sie spielen zusammen.",
+     "figuren": {
+      "masha": {
+       "sitzt": false,
+       "podest": 0,
+       "x": 1.7,
+       "z": -2.6,
+       "ry": 0.8
+      },
+      "kolya": {
+       "kamera": [
+        1.6,
+        -0.8,
+        2.35,
+        0.8,
+        -2.6
+       ],
+       "sitzt": false,
+       "podest": 0,
+       "x": 3.0,
+       "z": -2.6,
+       "ry": -0.8
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Из чего́ Ма́ша стро́ит ба́шню?",
+     "de": "Woraus baut Mascha den Turm?",
+     "richtig": {
+      "ru": "Из ку́биков.",
+      "de": "Aus Bauklötzen."
+     },
+     "falsch": [
+      {
+       "ru": "Из книг.",
+       "de": "Aus Büchern.",
+       "hinweis": "Die Bücher stehen im Regal. Der erste Satz nennt das Material."
+      },
+      {
+       "ru": "Из поду́шек.",
+       "de": "Aus Kissen.",
+       "hinweis": "Kissen liegen auf den Betten, damit baut hier niemand."
+      }
+     ]
+    },
+    {
+     "ru": "Кто слома́л ба́шню?",
+     "de": "Wer hat den Turm kaputt gemacht?",
+     "richtig": {
+      "ru": "Ко́ля по́ездом.",
+      "de": "Kolja mit dem Zug."
+     },
+     "falsch": [
+      {
+       "ru": "Ма́ша мячо́м.",
+       "de": "Mascha mit dem Ball.",
+       "hinweis": "Mascha hat den Turm gebaut. Schau, womit ihr Bruder spielt."
+      },
+      {
+       "ru": "Кот.",
+       "de": "Der Kater.",
+       "hinweis": "Der Kater kommt in der Geschichte nicht vor."
+      }
+     ]
+    },
+    {
+     "ru": "Что стро́ит Ко́ля пото́м?",
+     "de": "Was baut Kolja danach?",
+     "richtig": {
+      "ru": "Он стро́ит вокза́л.",
+      "de": "Er baut einen Bahnhof."
+     },
+     "falsch": [
+      {
+       "ru": "Он стро́ит ку́кольный до́мик.",
+       "de": "Er baut ein Puppenhaus.",
+       "hinweis": "Das Puppenhaus steht schon in der Ecke. Kolja denkt an seinen Zug."
+      },
+      {
+       "ru": "Он стро́ит мост.",
+       "de": "Er baut eine Brücke.",
+       "hinweis": "Passt zur Eisenbahn, aber im Text steht ein anderes Gebäude."
+      }
+     ]
+    },
+    {
+     "ru": "Кто нача́льник вокза́ла?",
+     "de": "Wer ist der Bahnhofsvorsteher?",
+     "richtig": {
+      "ru": "Нача́льник – ми́шка.",
+      "de": "Der Vorsteher ist der Teddy."
+     },
+     "falsch": [
+      {
+       "ru": "Нача́льник – Ко́ля.",
+       "de": "Der Vorsteher ist Kolja.",
+       "hinweis": "Kolja hat gebaut, gibt die Stelle aber jemand anderem."
+      },
+      {
+       "ru": "Нача́льник – Ма́ша.",
+       "de": "Der Vorsteher ist Mascha.",
+       "hinweis": "Für Mascha ist der Bahnhof, aber die Arbeit macht ein Stofftier."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    7,
+    9,
+    13
+   ]
+  },
+  {
+   "id": "skazka",
+   "ru": "Ска́зка на́ ночь",
+   "de": "Die Gutenachtgeschichte",
+   "zeichen": "🌙",
+   "thema": "Vorlesen und einschlafen",
+   "szenen": [
+    {
+     "ru": "Ве́чер. Ба́бушка чита́ет де́тям ска́зку.",
+     "de": "Abend. Oma liest den Kindern ein Märchen vor.",
+     "licht": "abend",
+     "figuren": {
+      "babushka": {
+       "weg": false,
+       "kamera": [
+        2.75,
+        -2.0,
+        1.1,
+        0.85,
+        -3.25
+       ]
+      },
+      "masha": {
+       "sitzt": false,
+       "podest": 0,
+       "x": 2.0,
+       "z": -3.3,
+       "ry": -1.5707963267948966
+      },
+      "kolya": {
+       "sitzt": false,
+       "podest": 0,
+       "x": 1.85,
+       "z": -2.55,
+       "ry": -2.1
+      }
+     }
+    },
+    {
+     "ru": "«Жил-был ма́ленький медве́дь…»",
+     "de": "„Es war einmal ein kleiner Bär …“",
+     "wer": "babushka"
+    },
+    {
+     "ru": "А пото́м?",
+     "de": "Und dann?",
+     "wer": "kolya"
+    },
+    {
+     "ru": "Пото́м он пошёл в лес.",
+     "de": "Dann ging er in den Wald.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "А пото́м? А пото́м?",
+     "de": "Und dann? Und dann?",
+     "wer": "kolya"
+    },
+    {
+     "ru": "Пото́м он нашёл… большо́й… горшо́к…",
+     "de": "Dann fand er … einen großen … Topf …",
+     "wer": "babushka"
+    },
+    {
+     "ru": "Ба́бушка закрыва́ет глаза́ и засыпа́ет.",
+     "de": "Oma schließt die Augen und schläft ein.",
+     "figuren": {
+      "babushka": {
+       "weg": false,
+       "kamera": [
+        2.75,
+        -2.0,
+        1.1,
+        0.85,
+        -3.25
+       ]
+      }
+     }
+    },
+    {
+     "ru": "Ба́бушка, а что бы́ло пото́м?",
+     "de": "Oma, und was war dann?",
+     "wer": "kolya"
+    },
+    {
+     "ru": "Тсс! Ба́бушка уже́ спит.",
+     "de": "Pst! Oma schläft schon.",
+     "wer": "masha"
+    },
+    {
+     "ru": "Тогда́ я сам расскажу́ ска́зку.",
+     "de": "Dann erzähle ich das Märchen selbst.",
+     "wer": "kolya"
+    },
+    {
+     "ru": "Медве́дь лёг в крова́ть и усну́л.",
+     "de": "Der Bär legte sich ins Bett und schlief ein.",
+     "wer": "kolya",
+     "licht": "nacht"
+    },
+    {
+     "ru": "Ко́ля укрыва́ет ба́бушку свои́м одея́лом.",
+     "de": "Kolja deckt Oma mit seiner Decke zu.",
+     "figuren": {
+      "babushka": {
+       "weg": false,
+       "kamera": [
+        2.75,
+        -2.0,
+        1.1,
+        0.85,
+        -3.25
+       ]
+      },
+      "masha": {
+       "sitzt": false,
+       "podest": 0,
+       "x": 2.2,
+       "z": -3.5,
+       "ry": -1.5707963267948966
+      },
+      "kolya": {
+       "sitzt": false,
+       "podest": 0,
+       "x": 1.45,
+       "z": -2.95,
+       "ry": -2.3
+      }
+     }
+    },
+    {
+     "ru": "Споко́йной но́чи, ба́бушка!",
+     "de": "Gute Nacht, Oma!",
+     "wer": "kolya"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кто чита́ет ска́зку?",
+     "de": "Wer liest das Märchen vor?",
+     "richtig": {
+      "ru": "Ска́зку чита́ет ба́бушка.",
+      "de": "Die Oma liest das Märchen vor."
+     },
+     "falsch": [
+      {
+       "ru": "Ска́зку чита́ет ма́ма.",
+       "de": "Die Mama liest das Märchen vor.",
+       "hinweis": "Die Mama ist heute Abend nicht dabei. Schau in den ersten Satz."
+      },
+      {
+       "ru": "Ска́зку чита́ет Ма́ша.",
+       "de": "Mascha liest das Märchen vor.",
+       "hinweis": "Mascha ist eines der Kinder, die zuhören."
+      }
+     ]
+    },
+    {
+     "ru": "О ком э́та ска́зка?",
+     "de": "Von wem handelt das Märchen?",
+     "richtig": {
+      "ru": "О медве́де.",
+      "de": "Von einem Bären."
+     },
+     "falsch": [
+      {
+       "ru": "О слоне́.",
+       "de": "Von einem Elefanten.",
+       "hinweis": "Der Elefant sitzt im Zimmer, aber das Märchen beginnt mit einem anderen Tier."
+      },
+      {
+       "ru": "О коте́.",
+       "de": "Von einem Kater.",
+       "hinweis": "Hör auf den zweiten Satz: Wer ist klein und geht in den Wald?"
+      }
+     ]
+    },
+    {
+     "ru": "Кто засыпа́ет пе́рвым?",
+     "de": "Wer schläft als Erster ein?",
+     "richtig": {
+      "ru": "Пе́рвой засыпа́ет ба́бушка.",
+      "de": "Als Erste schläft die Oma ein."
+     },
+     "falsch": [
+      {
+       "ru": "Пе́рвым засыпа́ет Ко́ля.",
+       "de": "Als Erster schläft Kolja ein.",
+       "hinweis": "Kolja fragt immer weiter. Er ist noch ganz wach."
+      },
+      {
+       "ru": "Пе́рвой засыпа́ет Ма́ша.",
+       "de": "Als Erste schläft Mascha ein.",
+       "hinweis": "Mascha sagt später „Pst!“, sie ist also wach."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лает Ко́ля в конце́?",
+     "de": "Was macht Kolja am Ende?",
+     "richtig": {
+      "ru": "Он укрыва́ет ба́бушку.",
+      "de": "Er deckt die Oma zu."
+     },
+     "falsch": [
+      {
+       "ru": "Он бу́дит ба́бушку.",
+       "de": "Er weckt die Oma.",
+       "hinweis": "Mascha sagt „Pst!“, und Kolja ist lieb zu Oma."
+      },
+      {
+       "ru": "Он ухо́дит на ку́хню.",
+       "de": "Er geht in die Küche.",
+       "hinweis": "Kolja bleibt im Zimmer und nimmt seine Decke."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    6,
+    7,
+    10,
+    12
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-myach": {
+    "ru": "мяч",
+    "de": "der Ball"
+   },
+   "ziel-u-kukla": {
+    "ru": "ку́кла",
+    "de": "die Puppe"
+   },
+   "ziel-u-mishka": {
+    "ru": "ми́шка",
+    "de": "der Teddybär"
+   },
+   "ziel-u-kubiki": {
+    "ru": "ку́бики",
+    "de": "die Bauklötze"
+   },
+   "ziel-u-poezd": {
+    "ru": "по́езд",
+    "de": "der (Spielzeug-)Zug"
+   },
+   "ziel-u-domik": {
+    "ru": "ку́кольный до́мик",
+    "de": "das Puppenhaus"
+   },
+   "ziel-u-stol": {
+    "ru": "стол",
+    "de": "der Tisch"
+   },
+   "ziel-u-karandashi": {
+    "ru": "карандаши́",
+    "de": "die Buntstifte"
+   },
+   "ziel-u-risunok": {
+    "ru": "рису́нок",
+    "de": "die Zeichnung"
+   },
+   "ziel-u-loshadka": {
+    "ru": "лоша́дка",
+    "de": "das Schaukelpferd"
+   },
+   "ziel-u-slon": {
+    "ru": "слон",
+    "de": "der Elefant"
+   },
+   "ziel-u-mashinka": {
+    "ru": "маши́нка",
+    "de": "das Spielzeugauto"
+   },
+   "ziel-u-baraban": {
+    "ru": "бараба́н",
+    "de": "die Trommel"
+   },
+   "ziel-u-globus": {
+    "ru": "гло́бус",
+    "de": "der Globus"
+   },
+   "ziel-u-kraski": {
+    "ru": "кра́ски",
+    "de": "die Farben (der Malkasten)"
+   },
+   "ziel-u-polka": {
+    "ru": "по́лка",
+    "de": "das Regalbrett, das Regal"
+   },
+   "ziel-u-kartina": {
+    "ru": "карти́на",
+    "de": "das Bild"
+   },
+   "ziel-u-sunduk": {
+    "ru": "сунду́к",
+    "de": "die Spielzeugtruhe"
+   },
+   "ziel-u-nochnik": {
+    "ru": "ночни́к",
+    "de": "das Nachtlicht"
+   },
+   "ziel-u-noski": {
+    "ru": "носки́",
+    "de": "die Socken"
+   },
+   "ziel-u-tapochki": {
+    "ru": "та́почки",
+    "de": "die Hausschuhe"
+   },
+   "ziel-u-lyustra": {
+    "ru": "лю́стра",
+    "de": "die Deckenlampe"
+   }
+  },
+  "zadaniya": {
+   "titel": "Mit Mascha und Kolja spielen",
+   "text": "Die Kinder wollen spielen. Hör zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "detskaya01",
+     "ru": "Брось мне мяч!",
+     "de": "Wirf mir den Ball zu!",
+     "ziel": "ziel-u-myach",
+     "hinweis": "Er ist bunt und liegt auf dem Teppich.",
+     "falsch": {
+      "ziel-u-globus": "Das ist der Globus – den wirft man besser nicht."
+     },
+     "danach": {
+      "ru": "Ура́! Я пойма́ла!",
+      "de": "Hurra! Ich habe ihn gefangen!"
+     }
+    },
+    {
+     "id": "detskaya02",
+     "ru": "Принеси́ мне ми́шку, пожа́луйста.",
+     "de": "Bring mir bitte den Teddy.",
+     "ziel": "ziel-u-mishka",
+     "hinweis": "Er sitzt auf dem oberen Bett.",
+     "falsch": {
+      "ziel-u-slon": "Das ist der слон, der Elefant. Der ми́шка ist braun."
+     },
+     "danach": {
+      "ru": "Спаси́бо! Мой ми́шка!",
+      "de": "Danke! Mein Teddy!"
+     }
+    },
+    {
+     "id": "detskaya03",
+     "ru": "Покажи́, где моя́ ку́кла.",
+     "de": "Zeig, wo meine Puppe ist.",
+     "ziel": "ziel-u-kukla",
+     "hinweis": "Sie sitzt vor dem Puppenhaus.",
+     "falsch": {
+      "ziel-u-domik": "Fast: das ist das Puppenhaus. Die Puppe sitzt davor."
+     },
+     "danach": {
+      "ru": "Вот она́, моя́ хоро́шая!",
+      "de": "Da ist sie, meine Liebe!"
+     }
+    },
+    {
+     "id": "detskaya04",
+     "ru": "Дава́й стро́ить ба́шню из ку́биков!",
+     "de": "Lass uns einen Turm aus Klötzen bauen!",
+     "ziel": "ziel-u-kubiki",
+     "hinweis": "Sie liegen auf dem Teppich.",
+     "falsch": {
+      "ziel-u-domik": "Das ist schon fertig gebaut. Gesucht sind die Bauklötze."
+     },
+     "danach": {
+      "ru": "Кака́я высо́кая ба́шня!",
+      "de": "Was für ein hoher Turm!"
+     }
+    },
+    {
+     "id": "detskaya05",
+     "ru": "Включи́ по́езд!",
+     "de": "Schalte den Zug ein!",
+     "ziel": "ziel-u-poezd",
+     "hinweis": "Die Eisenbahn fährt auf dem Teppich im Kreis.",
+     "falsch": {
+      "ziel-u-mashinka": "маши́нка ist das Auto. Ein по́езд fährt auf Schienen."
+     },
+     "danach": {
+      "ru": "Ту-ту́! По́ехали!",
+      "de": "Tut-tut! Los geht's!"
+     }
+    },
+    {
+     "id": "detskaya06",
+     "ru": "Поста́вь кни́гу на по́лку.",
+     "de": "Stell das Buch ins Regal.",
+     "ziel": "ziel-u-polka",
+     "hinweis": "на по́лку – Akkusativ, denn wohin? Tippe das Regal an.",
+     "falsch": {
+      "ziel-u-stol": "на стол hieße: auf den Tisch. Die Bücher gehören ins Regal."
+     },
+     "danach": {
+      "ru": "Тепе́рь поря́док!",
+      "de": "Jetzt ist Ordnung!"
+     }
+    },
+    {
+     "id": "detskaya07",
+     "ru": "Возьми́ карандаши́ и рису́й.",
+     "de": "Nimm die Buntstifte und zeichne.",
+     "ziel": "ziel-u-karandashi",
+     "hinweis": "Sie stehen im Becher auf dem Tisch.",
+     "falsch": {
+      "ziel-u-kraski": "кра́ски ist der Malkasten. карандаши́ sind die Stifte."
+     },
+     "danach": {
+      "ru": "Како́й краси́вый дом!",
+      "de": "Was für ein schönes Haus!"
+     }
+    },
+    {
+     "id": "detskaya08",
+     "ru": "Убери́ игру́шки в сунду́к!",
+     "de": "Räum die Spielsachen in die Truhe!",
+     "ziel": "ziel-u-sunduk",
+     "hinweis": "в сунду́к – Akkusativ, denn wohin? Die blaue Truhe an der Wand.",
+     "falsch": {
+      "ziel-u-polka": "Das ist das Regal. сунду́к ist eine Truhe mit Deckel."
+     },
+     "danach": {
+      "ru": "Молоде́ц!",
+      "de": "Gut gemacht!"
+     }
+    },
+    {
+     "id": "detskaya09",
+     "ru": "Включи́ ночни́к, мне стра́шно.",
+     "de": "Mach das Nachtlicht an, ich habe Angst.",
+     "ziel": "ziel-u-nochnik",
+     "hinweis": "Es sieht aus wie ein Pilz und steht auf der Truhe.",
+     "falsch": {
+      "ziel-u-lyustra": "лю́стра ist die große Lampe an der Decke. ночни́к ist klein."
+     },
+     "danach": {
+      "ru": "Тепе́рь не стра́шно.",
+      "de": "Jetzt habe ich keine Angst mehr."
+     }
+    },
+    {
+     "id": "detskaya10",
+     "ru": "А где мой слон?",
+     "de": "Und wo ist mein Elefant?",
+     "ziel": "ziel-u-slon",
+     "hinweis": "Er ist grau und sitzt auf dem Boden vor dem Regal.",
+     "falsch": {
+      "ziel-u-mishka": "Das ist der ми́шка, der Teddy. слон hat einen Rüssel."
+     },
+     "danach": {
+      "ru": "Приве́т, слон!",
+      "de": "Hallo, Elefant!"
+     }
+    },
+    {
+     "id": "detskaya11",
+     "ru": "Покача́йся на лоша́дке!",
+     "de": "Schaukle auf dem Pferdchen!",
+     "ziel": "ziel-u-loshadka",
+     "hinweis": "Sie steht in der Ecke an der Südwand.",
+     "falsch": {
+      "ziel-u-slon": "Auf dem Elefanten schaukelt man nicht. лоша́дка ist ein Pferd."
+     },
+     "danach": {
+      "ru": "Но-о! Быстре́е!",
+      "de": "Hü! Schneller!"
+     }
+    },
+    {
+     "id": "detskaya12",
+     "ru": "Постучи́ в бараба́н!",
+     "de": "Schlag die Trommel!",
+     "ziel": "ziel-u-baraban",
+     "hinweis": "Sie steht auf der Truhe.",
+     "falsch": {
+      "ziel-u-sunduk": "Das ist die Truhe. Die Trommel steht obendrauf."
+     },
+     "danach": {
+      "ru": "Бам-бам! Как гро́мко!",
+      "de": "Bum, bum! Wie laut!"
+     }
+    },
+    {
+     "id": "detskaya13",
+     "ru": "Где Росси́я? Покажи́ на гло́бусе!",
+     "de": "Wo ist Russland? Zeig es auf dem Globus!",
+     "ziel": "ziel-u-globus",
+     "hinweis": "Er steht oben auf dem Regal.",
+     "falsch": {
+      "ziel-u-myach": "Das ist der Ball. Auf dem гло́бус sind Länder gemalt."
+     },
+     "danach": {
+      "ru": "Вот она́, больша́я!",
+      "de": "Da ist es, so groß!"
+     }
+    },
+    {
+     "id": "detskaya14",
+     "ru": "Ой, носки́ на полу́! Где они́?",
+     "de": "Oje, Socken auf dem Boden! Wo sind sie?",
+     "ziel": "ziel-u-noski",
+     "hinweis": "Sie liegen neben dem Etagenbett.",
+     "falsch": {
+      "ziel-u-tapochki": "та́почки sind die Hausschuhe. Die Socken sind rot und blau."
+     },
+     "danach": {
+      "ru": "Спаси́бо! Ма́ма бу́дет ра́да.",
+      "de": "Danke! Mama wird sich freuen."
+     }
+    },
+    {
+     "id": "detskaya15",
+     "ru": "Посмотри́ на мой рису́нок!",
+     "de": "Schau dir meine Zeichnung an!",
+     "ziel": "ziel-u-risunok",
+     "hinweis": "Er liegt auf dem Maltisch.",
+     "falsch": {
+      "ziel-u-kartina": "Das Bild an der Wand hängt schon lange. Gesucht ist die neue Zeichnung auf dem Tisch."
+     },
+     "danach": {
+      "ru": "Э́то Ба́рсик!",
+      "de": "Das ist Barsik!"
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "igrat",
+   "titel": "игра́ть в … oder с …?",
+   "zeichen": "⚽",
+   "art": "luecke",
+   "regel": "<p><b>Spielen</b> geht im Russischen auf zwei Arten:</p><table><tr><th>Frage</th><th>Form</th><th>Beispiel</th></tr><tr><td>Welches Spiel?</td><td>игра́ть <b>в</b> + Akkusativ</td><td>в мяч, в ку́клы, в пря́тки</td></tr><tr><td>Womit, mit wem?</td><td>игра́ть <b>с</b> + Instrumental</td><td>с ми́шкой, с по́ездом, с Ко́лей</td></tr></table><p><b>Belebt:</b> Bei Lebewesen (auch Stofftieren) ist der Akkusativ wie der Genitiv: ви́жу <b>слона́</b>, <b>ми́шку</b>.</p>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "Де́ти игра́ют в ….",
+     "de": "Die Kinder spielen Ball.",
+     "richtig": {
+      "text": "мяч",
+      "erkl": "Akkusativ, denn игра́ть в nennt das Spiel. мяч ist männlich und unbelebt: wie im Nominativ.",
+      "de": "Die Kinder spielen Ball."
+     },
+     "falsch": [
+      {
+       "text": "мячо́м",
+       "de": "mit dem Ball",
+       "hinweis": "Das ist der Instrumental. Nach в beim Spielen steht der Akkusativ."
+      },
+      {
+       "text": "мяче́",
+       "de": "im Ball",
+       "hinweis": "Das wäre der Präpositiv (wo?). Hier geht es um das Spiel."
+      }
+     ],
+     "blick": "myach"
+    },
+    {
+     "text": "Ма́ша игра́ет с ….",
+     "de": "Mascha spielt mit der Puppe.",
+     "richtig": {
+      "text": "ку́клой",
+      "erkl": "Instrumental, denn с (womit?). Endung -а → -ой.",
+      "de": "Mascha spielt mit der Puppe."
+     },
+     "falsch": [
+      {
+       "text": "ку́клу",
+       "de": "die Puppe (Akkusativ)",
+       "hinweis": "Nach с beim Spielen steht der Instrumental, nicht der Akkusativ."
+      },
+      {
+       "text": "ку́клы",
+       "de": "der Puppe",
+       "hinweis": "Das ist der Genitiv. с + womit? verlangt den Instrumental."
+      }
+     ],
+     "blick": "kukla"
+    },
+    {
+     "text": "Ко́ля игра́ет с ….",
+     "de": "Kolja spielt mit dem Zug.",
+     "richtig": {
+      "text": "по́ездом",
+      "erkl": "Instrumental, denn womit? Endung -ом.",
+      "de": "Kolja spielt mit dem Zug."
+     },
+     "falsch": [
+      {
+       "text": "по́езда",
+       "de": "des Zuges",
+       "hinweis": "Das ist der Genitiv. Nach с (mit) steht der Instrumental."
+      },
+      {
+       "text": "по́езд",
+       "de": "der Zug",
+       "hinweis": "Nach с muss die Endung -ом dazu."
+      }
+     ],
+     "blick": "poezd"
+    },
+    {
+     "text": "Ма́ма игра́ет с ….",
+     "de": "Mama spielt mit Kolja.",
+     "richtig": {
+      "text": "Ко́лей",
+      "erkl": "Instrumental, denn mit wem? Namen auf -я bekommen -ей.",
+      "de": "Mama spielt mit Kolja."
+     },
+     "falsch": [
+      {
+       "text": "Ко́лю",
+       "de": "Kolja (Akkusativ)",
+       "hinweis": "Das hieße „wen?“. Mit wem? verlangt den Instrumental."
+      },
+      {
+       "text": "Ко́ля",
+       "de": "Kolja",
+       "hinweis": "Nach с muss die Endung gebeugt werden."
+      }
+     ]
+    },
+    {
+     "text": "Я ви́жу ….",
+     "de": "Ich sehe den Elefanten.",
+     "richtig": {
+      "text": "слона́",
+      "erkl": "Akkusativ, denn was bzw. wen sehe ich? Stofftiere gelten als belebt: wie im Genitiv, Endung -а́.",
+      "de": "Ich sehe den Elefanten."
+     },
+     "falsch": [
+      {
+       "text": "слон",
+       "de": "der Elefant",
+       "hinweis": "Bei Lebewesen (auch Stofftieren) ändert sich das Wort im Akkusativ."
+      },
+      {
+       "text": "слоно́м",
+       "de": "mit dem Elefanten",
+       "hinweis": "Das ist der Instrumental. ви́деть verlangt den Akkusativ."
+      }
+     ],
+     "blick": "slon"
+    },
+    {
+     "text": "Ко́ля обнима́ет ….",
+     "de": "Kolja umarmt den Teddy.",
+     "richtig": {
+      "text": "ми́шку",
+      "erkl": "Akkusativ, denn wen? ми́шка endet auf -а: Endung -у.",
+      "de": "Kolja umarmt den Teddy."
+     },
+     "falsch": [
+      {
+       "text": "ми́шка",
+       "de": "der Teddy",
+       "hinweis": "Das ist der Nominativ. обнима́ть braucht den Akkusativ."
+      },
+      {
+       "text": "ми́шкой",
+       "de": "mit dem Teddy",
+       "hinweis": "Instrumental: womit? Hier fragt man wen?"
+      }
+     ],
+     "blick": "mishka"
+    },
+    {
+     "text": "Ма́ша рису́ет … на бума́ге.",
+     "de": "Mascha zeichnet ein Haus auf das Papier.",
+     "richtig": {
+      "text": "дом",
+      "erkl": "Akkusativ, denn was zeichnet sie? Männlich und unbelebt: wie im Nominativ.",
+      "de": "Mascha zeichnet ein Haus auf das Papier."
+     },
+     "falsch": [
+      {
+       "text": "до́ма",
+       "de": "zu Hause",
+       "hinweis": "до́ма heißt „zu Hause“ oder „des Hauses“. Gefragt ist was?"
+      },
+      {
+       "text": "до́мом",
+       "de": "mit dem Haus",
+       "hinweis": "Instrumental: womit? Hier ist es was?"
+      }
+     ]
+    },
+    {
+     "text": "Де́ти игра́ют в ….",
+     "de": "Die Kinder spielen Verstecken.",
+     "richtig": {
+      "text": "пря́тки",
+      "erkl": "Akkusativ (das Spiel). пря́тки ist Mehrzahl: wie im Nominativ.",
+      "de": "Die Kinder spielen Verstecken."
+     },
+     "falsch": [
+      {
+       "text": "пря́тками",
+       "de": "mit dem Verstecken",
+       "hinweis": "Instrumental. Das Spiel selbst steht im Akkusativ."
+      },
+      {
+       "text": "пря́ток",
+       "de": "des Versteckens",
+       "hinweis": "Genitiv passt nach игра́ть в nicht."
+      }
+     ]
+    },
+    {
+     "text": "Дава́й поигра́ем в ….",
+     "de": "Lass uns mit Autos spielen.",
+     "richtig": {
+      "text": "маши́нки",
+      "erkl": "Akkusativ Mehrzahl: das Spiel heißt „Autos spielen“.",
+      "de": "Lass uns mit Autos spielen."
+     },
+     "falsch": [
+      {
+       "text": "маши́нками",
+       "de": "mit den Autos",
+       "hinweis": "Mit с ginge das: поигра́ем с маши́нками. Nach в steht der Akkusativ."
+      },
+      {
+       "text": "маши́нок",
+       "de": "der Autos",
+       "hinweis": "Das ist der Genitiv Mehrzahl."
+      }
+     ],
+     "blick": "mashinka"
+    },
+    {
+     "text": "Ко́ля корми́т …. ",
+     "de": "Kolja füttert das Pferdchen.",
+     "richtig": {
+      "text": "лоша́дку",
+      "erkl": "Akkusativ, denn wen? Endung -а → -у.",
+      "de": "Kolja füttert das Pferdchen."
+     },
+     "falsch": [
+      {
+       "text": "лоша́дка",
+       "de": "das Pferdchen",
+       "hinweis": "Das ist der Nominativ: Wer? Hier fragt man wen?"
+      },
+      {
+       "text": "лоша́дке",
+       "de": "dem Pferdchen",
+       "hinweis": "Dativ: wem? Das Verb корми́ть verlangt den Akkusativ."
+      }
+     ],
+     "blick": "loshadka"
+    }
+   ]
+  },
+  {
+   "id": "igraem",
+   "titel": "Sätze vom Spielen",
+   "zeichen": "🧸",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p>Lege den Satz aus den Wörtern. Achte auf die kleinen Wörter <b>в</b> und <b>с</b>: <b>в</b> + Spiel, <b>с</b> + Spielzeug oder Person.</p>",
+   "aufgaben": [
+    {
+     "ru": "Ма́ша игра́ет с ку́клой.",
+     "de": "Mascha spielt mit der Puppe.",
+     "dazu": [
+      "ку́клу"
+     ],
+     "namen": [
+      "Ма́ша"
+     ],
+     "auch": [
+      "С ку́клой игра́ет Ма́ша."
+     ],
+     "erkl": "с ку́клой – Instrumental, denn womit? Endung -а → -ой."
+    },
+    {
+     "ru": "Мы игра́ем в мяч во дворе́.",
+     "de": "Wir spielen Ball im Hof.",
+     "dazu": [
+      "мячо́м"
+     ],
+     "auch": [
+      "Во дворе́ мы игра́ем в мяч."
+     ],
+     "erkl": "в мяч – Akkusativ (das Spiel). во дворе́ – Präpositiv, denn wo?"
+    },
+    {
+     "ru": "Ко́ля ви́дит слона́.",
+     "de": "Kolja sieht den Elefanten.",
+     "dazu": [
+      "слон"
+     ],
+     "namen": [
+      "Ко́ля"
+     ],
+     "auch": [
+      "Слона́ ви́дит Ко́ля."
+     ],
+     "erkl": "слона́ – Akkusativ, denn wen? Belebt: wie im Genitiv."
+    },
+    {
+     "ru": "Ба́бушка чита́ет де́тям ска́зку.",
+     "de": "Oma liest den Kindern ein Märchen vor.",
+     "dazu": [
+      "ска́зка"
+     ],
+     "auch": [
+      "Ба́бушка чита́ет ска́зку де́тям.",
+      "Де́тям ба́бушка чита́ет ска́зку."
+     ],
+     "erkl": "де́тям – Dativ, denn wem? ска́зку – Akkusativ, denn was?"
+    },
+    {
+     "ru": "Я с тобо́й бо́льше не игра́ю!",
+     "de": "Ich spiele nicht mehr mit dir!",
+     "dazu": [
+      "ты"
+     ],
+     "auch": [
+      "Я бо́льше с тобо́й не игра́ю!",
+      "Бо́льше я с тобо́й не игра́ю!"
+     ],
+     "erkl": "с тобо́й – Instrumental von ты, denn mit wem?"
+    },
+    {
+     "ru": "Дава́й игра́ть вме́сте.",
+     "de": "Lass uns zusammen spielen.",
+     "dazu": [
+      "игра́ем"
+     ],
+     "auch": [
+      "Дава́й вме́сте игра́ть."
+     ],
+     "erkl": "дава́й + Infinitiv: „lass uns …“."
+    },
+    {
+     "ru": "Ку́кла живёт в ку́кольном до́мике.",
+     "de": "Die Puppe wohnt im Puppenhaus.",
+     "dazu": [
+      "до́мик"
+     ],
+     "auch": [
+      "В ку́кольном до́мике живёт ку́кла."
+     ],
+     "erkl": "в до́мике – Präpositiv, denn wo? Endung -е."
+    },
+    {
+     "ru": "Кни́ги стоя́т на по́лке.",
+     "de": "Die Bücher stehen im Regal.",
+     "dazu": [
+      "по́лку"
+     ],
+     "auch": [
+      "На по́лке стоя́т кни́ги."
+     ],
+     "erkl": "на по́лке – Präpositiv, denn wo? на по́лку wäre wohin?"
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Spielzeug und Freunde",
+   "zeichen": "🤝",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Tippe links ein russisches und rechts das passende deutsche Wort an.</p>",
+   "aufgaben": [
+    {
+     "titel": "Spielzeug",
+     "paare": [
+      [
+       "мяч",
+       "der Ball"
+      ],
+      [
+       "ку́кла",
+       "die Puppe"
+      ],
+      [
+       "ку́бики",
+       "die Bauklötze"
+      ],
+      [
+       "по́езд",
+       "der Zug"
+      ],
+      [
+       "ми́шка",
+       "der Teddy"
+      ]
+     ]
+    },
+    {
+     "titel": "Was Kinder tun",
+     "paare": [
+      [
+       "пря́таться",
+       "sich verstecken"
+      ],
+      [
+       "рисова́ть",
+       "zeichnen"
+      ],
+      [
+       "стро́ить",
+       "bauen"
+      ],
+      [
+       "игра́ть",
+       "spielen"
+      ],
+      [
+       "слома́ть",
+       "kaputt machen"
+      ]
+     ]
+    },
+    {
+     "titel": "Streit und Frieden",
+     "paare": [
+      [
+       "ссо́риться",
+       "sich streiten"
+      ],
+      [
+       "мири́ться",
+       "sich vertragen"
+      ],
+      [
+       "прости́!",
+       "entschuldige!"
+      ],
+      [
+       "друг",
+       "der Freund"
+      ],
+      [
+       "вме́сте",
+       "zusammen"
+      ]
+     ]
+    },
+    {
+     "titel": "Zum Schlafengehen",
+     "paare": [
+      [
+       "ска́зка",
+       "das Märchen"
+      ],
+      [
+       "Споко́йной но́чи!",
+       "Gute Nacht!"
+      ],
+      [
+       "одея́ло",
+       "die Bettdecke"
+      ],
+      [
+       "ночни́к",
+       "das Nachtlicht"
+      ],
+      [
+       "засну́ть",
+       "einschlafen"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

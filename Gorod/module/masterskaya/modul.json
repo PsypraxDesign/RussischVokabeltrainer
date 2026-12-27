@@ -1,0 +1,58 @@
+{
+  "titel": {
+    "ru": "Мастерска́я",
+    "de": "Atelier"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в мастерску́ю.",
+  "satz_hin_de": "Ich gehe ins Atelier.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Im Atelier helfen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🎨",
+      "text": "Die Farben werden angerührt …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "dom",
+      "zeichen": "🏠",
+      "ru": "В дом",
+      "de": "alle Zimmer"
+    },
+    {
+      "id": "sportzal",
+      "zeichen": "🏋️",
+      "ru": "В спортза́л",
+      "de": "Fitnessraum"
+    },
+    {
+      "id": "zimniy_sad",
+      "zeichen": "🌴",
+      "ru": "В зи́мний сад",
+      "de": "Wintergarten"
+    },
+    {
+      "id": "cherdak",
+      "zeichen": "🧳",
+      "ru": "На черда́к",
+      "de": "Dachboden"
+    }
+  ],
+  "farbe": "#b4624a",
+  "breite": 250
+}

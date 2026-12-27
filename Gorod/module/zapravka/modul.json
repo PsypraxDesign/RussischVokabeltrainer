@@ -1,0 +1,41 @@
+{
+  "titel": {
+    "ru": "Запра́вка",
+    "de": "Tankstelle"
+  },
+  "praeposition": "на",
+  "satz_hin": "Я е́ду на запра́вку.",
+  "satz_hin_de": "Ich fahre zur Tankstelle.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "avto",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Richtig tanken"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "⛽",
+      "text": "Die Zapfsäulen kommen näher …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "garazh",
+      "zeichen": "🚗",
+      "ru": "В гара́ж",
+      "de": "Garage und Hof"
+    }
+  ],
+  "farbe": "#1f8a5b",
+  "breite": 250
+}

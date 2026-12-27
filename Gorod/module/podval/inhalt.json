@@ -1,0 +1,2092 @@
+{
+ "entdecken_hinweis": "Schau dich im Keller um. Tippe alles an: Jedes Ding hat einen Namen.",
+ "woerter": [
+  {
+   "id": "stiralnaya",
+   "ru": "стира́льная маши́на",
+   "de": "die Waschmaschine",
+   "genus": "f",
+   "hotspot": "hs-stiralnaya",
+   "satz": "Стира́льная маши́на стира́ет бельё.",
+   "satz_de": "Die Waschmaschine wäscht die Wäsche.",
+   "hinweis": "бельё – Akkusativ, denn was? Sächlich: wie im Nominativ. стира́льная kommt von стира́ть (waschen)."
+  },
+  {
+   "id": "banki",
+   "ru": "ба́нки",
+   "de": "die Einmachgläser",
+   "genus": "pl",
+   "hotspot": "hs-banki",
+   "satz": "Пусты́е ба́нки стоя́т на стеллаже́.",
+   "satz_de": "Die leeren Gläser stehen im Regal.",
+   "hinweis": "на стеллаже́ – Präpositiv, denn wo? Endung -е́. Ein Glas: ба́нка; пять ба́нок."
+  },
+  {
+   "id": "ogurtsy",
+   "ru": "огурцы́",
+   "de": "die Gurken",
+   "genus": "pl",
+   "hotspot": "hs-ogurtsy",
+   "satz": "Ба́бушка даёт нам ба́нку огурцо́в.",
+   "satz_de": "Oma gibt uns ein Glas Gurken.",
+   "hinweis": "ба́нку огурцо́в – Genitiv Mehrzahl, denn ein Glas wovon? Einzahl: огуре́ц, das е fällt aus."
+  },
+  {
+   "id": "pomidory",
+   "ru": "помидо́ры",
+   "de": "die Tomaten",
+   "genus": "pl",
+   "hotspot": "hs-pomidory",
+   "satz": "В ба́нке пять помидо́ров.",
+   "satz_de": "Im Glas sind fünf Tomaten.",
+   "hinweis": "пять помидо́ров – Genitiv Mehrzahl, denn nach пять. Endung -ов."
+  },
+  {
+   "id": "varenye",
+   "ru": "варе́нье",
+   "de": "die Marmelade",
+   "genus": "n",
+   "hotspot": "hs-varenye",
+   "satz": "Я хочу́ ба́нку варе́нья.",
+   "satz_de": "Ich möchte ein Glas Marmelade.",
+   "hinweis": "ба́нку варе́нья – Genitiv, denn ein Glas wovon? Endung -е → -я."
+  },
+  {
+   "id": "kartoshka",
+   "ru": "карто́шка",
+   "de": "die Kartoffeln",
+   "genus": "f",
+   "hotspot": "hs-kartoshka",
+   "satz": "В я́щике мно́го карто́шки.",
+   "satz_de": "In der Kiste sind viele Kartoffeln.",
+   "hinweis": "мно́го карто́шки – Genitiv, denn nach мно́го. карто́шка steht nur in der Einzahl: -а → -и."
+  },
+  {
+   "id": "vino",
+   "ru": "вино́",
+   "de": "der Wein",
+   "genus": "n",
+   "hotspot": "hs-vino",
+   "satz": "В подва́ле нет вина́.",
+   "satz_de": "Im Keller gibt es keinen Wein.",
+   "hinweis": "нет вина́ – Genitiv, denn нет verlangt ihn: вино́ → вина́."
+  },
+  {
+   "id": "stellazh",
+   "ru": "стелла́ж",
+   "de": "das Regal",
+   "genus": "m",
+   "hotspot": "hs-stellazh",
+   "satz": "На стеллаже́ стоя́т ба́нки.",
+   "satz_de": "Im Regal stehen Gläser.",
+   "hinweis": "на стеллаже́ – Präpositiv, denn wo? Die Betonung wandert ans Ende."
+  },
+  {
+   "id": "korobki",
+   "ru": "коро́бки",
+   "de": "die Kartons",
+   "genus": "pl",
+   "hotspot": "hs-korobki",
+   "satz": "Ско́лько тут коро́бок?",
+   "satz_de": "Wie viele Kartons sind hier?",
+   "hinweis": "ско́лько коро́бок – Genitiv Mehrzahl, denn nach ско́лько. Zwischen б und к steht dann ein о."
+  },
+  {
+   "id": "lyzhi",
+   "ru": "лы́жи",
+   "de": "die Ski",
+   "genus": "pl",
+   "hotspot": "hs-lyzhi",
+   "satz": "Зимо́й мы берём лы́жи.",
+   "satz_de": "Im Winter nehmen wir die Ski.",
+   "hinweis": "лы́жи – Akkusativ Mehrzahl, denn was? Unbelebt: wie im Nominativ. Ein Ski: лы́жа."
+  },
+  {
+   "id": "sanki",
+   "ru": "са́нки",
+   "de": "der Schlitten",
+   "genus": "pl",
+   "hotspot": "hs-sanki",
+   "satz": "У нас нет са́нок.",
+   "satz_de": "Wir haben keinen Schlitten.",
+   "hinweis": "нет са́нок – Genitiv Mehrzahl, denn нет. са́нки gibt es nur in der Mehrzahl.",
+   "de_zahl": "sg"
+  },
+  {
+   "id": "kotyol",
+   "ru": "котёл",
+   "de": "der Heizkessel",
+   "genus": "m",
+   "hotspot": "hs-kotyol",
+   "satz": "Де́душка стои́т у котла́.",
+   "satz_de": "Opa steht am Heizkessel.",
+   "hinweis": "у котла́ – Genitiv, denn у (bei, an) verlangt ihn. Das ё fällt aus: котёл → котла́."
+  },
+  {
+   "id": "lestnitsa",
+   "ru": "ле́стница",
+   "de": "die Treppe",
+   "genus": "f",
+   "hotspot": "hs-lestnitsa",
+   "satz": "На ле́стнице темно́.",
+   "satz_de": "Auf der Treppe ist es dunkel.",
+   "hinweis": "на ле́стнице – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "lampochka",
+   "ru": "ла́мпочка",
+   "de": "die Glühbirne",
+   "genus": "f",
+   "hotspot": "hs-lampochka",
+   "satz": "Ла́мпочка гори́т под потолко́м.",
+   "satz_de": "Die Glühbirne brennt unter der Decke.",
+   "hinweis": "под потолко́м – Instrumental, denn под bei „wo?“: потоло́к → потолко́м."
+  },
+  {
+   "id": "noski",
+   "ru": "носки́",
+   "de": "die Socken",
+   "genus": "pl",
+   "hotspot": "hs-noski",
+   "satz": "На верёвке три носка́.",
+   "satz_de": "An der Leine hängen drei Socken.",
+   "hinweis": "три носка́ – Genitiv Einzahl, denn nach три. Ein Socken: носо́к."
+  },
+  {
+   "id": "fonarik",
+   "ru": "фона́рик",
+   "de": "die Taschenlampe",
+   "genus": "m",
+   "hotspot": "hs-fonarik",
+   "satz": "Фона́рик лежи́т на я́щике.",
+   "satz_de": "Die Taschenlampe liegt auf der Kiste.",
+   "hinweis": "на я́щике – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "mysh",
+   "ru": "мышь",
+   "de": "die Maus",
+   "genus": "f",
+   "hotspot": "hs-mysh",
+   "satz": "Кот не ви́дит мы́ши.",
+   "satz_de": "Der Kater sieht die Maus nicht.",
+   "hinweis": "не ви́дит мы́ши – Genitiv, denn nach der Verneinung steht er oft: мышь → мы́ши."
+  },
+  {
+   "id": "instrumenty",
+   "ru": "инструме́нты",
+   "de": "das Werkzeug",
+   "genus": "pl",
+   "hotspot": "hs-instrumenty",
+   "satz": "В шкафу́ мно́го инструме́нтов.",
+   "satz_de": "Im Schrank ist viel Werkzeug.",
+   "hinweis": "мно́го инструме́нтов – Genitiv Mehrzahl, denn nach мно́го. Endung -ов.",
+   "de_zahl": "sg"
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "bochka",
+   "ru": "бо́чка",
+   "de": "das Fass",
+   "genus": "f",
+   "satz": "В бо́чке ки́слая капу́ста.",
+   "satz_de": "Im Fass ist Sauerkraut.",
+   "hinweis": "в бо́чке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "svecha",
+   "ru": "свеча́",
+   "de": "die Kerze",
+   "genus": "f",
+   "satz": "Без све́та нужна́ свеча́.",
+   "satz_de": "Ohne Licht braucht man eine Kerze.",
+   "hinweis": "без све́та – Genitiv, denn без (ohne) verlangt ihn. нужна́ richtet sich nach свеча́."
+  },
+  {
+   "id": "pautina",
+   "ru": "паути́на",
+   "de": "das Spinnennetz",
+   "genus": "f",
+   "satz": "В углу́ паути́на.",
+   "satz_de": "In der Ecke ist ein Spinnennetz.",
+   "hinweis": "в углу́ – Präpositiv, denn wo? у́гол → в углу́ mit Sonderendung -у́."
+  },
+  {
+   "id": "pauk",
+   "ru": "пау́к",
+   "de": "die Spinne",
+   "genus": "m",
+   "satz": "Я бою́сь паука́.",
+   "satz_de": "Ich habe Angst vor der Spinne.",
+   "hinweis": "паука́ – Genitiv, denn боя́ться (Angst haben) verlangt ihn."
+  },
+  {
+   "id": "truby",
+   "ru": "тру́бы",
+   "de": "die Rohre",
+   "genus": "pl",
+   "satz": "Тру́бы иду́т по стене́.",
+   "satz_de": "Die Rohre laufen die Wand entlang.",
+   "hinweis": "по стене́ – Dativ, denn по (entlang) verlangt ihn."
+  },
+  {
+   "id": "chemodan",
+   "ru": "чемода́н",
+   "de": "der Koffer",
+   "genus": "m",
+   "satz": "Под ле́стницей стои́т ста́рый чемода́н.",
+   "satz_de": "Unter der Treppe steht ein alter Koffer.",
+   "hinweis": "под ле́стницей – Instrumental, denn под bei „wo?“: -а → -ей."
+  },
+  {
+   "id": "poroshok",
+   "ru": "порошо́к",
+   "de": "das Waschpulver",
+   "genus": "m",
+   "satz": "У нас ма́ло порошка́.",
+   "satz_de": "Wir haben wenig Waschpulver.",
+   "hinweis": "ма́ло порошка́ – Genitiv, denn nach ма́ло. Das о fällt aus: порошо́к → порошка́."
+  },
+  {
+   "id": "kot",
+   "ru": "кот",
+   "de": "der Kater",
+   "genus": "m",
+   "satz": "Кот сиди́т на стира́льной маши́не.",
+   "satz_de": "Der Kater sitzt auf der Waschmaschine.",
+   "hinweis": "на стира́льной маши́не – Präpositiv, denn wo? Endungen -ой und -е."
+  },
+  {
+   "id": "korzina",
+   "ru": "корзи́на",
+   "de": "der Wäschekorb",
+   "genus": "f",
+   "satz": "Корзи́на стои́т на полу́.",
+   "satz_de": "Der Korb steht auf dem Boden.",
+   "hinweis": "на полу́ – Präpositiv, denn wo? Sonderendung -у́."
+  },
+  {
+   "id": "veryovka",
+   "ru": "верёвка",
+   "de": "die Wäscheleine",
+   "genus": "f",
+   "satz": "Бельё виси́т на верёвке.",
+   "satz_de": "Die Wäsche hängt an der Leine.",
+   "hinweis": "на верёвке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "rubashka",
+   "ru": "руба́шка",
+   "de": "das Hemd",
+   "genus": "f",
+   "satz": "Си́няя руба́шка ещё мо́края.",
+   "satz_de": "Das blaue Hemd ist noch nass.",
+   "hinweis": "си́няя, мо́края – weibliche Adjektive, denn руба́шка ist weiblich."
+  },
+  {
+   "id": "prishchepki",
+   "ru": "прище́пки",
+   "de": "die Wäscheklammern",
+   "genus": "pl",
+   "satz": "Мне ну́жно пять прище́пок.",
+   "satz_de": "Ich brauche fünf Klammern.",
+   "hinweis": "пять прище́пок – Genitiv Mehrzahl, denn nach пять."
+  },
+  {
+   "id": "prostynya",
+   "ru": "простыня́",
+   "de": "das Bettlaken",
+   "genus": "f",
+   "satz": "Простыня́ виси́т на верёвке.",
+   "satz_de": "Das Laken hängt an der Leine.",
+   "hinweis": "на верёвке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "palki",
+   "ru": "лы́жные па́лки",
+   "de": "die Skistöcke",
+   "genus": "pl",
+   "satz": "Па́лки стоя́т ря́дом с лы́жами.",
+   "satz_de": "Die Stöcke stehen neben den Skiern.",
+   "hinweis": "ря́дом с лы́жами – Instrumental Mehrzahl, denn ря́дом с (neben) verlangt ihn."
+  },
+  {
+   "id": "plakat",
+   "ru": "плака́т",
+   "de": "das Plakat",
+   "genus": "m",
+   "satz": "На плака́те ба́нка огурцо́в.",
+   "satz_de": "Auf dem Plakat ist ein Glas Gurken.",
+   "hinweis": "на плака́те – Präpositiv, denn wo? огурцо́в – Genitiv Mehrzahl."
+  },
+  {
+   "id": "shchitok",
+   "ru": "щито́к",
+   "de": "der Sicherungskasten",
+   "genus": "m",
+   "satz": "Па́па идёт к щитку́.",
+   "satz_de": "Papa geht zum Sicherungskasten.",
+   "hinweis": "к щитку́ – Dativ, denn к (zu) verlangt ihn. Das о fällt aus: щито́к → щитку́."
+  },
+  {
+   "id": "taburetka",
+   "ru": "табуре́тка",
+   "de": "der Hocker",
+   "genus": "f",
+   "satz": "На табуре́тке стои́т ба́нка.",
+   "satz_de": "Auf dem Hocker steht ein Glas.",
+   "hinweis": "на табуре́тке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "lozhka",
+   "ru": "ло́жка",
+   "de": "der Löffel",
+   "genus": "f",
+   "satz": "Ря́дом с ба́нкой лежи́т ло́жка.",
+   "satz_de": "Neben dem Glas liegt ein Löffel.",
+   "hinweis": "ря́дом с ба́нкой – Instrumental, denn с bei ря́дом: -а → -ой."
+  },
+  {
+   "id": "meshok",
+   "ru": "мешо́к",
+   "de": "der Sack",
+   "genus": "m",
+   "satz": "Здесь мешо́к муки́.",
+   "satz_de": "Hier ist ein Sack Mehl.",
+   "hinweis": "мешо́к муки́ – Genitiv, denn ein Sack wovon? мука́ → муки́."
+  },
+  {
+   "id": "vedro",
+   "ru": "ведро́",
+   "de": "der Eimer",
+   "genus": "n",
+   "satz": "Ведро́ по́лное воды́.",
+   "satz_de": "Der Eimer ist voll Wasser.",
+   "hinweis": "по́лное воды́ – Genitiv, denn по́лный (voll von) verlangt ihn."
+  },
+  {
+   "id": "shvabra",
+   "ru": "шва́бра",
+   "de": "der Wischmopp",
+   "genus": "f",
+   "satz": "Ма́ма берёт шва́бру.",
+   "satz_de": "Mama nimmt den Mopp.",
+   "hinweis": "шва́бру – Akkusativ, denn was? Endung -а → -у."
+  },
+  {
+   "id": "myshelovka",
+   "ru": "мышело́вка",
+   "de": "die Mausefalle",
+   "genus": "f",
+   "satz": "В мышело́вке кусо́к сы́ра.",
+   "satz_de": "In der Falle ist ein Stück Käse.",
+   "hinweis": "кусо́к сы́ра – Genitiv, denn ein Stück wovon?"
+  },
+  {
+   "id": "syr",
+   "ru": "сыр",
+   "de": "der Käse",
+   "genus": "m",
+   "satz": "Мышь лю́бит сыр.",
+   "satz_de": "Die Maus mag Käse.",
+   "hinweis": "сыр – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "rozetka",
+   "ru": "розе́тка",
+   "de": "die Steckdose",
+   "genus": "f",
+   "satz": "Стира́льная маши́на включена́ в розе́тку.",
+   "satz_de": "Die Waschmaschine ist eingesteckt.",
+   "hinweis": "в розе́тку – Akkusativ, denn wohin (eingesteckt)? Endung -а → -у."
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "Стена́ из кирпича́.",
+   "satz_de": "Die Wand ist aus Ziegeln.",
+   "hinweis": "из кирпича́ – Genitiv, denn из (aus) verlangt ihn."
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (oben)",
+   "genus": "m",
+   "satz": "Потоло́к здесь ни́зкий.",
+   "satz_de": "Die Decke ist hier niedrig.",
+   "hinweis": "männlich: ни́зкий потоло́к."
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Boden",
+   "genus": "m",
+   "satz": "Пол холо́дный.",
+   "satz_de": "Der Boden ist kalt.",
+   "hinweis": "männlich: холо́дный пол."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "Че́рез ма́ленькое окно́ идёт свет.",
+   "satz_de": "Durch das kleine Fenster kommt Licht.",
+   "hinweis": "че́рез ма́ленькое окно́ – Akkusativ, denn че́рез (durch) verlangt ihn."
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "Подоко́нник у́зкий.",
+   "satz_de": "Die Fensterbank ist schmal.",
+   "hinweis": "männlich: у́зкий подоко́нник."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Закро́й дверь в подва́л!",
+   "satz_de": "Mach die Kellertür zu!",
+   "hinweis": "дверь – Akkusativ, denn was? в подва́л – wohin? also Akkusativ."
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель у две́ри.",
+   "satz_de": "Der Schalter ist an der Tür.",
+   "hinweis": "у две́ри – Genitiv, denn у (bei) verlangt ihn: дверь → две́ри."
+  },
+  {
+   "id": "babushka",
+   "ru": "ба́бушка",
+   "de": "die Oma",
+   "genus": "f",
+   "satz": "Ба́бушка лю́бит свой подва́л.",
+   "satz_de": "Oma liebt ihren Keller.",
+   "hinweis": "свой подва́л – Akkusativ, denn was? Unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "dedushka",
+   "ru": "де́душка",
+   "de": "der Opa",
+   "genus": "m",
+   "satz": "Де́душка чи́нит котёл.",
+   "satz_de": "Opa repariert den Kessel.",
+   "hinweis": "де́душка endet auf -а, ist aber männlich. котёл – Akkusativ, unbelebt: unverändert."
+  }
+ ],
+ "raum": {
+  "hindernisse": [
+   [
+    3.15,
+    -0.65,
+    3.65,
+    -0.2
+   ],
+   [
+    4.5,
+    -0.8,
+    5.0,
+    -0.3
+   ]
+  ],
+  "start": {
+   "x": 2.3,
+   "z": -0.75,
+   "dreh": 0.0,
+   "neig": -0.18
+  },
+  "orte": [
+   {
+    "x": 2.3,
+    "z": -0.75,
+    "dreh": 0.0,
+    "neig": -0.18,
+    "ru": "Весь подва́л",
+    "de": "ganzer Keller"
+   },
+   {
+    "x": 1.4,
+    "z": -2.3,
+    "dreh": 0,
+    "neig": -0.2,
+    "ru": "Стелла́ж",
+    "de": "Regal"
+   },
+   {
+    "x": 2.9,
+    "z": -2.0,
+    "dreh": -0.35,
+    "neig": -0.15,
+    "ru": "Вино́ и котёл",
+    "de": "Wein und Kessel"
+   },
+   {
+    "x": 2.2,
+    "z": -2.2,
+    "dreh": 1.5707963267948966,
+    "neig": -0.15,
+    "ru": "Сти́рка",
+    "de": "Waschecke"
+   },
+   {
+    "x": 1.6,
+    "z": -2.3,
+    "dreh": 3.141592653589793,
+    "neig": -0.15,
+    "ru": "Лы́жи и инструме́нты",
+    "de": "Ski und Werkzeug"
+   },
+   {
+    "x": 2.6,
+    "z": -1.9,
+    "dreh": -1.5707963267948966,
+    "neig": -0.1,
+    "ru": "Ле́стница",
+    "de": "Treppe"
+   }
+  ],
+  "figuren": {
+   "babushka": {
+    "name": "Ни́на Петро́вна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#c9c4bc",
+    "oben": "#8a6f9a",
+    "hose": "#5a4a58",
+    "x": 3.4,
+    "z": -0.42,
+    "ry": 3.141592653589793
+   },
+   "dedushka": {
+    "name": "Ива́н Ильи́ч",
+    "stimme": "maennlich",
+    "haar": "#d8d5ce",
+    "oben": "#7a6a4a",
+    "hose": "#4a4238",
+    "x": 4.75,
+    "z": -0.55,
+    "ry": -2.4
+   },
+   "mama": {
+    "name": "Ве́ра",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#6b4226",
+    "oben": "#d9a7a0",
+    "hose": "#4a4f66",
+    "x": 1.3,
+    "z": -2.0,
+    "ry": -1.5707963267948966,
+    "weg": true
+   },
+   "papa": {
+    "name": "Андре́й",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#7d93ab",
+    "hose": "#3a3f4a",
+    "x": 2.6,
+    "z": -1.6,
+    "ry": 3.141592653589793,
+    "weg": true
+   },
+   "masha": {
+    "name": "Ма́ша",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a5a30",
+    "oben": "#d8a23f",
+    "hose": "#4f6f8f",
+    "gross": 0.78,
+    "x": 2.0,
+    "z": -1.7,
+    "ry": 0,
+    "weg": true
+   },
+   "kolya": {
+    "name": "Ко́ля",
+    "stimme": "weiblich",
+    "haar": "#a8743e",
+    "oben": "#5f9a6a",
+    "hose": "#4a6a94",
+    "gross": 0.68,
+    "x": 2.1,
+    "z": -2.35,
+    "ry": -2.4,
+    "weg": true
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "varenye",
+   "ru": "Кто съел мали́ну?",
+   "de": "Wer hat die Himbeermarmelade gegessen?",
+   "zeichen": "🍓",
+   "thema": "Omas Vorräte: wie viele Gläser?",
+   "szenen": [
+    {
+     "ru": "Зимо́й ба́бушка идёт в подва́л.",
+     "de": "Im Winter geht Oma in den Keller.",
+     "ort": {
+      "x": 2.2,
+      "z": -0.9,
+      "auf": {
+       "x": 4.2,
+       "y": 1.1,
+       "z": -1.65
+      }
+     },
+     "figuren": {
+      "babushka": {
+       "x": 3.75,
+       "z": -1.35,
+       "ry": -1.29
+      },
+      "dedushka": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "У неё там мно́го ба́нок.",
+     "de": "Sie hat dort viele Gläser.",
+     "blick": "stellazh",
+     "figuren": {
+      "babushka": {
+       "x": 1.2,
+       "z": -2.8,
+       "ry": 3.141592653589793
+      }
+     }
+    },
+    {
+     "ru": "Шесть ба́нок огурцо́в и мно́го варе́нья.",
+     "de": "Sechs Gläser Gurken und viel Marmelade.",
+     "blick": "ogurtsy"
+    },
+    {
+     "ru": "Но одно́й ба́нки мали́ны нет!",
+     "de": "Aber ein Glas Himbeeren fehlt!",
+     "blick": "varenye"
+    },
+    {
+     "ru": "На табуре́тке стои́т откры́тая ба́нка.",
+     "de": "Auf dem Hocker steht ein offenes Glas.",
+     "ort": {
+      "x": 2.1,
+      "z": -1.3,
+      "auf": {
+       "x": 1.3,
+       "y": 0.95,
+       "z": -2.95
+      }
+     },
+     "figuren": {
+      "babushka": {
+       "x": 1.0,
+       "z": -2.55,
+       "ry": 0.72
+      }
+     }
+    },
+    {
+     "ru": "Ря́дом лежи́т ло́жка.",
+     "de": "Daneben liegt ein Löffel.",
+     "ort": {
+      "x": 2.1,
+      "z": -1.3,
+      "auf": {
+       "x": 1.3,
+       "y": 0.95,
+       "z": -2.95
+      }
+     }
+    },
+    {
+     "ru": "Ко́ля, иди́ сюда́!",
+     "de": "Kolja, komm her!",
+     "wer": "babushka",
+     "figuren": {
+      "kolya": {
+       "x": 2.25,
+       "z": -2.5,
+       "ry": -1.9,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Э́то не я! Э́то Ба́рсик!",
+     "de": "Ich war's nicht! Das war Barsik!",
+     "wer": "kolya"
+    },
+    {
+     "ru": "Коты́ не едя́т варе́нье.",
+     "de": "Kater essen keine Marmelade.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "А почему́ у тебя́ нос кра́сный?",
+     "de": "Und warum ist deine Nase rot?",
+     "wer": "babushka"
+    },
+    {
+     "ru": "Ба́бушка, оно́ о́чень вку́сное!",
+     "de": "Oma, sie schmeckt so gut!",
+     "wer": "kolya"
+    },
+    {
+     "ru": "Ба́бушка берёт ещё одну́ ло́жку.",
+     "de": "Oma nimmt noch einen Löffel.",
+     "ort": {
+      "x": 2.1,
+      "z": -1.3,
+      "auf": {
+       "x": 1.3,
+       "y": 0.95,
+       "z": -2.95
+      }
+     },
+     "figuren": {
+      "babushka": {
+       "x": 1.0,
+       "z": -2.55,
+       "ry": 0.72
+      }
+     }
+    },
+    {
+     "ru": "Тепе́рь они́ едя́т варе́нье вме́сте.",
+     "de": "Jetzt essen sie die Marmelade zusammen.",
+     "ort": {
+      "x": 2.1,
+      "z": -1.3,
+      "auf": {
+       "x": 1.3,
+       "y": 0.95,
+       "z": -2.95
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Чего́ мно́го у ба́бушки?",
+     "de": "Wovon hat Oma viel?",
+     "richtig": {
+      "ru": "У неё мно́го ба́нок.",
+      "de": "Sie hat viele Gläser."
+     },
+     "falsch": [
+      {
+       "ru": "У неё мно́го книг.",
+       "de": "Sie hat viele Bücher.",
+       "hinweis": "Im Regal stehen keine Bücher. Denk an den zweiten Satz."
+      },
+      {
+       "ru": "У неё мно́го лыж.",
+       "de": "Sie hat viele Ski.",
+       "hinweis": "Ski stehen an der Wand, aber die Geschichte spricht davon nicht."
+      }
+     ]
+    },
+    {
+     "ru": "Что лежи́т ря́дом с ба́нкой?",
+     "de": "Was liegt neben dem Glas?",
+     "richtig": {
+      "ru": "Ря́дом лежи́т ло́жка.",
+      "de": "Daneben liegt ein Löffel."
+     },
+     "falsch": [
+      {
+       "ru": "Ря́дом лежи́т фона́рик.",
+       "de": "Daneben liegt eine Taschenlampe.",
+       "hinweis": "Die Taschenlampe liegt auf der Kartoffelkiste. Was braucht man zum Essen?"
+      },
+      {
+       "ru": "Ря́дом лежи́т ви́лка.",
+       "de": "Daneben liegt eine Gabel.",
+       "hinweis": "Marmelade isst man nicht mit der Gabel."
+      }
+     ]
+    },
+    {
+     "ru": "Кто съел мали́ну?",
+     "de": "Wer hat die Himbeeren gegessen?",
+     "richtig": {
+      "ru": "Её съел Ко́ля.",
+      "de": "Kolja hat sie gegessen."
+     },
+     "falsch": [
+      {
+       "ru": "Её съел Ба́рсик.",
+       "de": "Barsik hat sie gegessen.",
+       "hinweis": "Das behauptet Kolja. Oma glaubt es nicht."
+      },
+      {
+       "ru": "Её съел де́душка.",
+       "de": "Opa hat sie gegessen.",
+       "hinweis": "Der Opa kommt in dieser Geschichte nicht vor. Wer hat eine rote Nase?"
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лают ба́бушка и Ко́ля в конце́?",
+     "de": "Was machen Oma und Kolja am Ende?",
+     "richtig": {
+      "ru": "Они́ едя́т варе́нье вме́сте.",
+      "de": "Sie essen die Marmelade zusammen."
+     },
+     "falsch": [
+      {
+       "ru": "Они́ мо́ют ба́нку.",
+       "de": "Sie spülen das Glas.",
+       "hinweis": "Gewaschen wird nichts. Oma nimmt etwas in die Hand."
+      },
+      {
+       "ru": "Они́ иду́т спать.",
+       "de": "Sie gehen schlafen.",
+       "hinweis": "Davon steht nichts da. Lies den letzten Satz."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    6,
+    10,
+    13
+   ]
+  },
+  {
+   "id": "svet",
+   "ru": "Нет све́та!",
+   "de": "Stromausfall!",
+   "zeichen": "🕯️",
+   "thema": "Ohne Licht: нет + Genitiv",
+   "szenen": [
+    {
+     "ru": "Ве́чер. Ма́ша и па́па в подва́ле.",
+     "de": "Abend. Mascha und Papa sind im Keller.",
+     "licht": "abend",
+     "blick": "stiralnaya",
+     "figuren": {
+      "papa": {
+       "x": 2.2,
+       "z": -2.1,
+       "ry": -1.5707963267948966,
+       "weg": false
+      },
+      "masha": {
+       "x": 2.0,
+       "z": -1.4,
+       "ry": -1.2,
+       "weg": false
+      },
+      "babushka": {
+       "weg": true
+      },
+      "dedushka": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Стира́льная маши́на гро́мко гуди́т.",
+     "de": "Die Waschmaschine brummt laut.",
+     "blick": "stiralnaya"
+    },
+    {
+     "ru": "Вдруг — щёлк! Све́та нет.",
+     "de": "Plötzlich – klick! Kein Licht.",
+     "licht": "nacht",
+     "blick": "lampochka"
+    },
+    {
+     "ru": "Па́па, мне стра́шно!",
+     "de": "Papa, ich habe Angst!",
+     "wer": "masha"
+    },
+    {
+     "ru": "Не бо́йся, у нас есть фона́рик.",
+     "de": "Keine Angst, wir haben eine Taschenlampe.",
+     "wer": "papa",
+     "blick": "fonarik"
+    },
+    {
+     "ru": "Но в фона́рике нет батаре́йки.",
+     "de": "Aber in der Taschenlampe ist keine Batterie.",
+     "blick": "fonarik"
+    },
+    {
+     "ru": "Ма́ша берёт свечу́ и спи́чки.",
+     "de": "Mascha nimmt die Kerze und die Streichhölzer.",
+     "blick": "svecha",
+     "figuren": {
+      "masha": {
+       "x": 2.8,
+       "z": -2.9,
+       "ry": 2.8415926535897933,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Тепе́рь в подва́ле гори́т ма́ленький огонёк.",
+     "de": "Jetzt brennt im Keller ein kleines Licht.",
+     "licht": "abend",
+     "blick": "svecha"
+    },
+    {
+     "ru": "Па́па идёт к щитку́.",
+     "de": "Papa geht zum Sicherungskasten.",
+     "blick": "shchitok",
+     "figuren": {
+      "papa": {
+       "x": 2.55,
+       "z": -0.8,
+       "ry": 0,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Он нажима́ет кно́пку — и свет гори́т!",
+     "de": "Er drückt den Knopf – und das Licht brennt wieder!",
+     "licht": null,
+     "blick": "lampochka"
+    },
+    {
+     "ru": "Маши́на сно́ва рабо́тает.",
+     "de": "Die Maschine läuft wieder.",
+     "blick": "stiralnaya"
+    },
+    {
+     "ru": "Па́па, а мо́жно ещё раз в темноте́?",
+     "de": "Papa, geht das noch mal im Dunkeln?",
+     "wer": "masha"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что гуди́т в подва́ле?",
+     "de": "Was brummt im Keller?",
+     "richtig": {
+      "ru": "Гуди́т стира́льная маши́на.",
+      "de": "Die Waschmaschine brummt."
+     },
+     "falsch": [
+      {
+       "ru": "Гуди́т фона́рик.",
+       "de": "Die Taschenlampe brummt.",
+       "hinweis": "Eine Taschenlampe brummt nicht. Denk an den zweiten Satz."
+      },
+      {
+       "ru": "Гуди́т холоди́льник.",
+       "de": "Der Kühlschrank brummt.",
+       "hinweis": "Ein Kühlschrank kommt in der Geschichte nicht vor."
+      }
+     ]
+    },
+    {
+     "ru": "Чего́ нет в фона́рике?",
+     "de": "Was fehlt in der Taschenlampe?",
+     "richtig": {
+      "ru": "В фона́рике нет батаре́йки.",
+      "de": "In der Taschenlampe ist keine Batterie."
+     },
+     "falsch": [
+      {
+       "ru": "В фона́рике нет ла́мпочки.",
+       "de": "In der Taschenlampe ist keine Glühbirne.",
+       "hinweis": "Etwas anderes fehlt: das, was den Strom liefert."
+      },
+      {
+       "ru": "В фона́рике нет кно́пки.",
+       "de": "Die Taschenlampe hat keinen Knopf.",
+       "hinweis": "Den Knopf drückt Papa später am Sicherungskasten."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лает па́па, что́бы был свет?",
+     "de": "Was tut Papa, damit es wieder Licht gibt?",
+     "richtig": {
+      "ru": "Он нажима́ет кно́пку.",
+      "de": "Er drückt den Knopf."
+     },
+     "falsch": [
+      {
+       "ru": "Он зажига́ет свечу́.",
+       "de": "Er zündet die Kerze an.",
+       "hinweis": "Die Kerze nimmt Mascha. Papa geht zu dem grauen Kasten."
+      },
+      {
+       "ru": "Он меня́ет ла́мпочку.",
+       "de": "Er wechselt die Glühbirne.",
+       "hinweis": "Die Glühbirne ist in Ordnung. Schau, wohin Papa geht."
+      }
+     ]
+    },
+    {
+     "ru": "Чего́ хо́чет Ма́ша в конце́?",
+     "de": "Was möchte Mascha am Ende?",
+     "richtig": {
+      "ru": "Она́ хо́чет ещё раз в темноте́.",
+      "de": "Sie möchte es noch mal im Dunkeln."
+     },
+     "falsch": [
+      {
+       "ru": "Она́ хо́чет спать.",
+       "de": "Sie will schlafen.",
+       "hinweis": "Vom Schlafen ist nicht die Rede. Lies den letzten Satz."
+      },
+      {
+       "ru": "Она́ хо́чет есть.",
+       "de": "Sie will essen.",
+       "hinweis": "Essen kommt nicht vor. Die Dunkelheit hat ihr offenbar gefallen."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    3,
+    6,
+    7,
+    10,
+    12
+   ]
+  },
+  {
+   "id": "nosok",
+   "ru": "Оди́н носо́к",
+   "de": "Ein Socken",
+   "zeichen": "🧦",
+   "thema": "Suchen: один носо́к, три носка́",
+   "szenen": [
+    {
+     "ru": "Ма́ма ве́шает бельё на верёвку.",
+     "de": "Mama hängt Wäsche an die Leine.",
+     "blick": "veryovka",
+     "figuren": {
+      "mama": {
+       "x": 1.45,
+       "z": -2.0,
+       "ry": -1.5707963267948966,
+       "weg": false
+      },
+      "babushka": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Там три носка́, и все ра́зные!",
+     "de": "Da sind drei Socken, und alle verschieden!",
+     "blick": "noski"
+    },
+    {
+     "ru": "Где второ́й зелёный носо́к?",
+     "de": "Wo ist der zweite grüne Socken?",
+     "wer": "mama"
+    },
+    {
+     "ru": "В корзи́не его́ нет.",
+     "de": "Im Korb ist er nicht.",
+     "blick": "korzina",
+     "figuren": {
+      "mama": {
+       "x": 1.45,
+       "z": -1.65,
+       "ry": -1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "В стира́льной маши́не то́же нет.",
+     "de": "In der Waschmaschine ist er auch nicht.",
+     "blick": "stiralnaya",
+     "figuren": {
+      "mama": {
+       "x": 1.5,
+       "z": -2.3,
+       "ry": -1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Мо́жет быть, его́ унесла́ мышь?",
+     "de": "Vielleicht hat ihn die Maus weggeschleppt?",
+     "wer": "kolya",
+     "blick": "mysh",
+     "figuren": {
+      "kolya": {
+       "x": 2.2,
+       "z": -2.35,
+       "ry": -2.7,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Мышь не но́сит носки́!",
+     "de": "Eine Maus trägt keine Socken!",
+     "wer": "mama"
+    },
+    {
+     "ru": "Ба́рсик сиди́т на стира́льной маши́не и молчи́т.",
+     "de": "Barsik sitzt auf der Waschmaschine und schweigt.",
+     "blick": "kot"
+    },
+    {
+     "ru": "Де́душка стои́т у котла́.",
+     "de": "Opa steht beim Kessel.",
+     "ort": {
+      "x": 2.5,
+      "z": -1.5,
+      "auf": {
+       "x": 4.2,
+       "y": 1.1,
+       "z": -3.3
+      }
+     },
+     "figuren": {
+      "dedushka": {
+       "x": 3.75,
+       "z": -2.55,
+       "ry": -0.87
+      }
+     }
+    },
+    {
+     "ru": "Носо́к? Вот он, на трубе́!",
+     "de": "Der Socken? Da ist er, am Rohr!",
+     "wer": "dedushka",
+     "ort": {
+      "x": 3.0,
+      "z": -2.0,
+      "auf": {
+       "x": 4.2,
+       "y": 1.5,
+       "z": -3.6
+      },
+      "zeige": [
+       4.24,
+       1.4,
+       -4.0,
+       4.47,
+       1.77,
+       -3.76
+      ]
+     },
+     "figuren": {
+      "dedushka": {
+       "x": 4.05,
+       "z": -2.6,
+       "ry": -1.0
+      }
+     }
+    },
+    {
+     "ru": "Труба́ тепе́рь не ка́пает.",
+     "de": "Jetzt tropft das Rohr nicht mehr.",
+     "wer": "dedushka",
+     "ort": {
+      "x": 3.0,
+      "z": -2.0,
+      "auf": {
+       "x": 4.2,
+       "y": 1.5,
+       "z": -3.6
+      }
+     }
+    },
+    {
+     "ru": "Тогда́ пусть она́ но́сит и второ́й!",
+     "de": "Dann soll es doch auch den anderen tragen!",
+     "wer": "mama",
+     "ort": {
+      "x": 2.6,
+      "z": -1.0,
+      "auf": {
+       "x": 1.5,
+       "y": 1.15,
+       "z": -2.3
+      }
+     },
+     "figuren": {
+      "mama": {
+       "x": 1.5,
+       "z": -2.3,
+       "ry": 1.0,
+       "weg": false
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Ско́лько носко́в виси́т на верёвке?",
+     "de": "Wie viele Socken hängen an der Leine?",
+     "richtig": {
+      "ru": "Там три носка́.",
+      "de": "Dort hängen drei Socken."
+     },
+     "falsch": [
+      {
+       "ru": "Там пять носко́в.",
+       "de": "Dort hängen fünf Socken.",
+       "hinweis": "Zähl nach: Der zweite Satz nennt die Zahl."
+      },
+      {
+       "ru": "Там оди́н носо́к.",
+       "de": "Dort hängt ein Socken.",
+       "hinweis": "Einer fehlt, aber mehrere hängen dort."
+      }
+     ]
+    },
+    {
+     "ru": "Кто говори́т про мышь?",
+     "de": "Wer spricht von der Maus?",
+     "richtig": {
+      "ru": "Про мышь говори́т Ко́ля.",
+      "de": "Kolja spricht von der Maus."
+     },
+     "falsch": [
+      {
+       "ru": "Про мышь говори́т де́душка.",
+       "de": "Opa spricht von der Maus.",
+       "hinweis": "Der Opa erklärt etwas mit dem Rohr."
+      },
+      {
+       "ru": "Про мышь говори́т ба́бушка.",
+       "de": "Oma spricht von der Maus.",
+       "hinweis": "Oma ist nicht im Keller. Wer hat die Idee mit der Maus?"
+      }
+     ]
+    },
+    {
+     "ru": "Где зелёный носо́к?",
+     "de": "Wo ist der grüne Socken?",
+     "richtig": {
+      "ru": "Он на трубе́.",
+      "de": "Er ist am Rohr."
+     },
+     "falsch": [
+      {
+       "ru": "Он в корзи́не.",
+       "de": "Er ist im Korb.",
+       "hinweis": "Dort hat Mama gesucht: в корзи́не его́ нет."
+      },
+      {
+       "ru": "Он у мы́ши.",
+       "de": "Er ist bei der Maus.",
+       "hinweis": "Das war nur Koljas Vermutung."
+      }
+     ]
+    },
+    {
+     "ru": "Заче́м де́душке носо́к?",
+     "de": "Wozu braucht Opa den Socken?",
+     "richtig": {
+      "ru": "Что́бы труба́ не ка́пала.",
+      "de": "Damit das Rohr nicht tropft."
+     },
+     "falsch": [
+      {
+       "ru": "Что́бы мышь не мёрзла.",
+       "de": "Damit die Maus nicht friert.",
+       "hinweis": "Opa hat den Socken um etwas Metallisches gewickelt."
+      },
+      {
+       "ru": "Что́бы кот спал.",
+       "de": "Damit der Kater schläft.",
+       "hinweis": "Der Kater sitzt nur da und schweigt."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    6,
+    10,
+    12
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-stiralnaya": {
+    "ru": "стира́льная маши́на",
+    "de": "die Waschmaschine"
+   },
+   "ziel-u-banki": {
+    "ru": "ба́нки",
+    "de": "die Einmachgläser"
+   },
+   "ziel-u-ogurtsy": {
+    "ru": "огурцы́",
+    "de": "die Gurken"
+   },
+   "ziel-u-pomidory": {
+    "ru": "помидо́ры",
+    "de": "die Tomaten"
+   },
+   "ziel-u-varenye": {
+    "ru": "варе́нье",
+    "de": "die Marmelade"
+   },
+   "ziel-u-kartoshka": {
+    "ru": "карто́шка",
+    "de": "die Kartoffeln"
+   },
+   "ziel-u-vino": {
+    "ru": "вино́",
+    "de": "der Wein"
+   },
+   "ziel-u-stellazh": {
+    "ru": "стелла́ж",
+    "de": "das Regal"
+   },
+   "ziel-u-lyzhi": {
+    "ru": "лы́жи",
+    "de": "die Ski"
+   },
+   "ziel-u-sanki": {
+    "ru": "са́нки",
+    "de": "der Schlitten"
+   },
+   "ziel-u-lampochka": {
+    "ru": "ла́мпочка",
+    "de": "die Glühbirne"
+   },
+   "ziel-u-fonarik": {
+    "ru": "фона́рик",
+    "de": "die Taschenlampe"
+   },
+   "ziel-u-mysh": {
+    "ru": "мышь",
+    "de": "die Maus"
+   },
+   "ziel-u-instrumenty": {
+    "ru": "инструме́нты",
+    "de": "das Werkzeug"
+   },
+   "ziel-u-poroshok": {
+    "ru": "порошо́к",
+    "de": "das Waschpulver"
+   },
+   "ziel-u-korzina": {
+    "ru": "корзи́на",
+    "de": "der Wäschekorb"
+   },
+   "ziel-u-palki": {
+    "ru": "лы́жные па́лки",
+    "de": "die Skistöcke"
+   },
+   "ziel-u-shchitok": {
+    "ru": "щито́к",
+    "de": "der Sicherungskasten"
+   },
+   "ziel-u-meshok": {
+    "ru": "мешо́к",
+    "de": "der Sack"
+   },
+   "ziel-u-vedro": {
+    "ru": "ведро́",
+    "de": "der Eimer"
+   },
+   "ziel-u-myshelovka": {
+    "ru": "мышело́вка",
+    "de": "die Mausefalle"
+   },
+   "ziel-u-vyklyuchatel": {
+    "ru": "выключа́тель",
+    "de": "der Lichtschalter"
+   }
+  },
+  "zadaniya": {
+   "titel": "Vorräte holen",
+   "text": "Oma braucht Hilfe im Keller. Hör zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "podval01",
+     "ru": "Принеси́ ба́нку огурцо́в!",
+     "de": "Bring ein Glas Gurken!",
+     "ziel": "ziel-u-ogurtsy",
+     "hinweis": "огурцо́в ist der Genitiv von огурцы́. Die Gläser sind grün.",
+     "falsch": {
+      "ziel-u-pomidory": "Das sind Tomaten. Gesucht sind die grünen Gurken."
+     },
+     "danach": {
+      "ru": "Спаси́бо! Вку́сные огурцы́.",
+      "de": "Danke! Leckere Gurken."
+     }
+    },
+    {
+     "id": "podval02",
+     "ru": "Дай мне ба́нку помидо́ров.",
+     "de": "Gib mir ein Glas Tomaten.",
+     "ziel": "ziel-u-pomidory",
+     "hinweis": "Unten im Regal, rot.",
+     "falsch": {
+      "ziel-u-varenye": "Das ist Marmelade. помидо́ры sind Tomaten."
+     },
+     "danach": {
+      "ru": "Помидо́ры – э́то хорошо́!",
+      "de": "Tomaten – das ist gut!"
+     }
+    },
+    {
+     "id": "podval03",
+     "ru": "Где варе́нье? Принеси́ ба́нку мали́ны!",
+     "de": "Wo ist die Marmelade? Bring ein Glas Himbeeren!",
+     "ziel": "ziel-u-varenye",
+     "hinweis": "Die kleinen Gläser mit Stoffhäubchen.",
+     "falsch": {
+      "ziel-u-banki": "Diese Gläser sind leer. Gesucht ist die Marmelade."
+     },
+     "danach": {
+      "ru": "Ура́, бу́дет чай с мали́ной!",
+      "de": "Hurra, es gibt Tee mit Himbeeren!"
+     }
+    },
+    {
+     "id": "podval04",
+     "ru": "Набери́ карто́шки.",
+     "de": "Hol ein paar Kartoffeln.",
+     "ziel": "ziel-u-kartoshka",
+     "hinweis": "Sie liegen in der Holzkiste.",
+     "falsch": {
+      "ziel-u-meshok": "Im Sack ist Mehl. Die Kartoffeln liegen in der Kiste."
+     },
+     "danach": {
+      "ru": "Сего́дня жа́реная карто́шка!",
+      "de": "Heute gibt es Bratkartoffeln!"
+     }
+    },
+    {
+     "id": "podval05",
+     "ru": "Возьми́ буты́лку вина́.",
+     "de": "Nimm eine Flasche Wein.",
+     "ziel": "ziel-u-vino",
+     "hinweis": "Die Flaschen liegen im Holzgestell.",
+     "falsch": {
+      "ziel-u-banki": "Das sind Gläser. вино́ ist in Flaschen."
+     },
+     "danach": {
+      "ru": "Спаси́бо, э́то для госте́й.",
+      "de": "Danke, das ist für die Gäste."
+     }
+    },
+    {
+     "id": "podval06",
+     "ru": "Дай мне пусту́ю ба́нку.",
+     "de": "Gib mir ein leeres Glas.",
+     "ziel": "ziel-u-banki",
+     "hinweis": "пусто́й heißt leer. Die Gläser sind durchsichtig.",
+     "falsch": {
+      "ziel-u-ogurtsy": "Dort sind Gurken drin. Gesucht ist ein leeres Glas."
+     },
+     "danach": {
+      "ru": "Спаси́бо, положу́ туда́ грибы́.",
+      "de": "Danke, da kommen Pilze hinein."
+     }
+    },
+    {
+     "id": "podval07",
+     "ru": "Темно́! Где фона́рик?",
+     "de": "Es ist dunkel! Wo ist die Taschenlampe?",
+     "ziel": "ziel-u-fonarik",
+     "hinweis": "Sie liegt auf der Kartoffelkiste.",
+     "falsch": {
+      "ziel-u-lampochka": "ла́мпочка hängt an der Decke. Die Taschenlampe hält man in der Hand."
+     },
+     "danach": {
+      "ru": "Вот так лу́чше.",
+      "de": "So ist es besser."
+     }
+    },
+    {
+     "id": "podval08",
+     "ru": "Положи́ бельё в стира́льную маши́ну.",
+     "de": "Leg die Wäsche in die Waschmaschine.",
+     "ziel": "ziel-u-stiralnaya",
+     "hinweis": "в стира́льную маши́ну – Akkusativ, denn wohin?",
+     "falsch": {
+      "ziel-u-korzina": "Im Korb bleibt die Wäsche nur liegen. Gesucht ist die Maschine."
+     },
+     "danach": {
+      "ru": "Тепе́рь она́ стира́ет.",
+      "de": "Jetzt wäscht sie."
+     }
+    },
+    {
+     "id": "podval09",
+     "ru": "Насы́пь порошка́.",
+     "de": "Gib Waschpulver hinein.",
+     "ziel": "ziel-u-poroshok",
+     "hinweis": "Die blaue Packung auf der Maschine. порошка́ – Genitiv, denn ein bisschen davon.",
+     "falsch": {
+      "ziel-u-meshok": "Im Sack ist Mehl, nicht Waschpulver."
+     },
+     "danach": {
+      "ru": "Доста́точно, спаси́бо.",
+      "de": "Genug, danke."
+     }
+    },
+    {
+     "id": "podval10",
+     "ru": "Пойди́ к щитку́.",
+     "de": "Geh zum Sicherungskasten.",
+     "ziel": "ziel-u-shchitok",
+     "hinweis": "Der graue Kasten an der Wand neben der Tür.",
+     "falsch": {
+      "ziel-u-vyklyuchatel": "Das ist der Lichtschalter. щито́к ist der Kasten mit dem Blitzzeichen."
+     },
+     "danach": {
+      "ru": "Свет есть!",
+      "de": "Das Licht ist da!"
+     }
+    },
+    {
+     "id": "podval11",
+     "ru": "Возьми́ ведро́ воды́.",
+     "de": "Nimm den Eimer Wasser.",
+     "ziel": "ziel-u-vedro",
+     "hinweis": "Der Metalleimer steht auf dem Boden.",
+     "falsch": {
+      "ziel-u-korzina": "корзи́на ist der Korb. ведро́ ist aus Metall."
+     },
+     "danach": {
+      "ru": "Осторо́жно, пол мо́крый!",
+      "de": "Vorsicht, der Boden ist nass!"
+     }
+    },
+    {
+     "id": "podval12",
+     "ru": "За́втра снег! Где са́нки?",
+     "de": "Morgen schneit es! Wo ist der Schlitten?",
+     "ziel": "ziel-u-sanki",
+     "hinweis": "Er hängt an der Wand.",
+     "falsch": {
+      "ziel-u-lyzhi": "Das sind Ski. Auf са́нки sitzt man."
+     },
+     "danach": {
+      "ru": "Ура́, пойдём ката́ться!",
+      "de": "Hurra, wir gehen rodeln!"
+     }
+    },
+    {
+     "id": "podval13",
+     "ru": "Где на́ши лы́жи?",
+     "de": "Wo sind unsere Ski?",
+     "ziel": "ziel-u-lyzhi",
+     "hinweis": "Sie stehen an der Wand.",
+     "falsch": {
+      "ziel-u-sanki": "Das ist der Schlitten. лы́жи sind lang und schmal.",
+      "ziel-u-palki": "Das sind nur die Stöcke."
+     },
+     "danach": {
+      "ru": "Отли́чно, они́ гото́вы.",
+      "de": "Prima, sie sind fertig."
+     }
+    },
+    {
+     "id": "podval14",
+     "ru": "Пойма́й мышь! Где она́?",
+     "de": "Fang die Maus! Wo ist sie?",
+     "ziel": "ziel-u-mysh",
+     "hinweis": "Klein und grau, auf dem Boden.",
+     "falsch": {
+      "ziel-u-myshelovka": "Das ist die Falle. Die Maus ist schlauer."
+     },
+     "danach": {
+      "ru": "Убежа́ла…",
+      "de": "Weggerannt …"
+     }
+    },
+    {
+     "id": "podval15",
+     "ru": "Нужны́ инструме́нты. Где они́?",
+     "de": "Wir brauchen Werkzeug. Wo ist es?",
+     "ziel": "ziel-u-instrumenty",
+     "hinweis": "Im offenen Schrank.",
+     "falsch": {
+      "ziel-u-stellazh": "Im Regal stehen Vorräte. Werkzeug hängt im Schrank."
+     },
+     "danach": {
+      "ru": "Тепе́рь всё почи́ним.",
+      "de": "Jetzt reparieren wir alles."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "menge",
+   "titel": "Genitiv der Menge",
+   "zeichen": "🫙",
+   "art": "luecke",
+   "regel": "<p><b>Genitiv der Menge:</b> Nach Wörtern wie <b>мно́го, ма́ло, ско́лько, нет</b> und nach Behältern steht der Genitiv: <b>ба́нка варе́нья</b>, <b>мно́го карто́шки</b>, <b>нет вина́</b>.</p><table><tr><th>Zahl</th><th>Form</th><th>Beispiel</th></tr><tr><td>1</td><td>Nominativ</td><td><b>одна́ ба́нка</b></td></tr><tr><td>2, 3, 4</td><td>Genitiv Einzahl</td><td><b>две ба́нки</b></td></tr><tr><td>5 und mehr</td><td>Genitiv Mehrzahl</td><td><b>пять ба́нок</b></td></tr></table>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "Ба́бушка берёт ба́нку …",
+     "de": "Oma nimmt ein Glas Marmelade.",
+     "richtig": {
+      "text": "варе́нья",
+      "erkl": "ба́нка wovon? Genitiv: варе́нье → варе́нья.",
+      "de": "Oma nimmt ein Glas Marmelade."
+     },
+     "falsch": [
+      {
+       "text": "варе́нье",
+       "de": "Marmelade (Grundform)",
+       "hinweis": "Nach einem Behälter steht der Genitiv, nicht die Grundform."
+      },
+      {
+       "text": "варе́ньем",
+       "de": "mit Marmelade",
+       "hinweis": "Das ist der Instrumental. Gefragt ist „ein Glas wovon?“"
+      }
+     ],
+     "blick": "varenye"
+    },
+    {
+     "text": "На стеллаже́ пять …",
+     "de": "Im Regal sind fünf Gläser.",
+     "richtig": {
+      "text": "ба́нок",
+      "erkl": "Nach пять steht der Genitiv Mehrzahl: ба́нка → ба́нок.",
+      "de": "Im Regal sind fünf Gläser."
+     },
+     "falsch": [
+      {
+       "text": "ба́нки",
+       "de": "Gläser",
+       "hinweis": "ба́нки passt nach две, три, четы́ре. Bei пять: Genitiv Mehrzahl."
+      },
+      {
+       "text": "ба́нка",
+       "de": "Glas",
+       "hinweis": "Nach einer Zahl ab zwei steht nicht die Grundform."
+      }
+     ],
+     "blick": "stellazh"
+    },
+    {
+     "text": "В я́щике мно́го …",
+     "de": "In der Kiste sind viele Kartoffeln.",
+     "richtig": {
+      "text": "карто́шки",
+      "erkl": "Nach мно́го steht der Genitiv: карто́шка → карто́шки. Sie ist ein Sammelwort, nur Einzahl.",
+      "de": "In der Kiste sind viele Kartoffeln."
+     },
+     "falsch": [
+      {
+       "text": "карто́шка",
+       "de": "Kartoffeln (Grundform)",
+       "hinweis": "Nach мно́го nie die Grundform, sondern der Genitiv."
+      },
+      {
+       "text": "карто́шку",
+       "de": "Kartoffeln (Akkusativ)",
+       "hinweis": "Das ist der Akkusativ (ich nehme …). Nach мно́го steht der Genitiv."
+      }
+     ],
+     "blick": "kartoshka"
+    },
+    {
+     "text": "У нас нет …",
+     "de": "Wir haben keinen Wein.",
+     "richtig": {
+      "text": "вина́",
+      "erkl": "Nach нет steht der Genitiv: вино́ → вина́.",
+      "de": "Wir haben keinen Wein."
+     },
+     "falsch": [
+      {
+       "text": "вино́",
+       "de": "Wein (Grundform)",
+       "hinweis": "Nach нет steht der Genitiv."
+      },
+      {
+       "text": "вину́",
+       "de": "dem Wein (Dativ)",
+       "hinweis": "Das ist der Dativ. нет verlangt den Genitiv."
+      }
+     ],
+     "blick": "vino"
+    },
+    {
+     "text": "Две … огурцо́в, пожа́луйста.",
+     "de": "Zwei Gläser Gurken bitte.",
+     "richtig": {
+      "text": "ба́нки",
+      "erkl": "Nach две steht der Genitiv Einzahl: ба́нка → ба́нки.",
+      "de": "Zwei Gläser Gurken bitte."
+     },
+     "falsch": [
+      {
+       "text": "ба́нок",
+       "de": "Gläser (nach 5 und mehr)",
+       "hinweis": "ба́нок steht nach пять und mehr. Bei две: Genitiv Einzahl."
+      },
+      {
+       "text": "ба́нка",
+       "de": "Glas",
+       "hinweis": "Nach две steht nicht die Grundform."
+      }
+     ],
+     "blick": "ogurtsy"
+    },
+    {
+     "text": "Ско́лько тут …?",
+     "de": "Wie viele Kartons sind hier?",
+     "richtig": {
+      "text": "коро́бок",
+      "erkl": "Nach ско́лько steht der Genitiv Mehrzahl: коро́бка → коро́бок (ein о schiebt sich ein).",
+      "de": "Wie viele Kartons sind hier?"
+     },
+     "falsch": [
+      {
+       "text": "коро́бки",
+       "de": "Kartons",
+       "hinweis": "Nach ско́лько steht der Genitiv Mehrzahl, nicht der Nominativ Mehrzahl."
+      },
+      {
+       "text": "коро́бка",
+       "de": "Karton",
+       "hinweis": "Nach ско́лько steht nicht die Grundform."
+      }
+     ],
+     "blick": "korobki"
+    },
+    {
+     "text": "В ба́нке пять …",
+     "de": "Im Glas sind fünf Gurken.",
+     "richtig": {
+      "text": "огурцо́в",
+      "erkl": "Nach пять steht der Genitiv Mehrzahl: огуре́ц → огурцо́в (das е fällt aus).",
+      "de": "Im Glas sind fünf Gurken."
+     },
+     "falsch": [
+      {
+       "text": "огурцы́",
+       "de": "die Gurken",
+       "hinweis": "Nach пять steht der Genitiv Mehrzahl, nicht der Nominativ."
+      },
+      {
+       "text": "огурца́",
+       "de": "der Gurke (Genitiv Einzahl)",
+       "hinweis": "Genitiv Einzahl gilt nach 2, 3, 4. Bei пять: Mehrzahl."
+      }
+     ]
+    },
+    {
+     "text": "В фона́рике нет …",
+     "de": "In der Taschenlampe ist keine Batterie.",
+     "richtig": {
+      "text": "батаре́йки",
+      "erkl": "Nach нет steht der Genitiv: батаре́йка → батаре́йки.",
+      "de": "In der Taschenlampe ist keine Batterie."
+     },
+     "falsch": [
+      {
+       "text": "батаре́йка",
+       "de": "Batterie (Grundform)",
+       "hinweis": "Nach нет steht der Genitiv."
+      },
+      {
+       "text": "батаре́йку",
+       "de": "die Batterie (Akkusativ)",
+       "hinweis": "Der Akkusativ passt nach haben oder nehmen, nicht nach нет."
+      }
+     ],
+     "blick": "fonarik"
+    },
+    {
+     "text": "Здесь мешо́к …",
+     "de": "Hier ist ein Sack Mehl.",
+     "richtig": {
+      "text": "муки́",
+      "erkl": "Ein Sack wovon? Genitiv: мука́ → муки́.",
+      "de": "Hier ist ein Sack Mehl."
+     },
+     "falsch": [
+      {
+       "text": "мука́",
+       "de": "Mehl (Grundform)",
+       "hinweis": "Nach мешо́к steht der Genitiv."
+      },
+      {
+       "text": "му́ку",
+       "de": "Mehl (Akkusativ)",
+       "hinweis": "Akkusativ nach nehmen oder kaufen. Hier: Behälter + Genitiv."
+      }
+     ],
+     "blick": "meshok"
+    },
+    {
+     "text": "У нас ма́ло …",
+     "de": "Wir haben wenig Waschpulver.",
+     "richtig": {
+      "text": "порошка́",
+      "erkl": "Nach ма́ло steht der Genitiv: порошо́к → порошка́ (das о fällt aus).",
+      "de": "Wir haben wenig Waschpulver."
+     },
+     "falsch": [
+      {
+       "text": "порошо́к",
+       "de": "Waschpulver (Grundform)",
+       "hinweis": "Nach ма́ло nie die Grundform."
+      },
+      {
+       "text": "порошку́",
+       "de": "dem Waschpulver (Dativ)",
+       "hinweis": "Der Dativ passt nach к (zu). ма́ло verlangt den Genitiv."
+      }
+     ],
+     "blick": "poroshok"
+    }
+   ]
+  },
+  {
+   "id": "vorrat",
+   "titel": "Sätze aus dem Keller",
+   "zeichen": "🧩",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p>Baue den Satz. Nach <b>мно́го, ма́ло, нет, пять</b> und nach Behältern steht der <b>Genitiv</b>.</p>",
+   "aufgaben": [
+    {
+     "ru": "Ба́бушка берёт ба́нку огурцо́в.",
+     "de": "Oma nimmt ein Glas Gurken.",
+     "dazu": [
+      "огурцы́"
+     ],
+     "auch": [
+      "Ба́нку огурцо́в берёт ба́бушка."
+     ],
+     "erkl": "огурцо́в – Genitiv Mehrzahl, denn ein Glas wovon?"
+    },
+    {
+     "ru": "В подва́ле мно́го карто́шки.",
+     "de": "Im Keller sind viele Kartoffeln.",
+     "dazu": [
+      "карто́шка"
+     ],
+     "auch": [
+      "Мно́го карто́шки в подва́ле."
+     ],
+     "erkl": "карто́шки – Genitiv, denn nach мно́го."
+    },
+    {
+     "ru": "У нас нет вина́.",
+     "de": "Wir haben keinen Wein.",
+     "dazu": [
+      "вино́"
+     ],
+     "auch": [
+      "Вина́ у нас нет."
+     ],
+     "erkl": "вина́ – Genitiv, denn nach нет."
+    },
+    {
+     "ru": "На стеллаже́ пять ба́нок.",
+     "de": "Im Regal sind fünf Gläser.",
+     "dazu": [
+      "ба́нки"
+     ],
+     "auch": [
+      "Пять ба́нок на стеллаже́."
+     ],
+     "erkl": "ба́нок – Genitiv Mehrzahl, denn nach пять."
+    },
+    {
+     "ru": "Де́душка стои́т у котла́.",
+     "de": "Opa steht am Kessel.",
+     "dazu": [
+      "котёл"
+     ],
+     "auch": [
+      "У котла́ стои́т де́душка."
+     ],
+     "erkl": "у котла́ – Genitiv, denn у verlangt ihn."
+    },
+    {
+     "ru": "Две ба́нки варе́нья стоя́т здесь.",
+     "de": "Zwei Gläser Marmelade stehen hier.",
+     "dazu": [
+      "ба́нок"
+     ],
+     "auch": [
+      "Здесь стоя́т две ба́нки варе́нья."
+     ],
+     "erkl": "ба́нки – Genitiv Einzahl nach две; варе́нья – Genitiv."
+    },
+    {
+     "ru": "В фона́рике нет батаре́йки.",
+     "de": "In der Taschenlampe ist keine Batterie.",
+     "dazu": [
+      "батаре́йка"
+     ],
+     "auch": [
+      "Батаре́йки в фона́рике нет."
+     ],
+     "erkl": "батаре́йки – Genitiv, denn nach нет."
+    },
+    {
+     "ru": "Ко́ля ест ло́жку варе́нья.",
+     "de": "Kolja isst einen Löffel Marmelade.",
+     "dazu": [
+      "ло́жка"
+     ],
+     "namen": [
+      "Ко́ля"
+     ],
+     "auch": [
+      "Ло́жку варе́нья ест Ко́ля."
+     ],
+     "erkl": "ло́жку – Akkusativ, denn was? варе́нья – Genitiv, denn ein Löffel wovon?"
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Wovon und wie viel?",
+   "zeichen": "🧺",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Tippe links das russische und rechts das passende deutsche Wort an.</p>",
+   "aufgaben": [
+    {
+     "titel": "Gefäße",
+     "paare": [
+      [
+       "ба́нка",
+       "das Glas (zum Einmachen)"
+      ],
+      [
+       "буты́лка",
+       "die Flasche"
+      ],
+      [
+       "мешо́к",
+       "der Sack"
+      ],
+      [
+       "коро́бка",
+       "der Karton"
+      ],
+      [
+       "ведро́",
+       "der Eimer"
+      ],
+      [
+       "бо́чка",
+       "das Fass"
+      ]
+     ]
+    },
+    {
+     "titel": "Wie viel?",
+     "paare": [
+      [
+       "мно́го",
+       "viel"
+      ],
+      [
+       "ма́ло",
+       "wenig"
+      ],
+      [
+       "ско́лько",
+       "wie viel"
+      ],
+      [
+       "не́сколько",
+       "einige"
+      ],
+      [
+       "немно́го",
+       "ein bisschen"
+      ],
+      [
+       "доста́точно",
+       "genug"
+      ]
+     ]
+    },
+    {
+     "titel": "Zahlen mit Glas",
+     "paare": [
+      [
+       "одна́ ба́нка",
+       "ein Glas"
+      ],
+      [
+       "две ба́нки",
+       "zwei Gläser"
+      ],
+      [
+       "пять ба́нок",
+       "fünf Gläser"
+      ],
+      [
+       "мно́го ба́нок",
+       "viele Gläser"
+      ],
+      [
+       "нет ба́нок",
+       "keine Gläser"
+      ]
+     ]
+    },
+    {
+     "titel": "Im Keller",
+     "paare": [
+      [
+       "варе́нье",
+       "die Marmelade"
+      ],
+      [
+       "карто́шка",
+       "die Kartoffeln"
+      ],
+      [
+       "мука́",
+       "das Mehl"
+      ],
+      [
+       "капу́ста",
+       "der Kohl"
+      ],
+      [
+       "огуре́ц",
+       "die Gurke"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+  "titel": {
+    "ru": "Зри́тельный зал",
+    "de": "Zuschauerraum"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в зри́тельный зал.",
+  "satz_hin_de": "Ich gehe in den Zuschauerraum.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "spektakl",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Vor der Vorstellung",
+    "istoriya": "Lektionen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🩰",
+      "text": "Der Kronleuchter wird angezündet …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "bolshoi",
+      "zeichen": "🎭",
+      "ru": "В Большо́й теа́тр",
+      "de": "Foyer des Bolschoi-Theaters"
+    }
+  ],
+  "farbe": "#6e0a16",
+  "breite": 250
+}

@@ -377,5 +377,6 @@
     Gorod.bausteine.poryadok = { ziele: true, start: auftrag };
     Gorod.bausteine.produkty = { ziele: true, start: auftrag };     // Küche: Zutaten holen
     Gorod.bausteine.stol = { ziele: true, start: auftrag };         // Küche: Tisch decken
+    Gorod.bausteine.zadaniya = { ziele: true, start: auftrag };     // Zimmer des Wohnhauses: Aufträge im Raum (Ziele ziel-u-<wort>)
     Gorod.bausteine.utro = { ziele: true, start: auftrag };         // Bad: Morgenroutine (Ziele ziel-u-<wort>, drei feste Abläufe я/он/она)
 })();

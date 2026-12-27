@@ -193,18 +193,30 @@
             const f = stueckFlaeche[wort] = stueckFlaeche[wort] || flaechen.find(x => flaechenWort(x) === wort);
             if (f) stuecke.push({ f, box, lage: lage && lage.clone(), zurueck: lage && lage.clone().invert() }); else console.warn('raum3d: Einzelstück ohne Fläche:', wort);
         };
+        // Menschen: Der Quader ist nur die grobe Vorauswahl. box.genau() nennt den Körper – daneben zählt, was dahinter liegt.
+        const amKoerper = (box) => {
+            const g = box.genau && box.genau();
+            if (!g) return true;
+            const t = strahl.intersectObject(g, true)[0];
+            if (t) treffPunkt.copy(t.point);
+            return !!t;
+        };
         function einzelstueck(best, alle) {
             if (!stuecke.length || !best || !stueckFlaeche[flaechenWort(best)]) return null;
             let s = null, sd = Infinity;
             for (const x of stuecke) {
                 const r = x.zurueck ? eigenStrahl.copy(strahl.ray).applyMatrix4(x.zurueck) : strahl.ray;
-                if (!r.intersectBox(x.box, treffPunkt)) continue;
+                if (!r.intersectBox(x.box, treffPunkt) || !amKoerper(x.box)) continue;
                 if (x.lage) treffPunkt.applyMatrix4(x.lage);
                 const d = treffPunkt.distanceTo(strahl.ray.origin);
                 if (d < sd) { sd = d; s = x; }
             }
             // etwas anderes als Ware davor (Regalboden, Kiste, Mensch) verdeckt das Stück
             if (!s || alle.some(t => t.d < sd - 0.005 && !stueckFlaeche[flaechenWort(t.f)])) return null;
+            // Wasser unter Bodenhöhe (Kanal, Fluss): sonst gewänne der gedachte Boden davor – dann zählt die Klickfläche, die bis zum Rand reicht
+            if (strahl.ray.origin.y + strahl.ray.direction.y * sd < -0.05) {
+                for (const t of alle) if (t.d < sd && flaechenWort(t.f) === flaechenWort(s.f)) sd = t.d;
+            }
             return { f: s.f, d: sd };
         }
 
@@ -419,6 +431,8 @@
         }
         const winkelNah = (a, ziel) => { let d = (ziel - a) % (Math.PI * 2); if (d > Math.PI) d -= Math.PI * 2; if (d < -Math.PI) d += Math.PI * 2; return d; };
         // ort: { x, z, dreh?, neig? } oder { x, z, auf: Vector3 } (am Ziel dorthin schauen)
+        let tritte = 0;
+        const tritt = () => { const n = Math.floor(s.gang / 1.3); if (n !== tritte) { tritte = n; if (G.klang) G.klang.tritt(s.z); } };      // hörbare Schritte (Klangspur mit `schritte`)
         function geheZu(ort, sofort = false) {
             let dreh = ort.dreh, neig = ort.neig || 0;
             if (ort.auf) {
@@ -450,7 +464,7 @@
             const alle = [];
             for (const f of flaechen) {
                 if (f.ziel && (!zielModus || (zielMenge && !zielMenge.has(f.hs)))) continue;               // Ziele gibt es nur in Stufen, die sie verlangen
-                if (!strahl.ray.intersectBox(f.box, treffPunkt)) continue;
+                if (!strahl.ray.intersectBox(f.box, treffPunkt) || !amKoerper(f.box)) continue;
                 const d = treffPunkt.distanceTo(strahl.ray.origin);
                 if (f.ziel) { if (d < zd) { zd = d; zbest = f; } continue; }
                 alle.push({ f, d });
@@ -458,8 +472,12 @@
                 if (!f.hs && !f.name && f.frag === undefined && !f.statt && d < sd) sd = d;
             }
             // Ziele gehen allem anderen vor – nur eine Sperre davor (Wand, Tür, Möbel) verdeckt sie
-            if (zbest && zd <= sd) return { f: zbest, d: zd };
             const stueck = einzelstueck(best, alle);
+            if (zbest && stueck && plan.zielVomStueck) {        // Haus-Zimmer: Ziel ist das angetippte Ding selbst, nicht der grobe Quader davor
+                const id = 'ziel-u-' + flaechenWort(stueck.f).replace(/^hs-/, ''), f = flaechen.find(x => x.ziel && x.hs === id && (!zielMenge || zielMenge.has(id)));
+                if (f) return { f, d: stueck.d };
+            }
+            if (zbest && zd <= sd) return { f: zbest, d: zd };
             if (stueck && (stufe !== 'hoeren' || stueck.f.hs)) return stueck;
             // Durchsichtiges: das Wort dahinter geht vor (das Flugzeug hinter dem Fenster), in jeder Stufe
             if (best && best.durch) {
@@ -478,7 +496,7 @@
                     if (t.d > bd + 1 || t.d > wand + 0.12) break;
                     if (t.f.hs) return t;
                     if (!t.f.name) break;
-                    if (t.f.name.id === 'stena') wand = Math.min(wand, t.d);
+                    if (/^(stena|pereborka|peregorodka)/.test(t.f.name.id)) wand = Math.min(wand, t.d);
                 }
             }
             return best && { f: best, d: bd };
@@ -609,6 +627,22 @@
         }
         const wortVon = {};
         (inhalt.woerter || []).forEach(w => { wortVon[w.hotspot] = w; });
+        // Besteht ein Ding aus vielen Teilen (Treppe, Regal), gäbe ein Rahmen je Teil ein Drahtgewirr: Was sich berührt, bekommt einen
+        // gemeinsamen Rahmen; getrennte Stellen (zwei Regale) und Bewegliches behalten ihre eigenen.
+        function sammelRahmen(sp) {
+            const einzeln = sp.boxen.map(b => ({ box: b, teile: [b] }));
+            if (sp.beweglich || einzeln.length < 4) return einzeln;
+            const gruppen = [];
+            for (const q of einzeln) {
+                const neu = { box: q.box.clone(), teile: q.teile };
+                for (let i = gruppen.length - 1; i >= 0; i--) {
+                    if (!gruppen[i].teile.some(t => neu.teile.some(n => t.clone().expandByScalar(0.12).intersectsBox(n)))) continue;
+                    neu.box.union(gruppen[i].box); neu.teile = neu.teile.concat(gruppen[i].teile); gruppen.splice(i, 1);
+                }
+                gruppen.push(neu);
+            }
+            return gruppen;
+        }
         // opt.still: nicht von selbst hingehen (fuehreZu geht schon); opt.box: diese Fläche trägt den Pfeil
         function markiere(hs, klasse, dauer, opt = {}) {
             const sp = spots[hs];
@@ -616,7 +650,8 @@
             if (sp.ziel && (!zielModus || (zielMenge && !zielMenge.has(hs)))) return;     // inaktive Ziele gibt es nicht
             marken.filter(x => x.hs === hs && x.klasse === klasse).forEach(entferne);
             const gruppe = new THREE.Group();
-            sp.boxen.forEach((b, i) => gruppe.add(rahmenFuer(b, FARBEN[klasse] || FARBEN.gewaehlt, klasse === 'tipp' && (opt.box ? b === opt.box : i === 0))));
+            const pfeilAn = opt.box && sp.boxen.includes(opt.box) ? opt.box : sp.boxen[0];
+            sammelRahmen(sp).forEach(q => gruppe.add(rahmenFuer(q.box, FARBEN[klasse] || FARBEN.gewaehlt, klasse === 'tipp' && q.teile.includes(pfeilAn))));
             szene.add(gruppe);
             const mk = { hs, klasse, gruppe, zeit: 0 };
             marken.push(mk);
@@ -655,7 +690,10 @@
         // auch der Boden). Standplätze: der gemeldete (von), Wegpunkte, Abteilungen, Ringe um das Gesuchte –
         // genommen wird der beste, von dem ein Tipp auf die Stelle auch wirklich das Gesuchte trifft.
         const fuehrBoxen = {};
-        function fuehreZu(id) {
+        let reist = false;                                              // Ortswechsel vor dem Hinführen läuft noch (siehe angekommen)
+        function fuehreZu(id, schonDort) {
+            const erst = schonDort !== true && plan.vorFuehren && plan.vorFuehren(id);    // der Bauplan bringt den Besucher erst dorthin, wo es das gibt (Metrostation)
+            if (erst) { reist = true; erst.then(() => { if (!aus) fuehreZu(id, true); }).finally(() => { reist = false; }); return true; }
             const sp = spots[id];
             const boxen = sp ? sp.boxen : flaechen.filter(f => f.name && !f.hs && !f.ziel && f.name.id === id).map(f => f.box);
             const passt = (f) => sp ? (f.hs === id || f.statt === id || (!!f.auch && f.auch.includes(id))) : (!!f.name && f.name.id === id);
@@ -665,6 +703,14 @@
             const dazu = (x, z, bonus = 0) => { const q = { x, z, bonus }; schiebeRaus(q, RADIUS + 0.06); kand.push(q); };
             entmarkiere('tipp');
             frageZu(false);
+            const fest = (plan.ansicht || {})[String(id).replace(/^hs-/, '')];      // fester Aussichtspunkt: große Bauten sieht man nur von weitem
+            if (fest && boxen.length) {
+                geheZu(fest);
+                if (sp) { markiere(id, 'tipp', 0, { still: true }); return true; }
+                spots['~' + id] = { boxen: [boxen[0]], rahmen: boxen[0].clone() };
+                markiere('~' + id, 'tipp', 12000, { still: true });
+                return true;
+            }
             // wer dicht an einer Wand steht, steht für die Wegsuche schon „im“ verbreiterten Hindernis – ein paar
             // Zentimeter abrücken, sonst gilt von hier aus nichts als erreichbar
             schiebeRaus(s, RADIUS + 0.06);
@@ -711,7 +757,7 @@
                 const c = b.getCenter(new THREE.Vector3());
                 for (const r of [1.5, 2.4, 3.6]) for (let i = 0; i < 12; i++) dazu(c.x + Math.cos(i * Math.PI / 6) * r, c.z + Math.sin(i * Math.PI / 6) * r);
             });
-            const moegl = [], not = [];
+            const moegl = [], not = [], fern = [];             // fern: nur von weitem zu sehen (Turmstern, Kuppelfenster auf großen Plätzen)
             const gr = new THREE.Vector3();
             for (const box of boxen) {
                 box.getCenter(c); box.getSize(gr);
@@ -727,17 +773,18 @@
                         if (dh > 1) for (const w of [8, 16]) ziele.push(box.clampPoint(new THREE.Vector3(q.x + (c.x - q.x) / dh * w, c.y, q.z + (c.z - q.z) / dh * w), new THREE.Vector3()));
                         for (let i = 0; i < 4; i++) ziele.push(box.clampPoint(new THREE.Vector3(q.x + Math.cos(i * Math.PI / 2) * 10, c.y, q.z + Math.sin(i * Math.PI / 2) * 10), new THREE.Vector3()));
                     }
-                    else for (const f of [0.85, 0.15]) ziele.push(new THREE.Vector3(c.x, box.min.y + gr.y * f, c.z));     // halb Verdecktes: oben, unten
+                    else for (const f of [0.85, 0.15]) ziele[box.kopf && f > 0.5 ? 'unshift' : 'push'](new THREE.Vector3(c.x, box.min.y + gr.y * f, c.z));     // halb Verdecktes: oben, unten
                     auge.set(q.x, AUGE, q.z);
                     for (const ziel of ziele) {
                         ziel.lerp(c, 0.01);
                         const weit = auge.distanceTo(ziel), flach = Math.hypot(ziel.x - q.x, ziel.z - q.z);
-                        if (flach < 0.7 || weit > (gross ? 30 : 9) || Math.abs(Math.atan2(ziel.y - AUGE, flach)) > 1.12) continue;
+                        if (flach < 0.7 || weit > (gross ? 90 : 9) || Math.abs(Math.atan2(ziel.y - AUGE, flach)) > 1.12) continue;
                         strahl.set(auge, ziel.clone().sub(auge).normalize());
                         const t = treffer(), bo = t && bodenPunkt();
                         if (!t || (bo && bo.d < t.d)) continue;                // der Boden davor ginge beim Antippen vor
-                        const wert = Math.abs(Math.min(weit, 6) - 2.6) + 0.12 * Math.hypot(q.x - s.x, q.z - s.z) - q.bonus;
-                        if ((t.f.box === box || passt(t.f)) && t.d <= weit + 0.4) { moegl.push({ q, ziel, box, wert }); continue; }
+                        const wert = Math.abs(Math.min(weit, 6) - 2.6) + 0.12 * Math.hypot(q.x - s.x, q.z - s.z) - q.bonus + (box.nebensache ? 1.2 : 0);      // Beine: lieber ins Gesicht schauen
+                        if ((t.f.box === box || passt(t.f)) && t.d <= weit + 0.4) { (weit > 30 ? fern : moegl).push({ q, ziel, box, wert }); continue; }
+                        if (weit > 30) continue;
                         // Liegt das Gesuchte bündig in einer Wand (Steckdose), trifft der Strahl zur Mitte die Wand zuerst –
                         // solche Plätze zählen, wenn es sonst keinen gibt; ebenso zur Not der nächste Platz überhaupt
                         const db = strahl.ray.intersectBox(box, treffPunkt) ? treffPunkt.distanceTo(auge) : Infinity;
@@ -764,7 +811,7 @@
                 }
                 return null;
             };
-            const m = moegl.find(x => erreichbar(x.q)) || faecher() || not.find(x => erreichbar(x.q));
+            const m = moegl.find(x => erreichbar(x.q)) || fern.sort((a, b) => a.wert - b.wert).find(x => erreichbar(x.q)) || faecher() || not.find(x => erreichbar(x.q));
             if (!m) return false;
             geheZu({ x: m.q.x, z: m.q.z, auf: m.ziel });
             if (sp) { markiere(id, 'tipp', 0, { still: true, box: m.box }); return true; }
@@ -811,7 +858,12 @@
                 const p = aufSchirm(blase.punkt, b, h);
                 let x = p.vorn ? p.x : (p.x < b / 2 ? b * 0.94 : b * 0.06);
                 x = Math.max(b * 0.06, Math.min(b * 0.94, x));
-                const y = Math.max(h * 0.26, Math.min(h * 0.86, p.vorn ? p.y : h * 0.5));
+                // nie über den oberen Rand: lange Sätze brauchen mehr Platz als das feste Viertel, sonst fehlt die erste Zeile
+                const oben = Math.min(h * 0.8, Math.max(h * 0.26, (blase.el.offsetHeight || 0) + 22));
+                // … und nicht in den deutschen Untertitel der Geschichten hinein
+                const ut = huelle.querySelector('.ge-titel') || (huelle.parentElement && huelle.parentElement.querySelector('.ge-titel'));
+                const unten = ut && !ut.hidden && ut.offsetHeight ? Math.min(h * 0.86, ut.offsetTop - 16) : h * 0.86;
+                const y = Math.max(oben, Math.min(unten, p.vorn ? p.y : h * 0.5));
                 blase.el.style.left = x.toFixed(1) + 'px';
                 blase.el.style.top = y.toFixed(1) + 'px';
                 blase.el.classList.toggle('links', x > b * 0.52);
@@ -985,7 +1037,7 @@
                 s.dreh += drehen * dt * 2.1;
                 const v = vor * (tasten.has('renn') ? 4.6 : 2.4) * dt;
                 s.x -= Math.sin(s.dreh) * v; s.z -= Math.cos(s.dreh) * v;
-                s.gang += Math.abs(v);
+                s.gang += Math.abs(v); tritt();
                 if (vor) s.neig *= Math.pow(0.2, dt);         // beim Gehen hebt sich der Blick wieder
                 schiebeRaus();
                 bewegt = true;
@@ -998,7 +1050,7 @@
                     s.x = p.x; s.z = p.z; weg.punkte.shift();
                     if (!weg.punkte.length) { if (weg.dreh !== undefined) blickZiel = { dreh: weg.dreh, neig: weg.neig }; weg = null; }
                 } else {
-                    s.x += dx / l * tempo; s.z += dz / l * tempo; s.gang += tempo;
+                    s.x += dx / l * tempo; s.z += dz / l * tempo; s.gang += tempo; tritt();
                     // in Gehrichtung schauen; kurz vor dem Ziel schon zum Ziel drehen
                     const zielDreh = letzter && weg.dreh !== undefined && l < 1.3 ? weg.dreh : Math.atan2(-dx, -dz);
                     s.dreh += winkelNah(s.dreh, zielDreh) * Math.min(1, dt * 5);
@@ -1058,6 +1110,12 @@
             beiKlick: null,
             beiName: null,           // (name, istBoden) – Drumherum wurde angetippt; 'still' = die Stufe sagt es selbst an
             markiere, entmarkiere,
+            // Rahmen mit Pfeil um genau diese Stelle [x1, y1, z1, x2, y2, z2] – eins von mehreren gleichen Dingen (Porträt Puschkins)
+            zeigeStelle(q, dauer = 12000) {
+                const b = new THREE.Box3(new THREE.Vector3(q[0], q[1], q[2]), new THREE.Vector3(q[3], q[4], q[5]));
+                spots['~stelle'] = { boxen: [b], rahmen: b };
+                markiere('~stelle', 'tipp', dauer, { still: true });
+            },
             // Auftrags-Stufe schaltet nur ihre Ziele ein (ids); alle anderen Ziele existieren dann nicht
             zieleSetzen(ids) { zielMenge = ids ? new Set(ids) : null; marken.slice().forEach(mk => { if (spots[mk.hs].ziel) entferne(mk); }); fordere(); },
             // Stufe beginnt: Antippen ein/aus, Standplatz der Stufe
@@ -1089,7 +1147,7 @@
             // Wartet, bis der Weg zu Ende ist (oder der Nutzer selbst steuert); nach `hoechstens` Sekunden steht man einfach dort
             async angekommen(ort, hoechstens = 7) {
                 const bis = performance.now() + hoechstens * 1000;
-                while (!aus && weg && performance.now() < bis) await new Promise(r => setTimeout(r, 60));
+                while (!aus && (weg || reist) && performance.now() < bis) await new Promise(r => setTimeout(r, 60));
                 if (!aus && weg && ort) geheZu(ort, true);
             },
             fuehreZu,
@@ -1126,6 +1184,17 @@
                 return erg;
             },
             // Was träfe ein Tipp an dieser Bildstelle (−1 … 1)? Für die Raster-Prüfung „kein Tipp ins Leere“
+            // Prüfwerkzeug: echte Bildzeit in ms – nach jedem Bild wird auf die Grafikkarte gewartet
+            messen(n = 40) {
+                const gl = renderer.getContext(), px = new Uint8Array(4), w = [];
+                for (let i = 0; i < n + 6; i++) {
+                    const t = performance.now();
+                    if (spiegel && guete < 2) zeichneSpiegel();
+                    renderer.render(szene, kamera); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, px);
+                    if (i >= 6) w.push(performance.now() - t);
+                }
+                return { mittel: w.reduce((x, y) => x + y, 0) / n, max: Math.max(...w) };
+            },
             tippTest(nx, ny) {
                 zeiger.set(nx, ny); strahl.setFromCamera(zeiger, kamera);
                 const t = treffer(), b = bodenPunkt();

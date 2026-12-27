@@ -1,0 +1,2012 @@
+{
+ "entdecken_hinweis": "Schau dich in Andrejs Arbeitszimmer um. Tippe alles an: Jedes Ding hat einen Namen.",
+ "woerter": [
+  {
+   "id": "knizhny_shkaf",
+   "ru": "кни́жный шкаф",
+   "de": "der Bücherschrank",
+   "genus": "m",
+   "hotspot": "hs-knizhny_shkaf",
+   "satz": "Кни́ги стоя́т в кни́жном шкафу́.",
+   "satz_de": "Die Bücher stehen im Bücherschrank.",
+   "hinweis": "в кни́жном шкафу́ – Präpositiv, denn wo? Adjektiv -ом, шкаф mit Sonderendung -у́."
+  },
+  {
+   "id": "pismenny_stol",
+   "ru": "пи́сьменный стол",
+   "de": "der Schreibtisch",
+   "genus": "m",
+   "hotspot": "hs-pismenny_stol",
+   "satz": "Андре́й сиди́т за пи́сьменным столо́м.",
+   "satz_de": "Andrej sitzt am Schreibtisch.",
+   "hinweis": "за пи́сьменным столо́м – Instrumental, denn за (hinter, am) bei „wo?“. Adjektiv -ым, Hauptwort -о́м."
+  },
+  {
+   "id": "kompyuter",
+   "ru": "компью́тер",
+   "de": "der Computer",
+   "genus": "m",
+   "hotspot": "hs-kompyuter",
+   "satz": "Андре́й рабо́тает за компью́тером.",
+   "satz_de": "Andrej arbeitet am Computer.",
+   "hinweis": "за компью́тером – Instrumental, denn за bei „wo?“. Endung -ом."
+  },
+  {
+   "id": "printer",
+   "ru": "при́нтер",
+   "de": "der Drucker",
+   "genus": "m",
+   "hotspot": "hs-printer",
+   "satz": "Я печа́таю докуме́нт на при́нтере.",
+   "satz_de": "Ich drucke das Dokument mit dem Drucker.",
+   "hinweis": "на при́нтере – Präpositiv: Bei Geräten, „auf“ denen etwas entsteht, sagt man на + Präpositiv. Endung -е."
+  },
+  {
+   "id": "telefon",
+   "ru": "телефо́н",
+   "de": "das Telefon",
+   "genus": "m",
+   "hotspot": "hs-telefon",
+   "satz": "Па́па говори́т по телефо́ну.",
+   "satz_de": "Papa telefoniert.",
+   "hinweis": "по телефо́ну – по + Dativ: telefonieren heißt говори́ть по телефо́ну. Endung -у."
+  },
+  {
+   "id": "globus",
+   "ru": "гло́бус",
+   "de": "der Globus",
+   "genus": "m",
+   "hotspot": "hs-globus",
+   "satz": "Де́душка интересу́ется гло́бусом.",
+   "satz_de": "Opa interessiert sich für den Globus.",
+   "hinweis": "гло́бусом – Instrumental, denn интересова́ться (sich interessieren) verlangt ihn: wofür? Endung -ом."
+  },
+  {
+   "id": "kreslo",
+   "ru": "кре́сло",
+   "de": "der Sessel",
+   "genus": "n",
+   "hotspot": "hs-kreslo",
+   "satz": "Де́душка сиди́т в кре́сле.",
+   "satz_de": "Opa sitzt im Sessel.",
+   "hinweis": "в кре́сле – Präpositiv, denn wo? Endung -о → -е."
+  },
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die (Schreibtisch-)Lampe",
+   "genus": "f",
+   "hotspot": "hs-lampa",
+   "satz": "Ла́мпа све́тит на стол.",
+   "satz_de": "Die Lampe leuchtet auf den Tisch.",
+   "hinweis": "на стол – Akkusativ, denn wohin (leuchtet sie)? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "ruchka",
+   "ru": "ру́чка",
+   "de": "der Kugelschreiber",
+   "genus": "f",
+   "hotspot": "hs-ruchka",
+   "satz": "Андре́й пи́шет ру́чкой.",
+   "satz_de": "Andrej schreibt mit dem Kuli.",
+   "hinweis": "ру́чкой – Instrumental, denn womit? Endung -а → -ой, ohne Präposition."
+  },
+  {
+   "id": "dokument",
+   "ru": "догово́р",
+   "de": "der Vertrag",
+   "genus": "m",
+   "hotspot": "hs-dokument",
+   "satz": "Андре́й подпи́сывает догово́р.",
+   "satz_de": "Andrej unterschreibt den Vertrag.",
+   "hinweis": "догово́р – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "shakhmaty",
+   "ru": "ша́хматы",
+   "de": "das Schachspiel",
+   "genus": "pl",
+   "hotspot": "hs-shakhmaty",
+   "satz": "Мы игра́ем в ша́хматы.",
+   "satz_de": "Wir spielen Schach.",
+   "hinweis": "в ша́хматы – Akkusativ (Mehrzahl), denn игра́ть в nennt das Spiel. ша́хматы gibt es nur in der Mehrzahl."
+  },
+  {
+   "id": "karta",
+   "ru": "ка́рта",
+   "de": "die Landkarte",
+   "genus": "f",
+   "hotspot": "hs-karta",
+   "satz": "Де́душка пока́зывает Каза́нь на ка́рте.",
+   "satz_de": "Opa zeigt Kasan auf der Karte.",
+   "hinweis": "на ка́рте – Präpositiv, denn wo? Endung -а → -е. Каза́нь – Akkusativ, denn was zeigt er?"
+  },
+  {
+   "id": "papka",
+   "ru": "па́пка",
+   "de": "der Ordner",
+   "genus": "f",
+   "hotspot": "hs-papka",
+   "satz": "Догово́р лежи́т в па́пке.",
+   "satz_de": "Der Vertrag liegt im Ordner.",
+   "hinweis": "в па́пке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "klaviatura",
+   "ru": "клавиату́ра",
+   "de": "die Tastatur",
+   "genus": "f",
+   "hotspot": "hs-klaviatura",
+   "satz": "Андре́й печа́тает на клавиату́ре.",
+   "satz_de": "Andrej tippt auf der Tastatur.",
+   "hinweis": "на клавиату́ре – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "podstakannik",
+   "ru": "подстака́нник",
+   "de": "der Teeglashalter (mit Tee im Glas)",
+   "genus": "m",
+   "hotspot": "hs-podstakannik",
+   "satz": "Чай в подстака́ннике о́чень горя́чий.",
+   "satz_de": "Der Tee im Glashalter ist sehr heiß.",
+   "hinweis": "в подстака́ннике – Präpositiv, denn wo? под + стака́н: „unter dem Glas“."
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "hotspot": "hs-chasy",
+   "satz": "Часы́ стоя́т на по́лке.",
+   "satz_de": "Die Uhr steht im Regal.",
+   "hinweis": "часы́ gibt es als Uhr nur in der Mehrzahl, deshalb стоя́т. на по́лке – Präpositiv, denn wo?"
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "mysh",
+   "ru": "мышь",
+   "de": "die Maus (am Computer)",
+   "genus": "f",
+   "satz": "Мышь лежи́т на ко́врике.",
+   "satz_de": "Die Maus liegt auf dem Mauspad.",
+   "hinweis": "на ко́врике – Präpositiv, denn wo? мышь ist weiblich (Wörter auf -ь)."
+  },
+  {
+   "id": "stul",
+   "ru": "стул",
+   "de": "der (Büro-)Stuhl",
+   "genus": "m",
+   "satz": "Андре́й кру́тится на сту́ле.",
+   "satz_de": "Andrej dreht sich auf dem Stuhl.",
+   "hinweis": "на сту́ле – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "stolik",
+   "ru": "сто́лик",
+   "de": "das Tischchen",
+   "genus": "m",
+   "satz": "Ша́хматы стоя́т на сто́лике.",
+   "satz_de": "Das Schach steht auf dem Tischchen.",
+   "hinweis": "на сто́лике – Präpositiv, denn wo? -ик macht klein: стол → сто́лик."
+  },
+  {
+   "id": "taburet",
+   "ru": "табуре́тка",
+   "de": "der Hocker",
+   "genus": "f",
+   "satz": "Андре́й сади́тся на табуре́тку.",
+   "satz_de": "Andrej setzt sich auf den Hocker.",
+   "hinweis": "на табуре́тку – Akkusativ, denn wohin? Endung -а → -у."
+  },
+  {
+   "id": "pled",
+   "ru": "плед",
+   "de": "die Wolldecke",
+   "genus": "m",
+   "satz": "Плед лежи́т на кре́сле.",
+   "satz_de": "Die Wolldecke liegt auf dem Sessel.",
+   "hinweis": "на кре́сле – Präpositiv, denn wo? Endung -о → -е."
+  },
+  {
+   "id": "torsher",
+   "ru": "торше́р",
+   "de": "die Stehlampe",
+   "genus": "m",
+   "satz": "Торше́р стои́т за кре́слом.",
+   "satz_de": "Die Stehlampe steht hinter dem Sessel.",
+   "hinweis": "за кре́слом – Instrumental, denn за (hinter) bei „wo?“. Endung -ом."
+  },
+  {
+   "id": "knigi",
+   "ru": "кни́ги",
+   "de": "die Bücher",
+   "genus": "pl",
+   "satz": "Па́па интересу́ется кни́гами по исто́рии.",
+   "satz_de": "Papa interessiert sich für Geschichtsbücher.",
+   "hinweis": "кни́гами – Instrumental Mehrzahl, denn интересова́ться чем? Endung -ами."
+  },
+  {
+   "id": "fotografiya",
+   "ru": "фотогра́фия",
+   "de": "das Foto",
+   "genus": "f",
+   "satz": "На фотогра́фии вся семья́.",
+   "satz_de": "Auf dem Foto ist die ganze Familie.",
+   "hinweis": "на фотогра́фии – Präpositiv, denn wo? Wörter auf -ия bekommen -ии."
+  },
+  {
+   "id": "korablik",
+   "ru": "кора́блик",
+   "de": "das Schiffsmodell, das Schiffchen",
+   "genus": "m",
+   "satz": "Па́па лю́бит свой кора́блик.",
+   "satz_de": "Papa liebt sein Schiffchen.",
+   "hinweis": "свой кора́блик – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "korobka",
+   "ru": "коро́бка",
+   "de": "die Schachtel, die Kiste",
+   "genus": "f",
+   "satz": "В коро́бке ста́рые пи́сьма.",
+   "satz_de": "In der Kiste sind alte Briefe.",
+   "hinweis": "в коро́бке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "vaza",
+   "ru": "ва́за",
+   "de": "die Vase",
+   "genus": "f",
+   "satz": "Ва́за стои́т на шкафу́.",
+   "satz_de": "Die Vase steht auf dem Schrank.",
+   "hinweis": "на шкафу́ – Präpositiv, denn wo? Sonderendung -у́."
+  },
+  {
+   "id": "tsvetok",
+   "ru": "цвето́к",
+   "de": "die (Zimmer-)Pflanze, die Blume",
+   "genus": "m",
+   "satz": "Ве́ра полива́ет цвето́к водо́й.",
+   "satz_de": "Wera gießt die Pflanze mit Wasser.",
+   "hinweis": "цвето́к – Akkusativ, denn was? водо́й – Instrumental, denn womit?"
+  },
+  {
+   "id": "tumbochka",
+   "ru": "ту́мбочка",
+   "de": "das Schränkchen",
+   "genus": "f",
+   "satz": "При́нтер стои́т на ту́мбочке.",
+   "satz_de": "Der Drucker steht auf dem Schränkchen.",
+   "hinweis": "на ту́мбочке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "bumaga",
+   "ru": "бума́га",
+   "de": "das Papier",
+   "genus": "f",
+   "satz": "Бума́га для при́нтера ко́нчилась.",
+   "satz_de": "Das Druckerpapier ist alle.",
+   "hinweis": "для при́нтера – Genitiv, denn для (für) verlangt ihn: при́нтер → при́нтера."
+  },
+  {
+   "id": "diplom",
+   "ru": "дипло́м",
+   "de": "das Diplom",
+   "genus": "m",
+   "satz": "Па́па горди́тся свои́м дипло́мом.",
+   "satz_de": "Papa ist stolz auf sein Diplom.",
+   "hinweis": "свои́м дипло́мом – Instrumental, denn горди́ться (stolz sein) verlangt ihn: worauf?"
+  },
+  {
+   "id": "kalendar",
+   "ru": "календа́рь",
+   "de": "der Kalender",
+   "genus": "m",
+   "satz": "На календаре́ март.",
+   "satz_de": "Auf dem Kalender ist März.",
+   "hinweis": "на календаре́ – Präpositiv, denn wo? Endung -е́. Monatsnamen schreibt man klein."
+  },
+  {
+   "id": "korzina",
+   "ru": "корзи́на",
+   "de": "der Papierkorb",
+   "genus": "f",
+   "satz": "Па́па броса́ет бума́гу в корзи́ну.",
+   "satz_de": "Papa wirft das Papier in den Korb.",
+   "hinweis": "в корзи́ну – Akkusativ, denn wohin? Endung -а → -у."
+  },
+  {
+   "id": "kot",
+   "ru": "кот",
+   "de": "der Kater",
+   "genus": "m",
+   "satz": "Кота́ зову́т Ба́рсик.",
+   "satz_de": "Der Kater heißt Barsik.",
+   "hinweis": "кота́ – Akkusativ, denn wen (nennt man so)? Lebewesen: wie im Genitiv."
+  },
+  {
+   "id": "kovyor",
+   "ru": "ковёр",
+   "de": "der Teppich",
+   "genus": "m",
+   "satz": "Ковёр лежи́т посереди́не ко́мнаты.",
+   "satz_de": "Der Teppich liegt mitten im Zimmer.",
+   "hinweis": "посереди́не ко́мнаты – Genitiv, denn посереди́не (in der Mitte) verlangt ihn."
+  },
+  {
+   "id": "lyustra",
+   "ru": "лю́стра",
+   "de": "die Deckenlampe",
+   "genus": "f",
+   "satz": "Лю́стра виси́т над ковро́м.",
+   "satz_de": "Die Lampe hängt über dem Teppich.",
+   "hinweis": "над ковро́м – Instrumental, denn над (über) verlangt ihn."
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "Ка́рта виси́т на стене́.",
+   "satz_de": "Die Karte hängt an der Wand.",
+   "hinweis": "на стене́ – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (oben)",
+   "genus": "m",
+   "satz": "Ла́мпа виси́т под потолко́м.",
+   "satz_de": "Die Lampe hängt unter der Decke.",
+   "hinweis": "под потолко́м – Instrumental, denn под bei „wo?“. Das о fällt aus: потоло́к → потолко́м."
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Fußboden",
+   "genus": "m",
+   "satz": "Бума́жка лежи́т на полу́.",
+   "satz_de": "Ein Zettel liegt auf dem Boden.",
+   "hinweis": "на полу́ – Präpositiv, denn wo? Sonderendung -у́."
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Пли́нтус тёмный.",
+   "satz_de": "Die Fußleiste ist dunkel.",
+   "hinweis": "männlich: тёмный пли́нтус."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "Стол стои́т пе́ред окно́м.",
+   "satz_de": "Der Tisch steht vor dem Fenster.",
+   "hinweis": "пе́ред окно́м – Instrumental, denn пе́ред (vor) verlangt ihn: окно́ → окно́м."
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "Подоко́нник широ́кий.",
+   "satz_de": "Die Fensterbank ist breit.",
+   "hinweis": "männlich: широ́кий подоко́нник."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Закро́й, пожа́луйста, дверь.",
+   "satz_de": "Mach bitte die Tür zu.",
+   "hinweis": "дверь – Akkusativ, denn was? Weiblich auf -ь: unverändert."
+  },
+  {
+   "id": "batareya",
+   "ru": "батаре́я",
+   "de": "der Heizkörper",
+   "genus": "f",
+   "satz": "Кот спит у батаре́и.",
+   "satz_de": "Der Kater schläft an der Heizung.",
+   "hinweis": "у батаре́и – Genitiv, denn у (bei, an) verlangt ihn. Endung -я → -и."
+  },
+  {
+   "id": "karniz",
+   "ru": "карни́з",
+   "de": "die Gardinenstange",
+   "genus": "m",
+   "satz": "Што́ры вися́т на карни́зе.",
+   "satz_de": "Die Vorhänge hängen an der Stange.",
+   "hinweis": "на карни́зе – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "shtory",
+   "ru": "што́ры",
+   "de": "die Vorhänge",
+   "genus": "pl",
+   "satz": "Андре́й задёргивает што́ры.",
+   "satz_de": "Andrej zieht die Vorhänge zu.",
+   "hinweis": "што́ры – Akkusativ Mehrzahl, denn was? Unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель у две́ри.",
+   "satz_de": "Der Lichtschalter ist an der Tür.",
+   "hinweis": "у две́ри – Genitiv, denn у verlangt ihn: дверь → две́ри."
+  },
+  {
+   "id": "rozetka",
+   "ru": "розе́тка",
+   "de": "die Steckdose",
+   "genus": "f",
+   "satz": "При́нтер включён в розе́тку.",
+   "satz_de": "Der Drucker steckt in der Steckdose.",
+   "hinweis": "в розе́тку – Akkusativ, denn wohin (eingesteckt)? Endung -а → -у."
+  },
+  {
+   "id": "papa",
+   "ru": "па́па",
+   "de": "der Papa",
+   "genus": "m",
+   "satz": "Па́па рабо́тает инжене́ром.",
+   "satz_de": "Papa arbeitet als Ingenieur.",
+   "hinweis": "инжене́ром – Instrumental, denn рабо́тать кем? (als was?) Endung -ом."
+  }
+ ],
+ "raum": {
+  "helligkeit": 1.5,
+  "start": {
+   "x": 0.95,
+   "z": -0.55,
+   "dreh": -0.6,
+   "neig": -0.22
+  },
+  "orte": [
+   {
+    "x": 0.95,
+    "z": -0.55,
+    "dreh": -0.6,
+    "neig": -0.22,
+    "ru": "Весь кабине́т",
+    "de": "ganzes Zimmer"
+   },
+   {
+    "x": 2.45,
+    "z": -2.3,
+    "dreh": -1.5707963267948966,
+    "neig": -0.3,
+    "ru": "Пи́сьменный стол",
+    "de": "Schreibtisch"
+   },
+   {
+    "x": 1.6,
+    "z": -1.7,
+    "dreh": 0,
+    "neig": -0.02,
+    "ru": "Кни́жный шкаф",
+    "de": "Bücherschrank"
+   },
+   {
+    "x": 2.3,
+    "z": -1.6,
+    "dreh": 0.9,
+    "neig": -0.3,
+    "ru": "Ша́хматы",
+    "de": "Sessel und Schach"
+   },
+   {
+    "x": 2.7,
+    "z": -2.0,
+    "dreh": 3.141592653589793,
+    "neig": -0.12,
+    "ru": "При́нтер",
+    "de": "Drucker und Urkunden"
+   }
+  ],
+  "spiegel": [
+   2.3,
+   1.4,
+   -1.8
+  ],
+  "figuren": {
+   "papa": {
+    "name": "Андре́й",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#7d93ab",
+    "hose": "#3a3f4a",
+    "x": 3.22,
+    "z": -2.3,
+    "ry": 1.5707963267948966,
+    "sitzt": true,
+    "beine": true,
+    "podest": 0.06,
+    "arme": "vor"
+   },
+   "dedushka": {
+    "name": "Ива́н Ильи́ч",
+    "stimme": "maennlich",
+    "haar": "#d8d5ce",
+    "oben": "#7a6a4a",
+    "hose": "#4a4238",
+    "x": 1.55,
+    "z": -1.55,
+    "ry": 1.9,
+    "weg": true
+   },
+   "kolya": {
+    "name": "Ко́ля",
+    "stimme": "weiblich",
+    "haar": "#a8743e",
+    "oben": "#5f9a6a",
+    "hose": "#4a6a94",
+    "gross": 0.68,
+    "x": 1.0,
+    "z": -1.1,
+    "ry": 1.2,
+    "weg": true
+   },
+   "masha": {
+    "name": "Ма́ша",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a5a30",
+    "oben": "#d8a23f",
+    "hose": "#4f6f8f",
+    "gross": 0.78,
+    "x": 1.2,
+    "z": -1.0,
+    "ry": 1.2,
+    "weg": true
+   },
+   "mama": {
+    "name": "Ве́ра",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#6b4226",
+    "oben": "#d9a7a0",
+    "hose": "#4a4f66",
+    "x": 1.0,
+    "z": -0.9,
+    "ry": 2.5132741228718345,
+    "weg": true
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "zvonok",
+   "ru": "Ва́жный звоно́к",
+   "de": "Ein wichtiger Anruf",
+   "zeichen": "📞",
+   "thema": "Telefonieren und Homeoffice",
+   "szenen": [
+    {
+     "ru": "Андре́й рабо́тает до́ма за компью́тером.",
+     "de": "Andrej arbeitet zu Hause am Computer.",
+     "blick": "kompyuter",
+     "figuren": {
+      "papa": {
+       "x": 3.22,
+       "z": -2.3,
+       "ry": 1.5707963267948966,
+       "sitzt": true,
+       "beine": true,
+       "podest": 0.06,
+       "arme": "vor"
+      },
+      "dedushka": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Вдруг звони́т телефо́н. Э́то нача́льник.",
+     "de": "Plötzlich klingelt das Telefon. Es ist der Chef.",
+     "blick": "telefon",
+     "ort": {
+      "x": 2.3,
+      "z": -2.2,
+      "auf": {
+       "x": 2.8,
+       "y": 1.0,
+       "z": -4.0
+      }
+     }
+    },
+    {
+     "ru": "Ти́хо! У меня́ ва́жный звоно́к!",
+     "de": "Leise! Ich habe einen wichtigen Anruf!",
+     "wer": "papa"
+    },
+    {
+     "ru": "«Да, догово́р я уже́ прочита́л».",
+     "de": "„Ja, den Vertrag habe ich schon gelesen.“",
+     "wer": "papa",
+     "blick": "dokument"
+    },
+    {
+     "ru": "В кабине́т вхо́дит Ко́ля.",
+     "de": "Kolja kommt ins Arbeitszimmer.",
+     "blick": "dver",
+     "figuren": {
+      "kolya": {
+       "x": 1.9,
+       "z": -1.5,
+       "ry": 1.9,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Па́па, где мой се́рый слон?",
+     "de": "Papa, wo ist mein grauer Elefant?",
+     "wer": "kolya"
+    },
+    {
+     "ru": "«Слон? Мину́точку… Нет, не догово́р».",
+     "de": "„Elefant? Moment … Nein, nicht der Vertrag.“",
+     "wer": "papa"
+    },
+    {
+     "ru": "Нача́льник спра́шивает: «А како́й слон?»",
+     "de": "Der Chef fragt: „Was für ein Elefant?“"
+    },
+    {
+     "ru": "«Се́рый, с больши́ми уша́ми».",
+     "de": "„Ein grauer, mit großen Ohren.“",
+     "wer": "papa"
+    },
+    {
+     "ru": "Нача́льник ду́мает и говори́т:",
+     "de": "Der Chef denkt nach und sagt:"
+    },
+    {
+     "ru": "«А вы посмотри́те под крова́тью».",
+     "de": "„Schauen Sie doch mal unter dem Bett.“"
+    },
+    {
+     "ru": "«У мои́х дете́й слоны́ всегда́ там».",
+     "de": "„Bei meinen Kindern sind Elefanten immer dort.“"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кто звони́т Андре́ю?",
+     "de": "Wer ruft Andrej an?",
+     "richtig": {
+      "ru": "Ему́ звони́т нача́льник.",
+      "de": "Ihn ruft der Chef an."
+     },
+     "falsch": [
+      {
+       "ru": "Ему́ звони́т де́душка.",
+       "de": "Ihn ruft Opa an.",
+       "hinweis": "Schau in den zweiten Satz: Wer ist am Apparat?"
+      },
+      {
+       "ru": "Ему́ звони́т Ве́ра.",
+       "de": "Ihn ruft Wera an.",
+       "hinweis": "Wera kommt in der Geschichte nicht vor. Es geht um die Arbeit."
+      }
+     ]
+    },
+    {
+     "ru": "Что и́щет Ко́ля?",
+     "de": "Was sucht Kolja?",
+     "richtig": {
+      "ru": "Он и́щет слона́.",
+      "de": "Er sucht den Elefanten."
+     },
+     "falsch": [
+      {
+       "ru": "Он и́щет догово́р.",
+       "de": "Er sucht den Vertrag.",
+       "hinweis": "Vom Vertrag spricht Papa am Telefon. Kolja sucht etwas anderes."
+      },
+      {
+       "ru": "Он и́щет ру́чку.",
+       "de": "Er sucht den Kuli.",
+       "hinweis": "Kolja fragt nach einem Tier mit großen Ohren."
+      }
+     ]
+    },
+    {
+     "ru": "Како́й слон у Ко́ли?",
+     "de": "Was für ein Elefant ist es bei Kolja?",
+     "richtig": {
+      "ru": "Се́рый, с больши́ми уша́ми.",
+      "de": "Grau, mit großen Ohren."
+     },
+     "falsch": [
+      {
+       "ru": "Бе́лый, с ма́ленькими уша́ми.",
+       "de": "Weiß, mit kleinen Ohren.",
+       "hinweis": "Im Text stehen eine andere Farbe und eine andere Größe."
+      },
+      {
+       "ru": "Зелёный, без уше́й.",
+       "de": "Grün, ohne Ohren.",
+       "hinweis": "Ein Elefant ohne Ohren? Papa beschreibt ihn anders."
+      }
+     ]
+    },
+    {
+     "ru": "Где, по слова́м нача́льника, слоны́ всегда́?",
+     "de": "Wo sind laut Chef Elefanten immer?",
+     "richtig": {
+      "ru": "Они́ под крова́тью.",
+      "de": "Sie sind unter dem Bett."
+     },
+     "falsch": [
+      {
+       "ru": "Они́ в шкафу́.",
+       "de": "Sie sind im Schrank.",
+       "hinweis": "Der Chef nennt ein Möbel, unter das man schauen muss."
+      },
+      {
+       "ru": "Они́ на ку́хне.",
+       "de": "Sie sind in der Küche.",
+       "hinweis": "Von der Küche sagt der Chef nichts."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    5,
+    7,
+    9,
+    11
+   ]
+  },
+  {
+   "id": "dogovor",
+   "ru": "Пропа́вший догово́р",
+   "de": "Der verschwundene Vertrag",
+   "zeichen": "📄",
+   "thema": "Suchen: in, auf, unter",
+   "szenen": [
+    {
+     "ru": "Андре́й и́щет догово́р.",
+     "de": "Andrej sucht den Vertrag.",
+     "blick": "papa",
+     "figuren": {
+      "papa": {
+       "x": 2.6,
+       "z": -2.4,
+       "ry": -1.5707963267948966,
+       "sitzt": false,
+       "podest": 0,
+       "arme": ""
+      },
+      "dedushka": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Где мой догово́р? За́втра встре́ча!",
+     "de": "Wo ist mein Vertrag? Morgen ist das Treffen!",
+     "wer": "papa"
+    },
+    {
+     "ru": "Он смо́трит в па́пке. Там пу́сто.",
+     "de": "Er schaut in den Ordner. Dort ist nichts.",
+     "blick": "papka",
+     "figuren": {
+      "papa": {
+       "x": 2.3,
+       "z": -3.0,
+       "ry": 3.141592653589793,
+       "sitzt": false,
+       "podest": 0,
+       "arme": ""
+      }
+     }
+    },
+    {
+     "ru": "Пото́м он смо́трит в корзи́не.",
+     "de": "Dann schaut er in den Papierkorb.",
+     "figuren": {
+      "papa": {
+       "kamera": [
+        1.4,
+        -2.0,
+        3.0,
+        0.9,
+        -1.2
+       ],
+       "x": 2.8,
+       "z": -1.3,
+       "ry": 1.5707963267948966,
+       "sitzt": false,
+       "podest": 0,
+       "arme": ""
+      }
+     }
+    },
+    {
+     "ru": "В при́нтере то́же ничего́ нет.",
+     "de": "Im Drucker ist auch nichts.",
+     "blick": "printer",
+     "figuren": {
+      "papa": {
+       "x": 2.7,
+       "z": -1.0,
+       "ry": 0.0,
+       "sitzt": false,
+       "podest": 0,
+       "arme": ""
+      }
+     }
+    },
+    {
+     "ru": "Вдруг вхо́дит Ма́ша с бума́жным кора́бликом.",
+     "de": "Plötzlich kommt Mascha mit einem Papierschiffchen herein.",
+     "figuren": {
+      "masha": {
+       "x": 1.3,
+       "z": -0.85,
+       "ry": 2.5,
+       "weg": false
+      },
+      "papa": {
+       "kamera": [
+        0.9,
+        -2.2,
+        2.0,
+        1.0,
+        -1.1
+       ],
+       "x": 2.5,
+       "z": -1.5,
+       "ry": -1.9,
+       "sitzt": false,
+       "podest": 0,
+       "arme": ""
+      }
+     }
+    },
+    {
+     "ru": "Смотри́, па́па! Како́й краси́вый кора́бль!",
+     "de": "Schau, Papa! Was für ein schönes Schiff!",
+     "wer": "masha"
+    },
+    {
+     "ru": "Где ты взяла́ э́ту бума́гу?",
+     "de": "Wo hast du dieses Papier her?",
+     "wer": "papa"
+    },
+    {
+     "ru": "На столе́. Там бы́ло мно́го бу́квочек.",
+     "de": "Vom Tisch. Da waren viele kleine Buchstaben drauf.",
+     "wer": "masha"
+    },
+    {
+     "ru": "Андре́й развора́чивает кора́блик. Э́то догово́р!",
+     "de": "Andrej faltet das Schiffchen auf. Es ist der Vertrag!",
+     "figuren": {
+      "papa": {
+       "kamera": [
+        0.9,
+        -1.4,
+        2.5,
+        1.05,
+        -1.5
+       ],
+       "x": 2.5,
+       "z": -1.5,
+       "ry": -1.9,
+       "sitzt": false,
+       "podest": 0,
+       "arme": ""
+      }
+     }
+    },
+    {
+     "ru": "А на оборо́те нарисо́ван па́па.",
+     "de": "Und auf der Rückseite ist Papa gemalt."
+    },
+    {
+     "ru": "Ну что ж, за́втра нача́льник уви́дит мой портре́т.",
+     "de": "Na gut, morgen sieht der Chef mein Porträt.",
+     "wer": "papa"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что и́щет Андре́й?",
+     "de": "Was sucht Andrej?",
+     "richtig": {
+      "ru": "Он и́щет догово́р.",
+      "de": "Er sucht den Vertrag."
+     },
+     "falsch": [
+      {
+       "ru": "Он и́щет ру́чку.",
+       "de": "Er sucht den Kuli.",
+       "hinweis": "Es geht um etwas für das Treffen morgen."
+      },
+      {
+       "ru": "Он и́щет фотогра́фию.",
+       "de": "Er sucht das Foto.",
+       "hinweis": "Das Foto hängt an seinem Platz. Er sucht etwas auf Papier mit vielen Buchstaben."
+      }
+     ]
+    },
+    {
+     "ru": "Где пу́сто?",
+     "de": "Wo ist nichts?",
+     "richtig": {
+      "ru": "В па́пке пу́сто.",
+      "de": "Im Ordner ist nichts."
+     },
+     "falsch": [
+      {
+       "ru": "В шкафу́ пу́сто.",
+       "de": "Im Schrank ist nichts.",
+       "hinweis": "Vom Schrank erzählt die Geschichte nichts."
+      },
+      {
+       "ru": "В коро́бке пу́сто.",
+       "de": "In der Kiste ist nichts.",
+       "hinweis": "Gemeint ist das erste Versteck, in das er schaut."
+      }
+     ]
+    },
+    {
+     "ru": "Что сде́лала Ма́ша из догово́ра?",
+     "de": "Was hat Mascha aus dem Vertrag gemacht?",
+     "richtig": {
+      "ru": "Она́ сде́лала кора́блик.",
+      "de": "Sie hat ein Schiffchen gemacht."
+     },
+     "falsch": [
+      {
+       "ru": "Она́ сде́лала самолёт.",
+       "de": "Sie hat ein Flugzeug gemacht.",
+       "hinweis": "Es schwimmt, statt zu fliegen."
+      },
+      {
+       "ru": "Она́ сде́лала ша́пку.",
+       "de": "Sie hat einen Hut gemacht.",
+       "hinweis": "Schau, womit Mascha hereinkommt."
+      }
+     ]
+    },
+    {
+     "ru": "Кто нарисо́ван на оборо́те?",
+     "de": "Wer ist auf der Rückseite gemalt?",
+     "richtig": {
+      "ru": "Там нарисо́ван па́па.",
+      "de": "Dort ist Papa gemalt."
+     },
+     "falsch": [
+      {
+       "ru": "Там нарисо́ван нача́льник.",
+       "de": "Dort ist der Chef gemalt.",
+       "hinweis": "Den Chef kennt Mascha gar nicht."
+      },
+      {
+       "ru": "Там нарисо́ван кот.",
+       "de": "Dort ist der Kater gemalt.",
+       "hinweis": "Andrej spricht am Ende von seinem eigenen Porträt."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    6,
+    10,
+    12
+   ]
+  },
+  {
+   "id": "shakhmaty",
+   "ru": "Ша́хматы с де́душкой",
+   "de": "Schach mit Opa",
+   "zeichen": "♟️",
+   "thema": "Schach, Instrumental: кем? чем?",
+   "szenen": [
+    {
+     "ru": "Ве́чером Андре́й игра́ет с де́душкой в ша́хматы.",
+     "de": "Abends spielt Andrej mit Opa Schach.",
+     "licht": "abend",
+     "figuren": {
+      "papa": {
+       "x": 1.97,
+       "z": -2.8,
+       "ry": -1.5707963267948966,
+       "sitzt": true,
+       "beine": true,
+       "podest": 0.0,
+       "arme": ""
+      },
+      "dedushka": {
+       "weg": false,
+       "x": 0.55,
+       "z": -2.87,
+       "ry": 1.5707963267948966,
+       "sitzt": true,
+       "beine": true,
+       "podest": 0.03,
+       "kamera": [
+        1.62,
+        -1.05,
+        1.28,
+        0.92,
+        -2.85
+       ]
+      }
+     }
+    },
+    {
+     "ru": "Де́душка о́чень интересу́ется исто́рией.",
+     "de": "Opa interessiert sich sehr für Geschichte."
+    },
+    {
+     "ru": "Зна́ешь, кто был пе́рвым чемпио́ном ми́ра?",
+     "de": "Weißt du, wer der erste Weltmeister war?",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "Па́па слу́шает и забыва́ет про свой ход.",
+     "de": "Papa hört zu und vergisst seinen Zug."
+    },
+    {
+     "ru": "Стоп! Ты взял моего́ слона́!",
+     "de": "Stopp! Du hast meinen Läufer geschlagen!",
+     "wer": "papa"
+    },
+    {
+     "ru": "Како́го слона́? Я то́лько расска́зывал.",
+     "de": "Welchen Läufer? Ich habe nur erzählt.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "Вдруг Ба́рсик пры́гает на сто́лик.",
+     "de": "Plötzlich springt Barsik auf das Tischchen.",
+     "figuren": {
+      "dedushka": {
+       "weg": false,
+       "x": 0.55,
+       "z": -2.87,
+       "ry": 1.5707963267948966,
+       "sitzt": true,
+       "beine": true,
+       "podest": 0.03,
+       "kamera": [
+        1.62,
+        -1.05,
+        1.28,
+        0.92,
+        -2.85
+       ],
+       "katze": true
+      }
+     }
+    },
+    {
+     "ru": "Все фигу́ры лета́ют по всей ко́мнате.",
+     "de": "Alle Figuren fliegen durch das Zimmer."
+    },
+    {
+     "ru": "Я выи́грывал!",
+     "de": "Ich lag vorn!",
+     "wer": "papa"
+    },
+    {
+     "ru": "Нет, выи́грывал я!",
+     "de": "Nein, ich lag vorn!",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "Ба́рсик сиди́т на доске́ и умыва́ется.",
+     "de": "Barsik sitzt auf dem Brett und putzt sich."
+    },
+    {
+     "ru": "Всё я́сно: победи́л Ба́рсик.",
+     "de": "Alles klar: Barsik hat gewonnen.",
+     "wer": "dedushka"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "С кем игра́ет Андре́й?",
+     "de": "Mit wem spielt Andrej?",
+     "richtig": {
+      "ru": "Он игра́ет с де́душкой.",
+      "de": "Er spielt mit Opa."
+     },
+     "falsch": [
+      {
+       "ru": "Он игра́ет с Ма́шей.",
+       "de": "Er spielt mit Mascha.",
+       "hinweis": "Im ersten Satz steht, wer mit am Brett sitzt."
+      },
+      {
+       "ru": "Он игра́ет с нача́льником.",
+       "de": "Er spielt mit dem Chef.",
+       "hinweis": "Es ist Abend zu Hause, kein Arbeitstag."
+      }
+     ]
+    },
+    {
+     "ru": "Чем интересу́ется де́душка?",
+     "de": "Wofür interessiert sich Opa?",
+     "richtig": {
+      "ru": "Он интересу́ется исто́рией.",
+      "de": "Er interessiert sich für Geschichte."
+     },
+     "falsch": [
+      {
+       "ru": "Он интересу́ется му́зыкой.",
+       "de": "Er interessiert sich für Musik.",
+       "hinweis": "Er erzählt vom ersten Weltmeister."
+      },
+      {
+       "ru": "Он интересу́ется спо́ртом.",
+       "de": "Er interessiert sich für Sport.",
+       "hinweis": "Schach ist auch Sport, doch der Text nennt ein anderes Fach."
+      }
+     ]
+    },
+    {
+     "ru": "Кто пры́гает на сто́лик?",
+     "de": "Wer springt auf das Tischchen?",
+     "richtig": {
+      "ru": "Пры́гает Ба́рсик.",
+      "de": "Barsik springt."
+     },
+     "falsch": [
+      {
+       "ru": "Пры́гает Ко́ля.",
+       "de": "Kolja springt.",
+       "hinweis": "Wer da springt, ist kein Mensch. Lies den siebten Satz."
+      },
+      {
+       "ru": "Пры́гает де́душка.",
+       "de": "Opa springt.",
+       "hinweis": "Opa sitzt gemütlich im Sessel."
+      }
+     ]
+    },
+    {
+     "ru": "Кто, по слова́м де́душки, победи́л?",
+     "de": "Wer hat laut Opa gewonnen?",
+     "richtig": {
+      "ru": "Победи́л Ба́рсик.",
+      "de": "Barsik hat gewonnen."
+     },
+     "falsch": [
+      {
+       "ru": "Победи́л па́па.",
+       "de": "Papa hat gewonnen.",
+       "hinweis": "Am Ende einigen sie sich auf jemand anderen."
+      },
+      {
+       "ru": "Победи́л де́душка.",
+       "de": "Opa hat gewonnen.",
+       "hinweis": "Das behauptet er erst, dann ändert er die Meinung."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    2,
+    7,
+    9,
+    12
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-kompyuter": {
+    "ru": "компью́тер",
+    "de": "der Computer"
+   },
+   "ziel-u-printer": {
+    "ru": "при́нтер",
+    "de": "der Drucker"
+   },
+   "ziel-u-telefon": {
+    "ru": "телефо́н",
+    "de": "das Telefon"
+   },
+   "ziel-u-globus": {
+    "ru": "гло́бус",
+    "de": "der Globus"
+   },
+   "ziel-u-kreslo": {
+    "ru": "кре́сло",
+    "de": "der Sessel"
+   },
+   "ziel-u-lampa": {
+    "ru": "ла́мпа",
+    "de": "die (Schreibtisch-)Lampe"
+   },
+   "ziel-u-ruchka": {
+    "ru": "ру́чка",
+    "de": "der Kugelschreiber"
+   },
+   "ziel-u-dokument": {
+    "ru": "догово́р",
+    "de": "der Vertrag"
+   },
+   "ziel-u-shakhmaty": {
+    "ru": "ша́хматы",
+    "de": "das Schachspiel"
+   },
+   "ziel-u-karta": {
+    "ru": "ка́рта",
+    "de": "die Landkarte"
+   },
+   "ziel-u-papka": {
+    "ru": "па́пка",
+    "de": "der Ordner"
+   },
+   "ziel-u-klaviatura": {
+    "ru": "клавиату́ра",
+    "de": "die Tastatur"
+   },
+   "ziel-u-podstakannik": {
+    "ru": "подстака́нник",
+    "de": "der Teeglashalter (mit Tee im Glas)"
+   },
+   "ziel-u-chasy": {
+    "ru": "часы́",
+    "de": "die Uhr"
+   },
+   "ziel-u-mysh": {
+    "ru": "мышь",
+    "de": "die Maus (am Computer)"
+   },
+   "ziel-u-stul": {
+    "ru": "стул",
+    "de": "der (Büro-)Stuhl"
+   },
+   "ziel-u-stolik": {
+    "ru": "сто́лик",
+    "de": "das Tischchen"
+   },
+   "ziel-u-torsher": {
+    "ru": "торше́р",
+    "de": "die Stehlampe"
+   },
+   "ziel-u-knigi": {
+    "ru": "кни́ги",
+    "de": "die Bücher"
+   },
+   "ziel-u-korobka": {
+    "ru": "коро́бка",
+    "de": "die Schachtel, die Kiste"
+   },
+   "ziel-u-vaza": {
+    "ru": "ва́за",
+    "de": "die Vase"
+   },
+   "ziel-u-tsvetok": {
+    "ru": "цвето́к",
+    "de": "die (Zimmer-)Pflanze, die Blume"
+   },
+   "ziel-u-bumaga": {
+    "ru": "бума́га",
+    "de": "das Papier"
+   },
+   "ziel-u-kalendar": {
+    "ru": "календа́рь",
+    "de": "der Kalender"
+   },
+   "ziel-u-korzina": {
+    "ru": "корзи́на",
+    "de": "der Papierkorb"
+   },
+   "ziel-u-kot": {
+    "ru": "кот",
+    "de": "der Kater"
+   },
+   "ziel-u-lyustra": {
+    "ru": "лю́стра",
+    "de": "die Deckenlampe"
+   },
+   "ziel-u-batareya": {
+    "ru": "батаре́я",
+    "de": "der Heizkörper"
+   }
+  },
+  "zadaniya": {
+   "titel": "Papa im Büro helfen",
+   "text": "Andrej arbeitet zu Hause und braucht dich. Hör zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "kabinet01",
+     "ru": "Включи́, пожа́луйста, ла́мпу.",
+     "de": "Schalte bitte die Lampe ein.",
+     "ziel": "ziel-u-lampa",
+     "hinweis": "Sie hat einen grünen Schirm und steht auf dem Schreibtisch.",
+     "falsch": {
+      "ziel-u-torsher": "Das ist die Stehlampe beim Sessel. Gesucht ist die kleine Lampe auf dem Tisch.",
+      "ziel-u-lyustra": "лю́стра hängt an der Decke."
+     },
+     "danach": {
+      "ru": "Спаси́бо, так лу́чше.",
+      "de": "Danke, so ist es besser."
+     }
+    },
+    {
+     "id": "kabinet02",
+     "ru": "Сними́ тру́бку: звони́т телефо́н.",
+     "de": "Heb ab: Das Telefon klingelt.",
+     "ziel": "ziel-u-telefon",
+     "hinweis": "Das rote Ding im Bücherschrank.",
+     "falsch": {
+      "ziel-u-printer": "Der Drucker klingelt nicht.",
+      "ziel-u-chasy": "Die Uhr klingelt nicht, sie tickt nur."
+     },
+     "danach": {
+      "ru": "Алло́! Э́то кабине́т Андре́я.",
+      "de": "Hallo! Hier ist Andrejs Büro."
+     }
+    },
+    {
+     "id": "kabinet03",
+     "ru": "Напеча́тай докуме́нт на при́нтере.",
+     "de": "Druck das Dokument auf dem Drucker aus.",
+     "ziel": "ziel-u-printer",
+     "hinweis": "Er steht auf dem Schränkchen neben der Tür.",
+     "falsch": {
+      "ziel-u-kompyuter": "Der Computer schickt nur. Gedruckt wird auf dem anderen Gerät."
+     },
+     "danach": {
+      "ru": "Гото́во! Бума́га тёплая.",
+      "de": "Fertig! Das Papier ist warm."
+     }
+    },
+    {
+     "id": "kabinet04",
+     "ru": "Возьми́ ру́чку и подпиши́.",
+     "de": "Nimm den Kuli und unterschreibe.",
+     "ziel": "ziel-u-ruchka",
+     "hinweis": "Sie liegt auf dem Schreibtisch.",
+     "falsch": {
+      "ziel-u-dokument": "Das ist das Papier. Unterschreiben kann man damit nicht."
+     },
+     "danach": {
+      "ru": "Тепе́рь подпи́сано.",
+      "de": "Jetzt ist unterschrieben."
+     }
+    },
+    {
+     "id": "kabinet05",
+     "ru": "Дай мне догово́р.",
+     "de": "Gib mir den Vertrag.",
+     "ziel": "ziel-u-dokument",
+     "hinweis": "Das beschriebene Blatt auf dem Schreibtisch.",
+     "falsch": {
+      "ziel-u-bumaga": "Das ist leeres Druckerpapier. Der Vertrag liegt auf dem Schreibtisch."
+     },
+     "danach": {
+      "ru": "Вот он! А я иска́л…",
+      "de": "Da ist er! Und ich habe gesucht …"
+     }
+    },
+    {
+     "id": "kabinet06",
+     "ru": "Принеси́ мне мой чай.",
+     "de": "Bring mir meinen Tee.",
+     "ziel": "ziel-u-podstakannik",
+     "hinweis": "Er steht im Glashalter auf dem Schreibtisch.",
+     "falsch": {
+      "ziel-u-vaza": "Aus der Vase trinkt man nicht."
+     },
+     "danach": {
+      "ru": "М-м, горя́чий!",
+      "de": "Mhm, heiß!"
+     }
+    },
+    {
+     "id": "kabinet07",
+     "ru": "Напеча́тай письмо́ на клавиату́ре.",
+     "de": "Tipp den Brief auf der Tastatur.",
+     "ziel": "ziel-u-klaviatura",
+     "hinweis": "Sie liegt vor dem Bildschirm.",
+     "falsch": {
+      "ziel-u-mysh": "мышь ist die Maus. Getippt wird auf der Tastatur.",
+      "ziel-u-kompyuter": "Auf dem Bildschirm kann man nicht tippen."
+     },
+     "danach": {
+      "ru": "Ты печа́таешь бы́стро!",
+      "de": "Du tippst schnell!"
+     }
+    },
+    {
+     "id": "kabinet08",
+     "ru": "Ско́лько вре́мени? Посмотри́ на часы́.",
+     "de": "Wie spät ist es? Schau auf die Uhr.",
+     "ziel": "ziel-u-chasy",
+     "hinweis": "Sie steht im Bücherschrank.",
+     "falsch": {
+      "ziel-u-kalendar": "Der Kalender zeigt Tage, nicht die Uhrzeit."
+     },
+     "danach": {
+      "ru": "Уже́ пять! Пора́ на встре́чу.",
+      "de": "Schon fünf! Zeit für das Treffen."
+     }
+    },
+    {
+     "id": "kabinet09",
+     "ru": "Где моя́ па́пка? Она́ на по́лке.",
+     "de": "Wo ist mein Ordner? Er steht im Regal.",
+     "ziel": "ziel-u-papka",
+     "hinweis": "Die bunten breiten Rücken im Bücherschrank.",
+     "falsch": {
+      "ziel-u-knigi": "Das sind Bücher. па́пка ist der Ordner mit Etikett."
+     },
+     "danach": {
+      "ru": "Нашёл! Спаси́бо.",
+      "de": "Gefunden! Danke."
+     }
+    },
+    {
+     "id": "kabinet10",
+     "ru": "Покажи́, где Каза́нь.",
+     "de": "Zeig, wo Kasan ist.",
+     "ziel": "ziel-u-karta",
+     "hinweis": "An der Wand neben dem Sessel hängt Russland.",
+     "falsch": {
+      "ziel-u-globus": "Auf dem Globus ist Kasan zu klein. Nimm die Karte an der Wand."
+     },
+     "danach": {
+      "ru": "Вот она́, на Во́лге!",
+      "de": "Da ist sie, an der Wolga!"
+     }
+    },
+    {
+     "id": "kabinet11",
+     "ru": "Покрути́ гло́бус!",
+     "de": "Dreh den Globus!",
+     "ziel": "ziel-u-globus",
+     "hinweis": "Er steht in der Ecke auf drei Beinen.",
+     "falsch": {
+      "ziel-u-karta": "Eine Karte kann man nicht drehen."
+     },
+     "danach": {
+      "ru": "Кру́тится, кру́тится!",
+      "de": "Er dreht sich, er dreht sich!"
+     }
+    },
+    {
+     "id": "kabinet12",
+     "ru": "Сде́лай ход! Ты игра́ешь бе́лыми.",
+     "de": "Mach einen Zug! Du spielst Weiß.",
+     "ziel": "ziel-u-shakhmaty",
+     "hinweis": "Das Schachbrett auf dem Tischchen.",
+     "falsch": {
+      "ziel-u-stolik": "Fast: Das ist das Tischchen. Die Figuren stehen auf dem Brett."
+     },
+     "danach": {
+      "ru": "Како́й у́мный ход!",
+      "de": "Was für ein kluger Zug!"
+     }
+    },
+    {
+     "id": "kabinet13",
+     "ru": "Вы́брось бума́жку в корзи́ну.",
+     "de": "Wirf den Zettel in den Korb.",
+     "ziel": "ziel-u-korzina",
+     "hinweis": "в корзи́ну – Akkusativ, denn wohin? Der Korb neben dem Schreibtisch.",
+     "falsch": {
+      "ziel-u-korobka": "In die Kiste kommen die alten Briefe."
+     },
+     "danach": {
+      "ru": "Чи́сто! Молоде́ц.",
+      "de": "Sauber! Gut gemacht."
+     }
+    },
+    {
+     "id": "kabinet14",
+     "ru": "Поле́й цвето́к, пожа́луйста.",
+     "de": "Gieß bitte die Pflanze.",
+     "ziel": "ziel-u-tsvetok",
+     "hinweis": "Die große Pflanze steht an der Wand beim Drucker.",
+     "falsch": {
+      "ziel-u-vaza": "Das ist eine leere Vase."
+     },
+     "danach": {
+      "ru": "Цвето́к дово́лен.",
+      "de": "Die Pflanze ist zufrieden."
+     }
+    },
+    {
+     "id": "kabinet15",
+     "ru": "Отдохни́ в кре́сле!",
+     "de": "Ruh dich im Sessel aus!",
+     "ziel": "ziel-u-kreslo",
+     "hinweis": "Der große braune Sessel aus Leder.",
+     "falsch": {
+      "ziel-u-stul": "Das ist der Bürostuhl. Ausruhen kann man im tiefen Ledersessel."
+     },
+     "danach": {
+      "ru": "Как удо́бно!",
+      "de": "Wie bequem!"
+     }
+    },
+    {
+     "id": "kabinet16",
+     "ru": "Не буди́ кота́! Где он?",
+     "de": "Weck den Kater nicht! Wo ist er?",
+     "ziel": "ziel-u-kot",
+     "hinweis": "Er döst beim Heizkörper.",
+     "falsch": {
+      "ziel-u-batareya": "Das ist die Heizung. Der Kater liegt davor auf dem Boden."
+     },
+     "danach": {
+      "ru": "Тсс! Пусть спит.",
+      "de": "Pst! Lass ihn schlafen."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "instr",
+   "titel": "Womit? Als was?",
+   "zeichen": "✒️",
+   "art": "luecke",
+   "regel": "<p><b>Instrumental</b> heißt: <b>womit?</b> oder <b>als was?</b> (ohne Präposition).</p><table><tr><th></th><th>männlich/sächlich</th><th>weiblich</th></tr><tr><td>Endung</td><td><b>-ом / -ем</b></td><td><b>-ой / -ей</b></td></tr><tr><td>Beispiel</td><td>при́нтер<b>ом</b>, инжене́р<b>ом</b></td><td>ру́чк<b>ой</b></td></tr></table><p>Er steht bei <b>писа́ть чем?</b>, <b>рабо́тать кем?</b>, <b>быть кем?</b> (war/wird), <b>интересова́ться чем?</b>, <b>горди́ться чем?</b></p>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "Андре́й пи́шет ….",
+     "de": "Andrej schreibt mit dem Kuli.",
+     "richtig": {
+      "text": "ру́чкой",
+      "erkl": "Instrumental, denn womit? Weiblich: -а → -ой.",
+      "de": "Andrej schreibt mit dem Kuli."
+     },
+     "falsch": [
+      {
+       "text": "ру́чка",
+       "de": "der Kuli",
+       "hinweis": "Das ist der Nominativ. womit? verlangt den Instrumental."
+      },
+      {
+       "text": "ру́чку",
+       "de": "den Kuli",
+       "hinweis": "Akkusativ: was? Hier fragt man womit?"
+      }
+     ],
+     "blick": "ruchka"
+    },
+    {
+     "text": "Па́па рабо́тает ….",
+     "de": "Papa arbeitet als Ingenieur.",
+     "richtig": {
+      "text": "инжене́ром",
+      "erkl": "Instrumental, denn рабо́тать кем? (als was?). Endung -ом.",
+      "de": "Papa arbeitet als Ingenieur."
+     },
+     "falsch": [
+      {
+       "text": "инжене́р",
+       "de": "der Ingenieur",
+       "hinweis": "Nach рабо́тать steht der Instrumental."
+      },
+      {
+       "text": "инжене́ра",
+       "de": "des Ingenieurs",
+       "hinweis": "Genitiv passt nicht: „als“ drückt der Instrumental aus."
+      }
+     ],
+     "blick": "diplom"
+    },
+    {
+     "text": "Де́душка был ….",
+     "de": "Opa war Lehrer.",
+     "richtig": {
+      "text": "учи́телем",
+      "erkl": "Instrumental nach был (war). Nach -ь: -ем.",
+      "de": "Opa war Lehrer."
+     },
+     "falsch": [
+      {
+       "text": "учи́тель",
+       "de": "Lehrer",
+       "hinweis": "Nach был steht gern der Instrumental: кем он был?"
+      },
+      {
+       "text": "учи́телю",
+       "de": "dem Lehrer",
+       "hinweis": "Dativ: wem? Hier geht es um seinen Beruf."
+      }
+     ],
+     "blick": "kreslo"
+    },
+    {
+     "text": "Ма́ша интересу́ется ….",
+     "de": "Mascha interessiert sich für Geschichte.",
+     "richtig": {
+      "text": "исто́рией",
+      "erkl": "Instrumental, denn интересова́ться чем? Wörter auf -ия bekommen -ией.",
+      "de": "Mascha interessiert sich für Geschichte."
+     },
+     "falsch": [
+      {
+       "text": "исто́рию",
+       "de": "die Geschichte",
+       "hinweis": "Akkusativ geht hier nicht: интересова́ться verlangt den Instrumental."
+      },
+      {
+       "text": "исто́рии",
+       "de": "der Geschichte",
+       "hinweis": "Genitiv passt nicht. интересова́ться чем?"
+      }
+     ]
+    },
+    {
+     "text": "Ко́ля хо́чет быть ….",
+     "de": "Kolja will Astronaut sein.",
+     "richtig": {
+      "text": "космона́втом",
+      "erkl": "Instrumental nach быть: хочу́ быть кем? Endung -ом.",
+      "de": "Kolja will Astronaut sein."
+     },
+     "falsch": [
+      {
+       "text": "космона́вт",
+       "de": "der Astronaut",
+       "hinweis": "Nach быть steht hier der Instrumental."
+      },
+      {
+       "text": "космона́вта",
+       "de": "den Astronauten",
+       "hinweis": "Akkusativ/Genitiv passt nicht nach быть."
+      }
+     ]
+    },
+    {
+     "text": "Па́па горди́тся свои́м ….",
+     "de": "Papa ist stolz auf sein Diplom.",
+     "richtig": {
+      "text": "дипло́мом",
+      "erkl": "Instrumental, denn горди́ться чем? Endung -ом.",
+      "de": "Papa ist stolz auf sein Diplom."
+     },
+     "falsch": [
+      {
+       "text": "дипло́м",
+       "de": "das Diplom",
+       "hinweis": "Nach горди́ться steht der Instrumental."
+      },
+      {
+       "text": "дипло́ма",
+       "de": "des Diploms",
+       "hinweis": "Genitiv passt nicht: stolz auf was? Instrumental."
+      }
+     ],
+     "blick": "diplom"
+    },
+    {
+     "text": "Андре́й открыва́ет шкаф ….",
+     "de": "Andrej öffnet den Schrank mit dem Schlüssel.",
+     "richtig": {
+      "text": "ключо́м",
+      "erkl": "Instrumental, denn womit? ключ → ключо́м, die Betonung springt auf die Endung.",
+      "de": "Andrej öffnet den Schrank mit dem Schlüssel."
+     },
+     "falsch": [
+      {
+       "text": "ключ",
+       "de": "der Schlüssel",
+       "hinweis": "Nominativ. womit? braucht den Instrumental."
+      },
+      {
+       "text": "ключу́",
+       "de": "dem Schlüssel",
+       "hinweis": "Dativ: wem? Hier ist es womit?"
+      }
+     ],
+     "blick": "knizhny_shkaf"
+    },
+    {
+     "text": "Ве́ра полива́ет цвето́к ….",
+     "de": "Wera gießt die Pflanze mit Wasser.",
+     "richtig": {
+      "text": "водо́й",
+      "erkl": "Instrumental, denn womit? вода́ → водо́й.",
+      "de": "Wera gießt die Pflanze mit Wasser."
+     },
+     "falsch": [
+      {
+       "text": "во́ду",
+       "de": "das Wasser",
+       "hinweis": "Akkusativ: was? Die Pflanze ist schon das Objekt, womit wird gegossen?"
+      },
+      {
+       "text": "воды́",
+       "de": "des Wassers",
+       "hinweis": "Genitiv passt nicht: womit? ist Instrumental."
+      }
+     ],
+     "blick": "tsvetok"
+    },
+    {
+     "text": "Андре́й ест суп ….",
+     "de": "Andrej isst die Suppe mit dem Löffel.",
+     "richtig": {
+      "text": "ло́жкой",
+      "erkl": "Instrumental, denn womit? Endung -ой.",
+      "de": "Andrej isst die Suppe mit dem Löffel."
+     },
+     "falsch": [
+      {
+       "text": "ло́жка",
+       "de": "der Löffel",
+       "hinweis": "Nominativ. womit? braucht -ой."
+      },
+      {
+       "text": "ло́жку",
+       "de": "den Löffel",
+       "hinweis": "Akkusativ: was? Er isst doch nicht den Löffel."
+      }
+     ]
+    },
+    {
+     "text": "Де́душка интересу́ется ….",
+     "de": "Opa interessiert sich für Schach.",
+     "richtig": {
+      "text": "ша́хматами",
+      "erkl": "Instrumental Mehrzahl, denn чем? Endung -ами.",
+      "de": "Opa interessiert sich für Schach."
+     },
+     "falsch": [
+      {
+       "text": "ша́хматы",
+       "de": "das Schach",
+       "hinweis": "Nominativ/Akkusativ. интересова́ться verlangt den Instrumental."
+      },
+      {
+       "text": "ша́хмат",
+       "de": "des Schachs",
+       "hinweis": "Genitiv passt nicht."
+      }
+     ],
+     "blick": "shakhmaty"
+    }
+   ]
+  },
+  {
+   "id": "buero",
+   "titel": "Sätze aus dem Büro",
+   "zeichen": "💼",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p>Lege den Satz aus den Wörtern. Achte auf die Endungen: womit? <b>-ом</b>, <b>-ой</b>.</p>",
+   "aufgaben": [
+    {
+     "ru": "Андре́й рабо́тает до́ма за компью́тером.",
+     "de": "Andrej arbeitet zu Hause am Computer.",
+     "dazu": [
+      "компью́тер"
+     ],
+     "namen": [
+      "Андре́й"
+     ],
+     "auch": [
+      "Андре́й до́ма рабо́тает за компью́тером.",
+      "До́ма Андре́й рабо́тает за компью́тером."
+     ],
+     "erkl": "за компью́тером – Instrumental, denn wo? (hinter/am)."
+    },
+    {
+     "ru": "Па́па говори́т по телефо́ну.",
+     "de": "Papa telefoniert.",
+     "dazu": [
+      "телефо́ном"
+     ],
+     "auch": [
+      "По телефо́ну говори́т па́па."
+     ],
+     "erkl": "по телефо́ну – по + Dativ, so sagt man „am Telefon“."
+    },
+    {
+     "ru": "Я пишу́ письмо́ ру́чкой.",
+     "de": "Ich schreibe den Brief mit dem Kuli.",
+     "dazu": [
+      "ру́чка"
+     ],
+     "auch": [
+      "Я пишу́ ру́чкой письмо́.",
+      "Письмо́ я пишу́ ру́чкой."
+     ],
+     "erkl": "письмо́ – Akkusativ (was?), ру́чкой – Instrumental (womit?)."
+    },
+    {
+     "ru": "Де́душка интересу́ется исто́рией.",
+     "de": "Opa interessiert sich für Geschichte.",
+     "dazu": [
+      "исто́рия"
+     ],
+     "auch": [
+      "Исто́рией интересу́ется де́душка."
+     ],
+     "erkl": "исто́рией – Instrumental, denn интересова́ться чем?"
+    },
+    {
+     "ru": "Мы игра́ем в ша́хматы ве́чером.",
+     "de": "Wir spielen abends Schach.",
+     "dazu": [
+      "ша́хматами"
+     ],
+     "auch": [
+      "Ве́чером мы игра́ем в ша́хматы.",
+      "Мы ве́чером игра́ем в ша́хматы."
+     ],
+     "erkl": "в ша́хматы – Akkusativ, denn das Spiel nennt man mit в. ве́чером – Instrumental der Zeit."
+    },
+    {
+     "ru": "Догово́р лежи́т в па́пке.",
+     "de": "Der Vertrag liegt im Ordner.",
+     "dazu": [
+      "па́пку"
+     ],
+     "auch": [
+      "В па́пке лежи́т догово́р."
+     ],
+     "erkl": "в па́пке – Präpositiv, denn wo? в па́пку wäre wohin?"
+    },
+    {
+     "ru": "Ко́ля хо́чет быть космона́втом.",
+     "de": "Kolja will Astronaut werden.",
+     "dazu": [
+      "космона́вт"
+     ],
+     "namen": [
+      "Ко́ля"
+     ],
+     "auch": [
+      "Космона́втом хо́чет быть Ко́ля."
+     ],
+     "erkl": "космона́втом – Instrumental nach быть."
+    },
+    {
+     "ru": "Звони́т телефо́н, а па́па рабо́тает.",
+     "de": "Das Telefon klingelt, aber Papa arbeitet.",
+     "dazu": [
+      "па́пу"
+     ],
+     "auch": [
+      "Телефо́н звони́т, а па́па рабо́тает."
+     ],
+     "erkl": "а stellt zwei Sachen gegenüber: „und/aber“."
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Büro und Berufe",
+   "zeichen": "🗂️",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Tippe links ein russisches und rechts das passende deutsche Wort an.</p>",
+   "aufgaben": [
+    {
+     "titel": "Auf dem Schreibtisch",
+     "paare": [
+      [
+       "компью́тер",
+       "der Computer"
+      ],
+      [
+       "ру́чка",
+       "der Kuli"
+      ],
+      [
+       "догово́р",
+       "der Vertrag"
+      ],
+      [
+       "па́пка",
+       "der Ordner"
+      ],
+      [
+       "клавиату́ра",
+       "die Tastatur"
+      ]
+     ]
+    },
+    {
+     "titel": "Berufe",
+     "paare": [
+      [
+       "инжене́р",
+       "der Ingenieur"
+      ],
+      [
+       "учи́тель",
+       "der Lehrer"
+      ],
+      [
+       "врач",
+       "der Arzt"
+      ],
+      [
+       "нача́льник",
+       "der Chef"
+      ],
+      [
+       "космона́вт",
+       "der Astronaut"
+      ]
+     ]
+    },
+    {
+     "titel": "Was man tut",
+     "paare": [
+      [
+       "звони́ть",
+       "anrufen"
+      ],
+      [
+       "печа́тать",
+       "drucken, tippen"
+      ],
+      [
+       "подпи́сывать",
+       "unterschreiben"
+      ],
+      [
+       "рабо́тать",
+       "arbeiten"
+      ],
+      [
+       "отдыха́ть",
+       "sich ausruhen"
+      ]
+     ]
+    },
+    {
+     "titel": "Am Schachbrett",
+     "paare": [
+      [
+       "ход",
+       "der Zug"
+      ],
+      [
+       "фигу́ра",
+       "die Figur"
+      ],
+      [
+       "доска́",
+       "das Brett"
+      ],
+      [
+       "выи́грывать",
+       "gewinnen"
+      ],
+      [
+       "прои́грывать",
+       "verlieren"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

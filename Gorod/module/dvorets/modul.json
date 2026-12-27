@@ -1,0 +1,47 @@
+{
+  "titel": {
+    "ru": "Зал дворца́",
+    "de": "Saal im Kremlpalast"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ во дворе́ц.",
+  "satz_hin_de": "Ich gehe in den Palast.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Führung im Saal",
+    "istoriya": "Lektionen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🏛️",
+      "text": "Die Kronleuchter werden angezündet …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "kreml",
+      "zeichen": "🏰",
+      "ru": "На Собо́рную пло́щадь",
+      "de": "Kathedralenplatz"
+    },
+    {
+      "id": "pressa",
+      "zeichen": "🎙️",
+      "ru": "В пресс-центр",
+      "de": "Pressesaal"
+    }
+  ],
+  "farbe": "#a9863a",
+  "breite": 250
+}

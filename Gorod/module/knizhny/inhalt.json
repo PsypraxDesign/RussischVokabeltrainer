@@ -1,0 +1,2355 @@
+{
+ "entdecken_hinweis": "Du bist in der Buchhandlung „Кот учёный“: Regale mit Leiter, Neuheitentisch, Kinderecke, Kasse, Lesesessel und eine Katze im Schaufenster. Tippe alles an: Jedes Ding hat einen Namen.",
+ "woerter": [
+  {
+   "id": "kniga",
+   "ru": "кни́га",
+   "de": "das Buch",
+   "genus": "f",
+   "hotspot": "hs-kniga",
+   "satz": "Э́та кни́га о́чень интере́сная.",
+   "satz_de": "Dieses Buch ist sehr interessant.",
+   "hinweis": "кни́га – Nominativ: Subjekt. Weibliche Wörter enden meist auf -а."
+  },
+  {
+   "id": "roman",
+   "ru": "рома́н",
+   "de": "der Roman",
+   "genus": "m",
+   "hotspot": "hs-roman",
+   "satz": "Я чита́ю рома́н о любви́.",
+   "satz_de": "Ich lese einen Roman über die Liebe.",
+   "hinweis": "рома́н – Akkusativ, denn was lese ich? Männlich und unbelebt: wie im Nominativ. о любви́ – Präpositiv nach о (любо́вь → любви́)."
+  },
+  {
+   "id": "stikhi",
+   "ru": "стихи́",
+   "de": "die Gedichte, Verse",
+   "genus": "pl",
+   "hotspot": "hs-stikhi",
+   "satz": "Ба́бушка лю́бит стихи́.",
+   "satz_de": "Oma liebt Gedichte.",
+   "hinweis": "стихи́ – Akkusativ Mehrzahl, denn was liebt sie? Unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "slovar",
+   "ru": "слова́рь",
+   "de": "das Wörterbuch",
+   "genus": "m",
+   "hotspot": "hs-slovar",
+   "satz": "Посмотри́ э́то сло́во в словаре́.",
+   "satz_de": "Schlag dieses Wort im Wörterbuch nach.",
+   "hinweis": "в словаре́ – Präpositiv, denn wo? Die Betonung springt auf die Endung: слова́рь → в словаре́."
+  },
+  {
+   "id": "uchebnik",
+   "ru": "уче́бник",
+   "de": "das Lehrbuch",
+   "genus": "m",
+   "hotspot": "hs-uchebnik",
+   "satz": "У меня́ но́вый уче́бник ру́сского языка́.",
+   "satz_de": "Ich habe ein neues Russischlehrbuch.",
+   "hinweis": "уче́бник – Nominativ nach у меня́. ру́сского языка́ – Genitiv, denn wessen Lehrbuch?"
+  },
+  {
+   "id": "detskaya_kniga",
+   "ru": "де́тская кни́га",
+   "de": "das Kinderbuch",
+   "genus": "f",
+   "hotspot": "hs-detskaya_kniga",
+   "satz": "Ми́ша чита́ет де́тскую кни́гу.",
+   "satz_de": "Mischa liest ein Kinderbuch.",
+   "hinweis": "де́тскую кни́гу – Akkusativ, denn was liest er? Weiblich: -ая → -ую, -а → -у."
+  },
+  {
+   "id": "zhurnal",
+   "ru": "журна́л",
+   "de": "die Zeitschrift",
+   "genus": "m",
+   "hotspot": "hs-zhurnal",
+   "satz": "Па́па покупа́ет журна́л о приро́де.",
+   "satz_de": "Papa kauft eine Zeitschrift über die Natur.",
+   "hinweis": "журна́л – Akkusativ, denn was kauft er? Männlich, unbelebt: unverändert."
+  },
+  {
+   "id": "otkrytka",
+   "ru": "откры́тка",
+   "de": "die Postkarte",
+   "genus": "f",
+   "hotspot": "hs-otkrytka",
+   "satz": "Я посыла́ю откры́тку дру́гу.",
+   "satz_de": "Ich schicke einem Freund eine Postkarte.",
+   "hinweis": "откры́тку – Akkusativ, denn was? дру́гу – Dativ, denn wem?"
+  },
+  {
+   "id": "karta",
+   "ru": "ка́рта",
+   "de": "die Landkarte",
+   "genus": "f",
+   "hotspot": "hs-karta",
+   "satz": "На стене́ виси́т ка́рта Росси́и.",
+   "satz_de": "An der Wand hängt eine Karte Russlands.",
+   "hinweis": "ка́рта Росси́и – Genitiv, denn wessen Karte? Росси́я → Росси́и."
+  },
+  {
+   "id": "tetrad",
+   "ru": "тетра́дь",
+   "de": "das Heft",
+   "genus": "f",
+   "hotspot": "hs-tetrad",
+   "satz": "Мне нужна́ тетра́дь в кле́тку.",
+   "satz_de": "Ich brauche ein kariertes Heft.",
+   "hinweis": "тетра́дь – weiblich, obwohl sie auf -ь endet. мне нужна́ richtet sich nach тетра́дь."
+  },
+  {
+   "id": "ruchka",
+   "ru": "ру́чка",
+   "de": "der Kugelschreiber",
+   "genus": "f",
+   "hotspot": "hs-ruchka",
+   "satz": "Я пишу́ ру́чкой.",
+   "satz_de": "Ich schreibe mit dem Kugelschreiber.",
+   "hinweis": "ру́чкой – Instrumental, denn womit? Endung -а → -ой."
+  },
+  {
+   "id": "oblozhka",
+   "ru": "обло́жка",
+   "de": "der Buchumschlag",
+   "genus": "f",
+   "hotspot": "hs-oblozhka",
+   "satz": "На обло́жке нарисо́ван дом.",
+   "satz_de": "Auf dem Umschlag ist ein Haus gezeichnet.",
+   "hinweis": "на обло́жке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "stranitsa",
+   "ru": "страни́ца",
+   "de": "die Seite",
+   "genus": "f",
+   "hotspot": "hs-stranitsa",
+   "satz": "Откро́й кни́гу на страни́це пять.",
+   "satz_de": "Schlag das Buch auf Seite fünf auf.",
+   "hinweis": "на страни́це – Präpositiv, denn wo? Die Zahl danach bleibt unverändert."
+  },
+  {
+   "id": "polka",
+   "ru": "по́лка",
+   "de": "das Regalbrett",
+   "genus": "f",
+   "hotspot": "hs-polka",
+   "satz": "Кни́ги стоя́т на по́лке.",
+   "satz_de": "Die Bücher stehen auf dem Regal.",
+   "hinweis": "на по́лке – Präpositiv, denn wo? стоя́т – die Bücher „stehen“ (nicht „liegen“)."
+  },
+  {
+   "id": "lestnitsa",
+   "ru": "ле́стница",
+   "de": "die Leiter",
+   "genus": "f",
+   "hotspot": "hs-lestnitsa",
+   "satz": "Продавщи́ца стои́т на ле́стнице.",
+   "satz_de": "Die Verkäuferin steht auf der Leiter.",
+   "hinweis": "на ле́стнице – Präpositiv, denn wo? ле́стница heißt auch „Treppe“."
+  },
+  {
+   "id": "kassa",
+   "ru": "ка́сса",
+   "de": "die Kasse",
+   "genus": "f",
+   "hotspot": "hs-kassa",
+   "satz": "Плати́те, пожа́луйста, в ка́ссу.",
+   "satz_de": "Bitte zahlen Sie an der Kasse.",
+   "hinweis": "в ка́ссу – Akkusativ, denn wohin kommt das Geld? плати́ть в ка́ссу heißt „an der Kasse zahlen“."
+  },
+  {
+   "id": "zakladka",
+   "ru": "закла́дка",
+   "de": "das Lesezeichen",
+   "genus": "f",
+   "hotspot": "hs-zakladka",
+   "satz": "Я кладу́ закла́дку в кни́гу.",
+   "satz_de": "Ich lege das Lesezeichen ins Buch.",
+   "hinweis": "закла́дку – Akkusativ, denn was lege ich? в кни́гу – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "globus",
+   "ru": "гло́бус",
+   "de": "der Globus",
+   "genus": "m",
+   "hotspot": "hs-globus",
+   "satz": "Де́ти кру́тят гло́бус.",
+   "satz_de": "Die Kinder drehen den Globus.",
+   "hinweis": "гло́бус – Akkusativ, denn was drehen sie? Männlich, unbelebt: unverändert."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "atlas",
+   "ru": "а́тлас",
+   "de": "der Atlas",
+   "genus": "m",
+   "satz": "В а́тласе мно́го карт.",
+   "satz_de": "Im Atlas sind viele Karten.",
+   "hinweis": "мно́го карт – Genitiv Mehrzahl nach мно́го."
+  },
+  {
+   "id": "putevoditel",
+   "ru": "путеводи́тель",
+   "de": "der Reiseführer (Buch)",
+   "genus": "m",
+   "satz": "Я купи́л путеводи́тель по Москве́.",
+   "satz_de": "Ich habe einen Reiseführer für Moskau gekauft.",
+   "hinweis": "по Москве́ – Dativ nach по: ein Führer „durch“ Moskau."
+  },
+  {
+   "id": "podstavka",
+   "ru": "подста́вка",
+   "de": "der Ständer",
+   "genus": "f",
+   "satz": "Откры́тки стоя́т на подста́вке.",
+   "satz_de": "Die Postkarten stehen auf dem Ständer.",
+   "hinweis": "на подста́вке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "stol",
+   "ru": "стол",
+   "de": "der Tisch",
+   "genus": "m",
+   "satz": "Но́вые кни́ги лежа́т на столе́.",
+   "satz_de": "Die neuen Bücher liegen auf dem Tisch.",
+   "hinweis": "на столе́ – Präpositiv, denn wo? Die Betonung springt auf die Endung."
+  },
+  {
+   "id": "prilavok",
+   "ru": "прила́вок",
+   "de": "der Ladentisch",
+   "genus": "m",
+   "satz": "Продавщи́ца стои́т за прила́вком.",
+   "satz_de": "Die Verkäuferin steht hinter dem Ladentisch.",
+   "hinweis": "за прила́вком – Instrumental, denn за bei „wo?“; das о fällt aus."
+  },
+  {
+   "id": "paket",
+   "ru": "паке́т",
+   "de": "die Tüte",
+   "genus": "m",
+   "satz": "Вам ну́жен паке́т?",
+   "satz_de": "Brauchen Sie eine Tüte?",
+   "hinweis": "вам ну́жен паке́т – wörtlich „Ihnen ist eine Tüte nötig“."
+  },
+  {
+   "id": "penal",
+   "ru": "пена́л",
+   "de": "das Federmäppchen",
+   "genus": "m",
+   "satz": "В пена́ле лежа́т карандаши́.",
+   "satz_de": "Im Federmäppchen liegen Bleistifte.",
+   "hinweis": "в пена́ле – Präpositiv, denn wo?"
+  },
+  {
+   "id": "kraski",
+   "ru": "кра́ски",
+   "de": "die Farben (Malkasten)",
+   "genus": "pl",
+   "satz": "Ма́ша рису́ет кра́сками.",
+   "satz_de": "Mascha malt mit Farben.",
+   "hinweis": "кра́сками – Instrumental Mehrzahl, denn womit? Endung -ами."
+  },
+  {
+   "id": "lineyka",
+   "ru": "лине́йка",
+   "de": "das Lineal",
+   "genus": "f",
+   "satz": "Я черчу́ лине́йкой.",
+   "satz_de": "Ich zeichne mit dem Lineal.",
+   "hinweis": "лине́йкой – Instrumental, denn womit?"
+  },
+  {
+   "id": "lastik",
+   "ru": "ла́стик",
+   "de": "der Radiergummi",
+   "genus": "m",
+   "satz": "Да́йте, пожа́луйста, ла́стик.",
+   "satz_de": "Geben Sie mir bitte einen Radiergummi.",
+   "hinweis": "ла́стик – Akkusativ, denn was? Unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "karandash",
+   "ru": "каранда́ш",
+   "de": "der Bleistift",
+   "genus": "m",
+   "satz": "У меня́ нет карандаша́.",
+   "satz_de": "Ich habe keinen Bleistift.",
+   "hinweis": "нет карандаша́ – Genitiv nach нет; die Betonung springt auf die Endung."
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка",
+   "de": "das Schild",
+   "genus": "f",
+   "satz": "На табли́чке напи́сано «Ка́сса».",
+   "satz_de": "Auf dem Schild steht „Kasse“.",
+   "hinweis": "на табли́чке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "portret",
+   "ru": "портре́т",
+   "de": "das Porträt",
+   "genus": "m",
+   "satz": "На стене́ виси́т портре́т Пу́шкина.",
+   "satz_de": "An der Wand hängt ein Porträt Puschkins.",
+   "hinweis": "портре́т Пу́шкина – Genitiv, denn wessen Porträt?"
+  },
+  {
+   "id": "plakat",
+   "ru": "плака́т",
+   "de": "das Plakat",
+   "genus": "m",
+   "satz": "На плака́те напи́сано: «Чита́й!»",
+   "satz_de": "Auf dem Plakat steht: „Lies!“",
+   "hinweis": "на плака́те – Präpositiv, denn wo?"
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "satz": "Часы́ пока́зывают де́вять.",
+   "satz_de": "Die Uhr zeigt neun.",
+   "hinweis": "часы́ – immer Mehrzahl, auch wenn es nur eine Uhr ist."
+  },
+  {
+   "id": "kalendar",
+   "ru": "календа́рь",
+   "de": "der Kalender",
+   "genus": "m",
+   "satz": "На календаре́ дека́брь.",
+   "satz_de": "Auf dem Kalender ist Dezember.",
+   "hinweis": "на календаре́ – Präpositiv, denn wo? Endung -ь → -е́."
+  },
+  {
+   "id": "korzina",
+   "ru": "корзи́на",
+   "de": "der Korb",
+   "genus": "f",
+   "satz": "Возьми́те корзи́ну для книг.",
+   "satz_de": "Nehmen Sie einen Korb für die Bücher.",
+   "hinweis": "для книг – Genitiv Mehrzahl nach для."
+  },
+  {
+   "id": "ognetushitel",
+   "ru": "огнетуши́тель",
+   "de": "der Feuerlöscher",
+   "genus": "m",
+   "satz": "Огнетуши́тель стои́т у две́ри.",
+   "satz_de": "Der Feuerlöscher steht an der Tür.",
+   "hinweis": "у две́ри – Genitiv nach у."
+  },
+  {
+   "id": "tsvetok",
+   "ru": "цвето́к",
+   "de": "die Topfblume",
+   "genus": "m",
+   "satz": "Цвето́к стои́т на окне́.",
+   "satz_de": "Die Topfblume steht am Fenster.",
+   "hinweis": "Mehrzahl: цветы́."
+  },
+  {
+   "id": "nina",
+   "ru": "продавщи́ца",
+   "de": "die Verkäuferin",
+   "genus": "f",
+   "satz": "Продавщи́ца помога́ет покупа́телю.",
+   "satz_de": "Die Verkäuferin hilft dem Kunden.",
+   "hinweis": "покупа́телю – Dativ, denn wem hilft sie? помога́ть verlangt den Dativ."
+  },
+  {
+   "id": "misha",
+   "ru": "ма́льчик",
+   "de": "der Junge",
+   "genus": "m",
+   "satz": "Ма́льчик чита́ет у по́лки.",
+   "satz_de": "Der Junge liest am Regal.",
+   "hinweis": "у по́лки – Genitiv nach у."
+  },
+  {
+   "id": "kot",
+   "ru": "кот",
+   "de": "der Kater",
+   "genus": "m",
+   "satz": "Наш кот спит на кни́гах.",
+   "satz_de": "Unser Kater schläft auf den Büchern.",
+   "hinweis": "на кни́гах – Präpositiv Mehrzahl, denn wo? Endung -ах."
+  },
+  {
+   "id": "kreslo",
+   "ru": "кре́сло",
+   "de": "der Sessel",
+   "genus": "n",
+   "satz": "Де́душка сиди́т в кре́сле.",
+   "satz_de": "Opa sitzt im Sessel.",
+   "hinweis": "в кре́сле – Präpositiv, denn wo? Sächlich: -о → -е."
+  },
+  {
+   "id": "podushka",
+   "ru": "поду́шка",
+   "de": "das Kissen",
+   "genus": "f",
+   "satz": "Поду́шка лежи́т в кре́сле.",
+   "satz_de": "Das Kissen liegt im Sessel.",
+   "hinweis": "Nominativ: Subjekt. в кре́сле – Präpositiv, denn wo?"
+  },
+  {
+   "id": "pled",
+   "ru": "плед",
+   "de": "die Wolldecke",
+   "genus": "m",
+   "satz": "Накро́йся пле́дом.",
+   "satz_de": "Deck dich mit der Decke zu.",
+   "hinweis": "пле́дом – Instrumental, denn womit?"
+  },
+  {
+   "id": "torsher",
+   "ru": "торше́р",
+   "de": "die Stehlampe",
+   "genus": "m",
+   "satz": "Торше́р све́тит на кни́гу.",
+   "satz_de": "Die Stehlampe scheint auf das Buch.",
+   "hinweis": "на кни́гу – Akkusativ, denn wohin scheint sie?"
+  },
+  {
+   "id": "stolik",
+   "ru": "сто́лик",
+   "de": "das Tischchen",
+   "genus": "m",
+   "satz": "Ча́шка стои́т на сто́лике.",
+   "satz_de": "Die Tasse steht auf dem Tischchen.",
+   "hinweis": "на сто́лике – Präpositiv, denn wo?"
+  },
+  {
+   "id": "chashka",
+   "ru": "ча́шка",
+   "de": "die Tasse",
+   "genus": "f",
+   "satz": "В ча́шке чай.",
+   "satz_de": "In der Tasse ist Tee.",
+   "hinweis": "в ча́шке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "ochki",
+   "ru": "очки́",
+   "de": "die Brille",
+   "genus": "pl",
+   "satz": "Где мои́ очки́?",
+   "satz_de": "Wo ist meine Brille?",
+   "hinweis": "очки́ – immer Mehrzahl."
+  },
+  {
+   "id": "stul",
+   "ru": "стул",
+   "de": "der Stuhl",
+   "genus": "m",
+   "satz": "Ма́льчик сиди́т на сту́ле.",
+   "satz_de": "Der Junge sitzt auf dem Stuhl.",
+   "hinweis": "на сту́ле – Präpositiv, denn wo? Mehrzahl: сту́лья."
+  },
+  {
+   "id": "kovyor",
+   "ru": "ковёр",
+   "de": "der Teppich",
+   "genus": "m",
+   "satz": "Де́ти игра́ют на ковре́.",
+   "satz_de": "Die Kinder spielen auf dem Teppich.",
+   "hinweis": "на ковре́ – Präpositiv; das ё fällt aus."
+  },
+  {
+   "id": "mishka",
+   "ru": "плю́шевый ми́шка",
+   "de": "der Plüschbär",
+   "genus": "m",
+   "satz": "Ми́шка сиди́т на ковре́.",
+   "satz_de": "Der Bär sitzt auf dem Teppich.",
+   "hinweis": "ми́шка – männlich, obwohl es auf -а endet: плю́шевый ми́шка."
+  },
+  {
+   "id": "vitrina",
+   "ru": "витри́на",
+   "de": "das Schaufenster (Auslage)",
+   "genus": "f",
+   "satz": "В витри́не стоя́т кни́ги.",
+   "satz_de": "Im Schaufenster stehen Bücher.",
+   "hinweis": "в витри́не – Präpositiv, denn wo?"
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "За окно́м Кра́сная пло́щадь.",
+   "satz_de": "Vor dem Fenster liegt der Rote Platz.",
+   "hinweis": "за окно́м – Instrumental: за (hinter/draußen) bei „wo?“."
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "das Fensterbrett",
+   "genus": "m",
+   "satz": "Не сади́тесь на подоко́нник.",
+   "satz_de": "Setzen Sie sich nicht aufs Fensterbrett.",
+   "hinweis": "на подоко́нник – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Закро́йте, пожа́луйста, дверь.",
+   "satz_de": "Schließen Sie bitte die Tür.",
+   "hinweis": "дверь – weiblich, obwohl sie auf -ь endet. Akkusativ wie Nominativ."
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Fußboden",
+   "genus": "m",
+   "satz": "Кни́га упа́ла на пол.",
+   "satz_de": "Das Buch ist auf den Boden gefallen.",
+   "hinweis": "на пол – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (Zimmer)",
+   "genus": "m",
+   "satz": "Ла́мпы вися́т под потолко́м.",
+   "satz_de": "Die Lampen hängen unter der Decke.",
+   "hinweis": "под потолко́м – Instrumental nach под; das о fällt aus."
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "Портре́ты вися́т на стене́.",
+   "satz_de": "Die Porträts hängen an der Wand.",
+   "hinweis": "на стене́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Вдоль пли́нтуса лежи́т про́вод.",
+   "satz_de": "Entlang der Fußleiste liegt ein Kabel.",
+   "hinweis": "вдоль пли́нтуса – Genitiv nach вдоль."
+  },
+  {
+   "id": "lyustra",
+   "ru": "лю́стра",
+   "de": "die Deckenlampe",
+   "genus": "f",
+   "satz": "Лю́стра све́тит я́рко.",
+   "satz_de": "Die Deckenlampe leuchtet hell.",
+   "hinweis": "Nominativ: Subjekt."
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель у две́ри.",
+   "satz_de": "Der Lichtschalter ist neben der Tür.",
+   "hinweis": "у две́ри – Genitiv nach у."
+  },
+  {
+   "id": "rozetka",
+   "ru": "розе́тка",
+   "de": "die Steckdose",
+   "genus": "f",
+   "satz": "Розе́тка в стене́.",
+   "satz_de": "Die Steckdose ist in der Wand.",
+   "hinweis": "в стене́ – Präpositiv, denn wo?"
+  }
+ ],
+ "raum": {
+  "start": {
+   "x": 4.7,
+   "z": -0.95,
+   "dreh": 0.12,
+   "neig": -0.1
+  },
+  "orte": [
+   {
+    "x": 4.7,
+    "z": -0.95,
+    "dreh": 0.12,
+    "neig": -0.1,
+    "ru": "Весь магази́н",
+    "de": "ganzer Laden"
+   },
+   {
+    "x": 2.9,
+    "z": -3.9,
+    "dreh": 0,
+    "neig": -0.05,
+    "ru": "По́лки",
+    "de": "Regale mit Leiter"
+   },
+   {
+    "x": 3.85,
+    "z": -1.6,
+    "dreh": 0,
+    "neig": -0.35,
+    "ru": "Нови́нки",
+    "de": "Tisch mit den Neuheiten"
+   },
+   {
+    "x": 2.6,
+    "z": -3.9,
+    "dreh": 1.5707963267948966,
+    "neig": -0.3,
+    "ru": "Де́тский уголо́к",
+    "de": "Kinderecke"
+   },
+   {
+    "x": 5.0,
+    "z": -3.0,
+    "dreh": -1.5707963267948966,
+    "neig": -0.15,
+    "ru": "Ка́сса",
+    "de": "Kasse und Schreibwaren"
+   },
+   {
+    "x": 2.3,
+    "z": -1.8,
+    "dreh": 1.5707963267948966,
+    "neig": -0.2,
+    "ru": "Кре́сло",
+    "de": "Lesesessel"
+   },
+   {
+    "x": 2.8,
+    "z": -2.0,
+    "dreh": 3.141592653589793,
+    "neig": -0.25,
+    "ru": "Витри́на",
+    "de": "Schaufenster"
+   }
+  ],
+  "spiegel": [
+   4.2,
+   1.5,
+   -2.0
+  ],
+  "figuren": {
+   "nina": {
+    "name": "Ни́на Петро́вна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a6a4a",
+    "oben": "#3f5a4a",
+    "hose": "#33302e",
+    "x": 7.55,
+    "z": -3.0,
+    "ry": -1.5707963267948966
+   },
+   "misha": {
+    "name": "Ми́ша",
+    "stimme": "maennlich",
+    "haar": "#c98a3a",
+    "oben": "#c8502f",
+    "hose": "#3a4a6a",
+    "gross": 0.76,
+    "x": 2.5,
+    "z": -4.7,
+    "ry": 3.141592653589793
+   },
+   "lena": {
+    "name": "Ле́на",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#3a2a20",
+    "oben": "#c96a78",
+    "hose": "#3a4a5a",
+    "x": 5.4,
+    "z": -3.0,
+    "ry": 1.5707963267948966,
+    "weg": true
+   },
+   "pyotr": {
+    "name": "Пётр Ильи́ч",
+    "stimme": "maennlich",
+    "haar": "#c8c4bc",
+    "oben": "#6a5a4a",
+    "hose": "#444048",
+    "x": 0.82,
+    "z": -1.65,
+    "ry": 1.5707963267948966,
+    "sitzt": true,
+    "beine": true,
+    "podest": 0.06,
+    "weg": true
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "podarok",
+   "ru": "Пода́рок для ба́бушки",
+   "de": "Ein Geschenk für Oma",
+   "zeichen": "🎁",
+   "thema": "о чём? (Präpositiv)",
+   "szenen": [
+    {
+     "ru": "За́втра у ба́бушки день рожде́ния.",
+     "de": "Morgen hat Oma Geburtstag.",
+     "blick": "kalendar",
+     "licht": "morgen",
+     "figuren": {
+      "misha": {
+       "weg": true
+      },
+      "lena": {
+       "x": 5.9,
+       "z": -1.0,
+       "ry": 3.141592653589793,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Ле́на идёт в кни́жный магази́н.",
+     "de": "Lena geht in die Buchhandlung.",
+     "blick": "dver"
+    },
+    {
+     "ru": "Здра́вствуйте! Я ищу́ пода́рок для ба́бушки.",
+     "de": "Guten Tag! Ich suche ein Geschenk für meine Oma.",
+     "wer": "lena",
+     "figuren": {
+      "lena": {
+       "x": 5.6,
+       "z": -3.0,
+       "ry": 1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "А что она́ лю́бит чита́ть?",
+     "de": "Und was liest sie gern?",
+     "wer": "nina"
+    },
+    {
+     "ru": "Она́ лю́бит чита́ть о приро́де и о ко́шках.",
+     "de": "Sie liest gern über die Natur und über Katzen.",
+     "wer": "lena"
+    },
+    {
+     "ru": "У нас есть кни́га о ко́шках. Вон она́, в витри́не.",
+     "de": "Wir haben ein Buch über Katzen. Dort ist es, im Schaufenster.",
+     "wer": "nina",
+     "blick": "vitrina"
+    },
+    {
+     "ru": "Ле́на смо́трит на кни́ги на столе́.",
+     "de": "Lena schaut sich die Bücher auf dem Tisch an.",
+     "blick": "stol",
+     "figuren": {
+      "lena": {
+       "x": 3.9,
+       "z": -1.75,
+       "ry": 3.141592653589793,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "А о чём кни́га с до́миком на обло́жке?",
+     "de": "Und wovon handelt das Buch mit dem Häuschen auf dem Umschlag?",
+     "wer": "lena",
+     "blick": "oblozhka"
+    },
+    {
+     "ru": "Э́то рома́н о любви́ и о ста́ром до́ме у реки́.",
+     "de": "Das ist ein Roman über die Liebe und über ein altes Haus am Fluss.",
+     "wer": "nina",
+     "blick": "oblozhka"
+    },
+    {
+     "ru": "Ле́на до́лго ду́мает и берёт кни́гу о ко́шках.",
+     "de": "Lena überlegt lange und nimmt das Buch über Katzen.",
+     "blick": "vitrina",
+     "ort": {
+      "x": 2.9,
+      "z": -2.05,
+      "dreh": -2.5,
+      "neig": -0.12
+     },
+     "figuren": {
+      "lena": {
+       "x": 3.9,
+       "z": -1.0,
+       "ry": 3.141592653589793,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "У ка́ссы она́ берёт ещё и закла́дку.",
+     "de": "An der Kasse nimmt sie auch noch ein Lesezeichen.",
+     "blick": "zakladka",
+     "ort": {
+      "x": 5.0,
+      "z": -4.6,
+      "dreh": -2.5,
+      "neig": -0.12
+     },
+     "figuren": {
+      "lena": {
+       "x": 5.6,
+       "z": -2.6,
+       "ry": 1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Заверну́ть в пода́рочную бума́гу?",
+     "de": "Soll ich es in Geschenkpapier einpacken?",
+     "wer": "nina",
+     "blick": "kassa",
+     "ort": {
+      "x": 5.0,
+      "z": -4.6,
+      "dreh": -2.5,
+      "neig": -0.12
+     }
+    },
+    {
+     "ru": "Да, пожа́луйста! Спаси́бо!",
+     "de": "Ja, bitte! Danke!",
+     "wer": "lena"
+    },
+    {
+     "ru": "Вдруг наш кот пры́гает и сади́тся пря́мо на пода́рок.",
+     "de": "Plötzlich springt unser Kater und setzt sich mitten auf das Geschenk.",
+     "blick": "kot"
+    },
+    {
+     "ru": "Ви́дите? Он то́же лю́бит кни́ги о ко́шках!",
+     "de": "Sehen Sie? Er mag auch Bücher über Katzen!",
+     "wer": "nina",
+     "blick": "kot"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Для кого́ пода́рок?",
+     "de": "Für wen ist das Geschenk?",
+     "richtig": {
+      "ru": "Пода́рок для ба́бушки.",
+      "de": "Das Geschenk ist für die Oma."
+     },
+     "falsch": [
+      {
+       "ru": "Пода́рок для ма́мы.",
+       "de": "Das Geschenk ist für die Mutter.",
+       "hinweis": "Lies den ersten Satz: Wer hat morgen Geburtstag?"
+      },
+      {
+       "ru": "Пода́рок для учи́тельницы.",
+       "de": "Das Geschenk ist für die Lehrerin.",
+       "hinweis": "Eine Lehrerin kommt in der Geschichte nicht vor."
+      }
+     ]
+    },
+    {
+     "ru": "О чём лю́бит чита́ть ба́бушка?",
+     "de": "Worüber liest Oma gern?",
+     "richtig": {
+      "ru": "О приро́де и о ко́шках.",
+      "de": "Über Natur und Katzen."
+     },
+     "falsch": [
+      {
+       "ru": "О спо́рте и о маши́нах.",
+       "de": "Über Sport und Autos.",
+       "hinweis": "Lena sagt etwas anderes. Lies den fünften Satz."
+      },
+      {
+       "ru": "О ко́смосе и о звёздах.",
+       "de": "Über den Weltraum und die Sterne.",
+       "hinweis": "Davon spricht in der Geschichte niemand."
+      }
+     ]
+    },
+    {
+     "ru": "О чём рома́н?",
+     "de": "Wovon handelt der Roman?",
+     "richtig": {
+      "ru": "О любви́ и о ста́ром до́ме.",
+      "de": "Von der Liebe und einem alten Haus."
+     },
+     "falsch": [
+      {
+       "ru": "О ко́шках и о соба́ках.",
+       "de": "Von Katzen und Hunden.",
+       "hinweis": "Das Buch über Katzen ist ein anderes. Der Roman hat ein Häuschen auf dem Umschlag."
+      },
+      {
+       "ru": "О шко́ле и об уро́ках.",
+       "de": "Von Schule und Unterricht.",
+       "hinweis": "Von der Schule ist hier keine Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Кто сади́тся на пода́рок?",
+     "de": "Wer setzt sich auf das Geschenk?",
+     "richtig": {
+      "ru": "Сади́тся кот.",
+      "de": "Der Kater setzt sich darauf."
+     },
+     "falsch": [
+      {
+       "ru": "Сади́тся Ни́на Петро́вна.",
+       "de": "Nina Petrowna setzt sich darauf.",
+       "hinweis": "Die Verkäuferin lacht nur. Lies den vorletzten Satz."
+      },
+      {
+       "ru": "Сади́тся ба́бушка.",
+       "de": "Oma setzt sich darauf.",
+       "hinweis": "Die Oma ist gar nicht im Laden."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    5,
+    9,
+    14
+   ]
+  },
+  {
+   "id": "poet",
+   "ru": "Поэ́т на по́лке",
+   "de": "Der Dichter im Regal",
+   "zeichen": "🪶",
+   "thema": "Dichter und Bücher: был + Instrumental",
+   "szenen": [
+    {
+     "ru": "Ми́ша стои́т у по́лок и чита́ет фами́лии.",
+     "de": "Mischa steht an den Regalen und liest die Namen.",
+     "blick": "polka",
+     "ort": {
+      "x": 1.9,
+      "z": -2.6,
+      "dreh": -0.2,
+      "neig": -0.05
+     },
+     "licht": null,
+     "figuren": {
+      "misha": {
+       "x": 2.5,
+       "z": -4.7,
+       "ry": 3.141592653589793,
+       "weg": false
+      },
+      "nina": {
+       "x": 3.9,
+       "z": -4.5,
+       "ry": 3.141592653589793
+      }
+     }
+    },
+    {
+     "ru": "Мне нужны́ стихи́ Пу́шкина для шко́лы.",
+     "de": "Ich brauche Gedichte von Puschkin für die Schule.",
+     "wer": "misha",
+     "blick": "stikhi"
+    },
+    {
+     "ru": "Пу́шкин – вели́кий ру́сский поэ́т.",
+     "de": "Puschkin ist ein großer russischer Dichter.",
+     "wer": "nina",
+     "blick": "portret",
+     "ort": {
+      "x": 1.9,
+      "z": -2.45,
+      "dreh": 1.5707963267948966,
+      "neig": 0.05,
+      "zeige": [
+       0.0,
+       1.37,
+       -3.28,
+       0.04,
+       1.99,
+       -2.76
+      ]
+     }
+    },
+    {
+     "ru": "Он написа́л рома́н в стиха́х «Евге́ний Оне́гин».",
+     "de": "Er hat den Versroman „Eugen Onegin“ geschrieben.",
+     "wer": "nina",
+     "blick": "portret",
+     "ort": {
+      "x": 1.9,
+      "z": -2.45,
+      "dreh": 1.5707963267948966,
+      "neig": 0.05,
+      "zeige": [
+       0.0,
+       1.37,
+       -3.28,
+       0.04,
+       1.99,
+       -2.76
+      ]
+     }
+    },
+    {
+     "ru": "А кто э́то, в очка́х?",
+     "de": "Und wer ist das, mit der Brille?",
+     "wer": "misha",
+     "blick": "portret",
+     "ort": {
+      "x": 1.9,
+      "z": -2.45,
+      "dreh": 1.5707963267948966,
+      "neig": 0.05,
+      "zeige": [
+       0.0,
+       1.37,
+       -2.71,
+       0.04,
+       1.99,
+       -2.19
+      ]
+     },
+     "figuren": {
+      "misha": {
+       "x": 1.6,
+       "z": -2.5,
+       "ry": -1.5707963267948966,
+       "weg": false
+      },
+      "nina": {
+       "x": 1.8,
+       "z": -3.2,
+       "ry": -1.5707963267948966
+      }
+     }
+    },
+    {
+     "ru": "Э́то Че́хов. Он был врачо́м и писа́телем.",
+     "de": "Das ist Tschechow. Er war Arzt und Schriftsteller.",
+     "wer": "nina",
+     "blick": "portret",
+     "ort": {
+      "x": 1.9,
+      "z": -2.45,
+      "dreh": 1.5707963267948966,
+      "neig": 0.05,
+      "zeige": [
+       0.0,
+       1.37,
+       -2.71,
+       0.04,
+       1.99,
+       -2.19
+      ]
+     }
+    },
+    {
+     "ru": "А э́то А́нна Ахма́това. Она́ писа́ла стихи́.",
+     "de": "Und das ist Anna Achmatowa. Sie hat Gedichte geschrieben.",
+     "wer": "nina",
+     "blick": "portret",
+     "ort": {
+      "x": 1.9,
+      "z": -2.45,
+      "dreh": 1.5707963267948966,
+      "neig": 0.05,
+      "zeige": [
+       0.0,
+       1.37,
+       -2.14,
+       0.04,
+       1.99,
+       -1.62
+      ]
+     }
+    },
+    {
+     "ru": "Ми́ша открыва́ет кни́гу на страни́це со́рок четы́ре.",
+     "de": "Mischa schlägt das Buch auf Seite vierundvierzig auf.",
+     "blick": "stranitsa",
+     "figuren": {
+      "misha": {
+       "x": 2.45,
+       "z": -2.1,
+       "ry": 3.141592653589793,
+       "weg": false
+      },
+      "nina": {
+       "x": 3.2,
+       "z": -2.0,
+       "ry": -2.4
+      }
+     }
+    },
+    {
+     "ru": "«У лукомо́рья дуб зелёный, Злата́я цепь на ду́бе том…»",
+     "de": "„Eine grüne Eiche steht an der Meeresbucht, eine goldene Kette hängt an dieser Eiche …“",
+     "wer": "misha",
+     "blick": "stranitsa"
+    },
+    {
+     "ru": "«И днём и но́чью кот учёный Всё хо́дит по цепи́ круго́м».",
+     "de": "„Und Tag und Nacht geht ein gelehrter Kater an der Kette rundherum.“",
+     "wer": "misha",
+     "blick": "stranitsa"
+    },
+    {
+     "ru": "Учёный кот? Как наш!",
+     "de": "Ein gelehrter Kater? Wie unserer!",
+     "wer": "misha",
+     "blick": "kot"
+    },
+    {
+     "ru": "Да, наш кот то́же о́чень учёный. Он спит на кни́гах.",
+     "de": "Ja, unser Kater ist auch sehr gelehrt. Er schläft auf den Büchern.",
+     "wer": "nina",
+     "blick": "kot"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что и́щет Ми́ша?",
+     "de": "Was sucht Mischa?",
+     "richtig": {
+      "ru": "Он и́щет стихи́ Пу́шкина.",
+      "de": "Er sucht Gedichte von Puschkin."
+     },
+     "falsch": [
+      {
+       "ru": "Он и́щет расска́зы Че́хова.",
+       "de": "Er sucht Erzählungen von Tschechow.",
+       "hinweis": "Nach Tschechow fragt Mischa erst später, beim Porträt. Lies den zweiten Satz."
+      },
+      {
+       "ru": "Он и́щет слова́рь.",
+       "de": "Er sucht ein Wörterbuch.",
+       "hinweis": "Ein Wörterbuch braucht Mischa hier nicht."
+      }
+     ]
+    },
+    {
+     "ru": "Кем был Че́хов?",
+     "de": "Was war Tschechow?",
+     "richtig": {
+      "ru": "Он был врачо́м и писа́телем.",
+      "de": "Er war Arzt und Schriftsteller."
+     },
+     "falsch": [
+      {
+       "ru": "Он был учи́телем и худо́жником.",
+       "de": "Er war Lehrer und Maler.",
+       "hinweis": "Lies den sechsten Satz: Nina Petrowna sagt etwas anderes."
+      },
+      {
+       "ru": "Он был поэ́том и солда́том.",
+       "de": "Er war Dichter und Soldat.",
+       "hinweis": "Lies den sechsten Satz. Tschechow hatte mit Medizin zu tun."
+      }
+     ]
+    },
+    {
+     "ru": "Что написа́л Пу́шкин?",
+     "de": "Was hat Puschkin geschrieben?",
+     "richtig": {
+      "ru": "Он написа́л «Евге́ния Оне́гина».",
+      "de": "Er hat „Eugen Onegin“ geschrieben."
+     },
+     "falsch": [
+      {
+       "ru": "Он написа́л «Вишнёвый сад».",
+       "de": "Er hat den „Kirschgarten“ geschrieben.",
+       "hinweis": "Den „Kirschgarten“ hat Tschechow geschrieben."
+      },
+      {
+       "ru": "Он написа́л «Войну́ и мир».",
+       "de": "Er hat „Krieg und Frieden“ geschrieben.",
+       "hinweis": "„Krieg und Frieden“ ist von Tolstoi."
+      }
+     ]
+    },
+    {
+     "ru": "Кто хо́дит по цепи́?",
+     "de": "Wer geht an der Kette?",
+     "richtig": {
+      "ru": "По цепи́ хо́дит кот.",
+      "de": "An der Kette geht der Kater."
+     },
+     "falsch": [
+      {
+       "ru": "По цепи́ хо́дит пёс.",
+       "de": "An der Kette geht ein Hund.",
+       "hinweis": "Im Gedicht ist es kein Hund. Lies den zehnten Satz."
+      },
+      {
+       "ru": "По цепи́ хо́дит Ми́ша.",
+       "de": "Mischa geht an der Kette.",
+       "hinweis": "Mischa liest das Gedicht nur vor."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    4,
+    6,
+    8,
+    11
+   ]
+  },
+  {
+   "id": "zakladka_ist",
+   "ru": "Забы́тая закла́дка",
+   "de": "Das vergessene Lesezeichen",
+   "zeichen": "🔖",
+   "thema": "где? – in welchem Buch, auf welcher Seite?",
+   "szenen": [
+    {
+     "ru": "Пётр Ильи́ч ка́ждый день чита́ет здесь в кре́сле.",
+     "de": "Pjotr Iljitsch liest hier jeden Tag im Sessel.",
+     "blick": "kreslo",
+     "licht": "abend",
+     "figuren": {
+      "pyotr": {
+       "weg": false
+      },
+      "misha": {
+       "weg": true
+      },
+      "nina": {
+       "x": 2.0,
+       "z": -2.3,
+       "ry": -1.0
+      }
+     }
+    },
+    {
+     "ru": "Вчера́ он забы́л свою́ закла́дку в како́й-то кни́ге.",
+     "de": "Gestern hat er sein Lesezeichen in irgendeinem Buch vergessen.",
+     "blick": "zakladka"
+    },
+    {
+     "ru": "Ни́на Петро́вна, беда́! Где моя́ закла́дка?",
+     "de": "Nina Petrowna, ein Unglück! Wo ist mein Lesezeichen?",
+     "wer": "pyotr"
+    },
+    {
+     "ru": "А в како́й кни́ге вы вчера́ чита́ли?",
+     "de": "In welchem Buch haben Sie denn gestern gelesen?",
+     "wer": "nina"
+    },
+    {
+     "ru": "Не по́мню. В како́й-то си́ней…",
+     "de": "Ich weiß nicht mehr. In irgendeinem blauen …",
+     "wer": "pyotr"
+    },
+    {
+     "ru": "Ни́на идёт к по́лке и берёт си́ние кни́ги.",
+     "de": "Nina geht zum Regal und nimmt die blauen Bücher.",
+     "blick": "polka",
+     "ort": {
+      "x": 3.2,
+      "z": -2.15,
+      "dreh": -0.4,
+      "neig": -0.05
+     },
+     "figuren": {
+      "nina": {
+       "x": 4.2,
+       "z": -4.6,
+       "ry": 3.141592653589793
+      }
+     }
+    },
+    {
+     "ru": "В пе́рвой кни́ге закла́дки нет. Во второ́й то́же нет.",
+     "de": "Im ersten Buch ist kein Lesezeichen. Im zweiten auch nicht.",
+     "blick": "stikhi"
+    },
+    {
+     "ru": "Мо́жет быть, она́ в словаре́?",
+     "de": "Vielleicht ist es im Wörterbuch?",
+     "wer": "pyotr",
+     "blick": "slovar"
+    },
+    {
+     "ru": "В словаре́ на со́рок пя́той страни́це лежи́т фотогра́фия.",
+     "de": "Im Wörterbuch liegt auf der fünfundvierzigsten Seite ein Foto.",
+     "blick": "slovar"
+    },
+    {
+     "ru": "Вот она́! Моя́ закла́дка – э́то фо́то жены́ на Байка́ле.",
+     "de": "Da ist es! Mein Lesezeichen ist ein Foto meiner Frau am Baikalsee.",
+     "wer": "pyotr",
+     "figuren": {
+      "pyotr": {
+       "x": 4.2,
+       "z": -3.9,
+       "ry": 3.141592653589793,
+       "sitzt": false,
+       "podest": 0,
+       "weg": false
+      },
+      "nina": {
+       "x": 4.6,
+       "z": -4.4,
+       "ry": -0.6
+      }
+     }
+    },
+    {
+     "ru": "Краси́вое ме́сто! А где ва́ша жена́ сейча́с?",
+     "de": "Ein schöner Ort! Und wo ist Ihre Frau jetzt?",
+     "wer": "nina",
+     "blick": "karta"
+    },
+    {
+     "ru": "До́ма, печёт пирожки́. Ой, мне пора́!",
+     "de": "Zu Hause, sie bäckt Piroggen. Oh, ich muss los!",
+     "wer": "pyotr",
+     "blick": "chasy"
+    },
+    {
+     "ru": "Он бежи́т домо́й. А фотогра́фия оста́лась лежа́ть на столе́!",
+     "de": "Er läuft nach Hause. Und das Foto ist auf dem Tisch liegen geblieben!",
+     "blick": "stol",
+     "figuren": {
+      "pyotr": {
+       "x": 6.1,
+       "z": -0.9,
+       "ry": 0.0,
+       "sitzt": false,
+       "podest": 0,
+       "weg": false
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что забы́л Пётр Ильи́ч вчера́?",
+     "de": "Was hat Pjotr Iljitsch gestern vergessen?",
+     "richtig": {
+      "ru": "Он забы́л закла́дку.",
+      "de": "Er hat das Lesezeichen vergessen."
+     },
+     "falsch": [
+      {
+       "ru": "Он забы́л очки́.",
+       "de": "Er hat die Brille vergessen.",
+       "hinweis": "Lies den zweiten Satz."
+      },
+      {
+       "ru": "Он забы́л пирожки́.",
+       "de": "Er hat die Piroggen vergessen.",
+       "hinweis": "Die Piroggen bäckt seine Frau zu Hause."
+      }
+     ]
+    },
+    {
+     "ru": "Где лежи́т фотогра́фия?",
+     "de": "Wo liegt das Foto (als Nina es findet)?",
+     "richtig": {
+      "ru": "В словаре́.",
+      "de": "Im Wörterbuch."
+     },
+     "falsch": [
+      {
+       "ru": "В рома́не.",
+       "de": "Im Roman.",
+       "hinweis": "Lies den neunten Satz."
+      },
+      {
+       "ru": "Под кре́слом.",
+       "de": "Unter dem Sessel.",
+       "hinweis": "Unter dem Sessel sucht in der Geschichte niemand."
+      }
+     ]
+    },
+    {
+     "ru": "Кто на фотогра́фии?",
+     "de": "Wer ist auf dem Foto?",
+     "richtig": {
+      "ru": "Жена́ на Байка́ле.",
+      "de": "Die Ehefrau am Baikalsee."
+     },
+     "falsch": [
+      {
+       "ru": "Кот на окне́.",
+       "de": "Der Kater am Fenster.",
+       "hinweis": "Lies den zehnten Satz."
+      },
+      {
+       "ru": "Ни́на в магази́не.",
+       "de": "Nina im Laden.",
+       "hinweis": "Nina sucht das Foto, sie ist nicht darauf."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ Пётр Ильи́ч бежи́т домо́й?",
+     "de": "Warum läuft Pjotr Iljitsch nach Hause?",
+     "richtig": {
+      "ru": "Жена́ ждёт с пирожка́ми.",
+      "de": "Seine Frau wartet mit Piroggen."
+     },
+     "falsch": [
+      {
+       "ru": "Магази́н уже́ закры́т.",
+       "de": "Der Laden ist schon geschlossen.",
+       "hinweis": "Vom Ladenschluss ist nicht die Rede. Lies den zwölften Satz."
+      },
+      {
+       "ru": "Он идёт на Байка́л.",
+       "de": "Er geht an den Baikalsee.",
+       "hinweis": "Der Baikalsee ist sehr weit. Er ist nur auf dem Foto."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    7,
+    9,
+    13
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-kniga": {
+    "ru": "кни́га",
+    "de": "das Buch"
+   },
+   "ziel-u-roman": {
+    "ru": "рома́н",
+    "de": "der Roman"
+   },
+   "ziel-u-stikhi": {
+    "ru": "стихи́",
+    "de": "die Gedichte, Verse"
+   },
+   "ziel-u-slovar": {
+    "ru": "слова́рь",
+    "de": "das Wörterbuch"
+   },
+   "ziel-u-uchebnik": {
+    "ru": "уче́бник",
+    "de": "das Lehrbuch"
+   },
+   "ziel-u-detskaya_kniga": {
+    "ru": "де́тская кни́га",
+    "de": "das Kinderbuch"
+   },
+   "ziel-u-zhurnal": {
+    "ru": "журна́л",
+    "de": "die Zeitschrift"
+   },
+   "ziel-u-otkrytka": {
+    "ru": "откры́тка",
+    "de": "die Postkarte"
+   },
+   "ziel-u-karta": {
+    "ru": "ка́рта",
+    "de": "die Landkarte"
+   },
+   "ziel-u-tetrad": {
+    "ru": "тетра́дь",
+    "de": "das Heft"
+   },
+   "ziel-u-ruchka": {
+    "ru": "ру́чка",
+    "de": "der Kugelschreiber"
+   },
+   "ziel-u-oblozhka": {
+    "ru": "обло́жка",
+    "de": "der Buchumschlag"
+   },
+   "ziel-u-stranitsa": {
+    "ru": "страни́ца",
+    "de": "die Seite"
+   },
+   "ziel-u-polka": {
+    "ru": "по́лка",
+    "de": "das Regalbrett"
+   },
+   "ziel-u-lestnitsa": {
+    "ru": "ле́стница",
+    "de": "die Leiter"
+   },
+   "ziel-u-kassa": {
+    "ru": "ка́сса",
+    "de": "die Kasse"
+   },
+   "ziel-u-zakladka": {
+    "ru": "закла́дка",
+    "de": "das Lesezeichen"
+   },
+   "ziel-u-globus": {
+    "ru": "гло́бус",
+    "de": "der Globus"
+   },
+   "ziel-u-stol": {
+    "ru": "стол",
+    "de": "der Tisch"
+   },
+   "ziel-u-prilavok": {
+    "ru": "прила́вок",
+    "de": "der Ladentisch"
+   },
+   "ziel-u-karandash": {
+    "ru": "каранда́ш",
+    "de": "der Bleistift"
+   },
+   "ziel-u-stul": {
+    "ru": "стул",
+    "de": "der Stuhl"
+   }
+  },
+  "zadaniya": {
+   "titel": "Im Laden helfen",
+   "text": "Nina Petrowna hat viel zu tun. Hör zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "knizhny01",
+     "ru": "Покажи́, где стоя́т стихи́.",
+     "de": "Zeig, wo die Gedichte stehen.",
+     "ziel": "ziel-u-stikhi",
+     "hinweis": "Schmale Bücher im mittleren Regal, mit dem Umschlag nach vorn.",
+     "falsch": {
+      "ziel-u-roman": "Das ist ein Roman. Gesucht sind Gedichte (стихи́).",
+      "ziel-u-slovar": "Das ist das Wörterbuch. Gesucht sind Gedichte."
+     },
+     "danach": {
+      "ru": "Спаси́бо! Вот они́.",
+      "de": "Danke! Da sind sie."
+     }
+    },
+    {
+     "id": "knizhny02",
+     "ru": "Найди́ слова́рь. Покупа́тель не зна́ет э́то сло́во.",
+     "de": "Finde das Wörterbuch. Der Kunde kennt dieses Wort nicht.",
+     "ziel": "ziel-u-slovar",
+     "hinweis": "Ein dickes blaues Buch im rechten Regal.",
+     "falsch": {
+      "ziel-u-uchebnik": "Das ist ein Lehrbuch. Ein Wörterbuch ist zum Nachschlagen von Wörtern."
+     },
+     "danach": {
+      "ru": "Вот спаси́бо!",
+      "de": "Na, vielen Dank!"
+     }
+    },
+    {
+     "id": "knizhny03",
+     "ru": "Принеси́ уче́бник для шко́лы.",
+     "de": "Bring ein Lehrbuch für die Schule.",
+     "ziel": "ziel-u-uchebnik",
+     "hinweis": "Auf dem Neuheitentisch oder im rechten Regal.",
+     "falsch": {
+      "ziel-u-slovar": "Das ist das Wörterbuch. Gesucht ist ein Lehrbuch.",
+      "ziel-u-detskaya_kniga": "Das ist ein Kinderbuch zum Vergnügen, kein Lehrbuch."
+     },
+     "danach": {
+      "ru": "Шко́льник бу́дет рад… и́ли нет.",
+      "de": "Der Schüler wird sich freuen … oder auch nicht."
+     }
+    },
+    {
+     "id": "knizhny04",
+     "ru": "Где де́тские кни́ги? Покажи́ де́вочке.",
+     "de": "Wo sind die Kinderbücher? Zeig sie dem Mädchen.",
+     "ziel": "ziel-u-detskaya_kniga",
+     "hinweis": "Links, in der Kinderecke auf dem weißen Regal.",
+     "falsch": {
+      "ziel-u-kniga": "Das ist ein Buch für Erwachsene. Die Kinderbücher stehen in der Kinderecke."
+     },
+     "danach": {
+      "ru": "Де́вочка о́чень ра́да.",
+      "de": "Das Mädchen freut sich sehr."
+     }
+    },
+    {
+     "id": "knizhny05",
+     "ru": "Поста́вь кни́гу на по́лку.",
+     "de": "Stell das Buch ins Regal.",
+     "ziel": "ziel-u-polka",
+     "hinweis": "на по́лку – Akkusativ, denn wohin? Tippe ein Regalbrett an.",
+     "falsch": {
+      "ziel-u-stol": "Das ist der Tisch: Da würde man das Buch hinlegen (на стол), nicht ins Regal stellen."
+     },
+     "danach": {
+      "ru": "Кни́га на ме́сте.",
+      "de": "Das Buch steht an seinem Platz."
+     }
+    },
+    {
+     "id": "knizhny06",
+     "ru": "Кни́га наверху́. Мне нужна́ ле́стница!",
+     "de": "Das Buch ist oben. Ich brauche die Leiter!",
+     "ziel": "ziel-u-lestnitsa",
+     "hinweis": "Sie lehnt am großen Regal.",
+     "falsch": {
+      "ziel-u-stul": "Ein Kinderstuhl ist dafür viel zu niedrig. Gesucht ist die Leiter."
+     },
+     "danach": {
+      "ru": "Осторо́жно, не упади́!",
+      "de": "Vorsicht, fall nicht!"
+     }
+    },
+    {
+     "id": "knizhny07",
+     "ru": "Тури́ст хо́чет откры́тку.",
+     "de": "Ein Tourist möchte eine Postkarte.",
+     "ziel": "ziel-u-otkrytka",
+     "hinweis": "Am Drehständer neben der Kasse.",
+     "falsch": {
+      "ziel-u-karta": "Das ist eine Landkarte: ка́рта. Die Postkarte heißt откры́тка."
+     },
+     "danach": {
+      "ru": "Откры́тка из Москвы́!",
+      "de": "Eine Postkarte aus Moskau!"
+     }
+    },
+    {
+     "id": "knizhny08",
+     "ru": "Пробе́й кни́гу на ка́ссе.",
+     "de": "Kassiere das Buch an der Kasse.",
+     "ziel": "ziel-u-kassa",
+     "hinweis": "Sie steht auf dem Ladentisch.",
+     "falsch": {
+      "ziel-u-prilavok": "Das ist der Ladentisch. Gesucht ist das Gerät darauf: die Kasse."
+     },
+     "danach": {
+      "ru": "Чек гото́в.",
+      "de": "Der Bon ist fertig."
+     }
+    },
+    {
+     "id": "knizhny09",
+     "ru": "Где ка́рта Росси́и?",
+     "de": "Wo ist die Karte Russlands?",
+     "ziel": "ziel-u-karta",
+     "hinweis": "Sie hängt an der Wand rechts hinten.",
+     "falsch": {
+      "ziel-u-globus": "Das ist der Globus: Auf ihm ist die ganze Welt. Gesucht ist die Karte an der Wand.",
+      "ziel-u-otkrytka": "Das ist eine Postkarte, keine Landkarte."
+     },
+     "danach": {
+      "ru": "Ви́дишь Байка́л?",
+      "de": "Siehst du den Baikalsee?"
+     }
+    },
+    {
+     "id": "knizhny10",
+     "ru": "Дай мне, пожа́луйста, тетра́дь.",
+     "de": "Gib mir bitte ein Heft.",
+     "ziel": "ziel-u-tetrad",
+     "hinweis": "Im Schreibwarenregal hinter der Kasse.",
+     "falsch": {
+      "ziel-u-kniga": "Ein Buch ist schon bedruckt. Gesucht ist ein leeres Heft."
+     },
+     "danach": {
+      "ru": "Тетра́дь в кле́тку – отли́чно.",
+      "de": "Ein kariertes Heft – prima."
+     }
+    },
+    {
+     "id": "knizhny11",
+     "ru": "Чем подписа́ть чек? Мне нужна́ ру́чка.",
+     "de": "Womit soll ich den Beleg unterschreiben? Ich brauche einen Kugelschreiber.",
+     "ziel": "ziel-u-ruchka",
+     "hinweis": "Kugelschreiber stehen im Becher auf dem Ladentisch.",
+     "falsch": {
+      "ziel-u-karandash": "Das ist ein Bleistift. Unterschreiben sollte man mit dem Kugelschreiber."
+     },
+     "danach": {
+      "ru": "Гото́во, спаси́бо.",
+      "de": "Fertig, danke."
+     }
+    },
+    {
+     "id": "knizhny12",
+     "ru": "Откро́й кни́гу на страни́це со́рок четы́ре.",
+     "de": "Schlag das Buch auf Seite vierundvierzig auf.",
+     "ziel": "ziel-u-stranitsa",
+     "hinweis": "Das aufgeschlagene Buch liegt auf dem Pult.",
+     "falsch": {
+      "ziel-u-oblozhka": "Das ist der Umschlag, also die Außenseite. Gesucht ist eine Seite im Buch."
+     },
+     "danach": {
+      "ru": "«У лукомо́рья дуб зелёный…»",
+      "de": "„Eine grüne Eiche an der Meeresbucht …“"
+     }
+    },
+    {
+     "id": "knizhny13",
+     "ru": "Положи́ закла́дку в кни́гу.",
+     "de": "Leg das Lesezeichen ins Buch.",
+     "ziel": "ziel-u-zakladka",
+     "hinweis": "Bunte Streifen auf dem Neuheitentisch oder an der Kasse.",
+     "falsch": {
+      "ziel-u-ruchka": "Das ist ein Kugelschreiber. Gesucht ist das Lesezeichen."
+     },
+     "danach": {
+      "ru": "Тепе́рь ничего́ не потеря́ется.",
+      "de": "Jetzt geht nichts verloren."
+     }
+    },
+    {
+     "id": "knizhny14",
+     "ru": "Где журна́лы о приро́де?",
+     "de": "Wo sind die Zeitschriften über die Natur?",
+     "ziel": "ziel-u-zhurnal",
+     "hinweis": "Am Zeitschriftenständer neben der Tür.",
+     "falsch": {
+      "ziel-u-kniga": "Das ist ein Buch. Zeitschriften sind dünn und erscheinen regelmäßig."
+     },
+     "danach": {
+      "ru": "Вот «Наш сад».",
+      "de": "Hier ist „Unser Garten“."
+     }
+    },
+    {
+     "id": "knizhny15",
+     "ru": "Покрути́ гло́бус и найди́ Москву́.",
+     "de": "Dreh den Globus und finde Moskau.",
+     "ziel": "ziel-u-globus",
+     "hinweis": "Er steht rechts hinten auf dem niedrigen Regal.",
+     "falsch": {
+      "ziel-u-karta": "Das ist die Wandkarte. Ein Globus ist rund und lässt sich drehen."
+     },
+     "danach": {
+      "ru": "Вот она́ – Москва́!",
+      "de": "Da ist es – Moskau!"
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "o_chyom",
+   "titel": "О чём? – Wovon handelt das Buch?",
+   "zeichen": "💬",
+   "art": "luecke",
+   "regel": "<p><b>о чём?</b> – „worüber?“. Nach <b>о</b> steht der <b>Präpositiv</b>. Meist endet er auf <b>-е</b> (приро́да → о приро́д<b>е</b>, спорт → о спо́рт<b>е</b>), bei Wörtern auf -ия und -ие auf <b>-ии</b> (Росси́я → о Росси́<b>и</b>), in der Mehrzahl auf <b>-ах/-ях</b> (ко́шки → о ко́шк<b>ах</b>).</p><p>Vor einem Vokal а, э, о, у, и heißt es <b>об</b>: об уро́ках.</p>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "Э́та кни́га о …",
+     "de": "Dieses Buch handelt von der Natur.",
+     "richtig": {
+      "text": "приро́де",
+      "erkl": "о приро́де – Präpositiv nach о. Endung -а → -е.",
+      "de": "Dieses Buch handelt von der Natur."
+     },
+     "falsch": [
+      {
+       "text": "приро́да",
+       "de": "die Natur",
+       "hinweis": "Das ist der Nominativ. Nach о steht der Präpositiv."
+      },
+      {
+       "text": "приро́ду",
+       "de": "die Natur (Akk.)",
+       "hinweis": "Das ist der Akkusativ. о (über) verlangt den Präpositiv."
+      }
+     ],
+     "blick": "kniga"
+    },
+    {
+     "text": "Э́тот журна́л о …",
+     "de": "Diese Zeitschrift handelt vom Sport.",
+     "richtig": {
+      "text": "спо́рте",
+      "erkl": "о спо́рте – Präpositiv nach о. Endung -е.",
+      "de": "Diese Zeitschrift handelt vom Sport."
+     },
+     "falsch": [
+      {
+       "text": "спорт",
+       "de": "der Sport",
+       "hinweis": "Das ist der Nominativ. Nach о steht der Präpositiv."
+      },
+      {
+       "text": "спо́рта",
+       "de": "des Sports",
+       "hinweis": "Das ist der Genitiv. Nach о steht der Präpositiv."
+      }
+     ],
+     "blick": "zhurnal"
+    },
+    {
+     "text": "Э́та кни́га о …",
+     "de": "Dieses Buch handelt von Katzen.",
+     "richtig": {
+      "text": "ко́шках",
+      "erkl": "о ко́шках – Präpositiv Mehrzahl. Endung -ах.",
+      "de": "Dieses Buch handelt von Katzen."
+     },
+     "falsch": [
+      {
+       "text": "ко́шки",
+       "de": "die Katzen",
+       "hinweis": "Das ist der Nominativ. Nach о steht der Präpositiv."
+      },
+      {
+       "text": "ко́шек",
+       "de": "der Katzen",
+       "hinweis": "Das ist der Genitiv Mehrzahl. Nach о steht der Präpositiv."
+      }
+     ],
+     "blick": "kot"
+    },
+    {
+     "text": "А́тлас расска́зывает о …",
+     "de": "Der Atlas erzählt von Russland.",
+     "richtig": {
+      "text": "Росси́и",
+      "erkl": "о Росси́и – Präpositiv. Wörter auf -ия enden auf -ии.",
+      "de": "Der Atlas erzählt von Russland."
+     },
+     "falsch": [
+      {
+       "text": "Росси́я",
+       "de": "Russland",
+       "hinweis": "Das ist der Nominativ. Nach о steht der Präpositiv."
+      },
+      {
+       "text": "Росси́ю",
+       "de": "Russland (Akk.)",
+       "hinweis": "Das ist der Akkusativ. Nach о steht der Präpositiv."
+      }
+     ],
+     "blick": "atlas"
+    },
+    {
+     "text": "Э́то рома́н о …",
+     "de": "Das ist ein Roman über die Liebe.",
+     "richtig": {
+      "text": "любви́",
+      "erkl": "о любви́ – Präpositiv von любо́вь: Das о fällt aus, Endung -и.",
+      "de": "Das ist ein Roman über die Liebe."
+     },
+     "falsch": [
+      {
+       "text": "любо́вь",
+       "de": "die Liebe",
+       "hinweis": "Das ist der Nominativ. Nach о steht der Präpositiv."
+      },
+      {
+       "text": "любо́вью",
+       "de": "mit Liebe",
+       "hinweis": "Das ist der Instrumental. Nach о steht der Präpositiv."
+      }
+     ],
+     "blick": "roman"
+    },
+    {
+     "text": "Э́ти стихи́ о …",
+     "de": "Diese Gedichte handeln vom Meer.",
+     "richtig": {
+      "text": "мо́ре",
+      "erkl": "о мо́ре – Präpositiv. Sächlich: мо́ре bleibt hier gleich wie im Nominativ.",
+      "de": "Diese Gedichte handeln vom Meer."
+     },
+     "falsch": [
+      {
+       "text": "мо́ря",
+       "de": "des Meeres",
+       "hinweis": "Das ist der Genitiv. Nach о steht der Präpositiv."
+      },
+      {
+       "text": "мо́рем",
+       "de": "mit dem Meer",
+       "hinweis": "Das ist der Instrumental. Nach о steht der Präpositiv."
+      }
+     ],
+     "blick": "stikhi"
+    },
+    {
+     "text": "Э́та де́тская кни́га о …",
+     "de": "Dieses Kinderbuch handelt von der Familie.",
+     "richtig": {
+      "text": "семье́",
+      "erkl": "о семье́ – Präpositiv. семья́ → семье́.",
+      "de": "Dieses Kinderbuch handelt von der Familie."
+     },
+     "falsch": [
+      {
+       "text": "семья́",
+       "de": "die Familie",
+       "hinweis": "Das ist der Nominativ. Nach о steht der Präpositiv."
+      },
+      {
+       "text": "семью́",
+       "de": "die Familie (Akk.)",
+       "hinweis": "Das ist der Akkusativ. Nach о steht der Präpositiv."
+      }
+     ],
+     "blick": "detskaya_kniga"
+    },
+    {
+     "text": "Мой уче́бник о …",
+     "de": "Mein Lehrbuch handelt vom Weltraum.",
+     "richtig": {
+      "text": "ко́смосе",
+      "erkl": "о ко́смосе – Präpositiv. Endung -е.",
+      "de": "Mein Lehrbuch handelt vom Weltraum."
+     },
+     "falsch": [
+      {
+       "text": "ко́смос",
+       "de": "der Weltraum",
+       "hinweis": "Das ist der Nominativ. Nach о steht der Präpositiv."
+      },
+      {
+       "text": "ко́смоса",
+       "de": "des Weltraums",
+       "hinweis": "Das ist der Genitiv. Nach о steht der Präpositiv."
+      }
+     ],
+     "blick": "uchebnik"
+    },
+    {
+     "text": "Э́та ска́зка о …",
+     "de": "Dieses Märchen handelt von Kindern.",
+     "richtig": {
+      "text": "де́тях",
+      "erkl": "о де́тях – Präpositiv Mehrzahl von де́ти. Endung -ях.",
+      "de": "Dieses Märchen handelt von Kindern."
+     },
+     "falsch": [
+      {
+       "text": "де́ти",
+       "de": "die Kinder",
+       "hinweis": "Das ist der Nominativ. Nach о steht der Präpositiv."
+      },
+      {
+       "text": "дете́й",
+       "de": "der Kinder",
+       "hinweis": "Das ist der Genitiv. Nach о steht der Präpositiv."
+      }
+     ],
+     "blick": "detskaya_kniga"
+    },
+    {
+     "text": "О чём э́тот а́льбом? – О …",
+     "de": "Wovon handelt dieser Bildband? – Von Tieren.",
+     "richtig": {
+      "text": "живо́тных",
+      "erkl": "о живо́тных – Präpositiv Mehrzahl; живо́тное beugt sich wie ein Eigenschaftswort: -ых.",
+      "de": "Wovon handelt dieser Bildband? – Von Tieren."
+     },
+     "falsch": [
+      {
+       "text": "живо́тные",
+       "de": "die Tiere",
+       "hinweis": "Das ist der Nominativ. Nach о steht der Präpositiv."
+      },
+      {
+       "text": "живо́тным",
+       "de": "den Tieren",
+       "hinweis": "Das ist der Dativ. Nach о steht der Präpositiv."
+      }
+     ],
+     "blick": "putevoditel"
+    }
+   ]
+  },
+  {
+   "id": "polki",
+   "titel": "Auf welchem Brett?",
+   "zeichen": "📚",
+   "art": "luecke",
+   "regel": "<p><b>Wo?</b> Nach <b>на</b> und <b>в</b> steht bei „wo?“ der <b>Präpositiv</b>. Die Ordnungszahl richtet sich nach dem Wort: по́лка ist weiblich → на перв<b>ой</b>, втор<b>о́й</b>, тре́ть<b>ей</b>, пя́т<b>ой</b> по́лке.</p>",
+   "runde": 7,
+   "aufgaben": [
+    {
+     "text": "Слова́рь стои́т на … по́лке.",
+     "de": "Das Wörterbuch steht auf dem zweiten Brett.",
+     "richtig": {
+      "text": "второ́й",
+      "erkl": "на второ́й по́лке – Präpositiv, weiblich: -о́й.",
+      "de": "Das Wörterbuch steht auf dem zweiten Brett."
+     },
+     "falsch": [
+      {
+       "text": "второ́е",
+       "de": "das zweite (sächl.)",
+       "hinweis": "по́лка ist weiblich, und wo? verlangt den Präpositiv."
+      },
+      {
+       "text": "втора́я",
+       "de": "die zweite",
+       "hinweis": "Das ist der Nominativ. на … (wo?) verlangt den Präpositiv."
+      }
+     ],
+     "blick": "slovar"
+    },
+    {
+     "text": "Стихи́ стоя́т на … по́лке.",
+     "de": "Die Gedichte stehen auf dem dritten Brett.",
+     "richtig": {
+      "text": "тре́тьей",
+      "erkl": "на тре́тьей по́лке – тре́тий hat ein weiches ь: тре́тья → тре́тьей.",
+      "de": "Die Gedichte stehen auf dem dritten Brett."
+     },
+     "falsch": [
+      {
+       "text": "тре́тья",
+       "de": "die dritte",
+       "hinweis": "Das ist der Nominativ. на … verlangt den Präpositiv."
+      },
+      {
+       "text": "тре́тью",
+       "de": "die dritte (Akk.)",
+       "hinweis": "Das wäre „wohin?“. Die Gedichte stehen schon dort."
+      }
+     ],
+     "blick": "stikhi"
+    },
+    {
+     "text": "Рома́н стои́т на … по́лке.",
+     "de": "Der Roman steht auf dem ersten Brett.",
+     "richtig": {
+      "text": "пе́рвой",
+      "erkl": "на пе́рвой по́лке – Präpositiv, weiblich: -ой.",
+      "de": "Der Roman steht auf dem ersten Brett."
+     },
+     "falsch": [
+      {
+       "text": "пе́рвый",
+       "de": "der erste",
+       "hinweis": "Das ist männlich. по́лка ist weiblich."
+      },
+      {
+       "text": "пе́рвую",
+       "de": "die erste (Akk.)",
+       "hinweis": "Das wäre „wohin?“. Hier ist die Frage „wo?“."
+      }
+     ],
+     "blick": "roman"
+    },
+    {
+     "text": "Уче́бники лежа́т на … по́лке.",
+     "de": "Die Lehrbücher liegen auf dem fünften Brett.",
+     "richtig": {
+      "text": "пя́той",
+      "erkl": "на пя́той по́лке – Präpositiv, weiblich: -ой.",
+      "de": "Die Lehrbücher liegen auf dem fünften Brett."
+     },
+     "falsch": [
+      {
+       "text": "пять",
+       "de": "fünf",
+       "hinweis": "пять ist eine Anzahl. Gesucht ist die Ordnungszahl „fünfte“."
+      },
+      {
+       "text": "пя́тая",
+       "de": "die fünfte",
+       "hinweis": "Das ist der Nominativ. на … verlangt den Präpositiv."
+      }
+     ],
+     "blick": "uchebnik"
+    },
+    {
+     "text": "Ка́рта виси́т на … стене́.",
+     "de": "Die Karte hängt an der rechten Wand.",
+     "richtig": {
+      "text": "пра́вой",
+      "erkl": "на пра́вой стене́ – Präpositiv, weiblich: -ой.",
+      "de": "Die Karte hängt an der rechten Wand."
+     },
+     "falsch": [
+      {
+       "text": "пра́вая",
+       "de": "die rechte",
+       "hinweis": "Das ist der Nominativ. на … verlangt den Präpositiv."
+      },
+      {
+       "text": "пра́вую",
+       "de": "die rechte (Akk.)",
+       "hinweis": "Das wäre „wohin?“. Die Karte hängt schon."
+      }
+     ],
+     "blick": "karta"
+    },
+    {
+     "text": "Чита́йте на … страни́це.",
+     "de": "Lesen Sie auf der zehnten Seite.",
+     "richtig": {
+      "text": "деся́той",
+      "erkl": "на деся́той страни́це – Präpositiv, weiblich: -ой.",
+      "de": "Lesen Sie auf der zehnten Seite."
+     },
+     "falsch": [
+      {
+       "text": "де́сять",
+       "de": "zehn",
+       "hinweis": "Gesucht ist die Ordnungszahl „zehnte“, nicht die Anzahl."
+      },
+      {
+       "text": "деся́тая",
+       "de": "die zehnte",
+       "hinweis": "Das ist der Nominativ. на … verlangt den Präpositiv."
+      }
+     ],
+     "blick": "stranitsa"
+    },
+    {
+     "text": "Положи́ кни́гу на … по́лку.",
+     "de": "Leg das Buch auf das zweite Brett.",
+     "richtig": {
+      "text": "втору́ю",
+      "erkl": "на втору́ю по́лку – Akkusativ, denn wohin? Endung -у́ю.",
+      "de": "Leg das Buch auf das zweite Brett."
+     },
+     "falsch": [
+      {
+       "text": "второ́й",
+       "de": "auf dem zweiten (wo?)",
+       "hinweis": "Das ist der Präpositiv (wo?). Hier geht es um „wohin?“."
+      },
+      {
+       "text": "втора́я",
+       "de": "die zweite",
+       "hinweis": "Das ist der Nominativ. на + wohin? verlangt den Akkusativ."
+      }
+     ],
+     "blick": "polka"
+    },
+    {
+     "text": "Откры́тки стоя́т на … подста́вке.",
+     "de": "Die Postkarten stehen auf dem vierten Ständer.",
+     "richtig": {
+      "text": "четвёртой",
+      "erkl": "на четвёртой подста́вке – Präpositiv, weiblich: -ой.",
+      "de": "Die Postkarten stehen auf dem vierten Ständer."
+     },
+     "falsch": [
+      {
+       "text": "четвёртый",
+       "de": "der vierte",
+       "hinweis": "Das ist männlich. подста́вка ist weiblich."
+      },
+      {
+       "text": "четвёртую",
+       "de": "die vierte (Akk.)",
+       "hinweis": "Das wäre „wohin?“. Hier ist die Frage „wo?“."
+      }
+     ],
+     "blick": "podstavka"
+    }
+   ]
+  },
+  {
+   "id": "bau",
+   "titel": "Sätze aus der Buchhandlung",
+   "zeichen": "🧩",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p>Lege den Satz aus den Wörtern. <b>Was?</b> steht im <b>Akkusativ</b>, <b>wo?</b> nach в und на im <b>Präpositiv</b>, <b>worüber?</b> nach о ebenfalls im Präpositiv.</p>",
+   "aufgaben": [
+    {
+     "ru": "Ле́на покупа́ет кни́гу о ко́шках.",
+     "de": "Lena kauft ein Buch über Katzen.",
+     "dazu": [
+      "кни́га"
+     ],
+     "namen": [
+      "Ле́на"
+     ],
+     "auch": [
+      "Кни́гу о ко́шках покупа́ет Ле́на."
+     ],
+     "erkl": "кни́гу – Akkusativ, denn was? о ко́шках – Präpositiv nach о."
+    },
+    {
+     "ru": "Ми́ша чита́ет стихи́ в кре́сле.",
+     "de": "Mischa liest Gedichte im Sessel.",
+     "dazu": [
+      "кре́сло"
+     ],
+     "namen": [
+      "Ми́ша"
+     ],
+     "auch": [
+      "В кре́сле Ми́ша чита́ет стихи́.",
+      "Ми́ша в кре́сле чита́ет стихи́."
+     ],
+     "erkl": "стихи́ – Akkusativ, denn was? в кре́сле – Präpositiv, denn wo?"
+    },
+    {
+     "ru": "Кот спит на кни́гах.",
+     "de": "Der Kater schläft auf den Büchern.",
+     "dazu": [
+      "кни́ги"
+     ],
+     "auch": [
+      "На кни́гах спит кот."
+     ],
+     "erkl": "на кни́гах – Präpositiv Mehrzahl, denn wo? Endung -ах."
+    },
+    {
+     "ru": "Я ищу́ слова́рь на по́лке.",
+     "de": "Ich suche das Wörterbuch im Regal.",
+     "dazu": [
+      "по́лку"
+     ],
+     "auch": [
+      "На по́лке я ищу́ слова́рь."
+     ],
+     "erkl": "слова́рь – Akkusativ, denn was? на по́лке – Präpositiv, denn wo?"
+    },
+    {
+     "ru": "Продавщи́ца ста́вит кни́гу на по́лку.",
+     "de": "Die Verkäuferin stellt das Buch ins Regal.",
+     "dazu": [
+      "по́лке"
+     ],
+     "auch": [
+      "Кни́гу продавщи́ца ста́вит на по́лку.",
+      "Продавщи́ца ста́вит на по́лку кни́гу."
+     ],
+     "erkl": "на по́лку – Akkusativ, denn wohin? кни́гу – Akkusativ, denn was?"
+    },
+    {
+     "ru": "Мы ду́маем о но́вой кни́ге.",
+     "de": "Wir denken an das neue Buch.",
+     "dazu": [
+      "кни́гу"
+     ],
+     "auch": [
+      "О но́вой кни́ге мы ду́маем."
+     ],
+     "erkl": "о но́вой кни́ге – Präpositiv nach о (an, über). Endungen -ой und -е."
+    },
+    {
+     "ru": "Пётр Ильи́ч кладёт закла́дку в кни́гу.",
+     "de": "Pjotr Iljitsch legt das Lesezeichen ins Buch.",
+     "dazu": [
+      "кни́ге"
+     ],
+     "namen": [
+      "Пётр",
+      "Ильи́ч"
+     ],
+     "auch": [
+      "Закла́дку Пётр Ильи́ч кладёт в кни́гу.",
+      "Пётр Ильи́ч кладёт в кни́гу закла́дку."
+     ],
+     "erkl": "в кни́гу – Akkusativ, denn wohin? закла́дку – Akkusativ, denn was?"
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Wer sucht was?",
+   "zeichen": "🔎",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Jeder sucht in der Buchhandlung etwas anderes. Verbinde, was zusammengehört.</p>",
+   "aufgaben": [
+    {
+     "titel": "Was braucht wer?",
+     "paare": [
+      [
+       "шко́льник",
+       "das Lehrbuch"
+      ],
+      [
+       "тури́ст",
+       "die Postkarte"
+      ],
+      [
+       "де́вочка",
+       "das Märchenbuch"
+      ],
+      [
+       "перево́дчик",
+       "das Wörterbuch"
+      ],
+      [
+       "по́вар",
+       "das Kochbuch"
+      ]
+     ]
+    },
+    {
+     "titel": "Arten von Büchern",
+     "paare": [
+      [
+       "рома́н",
+       "eine lange Geschichte in Prosa"
+      ],
+      [
+       "стихи́",
+       "Verse mit Reim und Rhythmus"
+      ],
+      [
+       "ска́зка",
+       "eine Geschichte mit Zauber"
+      ],
+      [
+       "слова́рь",
+       "Wörter von A bis Z"
+      ],
+      [
+       "путеводи́тель",
+       "Hilfe für eine Reise"
+      ]
+     ]
+    },
+    {
+     "titel": "Laden und Lesen",
+     "paare": [
+      [
+       "ка́сса",
+       "hier bezahlt man"
+      ],
+      [
+       "по́лка",
+       "hier stehen die Bücher"
+      ],
+      [
+       "обло́жка",
+       "die Außenseite des Buches"
+      ],
+      [
+       "закла́дка",
+       "merkt die Seite"
+      ],
+      [
+       "витри́на",
+       "Auslage hinter Glas"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

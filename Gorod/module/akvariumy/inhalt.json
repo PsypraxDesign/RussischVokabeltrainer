@@ -1,0 +1,1969 @@
+{
+ "entdecken_hinweis": "Du bist in der Aquaristikabteilung. Die Fische schwimmen – tippe jeden an. Durch die Tür links geht es zurück ins Zoofachgeschäft.",
+ "woerter": [
+  {
+   "id": "akvarium",
+   "ru": "аква́риум",
+   "de": "das Aquarium",
+   "genus": "m",
+   "hotspot": "hs-akvarium",
+   "satz": "В аква́риуме пла́вают ры́бки.",
+   "satz_de": "Im Aquarium schwimmen Fischlein.",
+   "hinweis": "в аква́риуме – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "zolotaya",
+   "ru": "золота́я ры́бка",
+   "de": "der Goldfisch",
+   "genus": "f",
+   "hotspot": "hs-zolotaya",
+   "satz": "Золота́я ры́бка лю́бит просто́р.",
+   "satz_de": "Der Goldfisch liebt viel Platz.",
+   "hinweis": "золота́я ры́бка – Nominativ, denn wer? Im Akkusativ: золоту́ю ры́бку."
+  },
+  {
+   "id": "gupi",
+   "ru": "гу́ппи",
+   "de": "der Guppy",
+   "genus": "pl",
+   "hotspot": "hs-gupi",
+   "satz": "Гу́ппи — ма́ленькие и пёстрые.",
+   "satz_de": "Guppys sind klein und bunt.",
+   "hinweis": "гу́ппи bleibt in allen Fällen gleich (Fremdwort)."
+  },
+  {
+   "id": "neon",
+   "ru": "нео́н",
+   "de": "der Neonsalmler",
+   "genus": "m",
+   "hotspot": "hs-neon",
+   "satz": "Нео́ны пла́вают ста́ей.",
+   "satz_de": "Neonsalmler schwimmen im Schwarm.",
+   "hinweis": "ста́ей – Instrumental, denn wie? als Schwarm."
+  },
+  {
+   "id": "skalyariya",
+   "ru": "скаля́рия",
+   "de": "der Skalar (Segelflosser)",
+   "genus": "f",
+   "hotspot": "hs-skalyariya",
+   "satz": "Скаля́рия плывёт ме́дленно.",
+   "satz_de": "Der Skalar schwimmt langsam.",
+   "hinweis": "weiblich: скаля́рия → акк. скаля́рию."
+  },
+  {
+   "id": "som",
+   "ru": "сом",
+   "de": "der Wels",
+   "genus": "m",
+   "hotspot": "hs-som",
+   "satz": "Сом лежи́т на дне.",
+   "satz_de": "Der Wels liegt am Boden.",
+   "hinweis": "на дне – Präpositiv von дно: wo? am Grund."
+  },
+  {
+   "id": "kloun",
+   "ru": "ры́ба-кло́ун",
+   "de": "der Clownfisch",
+   "genus": "f",
+   "hotspot": "hs-kloun",
+   "satz": "Ры́ба-кло́ун живёт в мо́ре.",
+   "satz_de": "Der Clownfisch lebt im Meer.",
+   "hinweis": "в мо́ре – Präpositiv, denn wo? мо́ре ändert sich nicht in der Endung -е."
+  },
+  {
+   "id": "krevetka",
+   "ru": "креве́тка",
+   "de": "die Garnele",
+   "genus": "f",
+   "hotspot": "hs-krevetka",
+   "satz": "Креве́тка сиди́т на расте́нии.",
+   "satz_de": "Die Garnele sitzt auf der Pflanze.",
+   "hinweis": "на расте́нии – Präpositiv, denn wo? -ие → -ии."
+  },
+  {
+   "id": "ulitka",
+   "ru": "ули́тка",
+   "de": "die Schnecke",
+   "genus": "f",
+   "hotspot": "hs-ulitka",
+   "satz": "Ули́тка ползёт по сте́нке.",
+   "satz_de": "Die Schnecke kriecht an der Wand entlang.",
+   "hinweis": "по сте́нке – Dativ, denn по (entlang) verlangt ihn."
+  },
+  {
+   "id": "filtr",
+   "ru": "фильтр",
+   "de": "der Filter",
+   "genus": "m",
+   "hotspot": "hs-filtr",
+   "satz": "Фильтр чи́стит во́ду.",
+   "satz_de": "Der Filter reinigt das Wasser.",
+   "hinweis": "во́ду – Akkusativ, denn was? вода́ → во́ду, Betonung wandert."
+  },
+  {
+   "id": "nasos",
+   "ru": "насо́с",
+   "de": "die Pumpe",
+   "genus": "m",
+   "hotspot": "hs-nasos",
+   "satz": "Насо́с даёт во́здух.",
+   "satz_de": "Die Pumpe liefert Luft.",
+   "hinweis": "во́здух – Akkusativ, denn was?"
+  },
+  {
+   "id": "obogrevatel",
+   "ru": "обогрева́тель",
+   "de": "der Heizstab",
+   "genus": "m",
+   "hotspot": "hs-obogrevatel",
+   "satz": "Обогрева́тель гре́ет во́ду.",
+   "satz_de": "Der Heizstab wärmt das Wasser.",
+   "hinweis": "männlich: обогрева́тель гре́ет."
+  },
+  {
+   "id": "sachok",
+   "ru": "сачо́к",
+   "de": "der Kescher",
+   "genus": "m",
+   "hotspot": "hs-sachok",
+   "satz": "Возьми́ сачо́к.",
+   "satz_de": "Nimm den Kescher.",
+   "hinweis": "сачо́к – Akkusativ, denn was? Männlich, unbelebt: wie Nominativ. Im Genitiv: сачка́."
+  },
+  {
+   "id": "termometr",
+   "ru": "термо́метр",
+   "de": "das Thermometer",
+   "genus": "m",
+   "hotspot": "hs-termometr",
+   "satz": "Термо́метр пока́зывает два́дцать пять гра́дусов.",
+   "satz_de": "Das Thermometer zeigt 25 Grad.",
+   "hinweis": "пять гра́дусов – Genitiv Mehrzahl, denn nach пять."
+  },
+  {
+   "id": "graviy",
+   "ru": "гра́вий",
+   "de": "der Kies",
+   "genus": "m",
+   "hotspot": "hs-graviy",
+   "satz": "Снача́ла насы́пь гра́вий.",
+   "satz_de": "Zuerst schütte den Kies hinein.",
+   "hinweis": "гра́вий – Akkusativ, denn was? насы́пь – Befehlsform."
+  },
+  {
+   "id": "rasteniye",
+   "ru": "расте́ние",
+   "de": "die Wasserpflanze",
+   "genus": "n",
+   "hotspot": "hs-rasteniye",
+   "satz": "Расте́ния даю́т кислоро́д.",
+   "satz_de": "Pflanzen geben Sauerstoff.",
+   "hinweis": "расте́ния – Nominativ Mehrzahl: -ие → -ия."
+  },
+  {
+   "id": "koryaga",
+   "ru": "коря́га",
+   "de": "die Wurzel (Deko)",
+   "genus": "f",
+   "hotspot": "hs-koryaga",
+   "satz": "Сом пря́чется под коря́гой.",
+   "satz_de": "Der Wels versteckt sich unter der Wurzel.",
+   "hinweis": "под коря́гой – Instrumental, denn под bei „wo?“: -а → -ой."
+  },
+  {
+   "id": "korall",
+   "ru": "кора́лл",
+   "de": "die Koralle",
+   "genus": "m",
+   "hotspot": "hs-korall",
+   "satz": "Ры́ба-кло́ун живёт ря́дом с кора́ллом.",
+   "satz_de": "Der Clownfisch lebt neben der Koralle.",
+   "hinweis": "с кора́ллом – Instrumental, denn с (mit, neben) verlangt ihn."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "Стена́ тёмно-си́няя.",
+   "satz_de": "Die Wand ist dunkelblau.",
+   "hinweis": "weiblich: си́няя стена́."
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (oben)",
+   "genus": "m",
+   "satz": "Ла́мпы на потолке́.",
+   "satz_de": "Die Lampen sind an der Decke.",
+   "hinweis": "на потолке́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Fußboden",
+   "genus": "m",
+   "satz": "Пол тёмный.",
+   "satz_de": "Der Boden ist dunkel.",
+   "hinweis": "männlich: тёмный пол."
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Пли́нтус бе́лый.",
+   "satz_de": "Die Fußleiste ist weiß.",
+   "hinweis": "männlich: бе́лый пли́нтус."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "За две́рью зоомагази́н.",
+   "satz_de": "Hinter der Tür ist das Zoogeschäft.",
+   "hinweis": "за две́рью – Instrumental, denn за bei „wo?“."
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель у две́ри.",
+   "satz_de": "Der Schalter ist an der Tür.",
+   "hinweis": "у две́ри – Genitiv, denn у verlangt ihn."
+  },
+  {
+   "id": "rozetka",
+   "ru": "розе́тка",
+   "de": "die Steckdose",
+   "genus": "f",
+   "satz": "Розе́тка на стене́.",
+   "satz_de": "Die Steckdose ist an der Wand.",
+   "hinweis": "на стене́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "lyustra",
+   "ru": "свети́льник",
+   "de": "die Deckenleuchte",
+   "genus": "m",
+   "satz": "Свети́льник све́тит сла́бо.",
+   "satz_de": "Die Leuchte scheint schwach.",
+   "hinweis": "männlich: свети́льник све́тит."
+  },
+  {
+   "id": "tumba",
+   "ru": "ту́мба",
+   "de": "der Unterschrank",
+   "genus": "f",
+   "satz": "Аква́риум стои́т на ту́мбе.",
+   "satz_de": "Das Aquarium steht auf dem Schrank.",
+   "hinweis": "на ту́мбе – Präpositiv, denn wo?"
+  },
+  {
+   "id": "kryshka",
+   "ru": "кры́шка",
+   "de": "der Deckel",
+   "genus": "f",
+   "satz": "Под кры́шкой ла́мпа.",
+   "satz_de": "Unter dem Deckel ist die Lampe.",
+   "hinweis": "под кры́шкой – Instrumental, denn под bei „wo?“."
+  },
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die Aquarienlampe",
+   "genus": "f",
+   "satz": "Ла́мпа гори́т во́семь часо́в.",
+   "satz_de": "Die Lampe brennt acht Stunden.",
+   "hinweis": "во́семь часо́в – Genitiv Mehrzahl, denn nach во́семь."
+  },
+  {
+   "id": "voda",
+   "ru": "вода́",
+   "de": "das Wasser",
+   "genus": "f",
+   "satz": "Вода́ должна́ быть чи́стой.",
+   "satz_de": "Das Wasser muss sauber sein.",
+   "hinweis": "чи́стой – Instrumental nach быть."
+  },
+  {
+   "id": "pesok",
+   "ru": "песо́к",
+   "de": "der Sand",
+   "genus": "m",
+   "satz": "В морско́м аква́риуме песо́к.",
+   "satz_de": "Im Meeresaquarium ist Sand.",
+   "hinweis": "в морско́м аква́риуме – Präpositiv, denn wo?"
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка",
+   "de": "das Schildchen",
+   "genus": "f",
+   "satz": "На табли́чке напи́сано «Креве́тки».",
+   "satz_de": "Auf dem Schild steht „Garnelen“.",
+   "hinweis": "на табли́чке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "zamok",
+   "ru": "за́мок",
+   "de": "das Schlösschen (Deko)",
+   "genus": "m",
+   "satz": "В аква́риуме стои́т за́мок.",
+   "satz_de": "Im Aquarium steht ein Schloss.",
+   "hinweis": "за́мок (Schloss) – Betonung auf за; замо́к wäre das Türschloss."
+  },
+  {
+   "id": "zvezda",
+   "ru": "морска́я звезда́",
+   "de": "der Seestern",
+   "genus": "f",
+   "satz": "Морска́я звезда́ сиди́т на стекле́.",
+   "satz_de": "Der Seestern sitzt an der Scheibe.",
+   "hinweis": "на стекле́ – Präpositiv von стекло́."
+  },
+  {
+   "id": "kamen",
+   "ru": "ка́мень",
+   "de": "der Stein",
+   "genus": "m",
+   "satz": "За ка́мнем пря́чется ры́бка.",
+   "satz_de": "Hinter dem Stein versteckt sich ein Fischlein.",
+   "hinweis": "за ка́мнем – Instrumental, denn за bei „wo?“: е fällt aus."
+  },
+  {
+   "id": "grot",
+   "ru": "грот",
+   "de": "die Höhle (Versteck)",
+   "genus": "m",
+   "satz": "Креве́тка сиди́т в гро́те.",
+   "satz_de": "Die Garnele sitzt in der Höhle.",
+   "hinweis": "в гро́те – Präpositiv, denn wo?"
+  },
+  {
+   "id": "puzyrki",
+   "ru": "пузырьки́",
+   "de": "die Luftblasen",
+   "genus": "pl",
+   "satz": "Пузырьки́ поднима́ются вверх.",
+   "satz_de": "Die Blasen steigen nach oben.",
+   "hinweis": "вверх – Richtungswort: wohin? nach oben."
+  },
+  {
+   "id": "vanna",
+   "ru": "ва́нна для расте́ний",
+   "de": "die Pflanzenwanne",
+   "genus": "f",
+   "satz": "В ва́нне зелёные расте́ния.",
+   "satz_de": "In der Wanne sind grüne Pflanzen.",
+   "hinweis": "в ва́нне – Präpositiv, denn wo?"
+  },
+  {
+   "id": "vodorosli",
+   "ru": "во́доросли",
+   "de": "die Wasserpflanzen (im Becken)",
+   "genus": "pl",
+   "satz": "Во́доросли расту́т бы́стро.",
+   "satz_de": "Die Pflanzen wachsen schnell.",
+   "hinweis": "во́доросли – Nominativ Mehrzahl, Einzahl: во́доросль."
+  },
+  {
+   "id": "stellazh",
+   "ru": "стелла́ж",
+   "de": "das Regal",
+   "genus": "m",
+   "satz": "Фильтр лежи́т на стеллаже́.",
+   "satz_de": "Der Filter liegt im Regal.",
+   "hinweis": "на стеллаже́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "polka",
+   "ru": "по́лка",
+   "de": "das Regalbrett",
+   "genus": "f",
+   "satz": "Корм на по́лке.",
+   "satz_de": "Das Futter ist auf dem Brett.",
+   "hinweis": "на по́лке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "testy",
+   "ru": "те́сты для воды́",
+   "de": "die Wassertests",
+   "genus": "pl",
+   "satz": "Те́сты пока́зывают ка́чество воды́.",
+   "satz_de": "Die Tests zeigen die Wasserqualität.",
+   "hinweis": "ка́чество воды́ – Genitiv: Qualität wovon?"
+  },
+  {
+   "id": "korm_ryb",
+   "ru": "корм для рыб",
+   "de": "das Fischfutter",
+   "genus": "m",
+   "satz": "Корми́ ры́бок раз в день.",
+   "satz_de": "Füttere die Fische einmal am Tag.",
+   "hinweis": "ры́бок – Akkusativ Mehrzahl (belebt: wie Genitiv)."
+  },
+  {
+   "id": "sredstvo",
+   "ru": "сре́дство для воды́",
+   "de": "der Wasseraufbereiter",
+   "genus": "n",
+   "satz": "Доба́вь сре́дство в во́ду.",
+   "satz_de": "Gib das Mittel ins Wasser.",
+   "hinweis": "в во́ду – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "meshok",
+   "ru": "мешо́к с гра́вием",
+   "de": "der Kiessack",
+   "genus": "m",
+   "satz": "Мешо́к с гра́вием тяжёлый.",
+   "satz_de": "Der Kiessack ist schwer.",
+   "hinweis": "с гра́вием – Instrumental, denn с (mit) verlangt ihn."
+  },
+  {
+   "id": "vedro",
+   "ru": "ведро́",
+   "de": "der Eimer",
+   "genus": "n",
+   "satz": "В ведре́ вода́.",
+   "satz_de": "Im Eimer ist Wasser.",
+   "hinweis": "в ведре́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "skameyka",
+   "ru": "скаме́йка",
+   "de": "die Bank",
+   "genus": "f",
+   "satz": "Мы сиди́м на скаме́йке.",
+   "satz_de": "Wir sitzen auf der Bank.",
+   "hinweis": "на скаме́йке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "prilavok",
+   "ru": "прила́вок",
+   "de": "die Theke",
+   "genus": "m",
+   "satz": "За прила́вком стои́т Мари́на.",
+   "satz_de": "Hinter der Theke steht Marina.",
+   "hinweis": "за прила́вком – Instrumental, denn за bei „wo?“."
+  },
+  {
+   "id": "kassa",
+   "ru": "ка́сса",
+   "de": "die Kasse",
+   "genus": "f",
+   "satz": "Плати́те на ка́ссе.",
+   "satz_de": "Bezahlen Sie an der Kasse.",
+   "hinweis": "на ка́ссе – Präpositiv, denn wo?"
+  },
+  {
+   "id": "paket",
+   "ru": "паке́т с водо́й",
+   "de": "der Fischbeutel (mit Wasser)",
+   "genus": "m",
+   "satz": "Ры́бку везу́т в паке́те с водо́й.",
+   "satz_de": "Das Fischlein fährt im Wasserbeutel.",
+   "hinweis": "в паке́те – Präpositiv; с водо́й – Instrumental."
+  },
+  {
+   "id": "kovrik",
+   "ru": "ко́врик",
+   "de": "die Matte",
+   "genus": "m",
+   "satz": "Ко́врик у две́ри.",
+   "satz_de": "Die Matte liegt an der Tür.",
+   "hinweis": "у две́ри – Genitiv, denn у verlangt ihn."
+  },
+  {
+   "id": "vyveska",
+   "ru": "вы́веска",
+   "de": "das Schild",
+   "genus": "f",
+   "satz": "На вы́веске напи́сано «Аква́риумный отде́л».",
+   "satz_de": "Auf dem Schild steht „Aquaristikabteilung“.",
+   "hinweis": "на вы́веске – Präpositiv, denn wo?"
+  },
+  {
+   "id": "plakat",
+   "ru": "плака́т",
+   "de": "das Plakat",
+   "genus": "m",
+   "satz": "На плака́те пять шаго́в.",
+   "satz_de": "Auf dem Plakat stehen fünf Schritte.",
+   "hinweis": "пять шаго́в – Genitiv Mehrzahl, denn nach пять."
+  },
+  {
+   "id": "kalendar",
+   "ru": "календа́рь",
+   "de": "der Kalender",
+   "genus": "m",
+   "satz": "В календаре́ отме́чены неде́ли.",
+   "satz_de": "Im Kalender sind die Wochen markiert.",
+   "hinweis": "в календаре́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "kartina",
+   "ru": "карти́на",
+   "de": "das Bild",
+   "genus": "f",
+   "satz": "На карти́не больша́я ры́ба.",
+   "satz_de": "Auf dem Bild ist ein großer Fisch.",
+   "hinweis": "на карти́не – Präpositiv, denn wo?"
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "satz": "Часы́ пока́зывают два часа́.",
+   "satz_de": "Die Uhr zeigt zwei Uhr.",
+   "hinweis": "два часа́ – Genitiv Einzahl nach два."
+  },
+  {
+   "id": "tsvetok",
+   "ru": "цвето́к",
+   "de": "die Zimmerpflanze",
+   "genus": "m",
+   "satz": "Цвето́к стои́т у стены́.",
+   "satz_de": "Die Pflanze steht an der Wand.",
+   "hinweis": "у стены́ – Genitiv, denn у verlangt ihn."
+  },
+  {
+   "id": "shlang",
+   "ru": "шланг",
+   "de": "der Schlauch",
+   "genus": "m",
+   "satz": "Шланг виси́т на стене́.",
+   "satz_de": "Der Schlauch hängt an der Wand.",
+   "hinweis": "на стене́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "provod",
+   "ru": "про́вод",
+   "de": "das Kabel",
+   "genus": "m",
+   "satz": "Не тро́гай про́вод мо́крыми рука́ми.",
+   "satz_de": "Fass das Kabel nicht mit nassen Händen an.",
+   "hinweis": "мо́крыми рука́ми – Instrumental, denn womit?"
+  },
+  {
+   "id": "prodavshitsa",
+   "ru": "продавщи́ца",
+   "de": "die Verkäuferin",
+   "genus": "f",
+   "satz": "Продавщи́ца даёт сове́т.",
+   "satz_de": "Die Verkäuferin gibt Rat.",
+   "hinweis": "сове́т – Akkusativ, denn was?"
+  }
+ ],
+ "raum": {
+  "helligkeit": 2.5,
+  "start": {
+   "x": 3.0,
+   "z": -0.95,
+   "dreh": 0.0,
+   "neig": -0.14
+  },
+  "orte": [
+   {
+    "x": 3.0,
+    "z": -0.95,
+    "dreh": 0.0,
+    "neig": -0.14,
+    "ru": "Все аква́риумы",
+    "de": "alle Becken"
+   },
+   {
+    "x": 0.95,
+    "z": -2.85,
+    "dreh": 0.0,
+    "neig": -0.22,
+    "ru": "Пре́сная вода́",
+    "de": "Süßwasser"
+   },
+   {
+    "x": 2.35,
+    "z": -2.85,
+    "dreh": 0.0,
+    "neig": -0.22,
+    "ru": "Золоты́е ры́бки",
+    "de": "Goldfische"
+   },
+   {
+    "x": 3.75,
+    "z": -2.85,
+    "dreh": 0.0,
+    "neig": -0.22,
+    "ru": "Мо́ре",
+    "de": "Meerwasser"
+   },
+   {
+    "x": 4.95,
+    "z": -2.85,
+    "dreh": -0.1,
+    "neig": -0.22,
+    "ru": "Креве́тки",
+    "de": "Garnelen"
+   },
+   {
+    "x": 4.0,
+    "z": -1.2,
+    "dreh": -1.5707963267948966,
+    "neig": -0.14,
+    "ru": "Обору́дование",
+    "de": "Zubehör"
+   },
+   {
+    "x": 4.5,
+    "z": -2.75,
+    "dreh": -1.5707963267948966,
+    "neig": -0.35,
+    "ru": "Расте́ния",
+    "de": "Pflanzen"
+   },
+   {
+    "x": 2.0,
+    "z": -2.4,
+    "dreh": 1.5707963267948966,
+    "neig": -0.05,
+    "ru": "Плака́т",
+    "de": "Plakat und Tür"
+   }
+  ],
+  "figuren": {
+   "prodavshitsa": {
+    "name": "Мари́на",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#7a5238",
+    "oben": "#62b4d8",
+    "hose": "#66708a",
+    "x": 1.45,
+    "z": -0.12,
+    "ry": 3.141592653589793
+   },
+   "masha": {
+    "name": "Ма́ша",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#b98046",
+    "oben": "#f4c25a",
+    "hose": "#7fa8cc",
+    "gross": 0.78,
+    "x": 3.0,
+    "z": -2.0,
+    "ry": 3.141592653589793,
+    "weg": true
+   },
+   "papa": {
+    "name": "Андре́й",
+    "stimme": "maennlich",
+    "haar": "#8a6a4a",
+    "oben": "#b9cfe4",
+    "hose": "#77809a",
+    "x": 3.7,
+    "z": -2.0,
+    "ry": 3.141592653589793,
+    "weg": true
+   },
+   "babushka": {
+    "name": "Ба́бушка",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#c9c5bd",
+    "oben": "#c78aa8",
+    "hose": "#8a8298",
+    "x": 2.6,
+    "z": -2.0,
+    "ry": 3.141592653589793,
+    "weg": true,
+    "sitzt": true
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "perviy",
+   "ru": "Пе́рвый аква́риум",
+   "de": "Das erste Aquarium",
+   "zeichen": "🐠",
+   "thema": "Erst das Wasser, dann die Fische",
+   "szenen": [
+    {
+     "ru": "Ма́ша и па́па покупа́ют аква́риум.",
+     "de": "Mascha und Papa kaufen ein Aquarium.",
+     "blick": "akvarium",
+     "figuren": {
+      "masha": {
+       "x": 2.6,
+       "z": -2.5,
+       "ry": 3.141592653589793,
+       "weg": false
+      },
+      "papa": {
+       "x": 3.5,
+       "z": -2.5,
+       "ry": 3.141592653589793,
+       "weg": false
+      },
+      "prodavshitsa": {
+       "x": 1.45,
+       "z": -0.12,
+       "ry": 3.141592653589793
+      }
+     }
+    },
+    {
+     "ru": "Ма́ша говори́т: «Дава́й сра́зу ку́пим ры́бок!»",
+     "de": "Mascha sagt: „Lass uns sofort Fische kaufen!“",
+     "blick": "zolotaya"
+    },
+    {
+     "ru": "Нет, ры́бок сра́зу нельзя́.",
+     "de": "Nein, Fische geht nicht sofort.",
+     "wer": "prodavshitsa",
+     "blick": "prodavshitsa",
+     "figuren": {
+      "prodavshitsa": {
+       "x": 2.2,
+       "z": -2.9,
+       "ry": 0.9
+      }
+     }
+    },
+    {
+     "ru": "Снача́ла насы́пьте гра́вий.",
+     "de": "Zuerst schütten Sie Kies hinein.",
+     "wer": "prodavshitsa",
+     "blick": "graviy"
+    },
+    {
+     "ru": "Пото́м посади́те расте́ния.",
+     "de": "Dann pflanzen Sie die Pflanzen.",
+     "wer": "prodavshitsa",
+     "blick": "rasteniye"
+    },
+    {
+     "ru": "Зате́м нале́йте во́ду и включи́те фильтр.",
+     "de": "Danach gießen Sie Wasser ein und schalten den Filter ein.",
+     "wer": "prodavshitsa",
+     "blick": "filtr"
+    },
+    {
+     "ru": "Тепе́рь жди́те три неде́ли.",
+     "de": "Jetzt warten Sie drei Wochen.",
+     "wer": "prodavshitsa",
+     "blick": "kalendar"
+    },
+    {
+     "ru": "Почему́ так до́лго?",
+     "de": "Warum so lange?",
+     "wer": "papa"
+    },
+    {
+     "ru": "В фи́льтре расту́т поле́зные бакте́рии.",
+     "de": "Im Filter wachsen nützliche Bakterien.",
+     "wer": "prodavshitsa",
+     "blick": "filtr"
+    },
+    {
+     "ru": "Без них ры́бки заболе́ют.",
+     "de": "Ohne sie werden die Fische krank.",
+     "wer": "prodavshitsa",
+     "blick": "gupi"
+    },
+    {
+     "ru": "Ма́ша ждёт и смо́трит в календа́рь.",
+     "de": "Mascha wartet und schaut in den Kalender.",
+     "blick": "kalendar",
+     "figuren": {
+      "masha": {
+       "x": 1.2,
+       "z": -2.4,
+       "ry": -1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Че́рез три неде́ли в аква́риуме пла́вают пять гу́ппи.",
+     "de": "Nach drei Wochen schwimmen fünf Guppys im Aquarium.",
+     "blick": "gupi",
+     "figuren": {
+      "masha": {
+       "x": 1.0,
+       "z": -3.1,
+       "ry": 3.141592653589793,
+       "weg": false
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что де́лают снача́ла?",
+     "de": "Was macht man zuerst?",
+     "richtig": {
+      "ru": "Снача́ла насыпа́ют гра́вий.",
+      "de": "Zuerst schüttet man Kies hinein."
+     },
+     "falsch": [
+      {
+       "ru": "Снача́ла покупа́ют ры́бок.",
+       "de": "Zuerst kauft man Fische.",
+       "hinweis": "Die Verkäuferin verbietet genau das."
+      },
+      {
+       "ru": "Снача́ла включа́ют ла́мпу.",
+       "de": "Zuerst schaltet man die Lampe ein.",
+       "hinweis": "Von der Lampe ist nicht die Rede. Lies den vierten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько ну́жно ждать?",
+     "de": "Wie lange muss man warten?",
+     "richtig": {
+      "ru": "Ну́жно ждать три неде́ли.",
+      "de": "Man muss drei Wochen warten."
+     },
+     "falsch": [
+      {
+       "ru": "Ну́жно ждать три дня.",
+       "de": "Man muss drei Tage warten.",
+       "hinweis": "Die Verkäuferin nennt Wochen, nicht Tage."
+      },
+      {
+       "ru": "Ждать не на́до.",
+       "de": "Man muss nicht warten.",
+       "hinweis": "Ohne Warten werden die Fische krank."
+      }
+     ]
+    },
+    {
+     "ru": "Заче́м ну́жно ждать?",
+     "de": "Wozu muss man warten?",
+     "richtig": {
+      "ru": "В фи́льтре расту́т бакте́рии.",
+      "de": "Im Filter wachsen Bakterien."
+     },
+     "falsch": [
+      {
+       "ru": "Расте́ния должны́ спать.",
+       "de": "Die Pflanzen müssen schlafen.",
+       "hinweis": "Die Verkäuferin spricht vom Filter."
+      },
+      {
+       "ru": "Вода́ должна́ стать холо́дной.",
+       "de": "Das Wasser muss kalt werden.",
+       "hinweis": "Von Kälte ist keine Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько гу́ппи пла́вает в конце́?",
+     "de": "Wie viele Guppys schwimmen am Ende?",
+     "richtig": {
+      "ru": "Пять гу́ппи.",
+      "de": "Fünf Guppys."
+     },
+     "falsch": [
+      {
+       "ru": "Три гу́ппи.",
+       "de": "Drei Guppys.",
+       "hinweis": "Drei sind die Wochen. Lies den letzten Satz."
+      },
+      {
+       "ru": "Два́дцать гу́ппи.",
+       "de": "Zwanzig Guppys.",
+       "hinweis": "Der letzte Satz nennt eine kleinere Zahl."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    4,
+    5,
+    6,
+    7,
+    12
+   ]
+  },
+  {
+   "id": "ribka",
+   "ru": "Золота́я ры́бка",
+   "de": "Das goldene Fischlein",
+   "zeichen": "🐟",
+   "thema": "Puschkins Märchen, ganz einfach",
+   "szenen": [
+    {
+     "ru": "Ба́бушка расска́зывает ска́зку Пу́шкина.",
+     "de": "Oma erzählt Puschkins Märchen.",
+     "blick": "zolotaya",
+     "licht": "abend",
+     "figuren": {
+      "babushka": {
+       "x": 3.0,
+       "z": -2.28,
+       "ry": 3.141592653589793,
+       "sitzt": true,
+       "weg": false
+      },
+      "masha": {
+       "x": 2.2,
+       "z": -2.2,
+       "ry": 1.1,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Стари́к лови́л ры́бу в мо́ре.",
+     "de": "Der Alte fischte im Meer.",
+     "wer": "babushka",
+     "blick": "voda",
+     "licht": "abend"
+    },
+    {
+     "ru": "Одна́жды он пойма́л золоту́ю ры́бку.",
+     "de": "Eines Tages fing er ein goldenes Fischlein.",
+     "wer": "babushka",
+     "blick": "zolotaya",
+     "licht": "abend"
+    },
+    {
+     "ru": "Ры́бка проси́ла: «Отпусти́ меня́!»",
+     "de": "Das Fischlein bat: „Lass mich frei!“",
+     "wer": "babushka",
+     "blick": "zolotaya",
+     "licht": "abend"
+    },
+    {
+     "ru": "Стари́к отпусти́л её в мо́ре.",
+     "de": "Der Alte ließ es ins Meer zurück.",
+     "wer": "babushka",
+     "blick": "voda",
+     "licht": "abend"
+    },
+    {
+     "ru": "Стару́ха проси́ла но́вое коры́то.",
+     "de": "Die Alte verlangte einen neuen Trog.",
+     "wer": "babushka",
+     "blick": "vedro",
+     "licht": "abend"
+    },
+    {
+     "ru": "Пото́м проси́ла но́вый дом, а зате́м захоте́ла быть цари́цей.",
+     "de": "Dann verlangte sie ein neues Haus, und danach wollte sie Zarin sein.",
+     "wer": "babushka",
+     "blick": "zamok",
+     "licht": "abend"
+    },
+    {
+     "ru": "Ры́бка всё де́лала.",
+     "de": "Das Fischlein erfüllte alles.",
+     "wer": "babushka",
+     "blick": "zolotaya",
+     "licht": "abend"
+    },
+    {
+     "ru": "Пото́м стару́ха захоте́ла быть влады́чицей морско́й.",
+     "de": "Dann wollte die Alte Herrin des Meeres werden.",
+     "wer": "babushka",
+     "blick": "korall",
+     "licht": "abend"
+    },
+    {
+     "ru": "Ры́бка молча́ уплыла́.",
+     "de": "Das Fischlein schwamm schweigend fort.",
+     "wer": "babushka",
+     "blick": "zolotaya",
+     "licht": "abend"
+    },
+    {
+     "ru": "А пе́ред стару́хой — сно́ва ста́рое коры́то.",
+     "de": "Und vor der Alten steht wieder der alte Trog.",
+     "wer": "babushka",
+     "blick": "vedro",
+     "licht": "abend"
+    },
+    {
+     "ru": "Ма́ша говори́т: «Жа́дничать пло́хо!»",
+     "de": "Mascha sagt: „Geiz und Gier sind schlecht!“",
+     "wer": "masha",
+     "blick": "zolotaya"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кого́ пойма́л стари́к?",
+     "de": "Wen fing der Alte?",
+     "richtig": {
+      "ru": "Он пойма́л золоту́ю ры́бку.",
+      "de": "Er fing ein goldenes Fischlein."
+     },
+     "falsch": [
+      {
+       "ru": "Он пойма́л сома́.",
+       "de": "Er fing einen Wels.",
+       "hinweis": "Vom Wels erzählt Oma nichts."
+      },
+      {
+       "ru": "Он пойма́л креве́тку.",
+       "de": "Er fing eine Garnele.",
+       "hinweis": "Lies den dritten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Что сде́лал стари́к с ры́бкой?",
+     "de": "Was tat der Alte mit dem Fischlein?",
+     "richtig": {
+      "ru": "Он отпусти́л её.",
+      "de": "Er ließ es frei."
+     },
+     "falsch": [
+      {
+       "ru": "Он её съел.",
+       "de": "Er aß es.",
+       "hinweis": "Das Fischlein bat um Freiheit."
+      },
+      {
+       "ru": "Он отнёс её домо́й.",
+       "de": "Er trug es nach Hause.",
+       "hinweis": "Er bringt es zurück ins Meer."
+      }
+     ]
+    },
+    {
+     "ru": "Кем хоте́ла быть стару́ха в конце́?",
+     "de": "Was wollte die Alte am Ende sein?",
+     "richtig": {
+      "ru": "Влады́чицей морско́й.",
+      "de": "Herrin des Meeres."
+     },
+     "falsch": [
+      {
+       "ru": "Учи́тельницей.",
+       "de": "Lehrerin.",
+       "hinweis": "Ihre Wünsche werden immer größer. Lies den neunten Satz."
+      },
+      {
+       "ru": "Ба́бушкой.",
+       "de": "Großmutter.",
+       "hinweis": "Sie will Macht, keine Enkel."
+      }
+     ]
+    },
+    {
+     "ru": "Что у стару́хи в конце́?",
+     "de": "Was hat die Alte am Ende?",
+     "richtig": {
+      "ru": "То́лько ста́рое коры́то.",
+      "de": "Nur den alten Trog."
+     },
+     "falsch": [
+      {
+       "ru": "Но́вый дворе́ц.",
+       "de": "Einen neuen Palast.",
+       "hinweis": "Alles verschwindet wieder."
+      },
+      {
+       "ru": "Мно́го зо́лота.",
+       "de": "Viel Gold.",
+       "hinweis": "Das Fischlein nimmt alles zurück."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    3,
+    5,
+    6,
+    9,
+    11
+   ]
+  },
+  {
+   "id": "gde",
+   "ru": "Где сом?",
+   "de": "Wo ist der Wels?",
+   "zeichen": "🔎",
+   "thema": "под, за, на – wo steckt er?",
+   "szenen": [
+    {
+     "ru": "Ма́ша не ви́дит со́ма.",
+     "de": "Mascha sieht den Wels nicht.",
+     "blick": "som",
+     "figuren": {
+      "masha": {
+       "x": 1.0,
+       "z": -3.1,
+       "ry": 3.141592653589793,
+       "weg": false
+      },
+      "papa": {
+       "x": 1.9,
+       "z": -3.0,
+       "ry": 3.541592653589793,
+       "weg": false
+      },
+      "prodavshitsa": {
+       "x": 1.45,
+       "z": -0.12,
+       "ry": 3.141592653589793
+      }
+     }
+    },
+    {
+     "ru": "Па́па, где сом? Он пропа́л!",
+     "de": "Papa, wo ist der Wels? Er ist weg!",
+     "wer": "masha",
+     "blick": "akvarium"
+    },
+    {
+     "ru": "Мо́жет быть, он под кры́шкой?",
+     "de": "Vielleicht ist er unter dem Deckel?",
+     "wer": "papa",
+     "blick": "kryshka"
+    },
+    {
+     "ru": "Нет, там то́лько ла́мпа.",
+     "de": "Nein, da ist nur die Lampe.",
+     "wer": "masha",
+     "blick": "lampa"
+    },
+    {
+     "ru": "Мо́жет быть, за фи́льтром?",
+     "de": "Vielleicht hinter dem Filter?",
+     "wer": "papa",
+     "blick": "filtr"
+    },
+    {
+     "ru": "Фильтр лежи́т на стеллаже́!",
+     "de": "Der Filter liegt doch im Regal!",
+     "wer": "masha",
+     "blick": "stellazh"
+    },
+    {
+     "ru": "Продавщи́ца смеётся и идёт к аква́риуму.",
+     "de": "Die Verkäuferin lacht und geht zum Aquarium.",
+     "blick": "prodavshitsa",
+     "figuren": {
+      "prodavshitsa": {
+       "x": 0.6,
+       "z": -3.0,
+       "ry": 2.3
+      }
+     }
+    },
+    {
+     "ru": "Сом лю́бит темноту́.",
+     "de": "Der Wels liebt das Dunkel.",
+     "wer": "prodavshitsa",
+     "blick": "koryaga"
+    },
+    {
+     "ru": "Посмотри́те под коря́гой.",
+     "de": "Schauen Sie unter der Wurzel.",
+     "wer": "prodavshitsa",
+     "blick": "koryaga"
+    },
+    {
+     "ru": "Вот он! Под коря́гой!",
+     "de": "Da ist er! Unter der Wurzel!",
+     "wer": "masha",
+     "blick": "som"
+    },
+    {
+     "ru": "Он спит днём и гуля́ет но́чью.",
+     "de": "Er schläft am Tag und ist nachts unterwegs.",
+     "wer": "prodavshitsa",
+     "blick": "som"
+    },
+    {
+     "ru": "Ма́ша говори́т: «Споко́йной но́чи, сом!»",
+     "de": "Mascha sagt: „Gute Nacht, Wels!“",
+     "wer": "masha",
+     "blick": "som",
+     "licht": "nacht"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Где в конце́ сом?",
+     "de": "Wo ist der Wels am Ende?",
+     "richtig": {
+      "ru": "Он под коря́гой.",
+      "de": "Er ist unter der Wurzel."
+     },
+     "falsch": [
+      {
+       "ru": "Он под кры́шкой.",
+       "de": "Er ist unter dem Deckel.",
+       "hinweis": "Dort ist nur die Lampe."
+      },
+      {
+       "ru": "Он за фи́льтром.",
+       "de": "Er ist hinter dem Filter.",
+       "hinweis": "Der Filter liegt im Regal."
+      }
+     ]
+    },
+    {
+     "ru": "Где лежи́т фильтр?",
+     "de": "Wo liegt der Filter?",
+     "richtig": {
+      "ru": "Фильтр лежи́т на стеллаже́.",
+      "de": "Der Filter liegt im Regal."
+     },
+     "falsch": [
+      {
+       "ru": "Фильтр лежи́т в аква́риуме.",
+       "de": "Der Filter liegt im Aquarium.",
+       "hinweis": "Mascha sagt, wo er wirklich liegt."
+      },
+      {
+       "ru": "Фильтр лежи́т на полу́.",
+       "de": "Der Filter liegt auf dem Boden.",
+       "hinweis": "Lies den sechsten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Что лю́бит сом?",
+     "de": "Was mag der Wels?",
+     "richtig": {
+      "ru": "Он лю́бит темноту́.",
+      "de": "Er mag das Dunkel."
+     },
+     "falsch": [
+      {
+       "ru": "Он лю́бит со́лнце.",
+       "de": "Er mag die Sonne.",
+       "hinweis": "Am Tag versteckt er sich."
+      },
+      {
+       "ru": "Он лю́бит шум.",
+       "de": "Er mag Lärm.",
+       "hinweis": "Von Lärm ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ сом гуля́ет?",
+     "de": "Wann ist der Wels unterwegs?",
+     "richtig": {
+      "ru": "Он гуля́ет но́чью.",
+      "de": "Er ist nachts unterwegs."
+     },
+     "falsch": [
+      {
+       "ru": "Он гуля́ет у́тром.",
+       "de": "Er ist morgens unterwegs.",
+       "hinweis": "Die Verkäuferin nennt eine andere Zeit."
+      },
+      {
+       "ru": "Он гуля́ет днём.",
+       "de": "Er ist am Tag unterwegs.",
+       "hinweis": "Am Tag schläft er."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    3,
+    5,
+    8,
+    10
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-zolotaya": {
+    "ru": "золота́я ры́бка",
+    "de": "der Goldfisch"
+   },
+   "ziel-u-gupi": {
+    "ru": "гу́ппи",
+    "de": "der Guppy"
+   },
+   "ziel-u-neon": {
+    "ru": "нео́н",
+    "de": "der Neonsalmler"
+   },
+   "ziel-u-skalyariya": {
+    "ru": "скаля́рия",
+    "de": "der Skalar (Segelflosser)"
+   },
+   "ziel-u-som": {
+    "ru": "сом",
+    "de": "der Wels"
+   },
+   "ziel-u-kloun": {
+    "ru": "ры́ба-кло́ун",
+    "de": "der Clownfisch"
+   },
+   "ziel-u-krevetka": {
+    "ru": "креве́тка",
+    "de": "die Garnele"
+   },
+   "ziel-u-ulitka": {
+    "ru": "ули́тка",
+    "de": "die Schnecke"
+   },
+   "ziel-u-filtr": {
+    "ru": "фильтр",
+    "de": "der Filter"
+   },
+   "ziel-u-nasos": {
+    "ru": "насо́с",
+    "de": "die Pumpe"
+   },
+   "ziel-u-obogrevatel": {
+    "ru": "обогрева́тель",
+    "de": "der Heizstab"
+   },
+   "ziel-u-sachok": {
+    "ru": "сачо́к",
+    "de": "der Kescher"
+   },
+   "ziel-u-termometr": {
+    "ru": "термо́метр",
+    "de": "das Thermometer"
+   },
+   "ziel-u-koryaga": {
+    "ru": "коря́га",
+    "de": "die Wurzel (Deko)"
+   },
+   "ziel-u-vanna": {
+    "ru": "ва́нна для расте́ний",
+    "de": "die Pflanzenwanne"
+   },
+   "ziel-u-korm_ryb": {
+    "ru": "корм для рыб",
+    "de": "das Fischfutter"
+   },
+   "ziel-u-sredstvo": {
+    "ru": "сре́дство для воды́",
+    "de": "der Wasseraufbereiter"
+   },
+   "ziel-u-vedro": {
+    "ru": "ведро́",
+    "de": "der Eimer"
+   },
+   "ziel-u-shlang": {
+    "ru": "шланг",
+    "de": "der Schlauch"
+   }
+  },
+  "zadaniya": {
+   "titel": "Im Laden helfen",
+   "text": "Die Verkäuferin Marina braucht Hilfe. Hör zu und tippe das richtige Ding oder Tier an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "akvariumy01",
+     "ru": "Где золота́я ры́бка?",
+     "de": "Wo ist der Goldfisch?",
+     "ziel": "ziel-u-zolotaya",
+     "hinweis": "Er ist gelb-orange, im zweiten Becken.",
+     "falsch": {
+      "ziel-u-kloun": "Das ist der Clownfisch mit weißen Streifen."
+     },
+     "danach": {
+      "ru": "Вот она́!",
+      "de": "Da ist er!"
+     }
+    },
+    {
+     "id": "akvariumy02",
+     "ru": "Покажи́ ры́бу-кло́уна.",
+     "de": "Zeig den Clownfisch.",
+     "ziel": "ziel-u-kloun",
+     "hinweis": "ры́бу – Akkusativ. Er ist orange mit weißen Streifen, im Meerwasser.",
+     "falsch": {
+      "ziel-u-zolotaya": "Das ist der Goldfisch."
+     },
+     "danach": {
+      "ru": "Он живёт с кора́ллами.",
+      "de": "Er lebt bei den Korallen."
+     }
+    },
+    {
+     "id": "akvariumy03",
+     "ru": "Найди́ нео́нов.",
+     "de": "Finde die Neonsalmler.",
+     "ziel": "ziel-u-neon",
+     "hinweis": "Kleine Fische mit leuchtend blauem Streifen, links.",
+     "falsch": {
+      "ziel-u-gupi": "Das sind Guppys mit großen bunten Schwänzen."
+     },
+     "danach": {
+      "ru": "Они́ пла́вают ста́ей.",
+      "de": "Sie schwimmen im Schwarm."
+     }
+    },
+    {
+     "id": "akvariumy04",
+     "ru": "Где скаля́рия?",
+     "de": "Wo ist der Skalar?",
+     "ziel": "ziel-u-skalyariya",
+     "hinweis": "Er ist hoch wie ein Segel, mit Streifen.",
+     "falsch": {
+      "ziel-u-som": "Der Wels liegt unten."
+     },
+     "danach": {
+      "ru": "Краси́вая!",
+      "de": "Schön!"
+     }
+    },
+    {
+     "id": "akvariumy05",
+     "ru": "Где пря́чется сом?",
+     "de": "Wo versteckt sich der Wels?",
+     "ziel": "ziel-u-som",
+     "hinweis": "Er liegt unten beim Kies.",
+     "falsch": {
+      "ziel-u-koryaga": "Das ist die Wurzel. Der Wels ist das Tier."
+     },
+     "danach": {
+      "ru": "Тс-с! Он спит.",
+      "de": "Pst! Er schläft."
+     }
+    },
+    {
+     "id": "akvariumy06",
+     "ru": "Покажи́ креве́тку.",
+     "de": "Zeig die Garnele.",
+     "ziel": "ziel-u-krevetka",
+     "hinweis": "креве́тку – Akkusativ, denn wen? Im vierten Becken.",
+     "falsch": {
+      "ziel-u-ulitka": "Das ist die Schnecke mit Haus."
+     },
+     "danach": {
+      "ru": "Она́ ма́ленькая.",
+      "de": "Sie ist klein."
+     }
+    },
+    {
+     "id": "akvariumy07",
+     "ru": "Найди́ ули́тку.",
+     "de": "Finde die Schnecke.",
+     "ziel": "ziel-u-ulitka",
+     "hinweis": "Sie kriecht im ersten Becken an der Rückwand.",
+     "falsch": {
+      "ziel-u-krevetka": "Das ist eine Garnele."
+     },
+     "danach": {
+      "ru": "Она́ не спеши́т.",
+      "de": "Sie hat es nicht eilig."
+     }
+    },
+    {
+     "id": "akvariumy08",
+     "ru": "Возьми́ сачо́к.",
+     "de": "Nimm den Kescher.",
+     "ziel": "ziel-u-sachok",
+     "hinweis": "Er hängt am Regal rechts.",
+     "falsch": {
+      "ziel-u-shlang": "Das ist der Schlauch."
+     },
+     "danach": {
+      "ru": "Тепе́рь осторо́жно.",
+      "de": "Jetzt vorsichtig."
+     }
+    },
+    {
+     "id": "akvariumy09",
+     "ru": "Прове́рь температу́ру.",
+     "de": "Prüf die Temperatur.",
+     "ziel": "ziel-u-termometr",
+     "hinweis": "Weiß mit roter Säule, im Regal oben.",
+     "falsch": {
+      "ziel-u-obogrevatel": "Das ist der Heizstab."
+     },
+     "danach": {
+      "ru": "Два́дцать пять гра́дусов.",
+      "de": "25 Grad."
+     }
+    },
+    {
+     "id": "akvariumy10",
+     "ru": "Купи́ обогрева́тель.",
+     "de": "Kauf den Heizstab.",
+     "ziel": "ziel-u-obogrevatel",
+     "hinweis": "Ein Glasstab mit roter Kappe.",
+     "falsch": {
+      "ziel-u-termometr": "Das ist das Thermometer."
+     },
+     "danach": {
+      "ru": "Тепло́ для рыб.",
+      "de": "Wärme für die Fische."
+     }
+    },
+    {
+     "id": "akvariumy11",
+     "ru": "Покорми́ рыб.",
+     "de": "Füttere die Fische.",
+     "ziel": "ziel-u-korm_ryb",
+     "hinweis": "Gelbe Dosen mit Fischbild.",
+     "falsch": {
+      "ziel-u-sredstvo": "Das ist der Wasseraufbereiter, kein Futter."
+     },
+     "danach": {
+      "ru": "То́лько немно́го!",
+      "de": "Nur ein wenig!"
+     }
+    },
+    {
+     "id": "akvariumy12",
+     "ru": "Нале́й во́ду в ведро́.",
+     "de": "Gieß Wasser in den Eimer.",
+     "ziel": "ziel-u-vedro",
+     "hinweis": "ведро́ – Akkusativ, denn wohin? Blau, unten im Regal.",
+     "falsch": {
+      "ziel-u-vanna": "Das ist die Pflanzenwanne."
+     },
+     "danach": {
+      "ru": "Хорошо́!",
+      "de": "Gut!"
+     }
+    },
+    {
+     "id": "akvariumy13",
+     "ru": "Где насо́с?",
+     "de": "Wo ist die Pumpe?",
+     "ziel": "ziel-u-nasos",
+     "hinweis": "Graue Kästen mit blauem Knopf im Regal.",
+     "falsch": {
+      "ziel-u-filtr": "Das ist der Filter."
+     },
+     "danach": {
+      "ru": "Он даёт во́здух.",
+      "de": "Sie liefert Luft."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "gde",
+   "titel": "Где?",
+   "zeichen": "🔎",
+   "art": "luecke",
+   "regel": "<p><b>Где?</b> (wo?) – <b>в / на</b> mit Präpositiv: в аква́риуме, на по́лке.</p><p><b>под, над, за, ме́жду</b> mit <b>Instrumental</b>: под коря́гой, за ка́мнем, над аква́риумом.</p><table><tr><th>Grundform</th><th>под/за + ?</th></tr><tr><td>коря́га</td><td>под <b>коря́гой</b></td></tr><tr><td>ка́мень</td><td>за <b>ка́мнем</b></td></tr><tr><td>кры́шка</td><td>под <b>кры́шкой</b></td></tr></table>",
+   "runde": 7,
+   "aufgaben": [
+    {
+     "text": "Ры́бки пла́вают в …",
+     "de": "Die Fischlein schwimmen im Aquarium.",
+     "richtig": {
+      "text": "аква́риуме",
+      "erkl": "в + Präpositiv: wo?",
+      "de": "Die Fischlein schwimmen im Aquarium."
+     },
+     "falsch": [
+      {
+       "text": "аква́риум",
+       "de": "das Aquarium (Grundform)",
+       "hinweis": "Nach в bei „wo?“ steht der Präpositiv."
+      },
+      {
+       "text": "аква́риумом",
+       "de": "mit dem Aquarium",
+       "hinweis": "Das ist der Instrumental; в verlangt hier den Präpositiv."
+      }
+     ],
+     "blick": "akvarium"
+    },
+    {
+     "text": "Сом лежи́т под …",
+     "de": "Der Wels liegt unter der Wurzel.",
+     "richtig": {
+      "text": "коря́гой",
+      "erkl": "под + Instrumental: -а → -ой.",
+      "de": "Der Wels liegt unter der Wurzel."
+     },
+     "falsch": [
+      {
+       "text": "коря́ге",
+       "de": "der Wurzel (Dativ)",
+       "hinweis": "Nach под bei „wo?“ steht der Instrumental."
+      },
+      {
+       "text": "коря́гу",
+       "de": "die Wurzel (Akkusativ)",
+       "hinweis": "Akkusativ wäre „wohin?“."
+      }
+     ],
+     "blick": "koryaga"
+    },
+    {
+     "text": "Ры́бка пря́чется за …",
+     "de": "Das Fischlein versteckt sich hinter dem Stein.",
+     "richtig": {
+      "text": "ка́мнем",
+      "erkl": "за + Instrumental: ка́мень → ка́мнем.",
+      "de": "Das Fischlein versteckt sich hinter dem Stein."
+     },
+     "falsch": [
+      {
+       "text": "ка́мень",
+       "de": "der Stein",
+       "hinweis": "Nach за bei „wo?“ steht der Instrumental."
+      },
+      {
+       "text": "ка́мня",
+       "de": "des Steins",
+       "hinweis": "Das ist der Genitiv."
+      }
+     ],
+     "blick": "kamen"
+    },
+    {
+     "text": "Аква́риум стои́т на …",
+     "de": "Das Aquarium steht auf dem Schrank.",
+     "richtig": {
+      "text": "ту́мбе",
+      "erkl": "на + Präpositiv: -а → -е.",
+      "de": "Das Aquarium steht auf dem Schrank."
+     },
+     "falsch": [
+      {
+       "text": "ту́мбу",
+       "de": "auf den Schrank",
+       "hinweis": "Akkusativ = wohin? Hier: wo?"
+      },
+      {
+       "text": "ту́мбой",
+       "de": "mit dem Schrank",
+       "hinweis": "Das ist der Instrumental; на + wo? will Präpositiv."
+      }
+     ],
+     "blick": "tumba"
+    },
+    {
+     "text": "Ла́мпа под …",
+     "de": "Die Lampe ist unter dem Deckel.",
+     "richtig": {
+      "text": "кры́шкой",
+      "erkl": "под + Instrumental.",
+      "de": "Die Lampe ist unter dem Deckel."
+     },
+     "falsch": [
+      {
+       "text": "кры́шке",
+       "de": "dem Deckel (Dativ)",
+       "hinweis": "под verlangt den Instrumental."
+      },
+      {
+       "text": "кры́шка",
+       "de": "der Deckel",
+       "hinweis": "Nach под steht der Instrumental."
+      }
+     ],
+     "blick": "kryshka"
+    },
+    {
+     "text": "Вы́веска виси́т над …",
+     "de": "Das Schild hängt über den Aquarien.",
+     "richtig": {
+      "text": "аква́риумами",
+      "erkl": "над + Instrumental Mehrzahl: -ами.",
+      "de": "Das Schild hängt über den Aquarien."
+     },
+     "falsch": [
+      {
+       "text": "аква́риумах",
+       "de": "in den Aquarien",
+       "hinweis": "Das ist der Präpositiv."
+      },
+      {
+       "text": "аква́риумы",
+       "de": "die Aquarien",
+       "hinweis": "над verlangt den Instrumental."
+      }
+     ],
+     "blick": "vyveska"
+    },
+    {
+     "text": "Фильтр лежи́т на …",
+     "de": "Der Filter liegt im Regal.",
+     "richtig": {
+      "text": "стеллаже́",
+      "erkl": "на + Präpositiv: wo?",
+      "de": "Der Filter liegt im Regal."
+     },
+     "falsch": [
+      {
+       "text": "стелла́ж",
+       "de": "das Regal",
+       "hinweis": "Nach на bei „wo?“ steht der Präpositiv."
+      },
+      {
+       "text": "стеллажо́м",
+       "de": "mit dem Regal",
+       "hinweis": "на + wo? will den Präpositiv."
+      }
+     ],
+     "blick": "stellazh"
+    }
+   ]
+  },
+  {
+   "id": "zahl",
+   "titel": "Wie viele?",
+   "zeichen": "🔢",
+   "art": "luecke",
+   "regel": "<p><b>Mengen:</b> 1 ры́бка (Nominativ) · 2, 3, 4 ры́бки (Genitiv Einzahl) · 5 und mehr ры́бок (Genitiv Mehrzahl).</p><p>Weiblich: <b>две</b> ры́бки; männlich: <b>два</b> сома́.</p>",
+   "runde": 7,
+   "aufgaben": [
+    {
+     "text": "одна́ …",
+     "de": "ein Fischlein",
+     "richtig": {
+      "text": "ры́бка",
+      "erkl": "Nach одна́ der Nominativ.",
+      "de": "ein Fischlein"
+     },
+     "falsch": [
+      {
+       "text": "ры́бки",
+       "de": "die Fischlein",
+       "hinweis": "Nach одна́ steht die Grundform."
+      },
+      {
+       "text": "ры́бок",
+       "de": "von Fischlein",
+       "hinweis": "Nach одна́ steht die Grundform."
+      }
+     ]
+    },
+    {
+     "text": "две …",
+     "de": "zwei Fischlein",
+     "richtig": {
+      "text": "ры́бки",
+      "erkl": "2–4: Genitiv Einzahl.",
+      "de": "zwei Fischlein"
+     },
+     "falsch": [
+      {
+       "text": "ры́бка",
+       "de": "das Fischlein",
+       "hinweis": "Nach две steht ры́бки."
+      },
+      {
+       "text": "ры́бок",
+       "de": "von Fischlein",
+       "hinweis": "ры́бок erst ab пять."
+      }
+     ]
+    },
+    {
+     "text": "пять …",
+     "de": "fünf Fischlein",
+     "richtig": {
+      "text": "ры́бок",
+      "erkl": "Ab 5: Genitiv Mehrzahl (mit Fülllaut о).",
+      "de": "fünf Fischlein"
+     },
+     "falsch": [
+      {
+       "text": "ры́бки",
+       "de": "die Fischlein",
+       "hinweis": "ры́бки nach 2, 3, 4."
+      },
+      {
+       "text": "ры́бка",
+       "de": "das Fischlein",
+       "hinweis": "Nach пять steht ры́бок."
+      }
+     ]
+    },
+    {
+     "text": "три …",
+     "de": "drei Garnelen",
+     "richtig": {
+      "text": "креве́тки",
+      "erkl": "3: Genitiv Einzahl.",
+      "de": "drei Garnelen"
+     },
+     "falsch": [
+      {
+       "text": "креве́ток",
+       "de": "von Garnelen",
+       "hinweis": "креве́ток erst ab пять."
+      },
+      {
+       "text": "креве́тка",
+       "de": "die Garnele",
+       "hinweis": "Nach три steht креве́тки."
+      }
+     ]
+    },
+    {
+     "text": "шесть …",
+     "de": "sechs Schnecken",
+     "richtig": {
+      "text": "ули́ток",
+      "erkl": "Ab 5: Genitiv Mehrzahl.",
+      "de": "sechs Schnecken"
+     },
+     "falsch": [
+      {
+       "text": "ули́тки",
+       "de": "die Schnecken",
+       "hinweis": "ули́тки nach 2–4."
+      },
+      {
+       "text": "ули́тка",
+       "de": "die Schnecke",
+       "hinweis": "Nach шесть steht ули́ток."
+      }
+     ]
+    },
+    {
+     "text": "два …",
+     "de": "zwei Welse",
+     "richtig": {
+      "text": "сома́",
+      "erkl": "2: Genitiv Einzahl: сом → сома́.",
+      "de": "zwei Welse"
+     },
+     "falsch": [
+      {
+       "text": "сомо́в",
+       "de": "von Welsen",
+       "hinweis": "сомо́в erst ab пять."
+      },
+      {
+       "text": "сом",
+       "de": "der Wels",
+       "hinweis": "Nach два steht сома́."
+      }
+     ]
+    },
+    {
+     "text": "два́дцать пять …",
+     "de": "25 Grad",
+     "richtig": {
+      "text": "гра́дусов",
+      "erkl": "25 endet auf пять: Genitiv Mehrzahl.",
+      "de": "25 Grad"
+     },
+     "falsch": [
+      {
+       "text": "гра́дуса",
+       "de": "Grad (nach 2–4)",
+       "hinweis": "Die letzte Ziffer 5 verlangt den Genitiv Mehrzahl."
+      },
+      {
+       "text": "гра́дус",
+       "de": "der Grad",
+       "hinweis": "Nach 1 (21, 31) stünde гра́дус."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zapusk",
+   "titel": "Aquarium einrichten",
+   "zeichen": "🧩",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p>Reihenfolge: <b>снача́ла</b> (zuerst), <b>пото́м</b> (dann), <b>зате́м</b> (danach). Befehlsform in der Höflichkeit: <b>насы́пьте, посади́те, нале́йте</b>.</p>",
+   "aufgaben": [
+    {
+     "ru": "Снача́ла насы́пьте гра́вий.",
+     "de": "Zuerst schütten Sie Kies hinein.",
+     "dazu": [
+      "пото́м"
+     ],
+     "auch": [
+      "Гра́вий насы́пьте снача́ла."
+     ],
+     "erkl": "гра́вий – Akkusativ, denn was?"
+    },
+    {
+     "ru": "Пото́м посади́те расте́ния.",
+     "de": "Dann pflanzen Sie die Pflanzen.",
+     "dazu": [
+      "ры́бки"
+     ],
+     "auch": [
+      "Расте́ния посади́те пото́м."
+     ],
+     "erkl": "расте́ния – Akkusativ Mehrzahl."
+    },
+    {
+     "ru": "Зате́м нале́йте во́ду.",
+     "de": "Danach gießen Sie Wasser ein.",
+     "dazu": [
+      "вода́"
+     ],
+     "auch": [
+      "Во́ду нале́йте зате́м."
+     ],
+     "erkl": "во́ду – Akkusativ, denn was? вода́ → во́ду."
+    },
+    {
+     "ru": "Тепе́рь включи́те фильтр.",
+     "de": "Jetzt schalten Sie den Filter ein.",
+     "dazu": [
+      "фи́льтром"
+     ],
+     "auch": [
+      "Фильтр включи́те тепе́рь."
+     ],
+     "erkl": "фильтр – Akkusativ; unbelebt, wie Nominativ."
+    },
+    {
+     "ru": "Жди́те три неде́ли.",
+     "de": "Warten Sie drei Wochen.",
+     "dazu": [
+      "неде́ль"
+     ],
+     "auch": [
+      "Три неде́ли жди́те."
+     ],
+     "erkl": "три неде́ли – Genitiv Einzahl nach три."
+    },
+    {
+     "ru": "Пото́м купи́те пять ры́бок.",
+     "de": "Dann kaufen Sie fünf Fischlein.",
+     "dazu": [
+      "ры́бки"
+     ],
+     "auch": [
+      "Купи́те пото́м пять ры́бок."
+     ],
+     "erkl": "пять ры́бок – Genitiv Mehrzahl."
+    },
+    {
+     "ru": "Корми́те ры́бок раз в день.",
+     "de": "Füttern Sie die Fische einmal am Tag.",
+     "dazu": [
+      "ры́бки"
+     ],
+     "auch": [
+      "Раз в день корми́те ры́бок."
+     ],
+     "erkl": "ры́бок – Akkusativ Mehrzahl, denn wen? Lebewesen."
+    }
+   ]
+  }
+ ]
+}

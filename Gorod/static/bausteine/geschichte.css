@@ -1,0 +1,80 @@
+/* Geschichten im Raum (geschichte.js), Übungen (uebung.js), Zimmerwahl und Lichtstimmung der Haus-Zimmer */
+.zi-licht { position: absolute; inset: 0; pointer-events: none; transition: background 1.4s ease; mix-blend-mode: multiply; }
+.ge-karten { display: grid; gap: 10px; }
+.ge-gruppe { margin: 10px 0 0; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--akzent); }
+.ge-karte { display: grid; grid-template-columns: 52px 1fr auto; align-items: center; gap: 12px; padding: 12px 14px; border: 1.5px solid var(--grau-hell); border-radius: 16px; background: #fff; text-align: left; cursor: pointer; box-shadow: var(--schatten-1); animation: rein .4s var(--sanft, ease) both; transition: transform .18s, border-color .18s; }
+.ge-karte:hover { transform: translateY(-2px); border-color: var(--akzent); }
+.ge-karte:focus-visible, .ge-leiste button:focus-visible, .ub-wort:focus-visible { outline: 3px solid var(--messing); outline-offset: 2px; }
+.ge-zeichen { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 14px; background: color-mix(in srgb, var(--akzent) 14%, #fff); font-size: 27px; }
+.ge-text { display: grid; gap: 2px; min-width: 0; }
+.ge-text .ru { font-family: var(--schrift-ru); font-weight: 700; font-size: 18.5px; color: var(--tinte); line-height: 1.25; }
+.ge-text .de { font-size: 14px; color: var(--tinte); }
+.ge-titel-de { font-weight: 700; font-size: 16.5px; color: var(--tinte); }
+.ge-thema { font-size: 12.5px; color: var(--grau); }
+.ge-sterne { color: var(--messing); font-size: 17px; letter-spacing: 1px; }
+.ge-kopf .knopf-zweit { width: auto; margin-bottom: 8px; padding: 8px 15px; font-size: 14px; }
+.ge-leiste { display: flex; align-items: center; gap: 8px; margin: 4px 0 12px; }
+.ge-leiste button { height: 40px; min-width: 44px; padding: 0 12px; border: 1.5px solid var(--grau-hell); border-radius: 12px; background: #fff; color: var(--malachit); font: 600 14px var(--schrift-ui); cursor: pointer; }
+.ge-leiste button.gross { min-width: 64px; background: var(--malachit); border-color: var(--malachit); color: #fff; font-size: 17px; }
+.ge-leiste #ge-deutsch { display: inline-flex; align-items: center; gap: 7px; margin-left: auto; opacity: .6; }
+.ge-leiste #ge-deutsch.an { opacity: 1; border-color: var(--malachit); }
+.ge-saetze { position: relative; list-style: none; margin: 0 0 12px; padding: 4px; max-height: 250px; overflow-y: auto; scroll-behavior: smooth; border-radius: 14px; background: #fff; box-shadow: inset 0 0 0 1.5px var(--grau-hell); }
+.ge-saetze li { display: grid; grid-template-columns: 30px 1fr; gap: 8px; align-items: start; padding: 7px 8px; border-radius: 10px; cursor: pointer; }
+.ge-saetze li:hover { background: var(--malachit-hell); }
+.ge-saetze li.war .ru { color: var(--grau); }
+.ge-saetze li.jetzt { background: #fff3d6; }
+.ge-saetze .ru { font-family: var(--schrift-ru); font-size: 17px; line-height: 1.4; }
+.ge-saetze li.jetzt .ru { font-weight: 700; }
+.ge-wer { display: block; font-size: 11.5px; font-weight: 700; color: var(--akzent); }
+.ge-wer:empty { display: none; }
+.ge-nr { width: 26px; height: 26px; border: 0; border-radius: 50%; background: var(--malachit-hell); color: var(--malachit); font: 700 12px var(--schrift-ui); cursor: pointer; }
+.ge-erkl { margin-bottom: 12px; }
+.knopf-haupt.winkt { animation: geWink 1.2s ease 3; }
+@keyframes geWink { 50% { transform: translateY(-3px); box-shadow: 0 8px 18px rgba(31, 78, 71, .35); } }
+.ge-titel { position: absolute; left: 50%; bottom: 22px; transform: translateX(-50%); z-index: 6; display: grid; justify-items: center; gap: 3px; width: max-content; max-width: min(82%, 760px); padding: 12px 58px 13px; border-radius: 18px; background: rgba(24, 18, 14, .84); color: #fff; text-align: center; box-shadow: var(--schatten-3); }
+.ge-titel[hidden] { display: none; }
+.ge-titel .ru { font-family: var(--schrift-ru); font-weight: 700; font-size: clamp(18px, 1.7vw, 25px); line-height: 1.35; }
+.ge-titel .de { font-size: clamp(13.5px, 1.1vw, 16px); color: #f1ddb0; }
+.ge-titel .ge-name { font-size: 12.5px; font-weight: 700; color: var(--messing); }
+.ge-titel .satz-hoer { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); }
+.ge-titel.spricht .ru, .ge-titel.spricht .satz-hoer { display: none; }
+.ge-titel.spricht { padding: 10px 26px 11px; }
+.ge-ueb { margin: 2px 0 12px; }
+.ge-richtig { font-size: 16.5px; margin-bottom: 4px; }
+.ge-folge { display: grid; gap: 6px; margin: 0 0 12px; padding-left: 26px; }
+.ge-folge:empty { display: none; }
+.ge-folge li { padding: 6px 10px; border-radius: 10px; background: var(--gut-hell); font-family: var(--schrift-ru); font-size: 16.5px; cursor: pointer; animation: rein .3s both; }
+.ge-stapel { display: grid; gap: 8px; }
+.ge-stapel .ge-satz { display: block; width: 100%; text-align: left; }
+.ge-stapel .ge-satz .ru { font-size: 16.5px; }
+.ge-stapel .ge-satz .de { display: block; }
+.ub-satz { font-size: 23px; line-height: 1.55; margin: 8px 0 4px; font-family: var(--schrift-ru); }
+.ub-loesung { display: flex; align-items: center; gap: 8px; margin: 4px 0; }
+.ub-loesung .ru { font-family: var(--schrift-ru); font-size: 19px; font-weight: 700; }
+.ub-zeile { display: flex; flex-wrap: wrap; gap: 8px; min-height: 62px; margin: 6px 0 14px; padding: 9px; border-radius: 14px; border: 2px dashed var(--grau-hell); background: #fff; }
+.ub-zeile.gut { border-style: solid; border-color: var(--gut); background: var(--gut-hell); }
+.ub-vorrat { display: flex; flex-wrap: wrap; gap: 8px; min-height: 48px; margin-bottom: 12px; }
+.ub-wort { min-height: 42px; padding: 6px 14px; border: 1.5px solid var(--grau-hell); border-bottom-width: 3px; border-radius: 12px; background: var(--papier); font-family: var(--schrift-ru); font-size: 19px; font-weight: 700; color: var(--tinte); cursor: pointer; animation: rein .25s both; }
+.ub-wort:hover:not(:disabled) { border-color: var(--malachit); }
+.ub-paare { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.ub-paare > div { display: grid; gap: 8px; align-content: start; }
+.ub-paar { width: 100%; min-height: 52px; font-size: 16px; }
+.ub-paar.ru { font-family: var(--schrift-ru); font-weight: 700; font-size: 18px; }
+.ub-paar.gewaehlt { border-color: var(--messing); background: #fff3d6; }
+.ub-paar.treffer { opacity: .65; }
+.ge-quellen { margin: 12px 0; padding: 10px 14px; border-left: 3px solid var(--messing); background: rgba(255,255,255,.55); border-radius: 0 10px 10px 0; font-size: 14px; line-height: 1.5; text-align: left; }
+.ge-quellen p { margin: 0 0 4px; }
+.ge-quellen a { color: inherit; }
+.ks-merk p { margin: 0 0 8px; }
+/* mehrere Nachbarräume im Kopf: beieinander statt auseinandergezogen */
+.nebenan:has(+ .nebenan) { margin-right: 0; }
+/* Zimmerwahl im Wohnhaus */
+.zimmerwahl { display: grid; grid-template-columns: repeat(auto-fit, minmax(620px, 1fr)); gap: 6px 22px; padding: 10px 14px; margin: 0 0 12px; border-radius: 18px; background: var(--papier); box-shadow: var(--schatten-1); }
+.zw-etage { display: grid; grid-template-columns: 124px 1fr; align-items: center; gap: 8px; }
+.zw-name { font-size: 13px; line-height: 1.25; color: var(--grau); }
+.zw-name .ru { display: block; font-family: var(--schrift-ru); font-weight: 700; font-size: 15px; color: var(--tinte); }
+.zw-knoepfe { display: flex; flex-wrap: wrap; gap: 6px; }
+.zimmerwahl .nebenan { margin: 0; padding: 5px 11px; font-size: 14px; }
+.zimmerwahl .nebenan .de { font-size: 12px; }
+@media (max-width: 760px) { .zimmerwahl { grid-template-columns: 1fr; } .zw-etage { grid-template-columns: 1fr; gap: 4px; } }
+@media (prefers-reduced-motion: reduce) { .ge-karte, .ub-wort, .knopf-haupt.winkt { animation: none; } .zi-licht { transition: none; } }

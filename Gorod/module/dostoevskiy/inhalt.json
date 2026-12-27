@@ -1,0 +1,3009 @@
+{
+ "entdecken_hinweis": "Ein Abend in Petersburg, wo Dostojewski lebte und wo sein Roman „Schuld und Sühne“ spielt: Heumarkt, Kanal, Hinterhof, Treppe und Dachkammer. Die Gegend ist stark verdichtet; welche Häuser zu den Romanfiguren gehören, ist nur eine Überlieferung der Leser. Tippe alles an: Jedes Ding hat einen Namen.",
+ "woerter": [
+  {
+   "id": "ploshchad",
+   "ru": "пло́щадь",
+   "de": "der Platz (Heumarkt)",
+   "genus": "f",
+   "hotspot": "hs-ploshchad",
+   "satz": "Сенна́я пло́щадь больша́я.",
+   "satz_de": "Der Heumarkt ist groß.",
+   "hinweis": "пло́щадь ist weiblich: на пло́щади."
+  },
+  {
+   "id": "kanal",
+   "ru": "кана́л",
+   "de": "der Kanal",
+   "genus": "m",
+   "hotspot": "hs-kanal",
+   "satz": "Дом стои́т у кана́ла.",
+   "satz_de": "Das Haus steht am Kanal.",
+   "hinweis": "у + Genitiv."
+  },
+  {
+   "id": "most",
+   "ru": "мост",
+   "de": "die Brücke",
+   "genus": "m",
+   "hotspot": "hs-most",
+   "satz": "Мы идём по мосту́.",
+   "satz_de": "Wir gehen über die Brücke.",
+   "hinweis": "по мосту́ – Betonung auf der Endung."
+  },
+  {
+   "id": "dvor",
+   "ru": "двор",
+   "de": "der Hof",
+   "genus": "m",
+   "hotspot": "hs-dvor",
+   "satz": "Во дворе́ ти́хо.",
+   "satz_de": "Im Hof ist es still.",
+   "hinweis": "во дворе́ – vor дв steht во."
+  },
+  {
+   "id": "arka",
+   "ru": "а́рка",
+   "de": "der Torbogen",
+   "genus": "f",
+   "hotspot": "hs-arka",
+   "satz": "Мы прохо́дим че́рез а́рку.",
+   "satz_de": "Wir gehen durch den Torbogen.",
+   "hinweis": "че́рез а́рку – Akkusativ."
+  },
+  {
+   "id": "drova",
+   "ru": "дрова́",
+   "de": "das Brennholz",
+   "genus": "pl",
+   "hotspot": "hs-drova",
+   "satz": "Во дворе́ лежа́т дрова́.",
+   "satz_de": "Im Hof liegt Brennholz.",
+   "hinweis": "дрова́ gibt es nur in der Mehrzahl."
+  },
+  {
+   "id": "kolonka",
+   "ru": "коло́нка",
+   "de": "die Wasserpumpe",
+   "genus": "f",
+   "hotspot": "hs-kolonka",
+   "satz": "Во́ду беру́т из коло́нки.",
+   "satz_de": "Man holt Wasser aus der Pumpe.",
+   "hinweis": "из + Genitiv."
+  },
+  {
+   "id": "lestnitsa",
+   "ru": "ле́стница",
+   "de": "die Treppe",
+   "genus": "f",
+   "hotspot": "hs-lestnitsa",
+   "satz": "Ле́стница у́зкая и тёмная.",
+   "satz_de": "Die Treppe ist schmal und dunkel.",
+   "hinweis": "на ле́стнице – auf der Treppe."
+  },
+  {
+   "id": "kamorka",
+   "ru": "камо́рка",
+   "de": "die Kammer",
+   "genus": "f",
+   "hotspot": "hs-kamorka",
+   "satz": "Он живёт в те́сной камо́рке.",
+   "satz_de": "Er lebt in einer engen Kammer.",
+   "hinweis": "в камо́рке – Präpositiv."
+  },
+  {
+   "id": "divan",
+   "ru": "дива́н",
+   "de": "das Sofa",
+   "genus": "m",
+   "hotspot": "hs-divan",
+   "satz": "Он лежи́т на дива́не.",
+   "satz_de": "Er liegt auf dem Sofa.",
+   "hinweis": "на дива́не – wo?"
+  },
+  {
+   "id": "stol",
+   "ru": "стол",
+   "de": "der Tisch",
+   "genus": "m",
+   "hotspot": "hs-stol",
+   "satz": "Свеча́ стои́т на столе́.",
+   "satz_de": "Die Kerze steht auf dem Tisch.",
+   "hinweis": "на столе́ – Betonung auf der Endung."
+  },
+  {
+   "id": "svecha",
+   "ru": "свеча́",
+   "de": "die Kerze",
+   "genus": "f",
+   "hotspot": "hs-svecha",
+   "satz": "Свеча́ гори́т.",
+   "satz_de": "Die Kerze brennt.",
+   "hinweis": "Mehrzahl: све́чи."
+  },
+  {
+   "id": "kniga",
+   "ru": "кни́га",
+   "de": "das Buch",
+   "genus": "f",
+   "hotspot": "hs-kniga",
+   "satz": "На столе́ лежи́т кни́га.",
+   "satz_de": "Auf dem Tisch liegt ein Buch.",
+   "hinweis": "на столе́ – wo?"
+  },
+  {
+   "id": "shlyapa",
+   "ru": "шля́па",
+   "de": "der Hut",
+   "genus": "f",
+   "hotspot": "hs-shlyapa",
+   "satz": "Ста́рая шля́па лежи́т на по́лке.",
+   "satz_de": "Ein alter Hut liegt auf dem Brett.",
+   "hinweis": "на по́лке – Präpositiv."
+  },
+  {
+   "id": "loshad",
+   "ru": "ло́шадь",
+   "de": "das Pferd",
+   "genus": "f",
+   "hotspot": "hs-loshad",
+   "satz": "Ло́шадь везёт теле́гу.",
+   "satz_de": "Das Pferd zieht den Wagen.",
+   "hinweis": "ло́шадь ist weiblich; теле́гу – Akkusativ."
+  },
+  {
+   "id": "telega",
+   "ru": "теле́га",
+   "de": "der Pferdewagen",
+   "genus": "f",
+   "hotspot": "hs-telega",
+   "satz": "На теле́ге лежи́т се́но.",
+   "satz_de": "Auf dem Wagen liegt Heu.",
+   "hinweis": "на теле́ге – wo?"
+  },
+  {
+   "id": "seno",
+   "ru": "се́но",
+   "de": "das Heu",
+   "genus": "n",
+   "hotspot": "hs-seno",
+   "satz": "Се́но па́хнет ле́том.",
+   "satz_de": "Das Heu riecht nach Sommer.",
+   "hinweis": "па́хнуть + Instrumental: ле́том."
+  },
+  {
+   "id": "prilavok",
+   "ru": "прила́вок",
+   "de": "der Marktstand",
+   "genus": "m",
+   "hotspot": "hs-prilavok",
+   "satz": "На прила́вке хлеб.",
+   "satz_de": "Auf dem Stand liegt Brot.",
+   "hinweis": "на прила́вке – Präpositiv."
+  },
+  {
+   "id": "fonar",
+   "ru": "фона́рь",
+   "de": "die Laterne",
+   "genus": "m",
+   "hotspot": "hs-fonar",
+   "satz": "Фона́рь гори́т ве́чером.",
+   "satz_de": "Die Laterne brennt am Abend.",
+   "hinweis": "фона́рь ist männlich."
+  },
+  {
+   "id": "dom",
+   "ru": "дом",
+   "de": "das Haus",
+   "genus": "m",
+   "hotspot": "hs-dom",
+   "satz": "Э́тот дом жёлтый.",
+   "satz_de": "Dieses Haus ist gelb.",
+   "hinweis": "Mehrzahl: дома́."
+  },
+  {
+   "id": "stend",
+   "ru": "стенд",
+   "de": "die Schautafel",
+   "genus": "m",
+   "hotspot": "hs-stend",
+   "satz": "На сте́нде портре́т писа́теля.",
+   "satz_de": "Auf der Tafel ist ein Porträt des Schriftstellers.",
+   "hinweis": "писа́теля – Genitiv: wessen?"
+  },
+  {
+   "id": "perila",
+   "ru": "пери́ла",
+   "de": "das Geländer",
+   "genus": "pl",
+   "hotspot": "hs-perila",
+   "satz": "Не сади́тесь на пери́ла!",
+   "satz_de": "Setzen Sie sich nicht auf das Geländer!",
+   "hinweis": "пери́ла gibt es nur in der Mehrzahl."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "krysha",
+   "ru": "кры́ша",
+   "de": "das Dach",
+   "genus": "f",
+   "satz": "Кры́ша се́рая.",
+   "satz_de": "Das Dach ist grau.",
+   "hinweis": "на кры́ше – auf dem Dach."
+  },
+  {
+   "id": "truba",
+   "ru": "труба́",
+   "de": "der Schornstein",
+   "genus": "f",
+   "satz": "Из трубы́ идёт дым.",
+   "satz_de": "Aus dem Schornstein kommt Rauch.",
+   "hinweis": "из + Genitiv."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "В окне́ гори́т свет.",
+   "satz_de": "Im Fenster brennt Licht.",
+   "hinweis": "в окне́ – Präpositiv."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Дверь откры́та.",
+   "satz_de": "Die Tür ist offen.",
+   "hinweis": "дверь ist weiblich."
+  },
+  {
+   "id": "vyveska",
+   "ru": "вы́веска",
+   "de": "das Schild",
+   "genus": "f",
+   "satz": "Я чита́ю вы́веску.",
+   "satz_de": "Ich lese das Schild.",
+   "hinweis": "вы́веску – Akkusativ."
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка",
+   "de": "das Hinweisschild",
+   "genus": "f",
+   "satz": "На табли́чке напи́сано: «Коку́шкин мост».",
+   "satz_de": "Auf dem Schild steht „Kokuschkin-Brücke“.",
+   "hinweis": "на табли́чке – Präpositiv."
+  },
+  {
+   "id": "naberezhnaya",
+   "ru": "на́бережная",
+   "de": "der Kai, die Uferstraße",
+   "genus": "f",
+   "satz": "Мы гуля́ем по на́бережной.",
+   "satz_de": "Wir spazieren am Kai entlang.",
+   "hinweis": "по + Dativ."
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Fußboden",
+   "genus": "m",
+   "satz": "Пол скрипи́т.",
+   "satz_de": "Der Boden knarrt.",
+   "hinweis": "на полу́ – Betonung auf der Endung."
+  },
+  {
+   "id": "stolb",
+   "ru": "столб",
+   "de": "der Pfosten",
+   "genus": "m",
+   "satz": "Вы́веска виси́т на столбе́.",
+   "satz_de": "Das Schild hängt an einem Pfosten.",
+   "hinweis": "на столбе́ – Präpositiv."
+  },
+  {
+   "id": "koshka",
+   "ru": "ко́шка",
+   "de": "die Katze",
+   "genus": "f",
+   "satz": "Ко́шка сиди́т на дрова́х.",
+   "satz_de": "Die Katze sitzt auf dem Holz.",
+   "hinweis": "на дрова́х – Präpositiv Mehrzahl."
+  },
+  {
+   "id": "vedro",
+   "ru": "ведро́",
+   "de": "der Eimer",
+   "genus": "n",
+   "satz": "Ведро́ стои́т у коло́нки.",
+   "satz_de": "Der Eimer steht bei der Pumpe.",
+   "hinweis": "у + Genitiv."
+  },
+  {
+   "id": "verevka",
+   "ru": "верёвка",
+   "de": "die Leine",
+   "genus": "f",
+   "satz": "Бельё виси́т на верёвке.",
+   "satz_de": "Die Wäsche hängt an der Leine.",
+   "hinweis": "на верёвке – Präpositiv."
+  },
+  {
+   "id": "belyo",
+   "ru": "бельё",
+   "de": "die Wäsche",
+   "genus": "n",
+   "satz": "Бельё ещё мо́крое.",
+   "satz_de": "Die Wäsche ist noch nass.",
+   "hinweis": "бельё hat keine Mehrzahl."
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "Стена́ ста́рая.",
+   "satz_de": "Die Wand ist alt.",
+   "hinweis": "на стене́ – an der Wand."
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke",
+   "genus": "m",
+   "satz": "Потоло́к о́чень ни́зкий.",
+   "satz_de": "Die Decke ist sehr niedrig.",
+   "hinweis": "на потолке́ – an der Decke."
+  },
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die Lampe",
+   "genus": "f",
+   "satz": "Ла́мпа гори́т сла́бо.",
+   "satz_de": "Die Lampe brennt schwach.",
+   "hinweis": "гори́т – brennt."
+  },
+  {
+   "id": "oboi",
+   "ru": "обо́и",
+   "de": "die Tapete",
+   "genus": "pl",
+   "satz": "Обо́и жёлтые и ста́рые.",
+   "satz_de": "Die Tapeten sind gelb und alt.",
+   "hinweis": "обо́и gibt es nur in der Mehrzahl."
+  },
+  {
+   "id": "podushka",
+   "ru": "поду́шка",
+   "de": "das Kissen",
+   "genus": "f",
+   "satz": "Поду́шка лежи́т на дива́не.",
+   "satz_de": "Das Kissen liegt auf dem Sofa.",
+   "hinweis": "на дива́не – wo?"
+  },
+  {
+   "id": "stul",
+   "ru": "стул",
+   "de": "der Stuhl",
+   "genus": "m",
+   "satz": "Сади́тесь на стул.",
+   "satz_de": "Setzen Sie sich auf den Stuhl.",
+   "hinweis": "на стул – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "bumaga",
+   "ru": "бума́га",
+   "de": "das Papier",
+   "genus": "f",
+   "satz": "На бума́ге мно́го слов.",
+   "satz_de": "Auf dem Papier stehen viele Wörter.",
+   "hinweis": "на бума́ге – Präpositiv."
+  },
+  {
+   "id": "polka",
+   "ru": "по́лка",
+   "de": "das Wandbrett",
+   "genus": "f",
+   "satz": "Шля́па лежи́т на по́лке.",
+   "satz_de": "Der Hut liegt auf dem Brett.",
+   "hinweis": "на по́лке – wo?"
+  },
+  {
+   "id": "sunduk",
+   "ru": "сунду́к",
+   "de": "die Truhe",
+   "genus": "m",
+   "satz": "В сундуке́ ста́рые ве́щи.",
+   "satz_de": "In der Truhe liegen alte Sachen.",
+   "hinweis": "в сундуке́ – Betonung auf der Endung."
+  },
+  {
+   "id": "koleso",
+   "ru": "колесо́",
+   "de": "das Rad",
+   "genus": "n",
+   "satz": "У теле́ги четы́ре колеса́.",
+   "satz_de": "Der Wagen hat vier Räder.",
+   "hinweis": "четы́ре колеса́ – nach 2–4 Genitiv Singular."
+  },
+  {
+   "id": "naves",
+   "ru": "наве́с",
+   "de": "das Vordach",
+   "genus": "m",
+   "satz": "Мы стои́м под наве́сом.",
+   "satz_de": "Wir stehen unter dem Vordach.",
+   "hinweis": "под + Instrumental: wo?"
+  },
+  {
+   "id": "khleb",
+   "ru": "хлеб",
+   "de": "das Brot",
+   "genus": "m",
+   "satz": "Све́жий хлеб, пожа́луйста!",
+   "satz_de": "Frisches Brot, bitte!",
+   "hinweis": "пожа́луйста – bitte."
+  },
+  {
+   "id": "ryba",
+   "ru": "ры́ба",
+   "de": "der Fisch",
+   "genus": "f",
+   "satz": "Здесь продаю́т ры́бу.",
+   "satz_de": "Hier verkauft man Fisch.",
+   "hinweis": "ры́бу – Akkusativ."
+  },
+  {
+   "id": "kapusta",
+   "ru": "капу́ста",
+   "de": "der Kohl",
+   "genus": "f",
+   "satz": "Из капу́сты ва́рят щи.",
+   "satz_de": "Aus Kohl kocht man Schtschi.",
+   "hinweis": "из + Genitiv."
+  },
+  {
+   "id": "vesy",
+   "ru": "весы́",
+   "de": "die Waage",
+   "genus": "pl",
+   "satz": "Ры́бу кладу́т на весы́.",
+   "satz_de": "Man legt den Fisch auf die Waage.",
+   "hinweis": "на весы́ – wohin?"
+  },
+  {
+   "id": "samovar",
+   "ru": "самова́р",
+   "de": "der Samowar",
+   "genus": "m",
+   "satz": "Самова́р горя́чий.",
+   "satz_de": "Der Samowar ist heiß.",
+   "hinweis": "горя́чий – heiß."
+  },
+  {
+   "id": "bochka",
+   "ru": "бо́чка",
+   "de": "das Fass",
+   "genus": "f",
+   "satz": "В бо́чке огурцы́.",
+   "satz_de": "Im Fass sind Gurken.",
+   "hinweis": "в бо́чке – Präpositiv."
+  },
+  {
+   "id": "korzina",
+   "ru": "корзи́на",
+   "de": "der Korb",
+   "genus": "f",
+   "satz": "Корзи́на пуста́я.",
+   "satz_de": "Der Korb ist leer.",
+   "hinweis": "пуста́я – leer."
+  },
+  {
+   "id": "skameyka",
+   "ru": "скаме́йка",
+   "de": "die Bank",
+   "genus": "f",
+   "satz": "Дава́йте посиди́м на скаме́йке.",
+   "satz_de": "Setzen wir uns ein wenig auf die Bank.",
+   "hinweis": "на скаме́йке – wo?"
+  },
+  {
+   "id": "golub",
+   "ru": "го́лубь",
+   "de": "die Taube",
+   "genus": "m",
+   "satz": "Го́лубь клюёт хлеб.",
+   "satz_de": "Die Taube pickt Brot.",
+   "hinweis": "го́лубь ist männlich."
+  },
+  {
+   "id": "nebo",
+   "ru": "не́бо",
+   "de": "der Himmel",
+   "genus": "n",
+   "satz": "Не́бо ещё све́тлое.",
+   "satz_de": "Der Himmel ist noch hell.",
+   "hinweis": "ещё – noch."
+  },
+  {
+   "id": "gid",
+   "ru": "экскурсово́д",
+   "de": "die Stadtführerin",
+   "genus": "m",
+   "satz": "Экскурсово́д говори́т о Достое́вском.",
+   "satz_de": "Die Stadtführerin spricht über Dostojewski.",
+   "hinweis": "о + Präpositiv: worüber?"
+  },
+  {
+   "id": "student",
+   "ru": "студе́нт",
+   "de": "der Student",
+   "genus": "m",
+   "satz": "Студе́нт чита́ет кни́гу.",
+   "satz_de": "Der Student liest ein Buch.",
+   "hinweis": "кни́гу – Akkusativ."
+  },
+  {
+   "id": "torgovka",
+   "ru": "торго́вка",
+   "de": "die Marktfrau",
+   "genus": "f",
+   "satz": "Торго́вка продаёт хлеб.",
+   "satz_de": "Die Marktfrau verkauft Brot.",
+   "hinweis": "продаёт – sie verkauft."
+  }
+ ],
+ "raum": {
+  "start": {
+   "x": 32.0,
+   "z": -5.5,
+   "dreh": 1.5707963267948966,
+   "neig": 0.05
+  },
+  "boden": "naberezhnaya",
+  "himmel": true,
+  "himmelArt": "weisse_nacht",
+  "helligkeit": 1.6,
+  "raster": 3.6,
+  "wegpunkte": [
+   [
+    16.0,
+    -8.2
+   ],
+   [
+    22.0,
+    -8.2
+   ],
+   [
+    15.5,
+    -7.75
+   ],
+   [
+    13.0,
+    -7.75
+   ],
+   [
+    7.7,
+    -11.2
+   ],
+   [
+    7.7,
+    -13.2
+   ],
+   [
+    9.3,
+    -15.4
+   ],
+   [
+    10.9,
+    -15.4
+   ],
+   [
+    12.0,
+    -15.6
+   ],
+   [
+    11.4,
+    -13.2
+   ]
+  ],
+  "boeden": [
+   [
+    "pol",
+    6.0,
+    -18.0,
+    14.7,
+    -12.3
+   ],
+   [
+    "dvor",
+    6.0,
+    -12.3,
+    15.0,
+    -1.8
+   ],
+   [
+    "naberezhnaya",
+    15.0,
+    -28,
+    23.0,
+    1
+   ]
+  ],
+  "grenzen": [
+   6.3,
+   -17.7,
+   38.7,
+   -0.8
+  ],
+  "orte": [
+   {
+    "x": 32.0,
+    "z": -5.5,
+    "dreh": 1.5707963267948966,
+    "neig": 0.05,
+    "ru": "Кварта́л",
+    "de": "ganzes Viertel"
+   },
+   {
+    "x": 33.0,
+    "z": -3.0,
+    "dreh": 0.75,
+    "neig": 0.05,
+    "ru": "Сенна́я пло́щадь",
+    "de": "Heumarkt"
+   },
+   {
+    "x": 23.0,
+    "z": -7.9,
+    "dreh": 1.5707963267948966,
+    "neig": -0.08,
+    "ru": "Мост",
+    "de": "Kokuschkin-Brücke"
+   },
+   {
+    "x": 13.2,
+    "z": -7.6,
+    "dreh": 1.5707963267948966,
+    "neig": 0.08,
+    "ru": "Двор",
+    "de": "Hinterhof"
+   },
+   {
+    "x": 8.2,
+    "z": -13.0,
+    "dreh": 0.35,
+    "neig": 0.0,
+    "ru": "Ле́стница",
+    "de": "Treppenhaus"
+   },
+   {
+    "x": 11.0,
+    "z": -13.2,
+    "dreh": -0.65,
+    "neig": -0.2,
+    "ru": "Камо́рка",
+    "de": "Dachkammer"
+   },
+   {
+    "x": 23.9,
+    "z": -6.5,
+    "dreh": 0.0,
+    "neig": -0.09,
+    "ru": "Портре́т",
+    "de": "Schautafel"
+   }
+  ],
+  "figuren": {
+   "gid": {
+    "name": "Со́фья Алексе́евна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#7a4a2a",
+    "oben": "#2f5f8f",
+    "hose": "#3a3a46",
+    "x": 28.0,
+    "z": -9.6,
+    "ry": 1.5707963267948966
+   },
+   "student": {
+    "name": "Ми́ша",
+    "stimme": "maennlich",
+    "haar": "#4a3320",
+    "oben": "#3f5f4a",
+    "hose": "#2f333c",
+    "x": 12.3,
+    "z": -9.0,
+    "ry": 1.5707963267948966
+   },
+   "torgovka": {
+    "name": "Матрёна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#c9c4bc",
+    "oben": "#8e3230",
+    "hose": "#4a4238",
+    "x": 26.0,
+    "z": -14.2,
+    "ry": 0.0
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "zhizn",
+   "ru": "Писа́тель и го́род",
+   "de": "Der Dichter und die Stadt",
+   "zeichen": "🖋️",
+   "thema": "Dostojewskis Leben",
+   "quellen": [
+    [
+     "ru.wikipedia.org: Достоевский",
+     "https://ru.wikipedia.org/wiki/Достоевский,_Фёдор_Михайлович"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Э́то портре́т Фёдора Достое́вского.",
+     "de": "Das ist ein Porträt von Fjodor Dostojewski.",
+     "wer": "gid",
+     "figuren": {
+      "gid": {
+       "x": 22.6,
+       "z": -10.2,
+       "ry": 2.6
+      }
+     },
+     "ort": {
+      "x": 23.9,
+      "z": -12.4,
+      "auf": {
+       "x": 23.9,
+       "y": 1.4,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "Он роди́лся в Москве́.",
+     "de": "Er wurde in Moskau geboren.",
+     "wer": "gid",
+     "ort": {
+      "x": 23.9,
+      "z": -12.4,
+      "auf": {
+       "x": 23.9,
+       "y": 1.4,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "Пото́м он учи́лся в Петербу́рге.",
+     "de": "Dann studierte er in Petersburg.",
+     "wer": "gid",
+     "figuren": {
+      "gid": {
+       "x": 28.0,
+       "z": -9.6,
+       "ry": 1.5707963267948966
+      }
+     },
+     "ort": {
+      "x": 32.0,
+      "z": -5.0,
+      "auf": {
+       "x": 25.0,
+       "y": 1.3,
+       "z": -11.0
+      }
+     }
+    },
+    {
+     "ru": "Он учи́лся на инжене́ра.",
+     "de": "Er ließ sich zum Ingenieur ausbilden.",
+     "wer": "gid",
+     "ort": {
+      "x": 32.0,
+      "z": -5.0,
+      "auf": {
+       "x": 25.0,
+       "y": 1.3,
+       "z": -11.0
+      }
+     }
+    },
+    {
+     "ru": "Но он хоте́л писа́ть кни́ги.",
+     "de": "Aber er wollte Bücher schreiben.",
+     "ort": {
+      "x": 11.0,
+      "z": -13.0,
+      "auf": {
+       "x": 13.2,
+       "y": 0.8,
+       "z": -16.6
+      }
+     }
+    },
+    {
+     "ru": "«Игро́к» он написа́л за два́дцать шесть дней.",
+     "de": "Den „Spieler“ schrieb er in 26 Tagen.",
+     "ort": {
+      "x": 11.0,
+      "z": -13.0,
+      "auf": {
+       "x": 13.2,
+       "y": 0.8,
+       "z": -16.6
+      }
+     }
+    },
+    {
+     "ru": "Ему́ помога́ла стенографи́стка А́нна.",
+     "de": "Ihm half die Stenografin Anna.",
+     "ort": {
+      "x": 11.0,
+      "z": -13.0,
+      "auf": {
+       "x": 13.2,
+       "y": 0.8,
+       "z": -16.6
+      }
+     }
+    },
+    {
+     "ru": "Пото́м А́нна ста́ла его́ жено́й.",
+     "de": "Später wurde Anna seine Frau.",
+     "wer": "gid",
+     "figuren": {
+      "gid": {
+       "x": 22.6,
+       "z": -10.2,
+       "ry": 2.6
+      }
+     },
+     "ort": {
+      "x": 23.9,
+      "z": -12.4,
+      "auf": {
+       "x": 23.9,
+       "y": 1.4,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "Его́ после́дняя кварти́ра тепе́рь музе́й.",
+     "de": "Seine letzte Wohnung ist heute ein Museum.",
+     "ort": {
+      "x": 23.9,
+      "z": -12.4,
+      "auf": {
+       "x": 23.9,
+       "y": 1.4,
+       "z": -9.0
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Где роди́лся Достое́вский?",
+     "de": "Wo wurde Dostojewski geboren?",
+     "richtig": {
+      "ru": "В Москве́.",
+      "de": "In Moskau."
+     },
+     "falsch": [
+      {
+       "ru": "В Петербу́рге.",
+       "de": "In Petersburg.",
+       "hinweis": "Dorthin kam er erst später."
+      },
+      {
+       "ru": "В Сиби́ри.",
+       "de": "In Sibirien.",
+       "hinweis": "Sibirien kommt in seinem Leben viel später."
+      }
+     ]
+    },
+    {
+     "ru": "Кем он учи́лся быть?",
+     "de": "Wozu ließ er sich ausbilden?",
+     "richtig": {
+      "ru": "Инжене́ром.",
+      "de": "Zum Ingenieur."
+     },
+     "falsch": [
+      {
+       "ru": "Врачо́м.",
+       "de": "Zum Arzt.",
+       "hinweis": "Hör noch einmal auf den Beruf."
+      },
+      {
+       "ru": "Учи́телем.",
+       "de": "Zum Lehrer.",
+       "hinweis": "Hör noch einmal auf den Beruf."
+      }
+     ]
+    },
+    {
+     "ru": "За ско́лько дней он написа́л «Игрока́»?",
+     "de": "In wie vielen Tagen schrieb er den „Spieler“?",
+     "richtig": {
+      "ru": "За два́дцать шесть.",
+      "de": "In 26."
+     },
+     "falsch": [
+      {
+       "ru": "За три́дцать шесть.",
+       "de": "In 36.",
+       "hinweis": "Die erste Zahl ist kleiner."
+      },
+      {
+       "ru": "За два́дцать.",
+       "de": "In 20.",
+       "hinweis": "Die Zahl hat noch eine zweite Stelle."
+      }
+     ]
+    },
+    {
+     "ru": "Кто помога́л ему́?",
+     "de": "Wer half ihm?",
+     "richtig": {
+      "ru": "Стенографи́стка А́нна.",
+      "de": "Die Stenografin Anna."
+     },
+     "falsch": [
+      {
+       "ru": "Студе́нт Ми́ша.",
+       "de": "Der Student Mischa.",
+       "hinweis": "Das ist eine Figur unserer Führung."
+      },
+      {
+       "ru": "Торго́вка.",
+       "de": "Die Marktfrau.",
+       "hinweis": "Es half ihm jemand beim Schreiben."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    3,
+    6,
+    8
+   ]
+  },
+  {
+   "id": "eshafot",
+   "ru": "Эшафо́т и ка́торга",
+   "de": "Schafott und Zwangsarbeit",
+   "zeichen": "⛓️",
+   "thema": "Verhaftung, Scheinhinrichtung, Straflager",
+   "quellen": [
+    [
+     "ru.wikipedia.org: Достоевский",
+     "https://ru.wikipedia.org/wiki/Достоевский,_Фёдор_Михайлович"
+    ],
+    [
+     "culture.ru: Узники Петропавловской крепости",
+     "https://www.culture.ru/materials/253850/izvestnye-uzniki-petropavlovskoi-kreposti"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "В апре́ле Достое́вского арестова́ли.",
+     "de": "Im April wurde Dostojewski verhaftet.",
+     "wer": "gid",
+     "figuren": {
+      "gid": {
+       "x": 22.6,
+       "z": -10.2,
+       "ry": 2.6
+      }
+     },
+     "ort": {
+      "x": 23.9,
+      "z": -12.4,
+      "auf": {
+       "x": 23.9,
+       "y": 1.4,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "Э́то был ты́сяча восемьсо́т со́рок девя́тый год.",
+     "de": "Das war das Jahr 1849.",
+     "wer": "gid",
+     "ort": {
+      "x": 23.9,
+      "z": -12.4,
+      "auf": {
+       "x": 23.9,
+       "y": 1.4,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "Он сиде́л в Петропа́вловской кре́пости.",
+     "de": "Er saß in der Peter-und-Paul-Festung.",
+     "wer": "gid",
+     "ort": {
+      "x": 23.9,
+      "z": -12.4,
+      "auf": {
+       "x": 23.9,
+       "y": 1.4,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "Суд приговори́л его́ к сме́рти.",
+     "de": "Das Gericht verurteilte ihn zum Tode.",
+     "wer": "gid",
+     "ort": {
+      "x": 23.9,
+      "z": -12.4,
+      "auf": {
+       "x": 23.9,
+       "y": 1.4,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "Царь измени́л пригово́р, но об э́том не сказа́ли.",
+     "de": "Der Zar änderte das Urteil, aber man sagte es nicht.",
+     "wer": "gid",
+     "ort": {
+      "x": 23.9,
+      "z": -12.4,
+      "auf": {
+       "x": 23.9,
+       "y": 1.4,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "Зимо́й его́ и други́х вы́вели на пло́щадь.",
+     "de": "Im Winter führte man ihn und andere auf den Platz.",
+     "figuren": {
+      "gid": {
+       "x": 28.0,
+       "z": -9.6,
+       "ry": 1.5707963267948966
+      }
+     },
+     "ort": {
+      "x": 32.0,
+      "z": -5.0,
+      "auf": {
+       "x": 25.0,
+       "y": 1.3,
+       "z": -11.0
+      }
+     }
+    },
+    {
+     "ru": "Они́ ду́мали: э́то коне́ц.",
+     "de": "Sie dachten: Das ist das Ende.",
+     "ort": {
+      "x": 32.0,
+      "z": -5.0,
+      "auf": {
+       "x": 25.0,
+       "y": 1.3,
+       "z": -11.0
+      }
+     }
+    },
+    {
+     "ru": "Но в после́днюю мину́ту казнь отмени́ли.",
+     "de": "Doch in der letzten Minute wurde die Hinrichtung abgesagt.",
+     "wer": "gid",
+     "ort": {
+      "x": 32.0,
+      "z": -5.0,
+      "auf": {
+       "x": 25.0,
+       "y": 1.3,
+       "z": -11.0
+      }
+     }
+    },
+    {
+     "ru": "Четы́ре го́да он был на ка́торге в О́мске.",
+     "de": "Vier Jahre war er in Omsk in der Zwangsarbeit.",
+     "wer": "gid",
+     "figuren": {
+      "gid": {
+       "x": 22.6,
+       "z": -10.2,
+       "ry": 2.6
+      }
+     },
+     "ort": {
+      "x": 23.9,
+      "z": -12.4,
+      "auf": {
+       "x": 23.9,
+       "y": 1.4,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "Пото́м он написа́л «Запи́ски из Мёртвого до́ма».",
+     "de": "Danach schrieb er die „Aufzeichnungen aus einem Totenhaus“.",
+     "ort": {
+      "x": 11.0,
+      "z": -13.0,
+      "auf": {
+       "x": 13.2,
+       "y": 0.8,
+       "z": -16.6
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Где сиде́л Достое́вский?",
+     "de": "Wo saß Dostojewski?",
+     "richtig": {
+      "ru": "В кре́пости.",
+      "de": "In der Festung."
+     },
+     "falsch": [
+      {
+       "ru": "В музе́е.",
+       "de": "Im Museum.",
+       "hinweis": "Er war ein Gefangener."
+      },
+      {
+       "ru": "В камо́рке.",
+       "de": "In der Kammer.",
+       "hinweis": "Er war nicht zu Hause."
+      }
+     ]
+    },
+    {
+     "ru": "Что сде́лал царь?",
+     "de": "Was tat der Zar?",
+     "richtig": {
+      "ru": "Измени́л пригово́р.",
+      "de": "Er änderte das Urteil."
+     },
+     "falsch": [
+      {
+       "ru": "Подари́л ему́ дом.",
+       "de": "Er schenkte ihm ein Haus.",
+       "hinweis": "Es geht um das Urteil."
+      },
+      {
+       "ru": "Прочита́л его́ кни́гу.",
+       "de": "Er las sein Buch.",
+       "hinweis": "Davon ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько лет он был на ка́торге?",
+     "de": "Wie viele Jahre war er in der Zwangsarbeit?",
+     "richtig": {
+      "ru": "Четы́ре го́да.",
+      "de": "Vier Jahre."
+     },
+     "falsch": [
+      {
+       "ru": "Во́семь лет.",
+       "de": "Acht Jahre.",
+       "hinweis": "Acht Jahre bekommt eine Romanfigur."
+      },
+      {
+       "ru": "Оди́н год.",
+       "de": "Ein Jahr.",
+       "hinweis": "Es war länger."
+      }
+     ]
+    },
+    {
+     "ru": "Где была́ ка́торга?",
+     "de": "Wo war die Zwangsarbeit?",
+     "richtig": {
+      "ru": "В О́мске.",
+      "de": "In Omsk."
+     },
+     "falsch": [
+      {
+       "ru": "В Москве́.",
+       "de": "In Moskau.",
+       "hinweis": "Das Lager lag weit im Osten."
+      },
+      {
+       "ru": "В Петербу́рге.",
+       "de": "In Petersburg.",
+       "hinweis": "Die Strafe war weit weg."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    4,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "nochi",
+   "ru": "Бе́лые но́чи",
+   "de": "Weiße Nächte",
+   "zeichen": "🌙",
+   "thema": "Eine kurze Liebesgeschichte am Kanal",
+   "quellen": [
+    [
+     "ru.wikipedia.org: Белые ночи (повесть)",
+     "https://ru.wikipedia.org/wiki/Белые_ночи_(повесть)"
+    ],
+    [
+     "ru.wikisource.org: Белые ночи",
+     "https://ru.wikisource.org/wiki/Белые_ночи_(Достоевский)"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Э́то по́весть о мечта́теле.",
+     "de": "Dies ist eine Erzählung über einen Träumer.",
+     "wer": "gid",
+     "figuren": {
+      "gid": {
+       "x": 20.6,
+       "z": -9.0,
+       "ry": 1.5707963267948966
+      }
+     },
+     "ort": {
+      "x": 23.0,
+      "z": -7.9,
+      "auf": {
+       "x": 15.0,
+       "y": 1.4,
+       "z": -8.4
+      }
+     }
+    },
+    {
+     "ru": "Мечта́тель живёт оди́н, он о́чень ро́бкий.",
+     "de": "Der Träumer lebt allein; er ist sehr schüchtern.",
+     "wer": "gid",
+     "ort": {
+      "x": 23.0,
+      "z": -7.9,
+      "auf": {
+       "x": 15.0,
+       "y": 1.4,
+       "z": -8.4
+      }
+     }
+    },
+    {
+     "ru": "Но́чью у кана́ла он ви́дит де́вушку.",
+     "de": "Nachts sieht er am Kanal ein Mädchen.",
+     "ort": {
+      "x": 23.0,
+      "z": -7.9,
+      "auf": {
+       "x": 15.0,
+       "y": 1.4,
+       "z": -8.4
+      }
+     }
+    },
+    {
+     "ru": "Её зову́т На́стенька, и они́ до́лго говоря́т.",
+     "de": "Sie heißt Nastenka, und sie reden lange.",
+     "ort": {
+      "x": 23.0,
+      "z": -7.9,
+      "auf": {
+       "x": 15.0,
+       "y": 1.4,
+       "z": -8.4
+      }
+     }
+    },
+    {
+     "ru": "Ему́ ка́жется, что э́то сча́стье.",
+     "de": "Ihm scheint, das sei das Glück.",
+     "wer": "gid",
+     "ort": {
+      "x": 23.0,
+      "z": -7.9,
+      "auf": {
+       "x": 15.0,
+       "y": 1.4,
+       "z": -8.4
+      }
+     }
+    },
+    {
+     "ru": "Но На́стенька ждёт друго́го.",
+     "de": "Aber Nastenka wartet auf einen anderen.",
+     "wer": "gid",
+     "ort": {
+      "x": 23.0,
+      "z": -7.9,
+      "auf": {
+       "x": 15.0,
+       "y": 1.4,
+       "z": -8.4
+      }
+     }
+    },
+    {
+     "ru": "Тот челове́к возвраща́ется.",
+     "de": "Jener Mann kommt zurück.",
+     "ort": {
+      "x": 23.0,
+      "z": -7.9,
+      "auf": {
+       "x": 15.0,
+       "y": 1.4,
+       "z": -8.4
+      }
+     }
+    },
+    {
+     "ru": "Мечта́тель сно́ва оди́н.",
+     "de": "Der Träumer ist wieder allein.",
+     "wer": "gid",
+     "ort": {
+      "x": 23.0,
+      "z": -7.9,
+      "auf": {
+       "x": 15.0,
+       "y": 1.4,
+       "z": -8.4
+      }
+     }
+    },
+    {
+     "ru": "Достое́вский написа́л э́ту по́весть мо́лодым.",
+     "de": "Dostojewski schrieb diese Erzählung als junger Mann.",
+     "wer": "gid",
+     "ort": {
+      "x": 23.0,
+      "z": -7.9,
+      "auf": {
+       "x": 15.0,
+       "y": 1.4,
+       "z": -8.4
+      }
+     }
+    },
+    {
+     "ru": "В по́вести четы́ре но́чи и одно́ у́тро.",
+     "de": "Die Erzählung hat vier Nächte und einen Morgen.",
+     "wer": "gid",
+     "ort": {
+      "x": 23.0,
+      "z": -7.9,
+      "auf": {
+       "x": 15.0,
+       "y": 1.4,
+       "z": -8.4
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кто гла́вный геро́й?",
+     "de": "Wer ist die Hauptfigur?",
+     "richtig": {
+      "ru": "Мечта́тель.",
+      "de": "Ein Träumer."
+     },
+     "falsch": [
+      {
+       "ru": "Инжене́р.",
+       "de": "Ein Ingenieur.",
+       "hinweis": "Das war der Beruf des Autors."
+      },
+      {
+       "ru": "Торго́вка.",
+       "de": "Eine Marktfrau.",
+       "hinweis": "Sie steht nur auf dem Markt."
+      }
+     ]
+    },
+    {
+     "ru": "Како́й он?",
+     "de": "Wie ist er?",
+     "richtig": {
+      "ru": "Ро́бкий.",
+      "de": "Schüchtern."
+     },
+     "falsch": [
+      {
+       "ru": "Весёлый и гро́мкий.",
+       "de": "Fröhlich und laut.",
+       "hinweis": "Er ist das Gegenteil davon."
+      },
+      {
+       "ru": "Злой.",
+       "de": "Böse.",
+       "hinweis": "Davon ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Кого́ ждёт На́стенька?",
+     "de": "Auf wen wartet Nastenka?",
+     "richtig": {
+      "ru": "Друго́го.",
+      "de": "Auf einen anderen."
+     },
+     "falsch": [
+      {
+       "ru": "Мечта́теля.",
+       "de": "Auf den Träumer.",
+       "hinweis": "Dann wäre das Ende glücklich."
+      },
+      {
+       "ru": "Отца́.",
+       "de": "Auf den Vater.",
+       "hinweis": "Er wird nicht erwähnt."
+      }
+     ]
+    },
+    {
+     "ru": "Что в конце́ по́вести?",
+     "de": "Was steht am Ende der Erzählung?",
+     "richtig": {
+      "ru": "Мечта́тель оди́н.",
+      "de": "Der Träumer ist allein."
+     },
+     "falsch": [
+      {
+       "ru": "Сва́дьба мечта́теля.",
+       "de": "Die Hochzeit des Träumers.",
+       "hinweis": "Sie wartet auf jemand anderen."
+      },
+      {
+       "ru": "Путеше́ствие.",
+       "de": "Eine Reise.",
+       "hinweis": "Davon ist nicht die Rede."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    3,
+    4,
+    6,
+    8
+   ]
+  },
+  {
+   "id": "student",
+   "ru": "Бе́дный студе́нт",
+   "de": "Der arme Student",
+   "zeichen": "🎩",
+   "thema": "Schuld und Sühne, Teil 1 (Nacherzählung)",
+   "quellen": [
+    [
+     "ru.wikipedia.org: Преступление и наказание",
+     "https://ru.wikipedia.org/wiki/Преступление_и_наказание"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Э́то рома́н «Преступле́ние и наказа́ние».",
+     "de": "Das ist der Roman „Schuld und Sühne“.",
+     "wer": "gid",
+     "figuren": {
+      "gid": {
+       "x": 11.0,
+       "z": -7.0,
+       "ry": 1.4
+      }
+     },
+     "ort": {
+      "x": 14.0,
+      "z": -7.6,
+      "auf": {
+       "x": 7.0,
+       "y": 1.6,
+       "z": -8.6
+      }
+     }
+    },
+    {
+     "ru": "Раско́льников – бе́дный студе́нт.",
+     "de": "Raskolnikow ist ein armer Student.",
+     "wer": "gid",
+     "ort": {
+      "x": 14.0,
+      "z": -7.6,
+      "auf": {
+       "x": 7.0,
+       "y": 1.6,
+       "z": -8.6
+      }
+     }
+    },
+    {
+     "ru": "У него́ нет де́нег, и он бро́сил учёбу.",
+     "de": "Er hat kein Geld und hat das Studium aufgegeben.",
+     "wer": "gid",
+     "ort": {
+      "x": 14.0,
+      "z": -7.6,
+      "auf": {
+       "x": 7.0,
+       "y": 1.6,
+       "z": -8.6
+      }
+     }
+    },
+    {
+     "ru": "Он живёт в те́сной камо́рке под кры́шей.",
+     "de": "Er wohnt in einer engen Kammer unter dem Dach.",
+     "ort": {
+      "x": 11.0,
+      "z": -13.0,
+      "auf": {
+       "x": 13.2,
+       "y": 0.8,
+       "z": -16.6
+      }
+     }
+    },
+    {
+     "ru": "Он мно́го лежи́т и мно́го ду́мает.",
+     "de": "Er liegt viel und grübelt viel.",
+     "ort": {
+      "x": 11.0,
+      "z": -13.0,
+      "auf": {
+       "x": 13.2,
+       "y": 0.8,
+       "z": -16.6
+      }
+     }
+    },
+    {
+     "ru": "У него́ опа́сная иде́я.",
+     "de": "Er hat eine gefährliche Idee.",
+     "ort": {
+      "x": 11.0,
+      "z": -13.0,
+      "auf": {
+       "x": 13.2,
+       "y": 0.8,
+       "z": -16.6
+      }
+     }
+    },
+    {
+     "ru": "Он соверша́ет стра́шное преступле́ние.",
+     "de": "Er begeht ein schreckliches Verbrechen.",
+     "ort": {
+      "x": 11.0,
+      "z": -13.0,
+      "auf": {
+       "x": 13.2,
+       "y": 0.8,
+       "z": -16.6
+      }
+     }
+    },
+    {
+     "ru": "Пото́м он боле́ет и не мо́жет спать.",
+     "de": "Danach wird er krank und kann nicht schlafen.",
+     "ort": {
+      "x": 11.0,
+      "z": -13.0,
+      "auf": {
+       "x": 13.2,
+       "y": 0.8,
+       "z": -16.6
+      }
+     }
+    },
+    {
+     "ru": "Он знако́мится с Со́ней, бе́дной де́вушкой.",
+     "de": "Er lernt Sonja kennen, ein armes Mädchen.",
+     "ort": {
+      "x": 11.0,
+      "z": -13.0,
+      "auf": {
+       "x": 13.2,
+       "y": 0.8,
+       "z": -16.6
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кто тако́й Раско́льников?",
+     "de": "Wer ist Raskolnikow?",
+     "richtig": {
+      "ru": "Бе́дный студе́нт.",
+      "de": "Ein armer Student."
+     },
+     "falsch": [
+      {
+       "ru": "Бога́тый купе́ц.",
+       "de": "Ein reicher Kaufmann.",
+       "hinweis": "Er hat kein Geld."
+      },
+      {
+       "ru": "Писа́тель.",
+       "de": "Ein Schriftsteller.",
+       "hinweis": "Der Schriftsteller heißt Dostojewski."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ он бро́сил учёбу?",
+     "de": "Warum gab er das Studium auf?",
+     "richtig": {
+      "ru": "Нет де́нег.",
+      "de": "Kein Geld."
+     },
+     "falsch": [
+      {
+       "ru": "Ску́чно.",
+       "de": "Es ist langweilig.",
+       "hinweis": "Der Grund ist ein anderer."
+      },
+      {
+       "ru": "Он уе́хал в Омск.",
+       "de": "Er ist nach Omsk gefahren.",
+       "hinweis": "Sibirien kommt erst am Ende."
+      }
+     ]
+    },
+    {
+     "ru": "Где он живёт?",
+     "de": "Wo wohnt er?",
+     "richtig": {
+      "ru": "В те́сной камо́рке.",
+      "de": "In einer engen Kammer."
+     },
+     "falsch": [
+      {
+       "ru": "Во дворце́.",
+       "de": "In einem Palast.",
+       "hinweis": "Er ist arm."
+      },
+      {
+       "ru": "На вокза́ле.",
+       "de": "Im Bahnhof.",
+       "hinweis": "Er hat ein Zimmer unter dem Dach."
+      }
+     ]
+    },
+    {
+     "ru": "С кем он знако́мится?",
+     "de": "Wen lernt er kennen?",
+     "richtig": {
+      "ru": "С Со́ней.",
+      "de": "Sonja."
+     },
+     "falsch": [
+      {
+       "ru": "С На́стенькой.",
+       "de": "Nastenka.",
+       "hinweis": "Sie gehört zu einer anderen Erzählung."
+      },
+      {
+       "ru": "С А́нной.",
+       "de": "Anna.",
+       "hinweis": "So hieß die Frau des Autors."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "priznanie",
+   "ru": "Призна́ние",
+   "de": "Das Geständnis",
+   "zeichen": "🕯️",
+   "thema": "Schuld und Sühne, Teil 2 (Nacherzählung)",
+   "quellen": [
+    [
+     "ru.wikipedia.org: Преступление и наказание",
+     "https://ru.wikipedia.org/wiki/Преступление_и_наказание"
+    ],
+    [
+     "culture.ru: По следам «Преступления и наказания»",
+     "https://www.culture.ru/materials/253229/po-sledam-prestupleniya-i-nakazaniya"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Сле́дователь Порфи́рий Петро́вич о́чень у́мный.",
+     "de": "Der Untersuchungsrichter Porfirij Petrowitsch ist sehr klug.",
+     "wer": "gid",
+     "figuren": {
+      "gid": {
+       "x": 28.0,
+       "z": -9.6,
+       "ry": 1.5707963267948966
+      }
+     },
+     "ort": {
+      "x": 32.0,
+      "z": -5.0,
+      "auf": {
+       "x": 25.0,
+       "y": 1.3,
+       "z": -11.0
+      }
+     }
+    },
+    {
+     "ru": "Он задаёт мно́го вопро́сов.",
+     "de": "Er stellt viele Fragen.",
+     "wer": "gid",
+     "ort": {
+      "x": 32.0,
+      "z": -5.0,
+      "auf": {
+       "x": 25.0,
+       "y": 1.3,
+       "z": -11.0
+      }
+     }
+    },
+    {
+     "ru": "Раско́льников бои́тся.",
+     "de": "Raskolnikow hat Angst.",
+     "ort": {
+      "x": 32.0,
+      "z": -5.0,
+      "auf": {
+       "x": 25.0,
+       "y": 1.3,
+       "z": -11.0
+      }
+     }
+    },
+    {
+     "ru": "Со́ня говори́т ему́: «Призна́йся!»",
+     "de": "Sonja sagt ihm: „Gestehe!“",
+     "ort": {
+      "x": 32.0,
+      "z": -5.0,
+      "auf": {
+       "x": 25.0,
+       "y": 1.3,
+       "z": -11.0
+      }
+     }
+    },
+    {
+     "ru": "Он идёт на Сенну́ю пло́щадь.",
+     "de": "Er geht auf den Heumarkt.",
+     "ort": {
+      "x": 32.0,
+      "z": -5.0,
+      "auf": {
+       "x": 25.0,
+       "y": 1.3,
+       "z": -11.0
+      }
+     }
+    },
+    {
+     "ru": "Он стано́вится на коле́ни и целу́ет зе́млю.",
+     "de": "Er kniet nieder und küsst die Erde.",
+     "ort": {
+      "x": 32.0,
+      "z": -5.0,
+      "auf": {
+       "x": 25.0,
+       "y": 1.3,
+       "z": -11.0
+      }
+     }
+    },
+    {
+     "ru": "Пото́м он идёт в поли́цию.",
+     "de": "Dann geht er zur Polizei.",
+     "ort": {
+      "x": 32.0,
+      "z": -5.0,
+      "auf": {
+       "x": 25.0,
+       "y": 1.3,
+       "z": -11.0
+      }
+     }
+    },
+    {
+     "ru": "Суд даёт ему́ во́семь лет ка́торги.",
+     "de": "Das Gericht gibt ihm acht Jahre Zwangsarbeit.",
+     "wer": "gid",
+     "ort": {
+      "x": 32.0,
+      "z": -5.0,
+      "auf": {
+       "x": 25.0,
+       "y": 1.3,
+       "z": -11.0
+      }
+     }
+    },
+    {
+     "ru": "Со́ня е́дет за ним в Сиби́рь.",
+     "de": "Sonja folgt ihm nach Sibirien.",
+     "wer": "gid",
+     "ort": {
+      "x": 32.0,
+      "z": -5.0,
+      "auf": {
+       "x": 25.0,
+       "y": 1.3,
+       "z": -11.0
+      }
+     }
+    },
+    {
+     "ru": "Там он начина́ет жить по-но́вому.",
+     "de": "Dort beginnt er, neu zu leben.",
+     "ort": {
+      "x": 32.0,
+      "z": -5.0,
+      "auf": {
+       "x": 25.0,
+       "y": 1.3,
+       "z": -11.0
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кто тако́й Порфи́рий Петро́вич?",
+     "de": "Wer ist Porfirij Petrowitsch?",
+     "richtig": {
+      "ru": "Сле́дователь.",
+      "de": "Der Untersuchungsrichter."
+     },
+     "falsch": [
+      {
+       "ru": "Врач.",
+       "de": "Der Arzt.",
+       "hinweis": "Er stellt Fragen zu einem Verbrechen."
+      },
+      {
+       "ru": "Студе́нт.",
+       "de": "Der Student.",
+       "hinweis": "Der Student ist Raskolnikow."
+      }
+     ]
+    },
+    {
+     "ru": "Куда́ идёт Раско́льников?",
+     "de": "Wohin geht Raskolnikow?",
+     "richtig": {
+      "ru": "На Сенну́ю пло́щадь.",
+      "de": "Auf den Heumarkt."
+     },
+     "falsch": [
+      {
+       "ru": "На вокза́л.",
+       "de": "Zum Bahnhof.",
+       "hinweis": "Er will nicht fliehen."
+      },
+      {
+       "ru": "В Москву́.",
+       "de": "Nach Moskau.",
+       "hinweis": "Er bleibt in der Stadt."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько лет ка́торги он получа́ет?",
+     "de": "Wie viele Jahre Zwangsarbeit bekommt er?",
+     "richtig": {
+      "ru": "Во́семь лет.",
+      "de": "Acht Jahre."
+     },
+     "falsch": [
+      {
+       "ru": "Четы́ре го́да.",
+       "de": "Vier Jahre.",
+       "hinweis": "Vier Jahre war der Autor selbst dort."
+      },
+      {
+       "ru": "Два́дцать лет.",
+       "de": "Zwanzig Jahre.",
+       "hinweis": "Es sind weniger."
+      }
+     ]
+    },
+    {
+     "ru": "Кто е́дет за ним?",
+     "de": "Wer folgt ihm?",
+     "richtig": {
+      "ru": "Со́ня.",
+      "de": "Sonja."
+     },
+     "falsch": [
+      {
+       "ru": "Порфи́рий.",
+       "de": "Porfirij.",
+       "hinweis": "Er bleibt in Petersburg."
+      },
+      {
+       "ru": "Матрёна.",
+       "de": "Matrjona.",
+       "hinweis": "Das ist unsere Marktfrau."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    6,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "adresa",
+   "ru": "Где э́то бы́ло?",
+   "de": "Wo war das?",
+   "zeichen": "🧭",
+   "thema": "Spuren des Romans – nur Überlieferung",
+   "quellen": [
+    [
+     "culture.ru: По следам «Преступления и наказания»",
+     "https://www.culture.ru/materials/253229/po-sledam-prestupleniya-i-nakazaniya"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "В рома́не нет то́чных адресо́в.",
+     "de": "Im Roman stehen keine genauen Adressen.",
+     "wer": "gid",
+     "figuren": {
+      "gid": {
+       "x": 20.6,
+       "z": -9.0,
+       "ry": 1.5707963267948966
+      }
+     },
+     "ort": {
+      "x": 23.0,
+      "z": -7.9,
+      "auf": {
+       "x": 15.0,
+       "y": 1.4,
+       "z": -8.4
+      }
+     }
+    },
+    {
+     "ru": "Назва́ния у́лиц напи́саны не по́лностью.",
+     "de": "Die Straßennamen sind nicht ausgeschrieben.",
+     "wer": "gid",
+     "ort": {
+      "x": 23.0,
+      "z": -7.9,
+      "auf": {
+       "x": 15.0,
+       "y": 1.4,
+       "z": -8.4
+      }
+     }
+    },
+    {
+     "ru": "Но чита́тели до́лго иска́ли э́ти дома́.",
+     "de": "Aber die Leser haben diese Häuser lange gesucht.",
+     "wer": "gid",
+     "ort": {
+      "x": 23.0,
+      "z": -7.9,
+      "auf": {
+       "x": 15.0,
+       "y": 1.4,
+       "z": -8.4
+      }
+     }
+    },
+    {
+     "ru": "Говоря́т, что Раско́льников жил здесь.",
+     "de": "Man sagt, Raskolnikow habe hier gewohnt.",
+     "wer": "gid",
+     "figuren": {
+      "gid": {
+       "x": 21.6,
+       "z": -5.5,
+       "ry": 1.5707963267948966
+      }
+     },
+     "ort": {
+      "x": 23.6,
+      "z": -4.6,
+      "auf": {
+       "x": 15.0,
+       "y": 1.6,
+       "z": -4.6
+      }
+     }
+    },
+    {
+     "ru": "Говоря́т, что э́то Коку́шкин мост.",
+     "de": "Man sagt, die Brücke sei die Kokuschkin-Brücke.",
+     "wer": "gid",
+     "figuren": {
+      "gid": {
+       "x": 20.6,
+       "z": -9.0,
+       "ry": 1.5707963267948966
+      }
+     },
+     "ort": {
+      "x": 23.0,
+      "z": -7.9,
+      "auf": {
+       "x": 15.0,
+       "y": 1.4,
+       "z": -8.4
+      }
+     }
+    },
+    {
+     "ru": "Геро́й счита́ет шаги́: семьсо́т три́дцать.",
+     "de": "Der Held zählt die Schritte: siebenhundertdreißig.",
+     "wer": "gid",
+     "ort": {
+      "x": 23.0,
+      "z": -7.9,
+      "auf": {
+       "x": 15.0,
+       "y": 1.4,
+       "z": -8.4
+      }
+     }
+    },
+    {
+     "ru": "Он идёт от до́ма к ста́рой же́нщине.",
+     "de": "Er geht von seinem Haus zu einer alten Frau.",
+     "ort": {
+      "x": 23.0,
+      "z": -7.9,
+      "auf": {
+       "x": 15.0,
+       "y": 1.4,
+       "z": -8.4
+      }
+     }
+    },
+    {
+     "ru": "Сейча́с тури́сты то́же счита́ют шаги́.",
+     "de": "Heute zählen auch Touristen die Schritte.",
+     "wer": "gid",
+     "ort": {
+      "x": 23.0,
+      "z": -7.9,
+      "auf": {
+       "x": 15.0,
+       "y": 1.4,
+       "z": -8.4
+      }
+     }
+    },
+    {
+     "ru": "Но э́то то́лько преда́ние.",
+     "de": "Aber das ist nur eine Überlieferung.",
+     "wer": "gid",
+     "ort": {
+      "x": 23.0,
+      "z": -7.9,
+      "auf": {
+       "x": 15.0,
+       "y": 1.4,
+       "z": -8.4
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Ско́лько шаго́в счита́ет геро́й?",
+     "de": "Wie viele Schritte zählt der Held?",
+     "richtig": {
+      "ru": "Семьсо́т три́дцать.",
+      "de": "730."
+     },
+     "falsch": [
+      {
+       "ru": "Три́ста.",
+       "de": "300.",
+       "hinweis": "Die Zahl ist viel größer."
+      },
+      {
+       "ru": "Семьсо́т.",
+       "de": "700.",
+       "hinweis": "Es fehlt noch ein Teil der Zahl."
+      }
+     ]
+    },
+    {
+     "ru": "Есть ли в рома́не то́чные адреса́?",
+     "de": "Stehen im Roman genaue Adressen?",
+     "richtig": {
+      "ru": "Нет.",
+      "de": "Nein."
+     },
+     "falsch": [
+      {
+       "ru": "Да, все.",
+       "de": "Ja, alle.",
+       "hinweis": "Die Straßennamen sind abgekürzt."
+      },
+      {
+       "ru": "Да, оди́н.",
+       "de": "Ja, eine.",
+       "hinweis": "Hör auf den ersten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Кто иска́л э́ти дома́?",
+     "de": "Wer hat diese Häuser gesucht?",
+     "richtig": {
+      "ru": "Чита́тели.",
+      "de": "Die Leser."
+     },
+     "falsch": [
+      {
+       "ru": "Поли́ция.",
+       "de": "Die Polizei.",
+       "hinweis": "Es sind Menschen, die das Buch lieben."
+      },
+      {
+       "ru": "Царь.",
+       "de": "Der Zar.",
+       "hinweis": "Davon ist keine Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Что тако́е преда́ние?",
+     "de": "Was ist eine Überlieferung?",
+     "richtig": {
+      "ru": "Что лю́ди расска́зывают.",
+      "de": "Was die Leute erzählen."
+     },
+     "falsch": [
+      {
+       "ru": "То́чный адре́с.",
+       "de": "Eine genaue Adresse.",
+       "hinweis": "Eben nicht genau."
+      },
+      {
+       "ru": "Докуме́нт.",
+       "de": "Ein Dokument.",
+       "hinweis": "Sie ist nicht belegt."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    4,
+    9
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-kanal": {
+    "ru": "кана́л",
+    "de": "der Kanal"
+   },
+   "ziel-u-most": {
+    "ru": "мост",
+    "de": "die Brücke"
+   },
+   "ziel-u-dvor": {
+    "ru": "двор",
+    "de": "der Hof"
+   },
+   "ziel-u-arka": {
+    "ru": "а́рка",
+    "de": "der Torbogen"
+   },
+   "ziel-u-drova": {
+    "ru": "дрова́",
+    "de": "das Brennholz"
+   },
+   "ziel-u-kolonka": {
+    "ru": "коло́нка",
+    "de": "die Wasserpumpe"
+   },
+   "ziel-u-lestnitsa": {
+    "ru": "ле́стница",
+    "de": "die Treppe"
+   },
+   "ziel-u-kamorka": {
+    "ru": "камо́рка",
+    "de": "die Kammer"
+   },
+   "ziel-u-divan": {
+    "ru": "дива́н",
+    "de": "das Sofa"
+   },
+   "ziel-u-svecha": {
+    "ru": "свеча́",
+    "de": "die Kerze"
+   },
+   "ziel-u-kniga": {
+    "ru": "кни́га",
+    "de": "das Buch"
+   },
+   "ziel-u-loshad": {
+    "ru": "ло́шадь",
+    "de": "das Pferd"
+   },
+   "ziel-u-telega": {
+    "ru": "теле́га",
+    "de": "der Pferdewagen"
+   },
+   "ziel-u-seno": {
+    "ru": "се́но",
+    "de": "das Heu"
+   },
+   "ziel-u-fonar": {
+    "ru": "фона́рь",
+    "de": "die Laterne"
+   },
+   "ziel-u-stend": {
+    "ru": "стенд",
+    "de": "die Schautafel"
+   },
+   "ziel-u-perila": {
+    "ru": "пери́ла",
+    "de": "das Geländer"
+   },
+   "ziel-u-dver": {
+    "ru": "дверь",
+    "de": "die Tür"
+   },
+   "ziel-u-tablichka": {
+    "ru": "табли́чка",
+    "de": "das Hinweisschild"
+   },
+   "ziel-u-stolb": {
+    "ru": "столб",
+    "de": "der Pfosten"
+   },
+   "ziel-u-koshka": {
+    "ru": "ко́шка",
+    "de": "die Katze"
+   },
+   "ziel-u-vedro": {
+    "ru": "ведро́",
+    "de": "der Eimer"
+   },
+   "ziel-u-lampa": {
+    "ru": "ла́мпа",
+    "de": "die Lampe"
+   },
+   "ziel-u-stul": {
+    "ru": "стул",
+    "de": "der Stuhl"
+   },
+   "ziel-u-bumaga": {
+    "ru": "бума́га",
+    "de": "das Papier"
+   },
+   "ziel-u-sunduk": {
+    "ru": "сунду́к",
+    "de": "die Truhe"
+   },
+   "ziel-u-khleb": {
+    "ru": "хлеб",
+    "de": "das Brot"
+   },
+   "ziel-u-ryba": {
+    "ru": "ры́ба",
+    "de": "der Fisch"
+   },
+   "ziel-u-kapusta": {
+    "ru": "капу́ста",
+    "de": "der Kohl"
+   }
+  },
+  "zadaniya": {
+   "titel": "Spaziergang",
+   "text": "Die Stadtführerin schickt dich los. Hör genau zu und tippe das Richtige an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "dostoevskiy01",
+     "ru": "Покажи́те теле́гу.",
+     "de": "Zeigen Sie den Pferdewagen.",
+     "ziel": "ziel-u-telega",
+     "hinweis": "теле́гу – Akkusativ.",
+     "falsch": {
+      "ziel-u-loshad": "Das ist das Pferd davor.",
+      "ziel-u-seno": "Das ist das Heu darauf."
+     },
+     "danach": {
+      "ru": "Вот она́, с се́ном.",
+      "de": "Da ist er, mit Heu."
+     }
+    },
+    {
+     "id": "dostoevskiy02",
+     "ru": "Найди́те мост.",
+     "de": "Finden Sie die Brücke.",
+     "ziel": "ziel-u-most",
+     "hinweis": "Über den Kanal, beim Hof.",
+     "falsch": {
+      "ziel-u-perila": "Das ist das Geländer, nicht die Brücke.",
+      "ziel-u-kanal": "Das ist das Wasser."
+     },
+     "danach": {
+      "ru": "Э́то Коку́шкин мост.",
+      "de": "Das ist die Kokuschkin-Brücke."
+     }
+    },
+    {
+     "id": "dostoevskiy03",
+     "ru": "Иди́те во двор.",
+     "de": "Gehen Sie in den Hof.",
+     "ziel": "ziel-u-dvor",
+     "hinweis": "во двор – Akkusativ, denn wohin? Durch den Torbogen.",
+     "falsch": {
+      "ziel-u-arka": "Das ist der Torbogen; der Hof liegt dahinter."
+     },
+     "danach": {
+      "ru": "Здесь о́чень ти́хо.",
+      "de": "Hier ist es sehr still."
+     }
+    },
+    {
+     "id": "dostoevskiy04",
+     "ru": "Посмотри́те на дрова́.",
+     "de": "Schauen Sie auf das Brennholz.",
+     "ziel": "ziel-u-drova",
+     "hinweis": "Im Hof, rund gestapelt.",
+     "falsch": {
+      "ziel-u-koshka": "Das ist die Katze auf dem Holz."
+     },
+     "danach": {
+      "ru": "Зимо́й они́ нужны́.",
+      "de": "Im Winter braucht man es."
+     }
+    },
+    {
+     "id": "dostoevskiy05",
+     "ru": "Найди́те камо́рку.",
+     "de": "Finden Sie die Kammer.",
+     "ziel": "ziel-u-kamorka",
+     "hinweis": "Vom Treppenhaus durch die Tür.",
+     "falsch": {
+      "ziel-u-dver": "Das ist eine andere Tür."
+     },
+     "danach": {
+      "ru": "Здесь о́чень те́сно.",
+      "de": "Hier ist es sehr eng."
+     }
+    },
+    {
+     "id": "dostoevskiy06",
+     "ru": "Покажи́те свечу́.",
+     "de": "Zeigen Sie die Kerze.",
+     "ziel": "ziel-u-svecha",
+     "hinweis": "свечу́ – Akkusativ.",
+     "falsch": {
+      "ziel-u-lampa": "Das ist die Lampe im Treppenhaus."
+     },
+     "danach": {
+      "ru": "Она́ даёт ма́ло све́та.",
+      "de": "Sie gibt wenig Licht."
+     }
+    },
+    {
+     "id": "dostoevskiy07",
+     "ru": "Ся́дьте на дива́н.",
+     "de": "Setzen Sie sich auf das Sofa.",
+     "ziel": "ziel-u-divan",
+     "hinweis": "на дива́н – Akkusativ, denn wohin?",
+     "falsch": {
+      "ziel-u-stul": "Das ist der Stuhl.",
+      "ziel-u-sunduk": "Das ist die Truhe."
+     },
+     "danach": {
+      "ru": "Осторо́жно, он ста́рый.",
+      "de": "Vorsicht, es ist alt."
+     }
+    },
+    {
+     "id": "dostoevskiy08",
+     "ru": "Найди́те кни́гу.",
+     "de": "Finden Sie das Buch.",
+     "ziel": "ziel-u-kniga",
+     "hinweis": "Auf dem Tisch in der Kammer.",
+     "falsch": {
+      "ziel-u-bumaga": "Das ist das Papier."
+     },
+     "danach": {
+      "ru": "Э́то рома́н.",
+      "de": "Das ist ein Roman."
+     }
+    },
+    {
+     "id": "dostoevskiy09",
+     "ru": "Купи́те хлеб.",
+     "de": "Kaufen Sie Brot.",
+     "ziel": "ziel-u-khleb",
+     "hinweis": "Am Stand der Marktfrau.",
+     "falsch": {
+      "ziel-u-ryba": "Das ist der Fisch.",
+      "ziel-u-kapusta": "Das ist der Kohl."
+     },
+     "danach": {
+      "ru": "Прия́тного аппети́та!",
+      "de": "Guten Appetit!"
+     }
+    },
+    {
+     "id": "dostoevskiy10",
+     "ru": "Посмотри́те на ло́шадь.",
+     "de": "Schauen Sie das Pferd an.",
+     "ziel": "ziel-u-loshad",
+     "hinweis": "Vor dem Wagen.",
+     "falsch": {
+      "ziel-u-telega": "Das ist der Wagen."
+     },
+     "danach": {
+      "ru": "Кака́я споко́йная!",
+      "de": "Wie ruhig es ist!"
+     }
+    },
+    {
+     "id": "dostoevskiy11",
+     "ru": "Прочита́йте стенд.",
+     "de": "Lesen Sie die Schautafel.",
+     "ziel": "ziel-u-stend",
+     "hinweis": "Mit dem Porträt.",
+     "falsch": {
+      "ziel-u-tablichka": "Das ist ein Hinweisschild."
+     },
+     "danach": {
+      "ru": "Э́то Достое́вский.",
+      "de": "Das ist Dostojewski."
+     }
+    },
+    {
+     "id": "dostoevskiy12",
+     "ru": "Найди́те коло́нку.",
+     "de": "Finden Sie die Wasserpumpe.",
+     "ziel": "ziel-u-kolonka",
+     "hinweis": "Im Hof.",
+     "falsch": {
+      "ziel-u-vedro": "Das ist der Eimer daneben."
+     },
+     "danach": {
+      "ru": "Вода́ холо́дная.",
+      "de": "Das Wasser ist kalt."
+     }
+    },
+    {
+     "id": "dostoevskiy13",
+     "ru": "Поднима́йтесь по ле́стнице.",
+     "de": "Gehen Sie die Treppe hinauf.",
+     "ziel": "ziel-u-lestnitsa",
+     "hinweis": "по + Dativ: die Treppe entlang.",
+     "falsch": {
+      "ziel-u-perila": "Das ist das Geländer."
+     },
+     "danach": {
+      "ru": "Ступе́ньки скрипя́т.",
+      "de": "Die Stufen knarren."
+     }
+    },
+    {
+     "id": "dostoevskiy14",
+     "ru": "Покажи́те фона́рь.",
+     "de": "Zeigen Sie eine Laterne.",
+     "ziel": "ziel-u-fonar",
+     "hinweis": "фона́рь – unbelebt: Akkusativ wie Nominativ.",
+     "falsch": {
+      "ziel-u-stolb": "Das ist der Pfosten des Schildes."
+     },
+     "danach": {
+      "ru": "Он уже́ гори́т.",
+      "de": "Sie brennt schon."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "gde",
+   "titel": "Wo ist was?",
+   "zeichen": "📍",
+   "art": "luecke",
+   "runde": 7,
+   "regel": "<p><b>на</b>, <b>в</b> + <b>Präpositiv</b> (wo?) · <b>у</b> + <b>Genitiv</b> (bei) · <b>под</b> + <b>Instrumental</b> (unter).</p>",
+   "aufgaben": [
+    {
+     "text": "Свеча́ стои́т на …. (стол)",
+     "de": "Die Kerze steht auf dem Tisch.",
+     "richtig": {
+      "text": "столе́",
+      "erkl": "Wo? на + Präpositiv: -е́.",
+      "de": "Die Kerze steht auf dem Tisch."
+     },
+     "falsch": [
+      {
+       "text": "стол",
+       "de": "der Tisch",
+       "hinweis": "Das wäre „wohin?“."
+      },
+      {
+       "text": "стола́",
+       "de": "des Tisches",
+       "hinweis": "Genitiv passt nach на nicht."
+      }
+     ],
+     "blick": "stol"
+    },
+    {
+     "text": "Он лежи́т на …. (дива́н)",
+     "de": "Er liegt auf dem Sofa.",
+     "richtig": {
+      "text": "дива́не",
+      "erkl": "Wo? на + Präpositiv: -е.",
+      "de": "Er liegt auf dem Sofa."
+     },
+     "falsch": [
+      {
+       "text": "дива́н",
+       "de": "das Sofa",
+       "hinweis": "Das wäre „wohin?“."
+      },
+      {
+       "text": "дива́ном",
+       "de": "dem Sofa",
+       "hinweis": "Instrumental; на braucht den Präpositiv."
+      }
+     ],
+     "blick": "divan"
+    },
+    {
+     "text": "Ведро́ стои́т у …. (коло́нка)",
+     "de": "Der Eimer steht bei der Pumpe.",
+     "richtig": {
+      "text": "коло́нки",
+      "erkl": "у + Genitiv: -а → -и.",
+      "de": "Der Eimer steht bei der Pumpe."
+     },
+     "falsch": [
+      {
+       "text": "коло́нке",
+       "de": "an der Pumpe",
+       "hinweis": "у verlangt den Genitiv."
+      },
+      {
+       "text": "коло́нку",
+       "de": "zur Pumpe",
+       "hinweis": "Akkusativ passt nach у nicht."
+      }
+     ],
+     "blick": "kolonka"
+    },
+    {
+     "text": "Во …. ти́хо. (двор)",
+     "de": "Im Hof ist es still.",
+     "richtig": {
+      "text": "дворе́",
+      "erkl": "во дворе́ – Präpositiv, Betonung auf der Endung.",
+      "de": "Im Hof ist es still."
+     },
+     "falsch": [
+      {
+       "text": "двор",
+       "de": "der Hof",
+       "hinweis": "Das wäre „wohin?“."
+      },
+      {
+       "text": "двора́",
+       "de": "des Hofs",
+       "hinweis": "Genitiv passt nach во nicht."
+      }
+     ],
+     "blick": "dvor"
+    },
+    {
+     "text": "Мы стои́м под …. (наве́с)",
+     "de": "Wir stehen unter dem Vordach.",
+     "richtig": {
+      "text": "наве́сом",
+      "erkl": "под + Instrumental bei „wo?“.",
+      "de": "Wir stehen unter dem Vordach."
+     },
+     "falsch": [
+      {
+       "text": "наве́с",
+       "de": "das Vordach",
+       "hinweis": "Das wäre „wohin?“."
+      },
+      {
+       "text": "наве́се",
+       "de": "auf dem Vordach",
+       "hinweis": "Nach под steht der Instrumental."
+      }
+     ],
+     "blick": "naves"
+    },
+    {
+     "text": "Бельё виси́т на …. (верёвка)",
+     "de": "Die Wäsche hängt an der Leine.",
+     "richtig": {
+      "text": "верёвке",
+      "erkl": "на + Präpositiv: -а → -е.",
+      "de": "Die Wäsche hängt an der Leine."
+     },
+     "falsch": [
+      {
+       "text": "верёвку",
+       "de": "auf die Leine",
+       "hinweis": "Das wäre „wohin?“."
+      },
+      {
+       "text": "верёвки",
+       "de": "der Leine",
+       "hinweis": "Genitiv passt nach на nicht."
+      }
+     ],
+     "blick": "verevka"
+    },
+    {
+     "text": "Ры́ба лежи́т на …. (прила́вок)",
+     "de": "Der Fisch liegt auf dem Marktstand.",
+     "richtig": {
+      "text": "прила́вке",
+      "erkl": "Wo? на + Präpositiv; das о fällt weg: прила́вок → прила́вке.",
+      "de": "Der Fisch liegt auf dem Marktstand."
+     },
+     "falsch": [
+      {
+       "text": "прила́вок",
+       "de": "der Stand",
+       "hinweis": "Das wäre „wohin?“."
+      },
+      {
+       "text": "прила́вком",
+       "de": "dem Stand",
+       "hinweis": "Instrumental; на braucht den Präpositiv."
+      }
+     ],
+     "blick": "prilavok"
+    }
+   ]
+  },
+  {
+   "id": "aspekt",
+   "titel": "Fragen des Ermittlers",
+   "zeichen": "🔎",
+   "art": "luecke",
+   "runde": 7,
+   "regel": "<p><b>Unvollendet</b> (де́лал, писа́л): Vorgang, Gewohnheit. <b>Vollendet</b> (сде́лал, написа́л): Ergebnis, einmal fertig.</p>",
+   "aufgaben": [
+    {
+     "text": "Что вы … вчера́ ве́чером? (де́лать / сде́лать)",
+     "de": "Was haben Sie gestern Abend getan?",
+     "richtig": {
+      "text": "де́лали",
+      "erkl": "Gefragt ist der Vorgang: unvollendet.",
+      "de": "Was haben Sie gestern Abend getan?"
+     },
+     "falsch": [
+      {
+       "text": "сде́лали",
+       "de": "haben erledigt",
+       "hinweis": "Das fragt nach einem Ergebnis."
+      },
+      {
+       "text": "де́лаете",
+       "de": "tun Sie",
+       "hinweis": "вчера́ verlangt die Vergangenheit."
+      }
+     ]
+    },
+    {
+     "text": "Вы уже́ … э́ту статью́? (чита́ть / прочита́ть)",
+     "de": "Haben Sie diesen Artikel schon gelesen?",
+     "richtig": {
+      "text": "прочита́ли",
+      "erkl": "уже́ und ein Ergebnis: vollendet.",
+      "de": "Haben Sie diesen Artikel schon gelesen?"
+     },
+     "falsch": [
+      {
+       "text": "чита́ли бы",
+       "de": "würden lesen",
+       "hinweis": "бы macht daraus den Konjunktiv."
+      },
+      {
+       "text": "прочита́ете",
+       "de": "werden lesen",
+       "hinweis": "Das wäre Zukunft."
+      }
+     ]
+    },
+    {
+     "text": "Ка́ждый ве́чер он … по у́лицам. (ходи́ть / пойти́)",
+     "de": "Jeden Abend ging er durch die Straßen.",
+     "richtig": {
+      "text": "ходи́л",
+      "erkl": "Gewohnheit: ходи́л.",
+      "de": "Jeden Abend ging er durch die Straßen."
+     },
+     "falsch": [
+      {
+       "text": "пошёл",
+       "de": "er ging los",
+       "hinweis": "ка́ждый ве́чер verlangt das unvollendete Verb."
+      },
+      {
+       "text": "пойдёт",
+       "de": "er wird losgehen",
+       "hinweis": "Das wäre Zukunft."
+      }
+     ]
+    },
+    {
+     "text": "Он до́лго … у окна́. (стоя́ть / постоя́ть)",
+     "de": "Er stand lange am Fenster.",
+     "richtig": {
+      "text": "стоя́л",
+      "erkl": "до́лго: Dauer, unvollendet.",
+      "de": "Er stand lange am Fenster."
+     },
+     "falsch": [
+      {
+       "text": "постоя́л",
+       "de": "er stand eine Weile",
+       "hinweis": "до́лго passt nicht zum kurzen по-."
+      },
+      {
+       "text": "ста́нет",
+       "de": "er wird werden",
+       "hinweis": "Das ist ein anderes Verb."
+      }
+     ]
+    },
+    {
+     "text": "Достое́вский … «Игрока́» за два́дцать шесть дней. (писа́ть / написа́ть)",
+     "de": "Dostojewski schrieb den „Spieler“ in 26 Tagen.",
+     "richtig": {
+      "text": "написа́л",
+      "erkl": "за … дней: fertig in dieser Zeit – vollendet.",
+      "de": "Dostojewski schrieb den „Spieler“ in 26 Tagen."
+     },
+     "falsch": [
+      {
+       "text": "писа́л",
+       "de": "er schrieb (ohne fertig)",
+       "hinweis": "Mit за … дней ist das Ergebnis gemeint."
+      },
+      {
+       "text": "напи́шет",
+       "de": "er wird schreiben",
+       "hinweis": "Das wäre Zukunft."
+      }
+     ]
+    },
+    {
+     "text": "Пока́ он …, свеча́ горе́ла. (ду́мать / поду́мать)",
+     "de": "Während er nachdachte, brannte die Kerze.",
+     "richtig": {
+      "text": "ду́мал",
+      "erkl": "Zwei gleichzeitige Vorgänge: unvollendet.",
+      "de": "Während er nachdachte, brannte die Kerze."
+     },
+     "falsch": [
+      {
+       "text": "поду́мал",
+       "de": "er dachte kurz",
+       "hinweis": "пока́ verlangt hier die Dauer."
+      },
+      {
+       "text": "поду́мает",
+       "de": "er wird denken",
+       "hinweis": "Das wäre Zukunft."
+      }
+     ]
+    },
+    {
+     "text": "Наконе́ц он всё …. (расска́зывать / рассказа́ть)",
+     "de": "Endlich erzählte er alles.",
+     "richtig": {
+      "text": "рассказа́л",
+      "erkl": "наконе́ц – einmal und fertig: vollendet.",
+      "de": "Endlich erzählte er alles."
+     },
+     "falsch": [
+      {
+       "text": "расска́зывал",
+       "de": "er erzählte immer wieder",
+       "hinweis": "наконе́ц meint einen Abschluss."
+      },
+      {
+       "text": "расска́жет",
+       "de": "er wird erzählen",
+       "hinweis": "Gemeint ist die Vergangenheit."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bauen",
+   "titel": "Sätze bauen",
+   "zeichen": "🧩",
+   "art": "bauen",
+   "runde": 6,
+   "regel": "<p>Tippe die Wörter in der richtigen Reihenfolge an.</p>",
+   "aufgaben": [
+    {
+     "ru": "Мы идём по мосту́.",
+     "de": "Wir gehen über die Brücke.",
+     "erkl": "по мосту́ – по + Dativ, hier mit der Endung -у́."
+    },
+    {
+     "ru": "Свеча́ стои́т на столе́.",
+     "de": "Die Kerze steht auf dem Tisch.",
+     "erkl": "на столе́ – Präpositiv, denn wo?"
+    },
+    {
+     "ru": "Он живёт в те́сной камо́рке.",
+     "de": "Er wohnt in einer engen Kammer.",
+     "erkl": "в те́сной камо́рке – Präpositiv, denn wo? Adjektiv -ой, Nomen -е."
+    },
+    {
+     "ru": "Ло́шадь везёт теле́гу.",
+     "de": "Das Pferd zieht den Wagen.",
+     "erkl": "теле́гу – Akkusativ, denn was zieht es? Endung -а → -у."
+    },
+    {
+     "ru": "Во дворе́ лежа́т дрова́.",
+     "de": "Im Hof liegt Brennholz.",
+     "erkl": "во дворе́ – Präpositiv, denn wo?"
+    },
+    {
+     "ru": "Он написа́л э́ту по́весть мо́лодым.",
+     "de": "Er schrieb diese Erzählung als junger Mann.",
+     "erkl": "э́ту по́весть – Akkusativ; мо́лодым – Instrumental: als junger Mensch."
+    },
+    {
+     "ru": "Э́то то́лько преда́ние.",
+     "de": "Das ist nur eine Überlieferung.",
+     "erkl": "Der Satz beginnt mit э́то (das ist); то́лько (nur) steht vor dem Wort, das es einschränkt."
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Paare: Stadt und Roman",
+   "zeichen": "🔗",
+   "art": "paare",
+   "regel": "<p>Tippe links ein russisches und rechts das passende deutsche Wort an.</p>",
+   "aufgaben": [
+    {
+     "titel": "Im Roman",
+     "paare": [
+      [
+       "преступле́ние",
+       "das Verbrechen"
+      ],
+      [
+       "наказа́ние",
+       "die Strafe"
+      ],
+      [
+       "сле́дователь",
+       "der Untersuchungsrichter"
+      ],
+      [
+       "призна́ние",
+       "das Geständnis"
+      ],
+      [
+       "ка́торга",
+       "die Zwangsarbeit"
+      ]
+     ]
+    },
+    {
+     "titel": "Im Viertel",
+     "paare": [
+      [
+       "двор",
+       "der Hof"
+      ],
+      [
+       "ле́стница",
+       "die Treppe"
+      ],
+      [
+       "мост",
+       "die Brücke"
+      ],
+      [
+       "кана́л",
+       "der Kanal"
+      ],
+      [
+       "пло́щадь",
+       "der Platz"
+      ]
+     ]
+    },
+    {
+     "titel": "Menschen",
+     "paare": [
+      [
+       "писа́тель",
+       "der Schriftsteller"
+      ],
+      [
+       "чита́тель",
+       "der Leser"
+      ],
+      [
+       "студе́нт",
+       "der Student"
+      ],
+      [
+       "мечта́тель",
+       "der Träumer"
+      ],
+      [
+       "торго́вка",
+       "die Marktfrau"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

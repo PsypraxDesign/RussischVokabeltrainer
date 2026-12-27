@@ -1,0 +1,58 @@
+{
+  "titel": {
+    "ru": "Кабине́т",
+    "de": "Arbeitszimmer"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в кабине́т.",
+  "satz_hin_de": "Ich gehe ins Arbeitszimmer.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Papa im Büro helfen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "💻",
+      "text": "Papas Papiere werden sortiert …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "dom",
+      "zeichen": "🏠",
+      "ru": "В дом",
+      "de": "alle Zimmer"
+    },
+    {
+      "id": "spalnya",
+      "zeichen": "🛏️",
+      "ru": "В спа́льню",
+      "de": "Schlafzimmer"
+    },
+    {
+      "id": "detskaya",
+      "zeichen": "🧸",
+      "ru": "В де́тскую",
+      "de": "Kinderzimmer"
+    },
+    {
+      "id": "vannaya",
+      "zeichen": "🛁",
+      "ru": "В ва́нную",
+      "de": "Bad"
+    }
+  ],
+  "farbe": "#5d7a62",
+  "breite": 250
+}

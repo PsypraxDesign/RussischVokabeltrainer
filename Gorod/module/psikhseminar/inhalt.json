@@ -1,0 +1,3665 @@
+{
+ "entdecken_hinweis": "Schau dich im Seminarraum um. Tippe alles an; unter „Lektionen“ läuft das Seminar mit Professorin und Studentin.",
+ "woerter": [
+  {
+   "id": "doska",
+   "ru": "доска́",
+   "de": "die Wandtafel",
+   "genus": "f",
+   "hotspot": "hs-doska",
+   "satz": "Профе́ссор пи́шет на доске́.",
+   "satz_de": "Die Professorin schreibt an die Tafel.",
+   "hinweis": "на доске́ – Präpositiv, denn hier ist „wo schreibt sie?“ gemeint. Endung -а́ → -е́."
+  },
+  {
+   "id": "mel",
+   "ru": "мел",
+   "de": "die Kreide",
+   "genus": "m",
+   "hotspot": "hs-mel",
+   "satz": "Мы пи́шем ме́лом.",
+   "satz_de": "Wir schreiben mit Kreide.",
+   "hinweis": "ме́лом – Instrumental, denn womit?"
+  },
+  {
+   "id": "proektor",
+   "ru": "прое́ктор",
+   "de": "der Beamer",
+   "genus": "m",
+   "hotspot": "hs-proektor",
+   "satz": "Прое́ктор виси́т под потолко́м.",
+   "satz_de": "Der Beamer hängt unter der Decke.",
+   "hinweis": "под потолко́м – Instrumental, denn под bei „wo?“."
+  },
+  {
+   "id": "ekran",
+   "ru": "экра́н",
+   "de": "die Leinwand",
+   "genus": "m",
+   "hotspot": "hs-ekran",
+   "satz": "Посмотри́те на экра́н.",
+   "satz_de": "Schauen Sie auf die Leinwand.",
+   "hinweis": "на экра́н – Akkusativ, denn wohin schauen?"
+  },
+  {
+   "id": "stul",
+   "ru": "стул",
+   "de": "der Stuhl",
+   "genus": "m",
+   "hotspot": "hs-stul",
+   "satz": "Сту́лья стоя́т в кругу́.",
+   "satz_de": "Die Stühle stehen im Kreis.",
+   "hinweis": "в кругу́ – Präpositiv mit Sonderendung -у́. Mehrzahl: сту́лья."
+  },
+  {
+   "id": "stol",
+   "ru": "стол",
+   "de": "der Tisch",
+   "genus": "m",
+   "hotspot": "hs-stol",
+   "satz": "Материа́лы лежа́т на столе́.",
+   "satz_de": "Die Materialien liegen auf dem Tisch.",
+   "hinweis": "на столе́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "kubiki",
+   "ru": "ку́бики",
+   "de": "die Bauklötze",
+   "genus": "pl",
+   "hotspot": "hs-kubiki",
+   "satz": "Ребёнок стро́ит дом из ку́биков.",
+   "satz_de": "Das Kind baut ein Haus aus Bauklötzen.",
+   "hinweis": "из ку́биков – Genitiv Mehrzahl, denn из (aus) verlangt ihn."
+  },
+  {
+   "id": "myach",
+   "ru": "мяч",
+   "de": "der Ball",
+   "genus": "m",
+   "hotspot": "hs-myach",
+   "satz": "Ма́льчик игра́ет с мячо́м.",
+   "satz_de": "Der Junge spielt mit dem Ball.",
+   "hinweis": "с мячо́м – Instrumental, denn с (mit). Nach ч unter Betonung -о́м."
+  },
+  {
+   "id": "kukla",
+   "ru": "ку́кла",
+   "de": "die Puppe",
+   "genus": "f",
+   "hotspot": "hs-kukla",
+   "satz": "Де́вочка ко́рмит ку́клу.",
+   "satz_de": "Das Mädchen füttert die Puppe.",
+   "hinweis": "ку́клу – Akkusativ, denn wen oder was? Endung -а → -у."
+  },
+  {
+   "id": "medved",
+   "ru": "плю́шевый медве́дь",
+   "de": "der Teddybär",
+   "genus": "m",
+   "hotspot": "hs-medved",
+   "satz": "Ма́ленький ребёнок спит с медве́дем.",
+   "satz_de": "Das kleine Kind schläft mit dem Teddy.",
+   "hinweis": "с медве́дем – Instrumental. медве́дь ist männlich: -ь → -ем."
+  },
+  {
+   "id": "piramidka",
+   "ru": "пирами́дка",
+   "de": "die Stapelpyramide",
+   "genus": "f",
+   "hotspot": "hs-piramidka",
+   "satz": "Малы́ш собира́ет пирами́дку.",
+   "satz_de": "Das Kleinkind steckt die Pyramide zusammen.",
+   "hinweis": "пирами́дку – Akkusativ, denn was? Endung -а → -у."
+  },
+  {
+   "id": "igrushka",
+   "ru": "игру́шки",
+   "de": "die Spielsachen",
+   "genus": "pl",
+   "hotspot": "hs-igrushka",
+   "satz": "На по́лках стоя́т игру́шки.",
+   "satz_de": "In den Regalen stehen Spielsachen.",
+   "hinweis": "на по́лках – Präpositiv Mehrzahl, denn wo?"
+  },
+  {
+   "id": "kniga",
+   "ru": "кни́га",
+   "de": "das Buch",
+   "genus": "f",
+   "hotspot": "hs-kniga",
+   "satz": "Э́та кни́га о мышле́нии и ре́чи.",
+   "satz_de": "Dieses Buch handelt von Denken und Sprechen.",
+   "hinweis": "о мышле́нии и ре́чи – Präpositiv, denn о (über) verlangt ihn."
+  },
+  {
+   "id": "schyoty",
+   "ru": "счёты",
+   "de": "der Rechenrahmen",
+   "genus": "pl",
+   "hotspot": "hs-schyoty",
+   "satz": "Де́ти счита́ют на счётах.",
+   "satz_de": "Die Kinder rechnen auf dem Rechenrahmen.",
+   "hinweis": "на счётах – Präpositiv Mehrzahl. счёты steht immer in der Mehrzahl."
+  },
+  {
+   "id": "kartochki",
+   "ru": "ка́рточки",
+   "de": "die Bildkarten",
+   "genus": "pl",
+   "hotspot": "hs-kartochki",
+   "satz": "Испыту́емый раскла́дывает ка́рточки.",
+   "satz_de": "Die Versuchsperson legt die Karten aus.",
+   "hinweis": "ка́рточки – Akkusativ Mehrzahl, denn was?"
+  },
+  {
+   "id": "chashka",
+   "ru": "ча́шка",
+   "de": "die Tasse",
+   "genus": "f",
+   "hotspot": "hs-chashka",
+   "satz": "Вот ча́шка ча́ю.",
+   "satz_de": "Hier ist eine Tasse Tee.",
+   "hinweis": "ча́ю (auch ча́я) – Genitiv, denn eine Tasse wovon?"
+  },
+  {
+   "id": "tetrad",
+   "ru": "тетра́дь",
+   "de": "das Heft",
+   "genus": "f",
+   "hotspot": "hs-tetrad",
+   "satz": "Студе́нт пи́шет в тетра́ди.",
+   "satz_de": "Der Student schreibt ins Heft.",
+   "hinweis": "в тетра́ди – Präpositiv, denn wo? Weiblich auf -ь → -и."
+  },
+  {
+   "id": "ruchka",
+   "ru": "ру́чка",
+   "de": "der Stift",
+   "genus": "f",
+   "hotspot": "hs-ruchka",
+   "satz": "Я пишу́ ру́чкой.",
+   "satz_de": "Ich schreibe mit dem Stift.",
+   "hinweis": "ру́чкой – Instrumental, denn womit?"
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "p_vygotsky",
+   "ru": "Выго́тский",
+   "de": "Porträt: Lew Wygotski",
+   "genus": "m",
+   "satz": "Э́то портре́т Выго́тского. Он писа́л о зо́не ближа́йшего разви́тия.",
+   "satz_de": "Das ist ein Porträt von Lew Wygotski. Er schrieb über die Zone der nächsten Entwicklung.",
+   "hinweis": "портре́т кого́? – Genitiv: Выго́тский → Выго́тского. "
+  },
+  {
+   "id": "p_luria",
+   "ru": "Лу́рия",
+   "de": "Porträt: Alexander Lurija",
+   "genus": "m",
+   "satz": "Э́то портре́т Лу́рии. Он е́здил в Узбекиста́н.",
+   "satz_de": "Das ist ein Porträt von Alexander Lurija. Er reiste nach Usbekistan.",
+   "hinweis": "портре́т кого́? – Genitiv: Лу́рия → Лу́рии. "
+  },
+  {
+   "id": "p_leontyev",
+   "ru": "Лео́нтьев",
+   "de": "Porträt: Alexej Leontjew",
+   "genus": "m",
+   "satz": "Э́то портре́т Лео́нтьева. Он писа́л о де́ятельности.",
+   "satz_de": "Das ist ein Porträt von Alexej Leontjew. Er schrieb über die Tätigkeit.",
+   "hinweis": "портре́т кого́? – Genitiv: Лео́нтьев → Лео́нтьева. "
+  },
+  {
+   "id": "p_rubinshteyn",
+   "ru": "Рубинште́йн",
+   "de": "Porträt: Sergej Rubinstein",
+   "genus": "m",
+   "satz": "Э́то портре́т Рубинште́йна. Он написа́л большо́й уче́бник.",
+   "satz_de": "Das ist ein Porträt von Sergej Rubinstein. Er schrieb ein großes Lehrbuch.",
+   "hinweis": "портре́т кого́? – Genitiv: Рубинште́йн → Рубинште́йна. "
+  },
+  {
+   "id": "p_galperin",
+   "ru": "Гальпе́рин",
+   "de": "Porträt: Pjotr Galperin",
+   "genus": "m",
+   "satz": "Э́то портре́т Гальпе́рина. Он изуча́л, как мы у́чимся ду́мать.",
+   "satz_de": "Das ist ein Porträt von Pjotr Galperin. Er erforschte, wie wir denken lernen.",
+   "hinweis": "портре́т кого́? – Genitiv: Гальпе́рин → Гальпе́рина. "
+  },
+  {
+   "id": "p_elkonin",
+   "ru": "Элько́нин",
+   "de": "Porträt: Daniil Elkonin",
+   "genus": "m",
+   "satz": "Э́то портре́т Элько́нина. Он изуча́л де́тскую игру́.",
+   "satz_de": "Das ist ein Porträt von Daniil Elkonin. Er erforschte das kindliche Spiel.",
+   "hinweis": "портре́т кого́? – Genitiv: Элько́нин → Элько́нина. "
+  },
+  {
+   "id": "professor",
+   "ru": "профе́ссор",
+   "de": "die Professorin",
+   "genus": "m",
+   "satz": "Профе́ссор Ири́на Серге́евна ведёт семина́р.",
+   "satz_de": "Professorin Irina Sergejewna leitet das Seminar.",
+   "hinweis": "семина́р – Akkusativ, denn was? вести́ семина́р = ein Seminar leiten."
+  },
+  {
+   "id": "studentka",
+   "ru": "студе́нтка",
+   "de": "die Studentin",
+   "genus": "f",
+   "satz": "Студе́нтка Да́ша задаёт вопро́сы.",
+   "satz_de": "Die Studentin Dascha stellt Fragen.",
+   "hinweis": "вопро́сы – Akkusativ Mehrzahl; задава́ть вопро́с = eine Frage stellen."
+  },
+  {
+   "id": "student",
+   "ru": "студе́нт",
+   "de": "der Student",
+   "genus": "m",
+   "satz": "Студе́нт Тиму́р слу́шает и пи́шет.",
+   "satz_de": "Der Student Timur hört zu und schreibt.",
+   "hinweis": "Weiblich heißt es студе́нтка."
+  },
+  {
+   "id": "uchebnik",
+   "ru": "уче́бник",
+   "de": "das Lehrbuch",
+   "genus": "m",
+   "satz": "Откро́йте уче́бник на пя́той страни́це.",
+   "satz_de": "Schlagen Sie das Lehrbuch auf Seite fünf auf.",
+   "hinweis": "на пя́той страни́це – Präpositiv, denn wo im Buch?"
+  },
+  {
+   "id": "bukvar",
+   "ru": "буква́рь",
+   "de": "die Fibel",
+   "genus": "m",
+   "satz": "Буква́рь – пе́рвая кни́га шко́льника.",
+   "satz_de": "Die Fibel ist das erste Buch eines Schulkinds.",
+   "hinweis": "кни́га шко́льника – Genitiv, denn wessen Buch?"
+  },
+  {
+   "id": "tablitsa",
+   "ru": "табли́ца умноже́ния",
+   "de": "das Einmaleins (Tafel)",
+   "genus": "f",
+   "satz": "Де́ти у́чат табли́цу умноже́ния.",
+   "satz_de": "Die Kinder lernen das Einmaleins.",
+   "hinweis": "табли́цу – Akkusativ, denn was?; умноже́ния – Genitiv (Tafel wovon?)."
+  },
+  {
+   "id": "zerkalo",
+   "ru": "зе́ркало",
+   "de": "der Spiegel",
+   "genus": "n",
+   "satz": "Ребёнок смо́трит в зе́ркало.",
+   "satz_de": "Das Kind schaut in den Spiegel.",
+   "hinweis": "в зе́ркало – Akkusativ, denn wohin schauen?"
+  },
+  {
+   "id": "karta",
+   "ru": "ка́рта Узбекиста́на",
+   "de": "die Karte Usbekistans",
+   "genus": "f",
+   "satz": "На ка́рте мы и́щем Самарка́нд.",
+   "satz_de": "Auf der Karte suchen wir Samarkand.",
+   "hinweis": "на ка́рте – Präpositiv, denn wo? ка́рта чего́? – Genitiv."
+  },
+  {
+   "id": "plakat",
+   "ru": "плака́т",
+   "de": "das Poster",
+   "genus": "m",
+   "satz": "На плака́те напи́сано «Па́мять».",
+   "satz_de": "Auf dem Poster steht „Gedächtnis“.",
+   "hinweis": "на плака́те – Präpositiv, denn wo?"
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "satz": "Семина́р начина́ется в де́сять часо́в.",
+   "satz_de": "Das Seminar beginnt um zehn Uhr.",
+   "hinweis": "в де́сять часо́в – nach Zahlen ab fünf der Genitiv Mehrzahl."
+  },
+  {
+   "id": "kompyuter",
+   "ru": "компью́тер",
+   "de": "der Computer",
+   "genus": "m",
+   "satz": "Презента́ция на компью́тере.",
+   "satz_de": "Die Präsentation ist auf dem Computer.",
+   "hinweis": "на компью́тере – Präpositiv, denn wo?"
+  },
+  {
+   "id": "chaynik",
+   "ru": "ча́йник",
+   "de": "die Teekanne",
+   "genus": "m",
+   "satz": "Ча́йник стои́т на сто́лике.",
+   "satz_de": "Die Teekanne steht auf dem Tischchen.",
+   "hinweis": "на сто́лике – Präpositiv, denn wo?"
+  },
+  {
+   "id": "stolik",
+   "ru": "сто́лик",
+   "de": "das Beistelltischchen",
+   "genus": "m",
+   "satz": "Ча́шки стоя́т на сто́лике.",
+   "satz_de": "Die Tassen stehen auf dem Tischchen.",
+   "hinweis": "сто́лик – Verkleinerung von стол."
+  },
+  {
+   "id": "tsvetok",
+   "ru": "цвето́к",
+   "de": "die Zimmerpflanze",
+   "genus": "m",
+   "satz": "Цвето́к стои́т в углу́.",
+   "satz_de": "Die Pflanze steht in der Ecke.",
+   "hinweis": "в углу́ – Präpositiv mit Sonderendung -у́."
+  },
+  {
+   "id": "kovyor",
+   "ru": "ковёр",
+   "de": "der Teppich",
+   "genus": "m",
+   "satz": "Стул стои́т на ковре́.",
+   "satz_de": "Der Stuhl steht auf dem Teppich.",
+   "hinweis": "на ковре́ – Präpositiv, denn wo? Das ё fällt weg."
+  },
+  {
+   "id": "lyustra",
+   "ru": "ла́мпа",
+   "de": "die Deckenlampe",
+   "genus": "f",
+   "satz": "Ла́мпа гори́т.",
+   "satz_de": "Die Lampe brennt.",
+   "hinweis": "гори́т – von горе́ть (brennen, leuchten)."
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "На стене́ вися́т портре́ты.",
+   "satz_de": "An der Wand hängen Porträts.",
+   "hinweis": "на стене́ – Präpositiv, denn wo? Endung -а́ → -е́."
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (oben)",
+   "genus": "m",
+   "satz": "Потоло́к бе́лый.",
+   "satz_de": "Die Decke ist weiß.",
+   "hinweis": "потоло́к ist männlich: бе́лый."
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Fußboden",
+   "genus": "m",
+   "satz": "Пол деревя́нный.",
+   "satz_de": "Der Boden ist aus Holz.",
+   "hinweis": "деревя́нный – männlich wie пол."
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Пли́нтус деревя́нный.",
+   "satz_de": "Die Fußleiste ist aus Holz.",
+   "hinweis": "пли́нтус ist männlich."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "Откро́йте окно́, пожа́луйста.",
+   "satz_de": "Machen Sie bitte das Fenster auf.",
+   "hinweis": "окно́ – Akkusativ, denn was? Sächlich: wie im Nominativ."
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "Не сади́тесь на подоко́нник.",
+   "satz_de": "Setzen Sie sich nicht auf die Fensterbank.",
+   "hinweis": "на подоко́нник – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "shtory",
+   "ru": "што́ры",
+   "de": "die Vorhänge",
+   "genus": "pl",
+   "satz": "Закро́йте што́ры: мы включа́ем прое́ктор.",
+   "satz_de": "Ziehen Sie die Vorhänge zu: Wir schalten den Beamer ein.",
+   "hinweis": "што́ры – Akkusativ Mehrzahl, denn was?"
+  },
+  {
+   "id": "karniz",
+   "ru": "карни́з",
+   "de": "die Gardinenstange",
+   "genus": "m",
+   "satz": "Што́ры вися́т на карни́зе.",
+   "satz_de": "Die Vorhänge hängen an der Stange.",
+   "hinweis": "на карни́зе – Präpositiv, denn wo?"
+  },
+  {
+   "id": "batareya",
+   "ru": "батаре́я",
+   "de": "der Heizkörper",
+   "genus": "f",
+   "satz": "Зимо́й батаре́я горя́чая.",
+   "satz_de": "Im Winter ist der Heizkörper heiß.",
+   "hinweis": "зимо́й – Instrumental der Zeit, ohne Präposition."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Закро́йте, пожа́луйста, дверь.",
+   "satz_de": "Schließen Sie bitte die Tür.",
+   "hinweis": "дверь – Akkusativ, denn was? Weiblich auf -ь: unverändert."
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель у две́ри.",
+   "satz_de": "Der Lichtschalter ist an der Tür.",
+   "hinweis": "у две́ри – Genitiv, denn у (bei) verlangt ihn."
+  }
+ ],
+ "raum": {
+  "start": {
+   "x": 3.55,
+   "z": -0.55,
+   "dreh": 0,
+   "neig": -0.14
+  },
+  "orte": [
+   {
+    "x": 3.55,
+    "z": -0.55,
+    "dreh": 0,
+    "neig": -0.14,
+    "ru": "Вся аудито́рия",
+    "de": "ganzer Raum"
+   },
+   {
+    "x": 2.75,
+    "z": -3.55,
+    "dreh": 0,
+    "neig": -0.02,
+    "ru": "Доска́",
+    "de": "Tafel"
+   },
+   {
+    "x": 3.5,
+    "z": -1.0,
+    "dreh": 0,
+    "neig": -0.55,
+    "ru": "Стол с материа́лами",
+    "de": "Materialtisch"
+   },
+   {
+    "x": 1.4,
+    "z": -3.9,
+    "dreh": 1.5707963267948966,
+    "neig": -0.3,
+    "ru": "Игру́шки",
+    "de": "Spielzeug"
+   },
+   {
+    "x": 2.55,
+    "z": -1.15,
+    "dreh": 2.48,
+    "neig": 0.0,
+    "ru": "Портре́ты",
+    "de": "Porträts"
+   },
+   {
+    "x": 4.5,
+    "z": -2.6,
+    "dreh": 3.141592653589793,
+    "neig": -0.05,
+    "ru": "Дверь и ка́рта",
+    "de": "Tür und Karte"
+   }
+  ],
+  "helligkeit": 1.4,
+  "spiegel": [
+   3.5,
+   1.4,
+   -3.0
+  ],
+  "figuren": {
+   "professor": {
+    "name": "Ири́на Серге́евна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a8580",
+    "oben": "#5a3b52",
+    "hose": "#33303a",
+    "x": 0.8,
+    "z": -5.15,
+    "ry": 0.55
+   },
+   "studentka": {
+    "name": "Да́ша",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a5a30",
+    "oben": "#d8a23f",
+    "hose": "#3f5a78",
+    "gross": 0.95,
+    "x": 6.45,
+    "z": -0.45,
+    "ry": -2.356194490192345
+   },
+   "student": {
+    "name": "Тиму́р",
+    "stimme": "maennlich",
+    "haar": "#2a2018",
+    "oben": "#4f7a5a",
+    "hose": "#3a3f4a",
+    "x": 0.55,
+    "z": -0.35,
+    "ry": 2.356194490192345
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "pered",
+   "ru": "Пе́ред семина́ром",
+   "de": "Vor dem Seminar",
+   "zeichen": "🪑",
+   "thema": "Befehlsform, куда́? und где?",
+   "gruppe": "Im Seminarraum",
+   "szenen": [
+    {
+     "ru": "Тиму́р, поста́вь, пожа́луйста, сту́лья в круг.",
+     "de": "Timur, stell bitte die Stühle in einen Kreis.",
+     "wer": "professor",
+     "blick": "stul"
+    },
+    {
+     "ru": "Хорошо́! А стол куда́?",
+     "de": "Gut! Und wohin mit dem Tisch?",
+     "wer": "student",
+     "blick": "stol"
+    },
+    {
+     "ru": "Стол в середи́ну. Положи́ на него́ ка́рточки и ку́бики.",
+     "de": "Den Tisch in die Mitte. Leg die Karten und Bauklötze darauf.",
+     "wer": "professor",
+     "blick": "kartochki"
+    },
+    {
+     "ru": "Где мел? Я не ви́жу ме́ла.",
+     "de": "Wo ist die Kreide? Ich sehe keine Kreide.",
+     "wer": "studentka",
+     "blick": "mel"
+    },
+    {
+     "ru": "Мел лежи́т под доско́й.",
+     "de": "Die Kreide liegt unter der Tafel.",
+     "wer": "student",
+     "blick": "mel"
+    },
+    {
+     "ru": "Да́ша, включи́ прое́ктор и закро́й што́ры.",
+     "de": "Dascha, schalte den Beamer ein und zieh die Vorhänge zu.",
+     "wer": "professor",
+     "blick": "shtory"
+    },
+    {
+     "ru": "Гото́во! Слайд на экра́не.",
+     "de": "Fertig! Die Folie ist auf der Leinwand.",
+     "wer": "studentka",
+     "blick": "ekran"
+    },
+    {
+     "ru": "Отли́чно. Сади́тесь, начина́ем.",
+     "de": "Ausgezeichnet. Setzen Sie sich, wir fangen an.",
+     "wer": "professor",
+     "blick": "stul"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Куда́ поста́вить сту́лья?",
+     "de": "Wohin sollen die Stühle?",
+     "richtig": {
+      "ru": "В круг.",
+      "de": "In einen Kreis."
+     },
+     "falsch": [
+      {
+       "ru": "К стене́.",
+       "de": "An die Wand.",
+       "hinweis": "Die Professorin will einen Kreis."
+      },
+      {
+       "ru": "В коридо́р.",
+       "de": "Auf den Flur.",
+       "hinweis": "Die Stühle bleiben im Raum."
+      }
+     ]
+    },
+    {
+     "ru": "Где мел?",
+     "de": "Wo ist die Kreide?",
+     "richtig": {
+      "ru": "Под доско́й.",
+      "de": "Unter der Tafel."
+     },
+     "falsch": [
+      {
+       "ru": "На столе́.",
+       "de": "Auf dem Tisch.",
+       "hinweis": "Auf dem Tisch liegen Karten und Bauklötze."
+      },
+      {
+       "ru": "В тетра́ди.",
+       "de": "Im Heft.",
+       "hinweis": "Timur sagt „под доско́й“."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лает Да́ша?",
+     "de": "Was macht Dascha?",
+     "richtig": {
+      "ru": "Включа́ет прое́ктор.",
+      "de": "Sie schaltet den Beamer ein."
+     },
+     "falsch": [
+      {
+       "ru": "Пи́шет на доске́.",
+       "de": "Sie schreibt an die Tafel.",
+       "hinweis": "Davon ist nicht die Rede."
+      },
+      {
+       "ru": "Открыва́ет окно́.",
+       "de": "Sie öffnet das Fenster.",
+       "hinweis": "Sie zieht die Vorhänge zu und schaltet den Beamer ein."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    4,
+    6,
+    8
+   ]
+  },
+  {
+   "id": "psy_c",
+   "ru": "Ребёнок и взро́слый",
+   "de": "Kind und Erwachsener",
+   "zeichen": "🧒",
+   "thema": "Bindung (Ainsworth) und das Denken der Kinder (Piaget)",
+   "quellen": [
+    [
+     "Wikipedia de: Fremde-Situations-Test",
+     "https://de.wikipedia.org/wiki/Fremde-Situations-Test"
+    ],
+    [
+     "simplypsychology: Mary Ainsworth",
+     "https://www.simplypsychology.org/mary-ainsworth.html"
+    ],
+    [
+     "JoVE: Umschüttaufgabe und Kritik",
+     "https://www.jove.com/v/10131/piaget-s-conservation-task-influence-task-demands-video"
+    ],
+    [
+     "PMC: Baillargeon, Säuglingsforschung",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC3357327"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Ребёнку ну́жен надёжный взро́слый.",
+     "de": "Ein Kind braucht einen verlässlichen Erwachsenen.",
+     "wer": "professor",
+     "blick": "kukla"
+    },
+    {
+     "ru": "Така́я связь называ́ется привя́занностью.",
+     "de": "Eine solche Verbindung heißt Bindung.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "Ме́ри Э́йнсворт приду́мала о́пыт «Незнако́мая ситуа́ция».",
+     "de": "Mary Ainsworth erdachte den Versuch „Fremde Situation“.",
+     "wer": "professor",
+     "blick": "kniga"
+    },
+    {
+     "ru": "Ма́ленький ребёнок игра́ет с ма́мой, пото́м ма́ма выхо́дит и возвраща́ется.",
+     "de": "Ein kleines Kind spielt mit der Mutter, dann geht die Mutter hinaus und kommt wieder.",
+     "wer": "professor",
+     "blick": "kukla"
+    },
+    {
+     "ru": "И что наблюда́ют?",
+     "de": "Und was beobachtet man?",
+     "wer": "studentka"
+    },
+    {
+     "ru": "Гла́вное – как ребёнок встреча́ет ма́му.",
+     "de": "Entscheidend ist, wie das Kind die Mutter begrüßt.",
+     "wer": "professor"
+    },
+    {
+     "ru": "Оди́н ра́дуется и сно́ва игра́ет, друго́й избега́ет ма́мы, тре́тий ника́к не мо́жет успоко́иться.",
+     "de": "Das eine freut sich und spielt wieder, ein anderes meidet die Mutter, ein drittes kann sich gar nicht beruhigen.",
+     "wer": "professor",
+     "blick": "kukla"
+    },
+    {
+     "ru": "А Жан Пиаже́ изуча́л, как де́ти ду́мают.",
+     "de": "Und Jean Piaget erforschte, wie Kinder denken.",
+     "wer": "professor",
+     "blick": "kniga"
+    },
+    {
+     "ru": "Во́ду перелива́ют в высо́кий у́зкий стака́н, и мно́гие дошко́льники говоря́т: «Воды́ ста́ло бо́льше».",
+     "de": "Man gießt Wasser in ein hohes, schmales Glas um, und viele Vorschulkinder sagen: „Jetzt ist es mehr Wasser.“",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "По Пиаже́, мышле́ние развива́ется по ста́диям.",
+     "de": "Nach Piaget entwickelt sich das Denken in Stufen.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "Но по́зже о́пыты показа́ли: ма́ленькие де́ти иногда́ уме́ют бо́льше, чем он ду́мал.",
+     "de": "Spätere Versuche zeigten aber: Kleine Kinder können manchmal mehr, als er dachte.",
+     "wer": "professor",
+     "blick": "kniga"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что ну́жно ребёнку?",
+     "de": "Was braucht das Kind?",
+     "richtig": {
+      "ru": "Надёжный взро́слый.",
+      "de": "Ein verlässlicher Erwachsener."
+     },
+     "falsch": [
+      {
+       "ru": "Бо́льше те́стов.",
+       "de": "Mehr Tests.",
+       "hinweis": "Gemeint ist eine Person."
+      },
+      {
+       "ru": "То́лько игру́шки.",
+       "de": "Nur Spielzeug.",
+       "hinweis": "Spielzeug ersetzt keinen Menschen."
+      }
+     ]
+    },
+    {
+     "ru": "Что наблюда́ют в о́пыте?",
+     "de": "Was beobachtet man im Versuch?",
+     "richtig": {
+      "ru": "Как ребёнок встреча́ет ма́му.",
+      "de": "Wie das Kind die Mutter begrüßt."
+     },
+     "falsch": [
+      {
+       "ru": "Ско́лько ребёнок ест.",
+       "de": "Wie viel das Kind isst.",
+       "hinweis": "Davon ist nicht die Rede."
+      },
+      {
+       "ru": "Како́го цве́та игру́шки.",
+       "de": "Welche Farbe das Spielzeug hat.",
+       "hinweis": "Davon ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Что показа́ли по́здние о́пыты?",
+     "de": "Was zeigten spätere Versuche?",
+     "richtig": {
+      "ru": "Де́ти иногда́ уме́ют бо́льше, чем ду́мал Пиаже́.",
+      "de": "Kinder können manchmal mehr, als Piaget dachte."
+     },
+     "falsch": [
+      {
+       "ru": "Де́ти совсе́м не ду́мают.",
+       "de": "Kinder denken gar nicht.",
+       "hinweis": "Gerade ihr Denken hat Piaget erforscht."
+      },
+      {
+       "ru": "Пиаже́ никогда́ не ошиба́лся.",
+       "de": "Piaget irrte nie.",
+       "hinweis": "Der Kurs nennt eine Kritik an seinen Annahmen."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    4,
+    8,
+    11
+   ],
+   "gruppe": "Einführung"
+  },
+  {
+   "id": "psy_e",
+   "ru": "Все лю́ди ра́зные",
+   "de": "Alle Menschen sind verschieden",
+   "zeichen": "🎭",
+   "thema": "Fünf große Eigenschaften – und eine russische Spur zum Nervensystem",
+   "quellen": [
+    [
+     "Psychology Today: Big 5",
+     "https://www.psychologytoday.com/us/basics/big-5-personality-traits"
+    ],
+    [
+     "БРЭ: Теплов",
+     "https://bigenc.ru/c/teplov-boris-mikhailovich-177135"
+    ],
+    [
+     "en.wikipedia: Nebylitsyn",
+     "https://en.wikipedia.org/wiki/Vladimir_Nebylitsyn"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Все лю́ди ра́зные, и э́то норма́льно.",
+     "de": "Alle Menschen sind verschieden, und das ist normal.",
+     "wer": "professor"
+    },
+    {
+     "ru": "Оди́н споко́йный, а друго́й трево́жный.",
+     "de": "Der eine ist ruhig, der andere ängstlich.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "Психо́логи опи́сывают э́ти черты́.",
+     "de": "Psychologen beschreiben diese Eigenschaften.",
+     "wer": "professor",
+     "blick": "kniga"
+    },
+    {
+     "ru": "Изве́стная моде́ль называ́ется «Больша́я пятёрка».",
+     "de": "Ein bekanntes Modell heißt „Big Five“.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "В ней пять черт: наприме́р, откры́тость о́пыту и добросо́вестность.",
+     "de": "Es umfasst fünf Merkmale, zum Beispiel Offenheit für Erfahrung und Gewissenhaftigkeit.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "Ещё экстраве́рсия, доброжела́тельность и невроти́зм.",
+     "de": "Außerdem Extraversion, Verträglichkeit und Neurotizismus.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "Зна́чит, челове́к ли́бо общи́тельный, ли́бо нет?",
+     "de": "Dann ist man also entweder gesellig oder nicht?",
+     "wer": "studentka"
+    },
+    {
+     "ru": "Нет. Ка́ждая черта́ – э́то шкала́, а не коро́бка.",
+     "de": "Nein. Jedes Merkmal ist eine Skala, keine Schublade.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "В Москве́ Бори́с Тепло́в изуча́л сво́йства не́рвной систе́мы.",
+     "de": "In Moskau erforschte Boris Teplow Eigenschaften des Nervensystems.",
+     "wer": "professor",
+     "blick": "plakat"
+    },
+    {
+     "ru": "Его́ ученики́, наприме́р Небыли́цын, продолжа́ли э́ту рабо́ту.",
+     "de": "Seine Schüler, zum Beispiel Nebylizyn, führten diese Arbeit fort.",
+     "wer": "professor",
+     "blick": "plakat"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Ско́лько черт в «Большо́й пятёрке»?",
+     "de": "Wie viele Merkmale hat das Modell?",
+     "richtig": {
+      "ru": "Пять.",
+      "de": "Fünf."
+     },
+     "falsch": [
+      {
+       "ru": "Две.",
+       "de": "Zwei.",
+       "hinweis": "Der Name sagt „пятёрка“."
+      },
+      {
+       "ru": "Де́сять.",
+       "de": "Zehn.",
+       "hinweis": "Der Name sagt „пятёрка“."
+      }
+     ]
+    },
+    {
+     "ru": "Что тако́е ка́ждая черта́?",
+     "de": "Was ist jedes Merkmal?",
+     "richtig": {
+      "ru": "Шкала́.",
+      "de": "Eine Skala."
+     },
+     "falsch": [
+      {
+       "ru": "Коро́бка.",
+       "de": "Eine Schublade.",
+       "hinweis": "Genau das soll es nicht sein."
+      },
+      {
+       "ru": "Боле́знь.",
+       "de": "Eine Krankheit.",
+       "hinweis": "Unterschiede sind normal."
+      }
+     ]
+    },
+    {
+     "ru": "Что изуча́л Тепло́в?",
+     "de": "Was erforschte Teplow?",
+     "richtig": {
+      "ru": "Сво́йства не́рвной систе́мы.",
+      "de": "Eigenschaften des Nervensystems."
+     },
+     "falsch": [
+      {
+       "ru": "Па́мять у марты́шек.",
+       "de": "Das Gedächtnis von Affen.",
+       "hinweis": "Davon ist nicht die Rede."
+      },
+      {
+       "ru": "Морски́х сви́нок.",
+       "de": "Meerschweinchen.",
+       "hinweis": "Davon ist nicht die Rede."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    2,
+    4,
+    8,
+    9
+   ],
+   "gruppe": "Einführung"
+  },
+  {
+   "id": "psy_i",
+   "ru": "Уро́к и по́мощь",
+   "de": "Unterricht und Hilfe",
+   "zeichen": "📐",
+   "thema": "Wie Aufgaben an der Grenze des Könnens lehren",
+   "quellen": [
+    [
+     "БРЭ: Зона ближайшего развития",
+     "https://bigenc.ru/c/zona-blizhaishego-razvitiia-5a3c4b"
+    ],
+    [
+     "Wikipedia ru: Выготский",
+     "https://ru.wikipedia.org/wiki/Выготский,_Лев_Семёнович"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Педагоги́ческая психоло́гия изуча́ет уче́ние и обуче́ние.",
+     "de": "Die pädagogische Psychologie erforscht Lernen und Lehren.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "Учи́тель объясня́ет, а учени́к хо́чет поня́ть.",
+     "de": "Der Lehrer erklärt, und der Schüler will verstehen.",
+     "wer": "professor"
+    },
+    {
+     "ru": "Сли́шком лёгкая зада́ча ничего́ не даёт.",
+     "de": "Eine zu leichte Aufgabe bringt nichts.",
+     "wer": "professor",
+     "blick": "kniga"
+    },
+    {
+     "ru": "Сли́шком тру́дная зада́ча то́же не помога́ет.",
+     "de": "Eine zu schwere Aufgabe hilft auch nicht.",
+     "wer": "professor",
+     "blick": "kniga"
+    },
+    {
+     "ru": "Са́мое поле́зное – то, что мо́жно сде́лать с небольшо́й по́мощью.",
+     "de": "Am nützlichsten ist, was man mit etwas Hilfe schaffen kann.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "Э́то иде́я Выго́тского о зо́не ближа́йшего разви́тия.",
+     "de": "Das ist Wygotskis Idee von der Zone der nächsten Entwicklung.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "Зна́чит, учи́тель до́лжен всё де́лать вме́сто ученика́?",
+     "de": "Dann soll der Lehrer also alles für den Schüler tun?",
+     "wer": "studentka"
+    },
+    {
+     "ru": "Нет. Он даёт подска́зку, а пото́м отхо́дит в сто́рону.",
+     "de": "Nein. Er gibt einen Hinweis und tritt dann zur Seite.",
+     "wer": "professor"
+    },
+    {
+     "ru": "Похвала́ за уси́лие помога́ет учи́ться да́льше.",
+     "de": "Lob für die Anstrengung hilft, weiterzulernen.",
+     "wer": "professor"
+    },
+    {
+     "ru": "Оши́бка на уро́ке – э́то не катастро́фа.",
+     "de": "Ein Fehler im Unterricht ist keine Katastrophe.",
+     "wer": "professor",
+     "blick": "kniga"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кака́я зада́ча са́мая поле́зная?",
+     "de": "Welche Aufgabe ist am nützlichsten?",
+     "richtig": {
+      "ru": "Та, кото́рую мо́жно реши́ть с небольшо́й по́мощью.",
+      "de": "Die man mit etwas Hilfe lösen kann."
+     },
+     "falsch": [
+      {
+       "ru": "Са́мая лёгкая.",
+       "de": "Die leichteste.",
+       "hinweis": "Zu leicht bringt nichts."
+      },
+      {
+       "ru": "Са́мая тру́дная.",
+       "de": "Die schwerste.",
+       "hinweis": "Zu schwer hilft auch nicht."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лает учи́тель?",
+     "de": "Was tut der Lehrer?",
+     "richtig": {
+      "ru": "Даёт подска́зку.",
+      "de": "Er gibt einen Hinweis."
+     },
+     "falsch": [
+      {
+       "ru": "Реша́ет всё сам.",
+       "de": "Er löst alles selbst.",
+       "hinweis": "Er soll nicht alles für den Schüler tun."
+      },
+      {
+       "ru": "Молчи́т весь уро́к.",
+       "de": "Er schweigt die ganze Stunde.",
+       "hinweis": "Er hilft mit einem Hinweis."
+      }
+     ]
+    },
+    {
+     "ru": "Чья э́та иде́я?",
+     "de": "Wessen Idee ist das?",
+     "richtig": {
+      "ru": "Выго́тского.",
+      "de": "Wygotskis."
+     },
+     "falsch": [
+      {
+       "ru": "Па́влова.",
+       "de": "Pawlows.",
+       "hinweis": "Pawlow forschte über Reflexe."
+      },
+      {
+       "ru": "Фре́йда.",
+       "de": "Freuds.",
+       "hinweis": "Freud begründete die Psychoanalyse."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    3,
+    5,
+    6,
+    8
+   ],
+   "gruppe": "Einführung"
+  },
+  {
+   "id": "psy_j",
+   "ru": "Труд и усло́вия",
+   "de": "Arbeit und Bedingungen",
+   "zeichen": "🏭",
+   "thema": "Die Hawthorne-Studien, ihre Kritik und Gastews Institut",
+   "quellen": [
+    [
+     "Wikipedia de: Hawthorne-Effekt",
+     "https://de.wikipedia.org/wiki/Hawthorne-Effekt"
+    ],
+    [
+     "Wikipedia ru: Гастев",
+     "https://ru.wikipedia.org/wiki/Гастев,_Алексей_Капитонович"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Психоло́гия труда́ изуча́ет, как челове́к рабо́тает.",
+     "de": "Die Arbeitspsychologie erforscht, wie der Mensch arbeitet.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "В 1920-х года́х в А́мерике изуча́ли заво́д «Хо́торн».",
+     "de": "In den 1920er Jahren untersuchte man in Amerika das Werk „Hawthorne“.",
+     "wer": "professor",
+     "blick": "kniga"
+    },
+    {
+     "ru": "Меня́ли свет и переры́вы и смотре́ли на производи́тельность.",
+     "de": "Man änderte Licht und Pausen und beobachtete die Leistung.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "Рабо́чие зна́ли, что за ни́ми наблюда́ют.",
+     "de": "Die Arbeiter wussten, dass man sie beobachtet.",
+     "wer": "professor"
+    },
+    {
+     "ru": "И они́ рабо́тали лу́чше то́лько поэ́тому?",
+     "de": "Und arbeiteten sie nur deshalb besser?",
+     "wer": "studentka"
+    },
+    {
+     "ru": "Так обы́чно расска́зывают. Но по́зже ме́тод о́чень критикова́ли.",
+     "de": "So erzählt man es gewöhnlich. Aber später wurde die Methode stark kritisiert.",
+     "wer": "professor",
+     "blick": "kniga"
+    },
+    {
+     "ru": "Поэ́тому к «эффе́кту Хо́торна» на́до относи́ться осторо́жно.",
+     "de": "Deshalb sollte man den „Hawthorne-Effekt“ mit Vorsicht betrachten.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "В Москве́ с 1921 го́да рабо́тал Центра́льный институ́т труда́.",
+     "de": "In Moskau arbeitete ab 1921 das Zentralinstitut der Arbeit.",
+     "wer": "professor",
+     "blick": "plakat"
+    },
+    {
+     "ru": "Его́ руководи́телем был Алексе́й Га́стев.",
+     "de": "Sein Leiter war Alexei Gastew.",
+     "wer": "professor",
+     "blick": "plakat"
+    },
+    {
+     "ru": "Там изуча́ли движе́ния и учи́ли рабо́тать лу́чше.",
+     "de": "Dort erforschte man Bewegungen und lehrte, besser zu arbeiten.",
+     "wer": "professor"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что меня́ли на заво́де?",
+     "de": "Was änderte man im Werk?",
+     "richtig": {
+      "ru": "Свет и переры́вы.",
+      "de": "Licht und Pausen."
+     },
+     "falsch": [
+      {
+       "ru": "Нача́льника ка́ждый день.",
+       "de": "Jeden Tag den Chef.",
+       "hinweis": "Gemeint sind die Arbeitsbedingungen."
+      },
+      {
+       "ru": "И́мя заво́да.",
+       "de": "Den Namen des Werks.",
+       "hinweis": "Gemeint sind die Arbeitsbedingungen."
+      }
+     ]
+    },
+    {
+     "ru": "Что случи́лось по́зже?",
+     "de": "Was geschah später?",
+     "richtig": {
+      "ru": "Ме́тод критикова́ли.",
+      "de": "Die Methode wurde kritisiert."
+     },
+     "falsch": [
+      {
+       "ru": "Заво́д стал музе́ем.",
+       "de": "Das Werk wurde ein Museum.",
+       "hinweis": "Davon ist nicht die Rede."
+      },
+      {
+       "ru": "Все бы́ли согла́сны.",
+       "de": "Alle waren einverstanden.",
+       "hinweis": "Es gab Kritik."
+      }
+     ]
+    },
+    {
+     "ru": "Кто руководи́л институ́том в Москве́?",
+     "de": "Wer leitete das Institut in Moskau?",
+     "richtig": {
+      "ru": "Га́стев.",
+      "de": "Gastew."
+     },
+     "falsch": [
+      {
+       "ru": "Тепло́в.",
+       "de": "Teplow.",
+       "hinweis": "Teplow forschte zum Nervensystem."
+      },
+      {
+       "ru": "Челпа́нов.",
+       "de": "Tschelpanow.",
+       "hinweis": "Tschelpanow gründete das Psychologische Institut."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ],
+   "gruppe": "Einführung"
+  },
+  {
+   "id": "psy_s4",
+   "ru": "Выго́тский: что ребёнок смо́жет за́втра",
+   "de": "Wygotski: Was das Kind morgen kann",
+   "zeichen": "🪜",
+   "thema": "Die Zone der nächsten Entwicklung",
+   "quellen": [
+    [
+     "Выготский: «Мышление и речь», Kap. 6 (Primärtext)",
+     "https://www.marxists.org/russkij/vygotsky/1934/thinking-speech.pdf"
+    ],
+    [
+     "Знание.Вики: Выготский",
+     "https://znanierussia.ru/articles/Выготский,_Лев_Семёнович"
+    ],
+    [
+     "Wikipedia ru: Выготский",
+     "https://ru.wikipedia.org/wiki/Выготский,_Лев_Семёнович"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Лев Семёнович Выго́тский роди́лся в 1896 году́ в О́рше.",
+     "de": "Lew Semjonowitsch Wygotski wurde 1896 in Orscha geboren.",
+     "wer": "professor",
+     "blick": "p_vygotsky",
+     "ort": {
+      "x": 1.25,
+      "z": -1.75,
+      "dreh": 3.141592653589793,
+      "neig": 0.02
+     },
+     "figuren": {
+      "student": {
+       "x": 6.2,
+       "z": -3.9,
+       "ry": -1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Он люби́л литерату́ру и теа́тр.",
+     "de": "Er liebte Literatur und Theater.",
+     "wer": "professor",
+     "blick": "kniga"
+    },
+    {
+     "ru": "В 1924 году́ он вы́ступил на съе́зде в Петрогра́де.",
+     "de": "1924 hielt er einen Vortrag auf einem Kongress in Petrograd.",
+     "wer": "professor"
+    },
+    {
+     "ru": "Пото́м он перее́хал в Москву́ и стал рабо́тать в институ́те.",
+     "de": "Dann zog er nach Moskau und begann an einem Institut zu arbeiten.",
+     "wer": "professor"
+    },
+    {
+     "ru": "Приме́р: у двух дете́й по те́сту у́мственный во́зраст – во́семь лет.",
+     "de": "Ein Beispiel: Zwei Kinder haben nach dem Test ein geistiges Alter von acht Jahren.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "С по́мощью оди́н реша́ет зада́чи для двенадцатиле́тних, друго́й – то́лько для девятиле́тних.",
+     "de": "Mit Hilfe löst das eine Aufgaben für Zwölfjährige, das andere nur für Neunjährige.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "Зна́чит, э́ти де́ти не одина́ковые?",
+     "de": "Die beiden Kinder sind also nicht gleich?",
+     "wer": "studentka"
+    },
+    {
+     "ru": "Да. Э́ту ра́зницу он назва́л зо́ной ближа́йшего разви́тия.",
+     "de": "Genau. Diesen Unterschied nannte er die Zone der nächsten Entwicklung.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "«То, что ребёнок уме́ет де́лать сего́дня в сотру́дничестве, он суме́ет сде́лать за́втра самостоя́тельно».",
+     "de": "„Was das Kind heute in Zusammenarbeit kann, wird es morgen selbstständig können.“",
+     "wer": "professor",
+     "blick": "kniga"
+    },
+    {
+     "ru": "Поэ́тому обуче́ние должно́ идти́ впереди́ разви́тия.",
+     "de": "Deshalb soll der Unterricht der Entwicklung vorausgehen.",
+     "wer": "professor",
+     "blick": "kukla"
+    },
+    {
+     "ru": "Выго́тский до́лго боле́л туберкулёзом и у́мер в 1934 году́.",
+     "de": "Wygotski war lange an Tuberkulose krank und starb 1934.",
+     "wer": "professor",
+     "blick": "p_vygotsky",
+     "ort": {
+      "x": 1.25,
+      "z": -1.75,
+      "dreh": 3.141592653589793,
+      "neig": 0.02
+     }
+    },
+    {
+     "ru": "Пото́м его́ рабо́ты до́лго почти́ не печа́тали. Сего́дня их зна́ют во всём ми́ре.",
+     "de": "Danach wurden seine Werke lange fast nicht gedruckt. Heute kennt man sie in aller Welt.",
+     "wer": "professor",
+     "blick": "kniga"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что тако́е зо́на ближа́йшего разви́тия?",
+     "de": "Was ist die Zone der nächsten Entwicklung?",
+     "richtig": {
+      "ru": "То, что ребёнок мо́жет с по́мощью, но ещё не мо́жет сам.",
+      "de": "Was das Kind mit Hilfe kann, aber noch nicht allein."
+     },
+     "falsch": [
+      {
+       "ru": "То, что ребёнок уже́ уме́ет сам.",
+       "de": "Was das Kind schon allein kann.",
+       "hinweis": "Das ist das heutige Niveau, noch ohne Hilfe."
+      },
+      {
+       "ru": "То, чего́ ребёнок не поймёт да́же с по́мощью.",
+       "de": "Was das Kind auch mit Hilfe nicht versteht.",
+       "hinweis": "Das liegt außerhalb der Zone."
+      }
+     ]
+    },
+    {
+     "ru": "Како́й у́мственный во́зраст у дете́й по те́сту?",
+     "de": "Welches geistige Alter haben die Kinder nach dem Test?",
+     "richtig": {
+      "ru": "Во́семь лет.",
+      "de": "Acht Jahre."
+     },
+     "falsch": [
+      {
+       "ru": "Двена́дцать лет.",
+       "de": "Zwölf Jahre.",
+       "hinweis": "So schwer sind die Aufgaben, die eines mit Hilfe löst."
+      },
+      {
+       "ru": "Де́вять лет.",
+       "de": "Neun Jahre.",
+       "hinweis": "Das gilt für die Aufgaben des zweiten Kindes mit Hilfe."
+      }
+     ]
+    },
+    {
+     "ru": "Как должно́ идти́ обуче́ние?",
+     "de": "Wie soll der Unterricht verlaufen?",
+     "richtig": {
+      "ru": "Впереди́ разви́тия.",
+      "de": "Der Entwicklung voraus."
+     },
+     "falsch": [
+      {
+       "ru": "По́сле разви́тия.",
+       "de": "Nach der Entwicklung.",
+       "hinweis": "Wygotski sagt das Gegenteil: впереди́."
+      },
+      {
+       "ru": "Без разви́тия.",
+       "de": "Ohne Entwicklung.",
+       "hinweis": "Der Unterricht soll die Entwicklung voranbringen."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    4,
+    8,
+    11
+   ],
+   "gruppe": "Russische Beiträge"
+  },
+  {
+   "id": "psy_s5",
+   "ru": "Лу́рия: бе́лые медве́ди и больша́я па́мять",
+   "de": "Lurija: Eisbären und ein großes Gedächtnis",
+   "zeichen": "🐻‍❄️",
+   "thema": "Denken und Lebenswelt: die Reise nach Usbekistan und der Mann mit dem großen Gedächtnis",
+   "quellen": [
+    [
+     "Wikipedia ru: Лурия",
+     "https://ru.wikipedia.org/wiki/Лурия,_Александр_Романович"
+    ],
+    [
+     "A. R. Luria: The Making of Mind, Kap. 4 (Primärtext)",
+     "https://www.marxists.org/archive/luria/works/1979/mind/ch04.htm"
+    ],
+    [
+     "Cambridge Core: Lurijas Expedition",
+     "https://www.cambridge.org/core/product/C63DD3F795BFC4C3C149C0D7175CB6D2/core-reader"
+    ],
+    [
+     "Wikipedia ru: Шерешевский",
+     "https://ru.wikipedia.org/wiki/Шерешевский,_Соломон_Вениаминович"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Алекса́ндр Рома́нович Лу́рия роди́лся в Каза́ни в 1902 году́.",
+     "de": "Alexander Romanowitsch Lurija wurde 1902 in Kasan geboren.",
+     "wer": "professor",
+     "blick": "p_luria"
+    },
+    {
+     "ru": "В Москве́ он рабо́тал вме́сте с Выго́тским и Лео́нтьевым.",
+     "de": "In Moskau arbeitete er mit Wygotski und Leontjew zusammen.",
+     "wer": "professor",
+     "blick": "p_luria"
+    },
+    {
+     "ru": "В 1931 году́ он пое́хал в Узбекиста́н.",
+     "de": "1931 reiste er nach Usbekistan.",
+     "wer": "professor",
+     "blick": "karta"
+    },
+    {
+     "ru": "Он говори́л крестья́нам: «На Се́вере, где снег, все медве́ди бе́лые».",
+     "de": "Er sagte zu Bauern: „Im Norden, wo Schnee liegt, sind alle Bären weiß.“",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "«Но́вая Земля́ – на Се́вере. Како́го цве́та там медве́ди?»",
+     "de": "„Nowaja Semlja liegt im Norden. Welche Farbe haben dort die Bären?“",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "Мно́гие отвеча́ли: «Я там не́ был. Я не зна́ю».",
+     "de": "Viele antworteten: „Ich war nicht dort. Ich weiß es nicht.“",
+     "wer": "professor"
+    },
+    {
+     "ru": "Они́ доверя́ли своему́ о́пыту. Э́то не глу́пость.",
+     "de": "Sie vertrauten ihrer Erfahrung. Das ist keine Dummheit.",
+     "wer": "professor"
+    },
+    {
+     "ru": "Лю́ди, кото́рые учи́лись в шко́ле, ча́ще реша́ли таки́е зада́чи по пра́вилам ло́гики.",
+     "de": "Menschen mit Schulbildung lösten solche Aufgaben öfter nach den Regeln der Logik.",
+     "wer": "professor"
+    },
+    {
+     "ru": "Но э́то иссле́дование си́льно критикова́ли, и кни́гу напеча́тали то́лько че́рез мно́го лет.",
+     "de": "Aber diese Forschung wurde heftig angegriffen, und das Buch erschien erst viele Jahre später.",
+     "wer": "professor",
+     "blick": "kniga"
+    },
+    {
+     "ru": "Сего́дня мы та́кже спра́шиваем: пра́вильно ли по́няли э́тих люде́й?",
+     "de": "Heute fragen wir auch: Hat man diese Menschen richtig verstanden?",
+     "wer": "studentka"
+    },
+    {
+     "ru": "Ещё оди́н челове́к, «Ш.», по́мнил дли́нные ряды́ слов и цифр.",
+     "de": "Ein anderer Mensch, „S.“, behielt lange Wort- und Zahlenreihen.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "Лу́рия наблюда́л его́ три́дцать лет и написа́л о нём ма́ленькую кни́жку.",
+     "de": "Lurija beobachtete ihn dreißig Jahre und schrieb ein kleines Buch über ihn.",
+     "wer": "professor",
+     "blick": "kniga"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что отвеча́ли мно́гие крестья́не про медве́дей?",
+     "de": "Was antworteten viele Bauern über die Bären?",
+     "richtig": {
+      "ru": "Что они́ там не́ были и не зна́ют.",
+      "de": "Dass sie nicht dort waren und es nicht wissen."
+     },
+     "falsch": [
+      {
+       "ru": "Что все медве́ди бе́лые.",
+       "de": "Dass alle Bären weiß sind.",
+       "hinweis": "Das folgt aus den Sätzen, aber so antworteten viele gerade nicht."
+      },
+      {
+       "ru": "Что медве́дей нет.",
+       "de": "Dass es keine Bären gibt.",
+       "hinweis": "Das sagt niemand."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ э́то не глу́пость?",
+     "de": "Warum ist das keine Dummheit?",
+     "richtig": {
+      "ru": "Они́ доверя́ли своему́ о́пыту.",
+      "de": "Sie vertrauten ihrer Erfahrung."
+     },
+     "falsch": [
+      {
+       "ru": "Они́ не слы́шали вопро́с.",
+       "de": "Sie hörten die Frage nicht.",
+       "hinweis": "Sie antworten ja auf die Frage."
+      },
+      {
+       "ru": "Они́ не люби́ли медве́дей.",
+       "de": "Sie mochten keine Bären.",
+       "hinweis": "Davon ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Кто по́мнил дли́нные ряды́ слов и цифр?",
+     "de": "Wer behielt lange Wort- und Zahlenreihen?",
+     "richtig": {
+      "ru": "Челове́к, кото́рого называ́ют «Ш.».",
+      "de": "Der Mann, den man „S.“ nennt."
+     },
+     "falsch": [
+      {
+       "ru": "Выго́тский.",
+       "de": "Wygotski.",
+       "hinweis": "Wygotski war Lurijas Kollege."
+      },
+      {
+       "ru": "Крестья́не в Узбекиста́не.",
+       "de": "Die Bauern in Usbekistan.",
+       "hinweis": "Bei ihnen ging es um das Schließen, nicht um Reihen."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    6,
+    9,
+    12
+   ],
+   "gruppe": "Russische Beiträge"
+  },
+  {
+   "id": "psy_s6",
+   "ru": "Лео́нтьев: де́ятельность",
+   "de": "Leontjew: die Tätigkeit",
+   "zeichen": "🏹",
+   "thema": "Motiv, Handlung, Ziel – das Beispiel der Treiberjagd",
+   "quellen": [
+    [
+     "БРЭ: Леонтьев Алексей Николаевич",
+     "https://bigenc.ru/c/leont-ev-aleksei-nikolaevich-3ea08c"
+    ],
+    [
+     "Wikipedia ru: Леонтьев",
+     "https://ru.wikipedia.org/wiki/Леонтьев,_Алексей_Николаевич_(психолог)"
+    ],
+    [
+     "lchc.ucsd.edu: Jagdbeispiel",
+     "https://lchc.ucsd.edu/MCA/Mail/xmcamail.2004_12.dir/0058.html"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Алексе́й Никола́евич Лео́нтьев был ученико́м Выго́тского.",
+     "de": "Alexei Nikolajewitsch Leontjew war ein Schüler Wygotskis.",
+     "wer": "professor",
+     "blick": "p_leontyev"
+    },
+    {
+     "ru": "Его́ гла́вная те́ма – де́ятельность.",
+     "de": "Sein Hauptthema ist die Tätigkeit.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "Приме́р: лю́ди вме́сте охо́тятся.",
+     "de": "Ein Beispiel: Menschen jagen gemeinsam.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "Оди́н челове́к пуга́ет зве́ря, что́бы он побежа́л.",
+     "de": "Ein Mensch scheucht das Wild auf, damit es läuft.",
+     "wer": "professor"
+    },
+    {
+     "ru": "Но ведь так он сам не пойма́ет добы́чу!",
+     "de": "Aber so fängt er selbst doch keine Beute!",
+     "wer": "studentka"
+    },
+    {
+     "ru": "Пра́вильно. Зве́ря ло́вят други́е.",
+     "de": "Richtig. Das Wild fangen die anderen.",
+     "wer": "professor"
+    },
+    {
+     "ru": "Мя́са хотя́т все: э́то моти́в всей де́ятельности.",
+     "de": "Fleisch wollen alle: Das ist das Motiv der ganzen Tätigkeit.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "А испуга́ть зве́ря – э́то цель его́ де́йствия.",
+     "de": "Das Wild zu erschrecken aber ist das Ziel seiner Handlung.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "Зна́чит, моти́в и цель мо́гут не совпада́ть.",
+     "de": "Motiv und Ziel können also auseinanderfallen.",
+     "wer": "professor"
+    },
+    {
+     "ru": "С 1966 го́да Лео́нтьев был пе́рвым дека́ном факульте́та психоло́гии МГУ.",
+     "de": "Ab 1966 war Leontjew der erste Dekan der psychologischen Fakultät der MGU.",
+     "wer": "professor",
+     "blick": "p_leontyev"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кого́ пуга́ет оди́н охо́тник?",
+     "de": "Wen scheucht der eine Jäger auf?",
+     "richtig": {
+      "ru": "Зве́ря.",
+      "de": "Das Wild."
+     },
+     "falsch": [
+      {
+       "ru": "Ученико́в.",
+       "de": "Die Schüler.",
+       "hinweis": "Es geht um eine Jagd."
+      },
+      {
+       "ru": "Други́х охо́тников.",
+       "de": "Die anderen Jäger.",
+       "hinweis": "Die anderen warten auf das Wild."
+      }
+     ]
+    },
+    {
+     "ru": "Како́й моти́в всей де́ятельности?",
+     "de": "Was ist das Motiv der ganzen Tätigkeit?",
+     "richtig": {
+      "ru": "Получи́ть мя́со.",
+      "de": "Fleisch bekommen."
+     },
+     "falsch": [
+      {
+       "ru": "Испуга́ть зве́ря.",
+       "de": "Das Wild erschrecken.",
+       "hinweis": "Das ist das Ziel der Handlung des Treibers."
+      },
+      {
+       "ru": "Гуля́ть в лесу́.",
+       "de": "Im Wald spazieren gehen.",
+       "hinweis": "Alle wollen etwas zu essen."
+      }
+     ]
+    },
+    {
+     "ru": "Что мо́жет не совпада́ть?",
+     "de": "Was kann auseinanderfallen?",
+     "richtig": {
+      "ru": "Моти́в и цель.",
+      "de": "Motiv und Ziel."
+     },
+     "falsch": [
+      {
+       "ru": "Мя́со и еда́.",
+       "de": "Fleisch und Essen.",
+       "hinweis": "Gemeint sind zwei Begriffe der Theorie."
+      },
+      {
+       "ru": "Зверь и лес.",
+       "de": "Tier und Wald.",
+       "hinweis": "Gemeint sind zwei Begriffe der Theorie."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    4,
+    7,
+    10
+   ],
+   "gruppe": "Russische Beiträge"
+  },
+  {
+   "id": "psy_s7",
+   "ru": "Рубинште́йн: созна́ние и де́ятельность",
+   "de": "Rubinstein: Bewusstsein und Tätigkeit",
+   "zeichen": "📘",
+   "thema": "Ein großes Lehrbuch – und ein Sturz in der Kampagne gegen „Kosmopoliten“",
+   "quellen": [
+    [
+     "БРЭ: Рубинштейн",
+     "https://bigenc.ru/c/rubinshtein-sergei-leonidovich-c64ee8"
+    ],
+    [
+     "Wikipedia ru: Рубинштейн",
+     "https://ru.wikipedia.org/wiki/Рубинштейн,_Сергей_Леонидович"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Серге́й Леони́дович Рубинште́йн роди́лся в 1889 году́.",
+     "de": "Sergei Leonidowitsch Rubinstein wurde 1889 geboren.",
+     "wer": "professor",
+     "blick": "p_rubinshteyn",
+     "ort": {
+      "x": 1.25,
+      "z": -1.75,
+      "dreh": 3.141592653589793,
+      "neig": 0.02
+     },
+     "figuren": {
+      "student": {
+       "x": 6.2,
+       "z": -3.9,
+       "ry": -1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Он был психо́логом и фило́софом.",
+     "de": "Er war Psychologe und Philosoph.",
+     "wer": "professor",
+     "blick": "p_rubinshteyn",
+     "ort": {
+      "x": 1.25,
+      "z": -1.75,
+      "dreh": 3.141592653589793,
+      "neig": 0.02
+     }
+    },
+    {
+     "ru": "Его́ гла́вный при́нцип – еди́нство созна́ния и де́ятельности.",
+     "de": "Sein Hauptprinzip ist die Einheit von Bewusstsein und Tätigkeit.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "Что э́то зна́чит?",
+     "de": "Was bedeutet das?",
+     "wer": "studentka"
+    },
+    {
+     "ru": "Созна́ние проявля́ется в де́ятельности и формиру́ется в ней.",
+     "de": "Das Bewusstsein zeigt sich in der Tätigkeit und bildet sich in ihr.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "В 1940 году́ вы́шла его́ кни́га «Осно́вы о́бщей психоло́гии».",
+     "de": "1940 erschien sein Buch „Grundlagen der allgemeinen Psychologie“.",
+     "wer": "professor",
+     "blick": "kniga"
+    },
+    {
+     "ru": "За э́ту кни́гу он получи́л Ста́линскую пре́мию.",
+     "de": "Für dieses Buch erhielt er den Stalinpreis.",
+     "wer": "professor",
+     "blick": "kniga"
+    },
+    {
+     "ru": "Но в конце́ сороковы́х годо́в начала́сь кампа́ния про́тив «космополи́тов».",
+     "de": "Aber Ende der vierziger Jahre begann die Kampagne gegen „Kosmopoliten“.",
+     "wer": "professor"
+    },
+    {
+     "ru": "В э́той кампа́нии бы́ло мно́го антисемити́зма.",
+     "de": "In dieser Kampagne steckte viel Antisemitismus.",
+     "wer": "professor"
+    },
+    {
+     "ru": "Рубинште́йна сня́ли с ва́жных до́лжностей.",
+     "de": "Rubinstein wurde wichtiger Ämter enthoben.",
+     "wer": "professor",
+     "blick": "p_rubinshteyn",
+     "ort": {
+      "x": 1.25,
+      "z": -1.75,
+      "dreh": 3.141592653589793,
+      "neig": 0.02
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Како́й при́нцип у Рубинште́йна?",
+     "de": "Welches Prinzip hat Rubinstein?",
+     "richtig": {
+      "ru": "Еди́нство созна́ния и де́ятельности.",
+      "de": "Einheit von Bewusstsein und Tätigkeit."
+     },
+     "falsch": [
+      {
+       "ru": "Психоло́гия без созна́ния.",
+       "de": "Psychologie ohne Bewusstsein.",
+       "hinweis": "Das Bewusstsein steht gerade im Mittelpunkt."
+      },
+      {
+       "ru": "Созна́ние без де́йствия.",
+       "de": "Bewusstsein ohne Handeln.",
+       "hinweis": "Bei ihm gehören beide zusammen."
+      }
+     ]
+    },
+    {
+     "ru": "За что он получи́л пре́мию?",
+     "de": "Wofür erhielt er den Preis?",
+     "richtig": {
+      "ru": "За кни́гу.",
+      "de": "Für das Buch."
+     },
+     "falsch": [
+      {
+       "ru": "За карти́ну.",
+       "de": "Für ein Gemälde.",
+       "hinweis": "Er war Wissenschaftler."
+      },
+      {
+       "ru": "За о́пыты с соба́ками.",
+       "de": "Für Hundeversuche.",
+       "hinweis": "Die Hundeversuche gehören zu Pawlow."
+      }
+     ]
+    },
+    {
+     "ru": "Что случи́лось в конце́ сороковы́х годо́в?",
+     "de": "Was geschah Ende der vierziger Jahre?",
+     "richtig": {
+      "ru": "Его́ сня́ли с до́лжностей.",
+      "de": "Man enthob ihn seiner Ämter."
+     },
+     "falsch": [
+      {
+       "ru": "Он стал дека́ном.",
+       "de": "Er wurde Dekan.",
+       "hinweis": "Er verlor Ämter."
+      },
+      {
+       "ru": "Он уе́хал в Пари́ж.",
+       "de": "Er zog nach Paris.",
+       "hinweis": "Davon ist nicht die Rede."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    6,
+    8,
+    10
+   ],
+   "gruppe": "Russische Beiträge"
+  },
+  {
+   "id": "psy_s9",
+   "ru": "Гальпе́рин: шаг за ша́гом",
+   "de": "Galperin: Schritt für Schritt",
+   "zeichen": "🪜",
+   "thema": "Wie aus einer Handlung mit Dingen ein Gedanke wird",
+   "quellen": [
+    [
+     "БРЭ: Теория поэтапного формирования",
+     "https://bigenc.ru/c/teoriia-planomerno-poetapnogo-formirovaniia-umstvennykh-deistvii-i-poniatii-gal-perina-c90803"
+    ],
+    [
+     "МГПУ: Система П. Я. Гальперина",
+     "https://www.mgpu.ru/wp-content/uploads/2022/07/Sistema-P.-YA.-Galperina.pdf"
+    ],
+    [
+     "Wikipedia ru: Гальперин",
+     "https://ru.wikipedia.org/wiki/Гальперин,_Пётр_Яковлевич"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Пётр Я́ковлевич Гальпе́рин изуча́л, как мы у́чимся ду́мать.",
+     "de": "Pjotr Jakowlewitsch Galperin erforschte, wie wir denken lernen.",
+     "wer": "professor",
+     "blick": "p_galperin"
+    },
+    {
+     "ru": "По его́ тео́рии, у́мственное де́йствие формиру́ется по эта́пам.",
+     "de": "Nach seiner Theorie bildet sich eine geistige Handlung in Etappen.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "Снача́ла ребёнок до́лжен поня́ть, что и как де́лать.",
+     "de": "Zuerst muss das Kind verstehen, was es wie zu tun hat.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "Э́то называ́ют ориентиро́вкой.",
+     "de": "Das nennt man Orientierung.",
+     "wer": "professor"
+    },
+    {
+     "ru": "Пото́м он счита́ет на предме́тах, наприме́р на ку́биках.",
+     "de": "Dann zählt es an Gegenständen, zum Beispiel an Würfeln.",
+     "wer": "professor",
+     "blick": "kubiki"
+    },
+    {
+     "ru": "Пото́м он говори́т всё вслух, уже́ без ку́биков.",
+     "de": "Dann sagt es alles laut, schon ohne Würfel.",
+     "wer": "professor"
+    },
+    {
+     "ru": "А пото́м про себя́?",
+     "de": "Und dann leise für sich?",
+     "wer": "studentka"
+    },
+    {
+     "ru": "Да, он говори́т про себя́.",
+     "de": "Ja, es spricht innerlich.",
+     "wer": "professor"
+    },
+    {
+     "ru": "Наконе́ц де́йствие идёт бы́стро, в уме́.",
+     "de": "Zuletzt läuft die Handlung schnell im Kopf ab.",
+     "wer": "professor"
+    },
+    {
+     "ru": "Э́тот приме́р со счётом приду́мали мы, что́бы всё бы́ло поня́тно.",
+     "de": "Dieses Rechenbeispiel haben wir erdacht, damit alles verständlich ist.",
+     "wer": "professor",
+     "blick": "doska"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что быва́ет снача́ла?",
+     "de": "Was kommt zuerst?",
+     "richtig": {
+      "ru": "Ориентиро́вка.",
+      "de": "Die Orientierung."
+     },
+     "falsch": [
+      {
+       "ru": "Счёт в уме́.",
+       "de": "Kopfrechnen.",
+       "hinweis": "Das ist erst am Ende."
+      },
+      {
+       "ru": "Переры́в.",
+       "de": "Eine Pause.",
+       "hinweis": "Zuerst muss das Kind die Aufgabe verstehen."
+      }
+     ]
+    },
+    {
+     "ru": "На чём счита́ет ребёнок?",
+     "de": "Woran zählt das Kind?",
+     "richtig": {
+      "ru": "На ку́биках.",
+      "de": "An Würfeln."
+     },
+     "falsch": [
+      {
+       "ru": "На ста́ром компью́тере.",
+       "de": "An einem alten Computer.",
+       "hinweis": "Gemeint sind Gegenstände zum Anfassen."
+      },
+      {
+       "ru": "На кры́ше.",
+       "de": "Auf dem Dach.",
+       "hinweis": "Hör noch einmal den Satz über die Gegenstände."
+      }
+     ]
+    },
+    {
+     "ru": "Как идёт де́йствие наконе́ц?",
+     "de": "Wie läuft die Handlung zuletzt ab?",
+     "richtig": {
+      "ru": "Бы́стро, в уме́.",
+      "de": "Schnell, im Kopf."
+     },
+     "falsch": [
+      {
+       "ru": "Ме́дленно, на ку́биках.",
+       "de": "Langsam, an Würfeln.",
+       "hinweis": "Das ist eine frühe Etappe."
+      },
+      {
+       "ru": "Гро́мко и ме́дленно.",
+       "de": "Laut und langsam.",
+       "hinweis": "Am Ende braucht man die laute Sprache nicht mehr."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    5,
+    6,
+    9
+   ],
+   "gruppe": "Russische Beiträge"
+  },
+  {
+   "id": "psy_s10",
+   "ru": "Элько́нин: игра́ и во́зраст",
+   "de": "Elkonin: Spiel und Lebensalter",
+   "zeichen": "🧸",
+   "thema": "In jedem Alter führt eine andere Tätigkeit die Entwicklung an",
+   "quellen": [
+    [
+     "psyjournals.ru: Д. Б. Эльконин",
+     "https://psyjournals.ru:443/journals/bppe/archive/2012_n4/bppe_2012_n4_Elkonin.pdf"
+    ],
+    [
+     "Wikipedia ru: Эльконин",
+     "https://ru.wikipedia.org/wiki/Эльконин,_Даниил_Борисович"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Дании́л Бори́сович Элько́нин роди́лся в 1904 году́.",
+     "de": "Daniil Borissowitsch Elkonin wurde 1904 geboren.",
+     "wer": "professor",
+     "blick": "p_elkonin"
+    },
+    {
+     "ru": "Он изуча́л, как развива́ются де́ти.",
+     "de": "Er erforschte, wie sich Kinder entwickeln.",
+     "wer": "professor",
+     "blick": "p_elkonin"
+    },
+    {
+     "ru": "В ка́ждом во́зрасте есть веду́щая де́ятельность.",
+     "de": "In jedem Alter gibt es eine führende Tätigkeit.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "Веду́щая де́ятельность – э́то та, в кото́рой ребёнок развива́ется бо́льше всего́.",
+     "de": "Führende Tätigkeit ist die, in der sich das Kind am meisten entwickelt.",
+     "wer": "professor",
+     "blick": "doska"
+    },
+    {
+     "ru": "У дошко́льника э́то игра́.",
+     "de": "Beim Vorschulkind ist das das Spiel.",
+     "wer": "professor",
+     "blick": "kukla"
+    },
+    {
+     "ru": "Про́сто игра́? Э́то же не учёба.",
+     "de": "Nur Spielen? Das ist doch kein Lernen.",
+     "wer": "studentka"
+    },
+    {
+     "ru": "В игре́ «в до́ктора» ребёнок берёт на себя́ роль.",
+     "de": "Im „Doktorspiel“ übernimmt das Kind eine Rolle.",
+     "wer": "professor",
+     "blick": "kukla"
+    },
+    {
+     "ru": "Он де́йствует по пра́вилам э́той ро́ли.",
+     "de": "Es handelt nach den Regeln dieser Rolle.",
+     "wer": "professor"
+    },
+    {
+     "ru": "Так он у́чится управля́ть собо́й.",
+     "de": "So lernt es, sich selbst zu steuern.",
+     "wer": "professor"
+    },
+    {
+     "ru": "Пото́м веду́щей де́ятельностью стано́вится учёба.",
+     "de": "Danach wird das Lernen zur führenden Tätigkeit.",
+     "wer": "professor",
+     "blick": "doska"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что тако́е веду́щая де́ятельность?",
+     "de": "Was ist die führende Tätigkeit?",
+     "richtig": {
+      "ru": "Та, в кото́рой ребёнок бо́льше всего́ развива́ется.",
+      "de": "Die, in der sich das Kind am meisten entwickelt."
+     },
+     "falsch": [
+      {
+       "ru": "Са́мая гро́мкая игра́.",
+       "de": "Das lauteste Spiel.",
+       "hinweis": "Es geht um die Entwicklung, nicht um Lautstärke."
+      },
+      {
+       "ru": "Рабо́та учи́теля.",
+       "de": "Die Arbeit des Lehrers.",
+       "hinweis": "Gemeint ist die Tätigkeit des Kindes."
+      }
+     ]
+    },
+    {
+     "ru": "Кака́я де́ятельность веду́щая у дошко́льника?",
+     "de": "Welche Tätigkeit führt beim Vorschulkind?",
+     "richtig": {
+      "ru": "Игра́.",
+      "de": "Das Spiel."
+     },
+     "falsch": [
+      {
+       "ru": "Учёба.",
+       "de": "Das Lernen.",
+       "hinweis": "Das Lernen kommt später."
+      },
+      {
+       "ru": "Рабо́та.",
+       "de": "Die Arbeit.",
+       "hinweis": "Vorschulkinder arbeiten noch nicht."
+      }
+     ]
+    },
+    {
+     "ru": "Чему́ у́чится ребёнок в ро́ли?",
+     "de": "Was lernt das Kind in der Rolle?",
+     "richtig": {
+      "ru": "Управля́ть собо́й.",
+      "de": "Sich selbst zu steuern."
+     },
+     "falsch": [
+      {
+       "ru": "Счита́ть до миллио́на.",
+       "de": "Bis zur Million zählen.",
+       "hinweis": "Davon ist nicht die Rede."
+      },
+      {
+       "ru": "Чита́ть ле́кции.",
+       "de": "Vorlesungen halten.",
+       "hinweis": "Davon ist nicht die Rede."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    5,
+    7,
+    10
+   ],
+   "gruppe": "Russische Beiträge"
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-doska": {
+    "ru": "доска́",
+    "de": "die Wandtafel"
+   },
+   "ziel-u-mel": {
+    "ru": "мел",
+    "de": "die Kreide"
+   },
+   "ziel-u-proektor": {
+    "ru": "прое́ктор",
+    "de": "der Beamer"
+   },
+   "ziel-u-ekran": {
+    "ru": "экра́н",
+    "de": "die Leinwand"
+   },
+   "ziel-u-stol": {
+    "ru": "стол",
+    "de": "der Tisch"
+   },
+   "ziel-u-kubiki": {
+    "ru": "ку́бики",
+    "de": "die Bauklötze"
+   },
+   "ziel-u-myach": {
+    "ru": "мяч",
+    "de": "der Ball"
+   },
+   "ziel-u-kukla": {
+    "ru": "ку́кла",
+    "de": "die Puppe"
+   },
+   "ziel-u-medved": {
+    "ru": "плю́шевый медве́дь",
+    "de": "der Teddybär"
+   },
+   "ziel-u-piramidka": {
+    "ru": "пирами́дка",
+    "de": "die Stapelpyramide"
+   },
+   "ziel-u-kniga": {
+    "ru": "кни́га",
+    "de": "das Buch"
+   },
+   "ziel-u-schyoty": {
+    "ru": "счёты",
+    "de": "der Rechenrahmen"
+   },
+   "ziel-u-chashka": {
+    "ru": "ча́шка",
+    "de": "die Tasse"
+   },
+   "ziel-u-tetrad": {
+    "ru": "тетра́дь",
+    "de": "das Heft"
+   },
+   "ziel-u-ruchka": {
+    "ru": "ру́чка",
+    "de": "der Stift"
+   },
+   "ziel-u-uchebnik": {
+    "ru": "уче́бник",
+    "de": "das Lehrbuch"
+   },
+   "ziel-u-tablitsa": {
+    "ru": "табли́ца умноже́ния",
+    "de": "das Einmaleins (Tafel)"
+   },
+   "ziel-u-karta": {
+    "ru": "ка́рта Узбекиста́на",
+    "de": "die Karte Usbekistans"
+   },
+   "ziel-u-plakat": {
+    "ru": "плака́т",
+    "de": "das Poster"
+   },
+   "ziel-u-kompyuter": {
+    "ru": "компью́тер",
+    "de": "der Computer"
+   },
+   "ziel-u-chaynik": {
+    "ru": "ча́йник",
+    "de": "die Teekanne"
+   },
+   "ziel-u-stolik": {
+    "ru": "сто́лик",
+    "de": "das Beistelltischchen"
+   }
+  },
+  "zadaniya": {
+   "titel": "Beim Seminar helfen",
+   "text": "Die Professorin bereitet das Seminar vor. Hör zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "psikhseminar01",
+     "ru": "Да́йте мне, пожа́луйста, мел.",
+     "de": "Geben Sie mir bitte die Kreide.",
+     "ziel": "ziel-u-mel",
+     "hinweis": "Kleine Stücke auf der Ablage unter der Tafel.",
+     "falsch": {
+      "ziel-u-ruchka": "ру́чка ist der Stift. Kreide liegt an der Tafel."
+     },
+     "danach": {
+      "ru": "Спаси́бо!",
+      "de": "Danke!"
+     }
+    },
+    {
+     "id": "psikhseminar02",
+     "ru": "Включи́те прое́ктор.",
+     "de": "Schalten Sie den Beamer ein.",
+     "ziel": "ziel-u-proektor",
+     "hinweis": "Er hängt an der Decke.",
+     "falsch": {
+      "ziel-u-ekran": "экра́н ist die Leinwand. Der Beamer hängt an der Decke.",
+      "ziel-u-kompyuter": "компью́тер ist der Computer."
+     },
+     "danach": {
+      "ru": "Тепе́рь ви́дно слайд.",
+      "de": "Jetzt sieht man die Folie."
+     }
+    },
+    {
+     "id": "psikhseminar03",
+     "ru": "Принеси́те ку́клу.",
+     "de": "Bringen Sie die Puppe.",
+     "ziel": "ziel-u-kukla",
+     "hinweis": "Im Spielzeugregal, mit Zöpfen.",
+     "falsch": {
+      "ziel-u-medved": "Das ist der Teddybär. Die Puppe hat Zöpfe."
+     },
+     "danach": {
+      "ru": "Ребёнок бу́дет рад.",
+      "de": "Das Kind wird sich freuen."
+     }
+    },
+    {
+     "id": "psikhseminar04",
+     "ru": "Возьми́те мяч.",
+     "de": "Nehmen Sie den Ball.",
+     "ziel": "ziel-u-myach",
+     "hinweis": "Rot, unten im Regal.",
+     "falsch": {
+      "ziel-u-piramidka": "Das ist die Stapelpyramide."
+     },
+     "danach": {
+      "ru": "Лови́!",
+      "de": "Fang!"
+     }
+    },
+    {
+     "id": "psikhseminar05",
+     "ru": "Да́йте мне счёты.",
+     "de": "Geben Sie mir den Rechenrahmen.",
+     "ziel": "ziel-u-schyoty",
+     "hinweis": "Auf dem Tisch in der Mitte: Drähte mit bunten Scheiben.",
+     "falsch": {
+      "ziel-u-kubiki": "ку́бики sind die Bauklötze."
+     },
+     "danach": {
+      "ru": "Посчита́ем!",
+      "de": "Lasst uns rechnen!"
+     }
+    },
+    {
+     "id": "psikhseminar06",
+     "ru": "Откро́йте уче́бник.",
+     "de": "Öffnen Sie das Lehrbuch.",
+     "ziel": "ziel-u-uchebnik",
+     "hinweis": "Blauer Umschlag auf dem Tisch.",
+     "falsch": {
+      "ziel-u-tetrad": "тетра́дь ist das Heft.",
+      "ziel-u-kniga": "Das sind die Bücher im Regal. Das Lehrbuch liegt auf dem Tisch."
+     },
+     "danach": {
+      "ru": "Страни́ца пять.",
+      "de": "Seite fünf."
+     }
+    },
+    {
+     "id": "psikhseminar07",
+     "ru": "Нали́йте чай из ча́йника.",
+     "de": "Gießen Sie Tee aus der Kanne ein.",
+     "ziel": "ziel-u-chaynik",
+     "hinweis": "Auf dem kleinen Tisch am Fenster.",
+     "falsch": {
+      "ziel-u-chashka": "ча́шка ist die Tasse. Gefragt ist die Kanne."
+     },
+     "danach": {
+      "ru": "Горя́чий чай!",
+      "de": "Heißer Tee!"
+     }
+    },
+    {
+     "id": "psikhseminar08",
+     "ru": "Покажи́те на ка́рте Самарка́нд.",
+     "de": "Zeigen Sie Samarkand auf der Karte.",
+     "ziel": "ziel-u-karta",
+     "hinweis": "Die Landkarte neben der Tür.",
+     "falsch": {
+      "ziel-u-plakat": "Das ist das Poster.",
+      "ziel-u-tablitsa": "Das ist das Einmaleins."
+     },
+     "danach": {
+      "ru": "Вот он!",
+      "de": "Da ist es!"
+     }
+    },
+    {
+     "id": "psikhseminar09",
+     "ru": "Прочита́йте, что напи́сано на доске́.",
+     "de": "Lesen Sie, was an der Tafel steht.",
+     "ziel": "ziel-u-doska",
+     "hinweis": "Die große grüne Fläche vorne.",
+     "falsch": {
+      "ziel-u-ekran": "Das ist die Leinwand mit der Folie."
+     },
+     "danach": {
+      "ru": "Па́мять, внима́ние, мышле́ние, речь.",
+      "de": "Gedächtnis, Aufmerksamkeit, Denken, Sprache."
+     }
+    },
+    {
+     "id": "psikhseminar10",
+     "ru": "Поста́вьте ча́шку на сто́лик.",
+     "de": "Stellen Sie die Tasse auf das Tischchen.",
+     "ziel": "ziel-u-stolik",
+     "hinweis": "Der kleine Tisch mit der Kanne.",
+     "falsch": {
+      "ziel-u-stol": "Das ist der große Tisch. Gemeint ist das Tischchen mit der Kanne."
+     },
+     "danach": {
+      "ru": "Осторо́жно, горячо́!",
+      "de": "Vorsicht, heiß!"
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "poruchenie",
+   "titel": "Stell es hin, leg es ab",
+   "zeichen": "🪑",
+   "art": "bauen",
+   "runde": 6,
+   "gruppe": "Im Seminarraum",
+   "regel": "<p><b>поста́вить</b> (hinstellen) und <b>положи́ть</b> (hinlegen) fragen <b>куда́?</b>: на + <b>Akkusativ</b>. <b>стоя́ть</b> und <b>лежа́ть</b> fragen <b>где?</b>: на + <b>Präpositiv</b>.</p>",
+   "aufgaben": [
+    {
+     "ru": "Поста́вьте ча́шку на стол.",
+     "de": "Stellen Sie die Tasse auf den Tisch.",
+     "erkl": "на стол – Akkusativ, denn wohin?",
+     "dazu": [
+      "столе́"
+     ]
+    },
+    {
+     "ru": "Ча́шка стои́т на столе́.",
+     "de": "Die Tasse steht auf dem Tisch.",
+     "erkl": "на столе́ – Präpositiv, denn wo?",
+     "dazu": [
+      "стол"
+     ],
+     "auch": [
+      "На столе́ стои́т ча́шка."
+     ]
+    },
+    {
+     "ru": "Положи́те кни́гу на по́лку.",
+     "de": "Legen Sie das Buch ins Regal.",
+     "erkl": "кни́гу und по́лку – Akkusativ: was? wohin?",
+     "dazu": [
+      "по́лке"
+     ]
+    },
+    {
+     "ru": "Кни́га лежи́т на по́лке.",
+     "de": "Das Buch liegt im Regal.",
+     "erkl": "на по́лке – Präpositiv, denn wo?",
+     "dazu": [
+      "по́лку"
+     ],
+     "auch": [
+      "На по́лке лежи́т кни́га."
+     ]
+    },
+    {
+     "ru": "Пове́сьте ка́рту на сте́ну.",
+     "de": "Hängen Sie die Karte an die Wand.",
+     "erkl": "на сте́ну – Akkusativ, denn wohin?",
+     "dazu": [
+      "стене́"
+     ]
+    },
+    {
+     "ru": "Ка́рта виси́т на стене́.",
+     "de": "Die Karte hängt an der Wand.",
+     "erkl": "на стене́ – Präpositiv, denn wo?",
+     "dazu": [
+      "сте́ну"
+     ],
+     "auch": [
+      "На стене́ виси́т ка́рта."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "psy_c",
+   "titel": "Wer braucht was?",
+   "zeichen": "🤲",
+   "art": "luecke",
+   "runde": 6,
+   "regel": "<p><b>кому́ ну́жен / нужна́ / ну́жно / нужны́ кто/что</b>: Die Person steht im Dativ, das Gebrauchte im Nominativ und bestimmt die Form.</p>",
+   "aufgaben": [
+    {
+     "text": "… ну́жен надёжный взро́слый.",
+     "de": "Ein Kind braucht einen verlässlichen Erwachsenen.",
+     "richtig": {
+      "text": "Ребёнку",
+      "erkl": "Wem? Dativ.",
+      "de": "Ein Kind braucht einen verlässlichen Erwachsenen."
+     },
+     "falsch": [
+      {
+       "text": "Ребёнок",
+       "de": "das Kind",
+       "hinweis": "Der Bedürftige steht im Dativ."
+      },
+      {
+       "text": "Ребёнка",
+       "de": "des Kindes",
+       "hinweis": "Das ist Genitiv/Akkusativ."
+      }
+     ]
+    },
+    {
+     "text": "Де́тям нужна́ ….",
+     "de": "Kinder brauchen Liebe.",
+     "richtig": {
+      "text": "любо́вь",
+      "erkl": "нужна́ passt zu einem weiblichen Nomen im Nominativ.",
+      "de": "Kinder brauchen Liebe."
+     },
+     "falsch": [
+      {
+       "text": "любви́",
+       "de": "der Liebe",
+       "hinweis": "Das Gebrauchte steht im Nominativ."
+      },
+      {
+       "text": "любо́вью",
+       "de": "mit Liebe",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ]
+    },
+    {
+     "text": "Ребёнку … игру́шки.",
+     "de": "Das Kind braucht Spielsachen.",
+     "richtig": {
+      "text": "нужны́",
+      "erkl": "Mehrzahl: нужны́.",
+      "de": "Das Kind braucht Spielsachen."
+     },
+     "falsch": [
+      {
+       "text": "ну́жен",
+       "de": "(männlich)",
+       "hinweis": "игру́шки ist Mehrzahl."
+      },
+      {
+       "text": "нужна́",
+       "de": "(weiblich)",
+       "hinweis": "игру́шки ist Mehrzahl."
+      }
+     ]
+    },
+    {
+     "text": "Ма́ма выхо́дит из ….",
+     "de": "Die Mutter geht aus dem Zimmer.",
+     "richtig": {
+      "text": "ко́мнаты",
+      "erkl": "из + Genitiv.",
+      "de": "Die Mutter geht aus dem Zimmer."
+     },
+     "falsch": [
+      {
+       "text": "ко́мнату",
+       "de": "in das Zimmer",
+       "hinweis": "из verlangt den Genitiv."
+      },
+      {
+       "text": "ко́мнате",
+       "de": "im Zimmer",
+       "hinweis": "Das ist der Präpositiv."
+      }
+     ]
+    },
+    {
+     "text": "Ребёнок игра́ет с ….",
+     "de": "Das Kind spielt mit der Mutter.",
+     "richtig": {
+      "text": "ма́мой",
+      "erkl": "с + Instrumental.",
+      "de": "Das Kind spielt mit der Mutter."
+     },
+     "falsch": [
+      {
+       "text": "ма́ма",
+       "de": "Mama",
+       "hinweis": "Nach с steht der Instrumental."
+      },
+      {
+       "text": "ма́му",
+       "de": "die Mama (Akk.)",
+       "hinweis": "Das ist der Akkusativ."
+      }
+     ]
+    },
+    {
+     "text": "Он ника́к не мо́жет ….",
+     "de": "Er kann sich gar nicht beruhigen.",
+     "richtig": {
+      "text": "успоко́иться",
+      "erkl": "мо́жет + Infinitiv.",
+      "de": "Er kann sich gar nicht beruhigen."
+     },
+     "falsch": [
+      {
+       "text": "успоко́ился",
+       "de": "hat sich beruhigt",
+       "hinweis": "Nach мо́жет steht der Infinitiv."
+      },
+      {
+       "text": "успока́ивает",
+       "de": "er beruhigt",
+       "hinweis": "Das ist eine gebeugte Form ohne -ся."
+      }
+     ]
+    }
+   ],
+   "gruppe": "Einführung"
+  },
+  {
+   "id": "psy_e",
+   "titel": "Wie ist er?",
+   "zeichen": "🙂",
+   "art": "paare",
+   "runde": 4,
+   "regel": "<p>Adjektive: <b>споко́йный</b> (ruhig), <b>трево́жный</b> (ängstlich), <b>общи́тельный</b> (gesellig). Kurzform nur im Prädikat: он <b>споко́ен</b>.</p>",
+   "aufgaben": [
+    {
+     "titel": "Eigenschaften",
+     "paare": [
+      [
+       "споко́йный",
+       "ruhig"
+      ],
+      [
+       "трево́жный",
+       "ängstlich"
+      ],
+      [
+       "общи́тельный",
+       "gesellig"
+      ],
+      [
+       "аккура́тный",
+       "ordentlich"
+      ],
+      [
+       "открове́нный",
+       "offenherzig"
+      ]
+     ]
+    },
+    {
+     "titel": "Die Begriffe",
+     "paare": [
+      [
+       "черта́",
+       "Merkmal"
+      ],
+      [
+       "хара́ктер",
+       "Charakter"
+      ],
+      [
+       "темпера́мент",
+       "Temperament"
+      ],
+      [
+       "ли́чность",
+       "Persönlichkeit"
+      ],
+      [
+       "шкала́",
+       "Skala"
+      ]
+     ]
+    }
+   ],
+   "gruppe": "Einführung"
+  },
+  {
+   "id": "psy_i",
+   "titel": "Lehren und lernen",
+   "zeichen": "✏️",
+   "art": "luecke",
+   "runde": 6,
+   "regel": "<p><b>учи́ть кого́ чему́</b> (jemanden etwas lehren), <b>учи́ться чему́</b> (etwas lernen): Das Fach steht im Dativ.</p>",
+   "aufgaben": [
+    {
+     "text": "Учи́тель у́чит дете́й ….",
+     "de": "Der Lehrer bringt den Kindern Mathematik bei.",
+     "richtig": {
+      "text": "матема́тике",
+      "erkl": "учи́ть кого́ чему́: Dativ.",
+      "de": "Der Lehrer bringt den Kindern Mathematik bei."
+     },
+     "falsch": [
+      {
+       "text": "матема́тику",
+       "de": "Mathematik (Akk.)",
+       "hinweis": "Das Fach steht im Dativ."
+      },
+      {
+       "text": "матема́тика",
+       "de": "die Mathematik",
+       "hinweis": "Das wäre das Subjekt."
+      }
+     ]
+    },
+    {
+     "text": "Де́ти у́чатся ….",
+     "de": "Die Kinder lernen Lesen und Schreiben.",
+     "richtig": {
+      "text": "гра́моте",
+      "erkl": "учи́ться чему́: Dativ.",
+      "de": "Die Kinder lernen Lesen und Schreiben."
+     },
+     "falsch": [
+      {
+       "text": "гра́моту",
+       "de": "das Lesen und Schreiben (Akk.)",
+       "hinweis": "учи́ться verlangt den Dativ."
+      },
+      {
+       "text": "гра́мотой",
+       "de": "durch das Lesen",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ]
+    },
+    {
+     "text": "Мо́жно реши́ть с ….",
+     "de": "Man kann es mit Hilfe lösen.",
+     "richtig": {
+      "text": "по́мощью",
+      "erkl": "с + Instrumental; по́мощь → по́мощью.",
+      "de": "Man kann es mit Hilfe lösen."
+     },
+     "falsch": [
+      {
+       "text": "по́мощь",
+       "de": "die Hilfe",
+       "hinweis": "Nach с steht der Instrumental."
+      },
+      {
+       "text": "по́мощи",
+       "de": "der Hilfe",
+       "hinweis": "Das ist der Genitiv/Dativ."
+      }
+     ]
+    },
+    {
+     "text": "Он даёт ….",
+     "de": "Er gibt einen Hinweis.",
+     "richtig": {
+      "text": "подска́зку",
+      "erkl": "что? Akkusativ.",
+      "de": "Er gibt einen Hinweis."
+     },
+     "falsch": [
+      {
+       "text": "подска́зка",
+       "de": "ein Hinweis",
+       "hinweis": "Das Objekt braucht den Akkusativ."
+      },
+      {
+       "text": "подска́зкой",
+       "de": "mit Hinweis",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ]
+    },
+    {
+     "text": "Похвала́ за ….",
+     "de": "Lob für die Anstrengung.",
+     "richtig": {
+      "text": "уси́лие",
+      "erkl": "за + Akkusativ.",
+      "de": "Lob für die Anstrengung."
+     },
+     "falsch": [
+      {
+       "text": "уси́лия",
+       "de": "der Anstrengung",
+       "hinweis": "за verlangt hier den Akkusativ (Einzahl: уси́лие)."
+      },
+      {
+       "text": "уси́лием",
+       "de": "mit Anstrengung",
+       "hinweis": "за + Instrumental hieße „hinter“."
+      }
+     ]
+    },
+    {
+     "text": "Вме́сто ….",
+     "de": "Anstelle des Schülers.",
+     "richtig": {
+      "text": "ученика́",
+      "erkl": "вме́сто + Genitiv.",
+      "de": "Anstelle des Schülers."
+     },
+     "falsch": [
+      {
+       "text": "учени́к",
+       "de": "der Schüler",
+       "hinweis": "Nach вме́сто steht der Genitiv."
+      },
+      {
+       "text": "ученику́",
+       "de": "dem Schüler",
+       "hinweis": "Das ist der Dativ."
+      }
+     ]
+    }
+   ],
+   "gruppe": "Einführung"
+  },
+  {
+   "id": "psy_j",
+   "titel": "Als was arbeitet er?",
+   "zeichen": "🔧",
+   "art": "luecke",
+   "runde": 6,
+   "regel": "<p><b>рабо́тать кем?</b> Instrumental: рабо́тать <b>инжене́ром</b>. <b>руководи́тель чего́</b> (Genitiv), <b>руководи́ть чем</b> (Instrumental).</p>",
+   "aufgaben": [
+    {
+     "text": "Он рабо́тает ….",
+     "de": "Er arbeitet als Ingenieur.",
+     "richtig": {
+      "text": "инжене́ром",
+      "erkl": "рабо́тать кем: Instrumental.",
+      "de": "Er arbeitet als Ingenieur."
+     },
+     "falsch": [
+      {
+       "text": "инжене́р",
+       "de": "Ingenieur",
+       "hinweis": "Beruf nach рабо́тать: Instrumental."
+      },
+      {
+       "text": "инжене́ра",
+       "de": "des Ingenieurs",
+       "hinweis": "Das ist der Genitiv."
+      }
+     ]
+    },
+    {
+     "text": "Га́стев руководи́л ….",
+     "de": "Gastew leitete das Institut.",
+     "richtig": {
+      "text": "институ́том",
+      "erkl": "руководи́ть чем: Instrumental.",
+      "de": "Gastew leitete das Institut."
+     },
+     "falsch": [
+      {
+       "text": "институ́т",
+       "de": "das Institut",
+       "hinweis": "руководи́ть verlangt den Instrumental."
+      },
+      {
+       "text": "институ́та",
+       "de": "des Instituts",
+       "hinweis": "Genitiv passt nach руководи́тель, nicht nach руководи́ть."
+      }
+     ]
+    },
+    {
+     "text": "За рабо́чими ….",
+     "de": "Man beobachtet die Arbeiter.",
+     "richtig": {
+      "text": "наблюда́ют",
+      "erkl": "Unbestimmtes „man“: 3. Person Mehrzahl.",
+      "de": "Man beobachtet die Arbeiter."
+     },
+     "falsch": [
+      {
+       "text": "наблюда́ет",
+       "de": "er beobachtet",
+       "hinweis": "Ohne Subjekt steht die Mehrzahl."
+      },
+      {
+       "text": "наблюда́ть",
+       "de": "beobachten",
+       "hinweis": "Der Infinitiv bildet keinen Satz."
+      }
+     ]
+    },
+    {
+     "text": "Меня́ли свет и ….",
+     "de": "Man änderte Licht und Pausen.",
+     "richtig": {
+      "text": "переры́вы",
+      "erkl": "что? Akkusativ Mehrzahl.",
+      "de": "Man änderte Licht und Pausen."
+     },
+     "falsch": [
+      {
+       "text": "переры́вах",
+       "de": "in den Pausen",
+       "hinweis": "Das ist der Präpositiv."
+      },
+      {
+       "text": "переры́вов",
+       "de": "der Pausen",
+       "hinweis": "Das ist der Genitiv."
+      }
+     ]
+    },
+    {
+     "text": "Э́то институ́т ….",
+     "de": "Das ist ein Institut der Arbeit.",
+     "richtig": {
+      "text": "труда́",
+      "erkl": "чего́? Genitiv.",
+      "de": "Das ist ein Institut der Arbeit."
+     },
+     "falsch": [
+      {
+       "text": "труд",
+       "de": "die Arbeit",
+       "hinweis": "Wessen? Genitiv."
+      },
+      {
+       "text": "тру́ду",
+       "de": "der Arbeit (Dativ)",
+       "hinweis": "Gefragt ist der Genitiv."
+      }
+     ]
+    },
+    {
+     "text": "На́до относи́ться к э́тому ….",
+     "de": "Man sollte das mit Vorsicht betrachten.",
+     "richtig": {
+      "text": "осторо́жно",
+      "erkl": "Adverb auf -о.",
+      "de": "Man sollte das mit Vorsicht betrachten."
+     },
+     "falsch": [
+      {
+       "text": "осторо́жный",
+       "de": "vorsichtiger",
+       "hinweis": "Ein Adjektiv beschreibt ein Nomen."
+      },
+      {
+       "text": "осторо́жность",
+       "de": "Vorsicht",
+       "hinweis": "Das ist ein Nomen."
+      }
+     ]
+    }
+   ],
+   "gruppe": "Einführung"
+  },
+  {
+   "id": "psy_s4",
+   "titel": "Allein oder mit Hilfe?",
+   "zeichen": "🤝",
+   "art": "luecke",
+   "runde": 7,
+   "regel": "<p><b>с по́мощью</b> + Genitiv: с по́мощью учи́теля = mit Hilfe des Lehrers. <b>сам, сама́, са́ми</b> = selbst, allein. <b>мо́жет</b> = kann (gerade), <b>уме́ет</b> = hat gelernt zu …</p>",
+   "aufgaben": [
+    {
+     "text": "Ма́льчик реша́ет зада́чу с по́мощью ….",
+     "de": "Der Junge löst die Aufgabe mit Hilfe der Lehrerin.",
+     "richtig": {
+      "text": "учи́тельницы",
+      "erkl": "с по́мощью + Genitiv: Hilfe wessen? учи́тельница → учи́тельницы.",
+      "de": "Der Junge löst die Aufgabe mit Hilfe der Lehrerin."
+     },
+     "falsch": [
+      {
+       "text": "учи́тельница",
+       "de": "die Lehrerin",
+       "hinweis": "Nach с по́мощью steht der Genitiv: Hilfe wessen?"
+      },
+      {
+       "text": "учи́тельницу",
+       "de": "die Lehrerin (Akk.)",
+       "hinweis": "Akkusativ fragt „wen?“; hier: Hilfe wessen? Genitiv."
+      }
+     ]
+    },
+    {
+     "text": "Сего́дня де́вочке помога́ют, а за́втра она́ сде́лает э́то ….",
+     "de": "Heute hilft man dem Mädchen, morgen macht sie es allein.",
+     "richtig": {
+      "text": "сама́",
+      "erkl": "сам richtet sich nach der Person: она́ → сама́.",
+      "de": "Heute hilft man dem Mädchen, morgen macht sie es allein."
+     },
+     "falsch": [
+      {
+       "text": "сам",
+       "de": "selbst (männlich)",
+       "hinweis": "сам steht bei он. Bei она́ heißt es сама́."
+      },
+      {
+       "text": "са́ми",
+       "de": "selbst (Mehrzahl)",
+       "hinweis": "Mehrzahl; hier ist es ein Mädchen."
+      }
+     ]
+    },
+    {
+     "text": "Учи́тель помога́ет ….",
+     "de": "Der Lehrer hilft dem Schüler.",
+     "richtig": {
+      "text": "ученику́",
+      "erkl": "помога́ть кому́? Dativ: учени́к → ученику́.",
+      "de": "Der Lehrer hilft dem Schüler."
+     },
+     "falsch": [
+      {
+       "text": "ученика́",
+       "de": "des Schülers",
+       "hinweis": "помога́ть verlangt den Dativ: wem?"
+      },
+      {
+       "text": "учени́к",
+       "de": "der Schüler",
+       "hinweis": "Nominativ wäre der, der hilft."
+      }
+     ]
+    },
+    {
+     "text": "Обуче́ние должно́ идти́ впереди́ ….",
+     "de": "Der Unterricht soll der Entwicklung vorausgehen.",
+     "richtig": {
+      "text": "разви́тия",
+      "erkl": "впереди́ + Genitiv: разви́тие → разви́тия.",
+      "de": "Der Unterricht soll der Entwicklung vorausgehen."
+     },
+     "falsch": [
+      {
+       "text": "разви́тие",
+       "de": "die Entwicklung",
+       "hinweis": "впереди́ verlangt den Genitiv."
+      },
+      {
+       "text": "разви́тием",
+       "de": "mit der Entwicklung",
+       "hinweis": "Instrumental passt nach впереди́ nicht."
+      }
+     ]
+    },
+    {
+     "text": "Оди́н ребёнок реша́ет зада́чи для двенадцатиле́тних, а … – то́лько для девятиле́тних.",
+     "de": "Das eine Kind löst Aufgaben für Zwölfjährige, das andere nur für Neunjährige.",
+     "richtig": {
+      "text": "друго́й",
+      "erkl": "оди́н …, друго́й … = der eine …, der andere …",
+      "de": "Das eine Kind löst Aufgaben für Zwölfjährige, das andere nur für Neunjährige."
+     },
+     "falsch": [
+      {
+       "text": "друга́я",
+       "de": "die andere",
+       "hinweis": "ребёнок ist männlich: друго́й."
+      },
+      {
+       "text": "други́е",
+       "de": "die anderen",
+       "hinweis": "Es geht um ein Kind: Einzahl."
+      }
+     ]
+    },
+    {
+     "text": "Он назва́л э́ту ра́зницу … ближа́йшего разви́тия.",
+     "de": "Er nannte diesen Unterschied die Zone der nächsten Entwicklung.",
+     "richtig": {
+      "text": "зо́ной",
+      "erkl": "назва́ть что чем: Das neue Wort steht im Instrumental: зо́на → зо́ной.",
+      "de": "Er nannte diesen Unterschied die Zone der nächsten Entwicklung."
+     },
+     "falsch": [
+      {
+       "text": "зо́на",
+       "de": "die Zone",
+       "hinweis": "Nach назва́ть steht der Name im Instrumental."
+      },
+      {
+       "text": "зо́ну",
+       "de": "die Zone (Akk.)",
+       "hinweis": "Der Akkusativ ist schon vergeben: ра́зницу. Der Name steht im Instrumental."
+      }
+     ]
+    },
+    {
+     "text": "Его́ рабо́ты до́лго почти́ не ….",
+     "de": "Seine Werke wurden lange fast nicht gedruckt.",
+     "richtig": {
+      "text": "печа́тали",
+      "erkl": "3. Person Mehrzahl ohne они́ = „man“.",
+      "de": "Seine Werke wurden lange fast nicht gedruckt."
+     },
+     "falsch": [
+      {
+       "text": "печа́тал",
+       "de": "er druckte",
+       "hinweis": "Ohne Subjekt steht für „man“ die Mehrzahl."
+      },
+      {
+       "text": "печа́тает",
+       "de": "er druckt",
+       "hinweis": "Vergangenheit und Mehrzahl: печа́тали."
+      }
+     ]
+    }
+   ],
+   "gruppe": "Russische Beiträge"
+  },
+  {
+   "id": "psy_s5",
+   "titel": "Sätze über die Reise",
+   "zeichen": "🧩",
+   "art": "bauen",
+   "runde": 6,
+   "regel": "<p>Lege die Sätze aus den Wörtern. <b>кото́рый</b> = der, welcher: Лю́ди, <b>кото́рые</b> учи́лись … Die Frage <b>пра́вильно ли …?</b> = ob es richtig ist.</p>",
+   "aufgaben": [
+    {
+     "ru": "Он пое́хал в Узбекиста́н.",
+     "de": "Er reiste nach Usbekistan.",
+     "dazu": [
+      "Узбекиста́не"
+     ],
+     "erkl": "в + Akkusativ, denn wohin?"
+    },
+    {
+     "ru": "Я там не́ был.",
+     "de": "Ich war nicht dort.",
+     "dazu": [
+      "туда́"
+     ],
+     "erkl": "там – wo? Bei быть in der Vergangenheit: не́ был (Betonung auf не)."
+    },
+    {
+     "ru": "Они́ доверя́ли своему́ о́пыту.",
+     "de": "Sie vertrauten ihrer Erfahrung.",
+     "dazu": [
+      "о́пыт"
+     ],
+     "erkl": "доверя́ть + Dativ: своему́ о́пыту."
+    },
+    {
+     "ru": "Како́го цве́та там медве́ди?",
+     "de": "Welche Farbe haben dort die Bären?",
+     "dazu": [
+      "Како́й"
+     ],
+     "erkl": "Nach der Farbe fragt man im Genitiv: како́го цве́та?"
+    },
+    {
+     "ru": "Он написа́л о нём ма́ленькую кни́жку.",
+     "de": "Er schrieb ein kleines Buch über ihn.",
+     "dazu": [
+      "него́"
+     ],
+     "erkl": "о + Präpositiv: о нём. кни́жку – Akkusativ, denn was?"
+    },
+    {
+     "ru": "Он по́мнил дли́нные ряды́ слов и цифр.",
+     "de": "Er behielt lange Wort- und Zahlenreihen.",
+     "dazu": [
+      "слова́"
+     ],
+     "erkl": "ряды́ wessen? Genitiv Mehrzahl: слов, цифр."
+    }
+   ],
+   "gruppe": "Russische Beiträge"
+  },
+  {
+   "id": "psy_s6",
+   "titel": "Wozu? что́бы",
+   "zeichen": "🎯",
+   "art": "bauen",
+   "runde": 5,
+   "regel": "<p><b>что́бы</b> = damit, um zu. Bei gleichem Subjekt mit Infinitiv (<b>что́бы пойма́ть</b>), bei anderem Subjekt mit der Vergangenheitsform (<b>что́бы он побежа́л</b>).</p>",
+   "aufgaben": [
+    {
+     "ru": "Он пуга́ет зве́ря, что́бы он побежа́л.",
+     "de": "Er scheucht das Wild auf, damit es läuft.",
+     "dazu": [
+      "бежи́т"
+     ],
+     "erkl": "Anderes Subjekt nach что́бы: Vergangenheitsform побежа́л."
+    },
+    {
+     "ru": "Лю́ди охо́тятся, что́бы получи́ть мя́со.",
+     "de": "Die Menschen jagen, um Fleisch zu bekommen.",
+     "dazu": [
+      "получи́ли"
+     ],
+     "erkl": "Gleiches Subjekt: что́бы + Infinitiv."
+    },
+    {
+     "ru": "Моти́в и цель мо́гут не совпада́ть.",
+     "de": "Motiv und Ziel können auseinanderfallen.",
+     "dazu": [
+      "совпада́ют"
+     ],
+     "erkl": "мо́гут + Infinitiv."
+    },
+    {
+     "ru": "Лео́нтьев был ученико́м Выго́тского.",
+     "de": "Leontjew war ein Schüler Wygotskis.",
+     "dazu": [
+      "учени́к"
+     ],
+     "erkl": "был + Instrumental: ученико́м."
+    },
+    {
+     "ru": "Зве́ря ло́вят други́е.",
+     "de": "Das Wild fangen die anderen.",
+     "dazu": [
+      "зверь"
+     ],
+     "erkl": "Belebtes männliches Nomen im Akkusativ: зве́ря."
+    }
+   ],
+   "gruppe": "Russische Beiträge"
+  },
+  {
+   "id": "psy_s7",
+   "titel": "Man tat es: сня́ли",
+   "zeichen": "🗂️",
+   "art": "luecke",
+   "runde": 6,
+   "regel": "<p>Ohne Subjekt in der 3. Person Mehrzahl = „man“: Его́ <b>сня́ли</b> (man enthob ihn). Die Person steht im Akkusativ.</p>",
+   "aufgaben": [
+    {
+     "text": "Рубинште́йна … с до́лжности.",
+     "de": "Rubinstein wurde seines Amtes enthoben.",
+     "richtig": {
+      "text": "сня́ли",
+      "erkl": "Unbestimmtes „man“: 3. Person Mehrzahl.",
+      "de": "Rubinstein wurde seines Amtes enthoben."
+     },
+     "falsch": [
+      {
+       "text": "снял",
+       "de": "er nahm ab",
+       "hinweis": "Dann wäre Rubinstein selbst der Handelnde."
+      },
+      {
+       "text": "сня́тый",
+       "de": "abgenommen",
+       "hinweis": "Ein Partizip allein bildet keinen Satz."
+      }
+     ]
+    },
+    {
+     "text": "… сня́ли с до́лжности.",
+     "de": "Man enthob ihn des Amtes.",
+     "richtig": {
+      "text": "Его́",
+      "erkl": "Wen? Akkusativ.",
+      "de": "Man enthob ihn des Amtes."
+     },
+     "falsch": [
+      {
+       "text": "Он",
+       "de": "er",
+       "hinweis": "он wäre Subjekt; hier ist „man“ das Subjekt."
+      },
+      {
+       "text": "Ему́",
+       "de": "ihm",
+       "hinweis": "снять кого́: Akkusativ."
+      }
+     ]
+    },
+    {
+     "text": "Он получи́л пре́мию за ….",
+     "de": "Er erhielt den Preis für das Buch.",
+     "richtig": {
+      "text": "кни́гу",
+      "erkl": "за + Akkusativ: wofür?",
+      "de": "Er erhielt den Preis für das Buch."
+     },
+     "falsch": [
+      {
+       "text": "кни́ге",
+       "de": "dem Buch",
+       "hinweis": "за verlangt hier den Akkusativ."
+      },
+      {
+       "text": "кни́гой",
+       "de": "mit dem Buch",
+       "hinweis": "за кни́гой hieße „nach dem Buch / hinter dem Buch“."
+      }
+     ]
+    },
+    {
+     "text": "Кампа́ния про́тив «….»",
+     "de": "Die Kampagne gegen „Kosmopoliten“.",
+     "richtig": {
+      "text": "космополи́тов",
+      "erkl": "про́тив + Genitiv.",
+      "de": "Die Kampagne gegen „Kosmopoliten“."
+     },
+     "falsch": [
+      {
+       "text": "космополи́ты",
+       "de": "Kosmopoliten",
+       "hinweis": "Nach про́тив steht der Genitiv."
+      },
+      {
+       "text": "космополи́там",
+       "de": "den Kosmopoliten",
+       "hinweis": "Das ist der Dativ."
+      }
+     ]
+    },
+    {
+     "text": "Созна́ние формиру́ется в ….",
+     "de": "Das Bewusstsein bildet sich in der Tätigkeit.",
+     "richtig": {
+      "text": "де́ятельности",
+      "erkl": "в + Präpositiv; weibliche Wörter auf -ь: -и.",
+      "de": "Das Bewusstsein bildet sich in der Tätigkeit."
+     },
+     "falsch": [
+      {
+       "text": "де́ятельность",
+       "de": "die Tätigkeit",
+       "hinweis": "Wo? Präpositiv."
+      },
+      {
+       "text": "де́ятельностью",
+       "de": "durch die Tätigkeit",
+       "hinweis": "в + Instrumental gibt es nicht."
+      }
+     ]
+    },
+    {
+     "text": "В конце́ … годо́в.",
+     "de": "Ende der vierziger Jahre.",
+     "richtig": {
+      "text": "сороковы́х",
+      "erkl": "Genitiv Mehrzahl: сороковы́х годо́в.",
+      "de": "Ende der vierziger Jahre."
+     },
+     "falsch": [
+      {
+       "text": "сороковы́е",
+       "de": "die vierziger",
+       "hinweis": "Nach в конце́ steht der Genitiv."
+      },
+      {
+       "text": "со́рок",
+       "de": "vierzig",
+       "hinweis": "со́рок ist die Grundzahl; für ein Jahrzehnt steht die Ordnungszahl."
+      }
+     ]
+    }
+   ],
+   "gruppe": "Russische Beiträge"
+  },
+  {
+   "id": "psy_s9",
+   "titel": "Zuerst – dann – zuletzt",
+   "zeichen": "🔢",
+   "art": "paare",
+   "runde": 4,
+   "regel": "<p><b>снача́ла</b> zuerst, <b>пото́м</b> dann, <b>наконе́ц</b> schließlich. <b>вслух</b> laut, <b>про себя́</b> leise für sich, <b>в уме́</b> im Kopf.</p>",
+   "aufgaben": [
+    {
+     "titel": "Wie man spricht und rechnet",
+     "paare": [
+      [
+       "вслух",
+       "laut hörbar"
+      ],
+      [
+       "про себя́",
+       "leise für sich"
+      ],
+      [
+       "в уме́",
+       "im Kopf"
+      ],
+      [
+       "на ку́биках",
+       "an Würfeln"
+      ],
+      [
+       "шаг за ша́гом",
+       "Schritt für Schritt"
+      ]
+     ]
+    },
+    {
+     "titel": "Die Reihenfolge",
+     "paare": [
+      [
+       "снача́ла",
+       "zuerst"
+      ],
+      [
+       "пото́м",
+       "dann"
+      ],
+      [
+       "наконе́ц",
+       "schließlich"
+      ],
+      [
+       "уже́",
+       "schon"
+      ],
+      [
+       "бы́стро",
+       "schnell"
+      ]
+     ]
+    }
+   ],
+   "gruppe": "Russische Beiträge"
+  },
+  {
+   "id": "psy_s10",
+   "titel": "Womit lernt man?",
+   "zeichen": "🎲",
+   "art": "luecke",
+   "runde": 6,
+   "regel": "<p><b>станови́ться чем</b> (Instrumental), <b>управля́ть чем</b> (Instrumental), <b>учи́ться</b> + Infinitiv.</p>",
+   "aufgaben": [
+    {
+     "text": "Веду́щей де́ятельностью стано́вится ….",
+     "de": "Das Lernen wird zur führenden Tätigkeit.",
+     "richtig": {
+      "text": "учёба",
+      "erkl": "Das Subjekt steht im Nominativ, die neue Rolle im Instrumental (веду́щей де́ятельностью).",
+      "de": "Das Lernen wird zur führenden Tätigkeit."
+     },
+     "falsch": [
+      {
+       "text": "учёбой",
+       "de": "durch Lernen",
+       "hinweis": "Dann gäbe es zwei Instrumentale und kein Subjekt."
+      },
+      {
+       "text": "учёбу",
+       "de": "das Lernen (Akk.)",
+       "hinweis": "стано́вится braucht ein Subjekt im Nominativ."
+      }
+     ]
+    },
+    {
+     "text": "Он у́чится управля́ть ….",
+     "de": "Er lernt, sich selbst zu steuern.",
+     "richtig": {
+      "text": "собо́й",
+      "erkl": "управля́ть + Instrumental.",
+      "de": "Er lernt, sich selbst zu steuern."
+     },
+     "falsch": [
+      {
+       "text": "себя́",
+       "de": "sich (Akk.)",
+       "hinweis": "управля́ть verlangt den Instrumental."
+      },
+      {
+       "text": "себе́",
+       "de": "sich (Dativ)",
+       "hinweis": "Das ist der Dativ."
+      }
+     ]
+    },
+    {
+     "text": "Ребёнок берёт на себя́ ….",
+     "de": "Das Kind übernimmt eine Rolle.",
+     "richtig": {
+      "text": "роль",
+      "erkl": "что? Akkusativ; роль ist weiblich auf -ь und bleibt gleich.",
+      "de": "Das Kind übernimmt eine Rolle."
+     },
+     "falsch": [
+      {
+       "text": "ро́ли",
+       "de": "der Rolle",
+       "hinweis": "Wen/was? Akkusativ."
+      },
+      {
+       "text": "ро́лью",
+       "de": "mit der Rolle",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ]
+    },
+    {
+     "text": "Он де́йствует по … э́той ро́ли.",
+     "de": "Er handelt nach den Regeln dieser Rolle.",
+     "richtig": {
+      "text": "пра́вилам",
+      "erkl": "по + Dativ Mehrzahl: -ам.",
+      "de": "Er handelt nach den Regeln dieser Rolle."
+     },
+     "falsch": [
+      {
+       "text": "пра́вила",
+       "de": "Regeln",
+       "hinweis": "Nach по steht hier der Dativ."
+      },
+      {
+       "text": "пра́вил",
+       "de": "der Regeln",
+       "hinweis": "Das ist der Genitiv."
+      }
+     ]
+    },
+    {
+     "text": "У дошко́льника э́то ….",
+     "de": "Beim Vorschulkind ist es das Spiel.",
+     "richtig": {
+      "text": "игра́",
+      "erkl": "Nominativ nach э́то.",
+      "de": "Beim Vorschulkind ist es das Spiel."
+     },
+     "falsch": [
+      {
+       "text": "игру́",
+       "de": "das Spiel (Akk.)",
+       "hinweis": "Nach э́то steht der Nominativ."
+      },
+      {
+       "text": "игро́й",
+       "de": "durch Spiel",
+       "hinweis": "э́то игра́ braucht den Nominativ."
+      }
+     ]
+    },
+    {
+     "text": "В ка́ждом … есть веду́щая де́ятельность.",
+     "de": "In jedem Alter gibt es eine führende Tätigkeit.",
+     "richtig": {
+      "text": "во́зрасте",
+      "erkl": "в + Präpositiv.",
+      "de": "In jedem Alter gibt es eine führende Tätigkeit."
+     },
+     "falsch": [
+      {
+       "text": "во́зраст",
+       "de": "Alter",
+       "hinweis": "Wo/wann? Präpositiv."
+      },
+      {
+       "text": "во́зраста",
+       "de": "des Alters",
+       "hinweis": "Das ist der Genitiv."
+      }
+     ]
+    }
+   ],
+   "gruppe": "Russische Beiträge"
+  }
+ ]
+}

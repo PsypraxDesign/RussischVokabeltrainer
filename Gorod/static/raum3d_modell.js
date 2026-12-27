@@ -133,6 +133,27 @@ export function stelleAuf(k, daten, geteilt = {}) {
     };
 }
 
+// Ein Stück des fertigen Modells beweglich machen (Schlagbaum): alle Dreiecke im Quader [x1,y1,z1,x2,y2,z2] kommen aus der Gruppe heraus
+// in eine neue, die sich um `angel` [x,y,z] dreht. Das gebackene Licht bleibt am Stück. Gibt die Gruppe zurück (rotation setzen, k.fordere).
+export function loese(k, gruppe, quader, angel) {
+    const { THREE } = k, p = new THREE.Vector3(), box = k.quader(...quader), g = new THREE.Group(), innen = new THREE.Group();
+    gruppe.updateMatrix();
+    g.position.fromArray(angel); g.userData.einzeln = true; g.add(innen);
+    innen.position.copy(gruppe.position).sub(g.position); innen.scale.copy(gruppe.scale);
+    gruppe.children.forEach(n => {
+        const pos = n.geometry.attributes.position, idx = n.geometry.index.array, drin = [], rest = [];
+        const in_ = (i) => box.containsPoint(p.fromBufferAttribute(pos, i).applyMatrix4(gruppe.matrix));
+        for (let i = 0; i < idx.length; i += 3) (in_(idx[i]) && in_(idx[i + 1]) && in_(idx[i + 2]) ? drin : rest).push(idx[i], idx[i + 1], idx[i + 2]);
+        if (!drin.length) return;
+        const geo = new THREE.BufferGeometry();
+        Object.entries(n.geometry.attributes).forEach(([name, a]) => geo.setAttribute(name, a));
+        geo.setIndex(drin); n.geometry.setIndex(rest);
+        const m = new THREE.Mesh(geo, n.material); m.name = n.name; m.frustumCulled = false; innen.add(m); k.entsorge(geo);
+    });
+    k.szene.add(g);
+    return g;
+}
+
 // Dasselbe Modell viele Male (Metro: ein Joch → Station, ein Abschnitt → Zug): neue Gruppe mit einem Zeichenaufruf je Material.
 // lagen = [Matrix4 …] in Weltmaß; die Vorlage selbst nimmt man danach aus dem Raum. netz.setzeLagen(lagen) ändert sie später.
 export function reihe(k, vorlage, lagen, hoechstens = lagen.length) {

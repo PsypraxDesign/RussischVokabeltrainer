@@ -1,10 +1,10 @@
 # Город — Russisch lernen in einer Stadtsimulation
 
 Plan (Claude-Doc): https://claude.ai/artifact/HqsuTV5UJEyAuCahCwgMrF
-Stand 23.12.2026: Gebäude cafe, dom (Villa), vysotka (seit 31.10. als Lomonossow-Universität, „университе́т“;
+Stand 27.12.2026: Gebäude cafe, dom (Villa), vysotka (seit 31.10. als Lomonossow-Universität, „университе́т“;
 seit 26.12. innen Foyer, Hörsaal, Aufzug), aeroport (Flughafen), vokzal (Bahnhof), supermarket (Supermarkt), shkola (Schule),
 zhenskaya (Damenmode im GUM), muzhskaya (Herrenmode im GUM; 31.10. von zwei Agenten gebaut), kukhnya (Küche, 19.12.),
-vannaya (Bad mit Morgenroutine, 21.12.), gostinaya (Wohnzimmer mit Fernseher, 22.12.), poezd (Zug von innen, 12.12.), mavzoley (Mausoleum mit Kino, 19.12.).
+vannaya (Bad mit Morgenroutine, 21.12.), gostinaya (Wohnzimmer mit Fernseher, 22.12.), poezd (Zug von innen, 12.12.), mavzoley (Mausoleum mit Kino, 19.12.); seit 27.12. dazu 50 Orte im Haus-Muster (unten), zuletzt prichal (Pier) und das Verhör `dopros` am Kontrollposten.
 
 @../../PSYCHO_TEST_PROGRAMMIERUNG/_shared/frontend-design.md
 
@@ -131,6 +131,16 @@ vannaya (Bad mit Morgenroutine, 21.12.), gostinaya (Wohnzimmer mit Fernseher, 22
   Aufzug. In der Stufe „Aufzug“ steht man in der Kabine, die Tür geht auf der jeweiligen Etage auf (`aktion('aufzug' | 'etage' | 'tuer' | 'anzeige')`; ohne 3D weiter das gezeichnete Hochhaus).
   22 Wörter, 36 Drumherum, Etagen, Klickflächen, Figuren in `werkzeuge/universitet/*.py` → `python -X utf8 werkzeuge/universitet_inhalt.py`. Godot wurde geprüft und verworfen
   (gleiches Bild, 2–4-mal langsamer, 38 MB): neue Räume bleiben bei three.js.
+  Seit 27.12. **29 Räume nach einem gemeinsamen Muster** (Inhalt `werkzeuge/haus/<raum>.py`, Raum `werkzeuge/haus_blender/<raum>.py`, Vertrag und Befehle `werkzeuge/haus_blender/LIESMICH.md`, App-Seite `static/raum3d_zimmer.js`):
+  **Wohnhaus** (Knöpfe im Wohnhaus): prikhozhaya, stolovaya, spalnya, detskaya, kabinet, sportzal, zimniy_sad, masterskaya, cherdak, podval, sauna, garazh, sad. **Kreml**: kreml (Kathedralenplatz), dvorets, pressa; **Basilius**: khram, khram_vnutri.
+  **Kitai-Gorod**: poliklinika, zubnoy, neotlozhka, politsiya, Hotel gostinitsa, nomer, restoran_gost. **Im GUM**: knizhny, zoomagazin mit akvariumy, bank. Jeder Raum hat neben Entdecken und Hören die Stufen **Geschichten** (`istoriya`, `geschichte.js`),
+  **Aufträge** (`zadaniya`) und **Übungen** (`uprazhneniya`, `uebung.js`). Erzeugen: `python -X utf8 werkzeuge/haus_inhalt.py [<raum>]`; endgültiges Licht nur mit `node werkzeuge/haus_backen.js <raum>`.
+  **Pressesaal:** nur belegte Aussagen mit Datum und Quelle (`werkzeuge/haus_blender/kreml_quellen.md`); keine Figur, kein Bild, keine Stimme realer heutiger Politiker, nichts erfinden.
+  Ebenfalls seit 27.12. nach demselben Muster **20 weitere Orte** (Türen, Sonderstufen: `MODULE.md`): **St. Petersburg** (Anreise: Stufe `poezdka` im Zug → nevskiy, von dort ermitazh, koshki, russkiy_muzey, krepost,
+  dostoevskiy, yusupov, kronshtadt, kinoatelye), **Bolschoi** (bolshoi, bolshoi_zal mit Stufe `spektakl`; Metro ab Universität), **Borodino** (borodino, borodino_muzey, ab Bahnhof), **Tankstelle** (zapravka; Autofahrt `avto` ab Garage),
+  **Murmansk** (kpp, podlodka; Zug „Arktika“, dann Geländewagen), **Psychologische Fakultät** (psikhfak, psikhlab, psikhseminar, psikhkab; Aufzug der Universität). Quellen: `werkzeuge/{petersburg,bolschoi,borodino,murmansk,psychologie}/`.
+  Strawinsky und Schostakowitsch sind geschützt (bis Ende 2041 bzw. 2045): nur eingebettete offizielle Videos, nie nachspielen. Raum abnehmen: `node werkzeuge/haus_abnahme.js <raum,raum> <ordner>` (Bildtafel, ansehen).
+  Großes (Fassade, Bühne) braucht in `RAUM` einen festen Aussichtspunkt `ansicht`, sonst führt der Wegweiser zu dicht davor.
 - Start: `start_gorod.bat` (App-Fenster per `--app`).
 
 ## Regeln

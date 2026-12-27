@@ -1,0 +1,58 @@
+{
+  "titel": {
+    "ru": "Прихо́жая",
+    "de": "Flur"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в прихо́жую.",
+  "satz_hin_de": "Ich gehe in den Flur.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Hilf im Flur"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🧥",
+      "text": "Die Schuhe werden geputzt …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "dom",
+      "zeichen": "🏠",
+      "ru": "В дом",
+      "de": "alle Zimmer"
+    },
+    {
+      "id": "stolovaya",
+      "zeichen": "🍽️",
+      "ru": "В столо́вую",
+      "de": "Esszimmer"
+    },
+    {
+      "id": "kukhnya",
+      "zeichen": "🍲",
+      "ru": "На ку́хню",
+      "de": "Küche"
+    },
+    {
+      "id": "gostinaya",
+      "zeichen": "📺",
+      "ru": "В гости́ную",
+      "de": "Wohnzimmer"
+    }
+  ],
+  "farbe": "#8a9a72",
+  "breite": 250
+}

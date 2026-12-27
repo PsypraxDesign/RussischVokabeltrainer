@@ -330,7 +330,9 @@ def laeufer(mat, x1, z1, x2, z2, y=0.0, dicke=0.008, kachel_laengs=0.6):
 def vorhang(mat, x1, x2, y1, y2, z, tiefe=0.03, falten=4, gerafft=0.0, zu=0, ebene='x'):
     """Vorhang mit Falten in der Ebene x (an der Nord-/Südwand) oder 'z' (dann sind x1, x2 z-Werte und z der x-Wert).
     gerafft 0 … 0.7 = etwas unter halber Höhe zusammengebunden; zu = −1 zur kleineren, +1 zur größeren Kante, 0 zur Mitte.
-    Das Material braucht doppel=True."""
+    Das Material braucht doppel=True; einseitige Stoffe bekommen dafür von selbst eine beidseitige Fassung."""
+    if not MAT[mat]['doppel']:
+        MAT.setdefault(mat + '_beids', {**MAT[mat], 'doppel': True}); mat += '_beids'
     bm = bmesh.new()
     nu, nv = falten * 8, 12 if gerafft else 4
     gitter = []

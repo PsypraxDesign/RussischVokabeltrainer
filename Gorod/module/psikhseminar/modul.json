@@ -1,0 +1,41 @@
+{
+  "titel": {
+    "ru": "Семина́рская",
+    "de": "Seminarraum"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в семина́рскую.",
+  "satz_hin_de": "Ich gehe in den Seminarraum.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Beim Seminar helfen",
+    "istoriya": "Lektionen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🧩",
+      "text": "Die Stühle werden in den Kreis gestellt …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "psikhfak",
+      "zeichen": "🧠",
+      "ru": "На психологи́ческий факульте́т",
+      "de": "Psychologische Fakultät: Galerie und Bibliothek"
+    }
+  ],
+  "farbe": "#2f6f73",
+  "breite": 250
+}

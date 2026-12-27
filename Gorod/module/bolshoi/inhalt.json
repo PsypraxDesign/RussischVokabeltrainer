@@ -1,0 +1,1936 @@
+{
+ "entdecken_hinweis": "Schau dich im Foyer um. Tippe alles an: Jedes Ding hat einen Namen. Durch die Türen an der Treppe geht es in den Saal.",
+ "woerter": [
+  {
+   "id": "kassa",
+   "ru": "ка́сса",
+   "de": "die Theaterkasse",
+   "genus": "f",
+   "hotspot": "hs-kassa",
+   "satz": "Биле́ты продаю́т в ка́ссе.",
+   "satz_de": "Die Karten werden an der Kasse verkauft.",
+   "hinweis": "в ка́ссе – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "kassir",
+   "ru": "касси́р",
+   "de": "die Kassiererin",
+   "genus": "f",
+   "hotspot": "hs-kassir",
+   "satz": "Касси́р даёт мне сда́чу.",
+   "satz_de": "Die Kassiererin gibt mir das Wechselgeld.",
+   "hinweis": "касси́р hat keine eigene weibliche Form im Standard; мне – Dativ, denn wem?"
+  },
+  {
+   "id": "bilet",
+   "ru": "биле́т",
+   "de": "die Eintrittskarte",
+   "genus": "m",
+   "hotspot": "hs-bilet",
+   "satz": "Два биле́та на ве́чер, пожа́луйста.",
+   "satz_de": "Zwei Karten für den Abend, bitte.",
+   "hinweis": "Nach два steht биле́та (Genitiv Einzahl). на ве́чер – Akkusativ: für den Abend."
+  },
+  {
+   "id": "garderob",
+   "ru": "гардеро́б",
+   "de": "die Garderobe",
+   "genus": "m",
+   "hotspot": "hs-garderob",
+   "satz": "Сда́йте пальто́ в гардеро́б.",
+   "satz_de": "Geben Sie den Mantel an der Garderobe ab.",
+   "hinweis": "в гардеро́б – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "garderobshchitsa",
+   "ru": "гардеро́бщица",
+   "de": "die Garderobenfrau",
+   "genus": "f",
+   "hotspot": "hs-garderobshchitsa",
+   "satz": "Гардеро́бщица берёт пальто́.",
+   "satz_de": "Die Garderobenfrau nimmt den Mantel.",
+   "hinweis": "Die weibliche Endung zeigt: Es ist eine Frau."
+  },
+  {
+   "id": "nomerok",
+   "ru": "номеро́к",
+   "de": "die Garderobenmarke",
+   "genus": "m",
+   "hotspot": "hs-nomerok",
+   "satz": "Не потеря́йте номеро́к!",
+   "satz_de": "Verlieren Sie die Marke nicht!",
+   "hinweis": "Das о fällt weg: номеро́к → номерка́."
+  },
+  {
+   "id": "palto",
+   "ru": "пальто́",
+   "de": "der Mantel",
+   "genus": "n",
+   "hotspot": "hs-palto",
+   "satz": "Моё пальто́ виси́т на ве́шалке.",
+   "satz_de": "Mein Mantel hängt am Bügel.",
+   "hinweis": "пальто́ ist sächlich und bleibt in allen Fällen gleich."
+  },
+  {
+   "id": "veshalka",
+   "ru": "ве́шалка",
+   "de": "die Kleiderstange",
+   "genus": "f",
+   "hotspot": "hs-veshalka",
+   "satz": "На ве́шалке мно́го пальто́.",
+   "satz_de": "An der Stange hängen viele Mäntel.",
+   "hinweis": "мно́го + Genitiv; пальто́ bleibt unverändert."
+  },
+  {
+   "id": "binokl",
+   "ru": "бино́кль",
+   "de": "das Opernglas",
+   "genus": "m",
+   "hotspot": "hs-binokl",
+   "satz": "Мо́жно взять бино́кль напрока́т.",
+   "satz_de": "Man kann ein Opernglas ausleihen.",
+   "hinweis": "напрока́т = leihweise. бино́кль ist männlich."
+  },
+  {
+   "id": "lestnitsa",
+   "ru": "ле́стница",
+   "de": "die Treppe",
+   "genus": "f",
+   "hotspot": "hs-lestnitsa",
+   "satz": "Подними́тесь по ле́стнице.",
+   "satz_de": "Gehen Sie die Treppe hinauf.",
+   "hinweis": "по + Dativ: по ле́стнице – die Treppe entlang."
+  },
+  {
+   "id": "bufet",
+   "ru": "буфе́т",
+   "de": "das Buffet",
+   "genus": "m",
+   "hotspot": "hs-bufet",
+   "satz": "В антра́кте мы идём в буфе́т.",
+   "satz_de": "In der Pause gehen wir ans Buffet.",
+   "hinweis": "в буфе́т – Akkusativ, denn wohin? в антра́кте – Präpositiv: wann."
+  },
+  {
+   "id": "bufetchik",
+   "ru": "буфе́тчик",
+   "de": "der Buffetier",
+   "genus": "m",
+   "hotspot": "hs-bufetchik",
+   "satz": "Буфе́тчик налива́ет чай.",
+   "satz_de": "Der Buffetier schenkt Tee ein.",
+   "hinweis": "чай – Akkusativ, denn was? Unbelebt: wie Nominativ."
+  },
+  {
+   "id": "shampanskoe",
+   "ru": "шампа́нское",
+   "de": "der Sekt",
+   "genus": "n",
+   "hotspot": "hs-shampanskoe",
+   "satz": "Бока́л шампа́нского, пожа́луйста.",
+   "satz_de": "Ein Glas Sekt, bitte.",
+   "hinweis": "шампа́нское wird wie ein Adjektiv gebeugt: Genitiv шампа́нского."
+  },
+  {
+   "id": "pirozhnoe",
+   "ru": "пиро́жное",
+   "de": "das Törtchen",
+   "genus": "n",
+   "hotspot": "hs-pirozhnoe",
+   "satz": "Я хочу́ пиро́жное с ви́шней.",
+   "satz_de": "Ich möchte ein Törtchen mit Kirsche.",
+   "hinweis": "пиро́жное wird wie ein Adjektiv gebeugt. с ви́шней – Instrumental."
+  },
+  {
+   "id": "programmka",
+   "ru": "програ́ммка",
+   "de": "das Programmheft",
+   "genus": "f",
+   "hotspot": "hs-programmka",
+   "satz": "Купи́те програ́ммку у вхо́да.",
+   "satz_de": "Kaufen Sie das Programmheft am Eingang.",
+   "hinweis": "програ́ммку – Akkusativ; у вхо́да – Genitiv."
+  },
+  {
+   "id": "zerkalo",
+   "ru": "зе́ркало",
+   "de": "der Spiegel",
+   "genus": "n",
+   "hotspot": "hs-zerkalo",
+   "satz": "Она́ смо́трит на себя́ в зе́ркало.",
+   "satz_de": "Sie betrachtet sich im Spiegel.",
+   "hinweis": "в зе́ркало – Akkusativ, denn der Blick geht „hinein“."
+  },
+  {
+   "id": "afisha",
+   "ru": "афи́ша",
+   "de": "das Theaterplakat",
+   "genus": "f",
+   "hotspot": "hs-afisha",
+   "satz": "На афи́ше напи́сано: «Щелку́нчик».",
+   "satz_de": "Auf dem Plakat steht: „Der Nussknacker“.",
+   "hinweis": "на афи́ше – Präpositiv, denn wo?"
+  },
+  {
+   "id": "preyskurant",
+   "ru": "прейскура́нт",
+   "de": "die Preistafel",
+   "genus": "m",
+   "hotspot": "hs-preyskurant",
+   "satz": "В прейскура́нте мно́го цен.",
+   "satz_de": "Auf der Preistafel stehen viele Preise.",
+   "hinweis": "цен – Genitiv Mehrzahl von цена́, nach мно́го."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Boden",
+   "genus": "m",
+   "satz": "Пол в фойе́ ка́менный.",
+   "satz_de": "Der Boden im Foyer ist aus Stein.",
+   "hinweis": "фойе́ ist unveränderlich."
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "На стене́ вися́т афи́ши.",
+   "satz_de": "An der Wand hängen Plakate.",
+   "hinweis": "на стене́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke",
+   "genus": "m",
+   "satz": "Потоло́к здесь о́чень высо́кий.",
+   "satz_de": "Die Decke ist hier sehr hoch.",
+   "hinweis": "высо́кий passt zu männlich потоло́к."
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Пли́нтус сде́лан из ка́мня.",
+   "satz_de": "Die Fußleiste ist aus Stein.",
+   "hinweis": "из + Genitiv: ка́мень → ка́мня."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "За окно́м уже́ темне́ет.",
+   "satz_de": "Draußen wird es schon dunkel.",
+   "hinweis": "за окно́м – Instrumental bei „wo?“."
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "Су́мка стои́т на подоко́ннике.",
+   "satz_de": "Die Tasche steht auf der Fensterbank.",
+   "hinweis": "на подоко́ннике – Präpositiv."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Дверь в парте́р нале́во.",
+   "satz_de": "Die Tür zum Parterre ist links.",
+   "hinweis": "в парте́р – Akkusativ: hinein."
+  },
+  {
+   "id": "shtory",
+   "ru": "што́ры",
+   "de": "die Vorhänge",
+   "genus": "pl",
+   "satz": "Што́ры тяжёлые и кра́сные.",
+   "satz_de": "Die Vorhänge sind schwer und rot.",
+   "hinweis": "Mehrzahl: тяжёлые, кра́сные."
+  },
+  {
+   "id": "lyustra",
+   "ru": "лю́стра",
+   "de": "der Kronleuchter",
+   "genus": "f",
+   "satz": "Лю́стра освеща́ет фойе́.",
+   "satz_de": "Der Kronleuchter erhellt das Foyer.",
+   "hinweis": "фойе́ – Akkusativ, unveränderlich."
+  },
+  {
+   "id": "svetilnik",
+   "ru": "свети́льник",
+   "de": "die Lampe",
+   "genus": "m",
+   "satz": "Свети́льники горя́т у двере́й.",
+   "satz_de": "An den Türen brennen Lampen.",
+   "hinweis": "у двере́й – Genitiv Mehrzahl."
+  },
+  {
+   "id": "kovyor",
+   "ru": "ковро́вая доро́жка",
+   "de": "der Läufer",
+   "genus": "f",
+   "satz": "Кра́сная доро́жка ведёт к ле́стнице.",
+   "satz_de": "Der rote Läufer führt zur Treppe.",
+   "hinweis": "к ле́стнице – Dativ nach к."
+  },
+  {
+   "id": "kolonna",
+   "ru": "коло́нна",
+   "de": "die Säule",
+   "genus": "f",
+   "satz": "Ле́на ждёт у коло́нны.",
+   "satz_de": "Lena wartet an der Säule.",
+   "hinweis": "у коло́нны – Genitiv."
+  },
+  {
+   "id": "perila",
+   "ru": "пери́ла",
+   "de": "das Geländer",
+   "genus": "pl",
+   "satz": "Держи́тесь за пери́ла!",
+   "satz_de": "Halten Sie sich am Geländer fest!",
+   "hinweis": "пери́ла gibt es nur in der Mehrzahl; за + Akkusativ."
+  },
+  {
+   "id": "statuya",
+   "ru": "ста́туя му́зы",
+   "de": "die Statue der Muse",
+   "genus": "f",
+   "satz": "Ста́туя му́зы стои́т наверху́ ле́стницы.",
+   "satz_de": "Die Musenstatue steht oben an der Treppe.",
+   "hinweis": "му́зы – Genitiv: wessen Statue?"
+  },
+  {
+   "id": "banketka",
+   "ru": "банке́тка",
+   "de": "die Polsterbank",
+   "genus": "f",
+   "satz": "Мо́жно посиде́ть на банке́тке.",
+   "satz_de": "Man kann auf der Bank sitzen.",
+   "hinweis": "на банке́тке – Präpositiv."
+  },
+  {
+   "id": "vaza",
+   "ru": "ва́за",
+   "de": "die Vase",
+   "genus": "f",
+   "satz": "Ва́за стои́т у вхо́да.",
+   "satz_de": "Die Vase steht am Eingang.",
+   "hinweis": "у вхо́да – Genitiv."
+  },
+  {
+   "id": "tsvety",
+   "ru": "цветы́",
+   "de": "die Blumen",
+   "genus": "pl",
+   "satz": "Цветы́ для арти́стов.",
+   "satz_de": "Die Blumen sind für die Künstler.",
+   "hinweis": "для + Genitiv: арти́стов."
+  },
+  {
+   "id": "samovar",
+   "ru": "самова́р",
+   "de": "der Samowar",
+   "genus": "m",
+   "satz": "Чай кипи́т в самова́ре.",
+   "satz_de": "Das Teewasser kocht im Samowar.",
+   "hinweis": "в самова́ре – Präpositiv."
+  },
+  {
+   "id": "buterbrod",
+   "ru": "бутербро́д",
+   "de": "das belegte Brot",
+   "genus": "m",
+   "satz": "Бутербро́д с икро́й о́чень дорого́й.",
+   "satz_de": "Ein Kaviarbrot ist sehr teuer.",
+   "hinweis": "с икро́й – Instrumental."
+  },
+  {
+   "id": "bokal",
+   "ru": "бока́л",
+   "de": "das Sektglas",
+   "genus": "m",
+   "satz": "Бока́лы стоя́т на сто́йке.",
+   "satz_de": "Die Gläser stehen auf der Theke.",
+   "hinweis": "на сто́йке – Präpositiv."
+  },
+  {
+   "id": "sok",
+   "ru": "сок",
+   "de": "der Saft",
+   "genus": "m",
+   "satz": "Мне я́блочный сок.",
+   "satz_de": "Für mich einen Apfelsaft.",
+   "hinweis": "мне – Dativ: „mir“ (bringen Sie)."
+  },
+  {
+   "id": "stolik",
+   "ru": "сто́лик",
+   "de": "das Stehtischchen",
+   "genus": "m",
+   "satz": "Мы стои́м у высо́кого сто́лика.",
+   "satz_de": "Wir stehen an dem hohen Tischchen.",
+   "hinweis": "у + Genitiv: высо́кого сто́лика."
+  },
+  {
+   "id": "chashka",
+   "ru": "ча́шка",
+   "de": "die Tasse",
+   "genus": "f",
+   "satz": "Ча́шки стоя́т на по́лке.",
+   "satz_de": "Die Tassen stehen auf dem Regalbrett.",
+   "hinweis": "на по́лке – Präpositiv."
+  },
+  {
+   "id": "shapka",
+   "ru": "ша́пка",
+   "de": "die Mütze",
+   "genus": "f",
+   "satz": "Ша́пка лежи́т на по́лке.",
+   "satz_de": "Die Mütze liegt auf dem Brett.",
+   "hinweis": "на по́лке – Präpositiv."
+  },
+  {
+   "id": "sharf",
+   "ru": "шарф",
+   "de": "der Schal",
+   "genus": "m",
+   "satz": "Не забу́дьте шарф!",
+   "satz_de": "Vergessen Sie den Schal nicht!",
+   "hinweis": "шарф – Akkusativ wie Nominativ."
+  },
+  {
+   "id": "sumka",
+   "ru": "су́мка",
+   "de": "die Tasche",
+   "genus": "f",
+   "satz": "Возьми́те су́мку с собо́й.",
+   "satz_de": "Nehmen Sie die Tasche mit.",
+   "hinweis": "су́мку – Akkusativ; с собо́й = mit sich."
+  },
+  {
+   "id": "kryuchok",
+   "ru": "крючо́к",
+   "de": "der Haken",
+   "genus": "m",
+   "satz": "Пове́сьте пальто́ на крючо́к.",
+   "satz_de": "Hängen Sie den Mantel an den Haken.",
+   "hinweis": "на крючо́к – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "zontik",
+   "ru": "зо́нтик",
+   "de": "der Regenschirm",
+   "genus": "m",
+   "satz": "Мо́крый зо́нтик стои́т в углу́.",
+   "satz_de": "Der nasse Schirm steht in der Ecke.",
+   "hinweis": "в углу́ – Lokativ auf -у́."
+  },
+  {
+   "id": "karniz",
+   "ru": "карни́з",
+   "de": "die Vorhangstange",
+   "genus": "m",
+   "satz": "Што́ры вися́т на карни́зе.",
+   "satz_de": "Die Vorhänge hängen an der Stange.",
+   "hinweis": "на карни́зе – Präpositiv, denn wo?"
+  },
+  {
+   "id": "urna",
+   "ru": "у́рна",
+   "de": "der Abfalleimer",
+   "genus": "f",
+   "satz": "Бро́сьте ста́рый биле́т в у́рну.",
+   "satz_de": "Werfen Sie die alte Karte in den Eimer.",
+   "hinweis": "в у́рну – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "satz": "Часы́ пока́зывают без че́тверти семь.",
+   "satz_de": "Die Uhr zeigt Viertel vor sieben.",
+   "hinweis": "без че́тверти семь: ohne ein Viertel sieben."
+  },
+  {
+   "id": "vyveska",
+   "ru": "на́дпись",
+   "de": "die Aufschrift",
+   "genus": "f",
+   "satz": "На́дпись наверху́: «Большо́й теа́тр».",
+   "satz_de": "Die Aufschrift oben: „Bolschoi-Theater“.",
+   "hinweis": "на́дпись ist weiblich (-ь)."
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка",
+   "de": "das Schild",
+   "genus": "f",
+   "satz": "Чита́йте табли́чку «Парте́р».",
+   "satz_de": "Lesen Sie das Schild „Parterre“.",
+   "hinweis": "табли́чку – Akkusativ."
+  },
+  {
+   "id": "ognetushitel",
+   "ru": "огнетуши́тель",
+   "de": "der Feuerlöscher",
+   "genus": "m",
+   "satz": "Огнетуши́тель стои́т у стены́.",
+   "satz_de": "Der Feuerlöscher steht an der Wand.",
+   "hinweis": "у стены́ – Genitiv."
+  }
+ ],
+ "raum": {
+  "ansicht": {
+   "kassa": {
+    "x": 5.5,
+    "z": -6.4,
+    "auf": {
+     "x": 1.0,
+     "y": 1.5,
+     "z": -6.4
+    }
+   },
+   "zerkalo": {
+    "x": 9.5,
+    "z": -1.4,
+    "auf": {
+     "x": 13.0,
+     "y": 1.5,
+     "z": -1.4
+    }
+   }
+  },
+  "helligkeit": 1.5,
+  "start": {
+   "x": 6.5,
+   "z": -1.3,
+   "dreh": 0,
+   "neig": -0.03
+  },
+  "boden": "pol",
+  "hindernisse": [
+   [
+    0.0,
+    -7.7,
+    1.45,
+    -5.1
+   ],
+   [
+    0.0,
+    -3.85,
+    1.6,
+    -1.2
+   ],
+   [
+    11.0,
+    -7.0,
+    13.0,
+    -2.6
+   ],
+   [
+    4.2,
+    -10.0,
+    8.8,
+    -7.85
+   ]
+  ],
+  "orte": [
+   {
+    "x": 6.5,
+    "z": -1.3,
+    "dreh": 0,
+    "neig": -0.03,
+    "ru": "Всё фойе́",
+    "de": "ganzes Foyer"
+   },
+   {
+    "x": 6.5,
+    "z": -4.6,
+    "dreh": 0,
+    "neig": 0.02,
+    "ru": "Ле́стница",
+    "de": "Treppe"
+   },
+   {
+    "x": 3.2,
+    "z": -6.3,
+    "dreh": 1.5707963267948966,
+    "neig": -0.08,
+    "ru": "Ка́сса",
+    "de": "Kasse"
+   },
+   {
+    "x": 9.4,
+    "z": -4.8,
+    "dreh": -1.5707963267948966,
+    "neig": -0.08,
+    "ru": "Гардеро́б",
+    "de": "Garderobe"
+   },
+   {
+    "x": 4.0,
+    "z": -2.5,
+    "dreh": 1.5707963267948966,
+    "neig": -0.1,
+    "ru": "Буфе́т",
+    "de": "Buffet"
+   },
+   {
+    "x": 6.5,
+    "z": -3.6,
+    "dreh": 3.141592653589793,
+    "neig": -0.08,
+    "ru": "Вход",
+    "de": "Eingang"
+   }
+  ],
+  "figuren": {
+   "kassir": {
+    "name": "Окса́на",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#5a3a24",
+    "oben": "#3a4a6a",
+    "hose": "#23262d",
+    "x": 0.6,
+    "z": -6.4,
+    "ry": 1.5707963267948966
+   },
+   "garderobshchitsa": {
+    "name": "Ве́ра Ива́новна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#a8a49e",
+    "oben": "#4a3048",
+    "hose": "#23232a",
+    "x": 11.9,
+    "z": -4.6,
+    "ry": -1.5707963267948966
+   },
+   "bufetchik": {
+    "name": "Арка́дий",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#f0ede6",
+    "hose": "#23262d",
+    "x": 0.5,
+    "z": -2.6,
+    "ry": 1.5707963267948966
+   },
+   "anna": {
+    "name": "А́нна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#c9a35a",
+    "oben": "#2f6a62",
+    "hose": "#2a2a30",
+    "x": 6.1,
+    "z": -2.2,
+    "ry": 3.141592653589793,
+    "weg": true
+   },
+   "lena": {
+    "name": "Ле́на",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#3a2418",
+    "oben": "#b86a7a",
+    "hose": "#23232a",
+    "x": 7.0,
+    "z": -2.3,
+    "ry": 3.141592653589793,
+    "weg": true
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "bilety",
+   "ru": "Покупа́ем биле́ты",
+   "de": "Wir kaufen Karten",
+   "zeichen": "🎟️",
+   "thema": "An der Kasse: wann, wo sitzen, wie viel",
+   "szenen": [
+    {
+     "ru": "А́нна и Ле́на подхо́дят к ка́ссе.",
+     "de": "Anna und Lena treten an die Kasse.",
+     "ort": 2,
+     "figuren": {
+      "anna": {
+       "x": 2.3,
+       "z": -6.0,
+       "ry": -1.5707963267948966,
+       "weg": false
+      },
+      "lena": {
+       "x": 2.5,
+       "z": -6.9,
+       "ry": -1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "До́брый ве́чер! Есть биле́ты на сего́дня?",
+     "de": "Guten Abend! Gibt es Karten für heute?",
+     "wer": "anna"
+    },
+    {
+     "ru": "Есть. Где вы хоти́те сиде́ть?",
+     "de": "Ja. Wo möchten Sie sitzen?",
+     "wer": "kassir",
+     "blick": "preyskurant"
+    },
+    {
+     "ru": "Ско́лько сто́ит парте́р?",
+     "de": "Wie viel kostet das Parterre?",
+     "wer": "lena"
+    },
+    {
+     "ru": "Парте́р — шесть ты́сяч, а балко́н — ты́сяча две́сти.",
+     "de": "Parterre sechstausend, Balkon tausendzweihundert.",
+     "wer": "kassir"
+    },
+    {
+     "ru": "Э́то до́рого! Мы возьмём два биле́та на балко́н.",
+     "de": "Das ist teuer! Wir nehmen zwei Karten für den Balkon.",
+     "wer": "anna"
+    },
+    {
+     "ru": "С вас две ты́сячи четы́реста рубле́й.",
+     "de": "Das macht zweitausendvierhundert Rubel.",
+     "wer": "kassir",
+     "blick": "kassa"
+    },
+    {
+     "ru": "Мо́жно ка́ртой?",
+     "de": "Kann man mit Karte zahlen?",
+     "wer": "anna"
+    },
+    {
+     "ru": "Коне́чно. Вот ва́ши биле́ты.",
+     "de": "Natürlich. Hier sind Ihre Karten.",
+     "wer": "kassir",
+     "blick": "bilet"
+    },
+    {
+     "ru": "Нача́ло в семь часо́в. Не опа́здывайте!",
+     "de": "Beginn um sieben Uhr. Kommen Sie nicht zu spät!",
+     "wer": "kassir",
+     "blick": "chasy"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Куда́ А́нна берёт биле́ты?",
+     "de": "Wofür nimmt Anna Karten?",
+     "richtig": {
+      "ru": "На балко́н.",
+      "de": "Für den Balkon."
+     },
+     "falsch": [
+      {
+       "ru": "В парте́р.",
+       "de": "Fürs Parterre.",
+       "hinweis": "Das Parterre ist ihr zu teuer."
+      },
+      {
+       "ru": "В ца́рскую ло́жу.",
+       "de": "Für die Zarenloge.",
+       "hinweis": "Davon ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько они́ пла́тят?",
+     "de": "Wie viel bezahlen sie?",
+     "richtig": {
+      "ru": "Две ты́сячи четы́реста рубле́й.",
+      "de": "2400 Rubel."
+     },
+     "falsch": [
+      {
+       "ru": "Шесть ты́сяч рубле́й.",
+       "de": "6000 Rubel.",
+       "hinweis": "Das kostet eine Karte im Parterre."
+      },
+      {
+       "ru": "Ты́сяча две́сти рубле́й.",
+       "de": "1200 Rubel.",
+       "hinweis": "Das ist der Preis für nur eine Karte."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ нача́ло?",
+     "de": "Wann ist Beginn?",
+     "richtig": {
+      "ru": "В семь часо́в.",
+      "de": "Um sieben Uhr."
+     },
+     "falsch": [
+      {
+       "ru": "В во́семь часо́в.",
+       "de": "Um acht Uhr.",
+       "hinweis": "Die Kassiererin sagt: в семь."
+      },
+      {
+       "ru": "За́втра.",
+       "de": "Morgen.",
+       "hinweis": "Die Karten sind für heute."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    6,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "garderob",
+   "ru": "В гардеро́бе",
+   "de": "An der Garderobe",
+   "zeichen": "🧥",
+   "thema": "Mantel abgeben, Marke, Opernglas",
+   "szenen": [
+    {
+     "ru": "Снача́ла на́до сдать пальто́.",
+     "de": "Zuerst muss man den Mantel abgeben.",
+     "ort": 3,
+     "figuren": {
+      "anna": {
+       "x": 10.3,
+       "z": -4.2,
+       "ry": 1.5707963267948966,
+       "weg": false
+      },
+      "lena": {
+       "x": 10.3,
+       "z": -5.2,
+       "ry": 1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Здра́вствуйте! Дава́йте ва́ши пальто́.",
+     "de": "Guten Tag! Geben Sie Ihre Mäntel her.",
+     "wer": "garderobshchitsa"
+    },
+    {
+     "ru": "Вот, пожа́луйста. И шарф то́же.",
+     "de": "Hier, bitte. Und den Schal auch.",
+     "wer": "anna",
+     "blick": "sharf"
+    },
+    {
+     "ru": "Ва́ши номерки́: три́дцать семь и три́дцать во́семь.",
+     "de": "Ihre Marken: siebenunddreißig und achtunddreißig.",
+     "wer": "garderobshchitsa",
+     "blick": "nomerok"
+    },
+    {
+     "ru": "Бино́кль не жела́ете?",
+     "de": "Möchten Sie vielleicht ein Opernglas?",
+     "wer": "garderobshchitsa",
+     "blick": "binokl"
+    },
+    {
+     "ru": "Да, оди́н, пожа́луйста. Ско́лько сто́ит?",
+     "de": "Ja, eines, bitte. Was kostet es?",
+     "wer": "lena"
+    },
+    {
+     "ru": "Две́сти рубле́й. Зато́ не на́до стоя́ть в о́череди по́сле спекта́кля.",
+     "de": "Zweihundert Rubel. Dafür muss man nach der Vorstellung nicht anstehen.",
+     "wer": "garderobshchitsa"
+    },
+    {
+     "ru": "Почему́?",
+     "de": "Warum?",
+     "wer": "anna"
+    },
+    {
+     "ru": "С бино́клем пальто́ выдаю́т без о́череди.",
+     "de": "Mit Opernglas bekommt man den Mantel ohne Anstehen.",
+     "wer": "garderobshchitsa",
+     "blick": "veshalka"
+    },
+    {
+     "ru": "Како́й у́мный обы́чай!",
+     "de": "Was für ein kluger Brauch!",
+     "wer": "lena"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что ещё сдаёт А́нна?",
+     "de": "Was gibt Anna noch ab?",
+     "richtig": {
+      "ru": "Шарф.",
+      "de": "Den Schal."
+     },
+     "falsch": [
+      {
+       "ru": "Ша́пку.",
+       "de": "Die Mütze.",
+       "hinweis": "Anna nennt den Schal."
+      },
+      {
+       "ru": "Зо́нтик.",
+       "de": "Den Schirm.",
+       "hinweis": "Von einem Schirm ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько сто́ит бино́кль?",
+     "de": "Was kostet das Opernglas?",
+     "richtig": {
+      "ru": "Две́сти рубле́й.",
+      "de": "200 Rubel."
+     },
+     "falsch": [
+      {
+       "ru": "Две ты́сячи рубле́й.",
+       "de": "2000 Rubel.",
+       "hinweis": "Es fehlt kein Tausender."
+      },
+      {
+       "ru": "Беспла́тно.",
+       "de": "Nichts.",
+       "hinweis": "Sie nennt einen Preis."
+      }
+     ]
+    },
+    {
+     "ru": "Заче́м ещё брать бино́кль?",
+     "de": "Wozu nimmt man das Opernglas außerdem?",
+     "richtig": {
+      "ru": "Что́бы получи́ть пальто́ без о́череди.",
+      "de": "Um den Mantel ohne Anstehen zu bekommen."
+     },
+     "falsch": [
+      {
+       "ru": "Что́бы лу́чше слы́шать.",
+       "de": "Um besser zu hören.",
+       "hinweis": "Durch ein Glas sieht man, man hört nicht."
+      },
+      {
+       "ru": "Что́бы получи́ть ски́дку в буфе́те.",
+       "de": "Um Rabatt am Buffet zu bekommen.",
+       "hinweis": "Davon sagt niemand etwas."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    2,
+    4,
+    6,
+    9
+   ]
+  },
+  {
+   "id": "parizh",
+   "ru": "Сканда́л в Пари́же, 1913",
+   "de": "Skandal in Paris 1913",
+   "zeichen": "💥",
+   "thema": "Strawinskys „Frühlingsopfer“: ein Publikum außer sich",
+   "szenen": [
+    {
+     "ru": "В антра́кте гардеро́бщица расска́зывает исто́рию.",
+     "de": "In der Pause erzählt die Garderobenfrau eine Geschichte.",
+     "ort": {
+      "x": 7.0,
+      "z": -1.7,
+      "dreh": 0.95,
+      "neig": -0.1
+     },
+     "figuren": {
+      "anna": {
+       "x": 3.5,
+       "z": -2.2,
+       "ry": 3.141592653589793,
+       "weg": false
+      },
+      "lena": {
+       "x": 4.8,
+       "z": -2.3,
+       "ry": 3.141592653589793,
+       "weg": false
+      },
+      "garderobshchitsa": {
+       "x": 4.2,
+       "z": -3.5,
+       "ry": 0,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Вы зна́ете бале́т «Весна́ свяще́нная»?",
+     "de": "Kennen Sie das Ballett „Das Frühlingsopfer“?",
+     "wer": "garderobshchitsa"
+    },
+    {
+     "ru": "Му́зыку написа́л И́горь Страви́нский.",
+     "de": "Die Musik hat Igor Strawinsky geschrieben.",
+     "wer": "garderobshchitsa",
+     "blick": "afisha"
+    },
+    {
+     "ru": "Та́нцы поста́вил Ва́цлав Нижи́нский, а костю́мы сде́лал Никола́й Ре́рих.",
+     "de": "Die Tänze hat Waclaw Nijinsky gestaltet, die Kostüme Nikolai Roerich.",
+     "wer": "garderobshchitsa"
+    },
+    {
+     "ru": "Премье́ра была́ в Пари́же в ты́сяча девятьсо́т трина́дцатом году́.",
+     "de": "Die Premiere war 1913 in Paris.",
+     "wer": "garderobshchitsa",
+     "ort": {
+      "x": 7.0,
+      "z": -1.7,
+      "dreh": 0.95,
+      "neig": -0.1
+     }
+    },
+    {
+     "ru": "И что случи́лось?",
+     "de": "Und was geschah?",
+     "wer": "lena"
+    },
+    {
+     "ru": "Пу́блика крича́ла, свисте́ла и смея́лась.",
+     "de": "Das Publikum schrie, pfiff und lachte.",
+     "wer": "garderobshchitsa",
+     "blick": "lyustra"
+    },
+    {
+     "ru": "Арти́сты почти́ не слы́шали орке́стра.",
+     "de": "Die Tänzer hörten das Orchester kaum.",
+     "wer": "garderobshchitsa",
+     "blick": "lestnitsa"
+    },
+    {
+     "ru": "Почему́ же лю́ди так серди́лись?",
+     "de": "Warum ärgerten sich die Leute denn so?",
+     "wer": "anna"
+    },
+    {
+     "ru": "И му́зыка, и та́нцы бы́ли совсе́м но́вые и ре́зкие.",
+     "de": "Sowohl die Musik als auch die Tänze waren ganz neu und schroff.",
+     "wer": "garderobshchitsa"
+    },
+    {
+     "ru": "А сего́дня э́то знамени́тое произведе́ние.",
+     "de": "Und heute ist es ein berühmtes Werk.",
+     "wer": "garderobshchitsa",
+     "blick": "programmka"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Где была́ премье́ра?",
+     "de": "Wo war die Premiere?",
+     "richtig": {
+      "ru": "В Пари́же.",
+      "de": "In Paris."
+     },
+     "falsch": [
+      {
+       "ru": "В Большо́м теа́тре.",
+       "de": "Im Bolschoi-Theater.",
+       "hinweis": "Die Garderobenfrau nennt Paris."
+      },
+      {
+       "ru": "В Петербу́рге.",
+       "de": "In Petersburg.",
+       "hinweis": "Petersburg wird nicht genannt."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лала пу́блика?",
+     "de": "Was tat das Publikum?",
+     "richtig": {
+      "ru": "Крича́ла и свисте́ла.",
+      "de": "Es schrie und pfiff."
+     },
+     "falsch": [
+      {
+       "ru": "Ти́хо пла́кала.",
+       "de": "Es weinte leise.",
+       "hinweis": "Lies den siebten Satz."
+      },
+      {
+       "ru": "До́лго аплоди́ровала сто́я.",
+       "de": "Es applaudierte lange im Stehen.",
+       "hinweis": "Es war ein Skandal, kein Triumph."
+      }
+     ]
+    },
+    {
+     "ru": "Кто сде́лал костю́мы?",
+     "de": "Wer machte die Kostüme?",
+     "richtig": {
+      "ru": "Никола́й Ре́рих.",
+      "de": "Nikolai Roerich."
+     },
+     "falsch": [
+      {
+       "ru": "Ва́цлав Нижи́нский.",
+       "de": "Waclaw Nijinsky.",
+       "hinweis": "Nijinsky machte die Tänze."
+      },
+      {
+       "ru": "И́горь Страви́нский.",
+       "de": "Igor Strawinsky.",
+       "hinweis": "Strawinsky schrieb die Musik."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    5,
+    7,
+    11
+   ]
+  },
+  {
+   "id": "sumbur",
+   "ru": "«Сумбу́р вме́сто му́зыки», 1936",
+   "de": "„Chaos statt Musik“ 1936",
+   "zeichen": "📰",
+   "thema": "Wie eine Zeitung eine Oper verschwinden ließ",
+   "szenen": [
+    {
+     "ru": "А́нна и Ле́на говоря́т о тру́дной исто́рии одно́й о́перы.",
+     "de": "Anna und Lena sprechen über die schwere Geschichte einer Oper.",
+     "ort": {
+      "x": 6.5,
+      "z": -2.0,
+      "dreh": 0,
+      "neig": -0.07
+     },
+     "figuren": {
+      "anna": {
+       "x": 5.6,
+       "z": -4.9,
+       "ry": 1.5707963267948966,
+       "weg": false
+      },
+      "lena": {
+       "x": 7.4,
+       "z": -4.9,
+       "ry": -1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Дми́трий Шостако́вич написа́л о́перу «Ле́ди Ма́кбет Мце́нского уе́зда».",
+     "de": "Dmitri Schostakowitsch schrieb die Oper „Lady Macbeth von Mzensk“.",
+     "wer": "anna"
+    },
+    {
+     "ru": "Снача́ла у неё был большо́й успе́х.",
+     "de": "Zuerst hatte sie großen Erfolg.",
+     "wer": "anna",
+     "blick": "afisha"
+    },
+    {
+     "ru": "В ты́сяча девятьсо́т три́дцать пя́том году́ её поста́вили и в филиа́ле Большо́го теа́тра.",
+     "de": "1935 brachte man sie auch in der Filiale des Bolschoi heraus.",
+     "wer": "anna"
+    },
+    {
+     "ru": "А пото́м?",
+     "de": "Und dann?",
+     "wer": "lena"
+    },
+    {
+     "ru": "В январе́ три́дцать шесто́го года́ газе́та «Пра́вда» напеча́тала статью́.",
+     "de": "Im Januar 1936 druckte die Zeitung „Prawda“ einen Artikel.",
+     "wer": "anna"
+    },
+    {
+     "ru": "Статья́ называ́лась «Сумбу́р вме́сто му́зыки».",
+     "de": "Der Artikel hieß „Chaos statt Musik“.",
+     "wer": "anna",
+     "blick": "programmka"
+    },
+    {
+     "ru": "Э́то была́ не про́сто кри́тика, а опа́сное обвине́ние.",
+     "de": "Das war nicht bloß Kritik, sondern eine gefährliche Anschuldigung.",
+     "wer": "anna"
+    },
+    {
+     "ru": "О́перу сня́ли, и мно́го лет она́ не шла.",
+     "de": "Man setzte die Oper ab, und viele Jahre lief sie nicht.",
+     "wer": "anna",
+     "ort": {
+      "x": 6.5,
+      "z": -2.0,
+      "dreh": 0,
+      "neig": -0.07
+     }
+    },
+    {
+     "ru": "То́лько в шестьдеся́т второ́м году́ она́ верну́лась под назва́нием «Катери́на Изма́йлова».",
+     "de": "Erst 1962 kehrte sie unter dem Titel „Katerina Ismailowa“ zurück.",
+     "wer": "anna"
+    },
+    {
+     "ru": "Жаль, что газе́та реша́ла, что лю́дям слу́шать.",
+     "de": "Schade, dass eine Zeitung entschied, was die Leute hören sollten.",
+     "wer": "lena"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кто написа́л о́перу?",
+     "de": "Wer schrieb die Oper?",
+     "richtig": {
+      "ru": "Дми́трий Шостако́вич.",
+      "de": "Dmitri Schostakowitsch."
+     },
+     "falsch": [
+      {
+       "ru": "И́горь Страви́нский.",
+       "de": "Igor Strawinsky.",
+       "hinweis": "Strawinsky schrieb „Das Frühlingsopfer“."
+      },
+      {
+       "ru": "Моде́ст Му́соргский.",
+       "de": "Modest Mussorgski.",
+       "hinweis": "Mussorgski starb schon 1881."
+      }
+     ]
+    },
+    {
+     "ru": "Что напеча́тала «Пра́вда»?",
+     "de": "Was druckte die „Prawda“?",
+     "richtig": {
+      "ru": "Статью́ «Сумбу́р вме́сто му́зыки».",
+      "de": "Den Artikel „Chaos statt Musik“."
+     },
+     "falsch": [
+      {
+       "ru": "Восто́рженную реце́нзию.",
+       "de": "Eine begeisterte Besprechung.",
+       "hinweis": "Der Artikel griff die Oper an."
+      },
+      {
+       "ru": "Интервью́ с компози́тором.",
+       "de": "Ein Interview mit dem Komponisten.",
+       "hinweis": "Davon ist keine Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ о́пера верну́лась?",
+     "de": "Wann kehrte die Oper zurück?",
+     "richtig": {
+      "ru": "В ты́сяча девятьсо́т шестьдеся́т второ́м году́.",
+      "de": "1962."
+     },
+     "falsch": [
+      {
+       "ru": "Че́рез ме́сяц.",
+       "de": "Nach einem Monat.",
+       "hinweis": "Es dauerte viele Jahre."
+      },
+      {
+       "ru": "Никогда́.",
+       "de": "Nie.",
+       "hinweis": "Sie kam unter neuem Titel wieder."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    6,
+    9,
+    10
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-kassa": {
+    "ru": "ка́сса",
+    "de": "die Theaterkasse"
+   },
+   "ziel-u-bilet": {
+    "ru": "биле́т",
+    "de": "die Eintrittskarte"
+   },
+   "ziel-u-garderob": {
+    "ru": "гардеро́б",
+    "de": "die Garderobe"
+   },
+   "ziel-u-nomerok": {
+    "ru": "номеро́к",
+    "de": "die Garderobenmarke"
+   },
+   "ziel-u-veshalka": {
+    "ru": "ве́шалка",
+    "de": "die Kleiderstange"
+   },
+   "ziel-u-binokl": {
+    "ru": "бино́кль",
+    "de": "das Opernglas"
+   },
+   "ziel-u-lestnitsa": {
+    "ru": "ле́стница",
+    "de": "die Treppe"
+   },
+   "ziel-u-bufet": {
+    "ru": "буфе́т",
+    "de": "das Buffet"
+   },
+   "ziel-u-shampanskoe": {
+    "ru": "шампа́нское",
+    "de": "der Sekt"
+   },
+   "ziel-u-pirozhnoe": {
+    "ru": "пиро́жное",
+    "de": "das Törtchen"
+   },
+   "ziel-u-programmka": {
+    "ru": "програ́ммка",
+    "de": "das Programmheft"
+   },
+   "ziel-u-zerkalo": {
+    "ru": "зе́ркало",
+    "de": "der Spiegel"
+   },
+   "ziel-u-afisha": {
+    "ru": "афи́ша",
+    "de": "das Theaterplakat"
+   },
+   "ziel-u-preyskurant": {
+    "ru": "прейскура́нт",
+    "de": "die Preistafel"
+   },
+   "ziel-u-okno": {
+    "ru": "окно́",
+    "de": "das Fenster"
+   },
+   "ziel-u-perila": {
+    "ru": "пери́ла",
+    "de": "das Geländer"
+   },
+   "ziel-u-buterbrod": {
+    "ru": "бутербро́д",
+    "de": "das belegte Brot"
+   },
+   "ziel-u-sok": {
+    "ru": "сок",
+    "de": "der Saft"
+   },
+   "ziel-u-tablichka": {
+    "ru": "табли́чка",
+    "de": "das Schild"
+   }
+  },
+  "zadaniya": {
+   "titel": "Vor der Vorstellung",
+   "text": "Dein erster Theaterabend: Hör zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "bolshoi01",
+     "ru": "Купи́те биле́т в ка́ссе.",
+     "de": "Kaufen Sie eine Karte an der Kasse.",
+     "ziel": "ziel-u-kassa",
+     "hinweis": "Das Holzhäuschen mit dem Schild КАССА.",
+     "falsch": {
+      "ziel-u-bufet": "Das ist das Buffet."
+     },
+     "danach": {
+      "ru": "Пожа́луйста, вот ваш биле́т.",
+      "de": "Bitte, hier ist Ihre Karte."
+     }
+    },
+    {
+     "id": "bolshoi02",
+     "ru": "Посмотри́те, ско́лько сто́ят биле́ты.",
+     "de": "Schauen Sie, was die Karten kosten.",
+     "ziel": "ziel-u-preyskurant",
+     "hinweis": "Die Tafel mit den Preisen neben der Kasse.",
+     "falsch": {
+      "ziel-u-afisha": "Das ist ein Plakat: Es sagt, was gespielt wird."
+     },
+     "danach": {
+      "ru": "Балко́н деше́вле всего́.",
+      "de": "Der Balkon ist am billigsten."
+     }
+    },
+    {
+     "id": "bolshoi03",
+     "ru": "Сда́йте пальто́ в гардеро́б.",
+     "de": "Geben Sie den Mantel an der Garderobe ab.",
+     "ziel": "ziel-u-garderob",
+     "hinweis": "Die Theke rechts.",
+     "falsch": {
+      "ziel-u-veshalka": "Das ist die Stange dahinter."
+     },
+     "danach": {
+      "ru": "Спаси́бо! Вот номеро́к.",
+      "de": "Danke! Hier ist die Marke."
+     }
+    },
+    {
+     "id": "bolshoi04",
+     "ru": "Возьми́те номеро́к.",
+     "de": "Nehmen Sie die Marke.",
+     "ziel": "ziel-u-nomerok",
+     "hinweis": "Die goldenen Scheiben auf der Theke.",
+     "falsch": {
+      "ziel-u-bilet": "Das ist die Eintrittskarte."
+     },
+     "danach": {
+      "ru": "Не потеря́йте его́.",
+      "de": "Verlieren Sie sie nicht."
+     }
+    },
+    {
+     "id": "bolshoi05",
+     "ru": "Возьми́те бино́кль.",
+     "de": "Nehmen Sie das Opernglas.",
+     "ziel": "ziel-u-binokl",
+     "hinweis": "Auf der Garderobentheke.",
+     "danach": {
+      "ru": "Тепе́рь всё бу́дет ви́дно.",
+      "de": "Jetzt wird man alles sehen."
+     }
+    },
+    {
+     "id": "bolshoi06",
+     "ru": "Купи́те програ́ммку.",
+     "de": "Kaufen Sie das Programmheft.",
+     "ziel": "ziel-u-programmka",
+     "hinweis": "Auf dem Tischchen neben der Treppe.",
+     "falsch": {
+      "ziel-u-tablichka": "Das ist nur das Schild."
+     },
+     "danach": {
+      "ru": "В ней напи́саны и́мена арти́стов.",
+      "de": "Darin stehen die Namen der Künstler."
+     }
+    },
+    {
+     "id": "bolshoi07",
+     "ru": "Посмотри́тесь в зе́ркало.",
+     "de": "Betrachten Sie sich im Spiegel.",
+     "ziel": "ziel-u-zerkalo",
+     "hinweis": "Rechts neben der Garderobe.",
+     "falsch": {
+      "ziel-u-okno": "Das ist ein Fenster."
+     },
+     "danach": {
+      "ru": "Вы прекра́сно вы́глядите!",
+      "de": "Sie sehen wunderbar aus!"
+     }
+    },
+    {
+     "id": "bolshoi08",
+     "ru": "Подними́тесь по ле́стнице.",
+     "de": "Gehen Sie die Treppe hinauf.",
+     "ziel": "ziel-u-lestnitsa",
+     "hinweis": "Die weiße Treppe in der Mitte.",
+     "falsch": {
+      "ziel-u-perila": "Das ist das Geländer."
+     },
+     "danach": {
+      "ru": "Осторо́жно, ступе́ньки!",
+      "de": "Vorsicht, Stufen!"
+     }
+    },
+    {
+     "id": "bolshoi09",
+     "ru": "Иди́те в буфе́т.",
+     "de": "Gehen Sie ans Buffet.",
+     "ziel": "ziel-u-bufet",
+     "hinweis": "Die Theke mit dem Schild БУФЕТ.",
+     "falsch": {
+      "ziel-u-kassa": "Das ist die Kasse."
+     },
+     "danach": {
+      "ru": "Что вам нали́ть?",
+      "de": "Was darf ich Ihnen einschenken?"
+     }
+    },
+    {
+     "id": "bolshoi10",
+     "ru": "Попро́буйте пиро́жное.",
+     "de": "Probieren Sie ein Törtchen.",
+     "ziel": "ziel-u-pirozhnoe",
+     "hinweis": "Auf dem Teller mit Fuß.",
+     "falsch": {
+      "ziel-u-buterbrod": "Das ist ein belegtes Brot."
+     },
+     "danach": {
+      "ru": "Вку́сно, пра́вда?",
+      "de": "Lecker, nicht wahr?"
+     }
+    },
+    {
+     "id": "bolshoi11",
+     "ru": "Вы́пейте бока́л шампа́нского.",
+     "de": "Trinken Sie ein Glas Sekt.",
+     "ziel": "ziel-u-shampanskoe",
+     "hinweis": "Die grüne Flasche auf der Theke.",
+     "falsch": {
+      "ziel-u-sok": "Das sind Saftflaschen."
+     },
+     "danach": {
+      "ru": "За теа́тр!",
+      "de": "Auf das Theater!"
+     }
+    },
+    {
+     "id": "bolshoi12",
+     "ru": "Покажи́те, где афи́ша «Щелку́нчика».",
+     "de": "Zeigen Sie das Plakat zum „Nussknacker“.",
+     "ziel": "ziel-u-afisha",
+     "hinweis": "Ein Plakat hängt an der Wand beim Eingang.",
+     "falsch": {
+      "ziel-u-preyskurant": "Das ist die Preistafel."
+     },
+     "danach": {
+      "ru": "Бале́т про щелку́нчика.",
+      "de": "Ein Ballett über einen Nussknacker."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "kassa",
+   "titel": "An der Kasse",
+   "zeichen": "🎟️",
+   "art": "luecke",
+   "runde": 8,
+   "regel": "<p><b>Für wohin / für wann?</b> <b>на</b> + Akkusativ: биле́т на сего́дня, на балко́н, на бале́т. <b>в</b> + Akkusativ: биле́т в теа́тр, в парте́р, в ло́жу.</p>",
+   "aufgaben": [
+    {
+     "text": "Два биле́та … балко́н, пожа́луйста.",
+     "de": "Zwei Karten für den Balkon, bitte.",
+     "richtig": {
+      "text": "на",
+      "erkl": "на + Akkusativ (wohin): на балко́н.",
+      "de": "Zwei Karten für den Balkon, bitte."
+     },
+     "falsch": [
+      {
+       "text": "в",
+       "de": "in",
+       "hinweis": "Beim Balkon sagt man на."
+      },
+      {
+       "text": "у",
+       "de": "bei",
+       "hinweis": "у verlangt den Genitiv und heißt „bei“."
+      }
+     ],
+     "blick": "bilet"
+    },
+    {
+     "text": "Есть биле́ты на …?",
+     "de": "Gibt es Karten für heute?",
+     "richtig": {
+      "text": "сего́дня",
+      "erkl": "на сего́дня: für heute.",
+      "de": "Gibt es Karten für heute?"
+     },
+     "falsch": [
+      {
+       "text": "сего́дняшний",
+       "de": "der heutige",
+       "hinweis": "Das ist ein Adjektiv und braucht ein Hauptwort."
+      },
+      {
+       "text": "днём",
+       "de": "am Tag",
+       "hinweis": "днём heißt „tagsüber“."
+      }
+     ]
+    },
+    {
+     "text": "Я хочу́ сиде́ть в ….",
+     "de": "Ich möchte im Parterre sitzen.",
+     "richtig": {
+      "text": "парте́ре",
+      "erkl": "Wo? Präpositiv: в парте́ре.",
+      "de": "Ich möchte im Parterre sitzen."
+     },
+     "falsch": [
+      {
+       "text": "парте́р",
+       "de": "ins Parterre",
+       "hinweis": "Akkusativ wäre „wohin?“; сиде́ть fragt „wo?“."
+      },
+      {
+       "text": "парте́ром",
+       "de": "mit dem Parterre",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ]
+    },
+    {
+     "text": "С вас две ты́сячи четы́реста ….",
+     "de": "Das macht 2400 Rubel.",
+     "richtig": {
+      "text": "рубле́й",
+      "erkl": "Nach 400 steht рубле́й (Genitiv Mehrzahl).",
+      "de": "Das macht 2400 Rubel."
+     },
+     "falsch": [
+      {
+       "text": "рубля́",
+       "de": "Rubel (2–4)",
+       "hinweis": "Entscheidend ist das letzte Wort der Zahl: четы́реста ist ein Hunderter."
+      },
+      {
+       "text": "рубль",
+       "de": "Rubel (1)",
+       "hinweis": "рубль steht nach 1, 21 …"
+      }
+     ],
+     "blick": "preyskurant"
+    },
+    {
+     "text": "Нача́ло в семь ….",
+     "de": "Beginn um sieben Uhr.",
+     "richtig": {
+      "text": "часо́в",
+      "erkl": "Nach 7 steht часо́в.",
+      "de": "Beginn um sieben Uhr."
+     },
+     "falsch": [
+      {
+       "text": "часа́",
+       "de": "der Stunde (2–4)",
+       "hinweis": "часа́ steht nach 2, 3, 4."
+      },
+      {
+       "text": "час",
+       "de": "die Stunde",
+       "hinweis": "час steht nach 1."
+      }
+     ],
+     "blick": "chasy"
+    },
+    {
+     "text": "Мо́жно заплати́ть …?",
+     "de": "Kann man mit Karte zahlen?",
+     "richtig": {
+      "text": "ка́ртой",
+      "erkl": "Womit? Instrumental: ка́ртой.",
+      "de": "Kann man mit Karte zahlen?"
+     },
+     "falsch": [
+      {
+       "text": "ка́рта",
+       "de": "die Karte",
+       "hinweis": "Womit? Instrumental."
+      },
+      {
+       "text": "ка́рту",
+       "de": "die Karte (Akk.)",
+       "hinweis": "Das wäre das, was man bezahlt."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gard",
+   "titel": "Mantel und Marke",
+   "zeichen": "🧥",
+   "art": "luecke",
+   "runde": 7,
+   "regel": "<p><b>Wohin?</b> Akkusativ: сдать пальто́ в гардеро́б, пове́сить на крючо́к. <b>Wo?</b> Präpositiv: пальто́ виси́т в гардеро́бе, на крючке́.</p>",
+   "aufgaben": [
+    {
+     "text": "Сда́йте пальто́ в ….",
+     "de": "Geben Sie den Mantel an der Garderobe ab.",
+     "richtig": {
+      "text": "гардеро́б",
+      "erkl": "Wohin? Akkusativ: в гардеро́б.",
+      "de": "Geben Sie den Mantel an der Garderobe ab."
+     },
+     "falsch": [
+      {
+       "text": "гардеро́бе",
+       "de": "in der Garderobe",
+       "hinweis": "Das wäre „wo?“; hier: wohin?"
+      },
+      {
+       "text": "гардеро́бом",
+       "de": "mit der Garderobe",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ],
+     "blick": "garderob"
+    },
+    {
+     "text": "Пальто́ виси́т на ….",
+     "de": "Der Mantel hängt am Haken.",
+     "richtig": {
+      "text": "крючке́",
+      "erkl": "Wo? Präpositiv: на крючке́ (das о fällt weg).",
+      "de": "Der Mantel hängt am Haken."
+     },
+     "falsch": [
+      {
+       "text": "крючо́к",
+       "de": "an den Haken",
+       "hinweis": "Das wäre „wohin?“."
+      },
+      {
+       "text": "крючка́",
+       "de": "des Hakens",
+       "hinweis": "Das ist der Genitiv."
+      }
+     ],
+     "blick": "kryuchok"
+    },
+    {
+     "text": "У меня́ нет ….",
+     "de": "Ich habe keine Marke.",
+     "richtig": {
+      "text": "номерка́",
+      "erkl": "нет + Genitiv: номерка́.",
+      "de": "Ich habe keine Marke."
+     },
+     "falsch": [
+      {
+       "text": "номеро́к",
+       "de": "die Marke",
+       "hinweis": "Nach нет steht der Genitiv."
+      },
+      {
+       "text": "номерко́м",
+       "de": "mit der Marke",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ],
+     "blick": "nomerok"
+    },
+    {
+     "text": "Я стою́ пе́ред ….",
+     "de": "Ich stehe vor dem Spiegel.",
+     "richtig": {
+      "text": "зе́ркалом",
+      "erkl": "пе́ред + Instrumental.",
+      "de": "Ich stehe vor dem Spiegel."
+     },
+     "falsch": [
+      {
+       "text": "зе́ркало",
+       "de": "der Spiegel",
+       "hinweis": "пе́ред verlangt den Instrumental."
+      },
+      {
+       "text": "зе́ркале",
+       "de": "im Spiegel",
+       "hinweis": "Das ist der Präpositiv."
+      }
+     ],
+     "blick": "zerkalo"
+    },
+    {
+     "text": "В антра́кте мы бы́ли в ….",
+     "de": "In der Pause waren wir am Buffet.",
+     "richtig": {
+      "text": "буфе́те",
+      "erkl": "Wo? Präpositiv: в буфе́те.",
+      "de": "In der Pause waren wir am Buffet."
+     },
+     "falsch": [
+      {
+       "text": "буфе́т",
+       "de": "ins Buffet",
+       "hinweis": "Akkusativ: wohin; hier: wo?"
+      },
+      {
+       "text": "буфе́том",
+       "de": "mit dem Buffet",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ],
+     "blick": "bufet"
+    }
+   ]
+  },
+  {
+   "id": "sagen",
+   "titel": "Was man im Theater sagt",
+   "zeichen": "💬",
+   "art": "bauen",
+   "runde": 6,
+   "regel": "<p>Höfliche Sätze an Kasse, Garderobe und Buffet. Ordne die Wörter.</p>",
+   "aufgaben": [
+    {
+     "ru": "Есть ли биле́ты на за́втра?",
+     "de": "Gibt es Karten für morgen?",
+     "dazu": [
+      "за́втрак"
+     ],
+     "erkl": "на за́втра – für morgen; ли macht daraus eine höfliche Frage."
+    },
+    {
+     "ru": "Да́йте, пожа́луйста, два биле́та в парте́р.",
+     "de": "Geben Sie mir bitte zwei Karten fürs Parterre.",
+     "dazu": [
+      "двух"
+     ],
+     "erkl": "два биле́та – nach два Genitiv Einzahl."
+    },
+    {
+     "ru": "Где здесь гардеро́б?",
+     "de": "Wo ist hier die Garderobe?",
+     "dazu": [
+      "Куда́"
+     ],
+     "erkl": "где – wo (Ort), куда́ wäre wohin."
+    },
+    {
+     "ru": "Ско́лько сто́ит бино́кль?",
+     "de": "Was kostet das Opernglas?",
+     "dazu": [
+      "сто́ят"
+     ],
+     "erkl": "бино́кль ist Einzahl: сто́ит."
+    },
+    {
+     "ru": "Мне ча́шку ча́я и пиро́жное.",
+     "de": "Für mich eine Tasse Tee und ein Törtchen.",
+     "dazu": [
+      "Я"
+     ],
+     "erkl": "мне – für mich; ча́шку – Akkusativ; ча́я – Genitiv."
+    },
+    {
+     "ru": "Когда́ начина́ется второ́й акт?",
+     "de": "Wann beginnt der zweite Akt?",
+     "dazu": [
+      "начина́ют"
+     ],
+     "erkl": "начина́ется – beginnt (von selbst), mit -ся."
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Wörter im Foyer",
+   "zeichen": "🎭",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Tippe links ein russisches und rechts das passende deutsche Wort an.</p>",
+   "aufgaben": [
+    {
+     "titel": "An der Kasse",
+     "paare": [
+      [
+       "ка́сса",
+       "die Kasse"
+      ],
+      [
+       "биле́т",
+       "die Karte"
+      ],
+      [
+       "сда́ча",
+       "das Wechselgeld"
+      ],
+      [
+       "нача́ло",
+       "der Beginn"
+      ],
+      [
+       "цена́",
+       "der Preis"
+      ]
+     ]
+    },
+    {
+     "titel": "Garderobe",
+     "paare": [
+      [
+       "пальто́",
+       "der Mantel"
+      ],
+      [
+       "ша́пка",
+       "die Mütze"
+      ],
+      [
+       "шарф",
+       "der Schal"
+      ],
+      [
+       "номеро́к",
+       "die Marke"
+      ],
+      [
+       "о́чередь",
+       "die Schlange"
+      ]
+     ]
+    },
+    {
+     "titel": "Buffet",
+     "paare": [
+      [
+       "сок",
+       "der Saft"
+      ],
+      [
+       "бока́л",
+       "das Sektglas"
+      ],
+      [
+       "пиро́жное",
+       "das Törtchen"
+      ],
+      [
+       "антра́кт",
+       "die Pause"
+      ],
+      [
+       "самова́р",
+       "der Samowar"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

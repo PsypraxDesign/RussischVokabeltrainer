@@ -457,14 +457,17 @@ Gorod.platzBau = function (THREE, W) {
         c.fillStyle = 'rgba(255,240,200,.95)'; for (let i = 0; i < 24; i++) { const t = (i % 12 + 1) / 12, s = i < 12 ? -1 : 1; c.beginPath(); c.arc(128 + s * (12 + 100 * t * t), 118 - 18 * t, 1 + 3.4 * t, 0, 7); c.fill(); }
     });
     // Ladeneingang im GUM: Bogenportal mit Glastür, Schriftband und gestreifter Markise. Tür nach +z
-    function portal(text, c, terrasse, puppen) {
+    function portal(text, c, terrasse, puppen, laden) {
         const g = new THREE.Group(), stein = mat(0xf0e2cc), licht = mat(0xfaf1e0), messing = mat(0x8c6a35);
         // Blick in den Laden: Café mit Theke, Supermarkt mit Regalen, Mode mit Kleiderstangen
-        const art = terrasse ? 'cafe' : puppen ? 'mode' : 'markt';
+        const art = laden ? laden : terrasse ? 'cafe' : puppen ? 'mode' : 'markt';
         const innen = einmal('laden' + art, () => { const m = leuchtet(mat(0xffffff, { map: leinwand(256, 256, (k, w, h) => {
             const v = k.createLinearGradient(0, 0, 0, h); v.addColorStop(0, '#fff0cf'); v.addColorStop(0.6, '#e2bd86'); v.addColorStop(1, '#8a6238'); k.fillStyle = v; k.fillRect(0, 0, w, h);
             const rund = (x, y, r, c) => { k.fillStyle = c; k.beginPath(); k.arc(x, y, r, 0, 7); k.fill(); }, eck = (x, y, b, t, c) => { k.fillStyle = c; k.fillRect(x, y, b, t); };
             if (art === 'markt') for (let r = 0; r < 4; r++) for (let i = 0; i < 11; i++) { const c = ['#c4513a', '#5f8f56', '#4e7aa8', '#e0a93a', '#f3e6cc', '#8f5a9a'][(i * 5 + r * 2) % 6]; if (r % 2) rund(17 + i * 22, 86 + r * 42, 9, c); else eck(8 + i * 22, 72 + r * 42, 16, 24, c); if (!i) eck(4, 97 + r * 42, 248, 5, '#7a7f84'); }
+            else if (art === 'buch') for (let r = 0; r < 4; r++) { eck(6, 98 + r * 40, 244, 6, '#6b4526'); for (let i = 0; i < 22; i++) { const h = 20 + (i * 7 + r * 5) % 11; eck(9 + i * 11, 98 + r * 40 - h, 9, h, ['#8f2f2a', '#2f5b7a', '#d9a441', '#3f6f5a', '#efe2cc', '#5a3f6b'][(i * 5 + r * 3) % 6]); } }
+            else if (art === 'bank') { eck(0, 170, 256, 86, '#5a4a3a'); eck(0, 162, 256, 9, '#c9b58f'); [0, 1, 2].forEach(i => { const x = 14 + i * 80; eck(x, 88, 68, 74, '#bcd6dc'); eck(x, 84, 68, 5, '#8c6a35'); rund(x + 34, 122, 10, '#e8c9a8'); eck(x + 20, 132, 28, 30, '#2f4a6b'); eck(x + 18, 58, 32, 18, '#1d3b2e'); eck(x + 23, 64, 22, 5, '#7fe0a0'); }); }
+            else if (art === 'zoo') { for (let r = 0; r < 2; r++) for (let i = 0; i < 3; i++) { const x = 10 + i * 82, y = 70 + r * 74; eck(x, y, 72, 52, '#3f9fb5'); eck(x, y + 43, 72, 9, '#d8c08a'); [0, 1, 2].forEach(f => { const X = x + 14 + f * 21, Y = y + 13 + (f * 13 + i * 7) % 24, F = ['#f08a2c', '#f6d04a', '#e2523f'][(f + i) % 3]; rund(X, Y, 5, F); eck(X - 9, Y - 3, 5, 6, F); }); eck(x + 8 + i * 6, y + 20, 3, 24, '#3f8f4f'); eck(x - 2, y - 4, 76, 5, '#33424f'); } eck(0, 214, 256, 42, '#8a5a34'); }
             else if (art === 'mode') [92, 176].forEach((y, r) => { eck(10, y - 16, 236, 4, '#5a4a3a'); for (let i = 0; i < 8; i++) { const x = 28 + i * 29, c = ['#9b3d5b', '#2f5f8b', '#d9a441', '#efe2cc', '#3f6f5a'][(i * 2 + r) % 5]; k.fillStyle = c; k.beginPath(); k.moveTo(x - 5, y - 10); k.lineTo(x + 5, y - 10); k.lineTo(x + 13, y + 50); k.lineTo(x - 13, y + 50); k.fill(); } });
             else { eck(0, 168, 256, 88, '#7a4a2a'); eck(0, 160, 256, 9, '#c99a5f'); eck(20, 84, 216, 5, '#7a4a2a'); eck(20, 126, 216, 5, '#7a4a2a'); for (let i = 0; i < 9; i++) { eck(28 + i * 24, 64, 12, 20, i % 2 ? '#f6efe0' : '#6f8f6a'); rund(34 + i * 24, 118, 8, i % 3 ? '#f6efe0' : '#b5553c'); } [60, 128, 196].forEach(x => { rund(x, 148, 13, '#d99a52'); rund(x, 143, 5, '#c4362a'); }); }
             [40, 100, 160, 220].forEach(x => rund(x, 28, 10, '#fffbe8'));

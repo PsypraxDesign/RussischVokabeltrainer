@@ -1,0 +1,41 @@
+{
+  "titel": {
+    "ru": "Ко́шкин дом",
+    "de": "Katzenkeller der Eremitage"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в подва́л к кота́м.",
+  "satz_hin_de": "Ich gehe in den Keller zu den Katzen.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Im Keller helfen",
+    "istoriya": "Lektionen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🐈",
+      "text": "Die Katzen strecken sich …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "ermitazh",
+      "zeichen": "🖼️",
+      "ru": "В Эрмита́ж",
+      "de": "Eremitage"
+    }
+  ],
+  "farbe": "#8a4a32",
+  "breite": 250
+}

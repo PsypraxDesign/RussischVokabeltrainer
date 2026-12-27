@@ -1,0 +1,46 @@
+{
+  "titel": {
+    "ru": "Но́мер 305",
+    "de": "Hotelzimmer"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в но́мер.",
+  "satz_hin_de": "Ich gehe ins Zimmer.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Im Zimmer"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🛏️",
+      "text": "Die Betten werden gemacht …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "gostinitsa",
+      "zeichen": "🛎️",
+      "ru": "В гости́ницу",
+      "de": "Hotelhalle"
+    },
+    {
+      "id": "restoran_gost",
+      "zeichen": "🥞",
+      "ru": "На за́втрак",
+      "de": "Frühstückssaal"
+    }
+  ],
+  "farbe": "#7e2a32",
+  "breite": 250
+}

@@ -1,0 +1,2155 @@
+{
+ "entdecken_hinweis": "Schau dich im Garten um. Tippe alles an: Jedes Ding hat einen Namen.",
+ "woerter": [
+  {
+   "id": "bassein",
+   "ru": "бассе́йн",
+   "de": "das Schwimmbecken",
+   "genus": "m",
+   "hotspot": "hs-bassein",
+   "satz": "Ле́том мы пла́ваем в бассе́йне.",
+   "satz_de": "Im Sommer schwimmen wir im Becken.",
+   "hinweis": "в бассе́йне – Präpositiv, denn wo? Endung -е. ле́том – im Sommer: Instrumental der Zeit, ohne Präposition."
+  },
+  {
+   "id": "shezlong",
+   "ru": "шезло́нг",
+   "de": "der Liegestuhl",
+   "genus": "m",
+   "hotspot": "hs-shezlong",
+   "satz": "Па́па спит в шезло́нге.",
+   "satz_de": "Papa schläft im Liegestuhl.",
+   "hinweis": "в шезло́нге – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "mangal",
+   "ru": "манга́л",
+   "de": "der Grill",
+   "genus": "m",
+   "hotspot": "hs-mangal",
+   "satz": "Дед жа́рит мя́со на манга́ле.",
+   "satz_de": "Opa grillt Fleisch auf dem Grill.",
+   "hinweis": "на манга́ле – Präpositiv, denn wo? Endung -е. жа́рить – braten, grillen."
+  },
+  {
+   "id": "yablonya",
+   "ru": "я́блоня",
+   "de": "der Apfelbaum",
+   "genus": "f",
+   "hotspot": "hs-yablonya",
+   "satz": "Под я́блоней прохла́дно.",
+   "satz_de": "Unter dem Apfelbaum ist es kühl.",
+   "hinweis": "под я́блоней – Instrumental, denn под bei „wo?“: я́блоня → я́блоней."
+  },
+  {
+   "id": "skameyka",
+   "ru": "скаме́йка",
+   "de": "die Bank (zum Sitzen)",
+   "genus": "f",
+   "hotspot": "hs-skameyka",
+   "satz": "Кот спит на скаме́йке.",
+   "satz_de": "Der Kater schläft auf der Bank.",
+   "hinweis": "на скаме́йке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "kacheli",
+   "ru": "каче́ли",
+   "de": "die Schaukel",
+   "genus": "pl",
+   "hotspot": "hs-kacheli",
+   "satz": "Ко́ля кача́ется на каче́лях.",
+   "satz_de": "Kolja schaukelt.",
+   "hinweis": "каче́ли gibt es nur in der Mehrzahl. на каче́лях – Präpositiv Mehrzahl."
+  },
+  {
+   "id": "tsvety",
+   "ru": "цветы́",
+   "de": "die Blumen",
+   "genus": "pl",
+   "hotspot": "hs-tsvety",
+   "satz": "Ле́том цвету́т цветы́.",
+   "satz_de": "Im Sommer blühen die Blumen.",
+   "hinweis": "цветы́ – Mehrzahl von цвето́к. ле́том – Instrumental der Zeit."
+  },
+  {
+   "id": "zabor",
+   "ru": "забо́р",
+   "de": "der Zaun",
+   "genus": "m",
+   "hotspot": "hs-zabor",
+   "satz": "Ко́ля перелеза́ет че́рез забо́р.",
+   "satz_de": "Kolja klettert über den Zaun.",
+   "hinweis": "че́рез забо́р – Akkusativ, denn че́рез (über, durch) verlangt ihn."
+  },
+  {
+   "id": "yabloko",
+   "ru": "я́блоко",
+   "de": "der Apfel",
+   "genus": "n",
+   "hotspot": "hs-yabloko",
+   "satz": "Я ем кра́сное я́блоко.",
+   "satz_de": "Ich esse einen roten Apfel.",
+   "hinweis": "кра́сное я́блоко – Akkusativ, denn was? Sächlich: wie im Nominativ."
+  },
+  {
+   "id": "zont",
+   "ru": "зонт от со́лнца",
+   "de": "der Sonnenschirm",
+   "genus": "m",
+   "hotspot": "hs-zont",
+   "satz": "Мы сиди́м под зонто́м.",
+   "satz_de": "Wir sitzen unter dem Schirm.",
+   "hinweis": "под зонто́м – Instrumental, denn под bei „wo?“: зонт → зонто́м."
+  },
+  {
+   "id": "gryadka",
+   "ru": "гря́дка",
+   "de": "das Gemüsebeet",
+   "genus": "f",
+   "hotspot": "hs-gryadka",
+   "satz": "Ба́бушка полива́ет гря́дку.",
+   "satz_de": "Oma gießt das Beet.",
+   "hinweis": "гря́дку – Akkusativ, denn was gießt sie? Endung -а → -у."
+  },
+  {
+   "id": "teplitsa",
+   "ru": "тепли́ца",
+   "de": "das Gewächshaus",
+   "genus": "f",
+   "hotspot": "hs-teplitsa",
+   "satz": "В тепли́це расту́т помидо́ры.",
+   "satz_de": "Im Gewächshaus wachsen Tomaten.",
+   "hinweis": "в тепли́це – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "leyka",
+   "ru": "ле́йка",
+   "de": "die Gießkanne",
+   "genus": "f",
+   "hotspot": "hs-leyka",
+   "satz": "Ма́ша несёт ле́йку.",
+   "satz_de": "Mascha trägt die Gießkanne.",
+   "hinweis": "ле́йку – Akkusativ, denn was? Endung -а → -у."
+  },
+  {
+   "id": "tachka",
+   "ru": "та́чка",
+   "de": "die Schubkarre",
+   "genus": "f",
+   "hotspot": "hs-tachka",
+   "satz": "Дед везёт зе́млю в та́чке.",
+   "satz_de": "Opa fährt Erde in der Schubkarre.",
+   "hinweis": "в та́чке – Präpositiv, denn worin? зе́млю – Akkusativ, denn was? (земля́ → зе́млю, die Betonung springt)."
+  },
+  {
+   "id": "yozh",
+   "ru": "ёж",
+   "de": "der Igel",
+   "genus": "m",
+   "hotspot": "hs-yozh",
+   "satz": "Но́чью в саду́ шурши́т ёж.",
+   "satz_de": "Nachts raschelt ein Igel im Garten.",
+   "hinweis": "в саду́ – Präpositiv, Sonderendung -у́. но́чью – nachts: Instrumental der Zeit. Mehrzahl: ежи́."
+  },
+  {
+   "id": "skvorechnik",
+   "ru": "скворе́чник",
+   "de": "das Vogelhaus",
+   "genus": "m",
+   "hotspot": "hs-skvorechnik",
+   "satz": "Весно́й в скворе́чнике живу́т пти́цы.",
+   "satz_de": "Im Frühling wohnen Vögel im Vogelhaus.",
+   "hinweis": "в скворе́чнике – Präpositiv, denn wo? весно́й – im Frühling: Instrumental der Zeit."
+  },
+  {
+   "id": "shashlyk",
+   "ru": "шашлы́к",
+   "de": "der Schaschlik (Grillspieß)",
+   "genus": "m",
+   "hotspot": "hs-shashlyk",
+   "satz": "Ве́чером мы бу́дем есть шашлы́к.",
+   "satz_de": "Am Abend werden wir Schaschlik essen.",
+   "hinweis": "бу́дем есть – Zukunft: бу́дем + Grundform. шашлы́к – Akkusativ, denn was? Unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "shlang",
+   "ru": "шланг",
+   "de": "der Gartenschlauch",
+   "genus": "m",
+   "hotspot": "hs-shlang",
+   "satz": "Из шла́нга течёт вода́.",
+   "satz_de": "Aus dem Schlauch fließt Wasser.",
+   "hinweis": "из шла́нга – Genitiv, denn из (aus) verlangt ihn: шланг → шла́нга."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "trava",
+   "ru": "трава́",
+   "de": "das Gras",
+   "genus": "f",
+   "satz": "Трава́ в саду́ зелёная.",
+   "satz_de": "Das Gras im Garten ist grün.",
+   "hinweis": "в саду́ – Präpositiv, denn wo? Sonderendung -у́. зелёная – weiblich, denn трава́ ist weiblich."
+  },
+  {
+   "id": "dorozhka",
+   "ru": "доро́жка",
+   "de": "der Gartenweg",
+   "genus": "f",
+   "satz": "По доро́жке мы идём к тепли́це.",
+   "satz_de": "Auf dem Weg gehen wir zum Gewächshaus.",
+   "hinweis": "по доро́жке – Dativ nach по (entlang). к тепли́це – Dativ nach к (zu)."
+  },
+  {
+   "id": "kalitka",
+   "ru": "кали́тка",
+   "de": "die Gartenpforte",
+   "genus": "f",
+   "satz": "Кали́тка откры́та.",
+   "satz_de": "Die Pforte ist offen.",
+   "hinweis": "откры́та – Kurzform, weiblich wie кали́тка."
+  },
+  {
+   "id": "stena",
+   "ru": "стена́ до́ма",
+   "de": "die Hauswand",
+   "genus": "f",
+   "satz": "У стены́ до́ма расту́т цветы́.",
+   "satz_de": "An der Hauswand wachsen Blumen.",
+   "hinweis": "у стены́ до́ма – Genitiv nach у (bei, an): стена́ → стены́, дом → до́ма."
+  },
+  {
+   "id": "krysha",
+   "ru": "кры́ша",
+   "de": "das Dach",
+   "genus": "f",
+   "satz": "На кры́ше сиди́т кот.",
+   "satz_de": "Auf dem Dach sitzt der Kater.",
+   "hinweis": "на кры́ше – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "Ма́ма смо́трит из окна́.",
+   "satz_de": "Mama schaut aus dem Fenster.",
+   "hinweis": "из окна́ – Genitiv, denn из (aus) verlangt ihn: окно́ → окна́."
+  },
+  {
+   "id": "stavni",
+   "ru": "ста́вни",
+   "de": "die Fensterläden",
+   "genus": "pl",
+   "satz": "Ста́вни голубы́е.",
+   "satz_de": "Die Fensterläden sind blau.",
+   "hinweis": "ста́вни – Mehrzahl (Einzahl ста́вня), deshalb голубы́е."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Дверь в дом откры́та.",
+   "satz_de": "Die Tür ins Haus ist offen.",
+   "hinweis": "в дом – Akkusativ, denn wohin? дверь ist weiblich: откры́та."
+  },
+  {
+   "id": "fonar",
+   "ru": "фона́рь",
+   "de": "die Laterne",
+   "genus": "m",
+   "satz": "Ве́чером гори́т фона́рь.",
+   "satz_de": "Am Abend brennt die Laterne.",
+   "hinweis": "ве́чером – am Abend: Instrumental der Zeit. фона́рь ist männlich."
+  },
+  {
+   "id": "terrasa",
+   "ru": "терра́са",
+   "de": "die Terrasse",
+   "genus": "f",
+   "satz": "Мы за́втракаем на терра́се.",
+   "satz_de": "Wir frühstücken auf der Terrasse.",
+   "hinweis": "на терра́се – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "stol",
+   "ru": "стол",
+   "de": "der Tisch",
+   "genus": "m",
+   "satz": "Самова́р стои́т на столе́.",
+   "satz_de": "Der Samowar steht auf dem Tisch.",
+   "hinweis": "на столе́ – Präpositiv, denn wo? стол → на столе́."
+  },
+  {
+   "id": "stul",
+   "ru": "стул",
+   "de": "der Stuhl",
+   "genus": "m",
+   "satz": "Ма́ма сиди́т на сту́ле.",
+   "satz_de": "Mama sitzt auf dem Stuhl.",
+   "hinweis": "на сту́ле – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "samovar",
+   "ru": "самова́р",
+   "de": "der Samowar",
+   "genus": "m",
+   "satz": "В самова́ре горя́чая вода́.",
+   "satz_de": "Im Samowar ist heißes Wasser.",
+   "hinweis": "в самова́ре – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "chashka",
+   "ru": "ча́шка",
+   "de": "die Tasse",
+   "genus": "f",
+   "satz": "Я пью чай из ча́шки.",
+   "satz_de": "Ich trinke Tee aus der Tasse.",
+   "hinweis": "из ча́шки – Genitiv, denn из verlangt ihn: -а → -и nach ш."
+  },
+  {
+   "id": "ugli",
+   "ru": "у́гли",
+   "de": "die glühenden Kohlen",
+   "genus": "pl",
+   "satz": "В манга́ле горя́т у́гли.",
+   "satz_de": "Im Grill glühen die Kohlen.",
+   "hinweis": "в манга́ле – Präpositiv, denn wo? Einzahl: у́голь."
+  },
+  {
+   "id": "drova",
+   "ru": "дрова́",
+   "de": "das Brennholz",
+   "genus": "pl",
+   "satz": "Мы несём дрова́.",
+   "satz_de": "Wir tragen Holz.",
+   "hinweis": "дрова́ gibt es nur in der Mehrzahl."
+  },
+  {
+   "id": "voda",
+   "ru": "вода́",
+   "de": "das Wasser",
+   "genus": "f",
+   "satz": "В воде́ пла́вает у́точка.",
+   "satz_de": "Im Wasser schwimmt eine Ente.",
+   "hinweis": "в воде́ – Präpositiv, denn wo? вода́ → воде́."
+  },
+  {
+   "id": "krug",
+   "ru": "надувно́й круг",
+   "de": "der Schwimmring",
+   "genus": "m",
+   "satz": "Ко́ля пла́вает с кру́гом.",
+   "satz_de": "Kolja schwimmt mit dem Ring.",
+   "hinweis": "с кру́гом – Instrumental nach с (mit)."
+  },
+  {
+   "id": "utochka",
+   "ru": "у́точка",
+   "de": "die Gummiente",
+   "genus": "f",
+   "satz": "Жёлтая у́точка пла́вает.",
+   "satz_de": "Die gelbe Ente schwimmt.",
+   "hinweis": "у́точка – Verkleinerung von у́тка. жёлтая – weiblich auf -ая."
+  },
+  {
+   "id": "lesenka",
+   "ru": "ле́сенка",
+   "de": "die kleine Leiter (am Becken)",
+   "genus": "f",
+   "satz": "Ма́ша поднима́ется по ле́сенке.",
+   "satz_de": "Mascha klettert die Leiter hoch.",
+   "hinweis": "по ле́сенке – Dativ nach по (entlang, über)."
+  },
+  {
+   "id": "polotentse",
+   "ru": "полоте́нце",
+   "de": "das Handtuch",
+   "genus": "n",
+   "satz": "Ма́ша вытира́ется полоте́нцем.",
+   "satz_de": "Mascha trocknet sich mit dem Handtuch ab.",
+   "hinweis": "полоте́нцем – Instrumental, denn womit?"
+  },
+  {
+   "id": "korzina",
+   "ru": "корзи́на",
+   "de": "der Korb",
+   "genus": "f",
+   "satz": "В корзи́не лежа́т я́блоки.",
+   "satz_de": "Im Korb liegen Äpfel.",
+   "hinweis": "в корзи́не – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "lestnitsa",
+   "ru": "ле́стница",
+   "de": "die Leiter",
+   "genus": "f",
+   "satz": "Дед стои́т на ле́стнице.",
+   "satz_de": "Opa steht auf der Leiter.",
+   "hinweis": "на ле́стнице – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "pomidor",
+   "ru": "помидо́р",
+   "de": "die Tomate",
+   "genus": "m",
+   "satz": "Помидо́ры кра́сные.",
+   "satz_de": "Die Tomaten sind rot.",
+   "hinweis": "помидо́ры – Mehrzahl von помидо́р. кра́сные – Mehrzahl."
+  },
+  {
+   "id": "morkov",
+   "ru": "морко́вь",
+   "de": "die Möhre(n)",
+   "genus": "f",
+   "satz": "Мы вытя́гиваем морко́вь из земли́.",
+   "satz_de": "Wir ziehen Möhren aus der Erde.",
+   "hinweis": "из земли́ – Genitiv nach из. морко́вь ist weiblich und meist in der Einzahl für die Sorte."
+  },
+  {
+   "id": "kapusta",
+   "ru": "капу́ста",
+   "de": "der Kohl",
+   "genus": "f",
+   "satz": "На гря́дке растёт капу́ста.",
+   "satz_de": "Auf dem Beet wächst Kohl.",
+   "hinweis": "на гря́дке – Präpositiv, denn wo? капу́ста steht meist in der Einzahl."
+  },
+  {
+   "id": "ogurets",
+   "ru": "огуре́ц",
+   "de": "die Gurke",
+   "genus": "m",
+   "satz": "Ба́бушка со́лит огурцы́.",
+   "satz_de": "Oma legt Gurken ein.",
+   "hinweis": "огурцы́ – Akkusativ Mehrzahl; das е fällt aus: огуре́ц → огурцы́."
+  },
+  {
+   "id": "ukrop",
+   "ru": "укро́п",
+   "de": "der Dill",
+   "genus": "m",
+   "satz": "Суп с укро́пом о́чень вку́сный.",
+   "satz_de": "Suppe mit Dill ist sehr lecker.",
+   "hinweis": "с укро́пом – Instrumental nach с (mit)."
+  },
+  {
+   "id": "pugalo",
+   "ru": "пуга́ло",
+   "de": "die Vogelscheuche",
+   "genus": "n",
+   "satz": "Пуга́ло пуга́ет воробьёв.",
+   "satz_de": "Die Vogelscheuche verscheucht die Spatzen.",
+   "hinweis": "воробьёв – Akkusativ Mehrzahl, denn wen? Lebewesen: wie im Genitiv."
+  },
+  {
+   "id": "podsolnukh",
+   "ru": "подсо́лнух",
+   "de": "die Sonnenblume",
+   "genus": "m",
+   "satz": "Подсо́лнух смо́трит на со́лнце.",
+   "satz_de": "Die Sonnenblume schaut zur Sonne.",
+   "hinweis": "на со́лнце – Akkusativ, denn wohin schaut sie?"
+  },
+  {
+   "id": "kust",
+   "ru": "куст",
+   "de": "der Busch",
+   "genus": "m",
+   "satz": "Под кусто́м прохла́дно.",
+   "satz_de": "Unter dem Busch ist es kühl.",
+   "hinweis": "под кусто́м – Instrumental, denn под bei „wo?“."
+  },
+  {
+   "id": "lopata",
+   "ru": "лопа́та",
+   "de": "der Spaten",
+   "genus": "f",
+   "satz": "Дед копа́ет зе́млю лопа́той.",
+   "satz_de": "Opa gräbt die Erde mit dem Spaten um.",
+   "hinweis": "лопа́той – Instrumental, denn womit? Endung -а → -ой."
+  },
+  {
+   "id": "blyudtse",
+   "ru": "блю́дце",
+   "de": "die Untertasse",
+   "genus": "n",
+   "satz": "Ма́ша ста́вит блю́дце с водо́й.",
+   "satz_de": "Mascha stellt eine Schale mit Wasser hin.",
+   "hinweis": "с водо́й – Instrumental nach с (mit)."
+  },
+  {
+   "id": "kot",
+   "ru": "кот",
+   "de": "der Kater",
+   "genus": "m",
+   "satz": "Ба́рсик спит на скаме́йке.",
+   "satz_de": "Barsik schläft auf der Bank.",
+   "hinweis": "на скаме́йке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "babochka",
+   "ru": "ба́бочка",
+   "de": "der Schmetterling",
+   "genus": "f",
+   "satz": "Ба́бочка сиди́т на цветке́.",
+   "satz_de": "Ein Schmetterling sitzt auf der Blume.",
+   "hinweis": "на цветке́ – Präpositiv, denn wo? цвето́к → цветке́ (о fällt aus)."
+  },
+  {
+   "id": "ptitsa",
+   "ru": "пти́ца",
+   "de": "der Vogel",
+   "genus": "f",
+   "satz": "Пти́ца поёт у́тром.",
+   "satz_de": "Der Vogel singt am Morgen.",
+   "hinweis": "у́тром – Instrumental der Zeit, ohne Präposition."
+  },
+  {
+   "id": "beryoza",
+   "ru": "берёза",
+   "de": "die Birke",
+   "genus": "f",
+   "satz": "За забо́ром растёт берёза.",
+   "satz_de": "Hinter dem Zaun wächst eine Birke.",
+   "hinweis": "за забо́ром – Instrumental, denn за bei „wo?“."
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка",
+   "de": "das Schild",
+   "genus": "f",
+   "satz": "На табли́чке напи́сано «Осторо́жно, ежи́!».",
+   "satz_de": "Auf dem Schild steht „Vorsicht, Igel!“.",
+   "hinweis": "на табли́чке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "sosedniy_dom",
+   "ru": "сосе́дний дом",
+   "de": "das Nachbarhaus",
+   "genus": "m",
+   "satz": "Сосе́дний дом о́чень ма́ленький.",
+   "satz_de": "Das Nachbarhaus ist sehr klein.",
+   "hinweis": "сосе́дний – weiches Adjektiv auf -ий: benachbart."
+  },
+  {
+   "id": "nebo",
+   "ru": "не́бо",
+   "de": "der Himmel",
+   "genus": "n",
+   "satz": "Не́бо голубо́е, све́тит со́лнце.",
+   "satz_de": "Der Himmel ist blau, die Sonne scheint.",
+   "hinweis": "голубо́е – sächlich auf -ое, denn не́бо ist sächlich. све́тит – scheint."
+  },
+  {
+   "id": "mama",
+   "ru": "ма́ма",
+   "de": "die Mama",
+   "genus": "f",
+   "satz": "Ма́ма пьёт чай на терра́се.",
+   "satz_de": "Mama trinkt Tee auf der Terrasse.",
+   "hinweis": "на терра́се – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "dedushka",
+   "ru": "де́душка",
+   "de": "der Opa",
+   "genus": "m",
+   "satz": "Де́душка гото́вит шашлы́к.",
+   "satz_de": "Opa macht Schaschlik.",
+   "hinweis": "де́душка endet auf -а, ist aber männlich: он гото́вит."
+  },
+  {
+   "id": "babushka",
+   "ru": "ба́бушка",
+   "de": "die Oma",
+   "genus": "f",
+   "satz": "Ба́бушка рабо́тает в огоро́де.",
+   "satz_de": "Oma arbeitet im Gemüsegarten.",
+   "hinweis": "в огоро́де – Präpositiv, denn wo?"
+  },
+  {
+   "id": "masha",
+   "ru": "Ма́ша",
+   "de": "Mascha (das Mädchen)",
+   "genus": "f",
+   "satz": "Ма́ше во́семь лет.",
+   "satz_de": "Mascha ist acht Jahre alt.",
+   "hinweis": "Ма́ше – Dativ, denn beim Alter steht die Person im Dativ."
+  },
+  {
+   "id": "kolya",
+   "ru": "Ко́ля",
+   "de": "Kolja (der Junge)",
+   "genus": "m",
+   "satz": "Ко́ле пять лет.",
+   "satz_de": "Kolja ist fünf Jahre alt.",
+   "hinweis": "Ко́ле – Dativ beim Alter."
+  }
+ ],
+ "raum": {
+  "start": {
+   "x": 5.3,
+   "z": -0.7,
+   "dreh": 0.0,
+   "neig": -0.14
+  },
+  "orte": [
+   {
+    "x": 5.3,
+    "z": -0.7,
+    "dreh": 0.0,
+    "neig": -0.14,
+    "ru": "Весь сад",
+    "de": "ganzer Garten"
+   },
+   {
+    "x": 6.6,
+    "z": -2.6,
+    "dreh": -1.5707963267948966,
+    "neig": -0.3,
+    "ru": "Бассе́йн",
+    "de": "Pool"
+   },
+   {
+    "x": 7.4,
+    "z": -5.6,
+    "dreh": -0.75,
+    "neig": -0.05,
+    "ru": "Я́блоня",
+    "de": "Apfelbaum"
+   },
+   {
+    "x": 4.6,
+    "z": -2.9,
+    "dreh": 2.45,
+    "neig": -0.4,
+    "ru": "Манга́л",
+    "de": "Grill"
+   },
+   {
+    "x": 3.5,
+    "z": -3.6,
+    "dreh": 1.2,
+    "neig": -0.25,
+    "ru": "Терра́са",
+    "de": "Terrasse"
+   },
+   {
+    "x": 4.2,
+    "z": -4.9,
+    "dreh": 0.6,
+    "neig": -0.2,
+    "ru": "Каче́ли",
+    "de": "Schaukel und Beete"
+   },
+   {
+    "x": 5.4,
+    "z": -4.3,
+    "dreh": -0.3,
+    "neig": -0.35,
+    "ru": "Ёж",
+    "de": "Igel und Vogelhaus"
+   }
+  ],
+  "spiegel": [
+   5.5,
+   1.5,
+   -4.0
+  ],
+  "himmel": true,
+  "boden": "trava",
+  "boeden": [
+   [
+    "dorozhka",
+    4.5,
+    -8.8,
+    5.9,
+    -0.1
+   ]
+  ],
+  "figuren": {
+   "dedushka": {
+    "name": "Ива́н Ильи́ч",
+    "stimme": "maennlich",
+    "haar": "#d8d5ce",
+    "oben": "#7a6a4a",
+    "hose": "#4a4238",
+    "x": 0.55,
+    "z": -0.55,
+    "ry": -1.5707963267948966
+   },
+   "babushka": {
+    "name": "Ни́на Петро́вна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#c9c4bc",
+    "oben": "#8a6f9a",
+    "hose": "#5a4a58",
+    "x": 4.95,
+    "z": -7.9,
+    "ry": -1.5707963267948966
+   },
+   "mama": {
+    "name": "Ве́ра",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#6b4226",
+    "oben": "#d9a7a0",
+    "hose": "#4a4f66",
+    "x": 2.12,
+    "z": -4.55,
+    "ry": -1.5707963267948966,
+    "sitzt": true,
+    "beine": true,
+    "podest": 0.05
+   },
+   "kolya": {
+    "name": "Ко́ля",
+    "stimme": "weiblich",
+    "haar": "#a8743e",
+    "oben": "#5f9a6a",
+    "hose": "#4a6a94",
+    "gross": 0.68,
+    "x": 2.55,
+    "z": -6.72,
+    "ry": 0.0,
+    "sitzt": true,
+    "beine": true,
+    "podest": 0.24
+   },
+   "masha": {
+    "name": "Ма́ша",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a5a30",
+    "oben": "#d8a23f",
+    "hose": "#4f6f8f",
+    "gross": 0.78,
+    "x": 10.45,
+    "z": -3.0,
+    "ry": -1.5707963267948966
+   },
+   "papa": {
+    "name": "Андре́й",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#7d93ab",
+    "hose": "#3a3f4a",
+    "x": 8.3,
+    "z": -4.75,
+    "ry": 0.0,
+    "sitzt": true,
+    "beine": true,
+    "weg": true
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "grill",
+   "ru": "Шашлы́к и дождь",
+   "de": "Schaschlik und Regen",
+   "zeichen": "🌧️",
+   "thema": "Zukunft: бу́дем, бу́дет – und das Wetter",
+   "szenen": [
+    {
+     "ru": "Воскресе́нье. Ле́том жа́рко.",
+     "de": "Sonntag. Im Sommer ist es heiß.",
+     "licht": null,
+     "ort": {
+      "x": 4.8,
+      "z": -3.2,
+      "auf": {
+       "x": 3.9,
+       "y": 1.0,
+       "z": -1.7
+      }
+     },
+     "figuren": {
+      "dedushka": {
+       "x": 4.3,
+       "z": -1.75,
+       "ry": -1.5707963267948966
+      },
+      "mama": {
+       "x": 2.12,
+       "z": -4.55,
+       "ry": -1.5707963267948966,
+       "sitzt": true,
+       "beine": true,
+       "podest": 0.05
+      }
+     }
+    },
+    {
+     "ru": "Сего́дня мы бу́дем жа́рить шашлы́к.",
+     "de": "Heute werden wir Schaschlik grillen.",
+     "wer": "dedushka",
+     "blick": "shashlyk"
+    },
+    {
+     "ru": "А не бу́дет дождя́?",
+     "de": "Wird es nicht regnen?",
+     "wer": "mama"
+    },
+    {
+     "ru": "Что ты! Не́бо голубо́е, со́лнце све́тит.",
+     "de": "Ach was! Der Himmel ist blau, die Sonne scheint.",
+     "wer": "dedushka",
+     "blick": "nebo"
+    },
+    {
+     "ru": "Дед несёт дрова́ и зажига́ет манга́л.",
+     "de": "Opa bringt Holz und zündet den Grill an.",
+     "blick": "drova",
+     "figuren": {
+      "dedushka": {
+       "x": 2.45,
+       "z": -1.55,
+       "ry": 1.2
+      }
+     }
+    },
+    {
+     "ru": "Ка́ждый ждёт вку́сный обе́д.",
+     "de": "Jeder wartet auf das leckere Essen.",
+     "blick": "stol",
+     "figuren": {
+      "dedushka": {
+       "x": 4.3,
+       "z": -1.75,
+       "ry": -1.5707963267948966
+      }
+     }
+    },
+    {
+     "ru": "Вдруг на не́бе чёрные ту́чи.",
+     "de": "Plötzlich sind schwarze Wolken am Himmel.",
+     "licht": "abend",
+     "blick": "nebo"
+    },
+    {
+     "ru": "Начина́ется си́льный дождь!",
+     "de": "Es fängt stark zu regnen an!",
+     "blick": "mangal"
+    },
+    {
+     "ru": "Скоре́е! Бежи́м на терра́су!",
+     "de": "Schnell! Laufen wir auf die Terrasse!",
+     "wer": "mama",
+     "figuren": {
+      "mama": {
+       "x": 2.2,
+       "z": -3.0,
+       "ry": 1.5707963267948966,
+       "sitzt": false,
+       "podest": 0.07
+      },
+      "dedushka": {
+       "x": 2.2,
+       "z": -2.2,
+       "ry": 0.0,
+       "podest": 0.07
+      }
+     }
+    },
+    {
+     "ru": "Дед де́ржит зо́нтик над манга́лом.",
+     "de": "Opa hält einen Schirm über den Grill.",
+     "ort": {
+      "x": 4.8,
+      "z": -3.2,
+      "auf": {
+       "x": 3.9,
+       "y": 1.0,
+       "z": -1.7
+      }
+     },
+     "figuren": {
+      "dedushka": {
+       "x": 4.2,
+       "z": -1.75,
+       "ry": -1.5707963267948966,
+       "podest": 0
+      }
+     }
+    },
+    {
+     "ru": "Ничего́, шашлы́к бу́дет всё равно́!",
+     "de": "Macht nichts, Schaschlik wird es trotzdem geben!",
+     "wer": "dedushka",
+     "blick": "dedushka"
+    },
+    {
+     "ru": "Че́рез час все едя́т и смею́тся под кры́шей.",
+     "de": "Nach einer Stunde essen alle und lachen unter dem Dach.",
+     "licht": "abend",
+     "ort": {
+      "x": 3.3,
+      "z": -2.7,
+      "auf": {
+       "x": 1.5,
+       "y": 0.9,
+       "z": -4.3
+      }
+     },
+     "figuren": {
+      "mama": {
+       "x": 2.12,
+       "z": -4.55,
+       "ry": -1.5707963267948966,
+       "sitzt": true,
+       "beine": true,
+       "podest": 0.05
+      },
+      "dedushka": {
+       "x": 1.3,
+       "z": -3.75,
+       "ry": 1.4,
+       "podest": 0.07
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что бу́дут де́лать сего́дня?",
+     "de": "Was werden sie heute machen?",
+     "richtig": {
+      "ru": "Они́ бу́дут жа́рить шашлы́к.",
+      "de": "Sie werden Schaschlik grillen."
+     },
+     "falsch": [
+      {
+       "ru": "Они́ бу́дут пла́вать в бассе́йне.",
+       "de": "Sie werden im Becken schwimmen.",
+       "hinweis": "Vom Baden ist nicht die Rede. Was sagt Opa?"
+      },
+      {
+       "ru": "Они́ бу́дут полива́ть цветы́.",
+       "de": "Sie werden die Blumen gießen.",
+       "hinweis": "Das Gießen erledigt an diesem Tag der Regen."
+      }
+     ]
+    },
+    {
+     "ru": "Како́е не́бо у́тром?",
+     "de": "Wie ist der Himmel am Anfang?",
+     "richtig": {
+      "ru": "Оно́ голубо́е.",
+      "de": "Er ist blau."
+     },
+     "falsch": [
+      {
+       "ru": "Оно́ чёрное.",
+       "de": "Er ist schwarz.",
+       "hinweis": "Schwarz werden erst die Wolken, später."
+      },
+      {
+       "ru": "Оно́ се́рое.",
+       "de": "Er ist grau.",
+       "hinweis": "Opa beschreibt einen sonnigen Himmel."
+      }
+     ]
+    },
+    {
+     "ru": "Куда́ все бегу́т?",
+     "de": "Wohin laufen alle?",
+     "richtig": {
+      "ru": "Они́ бегу́т на терра́су.",
+      "de": "Sie laufen auf die Terrasse."
+     },
+     "falsch": [
+      {
+       "ru": "Они́ бегу́т в тепли́цу.",
+       "de": "Sie laufen ins Gewächshaus.",
+       "hinweis": "Im Gewächshaus wäre es auch trocken, aber Mama nennt einen anderen Ort."
+      },
+      {
+       "ru": "Они́ бегу́т в бассе́йн.",
+       "de": "Sie laufen ins Becken.",
+       "hinweis": "Im Becken wird man erst recht nass."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лает дед под дождём?",
+     "de": "Was macht Opa im Regen?",
+     "richtig": {
+      "ru": "Он де́ржит зо́нтик над манга́лом.",
+      "de": "Er hält einen Schirm über den Grill."
+     },
+     "falsch": [
+      {
+       "ru": "Он спит под я́блоней.",
+       "de": "Er schläft unter dem Apfelbaum.",
+       "hinweis": "Opa bleibt beim Essen. Was will er retten?"
+      },
+      {
+       "ru": "Он идёт домо́й.",
+       "de": "Er geht ins Haus.",
+       "hinweis": "Er gibt nicht auf: Der Schaschlik soll fertig werden."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    5,
+    7,
+    8,
+    12
+   ]
+  },
+  {
+   "id": "yabloki",
+   "ru": "Урожа́й я́блок",
+   "de": "Die Apfelernte",
+   "zeichen": "🍎",
+   "thema": "Jahreszeiten: ле́том, о́сенью, зимо́й",
+   "szenen": [
+    {
+     "ru": "В а́вгусте я́блоки уже́ кра́сные.",
+     "de": "Im August sind die Äpfel schon rot.",
+     "licht": "morgen",
+     "blick": "yablonya",
+     "figuren": {
+      "dedushka": {
+       "x": 8.5,
+       "z": -5.7,
+       "ry": 2.9
+      },
+      "kolya": {
+       "x": 7.3,
+       "z": -5.7,
+       "ry": 2.4,
+       "sitzt": false,
+       "podest": 0
+      },
+      "mama": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Ко́ля, сего́дня мы собира́ем я́блоки.",
+     "de": "Kolja, heute ernten wir Äpfel.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "Дед ста́вит ле́стницу к я́блоне.",
+     "de": "Opa stellt die Leiter an den Apfelbaum.",
+     "blick": "lestnitsa",
+     "figuren": {
+      "dedushka": {
+       "x": 9.7,
+       "z": -5.9,
+       "ry": 2.9
+      }
+     }
+    },
+    {
+     "ru": "А кто бу́дет держа́ть корзи́ну?",
+     "de": "Und wer wird den Korb halten?",
+     "wer": "kolya",
+     "blick": "korzina"
+    },
+    {
+     "ru": "Ты! А я бу́ду рвать я́блоки.",
+     "de": "Du! Und ich werde die Äpfel pflücken.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "Я́блоки па́дают в корзи́ну.",
+     "de": "Die Äpfel fallen in den Korb.",
+     "blick": "korzina"
+    },
+    {
+     "ru": "Ко́ля ест одно́ я́блоко, пото́м второ́е.",
+     "de": "Kolja isst einen Apfel, dann einen zweiten.",
+     "blick": "kolya"
+    },
+    {
+     "ru": "Ой, де́душка, ско́лько я́блок оста́лось?",
+     "de": "Oh, Opa, wie viele Äpfel sind übrig?",
+     "wer": "kolya"
+    },
+    {
+     "ru": "Три. Остальны́е ты съел!",
+     "de": "Drei. Die anderen hast du gegessen!",
+     "wer": "dedushka",
+     "blick": "korzina"
+    },
+    {
+     "ru": "Не беда́: о́сенью бу́дет ещё мно́го.",
+     "de": "Macht nichts: Im Herbst gibt es noch viele.",
+     "wer": "dedushka",
+     "figuren": {
+      "dedushka": {
+       "x": 7.8,
+       "z": -5.6,
+       "ry": -1.4
+      }
+     }
+    },
+    {
+     "ru": "А зимо́й ба́бушка испечёт пиро́г с я́блоками.",
+     "de": "Und im Winter backt Oma einen Apfelkuchen.",
+     "wer": "kolya",
+     "blick": "yabloko"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Когда́ собира́ют я́блоки в э́той исто́рии?",
+     "de": "Wann werden in dieser Geschichte Äpfel geerntet?",
+     "richtig": {
+      "ru": "В а́вгусте.",
+      "de": "Im August."
+     },
+     "falsch": [
+      {
+       "ru": "В декабре́.",
+       "de": "Im Dezember.",
+       "hinweis": "Im Winter wird nur noch gebacken. Lies den ersten Satz."
+      },
+      {
+       "ru": "В ма́е.",
+       "de": "Im Mai.",
+       "hinweis": "Im Mai blüht der Baum erst."
+      }
+     ]
+    },
+    {
+     "ru": "Что бу́дет де́лать Ко́ля?",
+     "de": "Was wird Kolja tun?",
+     "richtig": {
+      "ru": "Он бу́дет держа́ть корзи́ну.",
+      "de": "Er wird den Korb halten."
+     },
+     "falsch": [
+      {
+       "ru": "Он бу́дет стоя́ть на ле́стнице.",
+       "de": "Er wird auf der Leiter stehen.",
+       "hinweis": "Auf die Leiter steigt der Opa. Was sagt er zu Kolja?"
+      },
+      {
+       "ru": "Он бу́дет рвать я́блоки.",
+       "de": "Er wird Äpfel pflücken.",
+       "hinweis": "Das übernimmt Opa selbst: а я бу́ду рвать."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ в корзи́не ма́ло я́блок?",
+     "de": "Warum sind wenige Äpfel im Korb?",
+     "richtig": {
+      "ru": "Ко́ля мно́го съел.",
+      "de": "Kolja hat viele gegessen."
+     },
+     "falsch": [
+      {
+       "ru": "Пти́цы съе́ли я́блоки.",
+       "de": "Die Vögel haben die Äpfel gefressen.",
+       "hinweis": "Von Vögeln ist nicht die Rede. Opa nennt den Täter."
+      },
+      {
+       "ru": "Я́блоки зелёные.",
+       "de": "Die Äpfel sind grün.",
+       "hinweis": "Sie sind rot. Es geht darum, wer sie gegessen hat."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ ба́бушка испечёт пиро́г?",
+     "de": "Wann backt Oma den Kuchen?",
+     "richtig": {
+      "ru": "Зимо́й.",
+      "de": "Im Winter."
+     },
+     "falsch": [
+      {
+       "ru": "Ле́том.",
+       "de": "Im Sommer.",
+       "hinweis": "Jetzt ist Sommer, aber der Kuchen kommt später."
+      },
+      {
+       "ru": "Сего́дня.",
+       "de": "Heute.",
+       "hinweis": "Heute wird nur geerntet."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    6,
+    9,
+    11
+   ]
+  },
+  {
+   "id": "ezhik",
+   "ru": "Ночно́й гость",
+   "de": "Der nächtliche Gast",
+   "zeichen": "🦔",
+   "thema": "Nachts im Garten: боя́ться, кто там?",
+   "szenen": [
+    {
+     "ru": "Ночь. В саду́ темно́ и ти́хо.",
+     "de": "Nacht. Im Garten ist es dunkel und still.",
+     "licht": "nacht",
+     "blick": "fonar",
+     "figuren": {
+      "masha": {
+       "x": 3.0,
+       "z": -2.6,
+       "ry": 1.9707963267948965
+      },
+      "dedushka": {
+       "weg": true
+      },
+      "babushka": {
+       "weg": true
+      },
+      "mama": {
+       "weg": true
+      },
+      "kolya": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Ма́ша стои́т на терра́се.",
+     "de": "Mascha steht auf der Terrasse.",
+     "ort": {
+      "x": 4.0,
+      "z": -2.5,
+      "auf": {
+       "x": 2.0,
+       "y": 1.1,
+       "z": -3.0
+      }
+     },
+     "figuren": {
+      "masha": {
+       "x": 2.0,
+       "z": -3.0,
+       "ry": 1.5707963267948966,
+       "podest": 0.07
+      }
+     }
+    },
+    {
+     "ru": "Кто́-то шурши́т под куста́ми.",
+     "de": "Etwas raschelt unter den Büschen.",
+     "blick": "kust"
+    },
+    {
+     "ru": "Ой, кто там? Мне стра́шно.",
+     "de": "Oh, wer ist da? Ich habe Angst.",
+     "wer": "masha"
+    },
+    {
+     "ru": "Из до́ма выхо́дит ба́бушка с фонарём.",
+     "de": "Aus dem Haus kommt Oma mit einer Laterne.",
+     "blick": "dver",
+     "figuren": {
+      "babushka": {
+       "x": 1.0,
+       "z": -2.9,
+       "ry": 1.5707963267948966
+      }
+     }
+    },
+    {
+     "ru": "Не бо́йся. Дава́й посмо́трим.",
+     "de": "Hab keine Angst. Lass uns nachsehen.",
+     "wer": "babushka",
+     "figuren": {
+      "babushka": {
+       "x": 3.6,
+       "z": -4.0,
+       "ry": 2.5
+      },
+      "masha": {
+       "x": 4.3,
+       "z": -4.2,
+       "ry": 2.4,
+       "podest": 0
+      }
+     }
+    },
+    {
+     "ru": "Они́ ти́хо иду́т по доро́жке.",
+     "de": "Sie gehen leise den Weg entlang.",
+     "blick": "dorozhka"
+    },
+    {
+     "ru": "Смотри́: э́то ёжик!",
+     "de": "Schau: Das ist ein Igel!",
+     "wer": "babushka",
+     "blick": "yozh",
+     "figuren": {
+      "babushka": {
+       "x": 5.4,
+       "z": -4.5,
+       "ry": 0.5
+      },
+      "masha": {
+       "x": 6.5,
+       "z": -4.6,
+       "ry": -0.4,
+       "podest": 0
+      }
+     }
+    },
+    {
+     "ru": "Ёжик фы́ркает и свора́чивается клубо́чком.",
+     "de": "Der Igel schnauft und rollt sich zu einer Kugel.",
+     "blick": "yozh"
+    },
+    {
+     "ru": "Ма́ша ста́вит для него́ блю́дце с водо́й.",
+     "de": "Mascha stellt eine Untertasse mit Wasser für ihn hin.",
+     "ort": {
+      "x": 6.0,
+      "z": -2.2,
+      "auf": {
+       "x": 6.0,
+       "y": 0.7,
+       "z": -4.6
+      }
+     }
+    },
+    {
+     "ru": "Пей, колю́чий гость!",
+     "de": "Trink, stacheliger Gast!",
+     "wer": "masha"
+    },
+    {
+     "ru": "Че́рез мину́ту ёжик уже́ пьёт.",
+     "de": "Nach einer Minute trinkt der Igel schon.",
+     "blick": "yozh"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кто шурши́т под куста́ми?",
+     "de": "Wer raschelt unter den Büschen?",
+     "richtig": {
+      "ru": "Э́то ёжик.",
+      "de": "Es ist ein Igel."
+     },
+     "falsch": [
+      {
+       "ru": "Э́то кот.",
+       "de": "Es ist der Kater.",
+       "hinweis": "Der Kater schläft auf der Bank. Sieh, was die Oma ruft."
+      },
+      {
+       "ru": "Э́то соба́ка.",
+       "de": "Es ist ein Hund.",
+       "hinweis": "Ein Hund kommt nicht vor."
+      }
+     ]
+    },
+    {
+     "ru": "Кто выхо́дит из до́ма?",
+     "de": "Wer kommt aus dem Haus?",
+     "richtig": {
+      "ru": "Ба́бушка с фонарём.",
+      "de": "Oma mit einer Laterne."
+     },
+     "falsch": [
+      {
+       "ru": "Па́па с ле́йкой.",
+       "de": "Papa mit der Gießkanne.",
+       "hinweis": "Papa ist nachts nicht unterwegs."
+      },
+      {
+       "ru": "Дед с лопа́той.",
+       "de": "Opa mit dem Spaten.",
+       "hinweis": "Es kommt jemand mit Licht, nicht mit Werkzeug."
+      }
+     ]
+    },
+    {
+     "ru": "Где стои́т Ма́ша снача́ла?",
+     "de": "Wo steht Mascha zuerst?",
+     "richtig": {
+      "ru": "Она́ стои́т на терра́се.",
+      "de": "Sie steht auf der Terrasse."
+     },
+     "falsch": [
+      {
+       "ru": "Она́ стои́т в тепли́це.",
+       "de": "Sie steht im Gewächshaus.",
+       "hinweis": "Im Gewächshaus ist sie nicht. Lies den zweiten Satz."
+      },
+      {
+       "ru": "Она́ сиди́т на скаме́йке.",
+       "de": "Sie sitzt auf der Bank.",
+       "hinweis": "Sie steht, und zwar nah am Haus."
+      }
+     ]
+    },
+    {
+     "ru": "Что ста́вит Ма́ша для ежа́?",
+     "de": "Was stellt Mascha für den Igel hin?",
+     "richtig": {
+      "ru": "Она́ ста́вит блю́дце с водо́й.",
+      "de": "Sie stellt eine Untertasse mit Wasser hin."
+     },
+     "falsch": [
+      {
+       "ru": "Она́ ста́вит корзи́ну с я́блоками.",
+       "de": "Sie stellt einen Korb mit Äpfeln hin.",
+       "hinweis": "Der Igel bekommt etwas zu trinken."
+      },
+      {
+       "ru": "Она́ ста́вит ча́шку с ча́ем.",
+       "de": "Sie stellt eine Tasse Tee hin.",
+       "hinweis": "Tee trinken die Menschen am Tisch, nicht der Igel."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    3,
+    6,
+    8,
+    12
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-bassein": {
+    "ru": "бассе́йн",
+    "de": "das Schwimmbecken"
+   },
+   "ziel-u-shezlong": {
+    "ru": "шезло́нг",
+    "de": "der Liegestuhl"
+   },
+   "ziel-u-mangal": {
+    "ru": "манга́л",
+    "de": "der Grill"
+   },
+   "ziel-u-skameyka": {
+    "ru": "скаме́йка",
+    "de": "die Bank (zum Sitzen)"
+   },
+   "ziel-u-kacheli": {
+    "ru": "каче́ли",
+    "de": "die Schaukel"
+   },
+   "ziel-u-zabor": {
+    "ru": "забо́р",
+    "de": "der Zaun"
+   },
+   "ziel-u-yabloko": {
+    "ru": "я́блоко",
+    "de": "der Apfel"
+   },
+   "ziel-u-zont": {
+    "ru": "зонт от со́лнца",
+    "de": "der Sonnenschirm"
+   },
+   "ziel-u-gryadka": {
+    "ru": "гря́дка",
+    "de": "das Gemüsebeet"
+   },
+   "ziel-u-leyka": {
+    "ru": "ле́йка",
+    "de": "die Gießkanne"
+   },
+   "ziel-u-tachka": {
+    "ru": "та́чка",
+    "de": "die Schubkarre"
+   },
+   "ziel-u-shashlyk": {
+    "ru": "шашлы́к",
+    "de": "der Schaschlik (Grillspieß)"
+   },
+   "ziel-u-shlang": {
+    "ru": "шланг",
+    "de": "der Gartenschlauch"
+   },
+   "ziel-u-kalitka": {
+    "ru": "кали́тка",
+    "de": "die Gartenpforte"
+   },
+   "ziel-u-dver": {
+    "ru": "дверь",
+    "de": "die Tür"
+   },
+   "ziel-u-samovar": {
+    "ru": "самова́р",
+    "de": "der Samowar"
+   },
+   "ziel-u-chashka": {
+    "ru": "ча́шка",
+    "de": "die Tasse"
+   },
+   "ziel-u-ugli": {
+    "ru": "у́гли",
+    "de": "die glühenden Kohlen"
+   },
+   "ziel-u-drova": {
+    "ru": "дрова́",
+    "de": "das Brennholz"
+   },
+   "ziel-u-polotentse": {
+    "ru": "полоте́нце",
+    "de": "das Handtuch"
+   },
+   "ziel-u-pomidor": {
+    "ru": "помидо́р",
+    "de": "die Tomate"
+   },
+   "ziel-u-morkov": {
+    "ru": "морко́вь",
+    "de": "die Möhre(n)"
+   },
+   "ziel-u-ogurets": {
+    "ru": "огуре́ц",
+    "de": "die Gurke"
+   },
+   "ziel-u-ukrop": {
+    "ru": "укро́п",
+    "de": "der Dill"
+   },
+   "ziel-u-pugalo": {
+    "ru": "пуга́ло",
+    "de": "die Vogelscheuche"
+   },
+   "ziel-u-lopata": {
+    "ru": "лопа́та",
+    "de": "der Spaten"
+   },
+   "ziel-u-blyudtse": {
+    "ru": "блю́дце",
+    "de": "die Untertasse"
+   }
+  },
+  "zadaniya": {
+   "titel": "Im Garten helfen",
+   "text": "Oma und Opa brauchen dich im Garten. Hör zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "sad01",
+     "ru": "Поле́й гря́дки. Возьми́ ле́йку!",
+     "de": "Gieß die Beete. Nimm die Gießkanne!",
+     "ziel": "ziel-u-leyka",
+     "hinweis": "ле́йку – Akkusativ, denn was? Sie ist grün und steht am Weg.",
+     "falsch": {
+      "ziel-u-shlang": "Das ist der Schlauch. Gesucht ist die Kanne mit Griff."
+     },
+     "danach": {
+      "ru": "Спаси́бо! Тепе́рь бу́дет расти́.",
+      "de": "Danke! Jetzt wird es wachsen."
+     }
+    },
+    {
+     "id": "sad02",
+     "ru": "Откро́й зонт, о́чень жа́рко!",
+     "de": "Spann den Schirm auf, es ist sehr heiß!",
+     "ziel": "ziel-u-zont",
+     "hinweis": "Er steht beim Liegestuhl.",
+     "falsch": {
+      "ziel-u-shezlong": "Das ist der Liegestuhl. Der Schirm steht daneben."
+     },
+     "danach": {
+      "ru": "Как прохла́дно!",
+      "de": "Wie schön kühl!"
+     }
+    },
+    {
+     "id": "sad03",
+     "ru": "Сорви́ мне я́блоко.",
+     "de": "Pflück mir einen Apfel.",
+     "ziel": "ziel-u-yabloko",
+     "hinweis": "Die roten Früchte hängen im Baum.",
+     "falsch": {
+      "ziel-u-pomidor": "Tomaten sind rot, aber Äpfel hängen am Baum."
+     },
+     "danach": {
+      "ru": "Како́е сла́дкое!",
+      "de": "Wie süß!"
+     }
+    },
+    {
+     "id": "sad04",
+     "ru": "Принеси́ дрова́ к манга́лу.",
+     "de": "Bring das Holz zum Grill.",
+     "ziel": "ziel-u-drova",
+     "hinweis": "Ein kleiner Stapel liegt vor dem Grill.",
+     "falsch": {
+      "ziel-u-ugli": "Das sind die glühenden Kohlen. Gesucht ist das Holz."
+     },
+     "danach": {
+      "ru": "Сейча́с бу́дет ого́нь.",
+      "de": "Gleich gibt es Feuer."
+     }
+    },
+    {
+     "id": "sad05",
+     "ru": "Переверни́ шашлы́к!",
+     "de": "Wende den Schaschlik!",
+     "ziel": "ziel-u-shashlyk",
+     "hinweis": "Er liegt auf dem Grill.",
+     "falsch": {
+      "ziel-u-mangal": "Das ist der Grill. Gesucht sind die Spieße darauf."
+     },
+     "danach": {
+      "ru": "Ещё пять мину́т!",
+      "de": "Noch fünf Minuten!"
+     }
+    },
+    {
+     "id": "sad06",
+     "ru": "Нале́й ча́ю из самова́ра.",
+     "de": "Schenk Tee aus dem Samowar ein.",
+     "ziel": "ziel-u-samovar",
+     "hinweis": "Er steht auf dem Tisch.",
+     "falsch": {
+      "ziel-u-chashka": "Das ist die Tasse. Der Samowar ist das große Gefäß aus Messing."
+     },
+     "danach": {
+      "ru": "Горя́чий чай!",
+      "de": "Heißer Tee!"
+     }
+    },
+    {
+     "id": "sad07",
+     "ru": "Поста́вь ёжику блю́дце.",
+     "de": "Stell dem Igel die Untertasse hin.",
+     "ziel": "ziel-u-blyudtse",
+     "hinweis": "Sie liegt neben dem Igel.",
+     "falsch": {
+      "ziel-u-chashka": "Die Tasse steht auf dem Tisch. Für den Igel nimmst du die flache Untertasse."
+     },
+     "danach": {
+      "ru": "Ёжик дово́лен.",
+      "de": "Der Igel ist zufrieden."
+     }
+    },
+    {
+     "id": "sad08",
+     "ru": "Покача́й Ко́лю на каче́лях.",
+     "de": "Schaukle Kolja an.",
+     "ziel": "ziel-u-kacheli",
+     "hinweis": "Die rote Schaukel.",
+     "falsch": {
+      "ziel-u-skameyka": "Die Bank steht still. Gesucht ist, was schwingt."
+     },
+     "danach": {
+      "ru": "Ура́, вы́ше!",
+      "de": "Hurra, höher!"
+     }
+    },
+    {
+     "id": "sad09",
+     "ru": "Положи́ полоте́нце у бассе́йна.",
+     "de": "Leg das Handtuch neben das Becken.",
+     "ziel": "ziel-u-polotentse",
+     "hinweis": "Gestreiftes Tuch auf dem Gras.",
+     "falsch": {
+      "ziel-u-bassein": "Das ist das Becken. Gesucht ist das Tuch zum Abtrocknen."
+     },
+     "danach": {
+      "ru": "Тепе́рь мо́жно пла́вать.",
+      "de": "Jetzt kann man schwimmen."
+     }
+    },
+    {
+     "id": "sad10",
+     "ru": "Возьми́ шланг и включи́ во́ду.",
+     "de": "Nimm den Schlauch und dreh das Wasser auf.",
+     "ziel": "ziel-u-shlang",
+     "hinweis": "Er liegt grün am Haus und im Gras.",
+     "falsch": {
+      "ziel-u-leyka": "Die Gießkanne ist kein Schlauch."
+     },
+     "danach": {
+      "ru": "Пшш! Вода́ течёт.",
+      "de": "Pssch! Das Wasser läuft."
+     }
+    },
+    {
+     "id": "sad11",
+     "ru": "Увези́ зе́млю. Где та́чка?",
+     "de": "Fahr die Erde weg. Wo ist die Schubkarre?",
+     "ziel": "ziel-u-tachka",
+     "hinweis": "Blau, mit einem Rad.",
+     "falsch": {
+      "ziel-u-lopata": "Mit dem Spaten gräbt man, gefahren wird in der Schubkarre."
+     },
+     "danach": {
+      "ru": "Тепе́рь в саду́ чи́сто.",
+      "de": "Jetzt ist es im Garten sauber."
+     }
+    },
+    {
+     "id": "sad12",
+     "ru": "Закро́й кали́тку.",
+     "de": "Mach die Pforte zu.",
+     "ziel": "ziel-u-kalitka",
+     "hinweis": "Die kleine Holztür im Zaun.",
+     "falsch": {
+      "ziel-u-dver": "дверь ist die Haustür, кали́тка die Pforte im Zaun.",
+      "ziel-u-zabor": "Der Zaun bewegt sich nicht: Gesucht ist die Pforte darin."
+     },
+     "danach": {
+      "ru": "Тепе́рь соба́ка не убежи́т.",
+      "de": "Jetzt läuft der Hund nicht weg."
+     }
+    },
+    {
+     "id": "sad13",
+     "ru": "Покажи́, где пуга́ло.",
+     "de": "Zeig, wo die Vogelscheuche ist.",
+     "ziel": "ziel-u-pugalo",
+     "hinweis": "Sie steht im Gemüsebeet.",
+     "falsch": {
+      "ziel-u-gryadka": "Das ist das Beet. Darin steht die Scheuche."
+     },
+     "danach": {
+      "ru": "Оно́ пуга́ет пти́ц.",
+      "de": "Sie verscheucht Vögel."
+     }
+    },
+    {
+     "id": "sad14",
+     "ru": "Нарви́ укро́пу к обе́ду.",
+     "de": "Pflück etwas Dill zum Mittagessen.",
+     "ziel": "ziel-u-ukrop",
+     "hinweis": "Feine grüne Büschel im vorderen Beet.",
+     "falsch": {
+      "ziel-u-morkov": "Das sind Möhren: Sie haben dickes grünes Kraut. Dill ist fein.",
+      "ziel-u-ogurets": "Das sind Gurken."
+     },
+     "danach": {
+      "ru": "Како́й арома́т!",
+      "de": "Was für ein Duft!"
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "pogoda",
+   "titel": "Wetter und Zukunft",
+   "zeichen": "🌦️",
+   "art": "luecke",
+   "regel": "<p><b>Zukunft:</b> <b>бу́ду / бу́дешь / бу́дет / бу́дем / бу́дете / бу́дут</b> + Grundform: мы <b>бу́дем жа́рить</b>. Für das Wetter: <b>бу́дет дождь</b>, <b>бу́дет тепло́</b>.</p><p><b>Wetter:</b> идёт дождь / снег, све́тит со́лнце, ду́ет ве́тер.</p><p><b>Jahreszeiten</b> (Instrumental, ohne Präposition): весно́й, ле́том, о́сенью, зимо́й.</p>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "За́втра мы … жа́рить шашлы́к.",
+     "de": "Morgen werden wir Schaschlik grillen.",
+     "richtig": {
+      "text": "бу́дем",
+      "erkl": "мы → бу́дем. Danach die Grundform жа́рить.",
+      "de": "Morgen werden wir Schaschlik grillen."
+     },
+     "falsch": [
+      {
+       "text": "бу́дет",
+       "de": "wird (er, sie, es)",
+       "hinweis": "Das ist die Form für он, она́. Bei мы heißt es бу́дем."
+      },
+      {
+       "text": "бу́дут",
+       "de": "werden (sie)",
+       "hinweis": "Das ist die Form für они́."
+      }
+     ],
+     "blick": "mangal"
+    },
+    {
+     "text": "Ско́ро … дождь.",
+     "de": "Bald wird es regnen.",
+     "richtig": {
+      "text": "пойдёт",
+      "erkl": "Der Regen „geht“: идёт дождь. Zukunft: пойдёт дождь.",
+      "de": "Bald wird es regnen."
+     },
+     "falsch": [
+      {
+       "text": "идёт",
+       "de": "regnet gerade (kommt)",
+       "hinweis": "ско́ро meint die Zukunft: пойдёт."
+      },
+      {
+       "text": "шёл",
+       "de": "ging, kam",
+       "hinweis": "Das ist Vergangenheit."
+      }
+     ],
+     "blick": "nebo"
+    },
+    {
+     "text": "… мы пла́ваем в бассе́йне.",
+     "de": "Im Sommer schwimmen wir im Becken.",
+     "richtig": {
+      "text": "Ле́том",
+      "erkl": "ле́том – Instrumental: im Sommer, ohne в.",
+      "de": "Im Sommer schwimmen wir im Becken."
+     },
+     "falsch": [
+      {
+       "text": "Ле́то",
+       "de": "der Sommer",
+       "hinweis": "Das ist der Nominativ. „Im Sommer“ heißt ле́том."
+      },
+      {
+       "text": "Зимо́й",
+       "de": "im Winter",
+       "hinweis": "Im Winter schwimmt man nicht draußen."
+      }
+     ],
+     "blick": "bassein"
+    },
+    {
+     "text": "Зимо́й в саду́ … снег.",
+     "de": "Im Winter liegt Schnee im Garten.",
+     "richtig": {
+      "text": "лежи́т",
+      "erkl": "снег лежи́т – der Schnee liegt. Er fällt: идёт снег.",
+      "de": "Im Winter liegt Schnee im Garten."
+     },
+     "falsch": [
+      {
+       "text": "све́тит",
+       "de": "scheint",
+       "hinweis": "све́тит sagt man von der Sonne."
+      },
+      {
+       "text": "поёт",
+       "de": "singt",
+       "hinweis": "Schnee kann nicht singen."
+      }
+     ]
+    },
+    {
+     "text": "Сего́дня со́лнце … я́рко.",
+     "de": "Heute scheint die Sonne hell.",
+     "richtig": {
+      "text": "све́тит",
+      "erkl": "со́лнце све́тит – die Sonne scheint (Gegenwart, он/она́/оно́ → -ит).",
+      "de": "Heute scheint die Sonne hell."
+     },
+     "falsch": [
+      {
+       "text": "све́тят",
+       "de": "scheinen",
+       "hinweis": "Das ist Mehrzahl. со́лнце ist Einzahl."
+      },
+      {
+       "text": "бу́дет",
+       "de": "wird",
+       "hinweis": "Mit бу́дет bräuchte man eine Grundform: бу́дет свети́ть."
+      }
+     ],
+     "blick": "nebo"
+    },
+    {
+     "text": "За́втра … тепло́.",
+     "de": "Morgen wird es warm sein.",
+     "richtig": {
+      "text": "бу́дет",
+      "erkl": "Bei тепло́ (warm) steht in der Zukunft бу́дет.",
+      "de": "Morgen wird es warm sein."
+     },
+     "falsch": [
+      {
+       "text": "бу́ду",
+       "de": "werde (ich)",
+       "hinweis": "„Es wird“ ist бу́дет: kein Ich."
+      },
+      {
+       "text": "бу́дут",
+       "de": "werden (sie)",
+       "hinweis": "Es geht nicht um mehrere Personen."
+      }
+     ]
+    },
+    {
+     "text": "Ба́бушка … полива́ть гря́дки ве́чером.",
+     "de": "Oma wird am Abend die Beete gießen.",
+     "richtig": {
+      "text": "бу́дет",
+      "erkl": "она́ → бу́дет, danach die Grundform полива́ть. ве́чером – am Abend.",
+      "de": "Oma wird am Abend die Beete gießen."
+     },
+     "falsch": [
+      {
+       "text": "бу́дешь",
+       "de": "wirst (du)",
+       "hinweis": "Das ist die Form für ты."
+      },
+      {
+       "text": "бу́дут",
+       "de": "werden (sie)",
+       "hinweis": "Ба́бушка ist eine Person."
+      }
+     ],
+     "blick": "gryadka"
+    },
+    {
+     "text": "… лист па́дает с дере́вьев.",
+     "de": "Im Herbst fällt das Laub von den Bäumen.",
+     "richtig": {
+      "text": "О́сенью",
+      "erkl": "о́сенью – Instrumental der Zeit: im Herbst.",
+      "de": "Im Herbst fällt das Laub von den Bäumen."
+     },
+     "falsch": [
+      {
+       "text": "Осе́нний",
+       "de": "herbstlich",
+       "hinweis": "Das ist ein Adjektiv. „Im Herbst“ heißt о́сенью."
+      },
+      {
+       "text": "Весно́й",
+       "de": "im Frühling",
+       "hinweis": "Im Frühling wachsen die Blätter erst."
+      }
+     ]
+    },
+    {
+     "text": "Весно́й в скворе́чнике … пти́цы.",
+     "de": "Im Frühling wohnen Vögel im Vogelhaus.",
+     "richtig": {
+      "text": "живу́т",
+      "erkl": "пти́цы (Mehrzahl) → живу́т.",
+      "de": "Im Frühling wohnen Vögel im Vogelhaus."
+     },
+     "falsch": [
+      {
+       "text": "живёт",
+       "de": "wohnt (er, sie)",
+       "hinweis": "Das ist Einzahl: пти́ца живёт."
+      },
+      {
+       "text": "живём",
+       "de": "wohnen (wir)",
+       "hinweis": "Das ist die Form für мы."
+      }
+     ],
+     "blick": "skvorechnik"
+    },
+    {
+     "text": "Ты … кача́ться на каче́лях?",
+     "de": "Wirst du schaukeln?",
+     "richtig": {
+      "text": "бу́дешь",
+      "erkl": "ты → бу́дешь + Grundform.",
+      "de": "Wirst du schaukeln?"
+     },
+     "falsch": [
+      {
+       "text": "бу́дет",
+       "de": "wird (er, sie)",
+       "hinweis": "Das ist die Form für он, она́."
+      },
+      {
+       "text": "бу́дете",
+       "de": "werdet, werden Sie",
+       "hinweis": "Das ist die Form für вы. Gefragt ist ты."
+      }
+     ],
+     "blick": "kacheli"
+    }
+   ]
+  },
+  {
+   "id": "bau",
+   "titel": "Sätze aus dem Garten",
+   "zeichen": "🧩",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p>Die Zeit steht oft vorn: <b>Ле́том</b>, <b>Зимо́й</b>, <b>За́втра</b>. In der Zukunft folgt nach der Person <b>бу́ду, бу́дем …</b> + Grundform.</p>",
+   "aufgaben": [
+    {
+     "ru": "Ле́том мы отдыха́ем в саду́.",
+     "de": "Im Sommer ruhen wir uns im Garten aus.",
+     "dazu": [
+      "сад"
+     ],
+     "auch": [
+      "Мы отдыха́ем в саду́ ле́том.",
+      "Ле́том мы в саду́ отдыха́ем."
+     ],
+     "erkl": "в саду́ – Präpositiv, denn wo? Sonderendung -у́."
+    },
+    {
+     "ru": "За́втра бу́дет дождь.",
+     "de": "Morgen wird es regnen.",
+     "dazu": [
+      "бу́дем"
+     ],
+     "auch": [
+      "Дождь бу́дет за́втра."
+     ],
+     "erkl": "бу́дет дождь – der Regen ist Einzahl: бу́дет."
+    },
+    {
+     "ru": "Дед бу́дет жа́рить мя́со.",
+     "de": "Opa wird Fleisch grillen.",
+     "dazu": [
+      "жа́рит"
+     ],
+     "auch": [
+      "Мя́со бу́дет жа́рить дед."
+     ],
+     "erkl": "бу́дет + Grundform жа́рить. мя́со – Akkusativ, denn was?"
+    },
+    {
+     "ru": "Ёжик пьёт во́ду.",
+     "de": "Der Igel trinkt Wasser.",
+     "dazu": [
+      "вода́"
+     ],
+     "auch": [
+      "Во́ду пьёт ёжик."
+     ],
+     "erkl": "во́ду – Akkusativ, denn was? вода́ → во́ду."
+    },
+    {
+     "ru": "Ко́ля сиди́т на каче́лях.",
+     "de": "Kolja sitzt auf der Schaukel.",
+     "dazu": [
+      "каче́ли"
+     ],
+     "namen": [
+      "Ко́ля"
+     ],
+     "auch": [
+      "На каче́лях сиди́т Ко́ля."
+     ],
+     "erkl": "на каче́лях – Präpositiv Mehrzahl, denn wo?"
+    },
+    {
+     "ru": "Ба́бушка бу́дет полива́ть цветы́.",
+     "de": "Oma wird die Blumen gießen.",
+     "dazu": [
+      "цвето́к"
+     ],
+     "auch": [
+      "Цветы́ бу́дет полива́ть ба́бушка."
+     ],
+     "erkl": "цветы́ – Akkusativ Mehrzahl, denn was?"
+    },
+    {
+     "ru": "Под я́блоней прохла́дно.",
+     "de": "Unter dem Apfelbaum ist es kühl.",
+     "dazu": [
+      "я́блоня"
+     ],
+     "auch": [
+      "Прохла́дно под я́блоней."
+     ],
+     "erkl": "под я́блоней – Instrumental, denn под bei „wo?“."
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Wetter, Zeit und Garten",
+   "zeichen": "🌻",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Die Jahreszeiten als Zeitangabe: <b>весно́й</b> (im Frühling), <b>ле́том</b> (im Sommer), <b>о́сенью</b> (im Herbst), <b>зимо́й</b> (im Winter).</p>",
+   "aufgaben": [
+    {
+     "titel": "Wann?",
+     "paare": [
+      [
+       "весно́й",
+       "im Frühling"
+      ],
+      [
+       "ле́том",
+       "im Sommer"
+      ],
+      [
+       "о́сенью",
+       "im Herbst"
+      ],
+      [
+       "зимо́й",
+       "im Winter"
+      ],
+      [
+       "за́втра",
+       "morgen"
+      ]
+     ]
+    },
+    {
+     "titel": "Das Wetter",
+     "paare": [
+      [
+       "идёт дождь",
+       "es regnet"
+      ],
+      [
+       "идёт снег",
+       "es schneit"
+      ],
+      [
+       "све́тит со́лнце",
+       "die Sonne scheint"
+      ],
+      [
+       "ду́ет ве́тер",
+       "der Wind weht"
+      ],
+      [
+       "жа́рко",
+       "es ist heiß"
+      ]
+     ]
+    },
+    {
+     "titel": "Gartengeräte",
+     "paare": [
+      [
+       "ле́йка",
+       "die Gießkanne"
+      ],
+      [
+       "лопа́та",
+       "der Spaten"
+      ],
+      [
+       "та́чка",
+       "die Schubkarre"
+      ],
+      [
+       "шланг",
+       "der Schlauch"
+      ],
+      [
+       "ле́стница",
+       "die Leiter"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

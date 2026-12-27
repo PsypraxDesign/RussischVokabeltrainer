@@ -1,0 +1,59 @@
+{
+  "titel": {
+    "ru": "Гара́ж",
+    "de": "Garage und Hof"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в гара́ж.",
+  "satz_hin_de": "Ich gehe in die Garage.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "avto",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "In der Werkstatt helfen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🚗",
+      "text": "Das Garagentor rollt hoch …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "dom",
+      "zeichen": "🏠",
+      "ru": "В дом",
+      "de": "alle Zimmer"
+    },
+    {
+      "id": "sad",
+      "zeichen": "🌳",
+      "ru": "В сад",
+      "de": "Garten"
+    },
+    {
+      "id": "prikhozhaya",
+      "zeichen": "🧥",
+      "ru": "В прихо́жую",
+      "de": "Flur"
+    },
+    {
+      "id": "podval",
+      "zeichen": "🫙",
+      "ru": "В подва́л",
+      "de": "Keller"
+    }
+  ],
+  "farbe": "#3f93b8",
+  "breite": 250
+}

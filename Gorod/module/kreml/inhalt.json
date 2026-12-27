@@ -1,0 +1,2466 @@
+{
+ "entdecken_hinweis": "Du stehst auf dem Kathedralenplatz, dem ältesten Platz Moskaus. Tippe alles an: Jedes Ding hat einen Namen. Der Platz ist verdichtet: In Wirklichkeit stehen Kanone und Glocke hinter dem Glockenturm.",
+ "woerter": [
+  {
+   "id": "bashnya",
+   "ru": "ба́шня",
+   "de": "der Turm",
+   "genus": "f",
+   "hotspot": "hs-bashnya",
+   "satz": "На ба́шне кра́сная звезда́.",
+   "satz_de": "Auf dem Turm ist ein roter Stern.",
+   "hinweis": "на ба́шне – Präpositiv, denn wo? Endung -я → -е. Es ist der Erlöserturm: Спа́сская ба́шня."
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Mauer",
+   "genus": "f",
+   "hotspot": "hs-stena",
+   "satz": "Стена́ Кремля́ из кирпича́.",
+   "satz_de": "Die Mauer des Kremls ist aus Ziegeln.",
+   "hinweis": "Кремля́ – Genitiv, denn wessen Mauer? Das е fällt aus: Кремль → Кремля́. из кирпича́ – Genitiv, denn из (aus) verlangt ihn."
+  },
+  {
+   "id": "uspenskiy",
+   "ru": "Успе́нский собо́р",
+   "de": "die Mariä-Entschlafens-Kathedrale",
+   "genus": "m",
+   "hotspot": "hs-uspenskiy",
+   "satz": "В Успе́нском собо́ре коронова́ли царе́й.",
+   "satz_de": "In der Mariä-Entschlafens-Kathedrale krönte man die Zaren.",
+   "hinweis": "в Успе́нском собо́ре – Präpositiv, denn wo? царе́й – Akkusativ Mehrzahl, denn wen? Lebewesen: wie im Genitiv."
+  },
+  {
+   "id": "arkhangelskiy",
+   "ru": "Арха́нгельский собо́р",
+   "de": "die Erzengel-Kathedrale",
+   "genus": "m",
+   "hotspot": "hs-arkhangelskiy",
+   "satz": "В Арха́нгельском собо́ре моги́лы царе́й.",
+   "satz_de": "In der Erzengel-Kathedrale sind die Gräber der Zaren.",
+   "hinweis": "в Арха́нгельском собо́ре – Präpositiv, denn wo? царе́й – Genitiv Mehrzahl, denn wessen Gräber?"
+  },
+  {
+   "id": "blagoveshchenskiy",
+   "ru": "Благове́щенский собо́р",
+   "de": "die Mariä-Verkündigungs-Kathedrale",
+   "genus": "m",
+   "hotspot": "hs-blagoveshchenskiy",
+   "satz": "У Благове́щенского собо́ра де́вять куполо́в.",
+   "satz_de": "Die Mariä-Verkündigungs-Kathedrale hat neun Kuppeln.",
+   "hinweis": "у собо́ра – Genitiv, denn у (bei) verlangt ihn: „bei der Kathedrale sind …“ = sie hat. Nach де́вять steht der Genitiv Mehrzahl: куполо́в."
+  },
+  {
+   "id": "palata",
+   "ru": "Гранови́тая пала́та",
+   "de": "der Facettenpalast",
+   "genus": "f",
+   "hotspot": "hs-palata",
+   "satz": "В Гранови́той пала́те сидя́т го́сти царя́.",
+   "satz_de": "Im Facettenpalast sitzen die Gäste des Zaren.",
+   "hinweis": "в пала́те – Präpositiv, denn wo? царя́ – Genitiv, denn wessen Gäste? Der Name kommt von den geschliffenen Steinen der Fassade: гра́нь ist die Facette."
+  },
+  {
+   "id": "kolokolnya",
+   "ru": "колоко́льня",
+   "de": "der Glockenturm",
+   "genus": "f",
+   "hotspot": "hs-kolokolnya",
+   "satz": "Колоко́льня «Ива́н Вели́кий» о́чень высо́кая.",
+   "satz_de": "Der Glockenturm „Iwan der Große“ ist sehr hoch.",
+   "hinweis": "высо́кая – weibliches Adjektiv, denn колоко́льня ist weiblich. In Wirklichkeit ist der Turm 81 Meter hoch."
+  },
+  {
+   "id": "kupol",
+   "ru": "ку́пол",
+   "de": "die Kuppel",
+   "genus": "m",
+   "hotspot": "hs-kupol",
+   "satz": "Ку́пол блести́т на со́лнце.",
+   "satz_de": "Die Kuppel glänzt in der Sonne.",
+   "hinweis": "на со́лнце – Präpositiv, denn wo? Mehrzahl mit Betonung auf der Endung: купола́."
+  },
+  {
+   "id": "krest",
+   "ru": "крест",
+   "de": "das Kreuz",
+   "genus": "m",
+   "hotspot": "hs-krest",
+   "satz": "Крест стои́т на ку́поле.",
+   "satz_de": "Das Kreuz steht auf der Kuppel.",
+   "hinweis": "на ку́поле – Präpositiv, denn wo? Endung -е. Das orthodoxe Kreuz hat unten einen schrägen Balken."
+  },
+  {
+   "id": "pushka",
+   "ru": "царь-пу́шка",
+   "de": "die Zarenkanone",
+   "genus": "f",
+   "hotspot": "hs-pushka",
+   "satz": "Царь-пу́шка не стреля́ла на войне́.",
+   "satz_de": "Die Zarenkanone hat im Krieg nicht geschossen.",
+   "hinweis": "стреля́ла – Vergangenheit, weiblich auf -ла, denn пу́шка ist weiblich. на войне́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "yadro",
+   "ru": "ядро́",
+   "de": "die Kanonenkugel",
+   "genus": "n",
+   "hotspot": "hs-yadro",
+   "satz": "Ядро́ лежи́т пе́ред пу́шкой.",
+   "satz_de": "Die Kugel liegt vor der Kanone.",
+   "hinweis": "пе́ред пу́шкой – Instrumental, denn пе́ред (vor) verlangt ihn. Endung -а → -ой. Mehrzahl: я́дра."
+  },
+  {
+   "id": "kolokol",
+   "ru": "царь-ко́локол",
+   "de": "die Zarenglocke",
+   "genus": "m",
+   "hotspot": "hs-kolokol",
+   "satz": "Царь-ко́локол никогда́ не звони́л.",
+   "satz_de": "Die Zarenglocke hat nie geläutet.",
+   "hinweis": "никогда́ не – nie: Im Russischen steht zusätzlich не. звони́л – männlich, denn ко́локол ist männlich."
+  },
+  {
+   "id": "oskolok",
+   "ru": "оско́лок",
+   "de": "das Bruchstück",
+   "genus": "m",
+   "hotspot": "hs-oskolok",
+   "satz": "Оско́лок ве́сит оди́ннадцать тонн.",
+   "satz_de": "Das Bruchstück wiegt elf Tonnen.",
+   "hinweis": "Nach оди́ннадцать steht der Genitiv Mehrzahl: тонн – die Endung fällt weg. Genau sind es elfeinhalb Tonnen."
+  },
+  {
+   "id": "kuranty",
+   "ru": "кура́нты",
+   "de": "die Turmuhr",
+   "genus": "pl",
+   "hotspot": "hs-kuranty",
+   "satz": "Кура́нты бьют в по́лночь.",
+   "satz_de": "Die Turmuhr schlägt um Mitternacht.",
+   "hinweis": "кура́нты gibt es nur in der Mehrzahl, deshalb бьют (sie schlagen). в по́лночь – Akkusativ, denn wann genau?"
+  },
+  {
+   "id": "zvezda",
+   "ru": "звезда́",
+   "de": "der Stern",
+   "genus": "f",
+   "hotspot": "hs-zvezda",
+   "satz": "Но́чью звезда́ све́тится.",
+   "satz_de": "Nachts leuchtet der Stern.",
+   "hinweis": "но́чью – nachts: Instrumental der Zeit, ohne Präposition. Mehrzahl mit ё: звёзды."
+  },
+  {
+   "id": "ikona",
+   "ru": "ико́на",
+   "de": "die Ikone",
+   "genus": "f",
+   "hotspot": "hs-ikona",
+   "satz": "Над две́рью больша́я ико́на.",
+   "satz_de": "Über der Tür ist eine große Ikone.",
+   "hinweis": "над две́рью – Instrumental, denn над (über) verlangt ihn. Weiblich auf -ь: дверь → две́рью."
+  },
+  {
+   "id": "lestnitsa",
+   "ru": "Кра́сное крыльцо́",
+   "de": "die Rote Treppe",
+   "genus": "n",
+   "hotspot": "hs-lestnitsa",
+   "satz": "Царь спуска́ется с Кра́сного крыльца́.",
+   "satz_de": "Der Zar kommt die Rote Treppe herunter.",
+   "hinweis": "с крыльца́ – Genitiv, denn с (von … herunter) verlangt ihn. кра́сный hieß früher auch „schön“ – wie beim Roten Platz."
+  },
+  {
+   "id": "karaulnyy",
+   "ru": "карау́льный",
+   "de": "der Wachsoldat",
+   "genus": "m",
+   "hotspot": "hs-karaulnyy",
+   "satz": "Карау́льный стои́т и молчи́т.",
+   "satz_de": "Der Wachsoldat steht da und schweigt.",
+   "hinweis": "карау́льный ist der Form nach ein Adjektiv und wird auch so gebeugt: ви́жу карау́льного."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "mostovaya",
+   "ru": "брусча́тка",
+   "de": "das Kopfsteinpflaster",
+   "genus": "f",
+   "satz": "Го́лубь сиди́т на брусча́тке.",
+   "satz_de": "Die Taube sitzt auf dem Pflaster.",
+   "hinweis": "на брусча́тке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "nebo",
+   "ru": "не́бо",
+   "de": "der Himmel",
+   "genus": "n",
+   "satz": "Над Москво́й голубо́е не́бо.",
+   "satz_de": "Über Moskau ist blauer Himmel.",
+   "hinweis": "над Москво́й – Instrumental, denn над (über) verlangt ihn. голубо́е – sächlich wie не́бо."
+  },
+  {
+   "id": "zvonnitsa",
+   "ru": "звонни́ца",
+   "de": "der Glockenstuhl",
+   "genus": "f",
+   "satz": "На звонни́це вися́т колокола́.",
+   "satz_de": "Im Glockenstuhl hängen Glocken.",
+   "hinweis": "на звонни́це – Präpositiv, denn wo? Mehrzahl auf betontes -а́: ко́локол → колокола́."
+  },
+  {
+   "id": "kolokola",
+   "ru": "колокола́",
+   "de": "die Glocken",
+   "genus": "pl",
+   "satz": "В пра́здник звоня́т колокола́.",
+   "satz_de": "Am Feiertag läuten die Glocken.",
+   "hinweis": "в пра́здник – Akkusativ, denn wann? Mehrzahl von ко́локол mit betontem -а́."
+  },
+  {
+   "id": "baraban",
+   "ru": "бараба́н",
+   "de": "der Kuppelturm (die Trommel)",
+   "genus": "m",
+   "satz": "Ку́пол стои́т на бараба́не.",
+   "satz_de": "Die Kuppel steht auf der Trommel.",
+   "hinweis": "бараба́н heißt auch das Musikinstrument. на бараба́не – Präpositiv, denn wo?"
+  },
+  {
+   "id": "krysha",
+   "ru": "кры́ша",
+   "de": "das Dach",
+   "genus": "f",
+   "satz": "На кры́ше лежи́т снег то́лько зимо́й.",
+   "satz_de": "Auf dem Dach liegt nur im Winter Schnee.",
+   "hinweis": "на кры́ше – Präpositiv, denn wo? зимо́й – im Winter: Instrumental der Zeit."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "О́кна в собо́ре у́зкие.",
+   "satz_de": "Die Fenster in der Kathedrale sind schmal.",
+   "hinweis": "Mehrzahl: окно́ → о́кна, die Betonung rückt nach vorn. в собо́ре – Präpositiv, denn wo?"
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Дверь собо́ра откры́та.",
+   "satz_de": "Die Tür der Kathedrale ist offen.",
+   "hinweis": "собо́ра – Genitiv, denn wessen Tür? откры́та – Kurzform, weiblich: ist offen."
+  },
+  {
+   "id": "rakushka",
+   "ru": "раку́шка",
+   "de": "die Muschel",
+   "genus": "f",
+   "satz": "Раку́шки на собо́ре сде́лал италья́нец.",
+   "satz_de": "Die Muscheln an der Kathedrale hat ein Italiener gemacht.",
+   "hinweis": "раку́шки – Akkusativ, denn was hat er gemacht? Unbelebt: wie im Nominativ. Der Baumeister war Alewis der Neue."
+  },
+  {
+   "id": "arka",
+   "ru": "а́рка",
+   "de": "der Bogen",
+   "genus": "f",
+   "satz": "В а́рке виси́т ко́локол.",
+   "satz_de": "Im Bogen hängt eine Glocke.",
+   "hinweis": "в а́рке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "nadpis",
+   "ru": "на́дпись",
+   "de": "die Inschrift",
+   "genus": "f",
+   "satz": "На́дпись на ба́шне золота́я.",
+   "satz_de": "Die Inschrift am Turm ist golden.",
+   "hinweis": "на́дпись ist weiblich, deshalb золота́я. Sie nennt den Zaren Boris Godunow und das Jahr 1600."
+  },
+  {
+   "id": "perila",
+   "ru": "пери́ла",
+   "de": "das Geländer",
+   "genus": "pl",
+   "satz": "Держи́сь за пери́ла!",
+   "satz_de": "Halt dich am Geländer fest!",
+   "hinweis": "пери́ла gibt es nur in der Mehrzahl. держа́ться за – mit Akkusativ: sich festhalten an."
+  },
+  {
+   "id": "postament",
+   "ru": "постаме́нт",
+   "de": "der Sockel",
+   "genus": "m",
+   "satz": "Ко́локол стои́т на постаме́нте.",
+   "satz_de": "Die Glocke steht auf einem Sockel.",
+   "hinweis": "на постаме́нте – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "lafet",
+   "ru": "лафе́т",
+   "de": "das Kanonengestell (die Lafette)",
+   "genus": "m",
+   "satz": "Пу́шка лежи́т на лафе́те.",
+   "satz_de": "Die Kanone liegt auf dem Gestell.",
+   "hinweis": "на лафе́те – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "koleso",
+   "ru": "колесо́",
+   "de": "das Rad",
+   "genus": "n",
+   "satz": "Колесо́ из чугуна́.",
+   "satz_de": "Das Rad ist aus Gusseisen.",
+   "hinweis": "из чугуна́ – Genitiv, denn из (aus) verlangt ihn: чугу́н → чугуна́. Mehrzahl: колёса."
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка",
+   "de": "die Infotafel",
+   "genus": "f",
+   "satz": "Прочита́й табли́чку!",
+   "satz_de": "Lies die Infotafel!",
+   "hinweis": "табли́чку – Akkusativ, denn was? Endung -а → -у."
+  },
+  {
+   "id": "derzhava",
+   "ru": "золото́й шар",
+   "de": "die goldene Kugel",
+   "genus": "m",
+   "satz": "На ко́локоле золото́й шар с кресто́м.",
+   "satz_de": "Auf der Glocke ist eine goldene Kugel mit einem Kreuz.",
+   "hinweis": "с кресто́м – Instrumental, denn с (mit) verlangt ihn: крест → кресто́м."
+  },
+  {
+   "id": "zubtsy",
+   "ru": "зубцы́",
+   "de": "die Zinnen",
+   "genus": "pl",
+   "satz": "Зубцы́ похо́жи на ла́сточкин хвост.",
+   "satz_de": "Die Zinnen sehen aus wie ein Schwalbenschwanz.",
+   "hinweis": "похо́жи на – ähnlich wie, mit Akkusativ. Einzahl: зубе́ц, wörtlich „Zähnchen“."
+  },
+  {
+   "id": "fonar",
+   "ru": "фона́рь",
+   "de": "die Laterne",
+   "genus": "m",
+   "satz": "Фона́рь гори́т ве́чером.",
+   "satz_de": "Die Laterne brennt am Abend.",
+   "hinweis": "ве́чером – abends: Instrumental der Zeit, ohne Präposition."
+  },
+  {
+   "id": "skameyka",
+   "ru": "скаме́йка",
+   "de": "die Bank",
+   "genus": "f",
+   "satz": "Дава́й ся́дем на скаме́йку!",
+   "satz_de": "Setzen wir uns auf die Bank!",
+   "hinweis": "на скаме́йку – Akkusativ, denn wohin? Endung -а → -у."
+  },
+  {
+   "id": "urna",
+   "ru": "у́рна",
+   "de": "der Abfalleimer",
+   "genus": "f",
+   "satz": "Брось биле́т в у́рну.",
+   "satz_de": "Wirf die Eintrittskarte in den Abfalleimer.",
+   "hinweis": "в у́рну – Akkusativ, denn wohin? Endung -а → -у."
+  },
+  {
+   "id": "karta",
+   "ru": "план",
+   "de": "der Plan",
+   "genus": "m",
+   "satz": "На пла́не весь Кремль.",
+   "satz_de": "Auf dem Plan ist der ganze Kreml.",
+   "hinweis": "на пла́не – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "klumba",
+   "ru": "клу́мба",
+   "de": "das Blumenbeet",
+   "genus": "f",
+   "satz": "На клу́мбе расту́т тюльпа́ны.",
+   "satz_de": "Auf dem Beet wachsen Tulpen.",
+   "hinweis": "на клу́мбе – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "tyulpany",
+   "ru": "тюльпа́ны",
+   "de": "die Tulpen",
+   "genus": "pl",
+   "satz": "Кра́сные тюльпа́ны уже́ цвету́т.",
+   "satz_de": "Die roten Tulpen blühen schon.",
+   "hinweis": "Mehrzahl von тюльпа́н. цвету́т – sie blühen."
+  },
+  {
+   "id": "golub",
+   "ru": "го́лубь",
+   "de": "die Taube",
+   "genus": "m",
+   "satz": "Ма́ша ко́рмит голубе́й.",
+   "satz_de": "Mascha füttert die Tauben.",
+   "hinweis": "голубе́й – Akkusativ Mehrzahl, denn wen? Lebewesen: wie im Genitiv. го́лубь ist im Russischen männlich."
+  },
+  {
+   "id": "gid",
+   "ru": "гид",
+   "de": "die Reiseführerin",
+   "genus": "m",
+   "satz": "Наш гид зна́ет всё.",
+   "satz_de": "Unsere Reiseführerin weiß alles.",
+   "hinweis": "гид ist grammatisch männlich, auch für eine Frau: наш гид."
+  },
+  {
+   "id": "masha",
+   "ru": "Ма́ша",
+   "de": "Mascha",
+   "genus": "f",
+   "satz": "Ма́ша в Кремле́ в пе́рвый раз.",
+   "satz_de": "Mascha ist zum ersten Mal im Kreml.",
+   "hinweis": "в Кремле́ – Präpositiv, denn wo? Das е fällt aus: Кремль → в Кремле́. в пе́рвый раз – zum ersten Mal."
+  },
+  {
+   "id": "dedushka",
+   "ru": "де́душка",
+   "de": "der Großvater",
+   "genus": "m",
+   "satz": "Де́душка был учи́телем исто́рии.",
+   "satz_de": "Der Großvater war Geschichtslehrer.",
+   "hinweis": "был учи́телем – Instrumental, denn nach был steht der Beruf in diesem Fall. исто́рии – Genitiv: Lehrer wessen?"
+  }
+ ],
+ "raum": {
+  "start": {
+   "x": 27,
+   "z": -16.6,
+   "dreh": 0.12,
+   "neig": 0.12
+  },
+  "boden": "mostovaya",
+  "himmel": true,
+  "helligkeit": 1.8,
+  "raster": 3.0,
+  "grenzen": [
+   12.6,
+   -37.6,
+   43.4,
+   -13.2
+  ],
+  "orte": [
+   {
+    "x": 27,
+    "z": -16.6,
+    "dreh": 0.12,
+    "neig": 0.12,
+    "ru": "Собо́рная пло́щадь",
+    "de": "ganzer Platz"
+   },
+   {
+    "x": 27.5,
+    "z": -25.5,
+    "dreh": 0,
+    "neig": 0.28,
+    "ru": "Успе́нский собо́р",
+    "de": "Krönungskirche"
+   },
+   {
+    "x": 34.0,
+    "z": -29.2,
+    "dreh": -0.75,
+    "neig": 0.0,
+    "ru": "Царь-пу́шка",
+    "de": "Zarenkanone"
+   },
+   {
+    "x": 27,
+    "z": -24,
+    "dreh": -1.5707963267948966,
+    "neig": 0.42,
+    "ru": "Ива́н Вели́кий",
+    "de": "Glockenturm"
+   },
+   {
+    "x": 34.6,
+    "z": -21.6,
+    "dreh": -2.2,
+    "neig": 0.08,
+    "ru": "Царь-ко́локол",
+    "de": "Zarenglocke"
+   },
+   {
+    "x": 31.5,
+    "z": -26,
+    "dreh": 3.141592653589793,
+    "neig": 0.22,
+    "ru": "Арха́нгельский собо́р",
+    "de": "Gräber der Zaren"
+   },
+   {
+    "x": 24.5,
+    "z": -26.5,
+    "dreh": 1.5707963267948966,
+    "neig": 0.1,
+    "ru": "Гранови́тая пала́та",
+    "de": "Facettenpalast"
+   },
+   {
+    "x": 20.5,
+    "z": -23,
+    "dreh": 2.2,
+    "neig": 0.25,
+    "ru": "Благове́щенский собо́р",
+    "de": "Hauskirche der Zaren"
+   }
+  ],
+  "spiegel": [
+   27,
+   3,
+   -25
+  ],
+  "ansicht": {
+   "karaulnyy": {
+    "x": 16.9,
+    "z": -26.0,
+    "dreh": 1.5707963267948966,
+    "neig": -0.08
+   },
+   "uspenskiy": 1,
+   "arkhangelskiy": 5,
+   "palata": 6,
+   "blagoveshchenskiy": 7,
+   "kolokolnya": 3,
+   "pushka": 2,
+   "kolokol": 4,
+   "lestnitsa": 7,
+   "bashnya": {
+    "x": 28.4,
+    "z": -24.2,
+    "dreh": -1.9007963267948966,
+    "neig": 0.42
+   },
+   "kuranty": {
+    "x": 28.4,
+    "z": -24.2,
+    "dreh": -1.9007963267948966,
+    "neig": 0.42
+   },
+   "zvezda": {
+    "x": 28.4,
+    "z": -24.2,
+    "dreh": -1.9007963267948966,
+    "neig": 0.42
+   }
+  },
+  "figuren": {
+   "gid": {
+    "name": "Еле́на Серге́евна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#7a4a2c",
+    "oben": "#2f4a6b",
+    "hose": "#2c3038",
+    "x": 24.6,
+    "z": -24.0,
+    "ry": 0.4
+   },
+   "masha": {
+    "name": "Ма́ша",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a5a30",
+    "oben": "#d8a23f",
+    "hose": "#4f6f8f",
+    "gross": 0.78,
+    "x": 26.2,
+    "z": -22.6,
+    "ry": -2.4
+   },
+   "dedushka": {
+    "name": "Ива́н Ильи́ч",
+    "stimme": "maennlich",
+    "haar": "#d8d5ce",
+    "oben": "#7a6a4a",
+    "hose": "#4a4238",
+    "x": 27.1,
+    "z": -23.4,
+    "ry": -1.9
+   },
+   "karaulnyy": {
+    "name": "Карау́льный",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#33507a",
+    "hose": "#22304a",
+    "muetze": "#22304a",
+    "x": 14.2,
+    "z": -26.0,
+    "ry": 1.5707963267948966
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "nachalo",
+   "ru": "Как роди́лся Кремль",
+   "de": "Wie der Kreml entstand",
+   "zeichen": "🧱",
+   "thema": "1147–1495: aus Holz, aus weißem Stein, aus Ziegeln",
+   "quellen": [
+    [
+     "Museen des Moskauer Kremls",
+     "https://www.kreml.ru/"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Мы стои́м в це́нтре Москвы́.",
+     "de": "Wir stehen im Zentrum von Moskau.",
+     "blick": "gid",
+     "figuren": {
+      "gid": {
+       "x": 24.6,
+       "z": -24.0,
+       "ry": 0.9
+      },
+      "masha": {
+       "x": 26.8,
+       "z": -22.6,
+       "ry": -2.0
+      },
+      "dedushka": {
+       "x": 27.2,
+       "z": -23.9,
+       "ry": -2.0
+      }
+     }
+    },
+    {
+     "ru": "Здесь начала́сь исто́рия го́рода.",
+     "de": "Hier begann die Geschichte der Stadt.",
+     "wer": "gid"
+    },
+    {
+     "ru": "О Москве́ впервы́е написа́ли в 1147 году́.",
+     "de": "Über Moskau schrieb man zum ersten Mal im Jahr 1147.",
+     "wer": "gid",
+     "blick": "karta"
+    },
+    {
+     "ru": "Пото́м на холме́ постро́или кре́пость.",
+     "de": "Dann baute man auf dem Hügel eine Festung.",
+     "blick": "stena"
+    },
+    {
+     "ru": "Она́ была́ из ка́мня?",
+     "de": "War sie aus Stein?",
+     "wer": "masha"
+    },
+    {
+     "ru": "Нет, снача́ла она́ была́ из де́рева.",
+     "de": "Nein, zuerst war sie aus Holz.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Де́рево ча́сто горе́ло.",
+     "de": "Das Holz brannte oft.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "Поэ́тому в 1367 году́ постро́или бе́лые ка́менные сте́ны.",
+     "de": "Deshalb baute man 1367 weiße Mauern aus Stein.",
+     "wer": "gid",
+     "blick": "stena"
+    },
+    {
+     "ru": "С тех пор Москву́ называ́ют белока́менной.",
+     "de": "Seitdem nennt man Moskau „die Weißsteinerne“.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "А почему́ сте́ны сейча́с кра́сные?",
+     "de": "Und warum sind die Mauern jetzt rot?",
+     "wer": "masha",
+     "blick": "stena"
+    },
+    {
+     "ru": "При Ива́не Тре́тьем их постро́или из кирпича́.",
+     "de": "Unter Iwan dem Dritten baute man sie aus Ziegeln.",
+     "wer": "gid",
+     "blick": "stena"
+    },
+    {
+     "ru": "Мастера́ прие́хали из Ита́лии.",
+     "de": "Die Baumeister kamen aus Italien.",
+     "wer": "gid",
+     "blick": "rakushka",
+     "ort": 5
+    },
+    {
+     "ru": "Зна́чит, Кремль немно́го италья́нец!",
+     "de": "Dann ist der Kreml ein bisschen Italiener!",
+     "wer": "masha"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Когда́ впервы́е написа́ли о Москве́?",
+     "de": "Wann schrieb man zum ersten Mal über Moskau?",
+     "richtig": {
+      "ru": "В 1147 году́.",
+      "de": "Im Jahr 1147."
+     },
+     "falsch": [
+      {
+       "ru": "В 1367 году́.",
+       "de": "Im Jahr 1367.",
+       "hinweis": "Da baute man die weißen Steinmauern."
+      },
+      {
+       "ru": "В 1812 году́.",
+       "de": "Im Jahr 1812.",
+       "hinweis": "Das ist viel später: das Jahr Napoleons."
+      }
+     ]
+    },
+    {
+     "ru": "Из чего́ была́ пе́рвая кре́пость?",
+     "de": "Woraus war die erste Festung?",
+     "richtig": {
+      "ru": "Из де́рева.",
+      "de": "Aus Holz."
+     },
+     "falsch": [
+      {
+       "ru": "Из кирпича́.",
+       "de": "Aus Ziegeln.",
+       "hinweis": "Die Ziegelmauer kam erst unter Iwan dem Dritten."
+      },
+      {
+       "ru": "Из бе́лого ка́мня.",
+       "de": "Aus weißem Stein.",
+       "hinweis": "Weißer Stein kam als Zweites, nach den vielen Bränden."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ Москву́ называ́ют белока́менной?",
+     "de": "Warum nennt man Moskau „die Weißsteinerne“?",
+     "richtig": {
+      "ru": "Там бы́ли бе́лые ка́менные сте́ны.",
+      "de": "Dort waren weiße Steinmauern."
+     },
+     "falsch": [
+      {
+       "ru": "Там всегда́ лежи́т снег.",
+       "de": "Dort liegt immer Schnee.",
+       "hinweis": "Im Wort steckt ка́мень – Stein, nicht Schnee."
+      },
+      {
+       "ru": "Там живу́т бе́лые го́луби.",
+       "de": "Dort leben weiße Tauben.",
+       "hinweis": "Es geht um die Mauern von 1367."
+      }
+     ]
+    },
+    {
+     "ru": "Отку́да прие́хали мастера́?",
+     "de": "Woher kamen die Baumeister?",
+     "richtig": {
+      "ru": "Из Ита́лии.",
+      "de": "Aus Italien."
+     },
+     "falsch": [
+      {
+       "ru": "Из Герма́нии.",
+       "de": "Aus Deutschland.",
+       "hinweis": "Denk an Maschas Scherz am Ende."
+      },
+      {
+       "ru": "Из Фра́нции.",
+       "de": "Aus Frankreich.",
+       "hinweis": "Aus Frankreich kam später Napoleon, aber nicht als Baumeister."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    3,
+    6,
+    8,
+    11
+   ]
+  },
+  {
+   "id": "velikany",
+   "ru": "Два велика́на",
+   "de": "Zwei Riesen",
+   "zeichen": "🔔",
+   "thema": "Zarenkanone und Zarenglocke: wer nie schoss und nie läutete",
+   "quellen": [
+    [
+     "Museen des Moskauer Kremls",
+     "https://www.kreml.ru/"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Де́душка, смотри́, кака́я пу́шка!",
+     "de": "Großvater, schau, was für eine Kanone!",
+     "wer": "masha",
+     "figuren": {
+      "gid": {
+       "x": 35.4,
+       "z": -31.2,
+       "ry": -0.9
+      },
+      "masha": {
+       "x": 33.4,
+       "z": -30.6,
+       "ry": 1.9
+      },
+      "dedushka": {
+       "x": 32.6,
+       "z": -31.8,
+       "ry": 1.9
+      }
+     }
+    },
+    {
+     "ru": "Э́то царь-пу́шка.",
+     "de": "Das ist die Zarenkanone.",
+     "wer": "gid",
+     "blick": "pushka",
+     "ort": 2
+    },
+    {
+     "ru": "Её сде́лал ма́стер Андре́й Чо́хов в 1586 году́.",
+     "de": "Meister Andrej Tschochow hat sie 1586 gemacht.",
+     "wer": "gid",
+     "blick": "tablichka"
+    },
+    {
+     "ru": "Пу́шка ве́сит почти́ со́рок тонн.",
+     "de": "Die Kanone wiegt fast vierzig Tonnen.",
+     "blick": "pushka",
+     "ort": 2
+    },
+    {
+     "ru": "Она́ стреля́ла в Наполео́на?",
+     "de": "Hat sie auf Napoleon geschossen?",
+     "wer": "masha",
+     "blick": "yadro"
+    },
+    {
+     "ru": "Нет. На войне́ она́ никогда́ не стреля́ла.",
+     "de": "Nein. Im Krieg hat sie nie geschossen.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "А вот царь-ко́локол.",
+     "de": "Und hier ist die Zarenglocke.",
+     "wer": "gid",
+     "blick": "kolokol",
+     "ort": 4,
+     "figuren": {
+      "gid": {
+       "x": 36.0,
+       "z": -21.6,
+       "ry": -1.6
+      },
+      "masha": {
+       "x": 33.8,
+       "z": -20.6,
+       "ry": 1.4
+      },
+      "dedushka": {
+       "x": 33.6,
+       "z": -22.0,
+       "ry": 1.4
+      }
+     }
+    },
+    {
+     "ru": "Он ве́сит о́коло двухсо́т тонн!",
+     "de": "Sie wiegt ungefähr zweihundert Tonnen!",
+     "wer": "gid",
+     "blick": "kolokol",
+     "ort": 4
+    },
+    {
+     "ru": "В 1737 году́ в Москве́ был большо́й пожа́р.",
+     "de": "1737 war in Moskau ein großer Brand.",
+     "wer": "gid",
+     "blick": "kolokol",
+     "ort": 4
+    },
+    {
+     "ru": "Ко́локол был горя́чий, и на него́ попа́ла вода́.",
+     "de": "Die Glocke war heiß, und Wasser kam darauf.",
+     "wer": "gid",
+     "blick": "kolokol",
+     "ort": 4
+    },
+    {
+     "ru": "От него́ отпа́л большо́й кусо́к.",
+     "de": "Ein großes Stück fiel von ihr ab.",
+     "blick": "oskolok",
+     "ort": 4
+    },
+    {
+     "ru": "Пу́шка не стреля́ет, ко́локол не звони́т!",
+     "de": "Die Kanone schießt nicht, die Glocke läutet nicht!",
+     "wer": "masha"
+    },
+    {
+     "ru": "Зато́ все прихо́дят на них посмотре́ть.",
+     "de": "Dafür kommen alle, um sie anzuschauen.",
+     "wer": "dedushka"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кто сде́лал царь-пу́шку?",
+     "de": "Wer hat die Zarenkanone gemacht?",
+     "richtig": {
+      "ru": "Андре́й Чо́хов.",
+      "de": "Andrej Tschochow."
+     },
+     "falsch": [
+      {
+       "ru": "Наполео́н.",
+       "de": "Napoleon.",
+       "hinweis": "Napoleon kam mehr als zweihundert Jahre später."
+      },
+      {
+       "ru": "Ива́н Вели́кий.",
+       "de": "Iwan der Große.",
+       "hinweis": "So heißt der Glockenturm nebenan."
+      }
+     ]
+    },
+    {
+     "ru": "Пу́шка стреля́ла на войне́?",
+     "de": "Hat die Kanone im Krieg geschossen?",
+     "richtig": {
+      "ru": "Нет, никогда́.",
+      "de": "Nein, nie."
+     },
+     "falsch": [
+      {
+       "ru": "Да, в 1812 году́.",
+       "de": "Ja, im Jahr 1812.",
+       "hinweis": "Das dachte Mascha auch. Der Großvater weiß es besser."
+      },
+      {
+       "ru": "Да, ка́ждый день.",
+       "de": "Ja, jeden Tag.",
+       "hinweis": "Hör den sechsten Satz noch einmal."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ от ко́локола отпа́л кусо́к?",
+     "de": "Warum fiel von der Glocke ein Stück ab?",
+     "richtig": {
+      "ru": "Был пожа́р, и на ко́локол попа́ла вода́.",
+      "de": "Es brannte, und Wasser kam auf die Glocke."
+     },
+     "falsch": [
+      {
+       "ru": "Он упа́л с колоко́льни.",
+       "de": "Sie fiel vom Glockenturm.",
+       "hinweis": "Sie hing nie im Turm. Heißes Metall und Wasser vertragen sich nicht."
+      },
+      {
+       "ru": "В него́ попа́ло ядро́.",
+       "de": "Eine Kugel traf sie.",
+       "hinweis": "Geschossen hat hier niemand. Denk an das Jahr 1737."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько ве́сит ко́локол?",
+     "de": "Wie viel wiegt die Glocke?",
+     "richtig": {
+      "ru": "О́коло двухсо́т тонн.",
+      "de": "Ungefähr zweihundert Tonnen."
+     },
+     "falsch": [
+      {
+       "ru": "Почти́ со́рок тонн.",
+       "de": "Fast vierzig Tonnen.",
+       "hinweis": "So viel wiegt die Kanone."
+      },
+      {
+       "ru": "Оди́ннадцать тонн.",
+       "de": "Elf Tonnen.",
+       "hinweis": "So viel wiegt nur das abgebrochene Stück."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    6,
+    7,
+    9,
+    11
+   ]
+  },
+  {
+   "id": "tsari",
+   "ru": "День коро́ны",
+   "de": "Der Tag der Krone",
+   "zeichen": "👑",
+   "thema": "Krönung, Hochzeit, Grab: wozu der Zar drei Kathedralen brauchte",
+   "quellen": [
+    [
+     "Museen des Moskauer Kremls",
+     "https://www.kreml.ru/"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Почему́ здесь так мно́го собо́ров?",
+     "de": "Warum gibt es hier so viele Kathedralen?",
+     "wer": "masha",
+     "figuren": {
+      "gid": {
+       "x": 27.6,
+       "z": -34.6,
+       "ry": 0.1
+      },
+      "masha": {
+       "x": 26.4,
+       "z": -32.6,
+       "ry": 3.141592653589793
+      },
+      "dedushka": {
+       "x": 28.4,
+       "z": -32.4,
+       "ry": 3.141592653589793
+      }
+     }
+    },
+    {
+     "ru": "У ка́ждого собо́ра была́ своя́ роль.",
+     "de": "Jede Kathedrale hatte ihre eigene Rolle.",
+     "wer": "gid"
+    },
+    {
+     "ru": "В Успе́нском собо́ре коронова́ли царе́й.",
+     "de": "In der Mariä-Entschlafens-Kathedrale krönte man die Zaren.",
+     "wer": "gid",
+     "blick": "uspenskiy",
+     "ort": 1
+    },
+    {
+     "ru": "Пе́рвым царём стал Ива́н Гро́зный в 1547 году́.",
+     "de": "Der erste Zar wurde 1547 Iwan der Schreckliche.",
+     "wer": "gid",
+     "blick": "ikona",
+     "ort": 1
+    },
+    {
+     "ru": "Ему́ бы́ло шестна́дцать лет.",
+     "de": "Er war sechzehn Jahre alt.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "В Благове́щенском собо́ре моли́лась семья́ царя́.",
+     "de": "In der Mariä-Verkündigungs-Kathedrale betete die Familie des Zaren.",
+     "wer": "gid",
+     "blick": "blagoveshchenskiy",
+     "figuren": {
+      "gid": {
+       "x": 14.6,
+       "z": -17.6,
+       "ry": 1.5
+      },
+      "masha": {
+       "x": 17.0,
+       "z": -17.0,
+       "ry": -1.6
+      },
+      "dedushka": {
+       "x": 16.8,
+       "z": -18.4,
+       "ry": -1.6
+      }
+     }
+    },
+    {
+     "ru": "По́сле пра́здника царь выходи́л на Кра́сное крыльцо́.",
+     "de": "Nach dem Fest trat der Zar auf die Rote Treppe hinaus.",
+     "wer": "gid",
+     "blick": "lestnitsa",
+     "ort": 6
+    },
+    {
+     "ru": "А в Арха́нгельском собо́ре царе́й хорони́ли.",
+     "de": "Und in der Erzengel-Kathedrale begrub man die Zaren.",
+     "wer": "gid",
+     "blick": "arkhangelskiy",
+     "ort": 5,
+     "figuren": {
+      "gid": {
+       "x": 29.4,
+       "z": -16.2,
+       "ry": 3.141592653589793
+      },
+      "masha": {
+       "x": 28.2,
+       "z": -18.4,
+       "ry": 0.0
+      },
+      "dedushka": {
+       "x": 30.4,
+       "z": -18.6,
+       "ry": 0.0
+      }
+     }
+    },
+    {
+     "ru": "А Пётр Пе́рвый то́же там?",
+     "de": "Ist Peter der Erste auch dort?",
+     "wer": "masha"
+    },
+    {
+     "ru": "Нет, он постро́ил но́вую столи́цу, Петербу́рг.",
+     "de": "Nein, er baute eine neue Hauptstadt, Petersburg.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "Но коронова́ться цари́ е́здили в Москву́.",
+     "de": "Aber zur Krönung fuhren die Zaren nach Moskau.",
+     "wer": "dedushka",
+     "blick": "uspenskiy"
+    },
+    {
+     "ru": "После́дняя корона́ция была́ в 1896 году́.",
+     "de": "Die letzte Krönung war 1896.",
+     "wer": "gid",
+     "blick": "uspenskiy"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Где коронова́ли царе́й?",
+     "de": "Wo krönte man die Zaren?",
+     "richtig": {
+      "ru": "В Успе́нском собо́ре.",
+      "de": "In der Mariä-Entschlafens-Kathedrale."
+     },
+     "falsch": [
+      {
+       "ru": "В Арха́нгельском собо́ре.",
+       "de": "In der Erzengel-Kathedrale.",
+       "hinweis": "Dort begrub man sie."
+      },
+      {
+       "ru": "На колоко́льне.",
+       "de": "Auf dem Glockenturm.",
+       "hinweis": "Dort hängen nur Glocken."
+      }
+     ]
+    },
+    {
+     "ru": "Кто был пе́рвым царём?",
+     "de": "Wer war der erste Zar?",
+     "richtig": {
+      "ru": "Ива́н Гро́зный.",
+      "de": "Iwan der Schreckliche."
+     },
+     "falsch": [
+      {
+       "ru": "Пётр Пе́рвый.",
+       "de": "Peter der Erste.",
+       "hinweis": "Peter lebte viel später und baute Petersburg."
+      },
+      {
+       "ru": "Ива́н Тре́тий.",
+       "de": "Iwan der Dritte.",
+       "hinweis": "Er baute die roten Mauern, war aber Großfürst. Der Enkel wurde der erste gekrönte Zar."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько лет бы́ло Ива́ну Гро́зному?",
+     "de": "Wie alt war Iwan der Schreckliche?",
+     "richtig": {
+      "ru": "Шестна́дцать.",
+      "de": "Sechzehn."
+     },
+     "falsch": [
+      {
+       "ru": "Шестьдеся́т.",
+       "de": "Sechzig.",
+       "hinweis": "Klingt ähnlich: шестна́дцать ist 16, шестьдеся́т ist 60."
+      },
+      {
+       "ru": "Шесть.",
+       "de": "Sechs.",
+       "hinweis": "Er war jung, aber kein Kind mehr."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ Петра́ нет в Арха́нгельском собо́ре?",
+     "de": "Warum ist Peter nicht in der Erzengel-Kathedrale?",
+     "richtig": {
+      "ru": "Он постро́ил другу́ю столи́цу.",
+      "de": "Er baute eine andere Hauptstadt."
+     },
+     "falsch": [
+      {
+       "ru": "Он не́ был царём.",
+       "de": "Er war kein Zar.",
+       "hinweis": "Doch, er war Zar und später Kaiser. Achte auf Petersburg."
+      },
+      {
+       "ru": "Он жил в Ита́лии.",
+       "de": "Er lebte in Italien.",
+       "hinweis": "Aus Italien kamen die Baumeister des Kremls."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    3,
+    6,
+    8,
+    12
+   ]
+  },
+  {
+   "id": "napoleon",
+   "ru": "Наполео́н в Кремле́",
+   "de": "Napoleon im Kreml",
+   "zeichen": "🔥",
+   "thema": "1812: Ein Kaiser wartet auf einen Brief",
+   "quellen": [
+    [
+     "Museum „Vaterländischer Krieg 1812“ (GIM)",
+     "https://shm.ru/"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Сентя́брь 1812 го́да.",
+     "de": "September 1812.",
+     "licht": "abend",
+     "blick": "bashnya",
+     "ort": 0,
+     "figuren": {
+      "gid": {
+       "x": 24.6,
+       "z": -24.0,
+       "ry": 0.9
+      },
+      "masha": {
+       "x": 26.8,
+       "z": -22.6,
+       "ry": -2.0
+      },
+      "dedushka": {
+       "x": 27.2,
+       "z": -23.9,
+       "ry": -2.0
+      }
+     }
+    },
+    {
+     "ru": "А́рмия Наполео́на вхо́дит в Москву́.",
+     "de": "Napoleons Armee zieht in Moskau ein.",
+     "blick": "stena",
+     "ort": 7
+    },
+    {
+     "ru": "На у́лицах почти́ никого́ нет.",
+     "de": "Auf den Straßen ist fast niemand.",
+     "blick": "mostovaya",
+     "ort": 0
+    },
+    {
+     "ru": "Наполео́н живёт в Кремле́ и ждёт письма́.",
+     "de": "Napoleon wohnt im Kreml und wartet auf einen Brief.",
+     "blick": "palata",
+     "ort": 6
+    },
+    {
+     "ru": "Како́го письма́?",
+     "de": "Was für einen Brief?",
+     "wer": "masha"
+    },
+    {
+     "ru": "Он ждёт ми́ра. Но царь молчи́т.",
+     "de": "Er wartet auf Frieden. Aber der Zar schweigt.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "В го́роде начина́ется огро́мный пожа́р.",
+     "de": "In der Stadt beginnt ein riesiger Brand.",
+     "blick": "nebo",
+     "ort": 0
+    },
+    {
+     "ru": "Ско́ро зима́, а еды́ ма́ло.",
+     "de": "Bald ist Winter, und es gibt wenig zu essen.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "Че́рез ме́сяц францу́зы ухо́дят.",
+     "de": "Nach einem Monat ziehen die Franzosen ab.",
+     "blick": "bashnya",
+     "ort": 7
+    },
+    {
+     "ru": "Они́ взрыва́ют часть Кремля́.",
+     "de": "Sie sprengen einen Teil des Kremls.",
+     "blick": "zvonnitsa",
+     "ort": {
+      "x": 28.4,
+      "z": -24.2,
+      "dreh": -1.5707963267948966,
+      "neig": 0.42
+     }
+    },
+    {
+     "ru": "Звонни́ца па́дает, а Ива́н Вели́кий стои́т.",
+     "de": "Der Glockenstuhl stürzt ein, aber „Iwan der Große“ bleibt stehen.",
+     "blick": "kolokolnya",
+     "ort": {
+      "x": 28.4,
+      "z": -24.2,
+      "dreh": -1.5707963267948966,
+      "neig": 0.42
+     }
+    },
+    {
+     "ru": "Пото́м Кремль до́лго восстана́вливали.",
+     "de": "Danach baute man den Kreml lange wieder auf.",
+     "wer": "gid",
+     "licht": null
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Чего́ ждал Наполео́н?",
+     "de": "Worauf wartete Napoleon?",
+     "richtig": {
+      "ru": "Он ждал ми́ра.",
+      "de": "Er wartete auf Frieden."
+     },
+     "falsch": [
+      {
+       "ru": "Он ждал зимы́.",
+       "de": "Er wartete auf den Winter.",
+       "hinweis": "Vor dem Winter hatte er eher Angst. Er wartete auf einen Brief."
+      },
+      {
+       "ru": "Он ждал обе́да.",
+       "de": "Er wartete auf das Mittagessen.",
+       "hinweis": "Essen war knapp, aber es ging ihm um etwas Größeres."
+      }
+     ]
+    },
+    {
+     "ru": "Что случи́лось в го́роде?",
+     "de": "Was geschah in der Stadt?",
+     "richtig": {
+      "ru": "Начался́ пожа́р.",
+      "de": "Ein Brand brach aus."
+     },
+     "falsch": [
+      {
+       "ru": "Начался́ пра́здник.",
+       "de": "Ein Fest begann.",
+       "hinweis": "Nach Feiern war niemandem zumute."
+      },
+      {
+       "ru": "Пошёл снег.",
+       "de": "Es begann zu schneien.",
+       "hinweis": "Der Winter kam erst später."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ ушли́ францу́зы?",
+     "de": "Wann zogen die Franzosen ab?",
+     "richtig": {
+      "ru": "Че́рез ме́сяц.",
+      "de": "Nach einem Monat."
+     },
+     "falsch": [
+      {
+       "ru": "Че́рез год.",
+       "de": "Nach einem Jahr.",
+       "hinweis": "So lange reichte das Essen nicht."
+      },
+      {
+       "ru": "Че́рез день.",
+       "de": "Nach einem Tag.",
+       "hinweis": "Etwas länger wartete Napoleon schon."
+      }
+     ]
+    },
+    {
+     "ru": "Что не упа́ло?",
+     "de": "Was stürzte nicht ein?",
+     "richtig": {
+      "ru": "Колоко́льня «Ива́н Вели́кий».",
+      "de": "Der Glockenturm „Iwan der Große“."
+     },
+     "falsch": [
+      {
+       "ru": "Звонни́ца.",
+       "de": "Der Glockenstuhl.",
+       "hinweis": "Gerade er stürzte ein. Der heutige wurde danach neu gebaut."
+      },
+      {
+       "ru": "Царь-ко́локол.",
+       "de": "Die Zarenglocke.",
+       "hinweis": "Sie lag damals in ihrer Gussgrube in der Erde und kommt hier nicht vor."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    7,
+    9,
+    11,
+    12
+   ]
+  },
+  {
+   "id": "zvezdy",
+   "ru": "Орлы́ и звёзды",
+   "de": "Adler und Sterne",
+   "zeichen": "⭐",
+   "thema": "Das 20. Jahrhundert: Revolution, rote Sterne, neue Fahne",
+   "quellen": [
+    [
+     "Archiv des Kremls: Rubinsterne (kreml.ru)",
+     "https://www.kreml.ru/"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Де́душка, почему́ на ба́шне звезда́?",
+     "de": "Großvater, warum ist auf dem Turm ein Stern?",
+     "wer": "masha",
+     "blick": "zvezda",
+     "ort": {
+      "x": 28.4,
+      "z": -24.2,
+      "dreh": -1.5707963267948966,
+      "neig": 0.42
+     },
+     "figuren": {
+      "gid": {
+       "x": 24.6,
+       "z": -24.0,
+       "ry": 0.9
+      },
+      "masha": {
+       "x": 26.8,
+       "z": -22.6,
+       "ry": -2.0
+      },
+      "dedushka": {
+       "x": 27.2,
+       "z": -23.9,
+       "ry": -2.0
+      }
+     }
+    },
+    {
+     "ru": "Ра́ньше там был орёл, си́мвол царя́.",
+     "de": "Früher war dort ein Adler, das Symbol des Zaren.",
+     "wer": "dedushka",
+     "blick": "zvezda",
+     "ort": {
+      "x": 28.4,
+      "z": -24.2,
+      "dreh": -1.5707963267948966,
+      "neig": 0.42
+     }
+    },
+    {
+     "ru": "В 1917 году́ произошла́ револю́ция.",
+     "de": "1917 geschah die Revolution.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "В 1918 году́ Москва́ сно́ва ста́ла столи́цей.",
+     "de": "1918 wurde Moskau wieder Hauptstadt.",
+     "wer": "gid"
+    },
+    {
+     "ru": "В Кремле́ посели́лся Ле́нин, а пото́м Ста́лин.",
+     "de": "In den Kreml zog Lenin ein, später Stalin.",
+     "wer": "gid",
+     "blick": "palata",
+     "ort": 6
+    },
+    {
+     "ru": "Обы́чные лю́ди войти́ сюда́ не могли́.",
+     "de": "Gewöhnliche Menschen konnten hier nicht hinein.",
+     "wer": "dedushka",
+     "blick": "stena"
+    },
+    {
+     "ru": "В 1935 году́ сня́ли орло́в и поста́вили звёзды.",
+     "de": "1935 nahm man die Adler ab und setzte Sterne auf.",
+     "wer": "gid",
+     "blick": "zvezda"
+    },
+    {
+     "ru": "Че́рез два го́да звёзды ста́ли руби́новыми.",
+     "de": "Zwei Jahre später wurden es Rubinsterne.",
+     "wer": "gid",
+     "blick": "zvezda"
+    },
+    {
+     "ru": "С 1955 го́да Кремль откры́т для всех.",
+     "de": "Seit 1955 ist der Kreml für alle offen.",
+     "wer": "gid",
+     "blick": "dver",
+     "ort": 0
+    },
+    {
+     "ru": "Я пришёл сюда́ ма́льчиком. Я по́мню э́тот день!",
+     "de": "Ich kam als Junge hierher. Ich erinnere mich an diesen Tag!",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "В декабре́ 1991 го́да Сове́тский Сою́з распа́лся.",
+     "de": "Im Dezember 1991 zerfiel die Sowjetunion.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Кра́сный флаг спусти́ли, а звёзды оста́лись.",
+     "de": "Die rote Fahne holte man ein, aber die Sterne blieben.",
+     "wer": "gid",
+     "blick": "zvezda"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что бы́ло на ба́шне ра́ньше?",
+     "de": "Was war früher auf dem Turm?",
+     "richtig": {
+      "ru": "Орёл.",
+      "de": "Ein Adler."
+     },
+     "falsch": [
+      {
+       "ru": "Крест.",
+       "de": "Ein Kreuz.",
+       "hinweis": "Kreuze stehen auf den Kirchen. Auf dem Turm war ein Vogel."
+      },
+      {
+       "ru": "Го́лубь.",
+       "de": "Eine Taube.",
+       "hinweis": "Ein Vogel, ja – aber das Symbol des Zaren."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ Москва́ сно́ва ста́ла столи́цей?",
+     "de": "Wann wurde Moskau wieder Hauptstadt?",
+     "richtig": {
+      "ru": "В 1918 году́.",
+      "de": "Im Jahr 1918."
+     },
+     "falsch": [
+      {
+       "ru": "В 1955 году́.",
+       "de": "Im Jahr 1955.",
+       "hinweis": "Da wurde der Kreml für alle geöffnet."
+      },
+      {
+       "ru": "В 1991 году́.",
+       "de": "Im Jahr 1991.",
+       "hinweis": "Da zerfiel die Sowjetunion."
+      }
+     ]
+    },
+    {
+     "ru": "Что измени́лось в 1955 году́?",
+     "de": "Was änderte sich 1955?",
+     "richtig": {
+      "ru": "Кремль откры́ли для всех.",
+      "de": "Man öffnete den Kreml für alle."
+     },
+     "falsch": [
+      {
+       "ru": "На ба́шне появи́лась звезда́.",
+       "de": "Auf dem Turm erschien ein Stern.",
+       "hinweis": "Die Sterne kamen schon in den dreißiger Jahren."
+      },
+      {
+       "ru": "Кремль закры́ли.",
+       "de": "Man schloss den Kreml.",
+       "hinweis": "Genau umgekehrt: откры́т heißt offen."
+      }
+     ]
+    },
+    {
+     "ru": "Что оста́лось по́сле 1991 го́да?",
+     "de": "Was blieb nach 1991?",
+     "richtig": {
+      "ru": "Звёзды на ба́шнях.",
+      "de": "Die Sterne auf den Türmen."
+     },
+     "falsch": [
+      {
+       "ru": "Кра́сный флаг.",
+       "de": "Die rote Fahne.",
+       "hinweis": "Die Fahne holte man ein."
+      },
+      {
+       "ru": "Сове́тский Сою́з.",
+       "de": "Die Sowjetunion.",
+       "hinweis": "Sie zerfiel gerade in diesem Jahr."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    3,
+    4,
+    7,
+    9,
+    11
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-bashnya": {
+    "ru": "ба́шня",
+    "de": "der Turm"
+   },
+   "ziel-u-uspenskiy": {
+    "ru": "Успе́нский собо́р",
+    "de": "die Mariä-Entschlafens-Kathedrale"
+   },
+   "ziel-u-arkhangelskiy": {
+    "ru": "Арха́нгельский собо́р",
+    "de": "die Erzengel-Kathedrale"
+   },
+   "ziel-u-blagoveshchenskiy": {
+    "ru": "Благове́щенский собо́р",
+    "de": "die Mariä-Verkündigungs-Kathedrale"
+   },
+   "ziel-u-palata": {
+    "ru": "Гранови́тая пала́та",
+    "de": "der Facettenpalast"
+   },
+   "ziel-u-kolokolnya": {
+    "ru": "колоко́льня",
+    "de": "der Glockenturm"
+   },
+   "ziel-u-krest": {
+    "ru": "крест",
+    "de": "das Kreuz"
+   },
+   "ziel-u-pushka": {
+    "ru": "царь-пу́шка",
+    "de": "die Zarenkanone"
+   },
+   "ziel-u-yadro": {
+    "ru": "ядро́",
+    "de": "die Kanonenkugel"
+   },
+   "ziel-u-kolokol": {
+    "ru": "царь-ко́локол",
+    "de": "die Zarenglocke"
+   },
+   "ziel-u-oskolok": {
+    "ru": "оско́лок",
+    "de": "das Bruchstück"
+   },
+   "ziel-u-kuranty": {
+    "ru": "кура́нты",
+    "de": "die Turmuhr"
+   },
+   "ziel-u-zvezda": {
+    "ru": "звезда́",
+    "de": "der Stern"
+   },
+   "ziel-u-lestnitsa": {
+    "ru": "Кра́сное крыльцо́",
+    "de": "die Rote Treppe"
+   },
+   "ziel-u-karaulnyy": {
+    "ru": "карау́льный",
+    "de": "der Wachsoldat"
+   },
+   "ziel-u-zvonnitsa": {
+    "ru": "звонни́ца",
+    "de": "der Glockenstuhl"
+   },
+   "ziel-u-kolokola": {
+    "ru": "колокола́",
+    "de": "die Glocken"
+   },
+   "ziel-u-tablichka": {
+    "ru": "табли́чка",
+    "de": "die Infotafel"
+   },
+   "ziel-u-karta": {
+    "ru": "план",
+    "de": "der Plan"
+   },
+   "ziel-u-golub": {
+    "ru": "го́лубь",
+    "de": "die Taube"
+   },
+   "ziel-u-dedushka": {
+    "ru": "де́душка",
+    "de": "der Großvater"
+   }
+  },
+  "zadaniya": {
+   "titel": "Rätsel der Reiseführerin",
+   "text": "Elena Sergejewna gibt dir Rätsel auf. Hör zu und tippe an, was sie meint.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "kreml01",
+     "ru": "Она́ больша́я, но никогда́ не стреля́ла на войне́.",
+     "de": "Sie ist groß, hat aber nie im Krieg geschossen.",
+     "ziel": "ziel-u-pushka",
+     "hinweis": "Am Glockenstuhl, vor ihr liegen Kugeln.",
+     "falsch": {
+      "ziel-u-yadro": "Das ist die Kugel. Gesucht ist, woraus man schießt.",
+      "ziel-u-kolokol": "Die Glocke schießt nicht, sie läutet. Und она́ ist weiblich."
+     },
+     "danach": {
+      "ru": "Ве́рно! Э́то царь-пу́шка.",
+      "de": "Richtig! Das ist die Zarenkanone."
+     }
+    },
+    {
+     "id": "kreml02",
+     "ru": "Он тяжёлый и никогда́ не звони́л.",
+     "de": "Sie ist schwer und hat nie geläutet.",
+     "ziel": "ziel-u-kolokol",
+     "hinweis": "Sie steht neben der Erzengel-Kathedrale auf einem Sockel. он, denn ко́локол ist im Russischen männlich.",
+     "falsch": {
+      "ziel-u-kolokola": "Diese Glocken läuten. Gesucht ist die ganz große."
+     },
+     "danach": {
+      "ru": "Да, э́то царь-ко́локол.",
+      "de": "Ja, das ist die Zarenglocke."
+     }
+    },
+    {
+     "id": "kreml03",
+     "ru": "Найди́ кусо́к, кото́рый отпа́л от ко́локола.",
+     "de": "Finde das Stück, das von der Glocke abfiel.",
+     "ziel": "ziel-u-oskolok",
+     "hinweis": "Es lehnt gleich vor der Glocke.",
+     "falsch": {
+      "ziel-u-kolokol": "Das ist die Glocke selbst. Daneben steht, was fehlt."
+     },
+     "danach": {
+      "ru": "Он ве́сит оди́ннадцать тонн!",
+      "de": "Es wiegt elf Tonnen!"
+     }
+    },
+    {
+     "id": "kreml04",
+     "ru": "Где коронова́ли царе́й?",
+     "de": "Wo krönte man die Zaren?",
+     "ziel": "ziel-u-uspenskiy",
+     "hinweis": "Die große weiße Kathedrale mit fünf goldenen Kuppeln im Norden.",
+     "falsch": {
+      "ziel-u-arkhangelskiy": "Dort begrub man die Zaren.",
+      "ziel-u-blagoveshchenskiy": "Dort betete die Familie des Zaren."
+     },
+     "danach": {
+      "ru": "Пра́вильно, в Успе́нском собо́ре.",
+      "de": "Richtig, in der Mariä-Entschlafens-Kathedrale."
+     }
+    },
+    {
+     "id": "kreml05",
+     "ru": "Где лежа́т цари́?",
+     "de": "Wo liegen die Zaren begraben?",
+     "ziel": "ziel-u-arkhangelskiy",
+     "hinweis": "Die Kathedrale mit den Muscheln über den Fenstern.",
+     "falsch": {
+      "ziel-u-uspenskiy": "Hier wurden sie gekrönt, nicht begraben."
+     },
+     "danach": {
+      "ru": "Да, в Арха́нгельском собо́ре.",
+      "de": "Ja, in der Erzengel-Kathedrale."
+     }
+    },
+    {
+     "id": "kreml06",
+     "ru": "У э́того собо́ра де́вять куполо́в.",
+     "de": "Diese Kathedrale hat neun Kuppeln.",
+     "ziel": "ziel-u-blagoveshchenskiy",
+     "hinweis": "Die kleinste Kathedrale, links hinten bei der Treppe.",
+     "falsch": {
+      "ziel-u-uspenskiy": "Zähl nach: Hier sind es nur fünf.",
+      "ziel-u-arkhangelskiy": "Hier sind es fünf: vier silberne und eine goldene."
+     },
+     "danach": {
+      "ru": "Де́вять! Молоде́ц!",
+      "de": "Neun! Gut gemacht!"
+     }
+    },
+    {
+     "id": "kreml07",
+     "ru": "Покажи́ са́мую высо́кую колоко́льню.",
+     "de": "Zeig den höchsten Glockenturm.",
+     "ziel": "ziel-u-kolokolnya",
+     "hinweis": "Er heißt „Iwan der Große“ und steht im Osten.",
+     "falsch": {
+      "ziel-u-bashnya": "Das ist ein Turm der Mauer. Gesucht ist der weiße mit Glocken.",
+      "ziel-u-zvonnitsa": "Das ist der Glockenstuhl daneben. Der Turm ist höher."
+     },
+     "danach": {
+      "ru": "Э́то «Ива́н Вели́кий».",
+      "de": "Das ist „Iwan der Große“."
+     }
+    },
+    {
+     "id": "kreml08",
+     "ru": "Что бьёт в по́лночь?",
+     "de": "Was schlägt um Mitternacht?",
+     "ziel": "ziel-u-kuranty",
+     "hinweis": "Sie sind am roten Turm hinten im Osten.",
+     "falsch": {
+      "ziel-u-bashnya": "Fast! Das ist der Turm. Gesucht ist die Uhr daran."
+     },
+     "danach": {
+      "ru": "Да! Под бой кура́нтов встреча́ют Но́вый год.",
+      "de": "Ja! Unter dem Schlag der Turmuhr begrüßt man das neue Jahr."
+     }
+    },
+    {
+     "id": "kreml09",
+     "ru": "Что здесь си́мвол сове́тского вре́мени?",
+     "de": "Was ist hier ein Symbol der Sowjetzeit?",
+     "ziel": "ziel-u-zvezda",
+     "hinweis": "Ganz oben auf dem roten Turm.",
+     "falsch": {
+      "ziel-u-krest": "Das Kreuz ist ein Symbol der Kirche."
+     },
+     "danach": {
+      "ru": "Ве́рно, руби́новая звезда́.",
+      "de": "Richtig, der Rubinstern."
+     }
+    },
+    {
+     "id": "kreml10",
+     "ru": "Царь выхо́дит к лю́дям. Отку́да он спуска́ется?",
+     "de": "Der Zar kommt zu den Menschen heraus. Wovon steigt er herab?",
+     "ziel": "ziel-u-lestnitsa",
+     "hinweis": "Die weiße Treppe neben dem Facettenpalast.",
+     "falsch": {
+      "ziel-u-kolokolnya": "Auf den Glockenturm steigen nur die Glöckner."
+     },
+     "danach": {
+      "ru": "Да, с Кра́сного крыльца́.",
+      "de": "Ja, von der Roten Treppe."
+     }
+    },
+    {
+     "id": "kreml11",
+     "ru": "Кто стои́т и молчи́т?",
+     "de": "Wer steht da und schweigt?",
+     "ziel": "ziel-u-karaulnyy",
+     "hinweis": "Er trägt eine Mütze und steht vor dem Facettenpalast.",
+     "falsch": {
+      "ziel-u-dedushka": "Der Großvater erzählt gern. Gesucht ist jemand in Uniform."
+     },
+     "danach": {
+      "ru": "Тсс! Он на слу́жбе.",
+      "de": "Pst! Er ist im Dienst."
+     }
+    },
+    {
+     "id": "kreml12",
+     "ru": "Где мо́жно посмотре́ть, где что нахо́дится?",
+     "de": "Wo kann man nachsehen, was sich wo befindet?",
+     "ziel": "ziel-u-karta",
+     "hinweis": "Eine Tafel nahe bei der Bank im Süden.",
+     "falsch": {
+      "ziel-u-tablichka": "Diese Tafel erzählt nur von einem Ding. Gesucht ist der Plan des ganzen Kremls."
+     },
+     "danach": {
+      "ru": "Пра́вильно, на пла́не.",
+      "de": "Richtig, auf dem Plan."
+     }
+    },
+    {
+     "id": "kreml13",
+     "ru": "Го́сти царя́ сиде́ли здесь за столо́м.",
+     "de": "Die Gäste des Zaren saßen hier am Tisch.",
+     "ziel": "ziel-u-palata",
+     "hinweis": "Die Fassade aus geschliffenen Steinen im Westen.",
+     "falsch": {
+      "ziel-u-uspenskiy": "In einer Kirche isst man nicht. Gesucht ist ein Palast."
+     },
+     "danach": {
+      "ru": "Да, в Гранови́той пала́те.",
+      "de": "Ja, im Facettenpalast."
+     }
+    },
+    {
+     "id": "kreml14",
+     "ru": "Ма́ша хо́чет покорми́ть птиц. Где они́?",
+     "de": "Mascha möchte die Vögel füttern. Wo sind sie?",
+     "ziel": "ziel-u-golub",
+     "hinweis": "Sie sitzen auf dem Pflaster.",
+     "danach": {
+      "ru": "Не бо́йтесь, го́луби!",
+      "de": "Habt keine Angst, Tauben!"
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "postroen",
+   "titel": "Wurde gebaut, wurde gemacht",
+   "zeichen": "🏗️",
+   "art": "luecke",
+   "regel": "<p>„<b>wurde gebaut</b>“: Das Kurzwort richtet sich nach dem Ding, das gebaut wurde.</p><table><tr><td>собо́р (m)</td><td><b>постро́ен</b></td></tr><tr><td>ба́шня (f)</td><td><b>постро́ена</b></td></tr><tr><td>крыльцо́ (n)</td><td><b>постро́ено</b></td></tr><tr><td>сте́ны (Mehrzahl)</td><td><b>постро́ены</b></td></tr></table><p>Genauso: со́здан (geschaffen), откры́т (geöffnet), сде́лан (gemacht).</p>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "Успе́нский собо́р … при Ива́не Тре́тьем.",
+     "de": "Die Mariä-Entschlafens-Kathedrale wurde unter Iwan dem Dritten gebaut.",
+     "richtig": {
+      "text": "постро́ен",
+      "erkl": "собо́р ist männlich: Kurzform ohne Endung.",
+      "de": "Die Mariä-Entschlafens-Kathedrale wurde unter Iwan dem Dritten gebaut."
+     },
+     "falsch": [
+      {
+       "text": "постро́ена",
+       "de": "gebaut (weiblich)",
+       "hinweis": "Das passt zu ба́шня oder стена́. собо́р ist männlich."
+      },
+      {
+       "text": "постро́ены",
+       "de": "gebaut (Mehrzahl)",
+       "hinweis": "Es ist nur eine Kathedrale."
+      }
+     ],
+     "blick": "uspenskiy"
+    },
+    {
+     "text": "Колоко́льня … из ка́мня.",
+     "de": "Der Glockenturm wurde aus Stein gebaut.",
+     "richtig": {
+      "text": "постро́ена",
+      "erkl": "колоко́льня ist weiblich: Endung -а.",
+      "de": "Der Glockenturm wurde aus Stein gebaut."
+     },
+     "falsch": [
+      {
+       "text": "постро́ен",
+       "de": "gebaut (männlich)",
+       "hinweis": "Im Deutschen ist der Turm männlich, im Russischen ist колоко́льня weiblich."
+      },
+      {
+       "text": "постро́ено",
+       "de": "gebaut (sächlich)",
+       "hinweis": "Das passt zu sächlichen Wörtern auf -о."
+      }
+     ],
+     "blick": "kolokolnya"
+    },
+    {
+     "text": "Кра́сные сте́ны … из кирпича́.",
+     "de": "Die roten Mauern wurden aus Ziegeln gebaut.",
+     "richtig": {
+      "text": "постро́ены",
+      "erkl": "сте́ны ist Mehrzahl: Endung -ы.",
+      "de": "Die roten Mauern wurden aus Ziegeln gebaut."
+     },
+     "falsch": [
+      {
+       "text": "постро́ена",
+       "de": "gebaut (weiblich, Einzahl)",
+       "hinweis": "Das wäre richtig bei einer Mauer: стена́."
+      },
+      {
+       "text": "постро́или",
+       "de": "bauten (sie)",
+       "hinweis": "Das sagt, wer baute. Hier geht es darum, was gebaut wurde."
+      }
+     ],
+     "blick": "stena"
+    },
+    {
+     "text": "Царь-пу́шка … в 1586 году́.",
+     "de": "Die Zarenkanone wurde im Jahr 1586 gemacht.",
+     "richtig": {
+      "text": "сде́лана",
+      "erkl": "пу́шка ist weiblich: Endung -а.",
+      "de": "Die Zarenkanone wurde im Jahr 1586 gemacht."
+     },
+     "falsch": [
+      {
+       "text": "сде́лан",
+       "de": "gemacht (männlich)",
+       "hinweis": "Das passt zu ко́локол, nicht zu пу́шка."
+      },
+      {
+       "text": "сде́лал",
+       "de": "machte (er)",
+       "hinweis": "Das sagt, wer sie machte: Чо́хов сде́лал пу́шку."
+      }
+     ],
+     "blick": "pushka"
+    },
+    {
+     "text": "Царь-ко́локол … в Москве́.",
+     "de": "Die Zarenglocke wurde in Moskau gemacht.",
+     "richtig": {
+      "text": "сде́лан",
+      "erkl": "ко́локол ist männlich: Kurzform ohne Endung.",
+      "de": "Die Zarenglocke wurde in Moskau gemacht."
+     },
+     "falsch": [
+      {
+       "text": "сде́лана",
+       "de": "gemacht (weiblich)",
+       "hinweis": "Die Glocke ist nur im Deutschen weiblich."
+      },
+      {
+       "text": "сде́лано",
+       "de": "gemacht (sächlich)",
+       "hinweis": "Das passt zu Wörtern wie ядро́."
+      }
+     ],
+     "blick": "kolokol"
+    },
+    {
+     "text": "Кремль … для всех с 1955 го́да.",
+     "de": "Der Kreml ist seit 1955 für alle offen.",
+     "richtig": {
+      "text": "откры́т",
+      "erkl": "Кремль ist männlich: откры́т ohne Endung.",
+      "de": "Der Kreml ist seit 1955 für alle offen."
+     },
+     "falsch": [
+      {
+       "text": "откры́та",
+       "de": "offen (weiblich)",
+       "hinweis": "Das passt zu дверь: Дверь откры́та."
+      },
+      {
+       "text": "откры́л",
+       "de": "öffnete (er)",
+       "hinweis": "Das sagt, wer etwas öffnete. Hier geht es um den Zustand."
+      }
+     ]
+    },
+    {
+     "text": "Кра́сное крыльцо́ … из бе́лого ка́мня.",
+     "de": "Die Rote Treppe ist aus weißem Stein gemacht.",
+     "richtig": {
+      "text": "сде́лано",
+      "erkl": "крыльцо́ ist sächlich: Endung -о.",
+      "de": "Die Rote Treppe ist aus weißem Stein gemacht."
+     },
+     "falsch": [
+      {
+       "text": "сде́лана",
+       "de": "gemacht (weiblich)",
+       "hinweis": "Im Deutschen ist die Treppe weiblich, aber крыльцо́ ist sächlich."
+      },
+      {
+       "text": "сде́ланы",
+       "de": "gemacht (Mehrzahl)",
+       "hinweis": "Es ist nur eine Treppe."
+      }
+     ],
+     "blick": "lestnitsa"
+    },
+    {
+     "text": "Звёзды … в 1937 году́.",
+     "de": "Die Sterne wurden im Jahr 1937 geschaffen.",
+     "richtig": {
+      "text": "со́зданы",
+      "erkl": "звёзды ist Mehrzahl: Endung -ы.",
+      "de": "Die Sterne wurden im Jahr 1937 geschaffen."
+     },
+     "falsch": [
+      {
+       "text": "со́здана",
+       "de": "geschaffen (weiblich, Einzahl)",
+       "hinweis": "Das passt zu einem einzelnen Stern: звезда́."
+      },
+      {
+       "text": "со́здан",
+       "de": "geschaffen (männlich)",
+       "hinweis": "Das passt zu Wörtern wie собо́р."
+      }
+     ],
+     "blick": "zvezda"
+    }
+   ]
+  },
+  {
+   "id": "gody",
+   "titel": "Jahre und Ereignisse",
+   "zeichen": "📅",
+   "art": "luecke",
+   "regel": "<p><b>Wann?</b> Das Jahr steht im <b>Präpositiv</b> mit в: <b>в</b> 1812 (ты́сяча восемьсо́т двена́дцат<b>ом</b>) <b>году́</b>.</p><p>Nur das letzte Wort der Zahl ist eine Ordnungszahl und wird gebeugt.</p><table><tr><td>im Jahr …</td><td>в … <b>году́</b></td></tr><tr><td>seit dem Jahr …</td><td>с … <b>го́да</b></td></tr><tr><td>im September 1812</td><td>в сентябре́ 1812 <b>го́да</b></td></tr></table>",
+   "runde": 7,
+   "aufgaben": [
+    {
+     "text": "Наполео́н пришёл в Москву́ в 1812 ….",
+     "de": "Napoleon kam im Jahr 1812 nach Moskau.",
+     "richtig": {
+      "text": "году́",
+      "erkl": "в … году́ – Präpositiv, denn wann? Sonderendung -у́.",
+      "de": "Napoleon kam im Jahr 1812 nach Moskau."
+     },
+     "falsch": [
+      {
+       "text": "го́да",
+       "de": "des Jahres",
+       "hinweis": "Das ist Genitiv. Er steht nach с (seit) oder nach einem Monat."
+      },
+      {
+       "text": "год",
+       "de": "das Jahr",
+       "hinweis": "Das ist die Grundform. Nach в mit einer Jahreszahl steht der Präpositiv."
+      }
+     ]
+    },
+    {
+     "text": "С 1955 … мо́жно войти́ в Кремль.",
+     "de": "Seit dem Jahr 1955 kann man in den Kreml hinein.",
+     "richtig": {
+      "text": "го́да",
+      "erkl": "с (seit) verlangt den Genitiv: год → го́да.",
+      "de": "Seit dem Jahr 1955 kann man in den Kreml hinein."
+     },
+     "falsch": [
+      {
+       "text": "году́",
+       "de": "(im) Jahr",
+       "hinweis": "Das steht nach в: в 1955 году́."
+      },
+      {
+       "text": "лет",
+       "de": "Jahre (nach Zahlen ab fünf)",
+       "hinweis": "лет zählt Jahre: пять лет. Hier geht es um ein bestimmtes Jahr."
+      }
+     ]
+    },
+    {
+     "text": "Наполео́н вошёл в Москву́ в … 1812 го́да.",
+     "de": "Napoleon zog im September 1812 in Moskau ein.",
+     "richtig": {
+      "text": "сентябре́",
+      "erkl": "в сентябре́ – Präpositiv, denn wann? Endung -ь → -е́.",
+      "de": "Napoleon zog im September 1812 in Moskau ein."
+     },
+     "falsch": [
+      {
+       "text": "сентя́брь",
+       "de": "der September",
+       "hinweis": "Das ist die Grundform. Nach в auf die Frage wann? steht der Präpositiv."
+      },
+      {
+       "text": "сентября́",
+       "de": "des Septembers",
+       "hinweis": "Das ist Genitiv, zum Beispiel beim Datum: пе́рвое сентября́."
+      }
+     ]
+    },
+    {
+     "text": "Ива́ну Гро́зному бы́ло шестна́дцать ….",
+     "de": "Iwan der Schreckliche war sechzehn Jahre alt.",
+     "richtig": {
+      "text": "лет",
+      "erkl": "Nach Zahlen ab fünf steht лет.",
+      "de": "Iwan der Schreckliche war sechzehn Jahre alt."
+     },
+     "falsch": [
+      {
+       "text": "го́да",
+       "de": "Jahre (nach zwei, drei, vier)",
+       "hinweis": "два го́да, aber шестна́дцать лет."
+      },
+      {
+       "text": "год",
+       "de": "ein Jahr",
+       "hinweis": "Das steht nach eins: оди́н год."
+      }
+     ]
+    },
+    {
+     "text": "Че́рез два … звёзды ста́ли руби́новыми.",
+     "de": "Zwei Jahre später wurden es Rubinsterne.",
+     "richtig": {
+      "text": "го́да",
+      "erkl": "Nach два steht der Genitiv Einzahl: го́да.",
+      "de": "Zwei Jahre später wurden es Rubinsterne."
+     },
+     "falsch": [
+      {
+       "text": "лет",
+       "de": "Jahre (ab fünf)",
+       "hinweis": "Erst ab fünf heißt es лет."
+      },
+      {
+       "text": "году́",
+       "de": "(im) Jahr",
+       "hinweis": "Das steht nach в: в 1937 году́."
+      }
+     ],
+     "blick": "zvezda"
+    },
+    {
+     "text": "Францу́зы ушли́ че́рез ….",
+     "de": "Die Franzosen zogen nach einem Monat ab.",
+     "richtig": {
+      "text": "ме́сяц",
+      "erkl": "че́рез (nach Ablauf von) verlangt den Akkusativ. Männlich, unbelebt: wie im Nominativ.",
+      "de": "Die Franzosen zogen nach einem Monat ab."
+     },
+     "falsch": [
+      {
+       "text": "ме́сяца",
+       "de": "des Monats",
+       "hinweis": "Das ist Genitiv. Er steht nach два, три, четы́ре: два ме́сяца."
+      },
+      {
+       "text": "ме́сяце",
+       "de": "(im) Monat",
+       "hinweis": "Das ist Präpositiv, zum Beispiel: в э́том ме́сяце."
+      }
+     ]
+    },
+    {
+     "text": "В 1547 году́ Ива́н стал ….",
+     "de": "Im Jahr 1547 wurde Iwan Zar.",
+     "richtig": {
+      "text": "царём",
+      "erkl": "стать (werden) verlangt den Instrumental: царь → царём.",
+      "de": "Im Jahr 1547 wurde Iwan Zar."
+     },
+     "falsch": [
+      {
+       "text": "царь",
+       "de": "der Zar",
+       "hinweis": "Das ist die Grundform. Nach стал steht der Instrumental."
+      },
+      {
+       "text": "царя́",
+       "de": "des Zaren",
+       "hinweis": "Das ist Genitiv: семья́ царя́."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fraza",
+   "titel": "Sätze einer Reiseführerin",
+   "zeichen": "🧩",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p>Lege den Satz aus den Wörtern. <b>Wessen?</b> steht im Russischen im <b>Genitiv</b> hinter dem Wort, ohne Artikel: центр Москв<b>ы́</b> – das Zentrum Moskaus, семья́ цар<b>я́</b> – die Familie des Zaren.</p>",
+   "aufgaben": [
+    {
+     "ru": "Мы стои́м в це́нтре Москвы́.",
+     "de": "Wir stehen im Zentrum von Moskau.",
+     "dazu": [
+      "Москва́"
+     ],
+     "namen": [
+      "Москвы́",
+      "Москва́"
+     ],
+     "auch": [
+      "В це́нтре Москвы́ мы стои́м."
+     ],
+     "erkl": "в це́нтре – Präpositiv, denn wo? Москвы́ – Genitiv, denn das Zentrum wovon? Endung -а → -ы."
+    },
+    {
+     "ru": "Здесь моли́лась семья́ царя́.",
+     "de": "Hier betete die Familie des Zaren.",
+     "dazu": [
+      "царь"
+     ],
+     "auch": [
+      "Семья́ царя́ моли́лась здесь.",
+      "Семья́ царя́ здесь моли́лась."
+     ],
+     "erkl": "царя́ – Genitiv, denn wessen Familie? Endung -ь → -я."
+    },
+    {
+     "ru": "Пу́шка никогда́ не стреля́ла.",
+     "de": "Die Kanone hat nie geschossen.",
+     "dazu": [
+      "стреля́л"
+     ],
+     "auch": [
+      "Никогда́ не стреля́ла пу́шка."
+     ],
+     "erkl": "Bei никогда́ (nie) steht im Russischen zusätzlich не. стреля́ла – weiblich, denn пу́шка."
+    },
+    {
+     "ru": "Мастера́ прие́хали из Ита́лии.",
+     "de": "Die Baumeister kamen aus Italien.",
+     "dazu": [
+      "Ита́лия"
+     ],
+     "namen": [
+      "Ита́лии",
+      "Ита́лия"
+     ],
+     "auch": [
+      "Из Ита́лии прие́хали мастера́."
+     ],
+     "erkl": "из Ита́лии – Genitiv, denn из (aus) verlangt ihn. Wörter auf -ия bekommen -ии."
+    },
+    {
+     "ru": "На ба́шне больша́я звезда́.",
+     "de": "Auf dem Turm ist ein großer Stern.",
+     "dazu": [
+      "ба́шню"
+     ],
+     "auch": [
+      "Больша́я звезда́ на ба́шне."
+     ],
+     "erkl": "на ба́шне – Präpositiv, denn wo? ба́шню wäre Akkusativ, denn wohin?"
+    },
+    {
+     "ru": "В го́роде был большо́й пожа́р.",
+     "de": "In der Stadt war ein großer Brand.",
+     "dazu": [
+      "го́род"
+     ],
+     "auch": [
+      "Большо́й пожа́р был в го́роде."
+     ],
+     "erkl": "в го́роде – Präpositiv, denn wo? Endung -е."
+    },
+    {
+     "ru": "Ко́локол стои́т у собо́ра.",
+     "de": "Die Glocke steht bei der Kathedrale.",
+     "dazu": [
+      "собо́ре"
+     ],
+     "auch": [
+      "У собо́ра стои́т ко́локол."
+     ],
+     "erkl": "у собо́ра – Genitiv, denn у (bei) verlangt ihn. Endung -а."
+    }
+   ]
+  },
+  {
+   "id": "slova",
+   "titel": "Wörter der Geschichte",
+   "zeichen": "🗝️",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Tippe links ein russisches und rechts das passende deutsche Wort an.</p>",
+   "aufgaben": [
+    {
+     "titel": "Bauen und Zerstören",
+     "paare": [
+      [
+       "стро́ить",
+       "bauen"
+      ],
+      [
+       "постро́ить",
+       "fertig bauen"
+      ],
+      [
+       "горе́ть",
+       "brennen"
+      ],
+      [
+       "взрыва́ть",
+       "sprengen"
+      ],
+      [
+       "откры́ть",
+       "öffnen"
+      ]
+     ]
+    },
+    {
+     "titel": "Menschen und Macht",
+     "paare": [
+      [
+       "царь",
+       "der Zar"
+      ],
+      [
+       "ма́стер",
+       "der Meister"
+      ],
+      [
+       "а́рмия",
+       "die Armee"
+      ],
+      [
+       "коро́на",
+       "die Krone"
+      ],
+      [
+       "столи́ца",
+       "die Hauptstadt"
+      ]
+     ]
+    },
+    {
+     "titel": "Ereignisse",
+     "paare": [
+      [
+       "война́",
+       "der Krieg"
+      ],
+      [
+       "мир",
+       "der Frieden"
+      ],
+      [
+       "пожа́р",
+       "der Brand"
+      ],
+      [
+       "револю́ция",
+       "die Revolution"
+      ],
+      [
+       "корона́ция",
+       "die Krönung"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

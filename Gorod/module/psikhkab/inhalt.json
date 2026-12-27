@@ -1,0 +1,1886 @@
+{
+ "entdecken_hinweis": "Du stehst in einem ruhigen Beratungszimmer. Tippe alles an: Jedes Ding hat einen Namen. Unter „Termin vereinbaren“ spielst du einen Anruf.",
+ "woerter": [
+  {
+   "id": "kreslo",
+   "ru": "кре́сло",
+   "de": "der Sessel",
+   "genus": "n",
+   "hotspot": "hs-kreslo",
+   "satz": "Сади́тесь в кре́сло.",
+   "satz_de": "Setzen Sie sich in den Sessel.",
+   "hinweis": "в кре́сло – Akkusativ, denn wohin? Sächlich: wie im Nominativ."
+  },
+  {
+   "id": "stol",
+   "ru": "стол",
+   "de": "der Tisch",
+   "genus": "m",
+   "hotspot": "hs-stol",
+   "satz": "На столе́ вода́.",
+   "satz_de": "Auf dem Tisch steht Wasser.",
+   "hinweis": "на столе́ – Präpositiv, denn wo? Betonte Endung -е́."
+  },
+  {
+   "id": "grafin",
+   "ru": "графи́н",
+   "de": "die Karaffe",
+   "genus": "m",
+   "hotspot": "hs-grafin",
+   "satz": "В графи́не вода́.",
+   "satz_de": "In der Karaffe ist Wasser.",
+   "hinweis": "в графи́не – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "stakan",
+   "ru": "стака́н",
+   "de": "das Glas",
+   "genus": "m",
+   "hotspot": "hs-stakan",
+   "satz": "Хоти́те стака́н воды́?",
+   "satz_de": "Möchten Sie ein Glas Wasser?",
+   "hinweis": "стака́н – Akkusativ, denn was? воды́ – Genitiv der Menge: ein Glas (von) Wasser."
+  },
+  {
+   "id": "salfetki",
+   "ru": "салфе́тки",
+   "de": "die Taschentücher (Papiertücher)",
+   "genus": "pl",
+   "hotspot": "hs-salfetki",
+   "satz": "Салфе́тки ря́дом с ва́ми.",
+   "satz_de": "Die Taschentücher sind neben Ihnen.",
+   "hinweis": "ря́дом с ва́ми – Instrumental, denn с (neben, mit) verlangt ihn."
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "hotspot": "hs-chasy",
+   "satz": "Часы́ пока́зывают ро́вно де́сять.",
+   "satz_de": "Die Uhr zeigt genau zehn.",
+   "hinweis": "часы́ gibt es nur in der Mehrzahl."
+  },
+  {
+   "id": "rastenie",
+   "ru": "расте́ние",
+   "de": "die Pflanze",
+   "genus": "n",
+   "hotspot": "hs-rastenie",
+   "satz": "Расте́ние стои́т у стены́.",
+   "satz_de": "Die Pflanze steht an der Wand.",
+   "hinweis": "у стены́ – Genitiv, denn у (bei, an) verlangt ihn."
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка",
+   "de": "das Türschild",
+   "genus": "f",
+   "hotspot": "hs-tablichka",
+   "satz": "На табли́чке напи́сано «Ти́хо».",
+   "satz_de": "Auf dem Schild steht „Ruhe“.",
+   "hinweis": "на табли́чке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "bloknot",
+   "ru": "блокно́т",
+   "de": "der Notizblock",
+   "genus": "m",
+   "hotspot": "hs-bloknot",
+   "satz": "Психо́лог пи́шет в блокно́те.",
+   "satz_de": "Die Psychologin schreibt in den Block.",
+   "hinweis": "в блокно́те – Präpositiv, denn wo wird geschrieben? Endung -е."
+  },
+  {
+   "id": "ruchka",
+   "ru": "ру́чка",
+   "de": "der Stift",
+   "genus": "f",
+   "hotspot": "hs-ruchka",
+   "satz": "Да́йте, пожа́луйста, ру́чку.",
+   "satz_de": "Geben Sie mir bitte den Stift.",
+   "hinweis": "ру́чку – Akkusativ, denn was? Endung -а → -у."
+  },
+  {
+   "id": "telefon",
+   "ru": "телефо́н",
+   "de": "das Telefon",
+   "genus": "m",
+   "hotspot": "hs-telefon",
+   "satz": "Позвони́те по телефо́ну.",
+   "satz_de": "Rufen Sie an.",
+   "hinweis": "по телефо́ну – Dativ, denn по (per) verlangt ihn. Endung -у."
+  },
+  {
+   "id": "kalendar",
+   "ru": "календа́рь",
+   "de": "der Kalender",
+   "genus": "m",
+   "hotspot": "hs-kalendar",
+   "satz": "Посмо́трим в календа́ре.",
+   "satz_de": "Sehen wir im Kalender nach.",
+   "hinweis": "в календа́ре – Präpositiv, denn wo? Männlich auf -ь: -е́/-е."
+  },
+  {
+   "id": "portret",
+   "ru": "портре́т",
+   "de": "das Porträt",
+   "genus": "m",
+   "hotspot": "hs-portret",
+   "satz": "На портре́те врач и учёный.",
+   "satz_de": "Auf dem Porträt ist ein Arzt und Wissenschaftler.",
+   "hinweis": "на портре́те – Präpositiv, denn wo?"
+  },
+  {
+   "id": "knigi",
+   "ru": "кни́ги",
+   "de": "die Bücher",
+   "genus": "pl",
+   "hotspot": "hs-knigi",
+   "satz": "Э́ти кни́ги о психотерапи́и.",
+   "satz_de": "Diese Bücher handeln von Psychotherapie.",
+   "hinweis": "о психотерапи́и – Präpositiv, denn о (über). Auf -ия: -ии."
+  },
+  {
+   "id": "torsher",
+   "ru": "торше́р",
+   "de": "die Stehlampe",
+   "genus": "m",
+   "hotspot": "hs-torsher",
+   "satz": "Торше́р даёт мя́гкий свет.",
+   "satz_de": "Die Stehlampe gibt weiches Licht.",
+   "hinweis": "свет – Akkusativ, denn was gibt sie?"
+  },
+  {
+   "id": "kartina",
+   "ru": "карти́на",
+   "de": "das Bild",
+   "genus": "f",
+   "hotspot": "hs-kartina",
+   "satz": "На карти́не река́ и берёзы.",
+   "satz_de": "Auf dem Bild sind ein Fluss und Birken.",
+   "hinweis": "на карти́не – Präpositiv, denn wo? Endung -а → -е."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die Lampe",
+   "genus": "f",
+   "satz": "Включи́те, пожа́луйста, ла́мпу.",
+   "satz_de": "Schalten Sie bitte die Lampe ein.",
+   "hinweis": "ла́мпу – Akkusativ, denn was? Endung -а → -у."
+  },
+  {
+   "id": "shkaf",
+   "ru": "шкаф",
+   "de": "der Bücherschrank",
+   "genus": "m",
+   "satz": "Кни́ги стоя́т в шкафу́.",
+   "satz_de": "Die Bücher stehen im Schrank.",
+   "hinweis": "в шкафу́ – Präpositiv mit der besonderen Endung -у́, denn wo?"
+  },
+  {
+   "id": "papka",
+   "ru": "па́пка",
+   "de": "der Ordner",
+   "genus": "f",
+   "satz": "Бума́ги в па́пке.",
+   "satz_de": "Die Papiere sind im Ordner.",
+   "hinweis": "в па́пке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "vaza",
+   "ru": "ва́за",
+   "de": "die Vase",
+   "genus": "f",
+   "satz": "Ва́за стои́т на по́лке.",
+   "satz_de": "Die Vase steht auf dem Regal.",
+   "hinweis": "на по́лке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "stul",
+   "ru": "стул",
+   "de": "der Stuhl",
+   "genus": "m",
+   "satz": "У стола́ стои́т стул.",
+   "satz_de": "Am Tisch steht ein Stuhl.",
+   "hinweis": "у стола́ – Genitiv, denn у (bei) verlangt ihn."
+  },
+  {
+   "id": "korzina",
+   "ru": "корзи́на",
+   "de": "der Papierkorb",
+   "genus": "f",
+   "satz": "Бро́сьте э́то в корзи́ну.",
+   "satz_de": "Werfen Sie das in den Korb.",
+   "hinweis": "в корзи́ну – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "podushka",
+   "ru": "поду́шка",
+   "de": "das Kissen",
+   "genus": "f",
+   "satz": "Возьми́те поду́шку.",
+   "satz_de": "Nehmen Sie das Kissen.",
+   "hinweis": "поду́шку – Akkusativ, denn was?"
+  },
+  {
+   "id": "veshalka",
+   "ru": "ве́шалка",
+   "de": "die Garderobe",
+   "genus": "f",
+   "satz": "Пове́сьте пальто́ на ве́шалку.",
+   "satz_de": "Hängen Sie den Mantel an die Garderobe.",
+   "hinweis": "на ве́шалку – Akkusativ, denn wohin? пальто́ ändert sich nie."
+  },
+  {
+   "id": "shapka",
+   "ru": "ша́пка",
+   "de": "die Mütze",
+   "genus": "f",
+   "satz": "Не забу́дьте ша́пку.",
+   "satz_de": "Vergessen Sie die Mütze nicht.",
+   "hinweis": "ша́пку – Akkusativ, denn was? Endung -а → -у."
+  },
+  {
+   "id": "kovyor",
+   "ru": "ковёр",
+   "de": "der Teppich",
+   "genus": "m",
+   "satz": "На полу́ лежи́т ковёр.",
+   "satz_de": "Auf dem Boden liegt ein Teppich.",
+   "hinweis": "на полу́ – Präpositiv mit -у́, denn wo?"
+  },
+  {
+   "id": "psikholog",
+   "ru": "психо́лог",
+   "de": "die Psychologin",
+   "genus": "m",
+   "satz": "Психо́лог внима́тельно слу́шает.",
+   "satz_de": "Die Psychologin hört aufmerksam zu.",
+   "hinweis": "психо́лог bleibt männlich, auch für eine Frau."
+  },
+  {
+   "id": "klient",
+   "ru": "клие́нт",
+   "de": "der Klient",
+   "genus": "m",
+   "satz": "Клие́нт говори́т, что его́ волну́ет.",
+   "satz_de": "Der Klient sagt, was ihn bewegt.",
+   "hinweis": "его́ – Akkusativ, denn wen bewegt es?"
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "На стене́ виси́т карти́на.",
+   "satz_de": "An der Wand hängt ein Bild.",
+   "hinweis": "на стене́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke",
+   "genus": "m",
+   "satz": "Ла́мпа виси́т на потолке́.",
+   "satz_de": "Die Lampe hängt an der Decke.",
+   "hinweis": "на потолке́ – Präpositiv, denn wo? Das о fällt aus."
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Fußboden",
+   "genus": "m",
+   "satz": "Ковёр лежи́т на полу́.",
+   "satz_de": "Der Teppich liegt auf dem Boden.",
+   "hinweis": "на полу́ – Präpositiv mit -у́, denn wo?"
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Пли́нтус бе́лый.",
+   "satz_de": "Die Fußleiste ist weiß.",
+   "hinweis": "пли́нтус – Nominativ."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "Откро́йте окно́.",
+   "satz_de": "Öffnen Sie das Fenster.",
+   "hinweis": "окно́ – Akkusativ, denn was?"
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "На подоко́ннике пу́сто.",
+   "satz_de": "Auf der Fensterbank ist nichts.",
+   "hinweis": "на подоко́ннике – Präpositiv, denn wo?"
+  },
+  {
+   "id": "shtory",
+   "ru": "што́ры",
+   "de": "die Vorhänge",
+   "genus": "pl",
+   "satz": "Мо́жно закры́ть што́ры?",
+   "satz_de": "Darf man die Vorhänge zuziehen?",
+   "hinweis": "што́ры – Akkusativ Mehrzahl, denn was?"
+  },
+  {
+   "id": "karniz",
+   "ru": "карни́з",
+   "de": "die Gardinenstange",
+   "genus": "m",
+   "satz": "Што́ры вися́т на карни́зе.",
+   "satz_de": "Die Vorhänge hängen an der Stange.",
+   "hinweis": "на карни́зе – Präpositiv, denn wo?"
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Закро́йте, пожа́луйста, дверь.",
+   "satz_de": "Schließen Sie bitte die Tür.",
+   "hinweis": "дверь – Akkusativ: weiblich auf -ь, unverändert."
+  },
+  {
+   "id": "batareya",
+   "ru": "батаре́я",
+   "de": "der Heizkörper",
+   "genus": "f",
+   "satz": "Под окно́м батаре́я.",
+   "satz_de": "Unter dem Fenster ist ein Heizkörper.",
+   "hinweis": "под окно́м – Instrumental, denn под bei „wo?“."
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель у две́ри.",
+   "satz_de": "Der Schalter ist an der Tür.",
+   "hinweis": "у две́ри – Genitiv, denn у verlangt ihn. дверь → две́ри."
+  },
+  {
+   "id": "rozetka",
+   "ru": "розе́тка",
+   "de": "die Steckdose",
+   "genus": "f",
+   "satz": "Здесь есть розе́тка.",
+   "satz_de": "Hier ist eine Steckdose.",
+   "hinweis": "розе́тка – Nominativ, denn was gibt es?"
+  },
+  {
+   "id": "lyustra",
+   "ru": "лю́стра",
+   "de": "die Deckenlampe",
+   "genus": "f",
+   "satz": "Лю́стра вы́ключена.",
+   "satz_de": "Die Deckenlampe ist aus.",
+   "hinweis": "лю́стра – Nominativ; вы́ключена richtet sich danach."
+  }
+ ],
+ "raum": {
+  "helligkeit": 1.2,
+  "start": {
+   "x": 2.4,
+   "z": -0.45,
+   "dreh": 0.0,
+   "neig": -0.3
+  },
+  "orte": [
+   {
+    "x": 2.4,
+    "z": -0.45,
+    "dreh": 0.0,
+    "neig": -0.3,
+    "ru": "Весь кабине́т",
+    "de": "ganzes Zimmer"
+   },
+   {
+    "x": 2.45,
+    "z": -0.8,
+    "dreh": 0.0,
+    "neig": -0.4,
+    "ru": "Кре́сла",
+    "de": "Sessel und Tisch"
+   },
+   {
+    "x": 3.2,
+    "z": -2.2,
+    "dreh": -0.3,
+    "neig": -0.4,
+    "ru": "Стол у окна́",
+    "de": "Schreibtisch"
+   },
+   {
+    "x": 2.4,
+    "z": -2.0,
+    "dreh": 1.5707963267948966,
+    "neig": -0.12,
+    "ru": "Шкаф",
+    "de": "Bücherschrank"
+   },
+   {
+    "x": 1.8,
+    "z": -2.4,
+    "dreh": 3.141592653589793,
+    "neig": -0.05,
+    "ru": "Дверь",
+    "de": "Tür mit Schild"
+   }
+  ],
+  "spiegel": [
+   2.4,
+   1.4,
+   -2.0
+  ],
+  "figuren": {
+   "psikholog": {
+    "name": "Мари́на Серге́евна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#5b4030",
+    "oben": "#7a4a5a",
+    "hose": "#343a4a",
+    "x": 1.55,
+    "z": -2.2,
+    "ry": 1.5707963267948966,
+    "sitzt": true,
+    "beine": true,
+    "podest": 0.02
+   },
+   "klient": {
+    "name": "Оле́г",
+    "stimme": "maennlich",
+    "haar": "#3a2a1c",
+    "oben": "#4f6a52",
+    "hose": "#3c3c44",
+    "x": 3.35,
+    "z": -2.2,
+    "ry": -1.5707963267948966,
+    "sitzt": true,
+    "beine": true,
+    "podest": 0.02
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "psy_f",
+   "ru": "Пе́рвая бесе́да",
+   "de": "Das erste Gespräch",
+   "zeichen": "🛋️",
+   "thema": "Rahmen, Schweigepflicht, Ziele – ein erfundenes Beispiel",
+   "quellen": [
+    [
+     "Wikipedia ru: Мясищев",
+     "https://ru.wikipedia.org/wiki/Мясищев,_Владимир_Николаевич"
+    ],
+    [
+     "Wikipedia ru: Карвасарский",
+     "https://ru.wikipedia.org/wiki/Карвасарский,_Борис_Дмитриевич"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Здра́вствуйте. Проходи́те, сади́тесь, пожа́луйста.",
+     "de": "Guten Tag. Kommen Sie herein, setzen Sie sich bitte.",
+     "wer": "psikholog",
+     "ort": {
+      "x": 2.4,
+      "z": -0.45,
+      "dreh": 0.0,
+      "neig": -0.3
+     }
+    },
+    {
+     "ru": "Спаси́бо. Я немно́го волну́юсь.",
+     "de": "Danke. Ich bin etwas aufgeregt.",
+     "wer": "klient"
+    },
+    {
+     "ru": "Э́то норма́льно. Обрати́ться за по́мощью – не сты́дно.",
+     "de": "Das ist normal. Sich Hilfe zu holen ist keine Schande.",
+     "wer": "psikholog"
+    },
+    {
+     "ru": "На́ша бесе́да дли́тся пятьдеся́т мину́т.",
+     "de": "Unser Gespräch dauert fünfzig Minuten.",
+     "wer": "psikholog",
+     "blick": "chasy"
+    },
+    {
+     "ru": "Всё, что вы говори́те, остаётся ме́жду на́ми.",
+     "de": "Alles, was Sie sagen, bleibt unter uns.",
+     "wer": "psikholog"
+    },
+    {
+     "ru": "Но е́сли есть опа́сность для жи́зни, я должна́ де́йствовать.",
+     "de": "Aber wenn Lebensgefahr besteht, muss ich handeln.",
+     "wer": "psikholog"
+    },
+    {
+     "ru": "Поня́тно. А что мне расска́зывать?",
+     "de": "Verstehe. Und was soll ich erzählen?",
+     "wer": "klient"
+    },
+    {
+     "ru": "Что сейча́с для вас са́мое ва́жное?",
+     "de": "Was ist für Sie im Moment das Wichtigste?",
+     "wer": "psikholog",
+     "ort": {
+      "x": 2.4,
+      "z": -0.45,
+      "dreh": 0.0,
+      "neig": -0.3
+     }
+    },
+    {
+     "ru": "Я хоте́л бы лу́чше спать и ме́ньше трево́житься.",
+     "de": "Ich würde gern besser schlafen und mich weniger sorgen.",
+     "wer": "klient"
+    },
+    {
+     "ru": "Дава́йте вме́сте поду́маем о на́ших це́лях.",
+     "de": "Lassen Sie uns gemeinsam über unsere Ziele nachdenken.",
+     "wer": "psikholog",
+     "ort": {
+      "x": 2.4,
+      "z": -0.45,
+      "dreh": 0.0,
+      "neig": -0.3
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Ско́лько дли́тся бесе́да?",
+     "de": "Wie lange dauert das Gespräch?",
+     "richtig": {
+      "ru": "Пятьдеся́т мину́т.",
+      "de": "Fünfzig Minuten."
+     },
+     "falsch": [
+      {
+       "ru": "Пять мину́т.",
+       "de": "Fünf Minuten.",
+       "hinweis": "Hör noch einmal den Satz mit der Uhr."
+      },
+      {
+       "ru": "Два часа́.",
+       "de": "Zwei Stunden.",
+       "hinweis": "Hör noch einmal den Satz mit der Uhr."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ терапе́вт до́лжен де́йствовать?",
+     "de": "Wann muss der Therapeut handeln?",
+     "richtig": {
+      "ru": "Е́сли есть опа́сность для жи́зни.",
+      "de": "Wenn Lebensgefahr besteht."
+     },
+     "falsch": [
+      {
+       "ru": "Е́сли идёт дождь.",
+       "de": "Wenn es regnet.",
+       "hinweis": "Es geht um eine Ausnahme von der Schweigepflicht."
+      },
+      {
+       "ru": "Ка́ждый раз.",
+       "de": "Jedes Mal.",
+       "hinweis": "Sonst gilt die Schweigepflicht."
+      }
+     ]
+    },
+    {
+     "ru": "Чего́ хо́чет посети́тель?",
+     "de": "Was möchte der Besucher?",
+     "richtig": {
+      "ru": "Лу́чше спать и ме́ньше трево́житься.",
+      "de": "Besser schlafen und sich weniger sorgen."
+     },
+     "falsch": [
+      {
+       "ru": "Нау́читься пла́вать.",
+       "de": "Schwimmen lernen.",
+       "hinweis": "Davon ist nicht die Rede."
+      },
+      {
+       "ru": "Купи́ть кре́сло.",
+       "de": "Einen Sessel kaufen.",
+       "hinweis": "Davon ist nicht die Rede."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    4,
+    8,
+    10
+   ],
+   "gruppe": "Einführung"
+  },
+  {
+   "id": "psy_f2",
+   "ru": "Что тако́е клини́ческая психоло́гия?",
+   "de": "Was ist klinische Psychologie?",
+   "zeichen": "🧭",
+   "thema": "Gegenstand, die großen Therapierichtungen und die Frage der Wirksamkeit",
+   "quellen": [
+    [
+     "APA: Recognition of Psychotherapy Effectiveness (2012)",
+     "https://www.apa.org/about/policy/resolution-psychotherapy"
+    ],
+    [
+     "Wikipedia de: Kognitive Verhaltenstherapie",
+     "https://de.wikipedia.org/wiki/Kognitive_Verhaltenstherapie"
+    ],
+    [
+     "Wikipedia de: Klientenzentrierte Psychotherapie",
+     "https://de.wikipedia.org/wiki/Personzentrierte_Psychotherapie"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Клини́ческая психоло́гия изуча́ет психи́ческие тру́дности и по́мощь при них.",
+     "de": "Die klinische Psychologie erforscht seelische Schwierigkeiten und die Hilfe dabei.",
+     "wer": "psikholog",
+     "ort": {
+      "x": 2.4,
+      "z": -0.45,
+      "dreh": 0.0,
+      "neig": -0.3
+     }
+    },
+    {
+     "ru": "Она́ занима́ется диагно́стикой, лече́нием и профила́ктикой.",
+     "de": "Sie befasst sich mit Diagnostik, Behandlung und Vorbeugung.",
+     "wer": "psikholog",
+     "ort": {
+      "x": 2.4,
+      "z": -0.45,
+      "dreh": 0.0,
+      "neig": -0.3
+     }
+    },
+    {
+     "ru": "Психоана́лиз и́щет неосо́знанные конфли́кты.",
+     "de": "Die Psychoanalyse sucht unbewusste Konflikte.",
+     "wer": "psikholog"
+    },
+    {
+     "ru": "В поведе́нческой терапи́и челове́к постепе́нно встреча́ется с тем, чего́ бои́тся: э́то экспози́ция.",
+     "de": "In der Verhaltenstherapie begegnet man schrittweise dem, wovor man Angst hat: Das ist Exposition.",
+     "wer": "psikholog"
+    },
+    {
+     "ru": "Когнити́вная терапи́я Бе́ка проверя́ет мы́сли, кото́рые меша́ют жить.",
+     "de": "Becks kognitive Therapie prüft Gedanken, die das Leben erschweren.",
+     "wer": "psikholog"
+    },
+    {
+     "ru": "А что у Ро́джерса?",
+     "de": "Und was ist bei Rogers?",
+     "wer": "klient"
+    },
+    {
+     "ru": "У Ро́джерса гла́вное – эмпа́тия, по́длинность и приня́тие клие́нта.",
+     "de": "Bei Rogers sind Empathie, Echtheit und das Annehmen des Klienten das Wichtigste.",
+     "wer": "psikholog",
+     "ort": {
+      "x": 2.4,
+      "z": -0.45,
+      "dreh": 0.0,
+      "neig": -0.3
+     }
+    },
+    {
+     "ru": "А отку́да мы зна́ем, что терапи́я помога́ет?",
+     "de": "Und woher wissen wir, dass Therapie hilft?",
+     "wer": "klient"
+    },
+    {
+     "ru": "Э́то проверя́ют в иссле́дованиях, наприме́р сра́внивают гру́ппы.",
+     "de": "Das prüft man in Studien, zum Beispiel vergleicht man Gruppen.",
+     "wer": "psikholog",
+     "blick": "chasy"
+    },
+    {
+     "ru": "В сре́днем психотерапи́я помога́ет, но не всем одина́ково.",
+     "de": "Im Durchschnitt hilft Psychotherapie, aber nicht allen gleich.",
+     "wer": "psikholog"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что де́лают в экспози́ции?",
+     "de": "Was tut man bei der Exposition?",
+     "richtig": {
+      "ru": "Постепе́нно встреча́ются с тем, чего́ боя́тся.",
+      "de": "Man begegnet schrittweise dem, wovor man Angst hat."
+     },
+     "falsch": [
+      {
+       "ru": "Толку́ют сны.",
+       "de": "Man deutet Träume.",
+       "hinweis": "Träume deuten gehört zur Psychoanalyse."
+      },
+      {
+       "ru": "Избега́ют стра́ха.",
+       "de": "Man meidet die Angst.",
+       "hinweis": "Gerade nicht: Man geht schrittweise darauf zu."
+      }
+     ]
+    },
+    {
+     "ru": "Что гла́вное у Ро́джерса?",
+     "de": "Was ist bei Rogers das Wichtigste?",
+     "richtig": {
+      "ru": "Эмпа́тия и приня́тие.",
+      "de": "Empathie und Annehmen."
+     },
+     "falsch": [
+      {
+       "ru": "Наказа́ние.",
+       "de": "Bestrafung.",
+       "hinweis": "Davon ist nicht die Rede."
+      },
+      {
+       "ru": "Гипно́з.",
+       "de": "Hypnose.",
+       "hinweis": "Davon ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Как проверя́ют, помога́ет ли терапи́я?",
+     "de": "Wie prüft man, ob Therapie hilft?",
+     "richtig": {
+      "ru": "В иссле́дованиях.",
+      "de": "In Studien."
+     },
+     "falsch": [
+      {
+       "ru": "По гороско́пу.",
+       "de": "Nach dem Horoskop.",
+       "hinweis": "Wirksamkeit prüft man wissenschaftlich."
+      },
+      {
+       "ru": "По цве́ту кре́сла.",
+       "de": "Nach der Farbe des Sessels.",
+       "hinweis": "Wirksamkeit prüft man wissenschaftlich."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    4,
+    7,
+    10
+   ],
+   "gruppe": "Einführung"
+  },
+  {
+   "id": "psy_s13",
+   "ru": "Отноше́ния и психотерапи́я",
+   "de": "Beziehungen und Psychotherapie",
+   "zeichen": "🪑",
+   "thema": "Mjassischtschews Psychologie der Beziehungen und die Petersburger Schule",
+   "quellen": [
+    [
+     "Wikipedia ru: Мясищев",
+     "https://ru.wikipedia.org/wiki/Мясищев,_Владимир_Николаевич"
+    ],
+    [
+     "Wikipedia ru: Карвасарский",
+     "https://ru.wikipedia.org/wiki/Карвасарский,_Борис_Дмитриевич"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Влади́мир Никола́евич Мя́сищев разви́л психоло́гию отноше́ний.",
+     "de": "Wladimir Nikolajewitsch Mjassischtschew entwickelte die Psychologie der Beziehungen.",
+     "wer": "psikholog",
+     "blick": "portret"
+    },
+    {
+     "ru": "По его́ мне́нию, ли́чность – э́то систе́ма отноше́ний.",
+     "de": "Seiner Ansicht nach ist die Persönlichkeit ein System von Beziehungen.",
+     "wer": "psikholog",
+     "blick": "knigi"
+    },
+    {
+     "ru": "Отноше́ния к себе́, к други́м лю́дям и к ми́ру.",
+     "de": "Beziehungen zu sich selbst, zu anderen Menschen und zur Welt.",
+     "wer": "psikholog"
+    },
+    {
+     "ru": "На э́той осно́ве он предложи́л патогенети́ческую психотерапи́ю.",
+     "de": "Auf dieser Grundlage schlug er die pathogenetische Psychotherapie vor.",
+     "wer": "psikholog",
+     "blick": "knigi"
+    },
+    {
+     "ru": "Что зна́чит «патогенети́ческая»?",
+     "de": "Was heißt „pathogenetisch“?",
+     "wer": "klient"
+    },
+    {
+     "ru": "Она́ и́щет, отку́да возни́кли тру́дности.",
+     "de": "Sie sucht, woher die Schwierigkeiten entstanden sind.",
+     "wer": "psikholog"
+    },
+    {
+     "ru": "Бори́с Дми́триевич Карваса́рский продолжа́л э́ту ли́нию в Ленингра́де.",
+     "de": "Boris Dmitrijewitsch Karwassarski führte diese Linie in Leningrad fort.",
+     "wer": "psikholog",
+     "blick": "portret"
+    },
+    {
+     "ru": "Его́ напра́вление называ́ется ли́чностно-ориенти́рованная психотерапи́я.",
+     "de": "Seine Richtung heißt persönlichkeitsorientierte Psychotherapie.",
+     "wer": "psikholog",
+     "blick": "portret"
+    },
+    {
+     "ru": "Пацие́нт и терапе́вт вме́сте обсужда́ют отноше́ния челове́ка.",
+     "de": "Patient und Therapeut besprechen gemeinsam die Beziehungen des Menschen.",
+     "wer": "psikholog",
+     "ort": {
+      "x": 2.4,
+      "z": -0.45,
+      "dreh": 0.0,
+      "neig": -0.3
+     }
+    },
+    {
+     "ru": "Снача́ла ну́жно дове́рие.",
+     "de": "Zuerst braucht es Vertrauen.",
+     "wer": "psikholog",
+     "ort": {
+      "x": 2.4,
+      "z": -0.45,
+      "dreh": 0.0,
+      "neig": -0.3
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что тако́е ли́чность по Мя́сищеву?",
+     "de": "Was ist Persönlichkeit nach Mjassischtschew?",
+     "richtig": {
+      "ru": "Систе́ма отноше́ний.",
+      "de": "Ein System von Beziehungen."
+     },
+     "falsch": [
+      {
+       "ru": "Темпера́мент.",
+       "de": "Das Temperament.",
+       "hinweis": "Er spricht von Beziehungen."
+      },
+      {
+       "ru": "Интелле́кт.",
+       "de": "Die Intelligenz.",
+       "hinweis": "Er spricht von Beziehungen."
+      }
+     ]
+    },
+    {
+     "ru": "Что и́щет патогенети́ческая психотерапи́я?",
+     "de": "Was sucht die pathogenetische Psychotherapie?",
+     "richtig": {
+      "ru": "Отку́да возни́кли тру́дности.",
+      "de": "Woher die Schwierigkeiten kommen."
+     },
+     "falsch": [
+      {
+       "ru": "Где стои́т кре́сло.",
+       "de": "Wo der Sessel steht.",
+       "hinweis": "Es geht um die Entstehung der Probleme."
+      },
+      {
+       "ru": "Ско́лько сто́ит сеа́нс.",
+       "de": "Was eine Sitzung kostet.",
+       "hinweis": "Es geht um die Entstehung der Probleme."
+      }
+     ]
+    },
+    {
+     "ru": "Где рабо́тал Карваса́рский?",
+     "de": "Wo arbeitete Karwassarski?",
+     "richtig": {
+      "ru": "В Ленингра́де.",
+      "de": "In Leningrad."
+     },
+     "falsch": [
+      {
+       "ru": "В Ле́йпциге.",
+       "de": "In Leipzig.",
+       "hinweis": "Leipzig gehört zu Wundt."
+      },
+      {
+       "ru": "В Ха́рькове.",
+       "de": "In Charkow.",
+       "hinweis": "In Charkow war Leontjews Gruppe."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    2,
+    4,
+    7,
+    10
+   ],
+   "gruppe": "Russische Beiträge"
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-kreslo": {
+    "ru": "кре́сло",
+    "de": "der Sessel"
+   },
+   "ziel-u-grafin": {
+    "ru": "графи́н",
+    "de": "die Karaffe"
+   },
+   "ziel-u-stakan": {
+    "ru": "стака́н",
+    "de": "das Glas"
+   },
+   "ziel-u-salfetki": {
+    "ru": "салфе́тки",
+    "de": "die Taschentücher (Papiertücher)"
+   },
+   "ziel-u-chasy": {
+    "ru": "часы́",
+    "de": "die Uhr"
+   },
+   "ziel-u-rastenie": {
+    "ru": "расте́ние",
+    "de": "die Pflanze"
+   },
+   "ziel-u-tablichka": {
+    "ru": "табли́чка",
+    "de": "das Türschild"
+   },
+   "ziel-u-bloknot": {
+    "ru": "блокно́т",
+    "de": "der Notizblock"
+   },
+   "ziel-u-ruchka": {
+    "ru": "ру́чка",
+    "de": "der Stift"
+   },
+   "ziel-u-telefon": {
+    "ru": "телефо́н",
+    "de": "das Telefon"
+   },
+   "ziel-u-kalendar": {
+    "ru": "календа́рь",
+    "de": "der Kalender"
+   },
+   "ziel-u-torsher": {
+    "ru": "торше́р",
+    "de": "die Stehlampe"
+   },
+   "ziel-u-lampa": {
+    "ru": "ла́мпа",
+    "de": "die Lampe"
+   },
+   "ziel-u-vaza": {
+    "ru": "ва́за",
+    "de": "die Vase"
+   },
+   "ziel-u-stul": {
+    "ru": "стул",
+    "de": "der Stuhl"
+   },
+   "ziel-u-podushka": {
+    "ru": "поду́шка",
+    "de": "das Kissen"
+   },
+   "ziel-u-dver": {
+    "ru": "дверь",
+    "de": "die Tür"
+   },
+   "ziel-u-lyustra": {
+    "ru": "лю́стра",
+    "de": "die Deckenlampe"
+   }
+  },
+  "zadaniya": {
+   "titel": "Zimmer vorbereiten",
+   "text": "Marina Sergejewna bereitet das Zimmer für ein erstes Gespräch vor. Hör zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "psikhkab01",
+     "ru": "Поста́вьте на стол графи́н с водо́й.",
+     "de": "Stellen Sie die Wasserkaraffe auf den Tisch.",
+     "ziel": "ziel-u-grafin",
+     "hinweis": "Sie steht auf dem runden Tisch.",
+     "falsch": {
+      "ziel-u-stakan": "Das ist ein Glas, стака́н.",
+      "ziel-u-vaza": "Das ist die Vase im Schrank."
+     },
+     "danach": {
+      "ru": "Спаси́бо. Вода́ гото́ва.",
+      "de": "Danke. Das Wasser ist bereit."
+     }
+    },
+    {
+     "id": "psikhkab02",
+     "ru": "Принеси́те два стака́на.",
+     "de": "Bringen Sie zwei Gläser.",
+     "ziel": "ziel-u-stakan",
+     "hinweis": "Kleine Gläser neben der Karaffe.",
+     "falsch": {
+      "ziel-u-grafin": "Das ist die Karaffe."
+     },
+     "danach": {
+      "ru": "Хорошо́: оди́н вам, оди́н мне.",
+      "de": "Gut: eines für Sie, eines für mich."
+     }
+    },
+    {
+     "id": "psikhkab03",
+     "ru": "Где салфе́тки?",
+     "de": "Wo sind die Taschentücher?",
+     "ziel": "ziel-u-salfetki",
+     "hinweis": "Die Schachtel auf dem Tisch.",
+     "falsch": {
+      "ziel-u-podushka": "Das ist das Kissen."
+     },
+     "danach": {
+      "ru": "Вот они́, на столе́.",
+      "de": "Da sind sie, auf dem Tisch."
+     }
+    },
+    {
+     "id": "psikhkab04",
+     "ru": "Посмотри́те, кото́рый час.",
+     "de": "Schauen Sie, wie spät es ist.",
+     "ziel": "ziel-u-chasy",
+     "hinweis": "An der Wand am Fenster.",
+     "falsch": {
+      "ziel-u-kalendar": "Das ist der Kalender: Er zeigt den Tag."
+     },
+     "danach": {
+      "ru": "Без пяти́ де́сять. Пора́!",
+      "de": "Fünf vor zehn. Es wird Zeit!"
+     }
+    },
+    {
+     "id": "psikhkab05",
+     "ru": "Пове́сьте табли́чку на дверь.",
+     "de": "Hängen Sie das Schild an die Tür.",
+     "ziel": "ziel-u-tablichka",
+     "hinweis": "An der Tür: „Ти́хо! Идёт бесе́да“.",
+     "falsch": {
+      "ziel-u-dver": "Das ist die Tür selbst. Gesucht ist das Schild."
+     },
+     "danach": {
+      "ru": "Тепе́рь нам никто́ не помеша́ет.",
+      "de": "Jetzt stört uns niemand."
+     }
+    },
+    {
+     "id": "psikhkab06",
+     "ru": "Возьми́те блокно́т.",
+     "de": "Nehmen Sie den Notizblock.",
+     "ziel": "ziel-u-bloknot",
+     "hinweis": "Er liegt auf dem Schreibtisch.",
+     "falsch": {
+      "ziel-u-kalendar": "Das ist der Kalender.",
+      "ziel-u-ruchka": "Das ist der Stift."
+     },
+     "danach": {
+      "ru": "Спаси́бо, он мне ну́жен.",
+      "de": "Danke, ich brauche ihn."
+     }
+    },
+    {
+     "id": "psikhkab07",
+     "ru": "Не забу́дьте ру́чку.",
+     "de": "Vergessen Sie den Stift nicht.",
+     "ziel": "ziel-u-ruchka",
+     "hinweis": "Neben dem Block.",
+     "falsch": {
+      "ziel-u-bloknot": "Das ist der Block."
+     },
+     "danach": {
+      "ru": "Тепе́рь всё есть.",
+      "de": "Jetzt ist alles da."
+     }
+    },
+    {
+     "id": "psikhkab08",
+     "ru": "Отключи́те телефо́н.",
+     "de": "Stellen Sie das Telefon ab.",
+     "ziel": "ziel-u-telefon",
+     "hinweis": "Das rote Telefon auf dem Schreibtisch.",
+     "falsch": {
+      "ziel-u-ruchka": "Das ist der Stift."
+     },
+     "danach": {
+      "ru": "Ти́шина. Отли́чно.",
+      "de": "Stille. Ausgezeichnet."
+     }
+    },
+    {
+     "id": "psikhkab09",
+     "ru": "Включи́те торше́р.",
+     "de": "Schalten Sie die Stehlampe ein.",
+     "ziel": "ziel-u-torsher",
+     "hinweis": "Die große Lampe in der Ecke.",
+     "falsch": {
+      "ziel-u-lampa": "Das ist die kleine Tischlampe.",
+      "ziel-u-lyustra": "Das ist die Deckenlampe."
+     },
+     "danach": {
+      "ru": "Мя́гкий свет – так ую́тнее.",
+      "de": "Weiches Licht, so ist es gemütlicher."
+     }
+    },
+    {
+     "id": "psikhkab10",
+     "ru": "Поле́йте расте́ние.",
+     "de": "Gießen Sie die Pflanze.",
+     "ziel": "ziel-u-rastenie",
+     "hinweis": "Sie steht am Boden an der Wand.",
+     "falsch": {
+      "ziel-u-vaza": "Das ist die Vase."
+     },
+     "danach": {
+      "ru": "Оно́ ра́до воде́.",
+      "de": "Sie freut sich über das Wasser."
+     }
+    },
+    {
+     "id": "psikhkab11",
+     "ru": "Придви́ньте кре́сло побли́же.",
+     "de": "Rücken Sie den Sessel etwas näher.",
+     "ziel": "ziel-u-kreslo",
+     "hinweis": "Einer der beiden blauen Sessel.",
+     "falsch": {
+      "ziel-u-stul": "Das ist der Stuhl am Schreibtisch."
+     },
+     "danach": {
+      "ru": "Так, что́бы бы́ло удо́бно.",
+      "de": "So, dass es bequem ist."
+     }
+    },
+    {
+     "id": "psikhkab12",
+     "ru": "Прове́рьте календа́рь.",
+     "de": "Prüfen Sie den Kalender.",
+     "ziel": "ziel-u-kalendar",
+     "hinweis": "An der Wand beim Fenster.",
+     "falsch": {
+      "ziel-u-chasy": "Die Uhr zeigt die Stunde, nicht den Tag.",
+      "ziel-u-bloknot": "Das ist der Notizblock."
+     },
+     "danach": {
+      "ru": "Вто́рник, де́сять часо́в. Всё ве́рно.",
+      "de": "Dienstag, zehn Uhr. Alles richtig."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "psy_termin_l",
+   "titel": "Wann passt es?",
+   "zeichen": "📅",
+   "art": "luecke",
+   "runde": 6,
+   "regel": "<p><b>в</b> + Akkusativ beim Wochentag (во вто́рник, в сре́ду) und bei der Uhrzeit (в де́сять часо́в): Frage „wann?“.</p>",
+   "aufgaben": [
+    {
+     "text": "Мо́жно в …?",
+     "de": "Geht es am Mittwoch?",
+     "richtig": {
+      "text": "сре́ду",
+      "erkl": "в сре́ду – Akkusativ, denn wann? Weiblich: -а → -у.",
+      "de": "Geht es am Mittwoch?"
+     },
+     "falsch": [
+      {
+       "text": "среда́",
+       "de": "Geht es der Mittwoch?",
+       "hinweis": "Nach в steht bei „wann?“ der Akkusativ: -а → -у."
+      },
+      {
+       "text": "среде́",
+       "de": "Geht es im Mittwoch?",
+       "hinweis": "среде́ wäre Präpositiv; bei Tagen steht der Akkusativ."
+      }
+     ]
+    },
+    {
+     "text": "Мне удо́бно в ….",
+     "de": "Mir passt es am Freitag.",
+     "richtig": {
+      "text": "пя́тницу",
+      "erkl": "в пя́тницу – Akkusativ, denn wann? -а → -у.",
+      "de": "Mir passt es am Freitag."
+     },
+     "falsch": [
+      {
+       "text": "пя́тница",
+       "de": "Mir passt Freitag (Nominativ).",
+       "hinweis": "Nach в bei „wann?“: Akkusativ пя́тницу."
+      },
+      {
+       "text": "пя́тницы",
+       "de": "Mir passt des Freitags.",
+       "hinweis": "пя́тницы ist Genitiv; hier braucht man den Akkusativ."
+      }
+     ]
+    },
+    {
+     "text": "Мы встре́тимся во ….",
+     "de": "Wir treffen uns am Dienstag.",
+     "richtig": {
+      "text": "вто́рник",
+      "erkl": "во вто́рник – Akkusativ, bei männlich und unbelebt wie der Nominativ. во statt в vor вт-.",
+      "de": "Wir treffen uns am Dienstag."
+     },
+     "falsch": [
+      {
+       "text": "вто́рнику",
+       "de": "Wir treffen uns zum Dienstag.",
+       "hinweis": "вто́рнику ist Dativ; nach в hier Akkusativ."
+      },
+      {
+       "text": "вто́рника",
+       "de": "Wir treffen uns vom Dienstag.",
+       "hinweis": "вто́рника ist Genitiv; hier Akkusativ."
+      }
+     ]
+    },
+    {
+     "text": "Приходи́те в два ….",
+     "de": "Kommen Sie um zwei Uhr.",
+     "richtig": {
+      "text": "часа́",
+      "erkl": "два часа́ – nach 2, 3, 4 steht der Genitiv Einzahl.",
+      "de": "Kommen Sie um zwei Uhr."
+     },
+     "falsch": [
+      {
+       "text": "часо́в",
+       "de": "um zwei Stunden (Mehrzahl)",
+       "hinweis": "часо́в steht erst ab пять."
+      },
+      {
+       "text": "час",
+       "de": "um zwei Stunde",
+       "hinweis": "Nach два steht часа́."
+      }
+     ]
+    },
+    {
+     "text": "Бесе́да начина́ется в де́сять ….",
+     "de": "Das Gespräch beginnt um zehn Uhr.",
+     "richtig": {
+      "text": "часо́в",
+      "erkl": "де́сять часо́в – ab пять steht der Genitiv Mehrzahl.",
+      "de": "Das Gespräch beginnt um zehn Uhr."
+     },
+     "falsch": [
+      {
+       "text": "часа́",
+       "de": "um zehn (Genitiv Einzahl)",
+       "hinweis": "часа́ steht nur nach 2, 3, 4."
+      },
+      {
+       "text": "часы́",
+       "de": "um zehn Uhren",
+       "hinweis": "часы́ ist die Uhr als Gerät."
+      }
+     ]
+    },
+    {
+     "text": "Я хоте́л бы … на пе́рвую бесе́ду.",
+     "de": "Ich möchte mich für ein erstes Gespräch anmelden.",
+     "richtig": {
+      "text": "записа́ться",
+      "erkl": "записа́ться – Infinitiv nach хоте́л бы; -ся: sich eintragen lassen.",
+      "de": "Ich möchte mich für ein erstes Gespräch anmelden."
+     },
+     "falsch": [
+      {
+       "text": "записа́ть",
+       "de": "Ich möchte aufschreiben.",
+       "hinweis": "Ohne -ся schreibt man etwas anderes auf, man meldet sich nicht an."
+      },
+      {
+       "text": "запи́шусь",
+       "de": "Ich möchte ich melde mich an.",
+       "hinweis": "Nach хоте́л бы steht der Infinitiv."
+      }
+     ]
+    }
+   ],
+   "gruppe": "Am Telefon"
+  },
+  {
+   "id": "psy_f",
+   "titel": "Offene Fragen",
+   "zeichen": "❓",
+   "art": "luecke",
+   "runde": 6,
+   "regel": "<p><b>говори́ть, ду́мать о</b> + Präpositiv; <b>помога́ть</b> + Dativ. Höfliche Bitte: <b>Дава́йте …</b></p>",
+   "aufgaben": [
+    {
+     "text": "Что сейча́с для вас са́мое …?",
+     "de": "Was ist für Sie im Moment das Wichtigste?",
+     "richtig": {
+      "text": "ва́жное",
+      "erkl": "са́мое + sächliche Form.",
+      "de": "Was ist für Sie im Moment das Wichtigste?"
+     },
+     "falsch": [
+      {
+       "text": "ва́жный",
+       "de": "der wichtige",
+       "hinweis": "са́мое verlangt die sächliche Form."
+      },
+      {
+       "text": "ва́жная",
+       "de": "die wichtige",
+       "hinweis": "са́мое verlangt die sächliche Form."
+      }
+     ]
+    },
+    {
+     "text": "Дава́йте поду́маем о ….",
+     "de": "Lassen Sie uns über die Ziele nachdenken.",
+     "richtig": {
+      "text": "це́лях",
+      "erkl": "о + Präpositiv Mehrzahl: -ях.",
+      "de": "Lassen Sie uns über die Ziele nachdenken."
+     },
+     "falsch": [
+      {
+       "text": "це́ли",
+       "de": "Ziele",
+       "hinweis": "Nach о steht der Präpositiv."
+      },
+      {
+       "text": "це́лям",
+       "de": "den Zielen",
+       "hinweis": "Das ist der Dativ."
+      }
+     ]
+    },
+    {
+     "text": "Я хочу́ помо́чь ….",
+     "de": "Ich möchte Ihnen helfen.",
+     "richtig": {
+      "text": "вам",
+      "erkl": "помо́чь кому́: Dativ.",
+      "de": "Ich möchte Ihnen helfen."
+     },
+     "falsch": [
+      {
+       "text": "вас",
+       "de": "Sie (Akk.)",
+       "hinweis": "помо́чь verlangt den Dativ."
+      },
+      {
+       "text": "вы",
+       "de": "Sie (Nom.)",
+       "hinweis": "Das Objekt steht im Dativ."
+      }
+     ]
+    },
+    {
+     "text": "Мне ка́жется, вы немно́го ….",
+     "de": "Mir scheint, Sie sind etwas aufgeregt.",
+     "richtig": {
+      "text": "волну́етесь",
+      "erkl": "вы + 2. Person Mehrzahl, mit -сь.",
+      "de": "Mir scheint, Sie sind etwas aufgeregt."
+     },
+     "falsch": [
+      {
+       "text": "волну́юсь",
+       "de": "ich bin aufgeregt",
+       "hinweis": "Das ist die 1. Person."
+      },
+      {
+       "text": "волну́ется",
+       "de": "er ist aufgeregt",
+       "hinweis": "Zu вы gehört die Endung der 2. Person Mehrzahl."
+      }
+     ]
+    },
+    {
+     "text": "Мы говори́м о ….",
+     "de": "Wir sprechen über Ihre Beziehungen.",
+     "richtig": {
+      "text": "ва́ших отноше́ниях",
+      "erkl": "о + Präpositiv.",
+      "de": "Wir sprechen über Ihre Beziehungen."
+     },
+     "falsch": [
+      {
+       "text": "ва́ши отноше́ния",
+       "de": "Ihre Beziehungen",
+       "hinweis": "Nach о steht der Präpositiv."
+      },
+      {
+       "text": "ва́шими отноше́ниями",
+       "de": "mit Ihren Beziehungen",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ]
+    },
+    {
+     "text": "Всё остаётся ме́жду ….",
+     "de": "Alles bleibt unter uns.",
+     "richtig": {
+      "text": "на́ми",
+      "erkl": "ме́жду + Instrumental.",
+      "de": "Alles bleibt unter uns."
+     },
+     "falsch": [
+      {
+       "text": "нас",
+       "de": "uns (Akk./Gen.)",
+       "hinweis": "ме́жду braucht den Instrumental."
+      },
+      {
+       "text": "нам",
+       "de": "uns (Dativ)",
+       "hinweis": "ме́жду braucht den Instrumental."
+      }
+     ]
+    }
+   ],
+   "gruppe": "Einführung"
+  },
+  {
+   "id": "psy_s13",
+   "titel": "Zu wem? Die Präposition к",
+   "zeichen": "🤝",
+   "art": "luecke",
+   "runde": 6,
+   "regel": "<p><b>отноше́ние к</b> + Dativ. <b>обсужда́ть что</b> (Akkusativ). <b>по мне́нию кого́</b> (Genitiv) = nach Ansicht von …</p>",
+   "aufgaben": [
+    {
+     "text": "Отноше́ние к ….",
+     "de": "Die Beziehung zu sich selbst.",
+     "richtig": {
+      "text": "себе́",
+      "erkl": "к + Dativ.",
+      "de": "Die Beziehung zu sich selbst."
+     },
+     "falsch": [
+      {
+       "text": "себя́",
+       "de": "sich (Akk./Gen.)",
+       "hinweis": "Nach к steht der Dativ."
+      },
+      {
+       "text": "собо́й",
+       "de": "mit sich",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ]
+    },
+    {
+     "text": "Отноше́ния к други́м ….",
+     "de": "Beziehungen zu anderen Menschen.",
+     "richtig": {
+      "text": "лю́дям",
+      "erkl": "к + Dativ Mehrzahl: лю́ди → лю́дям.",
+      "de": "Beziehungen zu anderen Menschen."
+     },
+     "falsch": [
+      {
+       "text": "лю́ди",
+       "de": "Menschen",
+       "hinweis": "Nach к steht der Dativ."
+      },
+      {
+       "text": "людьми́",
+       "de": "mit Menschen",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ]
+    },
+    {
+     "text": "Отноше́ния к ….",
+     "de": "Beziehungen zur Welt.",
+     "richtig": {
+      "text": "ми́ру",
+      "erkl": "мир → Dativ ми́ру.",
+      "de": "Beziehungen zur Welt."
+     },
+     "falsch": [
+      {
+       "text": "мир",
+       "de": "Welt",
+       "hinweis": "Nach к steht der Dativ."
+      },
+      {
+       "text": "ми́ром",
+       "de": "mit der Welt",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ]
+    },
+    {
+     "text": "По … Мя́сищева.",
+     "de": "Nach Ansicht Mjassischtschews.",
+     "richtig": {
+      "text": "мне́нию",
+      "erkl": "по + Dativ: мне́ние → мне́нию.",
+      "de": "Nach Ansicht Mjassischtschews."
+     },
+     "falsch": [
+      {
+       "text": "мне́ние",
+       "de": "Meinung",
+       "hinweis": "Nach по steht hier der Dativ."
+      },
+      {
+       "text": "мне́ния",
+       "de": "Meinungen",
+       "hinweis": "Das ist Genitiv oder Mehrzahl."
+      }
+     ]
+    },
+    {
+     "text": "Они́ вме́сте обсужда́ют ….",
+     "de": "Sie besprechen gemeinsam die Beziehungen.",
+     "richtig": {
+      "text": "отноше́ния",
+      "erkl": "что? Akkusativ Mehrzahl.",
+      "de": "Sie besprechen gemeinsam die Beziehungen."
+     },
+     "falsch": [
+      {
+       "text": "отноше́ниях",
+       "de": "über die Beziehungen",
+       "hinweis": "Ohne о braucht обсужда́ть den Akkusativ."
+      },
+      {
+       "text": "отноше́ниями",
+       "de": "mit den Beziehungen",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ]
+    },
+    {
+     "text": "Снача́ла ну́жно ….",
+     "de": "Zuerst braucht es Vertrauen.",
+     "richtig": {
+      "text": "дове́рие",
+      "erkl": "ну́жен, нужна́, ну́жно richtet sich nach dem Gebrauchten; дове́рие ist sächlich, also ну́жно.",
+      "de": "Zuerst braucht es Vertrauen."
+     },
+     "falsch": [
+      {
+       "text": "дове́рию",
+       "de": "dem Vertrauen",
+       "hinweis": "Das ist der Dativ."
+      },
+      {
+       "text": "дове́рия",
+       "de": "des Vertrauens",
+       "hinweis": "Hier steht das Gebrauchte im Nominativ."
+      }
+     ]
+    }
+   ],
+   "gruppe": "Russische Beiträge"
+  }
+ ],
+ "dialog": {
+  "titel": "Termin am Telefon",
+  "zettel": "Vereinbare",
+  "ergebnis": "Termin vereinbart! Du hast angerufen und {auftrag} bekommen.",
+  "knopf": "Noch einmal anrufen",
+  "start": "hallo",
+  "figuren": {
+   "psikholog": {
+    "name": "Мари́на Серге́евна",
+    "stimme": "weiblich"
+   },
+   "ich": {
+    "stimme": "maennlich"
+   }
+  },
+  "auftraege": [
+   {
+    "de": "einen Termin am Dienstag um zehn Uhr",
+    "teile": [
+     "t_vt",
+     "z10"
+    ]
+   },
+   {
+    "de": "einen Termin am Mittwoch um drei Uhr (nachmittags)",
+    "teile": [
+     "t_sr",
+     "z15"
+    ]
+   },
+   {
+    "de": "einen Termin am Donnerstag um zwölf Uhr",
+    "teile": [
+     "t_cht",
+     "z12"
+    ]
+   },
+   {
+    "de": "einen Termin am Freitag um fünf Uhr (nachmittags)",
+    "teile": [
+     "t_pt",
+     "z17"
+    ]
+   },
+   {
+    "de": "einen Termin am Dienstag um fünf Uhr (nachmittags)",
+    "teile": [
+     "t_vt",
+     "z17"
+    ]
+   },
+   {
+    "de": "einen Termin am Donnerstag um zehn Uhr",
+    "teile": [
+     "t_cht",
+     "z10"
+    ]
+   }
+  ],
+  "knoten": {
+   "hallo": {
+    "sprecher": "psikholog",
+    "text": "Алло́! Психологи́ческая консульта́ция, до́брый день.",
+    "de": "Hallo! Psychologische Beratung, guten Tag.",
+    "optionen": [
+     {
+      "text": "До́брый день! Я хоте́л бы записа́ться на пе́рвую бесе́ду.",
+      "de": "Guten Tag! Ich möchte mich für ein erstes Gespräch anmelden.",
+      "weiter": "gern"
+     },
+     {
+      "text": "До́брый день! Я хоте́л бы купи́ть биле́т.",
+      "de": "Guten Tag! Ich möchte eine Karte kaufen.",
+      "hinweis": "Eine Eintrittskarte gibt es hier nicht. Sich anmelden heißt записа́ться."
+     },
+     {
+      "text": "До свида́ния!",
+      "de": "Auf Wiedersehen!",
+      "hinweis": "So verabschiedet man sich – du hast gerade erst angerufen: До́брый день!"
+     }
+    ]
+   },
+   "gern": {
+    "sprecher": "psikholog",
+    "text": "Хорошо́. Как вас зову́т?",
+    "de": "Gut. Wie heißen Sie?",
+    "optionen": [
+     {
+      "text": "Меня́ зову́т Оле́г.",
+      "de": "Ich heiße Oleg.",
+      "weiter": "tag"
+     },
+     {
+      "text": "Мне три́дцать лет.",
+      "de": "Ich bin dreißig Jahre alt.",
+      "hinweis": "Gefragt ist der Name, nicht das Alter: Меня́ зову́т …"
+     },
+     {
+      "text": "Я зову́ Оле́г.",
+      "de": "Ich rufe Oleg.",
+      "hinweis": "меня́ – Akkusativ, denn wörtlich: „mich nennen sie“. Also Меня́ зову́т …, nicht Я зову́."
+     }
+    ]
+   },
+   "tag": {
+    "sprecher": "psikholog",
+    "text": "Оле́г, в како́й день вам удо́бно?",
+    "de": "Oleg, an welchem Tag passt es Ihnen?",
+    "auswahl": {
+     "art": "tag",
+     "muster": "Мне удо́бно {akk}.",
+     "muster_de": "Mir passt es {de}."
+    },
+    "weiter": "zeit"
+   },
+   "zeit": {
+    "sprecher": "psikholog",
+    "text": "А в како́е вре́мя?",
+    "de": "Und um welche Uhrzeit?",
+    "auswahl": {
+     "art": "zeit",
+     "muster": "Мо́жно {akk}?",
+     "muster_de": "Geht es {de}?"
+    },
+    "weiter": "ok"
+   },
+   "ok": {
+    "sprecher": "psikholog",
+    "text": "Да, э́то вре́мя свобо́дно. Оста́вьте, пожа́луйста, но́мер телефо́на.",
+    "de": "Ja, diese Zeit ist frei. Hinterlassen Sie bitte Ihre Telefonnummer.",
+    "optionen": [
+     {
+      "text": "Коне́чно. Мой но́мер – пять-пять-пять, двена́дцать, три́дцать четы́ре.",
+      "de": "Natürlich. Meine Nummer ist 555-12-34.",
+      "weiter": "frage"
+     },
+     {
+      "text": "Мой а́дрес – у́лица Ми́ра.",
+      "de": "Meine Adresse ist die Friedensstraße.",
+      "hinweis": "Gefragt ist die Telefonnummer: но́мер телефо́на."
+     }
+    ]
+   },
+   "frage": {
+    "sprecher": "psikholog",
+    "text": "Спаси́бо. У вас есть вопро́сы?",
+    "de": "Danke. Haben Sie Fragen?",
+    "optionen": [
+     {
+      "text": "Да. Ско́лько дли́тся бесе́да?",
+      "de": "Ja. Wie lange dauert das Gespräch?",
+      "weiter": "dauer"
+     },
+     {
+      "text": "Да. Ско́лько стои́т бесе́да?",
+      "de": "Ja. Was kostet das Gespräch?",
+      "weiter": "preis"
+     },
+     {
+      "text": "Нет, спаси́бо.",
+      "de": "Nein, danke.",
+      "weiter": "ende"
+     }
+    ]
+   },
+   "dauer": {
+    "sprecher": "psikholog",
+    "text": "Пятьдеся́т мину́т. Ждём вас!",
+    "de": "Fünfzig Minuten. Wir erwarten Sie!",
+    "weiter": "ende"
+   },
+   "preis": {
+    "sprecher": "psikholog",
+    "text": "Пе́рвая бесе́да у нас в уче́бном це́нтре беспла́тная.",
+    "de": "Das erste Gespräch ist bei uns im Lehrzentrum kostenlos.",
+    "weiter": "ende"
+   },
+   "ende": {
+    "sprecher": "psikholog",
+    "text": "До встре́чи!",
+    "de": "Bis dann!",
+    "optionen": [
+     {
+      "text": "Спаси́бо, до свида́ния!",
+      "de": "Danke, auf Wiedersehen!",
+      "ende": true
+     },
+     {
+      "text": "Здра́вствуйте!",
+      "de": "Guten Tag!",
+      "hinweis": "Das Gespräch endet – zum Abschied: До свида́ния!"
+     }
+    ]
+   }
+  }
+ },
+ "menue": [
+  {
+   "id": "t_vt",
+   "art": "tag",
+   "ru": "во вто́рник",
+   "akk": "во вто́рник",
+   "de": "am Dienstag",
+   "preis": 0
+  },
+  {
+   "id": "t_sr",
+   "art": "tag",
+   "ru": "в сре́ду",
+   "akk": "в сре́ду",
+   "de": "am Mittwoch",
+   "preis": 0
+  },
+  {
+   "id": "t_cht",
+   "art": "tag",
+   "ru": "в четве́рг",
+   "akk": "в четве́рг",
+   "de": "am Donnerstag",
+   "preis": 0
+  },
+  {
+   "id": "t_pt",
+   "art": "tag",
+   "ru": "в пя́тницу",
+   "akk": "в пя́тницу",
+   "de": "am Freitag",
+   "preis": 0
+  },
+  {
+   "id": "z10",
+   "art": "zeit",
+   "ru": "в де́сять часо́в",
+   "akk": "в де́сять часо́в",
+   "de": "um zehn Uhr",
+   "preis": 0
+  },
+  {
+   "id": "z12",
+   "art": "zeit",
+   "ru": "в двена́дцать часо́в",
+   "akk": "в двена́дцать часо́в",
+   "de": "um zwölf Uhr",
+   "preis": 0
+  },
+  {
+   "id": "z15",
+   "art": "zeit",
+   "ru": "в три часа́",
+   "akk": "в три часа́",
+   "de": "um drei Uhr (nachmittags)",
+   "preis": 0
+  },
+  {
+   "id": "z17",
+   "art": "zeit",
+   "ru": "в пять часо́в",
+   "akk": "в пять часо́в",
+   "de": "um fünf Uhr (nachmittags)",
+   "preis": 0
+  }
+ ]
+}

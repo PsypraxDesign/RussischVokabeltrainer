@@ -1,0 +1,41 @@
+{
+  "titel": {
+    "ru": "В хра́ме",
+    "de": "In der Kathedrale"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я вхожу́ в храм.",
+  "satz_hin_de": "Ich gehe in die Kirche.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "In der Kirche helfen",
+    "istoriya": "Lektionen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🕯️",
+      "text": "Die Kerzen werden angezündet …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "khram",
+      "zeichen": "⛪",
+      "ru": "К хра́му",
+      "de": "vor der Basilius-Kathedrale"
+    }
+  ],
+  "farbe": "#a5452f",
+  "breite": 250
+}

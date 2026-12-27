@@ -1,0 +1,2121 @@
+{
+ "entdecken_hinweis": "Du bist beim Zahnarzt. Keine Angst: Hier wird nur getippt. Auch das große Kiefermodell ist antippbar.",
+ "woerter": [
+  {
+   "id": "kreslo",
+   "ru": "кре́сло",
+   "de": "der Behandlungsstuhl",
+   "genus": "n",
+   "hotspot": "hs-kreslo",
+   "satz": "Сади́тесь в кре́сло.",
+   "satz_de": "Setzen Sie sich in den Stuhl.",
+   "hinweis": "в кре́сло – Akkusativ, denn wohin? Sächlich: wie im Nominativ."
+  },
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die Behandlungslampe",
+   "genus": "f",
+   "hotspot": "hs-lampa",
+   "satz": "Ла́мпа све́тит в рот.",
+   "satz_de": "Die Lampe leuchtet in den Mund.",
+   "hinweis": "в рот – Akkusativ, denn wohin? ла́мпа – Nominativ."
+  },
+  {
+   "id": "bormashina",
+   "ru": "бормаши́на",
+   "de": "der Bohrer",
+   "genus": "f",
+   "hotspot": "hs-bormashina",
+   "satz": "Бормаши́на гро́мко жужжи́т.",
+   "satz_de": "Der Bohrer summt laut.",
+   "hinweis": "бормаши́на – Nominativ, denn wer summt? Von бор – Bohrer."
+  },
+  {
+   "id": "zerkaltse",
+   "ru": "зе́ркальце",
+   "de": "der Mundspiegel",
+   "genus": "n",
+   "hotspot": "hs-zerkaltse",
+   "satz": "Врач берёт зе́ркальце.",
+   "satz_de": "Der Arzt nimmt den kleinen Spiegel.",
+   "hinweis": "зе́ркальце – Akkusativ, denn was? Verkleinerung von зе́ркало."
+  },
+  {
+   "id": "zond",
+   "ru": "зонд",
+   "de": "die Zahnsonde",
+   "genus": "m",
+   "hotspot": "hs-zond",
+   "satz": "Зонд ну́жен, что́бы найти́ дыру́.",
+   "satz_de": "Die Sonde braucht man, um das Loch zu finden.",
+   "hinweis": "дыру́ – Akkusativ, denn was finden? дыра́ → дыру́."
+  },
+  {
+   "id": "shprits",
+   "ru": "шприц",
+   "de": "die Spritze",
+   "genus": "m",
+   "hotspot": "hs-shprits",
+   "satz": "Шприц — э́то не бо́льно.",
+   "satz_de": "Die Spritze tut nicht weh.",
+   "hinweis": "бо́льно – Adverb: es tut weh. шприц ist männlich."
+  },
+  {
+   "id": "snimok",
+   "ru": "сни́мок",
+   "de": "das Röntgenbild",
+   "genus": "m",
+   "hotspot": "hs-snimok",
+   "satz": "Врач смо́трит на сни́мок.",
+   "satz_de": "Der Arzt schaut auf das Röntgenbild.",
+   "hinweis": "на сни́мок – Akkusativ, denn wohin schaut er? смотре́ть на."
+  },
+  {
+   "id": "chelyust",
+   "ru": "че́люсть",
+   "de": "der Kiefer (das Modell)",
+   "genus": "f",
+   "hotspot": "hs-chelyust",
+   "satz": "На столе́ че́люсть из пластма́ссы.",
+   "satz_de": "Auf dem Tisch steht ein Kiefer aus Plastik.",
+   "hinweis": "из пластма́ссы – Genitiv, denn из (aus) verlangt ihn."
+  },
+  {
+   "id": "zub",
+   "ru": "зуб",
+   "de": "der Zahn",
+   "genus": "m",
+   "hotspot": "hs-zub",
+   "satz": "У меня́ боли́т зуб.",
+   "satz_de": "Ich habe Zahnschmerzen.",
+   "hinweis": "зуб – Nominativ, denn was tut weh? Mehrzahl: зу́бы."
+  },
+  {
+   "id": "desna",
+   "ru": "десна́",
+   "de": "das Zahnfleisch",
+   "genus": "f",
+   "hotspot": "hs-desna",
+   "satz": "Десна́ кровото́чит.",
+   "satz_de": "Das Zahnfleisch blutet.",
+   "hinweis": "десна́ – Nominativ, denn was blutet? Mehrzahl: дёсны."
+  },
+  {
+   "id": "yazyk",
+   "ru": "язы́к",
+   "de": "die Zunge",
+   "genus": "m",
+   "hotspot": "hs-yazyk",
+   "satz": "Покажи́те язы́к.",
+   "satz_de": "Zeigen Sie die Zunge.",
+   "hinweis": "язы́к – Akkusativ, denn was zeigen? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "shchetka",
+   "ru": "зубна́я щётка",
+   "de": "die Zahnbürste",
+   "genus": "f",
+   "hotspot": "hs-shchetka",
+   "satz": "Меня́йте щётку раз в три ме́сяца.",
+   "satz_de": "Wechseln Sie die Bürste alle drei Monate.",
+   "hinweis": "щётку – Akkusativ. раз в три ме́сяца: ме́сяц nach три im Genitiv Einzahl: ме́сяца."
+  },
+  {
+   "id": "pasta",
+   "ru": "зубна́я па́ста",
+   "de": "die Zahnpasta",
+   "genus": "f",
+   "hotspot": "hs-pasta",
+   "satz": "Зубна́я па́ста с фто́ром.",
+   "satz_de": "Zahnpasta mit Fluorid.",
+   "hinweis": "с фто́ром – Instrumental, denn с (mit) verlangt ihn."
+  },
+  {
+   "id": "nit",
+   "ru": "зубна́я нить",
+   "de": "die Zahnseide",
+   "genus": "f",
+   "hotspot": "hs-nit",
+   "satz": "По́сле еды́ мо́жно взять нить.",
+   "satz_de": "Nach dem Essen kann man Zahnseide nehmen.",
+   "hinweis": "по́сле еды́ – Genitiv, denn по́сле verlangt ihn. нить – Akkusativ, weiblich auf -ь."
+  },
+  {
+   "id": "plomba",
+   "ru": "пло́мба",
+   "de": "die Füllung",
+   "genus": "f",
+   "hotspot": "hs-plomba",
+   "satz": "Врач поста́вил пло́мбу.",
+   "satz_de": "Der Arzt hat eine Füllung gelegt.",
+   "hinweis": "пло́мбу – Akkusativ, denn was gelegt? Endung -а → -у."
+  },
+  {
+   "id": "maska",
+   "ru": "ма́ска",
+   "de": "der Mundschutz",
+   "genus": "f",
+   "hotspot": "hs-maska",
+   "satz": "Врач надева́ет ма́ску.",
+   "satz_de": "Der Arzt setzt den Mundschutz auf.",
+   "hinweis": "ма́ску – Akkusativ, denn was? Endung -а → -у."
+  },
+  {
+   "id": "perchatki",
+   "ru": "перча́тки",
+   "de": "die Handschuhe",
+   "genus": "pl",
+   "hotspot": "hs-perchatki",
+   "satz": "Ассисте́нтка даёт перча́тки.",
+   "satz_de": "Die Assistentin reicht die Handschuhe.",
+   "hinweis": "перча́тки – Akkusativ Mehrzahl, denn was? Unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "stomatolog",
+   "ru": "стомато́лог",
+   "de": "der Zahnarzt",
+   "genus": "m",
+   "hotspot": "hs-stomatolog",
+   "satz": "Стомато́лог говори́т: «Откро́йте рот!»",
+   "satz_de": "Der Zahnarzt sagt: „Machen Sie den Mund auf!“",
+   "hinweis": "стомато́лог ist männlich, auch für eine Frau. Im Alltag sagt man oft зубно́й врач."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "assistentka",
+   "ru": "ассисте́нтка",
+   "de": "die Zahnarzthelferin",
+   "genus": "f",
+   "satz": "Ассисте́нтка помога́ет врачу́.",
+   "satz_de": "Die Helferin hilft dem Arzt.",
+   "hinweis": "врачу́ – Dativ, denn wem helfen? помога́ть verlangt den Dativ."
+  },
+  {
+   "id": "stolik",
+   "ru": "сто́лик",
+   "de": "der Instrumententisch",
+   "genus": "m",
+   "satz": "Инструме́нты лежа́т на сто́лике.",
+   "satz_de": "Die Instrumente liegen auf dem Tischchen.",
+   "hinweis": "на сто́лике – Präpositiv, denn wo? Verkleinerung von стол."
+  },
+  {
+   "id": "plevatelnitsa",
+   "ru": "плева́тельница",
+   "de": "das Spuckbecken",
+   "genus": "f",
+   "satz": "Сплю́ньте в плева́тельницу.",
+   "satz_de": "Spucken Sie ins Becken.",
+   "hinweis": "в плева́тельницу – Akkusativ, denn wohin? Endung -а → -у."
+  },
+  {
+   "id": "stakanchik",
+   "ru": "стака́нчик",
+   "de": "der Spülbecher",
+   "genus": "m",
+   "satz": "Прополощи́те рот из стака́нчика.",
+   "satz_de": "Spülen Sie den Mund mit dem Becher.",
+   "hinweis": "из стака́нчика – Genitiv, denn из (aus) verlangt ihn."
+  },
+  {
+   "id": "salfetka",
+   "ru": "салфе́тка",
+   "de": "das Latz-Tuch",
+   "genus": "f",
+   "satz": "Салфе́тка защища́ет оде́жду.",
+   "satz_de": "Das Tuch schützt die Kleidung.",
+   "hinweis": "оде́жду – Akkusativ, denn was schützt es? Endung -а → -у."
+  },
+  {
+   "id": "stul",
+   "ru": "стул",
+   "de": "der Rollhocker",
+   "genus": "m",
+   "satz": "Врач сади́тся на стул.",
+   "satz_de": "Der Arzt setzt sich auf den Hocker.",
+   "hinweis": "на стул – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "vata",
+   "ru": "ва́тные ва́лики",
+   "de": "die Watterollen",
+   "genus": "pl",
+   "satz": "Ва́тные ва́лики лежа́т в ба́ночке.",
+   "satz_de": "Die Watterollen liegen im Döschen.",
+   "hinweis": "в ба́ночке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "slyunootsos",
+   "ru": "слюноотсо́с",
+   "de": "der Speichelsauger",
+   "genus": "m",
+   "satz": "Слюноотсо́с шуми́т.",
+   "satz_de": "Der Speichelsauger macht Geräusche.",
+   "hinweis": "слюноотсо́с – Nominativ, denn was lärmt?"
+  },
+  {
+   "id": "pedal",
+   "ru": "педа́ль",
+   "de": "das Fußpedal",
+   "genus": "f",
+   "satz": "Врач нажима́ет на педа́ль.",
+   "satz_de": "Der Arzt tritt aufs Pedal.",
+   "hinweis": "на педа́ль – Akkusativ, denn wohin? Weiblich auf -ь."
+  },
+  {
+   "id": "shkaf",
+   "ru": "шкаф",
+   "de": "der Schrank",
+   "genus": "m",
+   "satz": "Инструме́нты храня́тся в шкафу́.",
+   "satz_de": "Die Instrumente werden im Schrank aufbewahrt.",
+   "hinweis": "в шкафу́ – Präpositiv, denn wo? Sonderendung -у́."
+  },
+  {
+   "id": "rakovina",
+   "ru": "ра́ковина",
+   "de": "das Waschbecken",
+   "genus": "f",
+   "satz": "Врач мо́ет ру́ки над ра́ковиной.",
+   "satz_de": "Der Arzt wäscht die Hände am Waschbecken.",
+   "hinweis": "над ра́ковиной – Instrumental, denn над (über) verlangt ihn."
+  },
+  {
+   "id": "mylo",
+   "ru": "мы́ло",
+   "de": "die Seife",
+   "genus": "n",
+   "satz": "Мы́ло для рук.",
+   "satz_de": "Handseife.",
+   "hinweis": "для рук – Genitiv, denn для (für) verlangt ihn."
+  },
+  {
+   "id": "bumazhnye",
+   "ru": "бума́жные полоте́нца",
+   "de": "die Papierhandtücher",
+   "genus": "pl",
+   "satz": "Бума́жные полоте́нца на стене́.",
+   "satz_de": "Die Papierhandtücher an der Wand.",
+   "hinweis": "на стене́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "sterilizator",
+   "ru": "стерилиза́тор",
+   "de": "der Sterilisator",
+   "genus": "m",
+   "satz": "Инструме́нты лежа́т в стерилиза́торе.",
+   "satz_de": "Die Instrumente liegen im Sterilisator.",
+   "hinweis": "в стерилиза́торе – Präpositiv, denn wo?"
+  },
+  {
+   "id": "korobka",
+   "ru": "коро́бка",
+   "de": "die Schachtel",
+   "genus": "f",
+   "satz": "В коро́бке ма́ски и перча́тки.",
+   "satz_de": "In der Schachtel sind Masken und Handschuhe.",
+   "hinweis": "в коро́бке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "kompyuter",
+   "ru": "компью́тер",
+   "de": "der Computer",
+   "genus": "m",
+   "satz": "Сни́мок ви́дно на компью́тере.",
+   "satz_de": "Das Bild sieht man am Computer.",
+   "hinweis": "на компью́тере – Präpositiv, denn wo?"
+  },
+  {
+   "id": "stol",
+   "ru": "стол",
+   "de": "der Schreibtisch",
+   "genus": "m",
+   "satz": "На столе́ компью́тер и че́люсть.",
+   "satz_de": "Auf dem Tisch sind der Computer und der Kiefer.",
+   "hinweis": "на столе́ – Präpositiv, denn wo? Betonung auf der Endung."
+  },
+  {
+   "id": "plakat",
+   "ru": "плака́т",
+   "de": "das Plakat",
+   "genus": "m",
+   "satz": "Плака́т «Чи́стим зу́бы два ра́за в день».",
+   "satz_de": "Plakat „Zähne zweimal am Tag putzen“.",
+   "hinweis": "два ра́за в день – zweimal am Tag: в + Akkusativ."
+  },
+  {
+   "id": "emal",
+   "ru": "эма́ль",
+   "de": "der Zahnschmelz",
+   "genus": "f",
+   "satz": "Эма́ль защища́ет зуб.",
+   "satz_de": "Der Schmelz schützt den Zahn.",
+   "hinweis": "зуб – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "koren",
+   "ru": "ко́рень",
+   "de": "die Zahnwurzel",
+   "genus": "m",
+   "satz": "У зу́ба есть ко́рень.",
+   "satz_de": "Der Zahn hat eine Wurzel.",
+   "hinweis": "у зу́ба – Genitiv, denn у (bei) verlangt ihn. Mehrzahl: ко́рни."
+  },
+  {
+   "id": "nerv",
+   "ru": "нерв",
+   "de": "der Nerv",
+   "genus": "m",
+   "satz": "Е́сли боли́т нерв, о́чень бо́льно.",
+   "satz_de": "Wenn der Nerv wehtut, tut es sehr weh.",
+   "hinweis": "нерв – Nominativ, denn was tut weh?"
+  },
+  {
+   "id": "diplom",
+   "ru": "дипло́м",
+   "de": "das Diplom",
+   "genus": "m",
+   "satz": "Дипло́м виси́т на стене́.",
+   "satz_de": "Das Diplom hängt an der Wand.",
+   "hinweis": "на стене́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "satz": "Часы́ пока́зывают три.",
+   "satz_de": "Die Uhr zeigt drei.",
+   "hinweis": "часы́ gibt es nur in der Mehrzahl."
+  },
+  {
+   "id": "kalendar",
+   "ru": "календа́рь",
+   "de": "der Kalender",
+   "genus": "m",
+   "satz": "Сле́дующий приём в календаре́.",
+   "satz_de": "Der nächste Termin steht im Kalender.",
+   "hinweis": "в календаре́ – Präpositiv, denn wo? Betonung auf der Endung."
+  },
+  {
+   "id": "tsvetok",
+   "ru": "цвето́к",
+   "de": "die Zimmerpflanze",
+   "genus": "m",
+   "satz": "Цвето́к стои́т в углу́.",
+   "satz_de": "Die Pflanze steht in der Ecke.",
+   "hinweis": "в углу́ – Präpositiv mit -у́."
+  },
+  {
+   "id": "urna",
+   "ru": "у́рна",
+   "de": "der Mülleimer",
+   "genus": "f",
+   "satz": "Ва́тку – в у́рну.",
+   "satz_de": "Die Watte in den Eimer.",
+   "hinweis": "в у́рну – Akkusativ, denn wohin? Endung -а → -у."
+  },
+  {
+   "id": "mishka",
+   "ru": "ми́шка",
+   "de": "der Stoffbär",
+   "genus": "m",
+   "satz": "Ма́ленький пацие́нт обнима́ет ми́шку.",
+   "satz_de": "Der kleine Patient drückt den Teddy.",
+   "hinweis": "ми́шку – Akkusativ, denn wen? Lebewesen und auf -а: -у."
+  },
+  {
+   "id": "nakleyka",
+   "ru": "накле́йка",
+   "de": "der Aufkleber",
+   "genus": "f",
+   "satz": "За сме́лость даю́т накле́йку.",
+   "satz_de": "Für Tapferkeit gibt es einen Aufkleber.",
+   "hinweis": "за сме́лость – Akkusativ, denn за что? накле́йку – Akkusativ."
+  },
+  {
+   "id": "taburetka",
+   "ru": "табуре́тка",
+   "de": "der Hocker für Begleiter",
+   "genus": "f",
+   "satz": "Ма́ма ждёт на табуре́тке.",
+   "satz_de": "Die Mama wartet auf dem Hocker.",
+   "hinweis": "на табуре́тке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "kurtka",
+   "ru": "ку́ртка",
+   "de": "die Jacke",
+   "genus": "f",
+   "satz": "Ку́ртка виси́т на ве́шалке.",
+   "satz_de": "Die Jacke hängt an der Garderobe.",
+   "hinweis": "на ве́шалке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "veshalka",
+   "ru": "ве́шалка",
+   "de": "die Garderobe",
+   "genus": "f",
+   "satz": "Пове́сьте ку́ртку на ве́шалку.",
+   "satz_de": "Hängen Sie die Jacke an die Garderobe.",
+   "hinweis": "на ве́шалку – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Fußboden",
+   "genus": "m",
+   "satz": "Пол сверка́ет.",
+   "satz_de": "Der Boden glänzt.",
+   "hinweis": "пол – Nominativ, männlich."
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (oben)",
+   "genus": "m",
+   "satz": "Пацие́нт смо́трит на потоло́к.",
+   "satz_de": "Der Patient schaut an die Decke.",
+   "hinweis": "на потоло́к – Akkusativ, denn wohin schaut er?"
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "На стене́ плака́т.",
+   "satz_de": "An der Wand ist ein Plakat.",
+   "hinweis": "на стене́ – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Пли́нтус бе́лый.",
+   "satz_de": "Die Fußleiste ist weiß.",
+   "hinweis": "männlich: бе́лый пли́нтус."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "За окно́м де́ти игра́ют.",
+   "satz_de": "Draußen vor dem Fenster spielen Kinder.",
+   "hinweis": "за окно́м – Instrumental, denn за (hinter) bei „wo?“."
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "На подоко́ннике цвето́к.",
+   "satz_de": "Auf der Fensterbank ist eine Pflanze.",
+   "hinweis": "на подоко́ннике – Präpositiv, denn wo?"
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Не закрыва́йте дверь.",
+   "satz_de": "Machen Sie die Tür nicht zu.",
+   "hinweis": "дверь – Akkusativ, denn was? не + unvollendet: ein Verbot."
+  },
+  {
+   "id": "batareya",
+   "ru": "батаре́я",
+   "de": "der Heizkörper",
+   "genus": "f",
+   "satz": "Зимо́й батаре́я горя́чая.",
+   "satz_de": "Im Winter ist der Heizkörper heiß.",
+   "hinweis": "зимо́й – Instrumental der Zeit."
+  },
+  {
+   "id": "zhalyuzi",
+   "ru": "жалюзи́",
+   "de": "die Jalousie",
+   "genus": "pl",
+   "satz": "Жалюзи́ на окне́ откры́ты.",
+   "satz_de": "Die Jalousien am Fenster sind offen.",
+   "hinweis": "жалюзи́ wird nicht gebeugt. на окне́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "lyustra",
+   "ru": "свети́льник",
+   "de": "die Deckenlampe",
+   "genus": "m",
+   "satz": "Свети́льник гори́т весь день.",
+   "satz_de": "Die Lampe brennt den ganzen Tag.",
+   "hinweis": "весь день – Akkusativ der Dauer: wie lange?"
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель у две́ри.",
+   "satz_de": "Der Lichtschalter ist an der Tür.",
+   "hinweis": "у две́ри – Genitiv, denn у (bei) verlangt ihn."
+  },
+  {
+   "id": "rozetka",
+   "ru": "розе́тка",
+   "de": "die Steckdose",
+   "genus": "f",
+   "satz": "Стерилиза́тор включён в розе́тку.",
+   "satz_de": "Der Sterilisator steckt in der Steckdose.",
+   "hinweis": "в розе́тку – Akkusativ, denn wohin eingesteckt?"
+  }
+ ],
+ "raum": {
+  "start": {
+   "x": 4.7,
+   "z": -0.8,
+   "dreh": 0.68,
+   "neig": -0.22
+  },
+  "orte": [
+   {
+    "x": 4.7,
+    "z": -0.8,
+    "dreh": 0.68,
+    "neig": -0.22,
+    "ru": "Весь кабине́т",
+    "de": "ganzer Raum"
+   },
+   {
+    "x": 3.0,
+    "z": -1.2,
+    "dreh": 0.25,
+    "neig": -0.3,
+    "ru": "Кре́сло",
+    "de": "Behandlungsstuhl"
+   },
+   {
+    "x": 4.5,
+    "z": -2.5,
+    "dreh": -1.35,
+    "neig": -0.4,
+    "ru": "Стол и че́люсть",
+    "de": "Kiefermodell"
+   },
+   {
+    "x": 2.0,
+    "z": -3.3,
+    "dreh": 0.25,
+    "neig": -0.15,
+    "ru": "Ра́ковина и шкаф",
+    "de": "Waschbecken und Schrank"
+   },
+   {
+    "x": 2.0,
+    "z": -2.6,
+    "dreh": 1.57,
+    "neig": -0.1,
+    "ru": "Окно́",
+    "de": "Fenster"
+   }
+  ],
+  "spiegel": [
+   3.2,
+   1.4,
+   -2.0
+  ],
+  "figuren": {
+   "stomatolog": {
+    "name": "Марк Оле́гович",
+    "wort": "stomatolog",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#4f9aa8",
+    "hose": "#4f9aa8",
+    "kragen": "#f4f4f0",
+    "x": 0.45,
+    "z": -1.4,
+    "ry": 1.57
+   },
+   "assistentka": {
+    "name": "Да́ша",
+    "wort": "assistentka",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#a8743e",
+    "oben": "#7fc0b8",
+    "hose": "#4a5a70",
+    "schild": true,
+    "x": 6.05,
+    "z": -1.15,
+    "ry": -1.57
+   },
+   "boris": {
+    "name": "Бори́с",
+    "stimme": "maennlich",
+    "haar": "#2a1c14",
+    "oben": "#c2704a",
+    "hose": "#3a4a60",
+    "x": 4.9,
+    "z": -1.1,
+    "ry": -2.2,
+    "weg": true
+   },
+   "tima": {
+    "name": "Ти́ма",
+    "stimme": "weiblich",
+    "haar": "#c9a14a",
+    "oben": "#5f9a6a",
+    "hose": "#4a6a94",
+    "gross": 0.68,
+    "x": 4.6,
+    "z": -1.0,
+    "ry": -2.0,
+    "weg": true
+   },
+   "mama": {
+    "name": "Ната́ша",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#6b4226",
+    "oben": "#d9a7a0",
+    "hose": "#4a4f66",
+    "x": 5.4,
+    "z": -1.4,
+    "ry": -2.2,
+    "weg": true
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "strakh",
+   "ru": "Бори́с бои́тся",
+   "de": "Boris hat Angst",
+   "zeichen": "😨",
+   "thema": "Angst vor dem Zahnarzt",
+   "szenen": [
+    {
+     "ru": "У Бори́са уже́ неде́лю боли́т зуб.",
+     "ort": {
+      "x": 3.3,
+      "z": -1.5,
+      "auf": {
+       "x": 4.9,
+       "y": 1.3,
+       "z": -1.1
+      }
+     },
+     "de": "Seit einer Woche tut Boris ein Zahn weh.",
+     "figuren": {
+      "boris": {
+       "x": 4.9,
+       "z": -1.1,
+       "ry": -2.2,
+       "weg": false
+      },
+      "stomatolog": {
+       "x": 1.55,
+       "z": -3.45,
+       "ry": 0.45,
+       "sitzt": false,
+       "beine": false
+      },
+      "assistentka": {
+       "x": 3.35,
+       "z": -3.55,
+       "ry": -0.4
+      }
+     }
+    },
+    {
+     "ru": "Он бои́тся бормаши́ны.",
+     "de": "Er hat Angst vor dem Bohrer.",
+     "blick": "bormashina"
+    },
+    {
+     "ru": "Сади́тесь в кре́сло, пожа́луйста.",
+     "de": "Setzen Sie sich bitte in den Stuhl.",
+     "wer": "stomatolog",
+     "blick": "kreslo"
+    },
+    {
+     "ru": "Мо́жет быть, за́втра? У меня́ дела́.",
+     "de": "Vielleicht morgen? Ich habe zu tun.",
+     "wer": "boris"
+    },
+    {
+     "ru": "За́втра бу́дет ещё бо́льше бо́льно.",
+     "de": "Morgen tut es noch mehr weh.",
+     "wer": "stomatolog"
+    },
+    {
+     "ru": "Бори́с сади́тся. Он бе́лый, как стена́.",
+     "ort": {
+      "x": 3.7,
+      "z": -1.1,
+      "auf": {
+       "x": 2.7,
+       "y": 1.0,
+       "z": -2.6
+      }
+     },
+     "de": "Boris setzt sich. Er ist blass wie die Wand.",
+     "figuren": {
+      "boris": {
+       "x": 2.75,
+       "z": -2.55,
+       "ry": 1.5707963267948966,
+       "sitzt": true,
+       "beine": true,
+       "podest": 0.06,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Откро́йте рот! Ши́ре, ши́ре!",
+     "de": "Machen Sie den Mund auf! Weiter, weiter!",
+     "wer": "stomatolog",
+     "blick": "zerkaltse"
+    },
+    {
+     "ru": "Не бо́йтесь, я то́лько посмотрю́.",
+     "de": "Keine Angst, ich schaue nur.",
+     "wer": "stomatolog"
+    },
+    {
+     "ru": "Э́то ма́ленькая дыра́. Три мину́ты.",
+     "de": "Das ist ein kleines Loch. Drei Minuten.",
+     "wer": "stomatolog",
+     "blick": "snimok"
+    },
+    {
+     "ru": "А уко́л бу́дет бо́льно?",
+     "de": "Und tut die Spritze weh?",
+     "wer": "boris",
+     "blick": "shprits"
+    },
+    {
+     "ru": "Нет, то́лько ма́ленький кома́р.",
+     "de": "Nein, nur eine kleine Mücke.",
+     "wer": "assistentka"
+    },
+    {
+     "ru": "Че́рез три мину́ты всё гото́во.",
+     "de": "Nach drei Minuten ist alles fertig.",
+     "blick": "chasy"
+    },
+    {
+     "ru": "Всё? А я це́лую неде́лю боя́лся!",
+     "de": "Schon? Und ich habe eine ganze Woche Angst gehabt!",
+     "wer": "boris"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Чего́ бои́тся Бори́с?",
+     "de": "Wovor hat Boris Angst?",
+     "richtig": {
+      "ru": "Он бои́тся бормаши́ны.",
+      "de": "Er hat Angst vor dem Bohrer."
+     },
+     "falsch": [
+      {
+       "ru": "Он бои́тся соба́к.",
+       "de": "Er hat Angst vor Hunden.",
+       "hinweis": "Hunde kommen hier nicht vor. Denk an den zweiten Satz."
+      },
+      {
+       "ru": "Он бои́тся темноты́.",
+       "de": "Er hat Angst im Dunkeln.",
+       "hinweis": "Im Behandlungszimmer ist es sehr hell. Es ist etwas, das summt."
+      }
+     ]
+    },
+    {
+     "ru": "Как до́лго боли́т зуб?",
+     "de": "Wie lange tut der Zahn schon weh?",
+     "richtig": {
+      "ru": "Уже́ неде́лю.",
+      "de": "Schon eine Woche."
+     },
+     "falsch": [
+      {
+       "ru": "Уже́ три мину́ты.",
+       "de": "Schon drei Minuten.",
+       "hinweis": "Drei Minuten dauert die Behandlung."
+      },
+      {
+       "ru": "Уже́ оди́н день.",
+       "de": "Schon einen Tag.",
+       "hinweis": "Länger: Er hat lange gewartet."
+      }
+     ]
+    },
+    {
+     "ru": "Что говори́т ассисте́нтка про уко́л?",
+     "de": "Was sagt die Helferin über die Spritze?",
+     "richtig": {
+      "ru": "Э́то как ма́ленький кома́р.",
+      "de": "Das ist wie eine kleine Mücke."
+     },
+     "falsch": [
+      {
+       "ru": "Уко́ла не бу́дет.",
+       "de": "Es gibt keine Spritze.",
+       "hinweis": "Es gibt eine, sie beruhigt ihn nur."
+      },
+      {
+       "ru": "Э́то о́чень бо́льно.",
+       "de": "Das tut sehr weh.",
+       "hinweis": "So würde sie ihn nicht beruhigen."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько вре́мени всё за́няло?",
+     "de": "Wie lange hat alles gedauert?",
+     "richtig": {
+      "ru": "Три мину́ты.",
+      "de": "Drei Minuten."
+     },
+     "falsch": [
+      {
+       "ru": "Неде́лю.",
+       "de": "Eine Woche.",
+       "hinweis": "Eine Woche hat nur die Angst gedauert."
+      },
+      {
+       "ru": "Час.",
+       "de": "Eine Stunde.",
+       "hinweis": "Viel kürzer: Schau auf die Uhr."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    3,
+    6,
+    9,
+    12
+   ]
+  },
+  {
+   "id": "tima",
+   "ru": "Ти́ма у стомато́лога",
+   "de": "Tima beim Zahnarzt",
+   "zeichen": "🧒",
+   "thema": "Ein Kind beim Zahnarzt",
+   "szenen": [
+    {
+     "ru": "Ма́ма приво́дит Ти́му к врачу́.",
+     "ort": {
+      "x": 2.9,
+      "z": -1.8,
+      "auf": {
+       "x": 4.9,
+       "y": 1.0,
+       "z": -1.2
+      }
+     },
+     "de": "Die Mama bringt Tima zum Arzt.",
+     "figuren": {
+      "tima": {
+       "x": 4.6,
+       "z": -1.0,
+       "ry": -2.0,
+       "weg": false
+      },
+      "mama": {
+       "x": 5.3,
+       "z": -1.5,
+       "ry": -2.0,
+       "weg": false
+      },
+      "stomatolog": {
+       "x": 1.55,
+       "z": -3.45,
+       "ry": 0.45,
+       "sitzt": false,
+       "beine": false
+      },
+      "assistentka": {
+       "x": 3.35,
+       "z": -3.55,
+       "ry": -0.4
+      }
+     }
+    },
+    {
+     "ru": "У Ти́мы нет дыр, э́то то́лько осмо́тр.",
+     "de": "Tima hat keine Löcher, es ist nur die Kontrolle.",
+     "wer": "mama"
+    },
+    {
+     "ru": "Приве́т, Ти́ма! Сади́сь, бу́дем счита́ть зу́бы.",
+     "de": "Hallo Tima! Setz dich, wir zählen Zähne.",
+     "wer": "stomatolog",
+     "figuren": {
+      "tima": {
+       "x": 2.7,
+       "z": -2.55,
+       "ry": 1.5707963267948966,
+       "sitzt": true,
+       "beine": true,
+       "podest": 0.14,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Откро́й рот, как бегемо́т.",
+     "de": "Mach den Mund auf wie ein Nilpferd.",
+     "wer": "stomatolog",
+     "blick": "zerkaltse"
+    },
+    {
+     "ru": "Оди́н, два, три... два́дцать зубо́в!",
+     "de": "Eins, zwei, drei … zwanzig Zähne!",
+     "wer": "stomatolog",
+     "blick": "chelyust"
+    },
+    {
+     "ru": "А у па́пы три́дцать два!",
+     "de": "Und Papa hat zweiunddreißig!",
+     "wer": "tima"
+    },
+    {
+     "ru": "Твои́ зу́бы ещё расту́т.",
+     "de": "Deine Zähne wachsen noch.",
+     "wer": "stomatolog"
+    },
+    {
+     "ru": "Ты чи́стишь их у́тром и ве́чером?",
+     "de": "Putzt du sie morgens und abends?",
+     "wer": "assistentka",
+     "blick": "shchetka"
+    },
+    {
+     "ru": "У́тром да. Ве́чером — иногда́.",
+     "de": "Morgens ja. Abends – manchmal.",
+     "wer": "tima"
+    },
+    {
+     "ru": "Ма́ма де́лает о́чень серьёзное лицо́.",
+     "ort": {
+      "x": 2.5,
+      "z": -0.7,
+      "auf": {
+       "x": 4.0,
+       "y": 1.45,
+       "z": -1.3
+      }
+     },
+     "de": "Die Mama macht ein sehr ernstes Gesicht.",
+     "figuren": {
+      "mama": {
+       "x": 4.0,
+       "z": -1.3,
+       "ry": -1.9,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Тогда́ вот тебе́ накле́йка. За у́тро.",
+     "de": "Dann hier ein Aufkleber für dich. Für den Morgen.",
+     "wer": "assistentka"
+    },
+    {
+     "ru": "Ве́чером бу́дет втора́я.",
+     "de": "Abends gibt es den zweiten.",
+     "wer": "mama"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Заче́м прихо́дит Ти́ма?",
+     "de": "Wozu kommt Tima?",
+     "richtig": {
+      "ru": "На осмо́тр.",
+      "de": "Zur Kontrolle."
+     },
+     "falsch": [
+      {
+       "ru": "У него́ боли́т зуб.",
+       "de": "Er hat Zahnschmerzen.",
+       "hinweis": "Nichts tut weh. Die Mama nennt den Grund."
+      },
+      {
+       "ru": "За накле́йкой.",
+       "de": "Wegen eines Aufklebers.",
+       "hinweis": "Den bekommt er erst am Ende."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько зубо́в у Ти́мы?",
+     "de": "Wie viele Zähne hat Tima?",
+     "richtig": {
+      "ru": "Два́дцать.",
+      "de": "Zwanzig."
+     },
+     "falsch": [
+      {
+       "ru": "Три́дцать два.",
+       "de": "Zweiunddreißig.",
+       "hinweis": "So viele hat der Papa."
+      },
+      {
+       "ru": "Де́сять.",
+       "de": "Zehn.",
+       "hinweis": "Der Arzt zählt weiter."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ Ти́ма чи́стит зу́бы?",
+     "de": "Wann putzt Tima die Zähne?",
+     "richtig": {
+      "ru": "У́тром, а ве́чером иногда́.",
+      "de": "Morgens, abends manchmal."
+     },
+     "falsch": [
+      {
+       "ru": "То́лько ве́чером.",
+       "de": "Nur abends.",
+       "hinweis": "Andersherum: Der Morgen klappt."
+      },
+      {
+       "ru": "Никогда́.",
+       "de": "Nie.",
+       "hinweis": "Morgens schon."
+      }
+     ]
+    },
+    {
+     "ru": "Что получа́ет Ти́ма?",
+     "de": "Was bekommt Tima?",
+     "richtig": {
+      "ru": "Накле́йку.",
+      "de": "Einen Aufkleber."
+     },
+     "falsch": [
+      {
+       "ru": "Щётку.",
+       "de": "Eine Bürste.",
+       "hinweis": "Die Bürste hat er schon zu Hause."
+      },
+      {
+       "ru": "Конфе́ту.",
+       "de": "Ein Bonbon.",
+       "hinweis": "Beim Zahnarzt wäre das sehr seltsam."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    5,
+    9,
+    11
+   ]
+  },
+  {
+   "id": "pirozhok",
+   "ru": "Пирожо́к подождёт",
+   "de": "Die Pirogge wartet",
+   "zeichen": "🥟",
+   "thema": "Nach der Füllung: zwei Stunden nichts essen",
+   "szenen": [
+    {
+     "ru": "Бори́с получи́л но́вую пло́мбу.",
+     "de": "Boris hat eine neue Füllung bekommen.",
+     "blick": "plomba",
+     "figuren": {
+      "boris": {
+       "x": 2.75,
+       "z": -2.55,
+       "ry": 1.5707963267948966,
+       "sitzt": true,
+       "beine": true,
+       "podest": 0.06,
+       "weg": false
+      },
+      "stomatolog": {
+       "x": 1.55,
+       "z": -3.45,
+       "ry": 0.45,
+       "sitzt": false,
+       "beine": false
+      },
+      "assistentka": {
+       "x": 3.35,
+       "z": -3.55,
+       "ry": -0.4
+      }
+     }
+    },
+    {
+     "ru": "Два часа́ нельзя́ есть.",
+     "de": "Zwei Stunden darf man nichts essen.",
+     "wer": "stomatolog",
+     "blick": "chasy"
+    },
+    {
+     "ru": "Бори́с не слы́шит: у него́ онеме́ла щека́.",
+     "ort": {
+      "x": 2.5,
+      "z": -0.8,
+      "auf": {
+       "x": 4.1,
+       "y": 1.3,
+       "z": -1.5
+      }
+     },
+     "de": "Boris hört nicht: Seine Wange ist taub.",
+     "figuren": {
+      "boris": {
+       "x": 4.1,
+       "z": -1.5,
+       "ry": -1.9,
+       "sitzt": false,
+       "beine": false,
+       "podest": 0,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Он достаёт из су́мки пирожо́к.",
+     "ort": {
+      "x": 2.5,
+      "z": -0.8,
+      "auf": {
+       "x": 4.1,
+       "y": 1.3,
+       "z": -1.5
+      }
+     },
+     "de": "Er holt eine Pirogge aus der Tasche."
+    },
+    {
+     "ru": "Нет! Два часа́!",
+     "de": "Nein! Zwei Stunden!",
+     "wer": "stomatolog"
+    },
+    {
+     "ru": "Я то́лько поню́хаю.",
+     "de": "Ich rieche nur daran.",
+     "wer": "boris"
+    },
+    {
+     "ru": "Дава́йте сюда́. Я посторожу́.",
+     "de": "Geben Sie her. Ich passe darauf auf.",
+     "wer": "assistentka",
+     "figuren": {
+      "assistentka": {
+       "x": 3.7,
+       "z": -1.5,
+       "ry": 1.3
+      }
+     }
+    },
+    {
+     "ru": "Да́ша кладёт пирожо́к на сто́лик.",
+     "figuren": {
+      "assistentka": {
+       "x": 3.0,
+       "z": -3.85,
+       "ry": 0.0
+      }
+     },
+     "ort": {
+      "x": 3.4,
+      "z": -1.4,
+      "auf": {
+       "x": 2.95,
+       "y": 1.1,
+       "z": -3.5
+      }
+     },
+     "de": "Dascha legt die Pirogge auf den Tisch."
+    },
+    {
+     "ru": "Че́рез два часа́ Бори́с возвраща́ется.",
+     "de": "Nach zwei Stunden kommt Boris zurück.",
+     "blick": "dver",
+     "figuren": {
+      "boris": {
+       "x": 5.0,
+       "z": -0.9,
+       "ry": -2.2,
+       "sitzt": false,
+       "beine": false,
+       "podest": 0,
+       "weg": false
+      },
+      "assistentka": {
+       "x": 3.35,
+       "z": -3.55,
+       "ry": -0.4
+      }
+     }
+    },
+    {
+     "ru": "Где мой пирожо́к?",
+     "de": "Wo ist meine Pirogge?",
+     "wer": "boris"
+    },
+    {
+     "ru": "Он остыва́л, а мне бы́ло жа́лко его́.",
+     "de": "Er wurde kalt, und er tat mir leid.",
+     "wer": "assistentka"
+    },
+    {
+     "ru": "Вы его́ съе́ли! Ну, прия́тного аппети́та.",
+     "de": "Sie haben sie gegessen! Na, guten Appetit.",
+     "wer": "boris"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Ско́лько вре́мени нельзя́ есть?",
+     "de": "Wie lange darf man nicht essen?",
+     "richtig": {
+      "ru": "Два часа́.",
+      "de": "Zwei Stunden."
+     },
+     "falsch": [
+      {
+       "ru": "Два дня.",
+       "de": "Zwei Tage.",
+       "hinweis": "So streng ist es nicht."
+      },
+      {
+       "ru": "Две мину́ты.",
+       "de": "Zwei Minuten.",
+       "hinweis": "Etwas länger."
+      }
+     ]
+    },
+    {
+     "ru": "Что у Бори́са с щеко́й?",
+     "de": "Was ist mit Boris' Wange?",
+     "richtig": {
+      "ru": "Она́ онеме́ла по́сле уко́ла.",
+      "de": "Sie ist nach der Spritze taub."
+     },
+     "falsch": [
+      {
+       "ru": "Она́ боли́т.",
+       "de": "Sie tut weh.",
+       "hinweis": "Er spürt sie nicht, das ist etwas anderes als Schmerz."
+      },
+      {
+       "ru": "Она́ кра́сная.",
+       "de": "Sie ist rot.",
+       "hinweis": "Von der Farbe ist keine Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Кто сторожи́т пирожо́к?",
+     "de": "Wer passt auf die Pirogge auf?",
+     "richtig": {
+      "ru": "Да́ша.",
+      "de": "Dascha."
+     },
+     "falsch": [
+      {
+       "ru": "Врач.",
+       "de": "Der Arzt.",
+       "hinweis": "Er hat nur gerufen: Nein!"
+      },
+      {
+       "ru": "Ма́ма.",
+       "de": "Die Mama.",
+       "hinweis": "Die Mama ist in dieser Geschichte nicht dabei."
+      }
+     ]
+    },
+    {
+     "ru": "Что случи́лось с пирожко́м?",
+     "de": "Was ist mit der Pirogge passiert?",
+     "richtig": {
+      "ru": "Да́ша его́ съе́ла.",
+      "de": "Dascha hat sie gegessen."
+     },
+     "falsch": [
+      {
+       "ru": "Бори́с его́ съел.",
+       "de": "Boris hat sie gegessen.",
+       "hinweis": "Er durfte nicht und hat sie abgegeben."
+      },
+      {
+       "ru": "Он всё ещё на сто́лике.",
+       "de": "Sie liegt noch auf dem Tisch.",
+       "hinweis": "Sie ist verschwunden."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    7,
+    9,
+    12
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-lampa": {
+    "ru": "ла́мпа",
+    "de": "die Behandlungslampe"
+   },
+   "ziel-u-bormashina": {
+    "ru": "бормаши́на",
+    "de": "der Bohrer"
+   },
+   "ziel-u-zerkaltse": {
+    "ru": "зе́ркальце",
+    "de": "der Mundspiegel"
+   },
+   "ziel-u-zond": {
+    "ru": "зонд",
+    "de": "die Zahnsonde"
+   },
+   "ziel-u-shprits": {
+    "ru": "шприц",
+    "de": "die Spritze"
+   },
+   "ziel-u-snimok": {
+    "ru": "сни́мок",
+    "de": "das Röntgenbild"
+   },
+   "ziel-u-zub": {
+    "ru": "зуб",
+    "de": "der Zahn"
+   },
+   "ziel-u-desna": {
+    "ru": "десна́",
+    "de": "das Zahnfleisch"
+   },
+   "ziel-u-yazyk": {
+    "ru": "язы́к",
+    "de": "die Zunge"
+   },
+   "ziel-u-shchetka": {
+    "ru": "зубна́я щётка",
+    "de": "die Zahnbürste"
+   },
+   "ziel-u-pasta": {
+    "ru": "зубна́я па́ста",
+    "de": "die Zahnpasta"
+   },
+   "ziel-u-nit": {
+    "ru": "зубна́я нить",
+    "de": "die Zahnseide"
+   },
+   "ziel-u-plomba": {
+    "ru": "пло́мба",
+    "de": "die Füllung"
+   },
+   "ziel-u-maska": {
+    "ru": "ма́ска",
+    "de": "der Mundschutz"
+   },
+   "ziel-u-perchatki": {
+    "ru": "перча́тки",
+    "de": "die Handschuhe"
+   },
+   "ziel-u-plevatelnitsa": {
+    "ru": "плева́тельница",
+    "de": "das Spuckbecken"
+   },
+   "ziel-u-stakanchik": {
+    "ru": "стака́нчик",
+    "de": "der Spülbecher"
+   },
+   "ziel-u-slyunootsos": {
+    "ru": "слюноотсо́с",
+    "de": "der Speichelsauger"
+   },
+   "ziel-u-rakovina": {
+    "ru": "ра́ковина",
+    "de": "das Waschbecken"
+   },
+   "ziel-u-stol": {
+    "ru": "стол",
+    "de": "der Schreibtisch"
+   }
+  },
+  "zadaniya": {
+   "titel": "In der Praxis",
+   "text": "Der Zahnarzt und Dascha bitten dich um etwas. Hör zu und tippe das Richtige an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "zubnoy01",
+     "ru": "Да́ша, ла́мпу, пожа́луйста!",
+     "de": "Dascha, die Lampe bitte!",
+     "ziel": "ziel-u-lampa",
+     "hinweis": "Sie hängt über dem Stuhl.",
+     "danach": {
+      "ru": "Спаси́бо, тепе́рь всё ви́дно.",
+      "de": "Danke, jetzt sieht man alles."
+     }
+    },
+    {
+     "id": "zubnoy02",
+     "ru": "Дай мне зе́ркальце.",
+     "de": "Gib mir den Mundspiegel.",
+     "ziel": "ziel-u-zerkaltse",
+     "hinweis": "Er liegt auf dem Instrumententisch.",
+     "falsch": {
+      "ziel-u-zond": "зонд ist die Sonde mit der Spitze, зе́ркальце hat eine runde Scheibe."
+     },
+     "danach": {
+      "ru": "Посмо́трим.",
+      "de": "Schauen wir mal."
+     }
+    },
+    {
+     "id": "zubnoy03",
+     "ru": "Пода́йте зонд.",
+     "de": "Reichen Sie die Sonde.",
+     "ziel": "ziel-u-zond",
+     "hinweis": "Sie hat eine gebogene Spitze.",
+     "falsch": {
+      "ziel-u-zerkaltse": "Das ist der Spiegel.",
+      "ziel-u-shprits": "Das ist die Spritze."
+     },
+     "danach": {
+      "ru": "Здесь ма́ленькая дыра́.",
+      "de": "Hier ist ein kleines Loch."
+     }
+    },
+    {
+     "id": "zubnoy04",
+     "ru": "Где шприц?",
+     "de": "Wo ist die Spritze?",
+     "ziel": "ziel-u-shprits",
+     "hinweis": "Sie liegt auf dem Tischchen.",
+     "falsch": {
+      "ziel-u-zond": "Das ist die Sonde, ohne Kolben."
+     },
+     "danach": {
+      "ru": "Сде́лаем обезбо́ливание.",
+      "de": "Wir betäuben."
+     }
+    },
+    {
+     "id": "zubnoy05",
+     "ru": "Включи́те бормаши́ну.",
+     "de": "Schalten Sie den Bohrer ein.",
+     "ziel": "ziel-u-bormashina",
+     "hinweis": "Sie hängt am Tischchen am Schlauch.",
+     "falsch": {
+      "ziel-u-slyunootsos": "слюноотсо́с saugt den Speichel."
+     },
+     "danach": {
+      "ru": "Ж-ж-ж!",
+      "de": "Sss!"
+     }
+    },
+    {
+     "id": "zubnoy06",
+     "ru": "Прополощи́те рот. Вот стака́нчик.",
+     "de": "Spülen Sie den Mund. Hier ist der Becher.",
+     "ziel": "ziel-u-stakanchik",
+     "hinweis": "Er steht beim Spuckbecken.",
+     "danach": {
+      "ru": "Хорошо́.",
+      "de": "Gut."
+     }
+    },
+    {
+     "id": "zubnoy07",
+     "ru": "Сплю́ньте, пожа́луйста.",
+     "de": "Spucken Sie bitte aus.",
+     "ziel": "ziel-u-plevatelnitsa",
+     "hinweis": "Wohin? Ins Becken.",
+     "falsch": {
+      "ziel-u-rakovina": "ра́ковина ist das Waschbecken an der Wand, zu weit weg.",
+      "ziel-u-stakanchik": "Aus dem Becher trinkt man, hinein spuckt man nicht."
+     },
+     "danach": {
+      "ru": "Спаси́бо.",
+      "de": "Danke."
+     }
+    },
+    {
+     "id": "zubnoy08",
+     "ru": "Посмотри́те на сни́мок.",
+     "de": "Schauen Sie auf das Röntgenbild.",
+     "ziel": "ziel-u-snimok",
+     "hinweis": "Es leuchtet an der Wand.",
+     "danach": {
+      "ru": "Вот про́блема.",
+      "de": "Da ist das Problem."
+     }
+    },
+    {
+     "id": "zubnoy09",
+     "ru": "Наде́ньте перча́тки.",
+     "de": "Ziehen Sie Handschuhe an.",
+     "ziel": "ziel-u-perchatki",
+     "hinweis": "Sie liegen auf dem Schrank.",
+     "falsch": {
+      "ziel-u-maska": "Das ist der Mundschutz fürs Gesicht."
+     },
+     "danach": {
+      "ru": "Гото́во.",
+      "de": "Fertig."
+     }
+    },
+    {
+     "id": "zubnoy10",
+     "ru": "Покажи́те, где десна́.",
+     "de": "Zeigen Sie, wo das Zahnfleisch ist.",
+     "ziel": "ziel-u-desna",
+     "hinweis": "Es ist am Kiefermodell rosa.",
+     "falsch": {
+      "ziel-u-yazyk": "язы́к ist die Zunge in der Mitte.",
+      "ziel-u-zub": "зуб ist weiß."
+     },
+     "danach": {
+      "ru": "Пра́вильно.",
+      "de": "Richtig."
+     }
+    },
+    {
+     "id": "zubnoy11",
+     "ru": "Чи́стите язы́к! Где он?",
+     "de": "Putzen Sie die Zunge! Wo ist sie?",
+     "ziel": "ziel-u-yazyk",
+     "hinweis": "In der Mitte des Modells.",
+     "falsch": {
+      "ziel-u-desna": "Das ist das Zahnfleisch um die Zähne."
+     },
+     "danach": {
+      "ru": "Молоде́ц!",
+      "de": "Prima!"
+     }
+    },
+    {
+     "id": "zubnoy12",
+     "ru": "Возьми́те щётку и чи́стите зу́бы.",
+     "de": "Nehmen Sie die Bürste und putzen Sie.",
+     "ziel": "ziel-u-shchetka",
+     "hinweis": "Sie steht im Becher auf dem Schreibtisch.",
+     "falsch": {
+      "ziel-u-pasta": "па́ста ist die Paste, щётка die Bürste.",
+      "ziel-u-nit": "нить ist die Zahnseide."
+     },
+     "danach": {
+      "ru": "Два ра́за в день!",
+      "de": "Zweimal am Tag!"
+     }
+    },
+    {
+     "id": "zubnoy13",
+     "ru": "А ни́тку? Э́то зубна́я нить.",
+     "de": "Und den Faden? Das ist Zahnseide.",
+     "ziel": "ziel-u-nit",
+     "hinweis": "Die kleine Dose auf dem Tisch.",
+     "falsch": {
+      "ziel-u-pasta": "Das ist die Paste."
+     },
+     "danach": {
+      "ru": "Пра́вильно.",
+      "de": "Richtig."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "aspekt",
+   "titel": "Bitte und Verbot: откро́йте, не закрыва́йте",
+   "zeichen": "🦷",
+   "art": "luecke",
+   "regel": "<p><b>Bitte oder Verbot?</b> Einmal und mit Ergebnis: <b>vollendet</b> (откро́йте, сплю́ньте).</p><p>Verbot mit <b>не</b>: meist <b>unvollendet</b> (не закрыва́йте, не е́шьте, не бо́йтесь).</p><p>Regelmäßig (immer wieder): unvollendet (чи́стите зу́бы два ра́за в день).</p>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "… рот, пожа́луйста!",
+     "de": "Machen Sie bitte den Mund auf!",
+     "richtig": {
+      "text": "Откро́йте",
+      "erkl": "Einmal, mit Ergebnis: vollendet откры́ть → откро́йте.",
+      "de": "Machen Sie bitte den Mund auf!"
+     },
+     "falsch": [
+      {
+       "text": "Открыва́йте",
+       "de": "öffnen Sie (immer wieder)",
+       "hinweis": "Das wäre regelmäßig oder eine lange Aufforderung. Hier einmal."
+      },
+      {
+       "text": "Откры́ть",
+       "de": "öffnen",
+       "hinweis": "Grundform, keine Bitte."
+      }
+     ]
+    },
+    {
+     "text": "Не … рот!",
+     "de": "Machen Sie den Mund nicht zu!",
+     "richtig": {
+      "text": "закрыва́йте",
+      "erkl": "Verbot: не + unvollendet.",
+      "de": "Machen Sie den Mund nicht zu!"
+     },
+     "falsch": [
+      {
+       "text": "закро́йте",
+       "de": "schließen Sie",
+       "hinweis": "Im Verbot steht der unvollendete Aspekt."
+      },
+      {
+       "text": "закрыва́ть",
+       "de": "schließen",
+       "hinweis": "Das ist die Grundform, keine Bitte."
+      }
+     ]
+    },
+    {
+     "text": "… в плева́тельницу.",
+     "de": "Spucken Sie ins Becken.",
+     "richtig": {
+      "text": "Сплю́ньте",
+      "erkl": "Einmal: сплю́нуть → сплю́ньте.",
+      "de": "Spucken Sie ins Becken."
+     },
+     "falsch": [
+      {
+       "text": "Плева́йте",
+       "de": "spucken Sie (dauernd)",
+       "hinweis": "Einmal reicht: vollendet."
+      },
+      {
+       "text": "Плюнь",
+       "de": "spuck! (du)",
+       "hinweis": "Der Arzt siezt den Erwachsenen."
+      }
+     ],
+     "blick": "plevatelnitsa"
+    },
+    {
+     "text": "Не … два часа́.",
+     "de": "Essen Sie zwei Stunden nichts.",
+     "richtig": {
+      "text": "е́шьте",
+      "erkl": "Verbot: не + unvollendet есть → не е́шьте.",
+      "de": "Essen Sie zwei Stunden nichts."
+     },
+     "falsch": [
+      {
+       "text": "съе́шьте",
+       "de": "essen Sie auf",
+       "hinweis": "Das ist vollendet und heißt aufessen."
+      },
+      {
+       "text": "есть",
+       "de": "essen",
+       "hinweis": "Grundform, keine Bitte."
+      }
+     ],
+     "blick": "chasy"
+    },
+    {
+     "text": "Не …, э́то не бо́льно.",
+     "de": "Keine Angst, das tut nicht weh.",
+     "richtig": {
+      "text": "бо́йтесь",
+      "erkl": "Verbot mit sich-Verb: не бо́йтесь.",
+      "de": "Keine Angst, das tut nicht weh."
+     },
+     "falsch": [
+      {
+       "text": "боя́ться",
+       "de": "Angst haben",
+       "hinweis": "Grundform, keine Bitte."
+      },
+      {
+       "text": "побо́йтесь",
+       "de": "bekommen Sie Angst",
+       "hinweis": "Ein Verbot braucht den unvollendeten Aspekt."
+      }
+     ]
+    },
+    {
+     "text": "… зу́бы два ра́за в день.",
+     "de": "Putzen Sie die Zähne zweimal am Tag.",
+     "richtig": {
+      "text": "Чи́стите",
+      "erkl": "Regelmäßig: unvollendet чи́стить → чи́стите.",
+      "de": "Putzen Sie die Zähne zweimal am Tag."
+     },
+     "falsch": [
+      {
+       "text": "Почи́стите",
+       "de": "Sie werden putzen",
+       "hinweis": "Das ist Zukunft/einmalig."
+      },
+      {
+       "text": "Чи́стить",
+       "de": "putzen",
+       "hinweis": "Grundform."
+      }
+     ],
+     "blick": "shchetka"
+    },
+    {
+     "text": "… язы́к!",
+     "de": "Zeigen Sie die Zunge!",
+     "richtig": {
+      "text": "Покажи́те",
+      "erkl": "Einmal: показа́ть → покажи́те.",
+      "de": "Zeigen Sie die Zunge!"
+     },
+     "falsch": [
+      {
+       "text": "Пока́зывайте",
+       "de": "zeigen Sie (immer)",
+       "hinweis": "Einmal zeigen: vollendet."
+      },
+      {
+       "text": "Пока́жете",
+       "de": "Sie werden zeigen",
+       "hinweis": "Zukunft, keine Bitte."
+      }
+     ],
+     "blick": "yazyk"
+    },
+    {
+     "text": "Не … руко́й!",
+     "de": "Fassen Sie nicht mit der Hand hin!",
+     "richtig": {
+      "text": "тро́гайте",
+      "erkl": "Verbot: не тро́гайте (unvollendet).",
+      "de": "Fassen Sie nicht mit der Hand hin!"
+     },
+     "falsch": [
+      {
+       "text": "тро́ньте",
+       "de": "fassen Sie an",
+       "hinweis": "Im Verbot steht der unvollendete Aspekt."
+      },
+      {
+       "text": "тро́гаете",
+       "de": "Sie fassen an",
+       "hinweis": "Das ist eine Aussage."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vremya",
+   "titel": "Zwei Stunden nichts essen",
+   "zeichen": "⏳",
+   "art": "luecke",
+   "regel": "<p><b>Wie lange?</b> Akkusativ ohne Wort: <b>два часа́</b> нельзя́ есть. <b>Wann?</b> <b>че́рез</b> + Akkusativ (in …), <b>по́сле</b> + Genitiv (nach …), <b>в</b> + Akkusativ (um …).</p><p>Zahlen: 1 час · 2–4 часа́ · 5 часо́в. Häufigkeit: раз в год, два ра́за в день.</p>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "Два … нельзя́ есть.",
+     "de": "Zwei Stunden darf man nicht essen.",
+     "richtig": {
+      "text": "часа́",
+      "erkl": "Nach два steht der Genitiv Einzahl: часа́.",
+      "de": "Zwei Stunden darf man nicht essen."
+     },
+     "falsch": [
+      {
+       "text": "час",
+       "de": "eine Stunde",
+       "hinweis": "Nach два steht не час, sondern часа́."
+      },
+      {
+       "text": "часо́в",
+       "de": "Stunden (nach 5)",
+       "hinweis": "часо́в kommt nach fünf und mehr."
+      }
+     ],
+     "blick": "chasy"
+    },
+    {
+     "text": "… три дня боли́т зуб.",
+     "de": "Seit drei Tagen tut der Zahn weh.",
+     "richtig": {
+      "text": "Уже́",
+      "erkl": "уже́ + Zeitraum: seit … Die Gegenwart steht dabei.",
+      "de": "Seit drei Tagen tut der Zahn weh."
+     },
+     "falsch": [
+      {
+       "text": "Че́рез",
+       "de": "in (drei Tagen)",
+       "hinweis": "че́рез schaut in die Zukunft."
+      },
+      {
+       "text": "По́сле",
+       "de": "nach",
+       "hinweis": "по́сле braucht den Genitiv und ein Ereignis."
+      }
+     ],
+     "blick": "zub"
+    },
+    {
+     "text": "Приди́те … неде́лю.",
+     "de": "Kommen Sie in einer Woche.",
+     "richtig": {
+      "text": "че́рез",
+      "erkl": "че́рез + Akkusativ: in einer Woche.",
+      "de": "Kommen Sie in einer Woche."
+     },
+     "falsch": [
+      {
+       "text": "по́сле",
+       "de": "nach",
+       "hinweis": "по́сле verlangt den Genitiv: по́сле неде́ли."
+      },
+      {
+       "text": "в",
+       "de": "in/um",
+       "hinweis": "в неде́лю heißt „pro Woche“."
+      }
+     ]
+    },
+    {
+     "text": "Приём … три часа́.",
+     "de": "Der Termin ist um drei Uhr.",
+     "richtig": {
+      "text": "в",
+      "erkl": "в + Akkusativ: um wie viel Uhr?",
+      "de": "Der Termin ist um drei Uhr."
+     },
+     "falsch": [
+      {
+       "text": "о",
+       "de": "über",
+       "hinweis": "о heißt „über“ und gibt keine Uhrzeit an. „Um … Uhr“ ist в."
+      },
+      {
+       "text": "че́рез",
+       "de": "in (Stunden)",
+       "hinweis": "Das wäre „in drei Stunden“."
+      }
+     ],
+     "blick": "chasy"
+    },
+    {
+     "text": "Пло́мба … пять лет де́ржится.",
+     "de": "Die Füllung hält schon fünf Jahre.",
+     "richtig": {
+      "text": "уже́",
+      "erkl": "уже́ + Zeitraum: seit fünf Jahren.",
+      "de": "Die Füllung hält schon fünf Jahre."
+     },
+     "falsch": [
+      {
+       "text": "че́рез",
+       "de": "in",
+       "hinweis": "че́рез ist Zukunft."
+      },
+      {
+       "text": "по́сле",
+       "de": "nach",
+       "hinweis": "по́сле braucht ein Ereignis."
+      }
+     ],
+     "blick": "plomba"
+    },
+    {
+     "text": "Раз в … на осмо́тр.",
+     "de": "Einmal im Jahr zur Kontrolle.",
+     "richtig": {
+      "text": "год",
+      "erkl": "раз в год: в + Akkusativ.",
+      "de": "Einmal im Jahr zur Kontrolle."
+     },
+     "falsch": [
+      {
+       "text": "го́да",
+       "de": "Jahres",
+       "hinweis": "Nach в steht hier der Akkusativ, nicht der Genitiv."
+      },
+      {
+       "text": "го́дом",
+       "de": "mit dem Jahr",
+       "hinweis": "Der Instrumental passt nicht: раз в год, Akkusativ."
+      }
+     ]
+    },
+    {
+     "text": "Чи́стите зу́бы … еды́.",
+     "de": "Putzen Sie die Zähne nach dem Essen.",
+     "richtig": {
+      "text": "по́сле",
+      "erkl": "по́сле + Genitiv: nach dem Essen.",
+      "de": "Putzen Sie die Zähne nach dem Essen."
+     },
+     "falsch": [
+      {
+       "text": "че́рез",
+       "de": "in",
+       "hinweis": "че́рез verlangt den Akkusativ."
+      },
+      {
+       "text": "за",
+       "de": "hinter/für",
+       "hinweis": "за еды́ passt nicht."
+      }
+     ]
+    },
+    {
+     "text": "Мину́т … не пе́йте горя́чий чай.",
+     "de": "Etwa dreißig Minuten keinen heißen Tee.",
+     "richtig": {
+      "text": "три́дцать",
+      "erkl": "мину́т три́дцать: Zahl nach dem Wort = ungefähr.",
+      "de": "Etwa dreißig Minuten keinen heißen Tee."
+     },
+     "falsch": [
+      {
+       "text": "три́дцати",
+       "de": "dreißig (Genitiv)",
+       "hinweis": "Hier steht die Grundform."
+      },
+      {
+       "text": "тридца́тая",
+       "de": "die dreißigste",
+       "hinweis": "Das ist die Ordnungszahl."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Zähne und Praxis",
+   "zeichen": "🪥",
+   "art": "paare",
+   "runde": 4,
+   "regel": "<p>Tippe links ein russisches und rechts das passende deutsche Wort an.</p>",
+   "aufgaben": [
+    {
+     "titel": "Am Zahn",
+     "paare": [
+      [
+       "эма́ль",
+       "Zahnschmelz"
+      ],
+      [
+       "ко́рень",
+       "Wurzel"
+      ],
+      [
+       "нерв",
+       "Nerv"
+      ],
+      [
+       "десна́",
+       "Zahnfleisch"
+      ],
+      [
+       "дыра́",
+       "Loch"
+      ]
+     ]
+    },
+    {
+     "titel": "Der Stuhl und die Instrumente",
+     "paare": [
+      [
+       "кре́сло",
+       "Stuhl"
+      ],
+      [
+       "бормаши́на",
+       "Bohrer"
+      ],
+      [
+       "шприц",
+       "Spritze"
+      ],
+      [
+       "зе́ркальце",
+       "Mundspiegel"
+      ],
+      [
+       "ла́мпа",
+       "Lampe"
+      ]
+     ]
+    },
+    {
+     "titel": "Zu Hause",
+     "paare": [
+      [
+       "щётка",
+       "Bürste"
+      ],
+      [
+       "па́ста",
+       "Paste"
+      ],
+      [
+       "нить",
+       "Zahnseide"
+      ],
+      [
+       "пло́мба",
+       "Füllung"
+      ],
+      [
+       "осмо́тр",
+       "Kontrolle"
+      ]
+     ]
+    },
+    {
+     "titel": "Körper und Gesicht",
+     "paare": [
+      [
+       "рот",
+       "Mund"
+      ],
+      [
+       "язы́к",
+       "Zunge"
+      ],
+      [
+       "щека́",
+       "Wange"
+      ],
+      [
+       "губа́",
+       "Lippe"
+      ],
+      [
+       "зуб",
+       "Zahn"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

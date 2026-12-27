@@ -12,6 +12,8 @@ B = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "module", "vo
 os.makedirs(os.path.join(B, "grafik"), exist_ok=True)
 
 modul = {
+  # Vorortzug ab dem Belorussischen Bahnhof zum Schlachtfeld (zurück: Knopf „zum Bahnhof“ in borodino)
+  "nebenan": [{"id": "borodino", "zeichen": "🚆", "ru": "С Белору́сского вокза́ла в Бородино́", "de": "mit dem Vorortzug nach Borodino"}],
   "titel": {"ru": "вокза́л", "de": "Bahnhof"},
   "praeposition": "на",
   "satz_hin": "Я иду́ на вокза́л.",

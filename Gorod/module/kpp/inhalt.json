@@ -1,0 +1,4274 @@
+{
+ "entdecken_hinweis": "Polarnacht vor Seweromorsk. Tippe alles an: Jedes Ding hat einen Namen.",
+ "woerter": [
+  {
+   "id": "shlagbaum",
+   "ru": "шлагба́ум",
+   "de": "die Schranke",
+   "genus": "m",
+   "hotspot": "hs-shlagbaum",
+   "satz": "Шлагба́ум закры́т.",
+   "satz_de": "Die Schranke ist geschlossen.",
+   "hinweis": "шлагба́ум ist männlich: закры́т."
+  },
+  {
+   "id": "budka",
+   "ru": "бу́дка",
+   "de": "das Wachhäuschen",
+   "genus": "f",
+   "hotspot": "hs-budka",
+   "satz": "Часово́й сиди́т в бу́дке.",
+   "satz_de": "Der Posten sitzt im Wachhäuschen.",
+   "hinweis": "в бу́дке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "propusk",
+   "ru": "про́пуск",
+   "de": "der Passierschein",
+   "genus": "m",
+   "hotspot": "hs-propusk",
+   "satz": "Покажи́те ваш про́пуск!",
+   "satz_de": "Zeigen Sie Ihren Passierschein!",
+   "hinweis": "ваш про́пуск – Akkusativ, denn was? Unbelebt: unverändert."
+  },
+  {
+   "id": "vezdekhod",
+   "ru": "вездехо́д",
+   "de": "der Geländewagen",
+   "genus": "m",
+   "hotspot": "hs-vezdekhod",
+   "satz": "Вездехо́д стои́т у шлагба́ума.",
+   "satz_de": "Der Geländewagen steht an der Schranke.",
+   "hinweis": "у шлагба́ума – Genitiv, denn у (bei) verlangt ihn."
+  },
+  {
+   "id": "chasovoy",
+   "ru": "часово́й",
+   "de": "der Wachposten",
+   "genus": "m",
+   "hotspot": "hs-chasovoy",
+   "satz": "Часово́й проверя́ет докуме́нты.",
+   "satz_de": "Der Posten prüft die Papiere.",
+   "hinweis": "часово́й endet wie ein Adjektiv: часово́го, часово́му."
+  },
+  {
+   "id": "sugrob",
+   "ru": "сугро́б",
+   "de": "die Schneewehe",
+   "genus": "m",
+   "hotspot": "hs-sugrob",
+   "satz": "Кот пры́гнул в сугро́б.",
+   "satz_de": "Der Kater sprang in die Schneewehe.",
+   "hinweis": "в сугро́б – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "yolka",
+   "ru": "ёлка",
+   "de": "die Fichte",
+   "genus": "f",
+   "hotspot": "hs-yolka",
+   "satz": "Под ёлкой снег.",
+   "satz_de": "Unter der Fichte liegt Schnee.",
+   "hinweis": "под ёлкой – Instrumental, denn под bei „wo?“: -а → -ой."
+  },
+  {
+   "id": "siyanie",
+   "ru": "поля́рное сия́ние",
+   "de": "das Polarlicht",
+   "genus": "n",
+   "hotspot": "hs-siyanie",
+   "satz": "В не́бе поля́рное сия́ние.",
+   "satz_de": "Am Himmel ist Polarlicht.",
+   "hinweis": "сия́ние ist sächlich: поля́рное."
+  },
+  {
+   "id": "znak",
+   "ru": "знак",
+   "de": "das Verkehrsschild",
+   "genus": "m",
+   "hotspot": "hs-znak",
+   "satz": "На зна́ке напи́сано «Стой!».",
+   "satz_de": "Auf dem Schild steht „Halt!“.",
+   "hinweis": "на зна́ке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "fonar",
+   "ru": "фона́рь",
+   "de": "die Laterne",
+   "genus": "m",
+   "hotspot": "hs-fonar",
+   "satz": "Фона́рь све́тит жёлтым све́том.",
+   "satz_de": "Die Laterne leuchtet gelb.",
+   "hinweis": "фона́рь ist männlich; жёлтым све́том – Instrumental: womit?"
+  },
+  {
+   "id": "zabor",
+   "ru": "забо́р",
+   "de": "der Zaun",
+   "genus": "m",
+   "hotspot": "hs-zabor",
+   "satz": "За забо́ром начина́ется го́род.",
+   "satz_de": "Hinter dem Zaun beginnt die Stadt.",
+   "hinweis": "за забо́ром – Instrumental, denn за bei „wo?“."
+  },
+  {
+   "id": "pechat",
+   "ru": "печа́ть",
+   "de": "der Stempel",
+   "genus": "f",
+   "hotspot": "hs-pechat",
+   "satz": "Часово́й ста́вит печа́ть.",
+   "satz_de": "Der Posten setzt den Stempel.",
+   "hinweis": "печа́ть – weiblich auf -ь: Akkusativ = Nominativ."
+  },
+  {
+   "id": "termometr",
+   "ru": "термо́метр",
+   "de": "das Thermometer",
+   "genus": "m",
+   "hotspot": "hs-termometr",
+   "satz": "Термо́метр пока́зывает ми́нус два́дцать.",
+   "satz_de": "Das Thermometer zeigt minus zwanzig.",
+   "hinweis": "термо́метр ist männlich."
+  },
+  {
+   "id": "sobaka",
+   "ru": "соба́ка",
+   "de": "der Hund",
+   "genus": "f",
+   "hotspot": "hs-sobaka",
+   "satz": "Соба́ка сиди́т у конуры́.",
+   "satz_de": "Der Hund sitzt an der Hütte.",
+   "hinweis": "у конуры́ – Genitiv, denn у (bei) verlangt ihn: конура́ → конуры́."
+  },
+  {
+   "id": "bochka",
+   "ru": "бо́чка",
+   "de": "das Fass",
+   "genus": "f",
+   "hotspot": "hs-bochka",
+   "satz": "В бо́чке гори́т ого́нь.",
+   "satz_de": "Im Fass brennt Feuer.",
+   "hinweis": "в бо́чке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "ushanka",
+   "ru": "уша́нка",
+   "de": "die Fellmütze mit Ohrenklappen",
+   "genus": "f",
+   "hotspot": "hs-ushanka",
+   "satz": "Без уша́нки хо́лодно.",
+   "satz_de": "Ohne Fellmütze ist es kalt.",
+   "hinweis": "без уша́нки – Genitiv, denn без (ohne) verlangt ihn."
+  },
+  {
+   "id": "valenki",
+   "ru": "ва́ленки",
+   "de": "die Filzstiefel",
+   "genus": "pl",
+   "hotspot": "hs-valenki",
+   "satz": "Ва́ленки о́чень тёплые.",
+   "satz_de": "Filzstiefel sind sehr warm.",
+   "hinweis": "ва́ленки – Mehrzahl: тёплые. Ein Stiefel: ва́ленок."
+  },
+  {
+   "id": "rukavitsy",
+   "ru": "рукави́цы",
+   "de": "die Fäustlinge",
+   "genus": "pl",
+   "hotspot": "hs-rukavitsy",
+   "satz": "Наде́ньте рукави́цы!",
+   "satz_de": "Ziehen Sie die Fäustlinge an!",
+   "hinweis": "рукави́цы – Akkusativ, unbelebt: wie Nominativ."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "sneg",
+   "ru": "снег",
+   "de": "der Schnee",
+   "genus": "m",
+   "satz": "Снег бе́лый и мя́гкий.",
+   "satz_de": "Der Schnee ist weiß und weich.",
+   "hinweis": "снег ist männlich: бе́лый."
+  },
+  {
+   "id": "nebo",
+   "ru": "не́бо",
+   "de": "der Himmel",
+   "genus": "n",
+   "satz": "Не́бо тёмное, без со́лнца.",
+   "satz_de": "Der Himmel ist dunkel, ohne Sonne.",
+   "hinweis": "без со́лнца – Genitiv, denn без verlangt ihn."
+  },
+  {
+   "id": "luna",
+   "ru": "луна́",
+   "de": "der Mond",
+   "genus": "f",
+   "satz": "Луна́ све́тит над горо́й.",
+   "satz_de": "Der Mond scheint über dem Berg.",
+   "hinweis": "над горо́й – Instrumental, denn над (über) verlangt ihn."
+  },
+  {
+   "id": "gora",
+   "ru": "гора́",
+   "de": "der Berg",
+   "genus": "f",
+   "satz": "На горе́ мно́го сне́га.",
+   "satz_de": "Auf dem Berg liegt viel Schnee.",
+   "hinweis": "мно́го сне́га – Genitiv, denn nach мно́го."
+  },
+  {
+   "id": "doroga",
+   "ru": "доро́га",
+   "de": "die Straße",
+   "genus": "f",
+   "satz": "Доро́га ведёт в го́род.",
+   "satz_de": "Die Straße führt in die Stadt.",
+   "hinweis": "в го́род – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "sledy",
+   "ru": "следы́",
+   "de": "die Spuren",
+   "genus": "pl",
+   "satz": "На снегу́ следы́ от колёс.",
+   "satz_de": "Im Schnee sind Reifenspuren.",
+   "hinweis": "на снегу́ – Präpositiv, denn wo? Sonderendung -у́."
+  },
+  {
+   "id": "okno",
+   "ru": "око́шко",
+   "de": "das Schiebefenster",
+   "genus": "n",
+   "satz": "Переда́йте про́пуск в око́шко.",
+   "satz_de": "Reichen Sie den Passierschein durch das Fensterchen.",
+   "hinweis": "в око́шко – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Дверь бу́дки откры́та.",
+   "satz_de": "Die Tür des Häuschens ist offen.",
+   "hinweis": "бу́дки – Genitiv, denn wessen Tür?"
+  },
+  {
+   "id": "krysha",
+   "ru": "кры́ша",
+   "de": "das Dach",
+   "genus": "f",
+   "satz": "На кры́ше лежи́т снег.",
+   "satz_de": "Auf dem Dach liegt Schnee.",
+   "hinweis": "на кры́ше – Präpositiv, denn wo?"
+  },
+  {
+   "id": "sneg_na_kryshe",
+   "ru": "сне́жная ша́пка",
+   "de": "die Schneehaube",
+   "genus": "f",
+   "satz": "Сне́жная ша́пка о́чень больша́я.",
+   "satz_de": "Die Schneehaube ist sehr groß.",
+   "hinweis": "ша́пка ist weiblich: сне́жная, больша́я."
+  },
+  {
+   "id": "truba",
+   "ru": "труба́",
+   "de": "das Ofenrohr",
+   "genus": "f",
+   "satz": "Из трубы́ идёт дым.",
+   "satz_de": "Aus dem Rohr kommt Rauch.",
+   "hinweis": "из трубы́ – Genitiv, denn из (aus) verlangt ihn."
+  },
+  {
+   "id": "prilavok",
+   "ru": "прила́вок",
+   "de": "die Ablage am Fenster",
+   "genus": "m",
+   "satz": "На прила́вке лежи́т про́пуск.",
+   "satz_de": "Auf der Ablage liegt der Passierschein.",
+   "hinweis": "на прила́вке – Präpositiv, das о fällt aus: прила́вок → прила́вке."
+  },
+  {
+   "id": "zhurnal",
+   "ru": "журна́л",
+   "de": "das Wachbuch",
+   "genus": "m",
+   "satz": "Часово́й пи́шет в журна́ле.",
+   "satz_de": "Der Posten schreibt ins Buch.",
+   "hinweis": "в журна́ле – Präpositiv, denn wo schreibt er?"
+  },
+  {
+   "id": "stakan",
+   "ru": "стака́н",
+   "de": "das Teeglas",
+   "genus": "m",
+   "satz": "Стака́н с горя́чим ча́ем.",
+   "satz_de": "Ein Glas mit heißem Tee.",
+   "hinweis": "с горя́чим ча́ем – Instrumental, denn с (mit) verlangt ihn."
+  },
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die Lampe",
+   "genus": "f",
+   "satz": "Ла́мпа гори́т в бу́дке.",
+   "satz_de": "Die Lampe brennt im Häuschen.",
+   "hinweis": "в бу́дке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "chainik",
+   "ru": "ча́йник",
+   "de": "der Teekessel",
+   "genus": "m",
+   "satz": "Ча́йник кипи́т.",
+   "satz_de": "Der Kessel kocht.",
+   "hinweis": "ча́йник ist männlich."
+  },
+  {
+   "id": "telefon",
+   "ru": "телефо́н",
+   "de": "das Telefon",
+   "genus": "m",
+   "satz": "Часово́й звони́т по телефо́ну.",
+   "satz_de": "Der Posten ruft an.",
+   "hinweis": "по телефо́ну – Dativ, denn по verlangt ihn."
+  },
+  {
+   "id": "karta",
+   "ru": "схе́ма",
+   "de": "der Lageplan",
+   "genus": "f",
+   "satz": "На схе́ме есть фьорд.",
+   "satz_de": "Auf dem Plan ist ein Fjord.",
+   "hinweis": "на схе́ме – Präpositiv, denn wo?"
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "satz": "Часы́ в бу́дке иду́т.",
+   "satz_de": "Die Uhr im Häuschen geht.",
+   "hinweis": "часы́ steht immer in der Mehrzahl."
+  },
+  {
+   "id": "lopata",
+   "ru": "лопа́та",
+   "de": "die Schneeschaufel",
+   "genus": "f",
+   "satz": "Лопа́той чи́стят снег.",
+   "satz_de": "Mit der Schaufel räumt man Schnee.",
+   "hinweis": "лопа́той – Instrumental, denn womit?"
+  },
+  {
+   "id": "steklo",
+   "ru": "окно́ маши́ны",
+   "de": "das Wagenfenster",
+   "genus": "n",
+   "satz": "Окно́ маши́ны замёрзло.",
+   "satz_de": "Das Wagenfenster ist zugefroren.",
+   "hinweis": "маши́ны – Genitiv, denn wessen Fenster?"
+  },
+  {
+   "id": "koleso",
+   "ru": "колесо́",
+   "de": "das Rad",
+   "genus": "n",
+   "satz": "Колесо́ в снегу́.",
+   "satz_de": "Das Rad steckt im Schnee.",
+   "hinweis": "в снегу́ – Präpositiv, denn wo? Sonderendung -у́."
+  },
+  {
+   "id": "fara",
+   "ru": "фа́ра",
+   "de": "der Scheinwerfer",
+   "genus": "f",
+   "satz": "Фа́ры горя́т.",
+   "satz_de": "Die Scheinwerfer brennen.",
+   "hinweis": "фа́ры – Mehrzahl von фа́ра."
+  },
+  {
+   "id": "nomer_mashiny",
+   "ru": "но́мер маши́ны",
+   "de": "das Kennzeichen",
+   "genus": "m",
+   "satz": "Како́й но́мер маши́ны?",
+   "satz_de": "Welches Kennzeichen hat der Wagen?",
+   "hinweis": "маши́ны – Genitiv, denn wessen Nummer?"
+  },
+  {
+   "id": "kanistra",
+   "ru": "кани́стра",
+   "de": "der Kanister",
+   "genus": "f",
+   "satz": "В кани́стре бензи́н.",
+   "satz_de": "Im Kanister ist Benzin.",
+   "hinweis": "в кани́стре – Präpositiv, denn wo?"
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка",
+   "de": "das Hinweisschild",
+   "genus": "f",
+   "satz": "На табли́чке «КПП».",
+   "satz_de": "Auf dem Schild steht „KPP“.",
+   "hinweis": "на табли́чке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "ukazatel",
+   "ru": "указа́тель",
+   "de": "der Wegweiser",
+   "genus": "m",
+   "satz": "Указа́тель пока́зывает на Северомо́рск.",
+   "satz_de": "Der Wegweiser zeigt nach Seweromorsk.",
+   "hinweis": "на Северомо́рск – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "ogon",
+   "ru": "ого́нь",
+   "de": "das Feuer",
+   "genus": "m",
+   "satz": "Ого́нь тёплый.",
+   "satz_de": "Das Feuer ist warm.",
+   "hinweis": "ого́нь ist männlich; Genitiv: огня́."
+  },
+  {
+   "id": "drova",
+   "ru": "дрова́",
+   "de": "das Brennholz",
+   "genus": "pl",
+   "satz": "Дрова́ лежа́т в снегу́.",
+   "satz_de": "Das Holz liegt im Schnee.",
+   "hinweis": "дрова́ steht nur in der Mehrzahl."
+  },
+  {
+   "id": "skameika",
+   "ru": "скаме́йка",
+   "de": "die Bank",
+   "genus": "f",
+   "satz": "На скаме́йке лежи́т уша́нка.",
+   "satz_de": "Auf der Bank liegt die Mütze.",
+   "hinweis": "на скаме́йке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "termos",
+   "ru": "те́рмос",
+   "de": "die Thermoskanne",
+   "genus": "m",
+   "satz": "В те́рмосе горя́чий чай.",
+   "satz_de": "In der Kanne ist heißer Tee.",
+   "hinweis": "в те́рмосе – Präpositiv, denn wo?"
+  },
+  {
+   "id": "ryukzak",
+   "ru": "рюкза́к",
+   "de": "der Rucksack",
+   "genus": "m",
+   "satz": "В рюкзаке́ паке́т.",
+   "satz_de": "Im Rucksack ist ein Päckchen.",
+   "hinweis": "в рюкзаке́ – Präpositiv, die Betonung wandert ans Ende."
+  },
+  {
+   "id": "konvert",
+   "ru": "конве́рт",
+   "de": "der Umschlag",
+   "genus": "m",
+   "satz": "В конве́рте реце́пт.",
+   "satz_de": "Im Umschlag ist ein Rezept.",
+   "hinweis": "в конве́рте – Präpositiv, denn wo?"
+  },
+  {
+   "id": "kot",
+   "ru": "кот",
+   "de": "der Kater",
+   "genus": "m",
+   "satz": "Кот сиди́т у бу́дки.",
+   "satz_de": "Der Kater sitzt am Häuschen.",
+   "hinweis": "у бу́дки – Genitiv, denn у verlangt ihn."
+  },
+  {
+   "id": "konura",
+   "ru": "конура́",
+   "de": "die Hundehütte",
+   "genus": "f",
+   "satz": "Конура́ стои́т у забо́ра.",
+   "satz_de": "Die Hütte steht am Zaun.",
+   "hinweis": "у забо́ра – Genitiv, denn у verlangt ihn."
+  },
+  {
+   "id": "les",
+   "ru": "лес",
+   "de": "der Wald",
+   "genus": "m",
+   "satz": "За забо́ром лес.",
+   "satz_de": "Hinter dem Zaun ist Wald.",
+   "hinweis": "за забо́ром – Instrumental, denn за bei „wo?“."
+  },
+  {
+   "id": "doma",
+   "ru": "дома́",
+   "de": "die Häuser",
+   "genus": "pl",
+   "satz": "В дома́х гори́т свет.",
+   "satz_de": "In den Häusern brennt Licht.",
+   "hinweis": "в дома́х – Präpositiv Mehrzahl: дом → в дома́х."
+  },
+  {
+   "id": "mayak",
+   "ru": "мая́к",
+   "de": "der Leuchtturm",
+   "genus": "m",
+   "satz": "Мая́к све́тит над мо́рем.",
+   "satz_de": "Der Leuchtturm leuchtet über dem Meer.",
+   "hinweis": "над мо́рем – Instrumental, denn над (über) verlangt ihn."
+  },
+  {
+   "id": "korabl",
+   "ru": "кора́бль",
+   "de": "das Schiff",
+   "genus": "m",
+   "satz": "Кора́бль стои́т на мо́ре.",
+   "satz_de": "Das Schiff liegt auf dem Meer.",
+   "hinweis": "на мо́ре – Präpositiv, denn wo?"
+  },
+  {
+   "id": "more",
+   "ru": "мо́ре",
+   "de": "das Meer",
+   "genus": "n",
+   "satz": "Зимо́й мо́ре тёмное.",
+   "satz_de": "Im Winter ist das Meer dunkel.",
+   "hinweis": "мо́ре ist sächlich: тёмное."
+  },
+  {
+   "id": "serzhant",
+   "ru": "сержа́нт",
+   "de": "der Sergeant, die Sergeantin",
+   "genus": "m",
+   "satz": "Сержа́нт Ли́да всё запи́сывает.",
+   "satz_de": "Sergeantin Lida schreibt alles auf.",
+   "hinweis": "сержа́нт bleibt auch bei einer Frau männlich in der Form; das Verb richtet sich nach der Person."
+  },
+  {
+   "id": "voditel",
+   "ru": "води́тель",
+   "de": "der Fahrer",
+   "genus": "m",
+   "satz": "Води́тель ждёт в маши́не.",
+   "satz_de": "Der Fahrer wartet im Wagen.",
+   "hinweis": "в маши́не – Präpositiv, denn wo?"
+  }
+ ],
+ "raum": {
+  "helligkeit": 4.5,
+  "start": {
+   "x": 5.0,
+   "z": -1.0,
+   "dreh": 0.0,
+   "neig": -0.05
+  },
+  "orte": [
+   {
+    "x": 5.0,
+    "z": -3.9,
+    "dreh": 0.0,
+    "neig": -0.1,
+    "ru": "Шлагба́ум",
+    "de": "Schranke"
+   },
+   {
+    "x": 3.6,
+    "z": -3.3,
+    "dreh": 0.45,
+    "neig": -0.1,
+    "ru": "Бу́дка",
+    "de": "Wachhäuschen"
+   },
+   {
+    "x": 5.0,
+    "z": -3.3,
+    "dreh": -1.5707963267948966,
+    "neig": -0.2,
+    "ru": "Вездехо́д",
+    "de": "Geländewagen"
+   },
+   {
+    "x": 4.5,
+    "z": -2.2,
+    "dreh": 1.2707963267948965,
+    "neig": -0.2,
+    "ru": "Костёр",
+    "de": "Feuertonne"
+   },
+   {
+    "x": 5.0,
+    "z": -7.2,
+    "dreh": 0.0,
+    "neig": 0.0,
+    "ru": "За шлагба́умом",
+    "de": "hinter der Schranke"
+   }
+  ],
+  "figuren": {
+   "chasovoy": {
+    "name": "Часово́й Серёжа",
+    "stimme": "maennlich",
+    "haar": "#5a3a24",
+    "oben": "#4d6340",
+    "hose": "#3b4a32",
+    "x": 4.05,
+    "z": -6.5,
+    "ry": 0.25,
+    "wort": "chasovoy"
+   },
+   "lida": {
+    "name": "Сержа́нт Ли́да",
+    "stimme": "weiblich",
+    "haar": "#8a5a24",
+    "oben": "#3f5a46",
+    "hose": "#2f3a2c",
+    "x": 5.75,
+    "z": -6.55,
+    "ry": -0.25,
+    "wort": "serzhant"
+   },
+   "voditel": {
+    "name": "Води́тель Ва́ня",
+    "stimme": "maennlich",
+    "haar": "#2e2018",
+    "oben": "#8a5a32",
+    "hose": "#2f3a50",
+    "x": 6.15,
+    "z": -1.95,
+    "ry": -1.1,
+    "wort": "voditel"
+   }
+  },
+  "boden": "sneg"
+ },
+ "geschichten": [
+  {
+   "id": "propusk",
+   "ru": "Ваш про́пуск!",
+   "de": "Ihr Passierschein!",
+   "zeichen": "🪪",
+   "thema": "Kontrolle: кто, куда́, отку́да",
+   "hinweis": "Das «Особый пропуск» und die Behörde dahinter sind erfunden – ein Spielzeug für diese Geschichte.",
+   "szenen": [
+    {
+     "ru": "Вы прие́хали на КПП.",
+     "de": "Sie sind am Kontrollposten angekommen.",
+     "ort": {
+      "x": 5.0,
+      "z": -3.4,
+      "auf": {
+       "x": 4.4,
+       "y": 1.2,
+       "z": -6.5
+      }
+     }
+    },
+    {
+     "ru": "Шлагба́ум закры́т.",
+     "de": "Die Schranke ist zu.",
+     "blick": "shlagbaum"
+    },
+    {
+     "ru": "Стой! Кто идёт?",
+     "de": "Halt! Wer da?",
+     "wer": "chasovoy"
+    },
+    {
+     "ru": "Я аге́нт из Москвы́.",
+     "de": "Ich bin ein Agent aus Moskau.",
+     "ort": {
+      "x": 5.0,
+      "z": -3.4,
+      "auf": {
+       "x": 4.4,
+       "y": 1.2,
+       "z": -6.5
+      }
+     }
+    },
+    {
+     "ru": "Покажи́те ваш про́пуск!",
+     "de": "Zeigen Sie Ihren Passierschein!",
+     "wer": "chasovoy"
+    },
+    {
+     "ru": "Вот он, осо́бый про́пуск.",
+     "de": "Hier ist er, der Sonderausweis.",
+     "blick": "propusk"
+    },
+    {
+     "ru": "Хм… Министе́рство Борща́?",
+     "de": "Hm … Ministerium für Borschtsch?",
+     "wer": "chasovoy"
+    },
+    {
+     "ru": "Да, э́то о́чень ва́жно!",
+     "de": "Ja, das ist sehr wichtig!",
+     "ort": {
+      "x": 5.0,
+      "z": -3.4,
+      "auf": {
+       "x": 4.4,
+       "y": 1.2,
+       "z": -6.5
+      }
+     }
+    },
+    {
+     "ru": "Часово́й ста́вит печа́ть.",
+     "de": "Der Posten setzt den Stempel.",
+     "blick": "pechat"
+    },
+    {
+     "ru": "Проезжа́йте, пожа́луйста.",
+     "de": "Fahren Sie bitte durch.",
+     "wer": "chasovoy"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Отку́да аге́нт?",
+     "de": "Woher kommt der Agent?",
+     "richtig": {
+      "ru": "Он из Москвы́.",
+      "de": "Er kommt aus Moskau."
+     },
+     "falsch": [
+      {
+       "ru": "Он из Му́рманска.",
+       "de": "Er kommt aus Murmansk.",
+       "hinweis": "Er ist von weiter her gekommen. Lies den vierten Satz."
+      },
+      {
+       "ru": "Он из Северомо́рска.",
+       "de": "Er kommt aus Seweromorsk.",
+       "hinweis": "Dorthin will er erst."
+      }
+     ]
+    },
+    {
+     "ru": "Что на́до показа́ть?",
+     "de": "Was muss man zeigen?",
+     "richtig": {
+      "ru": "На́до показа́ть про́пуск.",
+      "de": "Man muss den Passierschein zeigen."
+     },
+     "falsch": [
+      {
+       "ru": "На́до показа́ть биле́т.",
+       "de": "Man muss eine Fahrkarte zeigen.",
+       "hinweis": "Die Fahrkarte braucht man im Zug."
+      },
+      {
+       "ru": "На́до показа́ть зуб.",
+       "de": "Man muss einen Zahn zeigen.",
+       "hinweis": "Hier ist nicht der Zahnarzt."
+      }
+     ]
+    },
+    {
+     "ru": "Отку́да э́тот про́пуск?",
+     "de": "Von wem ist dieser Ausweis?",
+     "richtig": {
+      "ru": "Из Министе́рства Борща́.",
+      "de": "Vom Borschtsch-Ministerium."
+     },
+     "falsch": [
+      {
+       "ru": "Из Министе́рства Здоро́вья.",
+       "de": "Vom Gesundheitsministerium.",
+       "hinweis": "Der Posten wundert sich über einen anderen Namen."
+      },
+      {
+       "ru": "Из шко́лы.",
+       "de": "Aus der Schule.",
+       "hinweis": "Die Schule stellt keine Passierscheine aus."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лает часово́й в конце́?",
+     "de": "Was tut der Posten am Ende?",
+     "richtig": {
+      "ru": "Он ста́вит печа́ть.",
+      "de": "Er setzt einen Stempel."
+     },
+     "falsch": [
+      {
+       "ru": "Он звони́т в поли́цию.",
+       "de": "Er ruft die Polizei.",
+       "hinweis": "Die Geschichte endet freundlich."
+      },
+      {
+       "ru": "Он закрыва́ет глаза́.",
+       "de": "Er schließt die Augen.",
+       "hinweis": "Davon steht nichts da."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    5,
+    7,
+    9
+   ]
+  },
+  {
+   "id": "konvert",
+   "ru": "Что в конве́рте?",
+   "de": "Was ist im Umschlag?",
+   "zeichen": "✉️",
+   "thema": "Fragen beantworten: заче́м, что в …",
+   "szenen": [
+    {
+     "ru": "Часово́й смо́трит на рюкза́к.",
+     "de": "Der Posten schaut auf den Rucksack.",
+     "ort": {
+      "x": 4.3,
+      "z": -0.5,
+      "auf": {
+       "x": 6.2,
+       "y": 0.9,
+       "z": -1.7
+      }
+     }
+    },
+    {
+     "ru": "Что у вас в рюкзаке́?",
+     "de": "Was haben Sie im Rucksack?",
+     "wer": "chasovoy"
+    },
+    {
+     "ru": "Бутербро́ды и конве́рт.",
+     "de": "Brote und ein Umschlag.",
+     "ort": {
+      "x": 4.8,
+      "z": -3.0,
+      "auf": {
+       "x": 6.9,
+       "y": 1.0,
+       "z": -2.6
+      }
+     }
+    },
+    {
+     "ru": "Откро́йте конве́рт!",
+     "de": "Öffnen Sie den Umschlag!",
+     "wer": "chasovoy"
+    },
+    {
+     "ru": "В конве́рте реце́пт борща́.",
+     "de": "Im Umschlag ist ein Borschtsch-Rezept.",
+     "blick": "konvert"
+    },
+    {
+     "ru": "Заче́м вам реце́пт?",
+     "de": "Wozu brauchen Sie das Rezept?",
+     "wer": "chasovoy"
+    },
+    {
+     "ru": "Кок на ло́дке потеря́л свой.",
+     "de": "Der Koch auf dem Boot hat seines verloren.",
+     "ort": {
+      "x": 5.0,
+      "z": -3.4,
+      "auf": {
+       "x": 4.4,
+       "y": 1.2,
+       "z": -6.5
+      }
+     }
+    },
+    {
+     "ru": "Э́то действи́тельно беда́!",
+     "de": "Das ist wirklich ein Unglück!",
+     "wer": "chasovoy"
+    },
+    {
+     "ru": "Мо́жно мне ко́пию?",
+     "de": "Darf ich eine Kopie haben?",
+     "wer": "chasovoy"
+    },
+    {
+     "ru": "Аге́нт улыба́ется и говори́т: «Коне́чно».",
+     "de": "Der Agent lächelt und sagt: „Natürlich.“",
+     "ort": {
+      "x": 5.0,
+      "z": -3.4,
+      "auf": {
+       "x": 4.4,
+       "y": 1.2,
+       "z": -6.5
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что в конве́рте?",
+     "de": "Was ist im Umschlag?",
+     "richtig": {
+      "ru": "Там реце́пт борща́.",
+      "de": "Darin ist ein Borschtsch-Rezept."
+     },
+     "falsch": [
+      {
+       "ru": "Там де́ньги.",
+       "de": "Darin ist Geld.",
+       "hinweis": "Geld will hier niemand."
+      },
+      {
+       "ru": "Там ка́рта.",
+       "de": "Darin ist eine Karte.",
+       "hinweis": "Die Karte hängt im Häuschen."
+      }
+     ]
+    },
+    {
+     "ru": "Кто потеря́л реце́пт?",
+     "de": "Wer hat das Rezept verloren?",
+     "richtig": {
+      "ru": "Кок на ло́дке.",
+      "de": "Der Koch auf dem Boot."
+     },
+     "falsch": [
+      {
+       "ru": "Часово́й.",
+       "de": "Der Posten.",
+       "hinweis": "Der Posten will nur eine Kopie."
+      },
+      {
+       "ru": "Води́тель.",
+       "de": "Der Fahrer.",
+       "hinweis": "Der Fahrer wartet im Wagen."
+      }
+     ]
+    },
+    {
+     "ru": "Чего́ хо́чет часово́й?",
+     "de": "Was möchte der Posten?",
+     "richtig": {
+      "ru": "Он хо́чет ко́пию реце́пта.",
+      "de": "Er möchte eine Kopie des Rezepts."
+     },
+     "falsch": [
+      {
+       "ru": "Он хо́чет пое́хать домо́й.",
+       "de": "Er möchte nach Hause fahren.",
+       "hinweis": "Lies den neunten Satz."
+      },
+      {
+       "ru": "Он хо́чет бутербро́д.",
+       "de": "Er möchte ein Brot.",
+       "hinweis": "Die Brote sind im Rucksack, aber er fragt nach etwas anderem."
+      }
+     ]
+    },
+    {
+     "ru": "Где бы́ли бутербро́ды?",
+     "de": "Wo waren die Brote?",
+     "richtig": {
+      "ru": "В рюкзаке́.",
+      "de": "Im Rucksack."
+     },
+     "falsch": [
+      {
+       "ru": "В конве́рте.",
+       "de": "Im Umschlag.",
+       "hinweis": "Im Umschlag ist nur Papier."
+      },
+      {
+       "ru": "В бу́дке.",
+       "de": "Im Häuschen.",
+       "hinweis": "Der Agent hat sie mitgebracht."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    6,
+    7,
+    9
+   ]
+  },
+  {
+   "id": "kot",
+   "ru": "Кот без про́пуска",
+   "de": "Der Kater ohne Ausweis",
+   "zeichen": "🐾",
+   "thema": "нельзя́ / мо́жно und без + Genitiv",
+   "szenen": [
+    {
+     "ru": "У бу́дки сиди́т кот.",
+     "de": "Am Häuschen sitzt ein Kater.",
+     "ort": {
+      "x": 5.0,
+      "z": -3.0,
+      "auf": {
+       "x": 3.7,
+       "y": 0.4,
+       "z": -4.55
+      }
+     }
+    },
+    {
+     "ru": "Он хо́чет пройти́ за шлагба́ум.",
+     "de": "Er will hinter die Schranke.",
+     "ort": {
+      "x": 5.0,
+      "z": -3.0,
+      "auf": {
+       "x": 3.7,
+       "y": 0.4,
+       "z": -4.55
+      }
+     }
+    },
+    {
+     "ru": "Стой, ко́тик! Где твой про́пуск?",
+     "de": "Halt, Katerchen! Wo ist dein Passierschein?",
+     "wer": "chasovoy"
+    },
+    {
+     "ru": "Кот молчи́т и умыва́ется.",
+     "de": "Der Kater schweigt und putzt sich.",
+     "blick": "kot"
+    },
+    {
+     "ru": "Без про́пуска нельзя́.",
+     "de": "Ohne Passierschein geht es nicht.",
+     "wer": "chasovoy"
+    },
+    {
+     "ru": "Води́тель Ва́ня смеётся.",
+     "de": "Fahrer Wanja lacht.",
+     "ort": {
+      "x": 4.6,
+      "z": -1.0,
+      "auf": {
+       "x": 6.3,
+       "y": 1.2,
+       "z": -2.0
+      }
+     }
+    },
+    {
+     "ru": "Э́то Ми́чман, он живёт на ло́дке!",
+     "de": "Das ist Mitschman, er wohnt auf dem Boot!",
+     "wer": "voditel"
+    },
+    {
+     "ru": "Ах так! Тогда́ ему́ ну́жен про́пуск.",
+     "de": "Ach so! Dann braucht er einen Ausweis.",
+     "wer": "chasovoy"
+    },
+    {
+     "ru": "Часово́й ста́вит печа́ть на конве́рт.",
+     "de": "Der Posten stempelt den Umschlag.",
+     "blick": "pechat"
+    },
+    {
+     "ru": "Тепе́рь у кота́ есть свой про́пуск.",
+     "de": "Jetzt hat der Kater seinen eigenen Ausweis.",
+     "ort": {
+      "x": 5.0,
+      "z": -3.0,
+      "auf": {
+       "x": 3.7,
+       "y": 0.4,
+       "z": -4.55
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Где сиди́т кот?",
+     "de": "Wo sitzt der Kater?",
+     "richtig": {
+      "ru": "Он сиди́т у бу́дки.",
+      "de": "Er sitzt am Häuschen."
+     },
+     "falsch": [
+      {
+       "ru": "Он сиди́т на кры́ше.",
+       "de": "Er sitzt auf dem Dach.",
+       "hinweis": "Lies den ersten Satz."
+      },
+      {
+       "ru": "Он сиди́т в вездехо́де.",
+       "de": "Er sitzt im Geländewagen.",
+       "hinweis": "Der Kater wartet draußen."
+      }
+     ]
+    },
+    {
+     "ru": "Что говори́т часово́й снача́ла?",
+     "de": "Was sagt der Posten zuerst?",
+     "richtig": {
+      "ru": "Без про́пуска нельзя́.",
+      "de": "Ohne Ausweis geht es nicht."
+     },
+     "falsch": [
+      {
+       "ru": "Проходи́, дру́жище!",
+       "de": "Komm durch, Kumpel!",
+       "hinweis": "Erst ist er streng."
+      },
+      {
+       "ru": "Ры́бы нет.",
+       "de": "Es gibt keinen Fisch.",
+       "hinweis": "Von Fisch ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Кто тако́й Ми́чман?",
+     "de": "Wer ist Mitschman?",
+     "richtig": {
+      "ru": "Э́то кот с ло́дки.",
+      "de": "Das ist der Kater vom Boot."
+     },
+     "falsch": [
+      {
+       "ru": "Э́то соба́ка.",
+       "de": "Das ist ein Hund.",
+       "hinweis": "Der Hund sitzt an der Hütte, heißt aber nicht so."
+      },
+      {
+       "ru": "Э́то часово́й.",
+       "de": "Das ist der Posten.",
+       "hinweis": "Der Posten heißt Serjoscha."
+      }
+     ]
+    },
+    {
+     "ru": "Что получа́ет кот?",
+     "de": "Was bekommt der Kater?",
+     "richtig": {
+      "ru": "Он получа́ет свой про́пуск.",
+      "de": "Er bekommt seinen eigenen Ausweis."
+     },
+     "falsch": [
+      {
+       "ru": "Он получа́ет кни́гу.",
+       "de": "Er bekommt ein Buch.",
+       "hinweis": "Was bekommt man von einem Posten?"
+      },
+      {
+       "ru": "Он получа́ет уша́нку.",
+       "de": "Er bekommt eine Mütze.",
+       "hinweis": "Die Mütze liegt auf der Bank und bleibt dort."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    5,
+    7,
+    10
+   ]
+  },
+  {
+   "id": "siyanie",
+   "ru": "Поля́рное сия́ние",
+   "de": "Das Polarlicht",
+   "zeichen": "🌌",
+   "thema": "Erklären: потому́ что, когда́",
+   "hinweis": "Polarlicht entsteht, wenn Teilchen von der Sonne auf die oberen Luftschichten treffen. Grün ist die häufigste Farbe.",
+   "quellen": [
+    [
+     "Aurora (Polarlicht)",
+     "https://en.wikipedia.org/wiki/Aurora"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "«Посмотри́те на не́бо!» – говори́т Ва́ня.",
+     "de": "„Schauen Sie in den Himmel!“, sagt Wanja.",
+     "ort": {
+      "x": 5.0,
+      "z": -2.0,
+      "auf": {
+       "x": 5.0,
+       "y": 4.6,
+       "z": -12.0
+      }
+     }
+    },
+    {
+     "ru": "Како́е краси́вое сия́ние!",
+     "de": "Was für ein schönes Polarlicht!",
+     "ort": {
+      "x": 5.0,
+      "z": -2.0,
+      "auf": {
+       "x": 5.0,
+       "y": 4.6,
+       "z": -12.0
+      }
+     }
+    },
+    {
+     "ru": "Зелёные по́лосы танцу́ют.",
+     "de": "Grüne Streifen tanzen.",
+     "ort": {
+      "x": 5.0,
+      "z": -2.0,
+      "auf": {
+       "x": 5.0,
+       "y": 4.6,
+       "z": -12.0
+      }
+     }
+    },
+    {
+     "ru": "Иногда́ быва́ют и фиоле́товые.",
+     "de": "Manchmal gibt es auch violette.",
+     "ort": {
+      "x": 5.0,
+      "z": -2.0,
+      "auf": {
+       "x": 5.0,
+       "y": 4.6,
+       "z": -12.0
+      }
+     }
+    },
+    {
+     "ru": "Из-за чего́ оно́ све́тится?",
+     "de": "Wovon leuchtet es?",
+     "wer": "voditel",
+     "ort": {
+      "x": 4.6,
+      "z": -1.0,
+      "auf": {
+       "x": 6.3,
+       "y": 1.2,
+       "z": -2.0
+      }
+     }
+    },
+    {
+     "ru": "Ча́стицы от Со́лнца летя́т к Земле́.",
+     "de": "Teilchen von der Sonne fliegen zur Erde.",
+     "ort": {
+      "x": 5.0,
+      "z": -2.0,
+      "auf": {
+       "x": 5.0,
+       "y": 4.6,
+       "z": -12.0
+      }
+     }
+    },
+    {
+     "ru": "Они́ ударя́ются о во́здух.",
+     "de": "Sie stoßen auf die Luft.",
+     "ort": {
+      "x": 5.0,
+      "z": -2.0,
+      "auf": {
+       "x": 5.0,
+       "y": 4.6,
+       "z": -12.0
+      }
+     }
+    },
+    {
+     "ru": "И во́здух начина́ет свети́ться.",
+     "de": "Und die Luft beginnt zu leuchten.",
+     "ort": {
+      "x": 5.0,
+      "z": -2.0,
+      "auf": {
+       "x": 5.0,
+       "y": 4.6,
+       "z": -12.0
+      }
+     }
+    },
+    {
+     "ru": "Лу́чше всего́ ви́дно в тёмную ночь.",
+     "de": "Am besten sieht man es in einer dunklen Nacht.",
+     "ort": {
+      "x": 5.0,
+      "z": -2.0,
+      "auf": {
+       "x": 5.0,
+       "y": 4.6,
+       "z": -12.0
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Како́го цве́та сия́ние ча́ще всего́?",
+     "de": "Welche Farbe hat das Polarlicht meistens?",
+     "richtig": {
+      "ru": "Зелёного цве́та.",
+      "de": "Grün."
+     },
+     "falsch": [
+      {
+       "ru": "Кра́сного цве́та.",
+       "de": "Rot.",
+       "hinweis": "Im dritten Satz steht eine andere Farbe."
+      },
+      {
+       "ru": "Бе́лого цве́та.",
+       "de": "Weiß.",
+       "hinweis": "Weiß ist hier der Schnee."
+      }
+     ]
+    },
+    {
+     "ru": "Отку́да ча́стицы?",
+     "de": "Woher kommen die Teilchen?",
+     "richtig": {
+      "ru": "Они́ летя́т от Со́лнца.",
+      "de": "Sie kommen von der Sonne."
+     },
+     "falsch": [
+      {
+       "ru": "Они́ летя́т из мо́ря.",
+       "de": "Sie kommen aus dem Meer.",
+       "hinweis": "Lies den sechsten Satz."
+      },
+      {
+       "ru": "Они́ летя́т из сне́га.",
+       "de": "Sie kommen aus dem Schnee.",
+       "hinweis": "Der Schnee liegt nur am Boden."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ лу́чше всего́ ви́дно сия́ние?",
+     "de": "Wann sieht man es am besten?",
+     "richtig": {
+      "ru": "В тёмную ночь.",
+      "de": "In einer dunklen Nacht."
+     },
+     "falsch": [
+      {
+       "ru": "Со́лнечным днём.",
+       "de": "An einem sonnigen Tag.",
+       "hinweis": "Am Tag überstrahlt die Sonne alles."
+      },
+      {
+       "ru": "В тума́н.",
+       "de": "Bei Nebel.",
+       "hinweis": "Nebel verdeckt den Himmel."
+      }
+     ]
+    },
+    {
+     "ru": "Что начина́ет свети́ться?",
+     "de": "Was beginnt zu leuchten?",
+     "richtig": {
+      "ru": "Во́здух.",
+      "de": "Die Luft."
+     },
+     "falsch": [
+      {
+       "ru": "Снег.",
+       "de": "Der Schnee.",
+       "hinweis": "Lies den achten Satz."
+      },
+      {
+       "ru": "Мо́ре.",
+       "de": "Das Meer.",
+       "hinweis": "Das Meer leuchtet nicht."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "moroz",
+   "ru": "Моро́з!",
+   "de": "Frost!",
+   "zeichen": "❄️",
+   "thema": "Warm anziehen: Наде́ньте …, без … хо́лодно",
+   "szenen": [
+    {
+     "ru": "Термо́метр пока́зывает ми́нус два́дцать.",
+     "de": "Das Thermometer zeigt minus zwanzig.",
+     "blick": "termometr"
+    },
+    {
+     "ru": "Ох, как хо́лодно!",
+     "de": "Oh, wie kalt!",
+     "ort": {
+      "x": 4.8,
+      "z": -3.0,
+      "auf": {
+       "x": 6.9,
+       "y": 1.0,
+       "z": -2.6
+      }
+     }
+    },
+    {
+     "ru": "Наде́ньте уша́нку!",
+     "de": "Setzen Sie die Fellmütze auf!",
+     "wer": "chasovoy",
+     "ort": {
+      "x": 5.0,
+      "z": -3.4,
+      "auf": {
+       "x": 4.4,
+       "y": 1.2,
+       "z": -6.5
+      }
+     }
+    },
+    {
+     "ru": "Вот она́, на скаме́йке.",
+     "de": "Hier ist sie, auf der Bank.",
+     "blick": "ushanka"
+    },
+    {
+     "ru": "А на но́ги что?",
+     "de": "Und was an die Füße?",
+     "ort": {
+      "x": 5.0,
+      "z": -3.4,
+      "auf": {
+       "x": 4.4,
+       "y": 1.2,
+       "z": -6.5
+      }
+     }
+    },
+    {
+     "ru": "Возьми́те ва́ленки.",
+     "de": "Nehmen Sie die Filzstiefel.",
+     "wer": "chasovoy",
+     "ort": {
+      "x": 5.0,
+      "z": -3.4,
+      "auf": {
+       "x": 4.4,
+       "y": 1.2,
+       "z": -6.5
+      }
+     }
+    },
+    {
+     "ru": "Ру́ки замёрзли!",
+     "de": "Die Hände sind eiskalt!",
+     "ort": {
+      "x": 5.0,
+      "z": -3.4,
+      "auf": {
+       "x": 4.4,
+       "y": 1.2,
+       "z": -6.5
+      }
+     }
+    },
+    {
+     "ru": "Рукави́цы вися́т у две́ри.",
+     "de": "Die Fäustlinge hängen neben der Tür.",
+     "blick": "rukavitsy"
+    },
+    {
+     "ru": "Тепе́рь мне тепло́.",
+     "de": "Jetzt ist mir warm.",
+     "ort": {
+      "x": 5.0,
+      "z": -3.4,
+      "auf": {
+       "x": 4.4,
+       "y": 1.2,
+       "z": -6.5
+      }
+     }
+    },
+    {
+     "ru": "Вот молоде́ц! Пе́йте чай.",
+     "de": "Sehr gut! Trinken Sie einen Tee.",
+     "wer": "chasovoy"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Ско́лько гра́дусов?",
+     "de": "Wie viel Grad?",
+     "richtig": {
+      "ru": "Ми́нус два́дцать.",
+      "de": "Minus zwanzig."
+     },
+     "falsch": [
+      {
+       "ru": "Ми́нус два.",
+       "de": "Minus zwei.",
+       "hinweis": "Das wäre mild. Lies den ersten Satz."
+      },
+      {
+       "ru": "Плюс два́дцать.",
+       "de": "Plus zwanzig.",
+       "hinweis": "Ein Sommertag im Winter? Nein."
+      }
+     ]
+    },
+    {
+     "ru": "Что на но́ги?",
+     "de": "Was gehört an die Füße?",
+     "richtig": {
+      "ru": "Ва́ленки.",
+      "de": "Filzstiefel."
+     },
+     "falsch": [
+      {
+       "ru": "Уша́нка.",
+       "de": "Die Fellmütze.",
+       "hinweis": "Die Mütze gehört auf den Kopf."
+      },
+      {
+       "ru": "Рукави́цы.",
+       "de": "Die Fäustlinge.",
+       "hinweis": "Fäustlinge gehören an die Hände."
+      }
+     ]
+    },
+    {
+     "ru": "Где вися́т рукави́цы?",
+     "de": "Wo hängen die Fäustlinge?",
+     "richtig": {
+      "ru": "Они́ вися́т у две́ри.",
+      "de": "Sie hängen neben der Tür."
+     },
+     "falsch": [
+      {
+       "ru": "Они́ лежа́т на скаме́йке.",
+       "de": "Sie liegen auf der Bank.",
+       "hinweis": "Auf der Bank liegt die Mütze."
+      },
+      {
+       "ru": "Они́ в конве́рте.",
+       "de": "Sie sind im Umschlag.",
+       "hinweis": "Im Umschlag ist das Rezept."
+      }
+     ]
+    },
+    {
+     "ru": "Что предлага́ет часово́й в конце́?",
+     "de": "Was bietet der Posten am Ende an?",
+     "richtig": {
+      "ru": "Он предлага́ет чай.",
+      "de": "Er bietet Tee an."
+     },
+     "falsch": [
+      {
+       "ru": "Он предлага́ет сок.",
+       "de": "Er bietet Saft an.",
+       "hinweis": "Bei Frost trinkt man etwas Heißes."
+      },
+      {
+       "ru": "Он предлага́ет молоко́.",
+       "de": "Er bietet Milch an.",
+       "hinweis": "Lies den letzten Satz."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    6,
+    8,
+    10
+   ]
+  },
+  {
+   "id": "gorod",
+   "ru": "Закры́тый го́род",
+   "de": "Die geschlossene Stadt",
+   "zeichen": "🏙️",
+   "thema": "Wo liegt die Stadt? на се́веро-восто́к от …",
+   "hinweis": "Seweromorsk ist eine geschlossene Stadt: Ohne Erlaubnis darf man nicht hinein. Fristen und Verfahren ändern sich, deshalb nennt das Spiel keine.",
+   "quellen": [
+    [
+     "Severomorsk",
+     "https://en.wikipedia.org/wiki/Severomorsk"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Северомо́рск стои́т на берегу́ фьо́рда.",
+     "de": "Seweromorsk liegt am Ufer des Fjords.",
+     "blick": "more"
+    },
+    {
+     "ru": "Он на се́веро-восто́ке от Му́рманска.",
+     "de": "Die Stadt liegt nordöstlich von Murmansk.",
+     "blick": "ukazatel"
+    },
+    {
+     "ru": "От Му́рманска до него́ киломе́тров два́дцать пять.",
+     "de": "Von Murmansk sind es etwa 25 Kilometer.",
+     "blick": "ukazatel"
+    },
+    {
+     "ru": "Э́то гла́вная ба́за Се́верного фло́та.",
+     "de": "Es ist der Hauptstützpunkt der Nordflotte.",
+     "blick": "korabl"
+    },
+    {
+     "ru": "Го́род закры́тый.",
+     "de": "Die Stadt ist geschlossen.",
+     "ort": {
+      "x": 5.0,
+      "z": -3.4,
+      "auf": {
+       "x": 4.4,
+       "y": 1.2,
+       "z": -6.5
+      }
+     }
+    },
+    {
+     "ru": "Без про́пуска туда́ не пуска́ют.",
+     "de": "Ohne Passierschein lässt man niemanden hinein.",
+     "wer": "chasovoy"
+    },
+    {
+     "ru": "У жи́телей есть свои́ пропуска́.",
+     "de": "Die Einwohner haben ihre eigenen Passierscheine.",
+     "ort": {
+      "x": 5.0,
+      "z": -3.4,
+      "auf": {
+       "x": 4.4,
+       "y": 1.2,
+       "z": -6.5
+      }
+     }
+    },
+    {
+     "ru": "Тури́сты приезжа́ют с гру́ппой.",
+     "de": "Touristen kommen mit einer Gruppe.",
+     "blick": "vezdekhod"
+    },
+    {
+     "ru": "И смо́трят ло́дку К-21.",
+     "de": "Und sie besichtigen das Boot K-21.",
+     "blick": "korabl"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Где стои́т Северомо́рск?",
+     "de": "Wo liegt Seweromorsk?",
+     "richtig": {
+      "ru": "На се́веро-восто́ке от Му́рманска.",
+      "de": "Nordöstlich von Murmansk."
+     },
+     "falsch": [
+      {
+       "ru": "На ю́ге от Москвы́.",
+       "de": "Südlich von Moskau.",
+       "hinweis": "Moskau liegt weit im Süden. Lies den zweiten Satz."
+      },
+      {
+       "ru": "Ря́дом с Петербу́ргом.",
+       "de": "Neben Petersburg.",
+       "hinweis": "Petersburg ist nicht in der Geschichte."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько киломе́тров от Му́рманска?",
+     "de": "Wie viele Kilometer sind es von Murmansk?",
+     "richtig": {
+      "ru": "О́коло двадцати́ пяти́.",
+      "de": "Etwa fünfundzwanzig."
+     },
+     "falsch": [
+      {
+       "ru": "О́коло двухсо́т.",
+       "de": "Etwa zweihundert.",
+       "hinweis": "So weit ist es nicht."
+      },
+      {
+       "ru": "О́коло двух.",
+       "de": "Etwa zwei.",
+       "hinweis": "Lies den dritten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Что ну́жно, что́бы въе́хать?",
+     "de": "Was braucht man, um hineinzukommen?",
+     "richtig": {
+      "ru": "Ну́жен про́пуск.",
+      "de": "Man braucht einen Passierschein."
+     },
+     "falsch": [
+      {
+       "ru": "Ну́жен биле́т в теа́тр.",
+       "de": "Man braucht eine Theaterkarte.",
+       "hinweis": "Es geht um die Einreise in eine geschlossene Stadt."
+      },
+      {
+       "ru": "Ну́жна рыба́цкая у́дочка.",
+       "de": "Man braucht eine Angel.",
+       "hinweis": "Angeln hilft hier nicht."
+      }
+     ]
+    },
+    {
+     "ru": "Что смо́трят тури́сты?",
+     "de": "Was besichtigen die Touristen?",
+     "richtig": {
+      "ru": "Они́ смо́трят ло́дку К-21.",
+      "de": "Sie sehen sich das Boot K-21 an."
+     },
+     "falsch": [
+      {
+       "ru": "Они́ смо́трят раке́ту.",
+       "de": "Sie sehen sich eine Rakete an.",
+       "hinweis": "Lies den letzten Satz."
+      },
+      {
+       "ru": "Они́ смо́трят самолёты.",
+       "de": "Sie sehen sich Flugzeuge an.",
+       "hinweis": "Vom Fliegen ist nicht die Rede."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    2,
+    5,
+    6,
+    9
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-shlagbaum": {
+    "ru": "шлагба́ум",
+    "de": "die Schranke"
+   },
+   "ziel-u-propusk": {
+    "ru": "про́пуск",
+    "de": "der Passierschein"
+   },
+   "ziel-u-vezdekhod": {
+    "ru": "вездехо́д",
+    "de": "der Geländewagen"
+   },
+   "ziel-u-siyanie": {
+    "ru": "поля́рное сия́ние",
+    "de": "das Polarlicht"
+   },
+   "ziel-u-fonar": {
+    "ru": "фона́рь",
+    "de": "die Laterne"
+   },
+   "ziel-u-zabor": {
+    "ru": "забо́р",
+    "de": "der Zaun"
+   },
+   "ziel-u-pechat": {
+    "ru": "печа́ть",
+    "de": "der Stempel"
+   },
+   "ziel-u-termometr": {
+    "ru": "термо́метр",
+    "de": "das Thermometer"
+   },
+   "ziel-u-sobaka": {
+    "ru": "соба́ка",
+    "de": "der Hund"
+   },
+   "ziel-u-bochka": {
+    "ru": "бо́чка",
+    "de": "das Fass"
+   },
+   "ziel-u-ushanka": {
+    "ru": "уша́нка",
+    "de": "die Fellmütze mit Ohrenklappen"
+   },
+   "ziel-u-valenki": {
+    "ru": "ва́ленки",
+    "de": "die Filzstiefel"
+   },
+   "ziel-u-rukavitsy": {
+    "ru": "рукави́цы",
+    "de": "die Fäustlinge"
+   },
+   "ziel-u-luna": {
+    "ru": "луна́",
+    "de": "der Mond"
+   },
+   "ziel-u-zhurnal": {
+    "ru": "журна́л",
+    "de": "das Wachbuch"
+   },
+   "ziel-u-stakan": {
+    "ru": "стака́н",
+    "de": "das Teeglas"
+   },
+   "ziel-u-chainik": {
+    "ru": "ча́йник",
+    "de": "der Teekessel"
+   },
+   "ziel-u-chasy": {
+    "ru": "часы́",
+    "de": "die Uhr"
+   },
+   "ziel-u-lopata": {
+    "ru": "лопа́та",
+    "de": "die Schneeschaufel"
+   },
+   "ziel-u-kanistra": {
+    "ru": "кани́стра",
+    "de": "der Kanister"
+   },
+   "ziel-u-drova": {
+    "ru": "дрова́",
+    "de": "das Brennholz"
+   },
+   "ziel-u-termos": {
+    "ru": "те́рмос",
+    "de": "die Thermoskanne"
+   },
+   "ziel-u-konvert": {
+    "ru": "конве́рт",
+    "de": "der Umschlag"
+   },
+   "ziel-u-kot": {
+    "ru": "кот",
+    "de": "der Kater"
+   }
+  },
+  "zadaniya": {
+   "titel": "Am Kontrollposten",
+   "text": "Der Posten und der Fahrer bitten dich um etwas. Hör zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "kpp01",
+     "ru": "Покажи́те ваш про́пуск!",
+     "de": "Zeigen Sie Ihren Passierschein!",
+     "ziel": "ziel-u-propusk",
+     "hinweis": "про́пуск – der rote Ausweis auf der Ablage.",
+     "falsch": {
+      "ziel-u-zhurnal": "Das ist das Wachbuch. Der Ausweis ist rot."
+     },
+     "danach": {
+      "ru": "Всё в поря́дке!",
+      "de": "Alles in Ordnung!"
+     }
+    },
+    {
+     "id": "kpp02",
+     "ru": "Поста́вьте печа́ть!",
+     "de": "Setzen Sie den Stempel!",
+     "ziel": "ziel-u-pechat",
+     "hinweis": "Aus Holz, auf der Ablage.",
+     "falsch": {
+      "ziel-u-stakan": "Das ist das Teeglas. Die печа́ть ist ein Holzstempel."
+     },
+     "danach": {
+      "ru": "Гото́во!",
+      "de": "Fertig!"
+     }
+    },
+    {
+     "id": "kpp03",
+     "ru": "Подними́те шлагба́ум!",
+     "de": "Öffnen Sie die Schranke!",
+     "ziel": "ziel-u-shlagbaum",
+     "hinweis": "Der rot-weiße Balken.",
+     "falsch": {
+      "ziel-u-zabor": "Das ist der Zaun. Die Schranke ist rot-weiß."
+     },
+     "danach": {
+      "ru": "Шлагба́ум поднима́ется.",
+      "de": "Die Schranke geht hoch."
+     }
+    },
+    {
+     "id": "kpp04",
+     "ru": "Откро́йте конве́рт!",
+     "de": "Öffnen Sie den Umschlag!",
+     "ziel": "ziel-u-konvert",
+     "hinweis": "Er liegt auf dem Rucksack.",
+     "falsch": {
+      "ziel-u-propusk": "Das ist der Ausweis. Der Umschlag liegt beim Wagen."
+     },
+     "danach": {
+      "ru": "Там реце́пт борща́!",
+      "de": "Darin ist das Borschtsch-Rezept!"
+     }
+    },
+    {
+     "id": "kpp05",
+     "ru": "Наде́ньте уша́нку!",
+     "de": "Setzen Sie die Fellmütze auf!",
+     "ziel": "ziel-u-ushanka",
+     "hinweis": "Auf der Bank.",
+     "falsch": {
+      "ziel-u-rukavitsy": "Das sind die Fäustlinge. Die Mütze liegt auf der Bank."
+     },
+     "danach": {
+      "ru": "Тепе́рь тепло́!",
+      "de": "Jetzt ist es warm!"
+     }
+    },
+    {
+     "id": "kpp06",
+     "ru": "Возьми́те ва́ленки.",
+     "de": "Nehmen Sie die Filzstiefel.",
+     "ziel": "ziel-u-valenki",
+     "hinweis": "Grau, neben der Tür.",
+     "falsch": {
+      "ziel-u-ushanka": "Das ist die Mütze. Die Filzstiefel sind grau."
+     },
+     "danach": {
+      "ru": "Но́ги не замёрзнут.",
+      "de": "Die Füße frieren nicht."
+     }
+    },
+    {
+     "id": "kpp07",
+     "ru": "Наде́ньте рукави́цы.",
+     "de": "Ziehen Sie die Fäustlinge an.",
+     "ziel": "ziel-u-rukavitsy",
+     "hinweis": "Sie hängen neben der Tür des Häuschens.",
+     "falsch": {
+      "ziel-u-valenki": "Die Filzstiefel sind für die Füße."
+     },
+     "danach": {
+      "ru": "Ру́ки в тепле́.",
+      "de": "Die Hände haben es warm."
+     }
+    },
+    {
+     "id": "kpp08",
+     "ru": "Нале́йте ча́ю из те́рмоса.",
+     "de": "Gießen Sie Tee aus der Thermoskanne ein.",
+     "ziel": "ziel-u-termos",
+     "hinweis": "Blau, auf der Bank.",
+     "falsch": {
+      "ziel-u-chainik": "Der Kessel steht im Häuschen. Die Thermoskanne liegt draußen."
+     },
+     "danach": {
+      "ru": "Спаси́бо, горячо́!",
+      "de": "Danke, schön heiß!"
+     }
+    },
+    {
+     "id": "kpp09",
+     "ru": "Погре́йтесь у бо́чки.",
+     "de": "Wärmen Sie sich am Fass.",
+     "ziel": "ziel-u-bochka",
+     "hinweis": "Darin brennt ein Feuer.",
+     "falsch": {
+      "ziel-u-fonar": "Die Laterne gibt Licht, aber keine Wärme."
+     },
+     "danach": {
+      "ru": "А-а, тепло́!",
+      "de": "Ah, warm!"
+     }
+    },
+    {
+     "id": "kpp10",
+     "ru": "Накорми́те соба́ку!",
+     "de": "Füttern Sie den Hund!",
+     "ziel": "ziel-u-sobaka",
+     "hinweis": "Grau, vor der Hütte.",
+     "falsch": {
+      "ziel-u-kot": "Das ist der Kater. Der Hund sitzt bei der Hütte."
+     },
+     "danach": {
+      "ru": "Гав!",
+      "de": "Wau!"
+     }
+    },
+    {
+     "id": "kpp11",
+     "ru": "Погла́дьте кота́.",
+     "de": "Streicheln Sie den Kater.",
+     "ziel": "ziel-u-kot",
+     "hinweis": "кота́ – Akkusativ, denn wen?",
+     "falsch": {
+      "ziel-u-sobaka": "Das ist der Hund. Der Kater ist rot."
+     },
+     "danach": {
+      "ru": "Мур-мур!",
+      "de": "Schnurr!"
+     }
+    },
+    {
+     "id": "kpp12",
+     "ru": "Возьми́те лопа́ту.",
+     "de": "Nehmen Sie die Schaufel.",
+     "ziel": "ziel-u-lopata",
+     "hinweis": "Sie lehnt am Häuschen.",
+     "falsch": {
+      "ziel-u-drova": "Das ist Holz. Die Schaufel hat einen Stiel."
+     },
+     "danach": {
+      "ru": "Чи́стим доро́гу!",
+      "de": "Wir räumen die Straße!"
+     }
+    },
+    {
+     "id": "kpp13",
+     "ru": "Прове́рьте термо́метр.",
+     "de": "Lesen Sie das Thermometer ab.",
+     "ziel": "ziel-u-termometr",
+     "hinweis": "An der Wand des Häuschens.",
+     "falsch": {
+      "ziel-u-chasy": "Die Uhr zeigt die Zeit, nicht die Kälte."
+     },
+     "danach": {
+      "ru": "Ми́нус два́дцать!",
+      "de": "Minus zwanzig!"
+     }
+    },
+    {
+     "id": "kpp14",
+     "ru": "Осмотри́те вездехо́д.",
+     "de": "Schauen Sie sich den Geländewagen an.",
+     "ziel": "ziel-u-vezdekhod",
+     "hinweis": "Der grüne Wagen rechts.",
+     "falsch": {
+      "ziel-u-kanistra": "Das ist der Kanister am Wagen."
+     },
+     "danach": {
+      "ru": "Всё в поря́дке.",
+      "de": "Alles in Ordnung."
+     }
+    },
+    {
+     "id": "kpp15",
+     "ru": "Посмотри́те на сия́ние!",
+     "de": "Schauen Sie sich das Polarlicht an!",
+     "ziel": "ziel-u-siyanie",
+     "hinweis": "Ganz oben am Himmel.",
+     "falsch": {
+      "ziel-u-luna": "Das ist der Mond. Das Polarlicht leuchtet grün."
+     },
+     "danach": {
+      "ru": "Краси́во, пра́вда?",
+      "de": "Schön, nicht wahr?"
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "kontrolle",
+   "titel": "Ваш про́пуск! – Ihr Passierschein",
+   "zeichen": "🪪",
+   "art": "luecke",
+   "regel": "<p><b>Fragen am Kontrollposten:</b> <b>Кто вы?</b> · <b>Отку́да?</b> (из + Genitiv) · <b>Куда́?</b> (в + Akkusativ) · <b>К кому́?</b> (к + Dativ) · <b>С кем?</b> (с + Instrumental).</p><table><tr><th>Frage</th><th>Fall</th><th>Beispiel</th></tr><tr><td>отку́да</td><td>Genitiv</td><td><b>из Москвы́</b></td></tr><tr><td>куда́</td><td>Akkusativ</td><td><b>в Му́рманск</b></td></tr><tr><td>к кому́</td><td>Dativ</td><td><b>к ко́ку</b></td></tr><tr><td>с кем</td><td>Instrumental</td><td><b>с води́телем</b></td></tr></table>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "Я из …",
+     "de": "Ich komme aus Moskau.",
+     "richtig": {
+      "text": "Москвы́",
+      "erkl": "из + Genitiv: Москва́ → Москвы́.",
+      "de": "Ich komme aus Moskau."
+     },
+     "falsch": [
+      {
+       "text": "Москву́",
+       "de": "nach Moskau (Akkusativ)",
+       "hinweis": "из verlangt den Genitiv."
+      },
+      {
+       "text": "Москве́",
+       "de": "in Moskau (Präpositiv)",
+       "hinweis": "Nach из steht der Genitiv."
+      }
+     ]
+    },
+    {
+     "text": "Я е́ду в …",
+     "de": "Ich fahre nach Murmansk.",
+     "richtig": {
+      "text": "Му́рманск",
+      "erkl": "Wohin? Akkusativ, männlich unbelebt: unverändert.",
+      "de": "Ich fahre nach Murmansk."
+     },
+     "falsch": [
+      {
+       "text": "Му́рманске",
+       "de": "in Murmansk",
+       "hinweis": "Das ist „wo?“. Hier ist die Frage „wohin?“."
+      },
+      {
+       "text": "Му́рманска",
+       "de": "Murmansks (Genitiv)",
+       "hinweis": "в + Akkusativ: unverändert."
+      }
+     ]
+    },
+    {
+     "text": "Я е́ду к …",
+     "de": "Ich fahre zum Koch.",
+     "richtig": {
+      "text": "ко́ку",
+      "erkl": "к + Dativ: кок → ко́ку.",
+      "de": "Ich fahre zum Koch."
+     },
+     "falsch": [
+      {
+       "text": "ко́ка",
+       "de": "den Koch (Akkusativ)",
+       "hinweis": "к verlangt den Dativ."
+      },
+      {
+       "text": "ко́ком",
+       "de": "mit dem Koch",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ]
+    },
+    {
+     "text": "Я с …",
+     "de": "Ich bin mit dem Fahrer.",
+     "richtig": {
+      "text": "води́телем",
+      "erkl": "с + Instrumental: води́тель → води́телем.",
+      "de": "Ich bin mit dem Fahrer."
+     },
+     "falsch": [
+      {
+       "text": "води́теля",
+       "de": "des Fahrers",
+       "hinweis": "с „mit“ verlangt den Instrumental."
+      },
+      {
+       "text": "води́телю",
+       "de": "dem Fahrer",
+       "hinweis": "Dativ passt nach к, nicht nach с."
+      }
+     ]
+    },
+    {
+     "text": "Без … нельзя́.",
+     "de": "Ohne Passierschein geht es nicht.",
+     "richtig": {
+      "text": "про́пуска",
+      "erkl": "без + Genitiv: про́пуск → про́пуска.",
+      "de": "Ohne Passierschein geht es nicht."
+     },
+     "falsch": [
+      {
+       "text": "про́пуск",
+       "de": "der Passierschein (Grundform)",
+       "hinweis": "Nach без steht der Genitiv."
+      },
+      {
+       "text": "про́пуске",
+       "de": "im Passierschein",
+       "hinweis": "Das ist der Präpositiv."
+      }
+     ]
+    },
+    {
+     "text": "Переда́йте в …",
+     "de": "Reichen Sie es durchs Fensterchen.",
+     "richtig": {
+      "text": "око́шко",
+      "erkl": "Wohin? Akkusativ: unverändert.",
+      "de": "Reichen Sie es durchs Fensterchen."
+     },
+     "falsch": [
+      {
+       "text": "око́шке",
+       "de": "im Fensterchen",
+       "hinweis": "Das wäre „wo?“."
+      },
+      {
+       "text": "око́шка",
+       "de": "des Fensterchens",
+       "hinweis": "Genitiv passt nicht."
+      }
+     ]
+    },
+    {
+     "text": "Часово́й сиди́т в …",
+     "de": "Der Posten sitzt im Häuschen.",
+     "richtig": {
+      "text": "бу́дке",
+      "erkl": "Wo? Präpositiv: бу́дка → бу́дке.",
+      "de": "Der Posten sitzt im Häuschen."
+     },
+     "falsch": [
+      {
+       "text": "бу́дку",
+       "de": "ins Häuschen",
+       "hinweis": "Das ist „wohin?“."
+      },
+      {
+       "text": "бу́дка",
+       "de": "das Häuschen (Grundform)",
+       "hinweis": "Nach в „wo?“ steht der Präpositiv."
+      }
+     ]
+    },
+    {
+     "text": "Кот идёт за …",
+     "de": "Der Kater geht hinter die Schranke.",
+     "richtig": {
+      "text": "шлагба́ум",
+      "erkl": "Wohin? за + Akkusativ.",
+      "de": "Der Kater geht hinter die Schranke."
+     },
+     "falsch": [
+      {
+       "text": "шлагба́умом",
+       "de": "hinter der Schranke",
+       "hinweis": "Instrumental steht bei „wo?“."
+      },
+      {
+       "text": "шлагба́уме",
+       "de": "an der Schranke",
+       "hinweis": "за verlangt hier den Akkusativ."
+      }
+     ]
+    },
+    {
+     "text": "Покажи́те ваш …",
+     "de": "Zeigen Sie Ihren Ausweis.",
+     "richtig": {
+      "text": "про́пуск",
+      "erkl": "Was? Akkusativ, unbelebt: unverändert.",
+      "de": "Zeigen Sie Ihren Ausweis."
+     },
+     "falsch": [
+      {
+       "text": "про́пуску",
+       "de": "dem Ausweis",
+       "hinweis": "Dativ passt nicht: Was zeigt man?"
+      },
+      {
+       "text": "про́пуском",
+       "de": "mit dem Ausweis",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grad",
+   "titel": "Wie kalt ist es?",
+   "zeichen": "🌡️",
+   "art": "luecke",
+   "regel": "<p><b>Grad:</b> 1 (und 21, 31 …) <b>гра́дус</b> · 2, 3, 4 <b>гра́дуса</b> · 5 und mehr <b>гра́дусов</b>. Unter null: <b>ми́нус</b>.</p>",
+   "runde": 7,
+   "aufgaben": [
+    {
+     "text": "Ми́нус оди́н …",
+     "de": "Minus ein Grad.",
+     "richtig": {
+      "text": "гра́дус",
+      "erkl": "Nach 1 steht der Nominativ: гра́дус.",
+      "de": "Minus ein Grad."
+     },
+     "falsch": [
+      {
+       "text": "гра́дуса",
+       "de": "Grad (2–4)",
+       "hinweis": "Nach оди́н steht der Nominativ."
+      },
+      {
+       "text": "гра́дусов",
+       "de": "Grad (5 und mehr)",
+       "hinweis": "гра́дусов steht erst ab fünf."
+      }
+     ]
+    },
+    {
+     "text": "Ми́нус два …",
+     "de": "Minus zwei Grad.",
+     "richtig": {
+      "text": "гра́дуса",
+      "erkl": "Nach 2, 3, 4: Genitiv Einzahl гра́дуса.",
+      "de": "Minus zwei Grad."
+     },
+     "falsch": [
+      {
+       "text": "гра́дус",
+       "de": "Grad (nach 1)",
+       "hinweis": "Nur nach оди́н."
+      },
+      {
+       "text": "гра́дусов",
+       "de": "Grad (ab 5)",
+       "hinweis": "Ab fünf."
+      }
+     ]
+    },
+    {
+     "text": "Ми́нус пять …",
+     "de": "Minus fünf Grad.",
+     "richtig": {
+      "text": "гра́дусов",
+      "erkl": "Ab fünf: Genitiv Mehrzahl.",
+      "de": "Minus fünf Grad."
+     },
+     "falsch": [
+      {
+       "text": "гра́дуса",
+       "de": "Grad (2–4)",
+       "hinweis": "Fünf gehört zur Gruppe mit гра́дусов."
+      },
+      {
+       "text": "гра́дус",
+       "de": "Grad (nach 1)",
+       "hinweis": "Nur nach оди́н."
+      }
+     ]
+    },
+    {
+     "text": "Ми́нус два́дцать …",
+     "de": "Minus zwanzig Grad.",
+     "richtig": {
+      "text": "гра́дусов",
+      "erkl": "два́дцать endet auf 0: Genitiv Mehrzahl.",
+      "de": "Minus zwanzig Grad."
+     },
+     "falsch": [
+      {
+       "text": "гра́дуса",
+       "de": "Grad (2–4)",
+       "hinweis": "Zwanzig gehört zur Gruppe ab fünf."
+      },
+      {
+       "text": "гра́дус",
+       "de": "Grad (1)",
+       "hinweis": "Nur bei 1."
+      }
+     ]
+    },
+    {
+     "text": "Ми́нус два́дцать оди́н …",
+     "de": "Minus einundzwanzig Grad.",
+     "richtig": {
+      "text": "гра́дус",
+      "erkl": "Zählt die letzte Ziffer 1: гра́дус.",
+      "de": "Minus einundzwanzig Grad."
+     },
+     "falsch": [
+      {
+       "text": "гра́дусов",
+       "de": "Grad (ab 5)",
+       "hinweis": "Die letzte Ziffer ist 1."
+      },
+      {
+       "text": "гра́дуса",
+       "de": "Grad (2–4)",
+       "hinweis": "Die letzte Ziffer ist 1."
+      }
+     ]
+    },
+    {
+     "text": "Ми́нус три́дцать три …",
+     "de": "Minus dreiunddreißig Grad.",
+     "richtig": {
+      "text": "гра́дуса",
+      "erkl": "Letzte Ziffer 3: гра́дуса.",
+      "de": "Minus dreiunddreißig Grad."
+     },
+     "falsch": [
+      {
+       "text": "гра́дусов",
+       "de": "Grad (ab 5)",
+       "hinweis": "Die letzte Ziffer ist 3."
+      },
+      {
+       "text": "гра́дус",
+       "de": "Grad (1)",
+       "hinweis": "Die letzte Ziffer ist 3."
+      }
+     ]
+    },
+    {
+     "text": "Ско́лько …?",
+     "de": "Wie viel Grad?",
+     "richtig": {
+      "text": "гра́дусов",
+      "erkl": "Nach ско́лько: Genitiv Mehrzahl.",
+      "de": "Wie viel Grad?"
+     },
+     "falsch": [
+      {
+       "text": "гра́дуса",
+       "de": "des Grads",
+       "hinweis": "ско́лько verlangt die Mehrzahl."
+      },
+      {
+       "text": "гра́дусы",
+       "de": "die Grade",
+       "hinweis": "Nach ско́лько steht der Genitiv."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bauen",
+   "titel": "Wo steht was?",
+   "zeichen": "🧭",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p><b>Где?</b> на / в + Präpositiv · у + Genitiv · за + Instrumental. <b>Куда́?</b> в / на / за + Akkusativ.</p>",
+   "aufgaben": [
+    {
+     "ru": "Вездехо́д стои́т у шлагба́ума.",
+     "de": "Der Geländewagen steht an der Schranke.",
+     "dazu": [
+      "шлагба́ум"
+     ],
+     "auch": [
+      "У шлагба́ума стои́т вездехо́д."
+     ],
+     "erkl": "у шлагба́ума – Genitiv, denn у verlangt ihn."
+    },
+    {
+     "ru": "Часово́й сиди́т в бу́дке.",
+     "de": "Der Posten sitzt im Häuschen.",
+     "dazu": [
+      "бу́дку"
+     ],
+     "auch": [
+      "В бу́дке сиди́т часово́й."
+     ],
+     "erkl": "в бу́дке – Präpositiv, denn wo?"
+    },
+    {
+     "ru": "Соба́ка сиди́т у конуры́.",
+     "de": "Der Hund sitzt an der Hütte.",
+     "dazu": [
+      "конура́"
+     ],
+     "auch": [
+      "У конуры́ сиди́т соба́ка."
+     ],
+     "erkl": "у конуры́ – Genitiv."
+    },
+    {
+     "ru": "Кот идёт в бу́дку.",
+     "de": "Der Kater geht ins Häuschen.",
+     "dazu": [
+      "бу́дке"
+     ],
+     "auch": [
+      "В бу́дку идёт кот."
+     ],
+     "erkl": "в бу́дку – Akkusativ, denn wohin?"
+    },
+    {
+     "ru": "За забо́ром стои́т лес.",
+     "de": "Hinter dem Zaun steht Wald.",
+     "dazu": [
+      "забо́р"
+     ],
+     "auch": [
+      "Лес стои́т за забо́ром."
+     ],
+     "erkl": "за забо́ром – Instrumental, denn за bei „wo?“."
+    },
+    {
+     "ru": "На кры́ше лежи́т снег.",
+     "de": "Auf dem Dach liegt Schnee.",
+     "dazu": [
+      "кры́шу"
+     ],
+     "auch": [
+      "Снег лежи́т на кры́ше."
+     ],
+     "erkl": "на кры́ше – Präpositiv."
+    },
+    {
+     "ru": "Про́пуск лежи́т на прила́вке.",
+     "de": "Der Ausweis liegt auf der Ablage.",
+     "dazu": [
+      "прила́вок"
+     ],
+     "auch": [
+      "На прила́вке лежи́т про́пуск."
+     ],
+     "erkl": "на прила́вке – Präpositiv, das о fällt aus."
+    },
+    {
+     "ru": "Мая́к све́тит над мо́рем.",
+     "de": "Der Leuchtturm leuchtet über dem Meer.",
+     "dazu": [
+      "мо́ре"
+     ],
+     "auch": [
+      "Над мо́рем све́тит мая́к."
+     ],
+     "erkl": "над мо́рем – Instrumental."
+    }
+   ]
+  },
+  {
+   "id": "shifr",
+   "titel": "Шифро́вка",
+   "zeichen": "🔐",
+   "art": "luecke",
+   "runde": 6,
+   "regel": "<p><b>Buchstabieren am Funk:</b> Jeder Name steht für seinen ersten Buchstaben: <b>Бори́с</b> = Б, <b>О́льга</b> = О. Zahlen: <b>оди́н</b> 1, <b>два</b> 2, <b>три</b> 3, <b>четы́ре</b> 4, <b>пять</b> 5, <b>шесть</b> 6, <b>семь</b> 7, <b>во́семь</b> 8, <b>де́вять</b> 9, <b>ноль</b> 0. Geheimzahlen liest man oft Ziffer für Ziffer.</p>",
+   "aufgaben": [
+    {
+     "text": "Бори́с – О́льга – Рома́н – Щу́ка: …",
+     "de": "Entschlüssle das Wort.",
+     "richtig": {
+      "text": "борщ",
+      "erkl": "Die Anfangsbuchstaben: Б, О, Р, Щ.",
+      "de": "Entschlüssle das Wort."
+     },
+     "falsch": [
+      {
+       "text": "порт",
+       "de": "der Hafen",
+       "hinweis": "Бори́с steht für Б, nicht für П."
+      },
+      {
+       "text": "бок",
+       "de": "die Seite",
+       "hinweis": "Es sind vier Namen, also vier Buchstaben."
+      }
+     ]
+    },
+    {
+     "text": "Константи́н – О́льга – Татья́на: …",
+     "de": "Entschlüssle das Wort.",
+     "richtig": {
+      "text": "кот",
+      "erkl": "Die Buchstaben К, О, Т: кот.",
+      "de": "Entschlüssle das Wort."
+     },
+     "falsch": [
+      {
+       "text": "код",
+       "de": "der Code",
+       "hinweis": "Татья́на ist Т, nicht Д."
+      },
+      {
+       "text": "кок",
+       "de": "der Koch",
+       "hinweis": "Der letzte Name ist Татья́на: Т."
+      }
+     ]
+    },
+    {
+     "text": "Па́вел – А́нна – Рома́н – О́льга – Ль: …",
+     "de": "Entschlüssle: ein Wort mit Weichheitszeichen.",
+     "richtig": {
+      "text": "паро́ль",
+      "erkl": "Die Buchstaben П, А, Р, О, Ль: паро́ль (die Parole).",
+      "de": "Entschlüssle: ein Wort mit Weichheitszeichen."
+     },
+     "falsch": [
+      {
+       "text": "парк",
+       "de": "der Park",
+       "hinweis": "Der vierte Name ist О́льга, nicht Константи́н."
+      },
+      {
+       "text": "по́ле",
+       "de": "das Feld",
+       "hinweis": "Der zweite Name ist А́нна: А."
+      }
+     ]
+    },
+    {
+     "text": "Два – пять – семь: …",
+     "de": "Schreib die Geheimzahl in Ziffern.",
+     "richtig": {
+      "text": "257",
+      "erkl": "Die Ziffern: два = 2, пять = 5, семь = 7.",
+      "de": "Schreib die Geheimzahl in Ziffern."
+     },
+     "falsch": [
+      {
+       "text": "275",
+       "de": "275",
+       "hinweis": "Die Reihenfolge zählt: zuerst пять, dann семь."
+      },
+      {
+       "text": "259",
+       "de": "259",
+       "hinweis": "де́вять ist 9, семь ist 7."
+      }
+     ]
+    },
+    {
+     "text": "Оди́н – во́семь – ноль: …",
+     "de": "Schreib die Geheimzahl in Ziffern.",
+     "richtig": {
+      "text": "180",
+      "erkl": "Die Ziffern: оди́н = 1, во́семь = 8, ноль = 0.",
+      "de": "Schreib die Geheimzahl in Ziffern."
+     },
+     "falsch": [
+      {
+       "text": "160",
+       "de": "160",
+       "hinweis": "шесть ist 6, во́семь ist 8."
+      },
+      {
+       "text": "108",
+       "de": "108",
+       "hinweis": "Zuerst во́семь, dann ноль."
+      }
+     ]
+    },
+    {
+     "text": "Четы́ре – шесть – три: …",
+     "de": "Schreib die Geheimzahl in Ziffern.",
+     "richtig": {
+      "text": "463",
+      "erkl": "Die Ziffern: четы́ре = 4, шесть = 6, три = 3.",
+      "de": "Schreib die Geheimzahl in Ziffern."
+     },
+     "falsch": [
+      {
+       "text": "436",
+       "de": "436",
+       "hinweis": "Zuerst шесть, dann три."
+      },
+      {
+       "text": "963",
+       "de": "963",
+       "hinweis": "де́вять ist 9, четы́ре ist 4."
+      }
+     ]
+    },
+    {
+     "text": "Семён – Никола́й – Еле́на – Григо́рий: …",
+     "de": "Entschlüssle das Wort.",
+     "richtig": {
+      "text": "снег",
+      "erkl": "Die Buchstaben С, Н, Е, Г: снег.",
+      "de": "Entschlüssle das Wort."
+     },
+     "falsch": [
+      {
+       "text": "сок",
+       "de": "der Saft",
+       "hinweis": "Es sind vier Namen, also vier Buchstaben."
+      },
+      {
+       "text": "сон",
+       "de": "der Traum",
+       "hinweis": "Der letzte Name ist Григо́рий: Г."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "avto": {
+  "titel": "Че́рез ту́ндру",
+  "titel_de": "Im Geländewagen zum Kontrollposten",
+  "knopf": {
+   "ru": "Пое́хали!",
+   "de": "Los geht’s!"
+  },
+  "text": "Murmansk, Polarnacht. Fahrer Wanja wartet am Bahnhof mit seinem Geländewagen: Sie fahren selbst, er sagt den Weg. Alles im Auto und draußen können Sie antippen.",
+  "landschaft": "tundra",
+  "wagen": "jeep",
+  "start": "bahnhof",
+  "wer": {
+   "papa": [
+    "Андре́й",
+    "Andrej, Beifahrer"
+   ],
+   "navi": [
+    "Навига́тор",
+    "Navigationsgerät"
+   ],
+   "mama": [
+    "Ве́ра",
+    "Wera"
+   ],
+   "fahrer": [
+    "Ва́ня",
+    "Wanja, der Fahrer"
+   ]
+  },
+  "worte": {
+   "rul": [
+    "руль",
+    "das Lenkrad",
+    "Держи́ руль обе́ими рука́ми.",
+    "Halte das Lenkrad mit beiden Händen."
+   ],
+   "remen": [
+    "реме́нь",
+    "der Sicherheitsgurt",
+    "Пристегни́ реме́нь.",
+    "Schnall den Gurt an."
+   ],
+   "klyuch": [
+    "ключ",
+    "der Zündschlüssel",
+    "Поверни́ ключ.",
+    "Dreh den Schlüssel."
+   ],
+   "gaz": [
+    "газ",
+    "das Gaspedal",
+    "Нажми́ на газ.",
+    "Gib Gas."
+   ],
+   "tormoz": [
+    "то́рмоз",
+    "die Bremse",
+    "Нажми́ на то́рмоз.",
+    "Tritt auf die Bremse."
+   ],
+   "zerkalo": [
+    "зе́ркало",
+    "der Spiegel",
+    "Посмотри́ в зе́ркало.",
+    "Schau in den Spiegel."
+   ],
+   "pribory": [
+    "прибо́ры",
+    "die Anzeigen am Armaturenbrett",
+    "Прибо́ры пока́зывают ско́рость.",
+    "Die Anzeigen zeigen die Geschwindigkeit."
+   ],
+   "navigator": [
+    "навига́тор",
+    "das Navi",
+    "Навига́тор пока́зывает доро́гу.",
+    "Das Navi zeigt den Weg."
+   ],
+   "steklo": [
+    "лобово́е стекло́",
+    "die Windschutzscheibe",
+    "Лобово́е стекло́ чи́стое.",
+    "Die Windschutzscheibe ist sauber."
+   ],
+   "panel": [
+    "прибо́рная пане́ль",
+    "das Armaturenbrett",
+    "На прибо́рной пане́ли гори́т ла́мпочка.",
+    "Am Armaturenbrett leuchtet ein Lämpchen."
+   ],
+   "doroga": [
+    "доро́га",
+    "die Straße",
+    "Доро́га идёт че́рез ту́ндру.",
+    "Die Straße führt durch die Tundra."
+   ],
+   "nebo": [
+    "не́бо",
+    "der Himmel",
+    "Не́бо тёмное, но краси́вое.",
+    "Der Himmel ist dunkel, aber schön."
+   ],
+   "oblako": [
+    "о́блако",
+    "die Wolke",
+    "На не́бе бе́лое о́блако.",
+    "Am Himmel ist eine weiße Wolke."
+   ],
+   "trava": [
+    "трава́",
+    "das Gras",
+    "Трава́ зелёная.",
+    "Das Gras ist grün."
+   ],
+   "dom": [
+    "дом",
+    "das Haus",
+    "Сле́ва стои́т высо́кий дом.",
+    "Links steht ein hohes Haus."
+   ],
+   "derevo": [
+    "де́рево",
+    "der Baum",
+    "У доро́ги расту́т дере́вья.",
+    "An der Straße wachsen Bäume."
+   ],
+   "fonar": [
+    "фона́рь",
+    "die Straßenlaterne",
+    "Фона́рь стои́т у доро́ги.",
+    "Die Laterne steht an der Straße."
+   ],
+   "ostanovka": [
+    "остано́вка",
+    "die Haltestelle",
+    "Лю́ди ждут на остано́вке.",
+    "Die Leute warten an der Haltestelle."
+   ],
+   "mashina": [
+    "маши́на",
+    "das Auto",
+    "Навстре́чу е́дет маши́на.",
+    "Ein Auto kommt entgegen."
+   ],
+   "svetofor": [
+    "светофо́р",
+    "die Ampel",
+    "На светофо́ре кра́сный свет.",
+    "Die Ampel ist rot."
+   ],
+   "znak60": [
+    "знак «шестьдеся́т»",
+    "das Schild „60“",
+    "Э́тот знак ограни́чивает ско́рость.",
+    "Dieses Schild begrenzt die Geschwindigkeit."
+   ],
+   "perekhod": [
+    "пешехо́дный перехо́д",
+    "der Zebrastreifen",
+    "Пе́ред перехо́дом на́до тормози́ть.",
+    "Vor dem Zebrastreifen muss man bremsen."
+   ],
+   "peshekhod": [
+    "пешехо́д",
+    "der Fußgänger",
+    "Пешехо́д перехо́дит доро́гу.",
+    "Ein Fußgänger überquert die Straße."
+   ],
+   "zapravka": [
+    "запра́вка",
+    "die Tankstelle",
+    "Спра́ва запра́вка.",
+    "Rechts ist eine Tankstelle."
+   ],
+   "garazh": [
+    "гара́ж",
+    "die Garage",
+    "Маши́на стои́т в гараже́.",
+    "Das Auto steht in der Garage."
+   ],
+   "vorota": [
+    "воро́та",
+    "das Tor",
+    "Воро́та открыва́ются.",
+    "Das Tor geht auf."
+   ],
+   "tserkov": [
+    "це́рковь",
+    "die Kirche",
+    "У це́ркви поверни́те нале́во.",
+    "Biegen Sie an der Kirche links ab."
+   ],
+   "kiosk": [
+    "кио́ск",
+    "der Kiosk",
+    "По́сле кио́ска поверни́те напра́во.",
+    "Biegen Sie nach dem Kiosk rechts ab."
+   ],
+   "gruzovik": [
+    "грузови́к",
+    "der Lastwagen",
+    "Впереди́ е́дет грузови́к.",
+    "Vor uns fährt ein Lastwagen."
+   ],
+   "passazhir": [
+    "пассажи́р",
+    "der Fahrgast",
+    "Пассажи́р ждёт авто́бус.",
+    "Ein Fahrgast wartet auf den Bus."
+   ],
+   "ventilyatsiya": [
+    "вентиля́ция",
+    "die Lüftung",
+    "Вентиля́ция ду́ет тёплым во́здухом.",
+    "Die Lüftung bläst warme Luft."
+   ],
+   "ruchka": [
+    "ру́чка две́ри",
+    "der Türgriff",
+    "Не тро́гай ру́чку две́ри на ходу́.",
+    "Fass während der Fahrt den Türgriff nicht an."
+   ],
+   "talisman": [
+    "талисма́н",
+    "der Glücksbringer",
+    "На зе́ркале виси́т талисма́н.",
+    "Am Spiegel hängt ein Glücksbringer."
+   ],
+   "perekryostok": [
+    "перекрёсток",
+    "die Kreuzung",
+    "На перекрёстке поверни́ напра́во.",
+    "Bieg an der Kreuzung rechts ab."
+   ],
+   "siyanie": [
+    "поля́рное сия́ние",
+    "das Polarlicht",
+    "В не́бе поля́рное сия́ние.",
+    "Am Himmel ist Polarlicht."
+   ],
+   "sneg": [
+    "снег",
+    "der Schnee",
+    "Вокру́г лежи́т глубо́кий снег.",
+    "Ringsum liegt tiefer Schnee."
+   ],
+   "kamen": [
+    "ка́мень",
+    "der Stein",
+    "Под сне́гом большо́й ка́мень.",
+    "Unter dem Schnee ist ein großer Stein."
+   ],
+   "beryozka": [
+    "ка́рликовая берёза",
+    "die Zwergbirke",
+    "В ту́ндре расту́т ка́рликовые берёзы.",
+    "In der Tundra wachsen Zwergbirken."
+   ],
+   "stolb": [
+    "ве́ха",
+    "die Markierungsstange",
+    "Ве́хи пока́зывают доро́гу в мете́ль.",
+    "Die Stangen zeigen im Schneesturm den Weg."
+   ],
+   "olen": [
+    "оле́нь",
+    "das Rentier",
+    "Оле́нь перехо́дит доро́гу.",
+    "Ein Rentier überquert die Straße."
+   ],
+   "sopka": [
+    "со́пка",
+    "der runde Berg (im Norden)",
+    "Вдали́ видна́ бе́лая со́пка.",
+    "In der Ferne sieht man einen weißen Berg."
+   ],
+   "ukazatel": [
+    "указа́тель",
+    "der Wegweiser",
+    "На указа́теле напи́сано «Североморск».",
+    "Auf dem Wegweiser steht „Seweromorsk“."
+   ],
+   "shlagbaum": [
+    "шлагба́ум",
+    "die Schranke",
+    "Шлагба́ум закры́т.",
+    "Die Schranke ist geschlossen."
+   ],
+   "budka": [
+    "бу́дка",
+    "das Wachhäuschen",
+    "В бу́дке гори́т свет.",
+    "Im Wachhäuschen brennt Licht."
+   ]
+  },
+  "schritte": [
+   {
+    "art": "sage",
+    "wer": "fahrer",
+    "ru": "Приве́т! Я Ва́ня. Вы води́ть уме́ете? Тогда́ пое́хали!",
+    "de": "Hallo! Ich bin Wanja. Können Sie fahren? Dann los!",
+    "m": 0
+   },
+   {
+    "art": "tat",
+    "wer": "fahrer",
+    "ru": "Сади́тесь за руль.",
+    "de": "Setzen Sie sich ans Steuer.",
+    "ziel": "rul",
+    "hinweis": "руль ist das Lenkrad – сади́ться за руль = sich ans Steuer setzen.",
+    "m": 0
+   },
+   {
+    "art": "tat",
+    "wer": "fahrer",
+    "ru": "Пристегни́тесь!",
+    "de": "Schnallen Sie sich an!",
+    "ziel": "remen",
+    "hinweis": "пристегну́ться = sich anschnallen. Tippen Sie auf den Gurt.",
+    "m": 0
+   },
+   {
+    "art": "tat",
+    "wer": "fahrer",
+    "ru": "Заводи́те мото́р.",
+    "de": "Lassen Sie den Motor an.",
+    "ziel": "klyuch",
+    "hinweis": "Den Motor lässt man mit dem Schlüssel an.",
+    "m": 0
+   },
+   {
+    "art": "tat",
+    "wer": "fahrer",
+    "ru": "Нажми́те на газ.",
+    "de": "Geben Sie Gas.",
+    "ziel": "gaz",
+    "hinweis": "газ ist das rechte Pedal.",
+    "m": 0
+   },
+   {
+    "art": "wahl",
+    "wer": "fahrer",
+    "ru": "Пока́ поезжа́йте пря́мо.",
+    "de": "Fahren Sie erst einmal geradeaus.",
+    "richtung": "gerade",
+    "m": 30
+   },
+   {
+    "art": "frage",
+    "wer": "fahrer",
+    "ru": "Ви́дите указа́тель? Ско́лько киломе́тров до Северомо́рска?",
+    "de": "Sehen Sie den Wegweiser? Wie viele Kilometer sind es bis Seweromorsk?",
+    "m": 60,
+    "antworten": [
+     {
+      "ru": "Два́дцать пять киломе́тров.",
+      "de": "Fünfundzwanzig Kilometer.",
+      "ok": true,
+      "hinweis": ""
+     },
+     {
+      "ru": "Пятна́дцать киломе́тров.",
+      "de": "Fünfzehn Kilometer.",
+      "ok": false,
+      "hinweis": "пятна́дцать ist 15. Auf dem Wegweiser steht 25 – два́дцать пять."
+     },
+     {
+      "ru": "Пятьдеся́т два киломе́тра.",
+      "de": "Zweiundfünfzig Kilometer.",
+      "ok": false,
+      "hinweis": "Die Ziffern sind vertauscht: Es sind 25, nicht 52."
+     }
+    ],
+    "zeigt": "СЕВЕРОМОРСК 25",
+    "zeigt_de": "Seweromorsk 25"
+   },
+   {
+    "art": "wahl",
+    "wer": "fahrer",
+    "ru": "На перекрёстке поверни́те напра́во.",
+    "de": "Biegen Sie an der Kreuzung rechts ab.",
+    "richtung": "rechts",
+    "m": 50
+   },
+   {
+    "art": "sage",
+    "wer": "fahrer",
+    "ru": "Смотри́те, како́е сия́ние! У нас поля́рная ночь: со́лнца нет бо́льше ме́сяца.",
+    "de": "Schauen Sie, was für ein Polarlicht! Bei uns ist Polarnacht: Über einen Monat lang gibt es keine Sonne.",
+    "m": 60
+   },
+   {
+    "art": "tat",
+    "wer": "fahrer",
+    "ru": "Осторо́жно, оле́ни! Тормози́те!",
+    "de": "Vorsicht, Rentiere! Bremsen Sie!",
+    "ziel": "tormoz",
+    "hinweis": "тормози́те = bremsen Sie! – von то́рмоз, die Bremse.",
+    "m": 60,
+    "tiere": true
+   },
+   {
+    "art": "tat",
+    "wer": "fahrer",
+    "ru": "Оле́ни ушли́. Поезжа́йте.",
+    "de": "Die Rentiere sind weg. Fahren Sie.",
+    "ziel": "gaz",
+    "hinweis": "Zum Fahren braucht man das Gas.",
+    "m": 0
+   },
+   {
+    "art": "wahl",
+    "wer": "fahrer",
+    "ru": "Тепе́рь нале́во.",
+    "de": "Jetzt links.",
+    "richtung": "links",
+    "m": 60
+   },
+   {
+    "art": "frage",
+    "wer": "fahrer",
+    "ru": "Посмотри́те в зе́ркало. Кто за на́ми?",
+    "de": "Schauen Sie in den Spiegel. Wer ist hinter uns?",
+    "m": 60,
+    "antworten": [
+     {
+      "ru": "За на́ми маши́на.",
+      "de": "Hinter uns ist ein Auto.",
+      "ok": true,
+      "hinweis": ""
+     },
+     {
+      "ru": "За на́ми оле́нь.",
+      "de": "Hinter uns ist ein Rentier.",
+      "ok": false,
+      "hinweis": "Schauen Sie noch einmal in den Spiegel: Das Ding hat zwei Scheinwerfer."
+     },
+     {
+      "ru": "За на́ми никого́ нет.",
+      "de": "Hinter uns ist niemand.",
+      "ok": false,
+      "hinweis": "Im Spiegel oben in der Mitte ist etwas zu sehen."
+     }
+    ],
+    "hinten": true
+   },
+   {
+    "art": "frage",
+    "wer": "fahrer",
+    "ru": "Ско́ро пост. Како́й у вас докуме́нт?",
+    "de": "Bald kommt der Posten. Was für ein Dokument haben Sie?",
+    "m": 50,
+    "antworten": [
+     {
+      "ru": "У меня́ осо́бый про́пуск.",
+      "de": "Ich habe einen Sonder-Passierschein.",
+      "ok": true,
+      "hinweis": ""
+     },
+     {
+      "ru": "У меня́ биле́т в теа́тр.",
+      "de": "Ich habe eine Theaterkarte.",
+      "ok": false,
+      "hinweis": "Am Posten braucht man einen Passierschein: про́пуск."
+     },
+     {
+      "ru": "У меня́ реце́пт борща́.",
+      "de": "Ich habe ein Borschtsch-Rezept.",
+      "ok": false,
+      "hinweis": "Das Rezept hilft am Posten nicht. Gefragt ist der Passierschein: про́пуск."
+     }
+    ]
+   },
+   {
+    "art": "tat",
+    "wer": "fahrer",
+    "ru": "Впереди́ шлагба́ум. Тормози́те!",
+    "de": "Vor uns ist eine Schranke. Bremsen Sie!",
+    "ziel": "tormoz",
+    "hinweis": "Vor der Schranke muss man halten: то́рмоз.",
+    "m": 70,
+    "schranke": true
+   },
+   {
+    "art": "ankunft",
+    "wer": "fahrer",
+    "ru": "Прие́хали! Э́то пропускно́й пункт.",
+    "de": "Wir sind da! Das ist der Kontrollposten.",
+    "m": 0
+   }
+  ],
+  "dinge": [
+   {
+    "typ": "ukazatel",
+    "s": 14,
+    "seite": 1,
+    "text": "МУРМАНСК",
+    "de": "Murmansk"
+   },
+   {
+    "typ": "ukazatel",
+    "s": 120,
+    "seite": 1,
+    "text": "СЕВЕРОМОРСК 25",
+    "de": "Seweromorsk 25"
+   },
+   {
+    "typ": "kreuzung",
+    "s": 169,
+    "seite": 0
+   },
+   {
+    "typ": "rentiere",
+    "s": 303,
+    "seite": 0
+   },
+   {
+    "typ": "kreuzung",
+    "s": 365,
+    "seite": 0
+   },
+   {
+    "typ": "schlagbaum",
+    "s": 558,
+    "seite": 0
+   }
+  ],
+  "ziel": {
+   "modul": "kpp",
+   "knopf": {
+    "ru": "Вы́йти из маши́ны",
+    "de": "Aussteigen"
+   },
+   "satz": "Мы прие́хали на пропускно́й пункт.",
+   "satz_de": "Wir sind am Kontrollposten angekommen."
+  }
+ },
+ "dopros": {
+  "titel": "Допро́с",
+  "titel_de": "Verhör",
+  "text": "Zwei Wachen wollen alles über dich wissen. In deiner Geheimakte steht, wer du heute bist.",
+  "knopf": {
+   "ru": "Я гото́в!",
+   "de": "Ich bin bereit!"
+  },
+  "wachen": {
+   "serezha": {
+    "name": "Часово́й Серёжа",
+    "stimme": "maennlich",
+    "figur": "chasovoy"
+   },
+   "lida": {
+    "name": "Сержа́нт Ли́да",
+    "stimme": "weiblich",
+    "figur": "lida"
+   }
+  },
+  "ort": {
+   "x": 4.9,
+   "z": -3.4,
+   "auf": {
+    "x": 4.9,
+    "y": 1.3,
+    "z": -6.5
+   }
+  },
+  "blick_auf": {
+   "x": 4.9,
+   "z": -2.6,
+   "auf": {
+    "x": 5.3,
+    "y": 1.9,
+    "z": -6.0
+   }
+  },
+  "felder": [
+   [
+    "name",
+    "Name"
+   ],
+   [
+    "stadt",
+    "Herkunft"
+   ],
+   [
+    "beruf",
+    "Beruf"
+   ],
+   [
+    "alter",
+    "Alter"
+   ],
+   [
+    "fahrt",
+    "Anreise"
+   ],
+   [
+    "wann",
+    "Ankunft"
+   ],
+   [
+    "mit",
+    "Begleitung"
+   ],
+   [
+    "nacht",
+    "Nachtlager"
+   ],
+   [
+    "kuda",
+    "Ziel"
+   ],
+   [
+    "zachem",
+    "Zweck"
+   ],
+   [
+    "komu",
+    "Besuch bei"
+   ],
+   [
+    "srok",
+    "Dauer"
+   ],
+   [
+    "parol",
+    "Parole"
+   ],
+   [
+    "rucksack",
+    "Rucksack"
+   ],
+   [
+    "tasche",
+    "Jackentasche"
+   ]
+  ],
+  "abschnitte": [
+   {
+    "ru": "Кто вы?",
+    "de": "Person",
+    "schritte": [
+     {
+      "art": "sage",
+      "wer": "serezha",
+      "ru": "Стой! Начина́ется допро́с.",
+      "de": "Halt! Das Verhör beginnt."
+     },
+     {
+      "art": "frage",
+      "wer": "serezha",
+      "ru": "Кто идёт?",
+      "de": "Wer da?",
+      "antworten": [
+       {
+        "ru": "Свои́!",
+        "de": "Gut Freund!",
+        "echo": {
+         "ru": "«Свои́» – э́то кто?",
+         "de": "„Gut Freund“ – wer soll das sein?"
+        }
+       },
+       {
+        "ru": "Э́то я, аге́нт.",
+        "de": "Ich bin es, ein Agent."
+       }
+      ],
+      "falsch": [
+       {
+        "ru": "Идёт снег.",
+        "de": "Es schneit.",
+        "hinweis": "Das stimmt, aber gefragt ist кто (wer) – sag, wer du bist."
+       }
+      ]
+     },
+     {
+      "art": "frage",
+      "wer": "lida",
+      "ru": "Как вас зову́т?",
+      "de": "Wie heißen Sie?",
+      "antworten": [
+       {
+        "ru": "Меня́ зову́т Пётр Огурцо́в.",
+        "de": "Ich heiße Pjotr Ogurzow.",
+        "wert": "ogurcov",
+        "echo": {
+         "ru": "Огурцо́в? Как огуре́ц?",
+         "de": "Ogurzow? Wie die Gurke?"
+        }
+       },
+       {
+        "ru": "Меня́ зову́т А́нна Пельме́нева.",
+        "de": "Ich heiße Anna Pelmenewa.",
+        "wert": "pelmeneva",
+        "echo": {
+         "ru": "Вку́сная фами́лия.",
+         "de": "Ein leckerer Nachname."
+        }
+       },
+       {
+        "ru": "Меня́ зову́т Макси́м Борщёв.",
+        "de": "Ich heiße Maxim Borschtschow.",
+        "wert": "borshchev",
+        "echo": {
+         "ru": "Борщёв… Подозри́тельно.",
+         "de": "Borschtschow … Verdächtig."
+        }
+       }
+      ],
+      "falsch": [
+       {
+        "ru": "Я зову́т Пётр.",
+        "de": "Ich „man nennt“ Pjotr.",
+        "hinweis": "меня́ – Akkusativ, denn зову́т (man nennt) wen? я → меня́."
+       }
+      ],
+      "merke": "name"
+     },
+     {
+      "art": "frage",
+      "wer": "serezha",
+      "ru": "Отку́да вы?",
+      "de": "Woher kommen Sie?",
+      "antworten": [
+       {
+        "ru": "Я из Москвы́.",
+        "de": "Ich komme aus Moskau.",
+        "wert": "moskva"
+       },
+       {
+        "ru": "Я из Каза́ни.",
+        "de": "Ich komme aus Kasan.",
+        "wert": "kazan"
+       },
+       {
+        "ru": "Я из Со́чи.",
+        "de": "Ich komme aus Sotschi.",
+        "wert": "sochi",
+        "echo": {
+         "ru": "Из Со́чи? Вам не хо́лодно?",
+         "de": "Aus Sotschi? Frieren Sie nicht?"
+        }
+       }
+      ],
+      "falsch": [
+       {
+        "ru": "Я из Москва́.",
+        "de": "Ich komme aus „Moskau“ (falsche Form).",
+        "hinweis": "из Москвы́ – Genitiv, denn из (aus) verlangt ihn: -а → -ы."
+       }
+      ],
+      "merke": "stadt"
+     },
+     {
+      "art": "frage",
+      "wer": "lida",
+      "ru": "Кто вы по профе́ссии?",
+      "de": "Was sind Sie von Beruf?",
+      "antworten": [
+       {
+        "ru": "Я по́вар.",
+        "de": "Ich bin Koch.",
+        "wert": "povar",
+        "echo": {
+         "ru": "По́вар! Э́то ва́жно.",
+         "de": "Ein Koch! Das ist wichtig."
+        }
+       },
+       {
+        "ru": "Я фото́граф.",
+        "de": "Ich bin Fotograf.",
+        "wert": "fotograf"
+       },
+       {
+        "ru": "Я музыка́нт.",
+        "de": "Ich bin Musiker.",
+        "wert": "muzykant",
+        "echo": {
+         "ru": "Без гармо́ни?",
+         "de": "Ohne Ziehharmonika?"
+        }
+       }
+      ],
+      "falsch": [
+       {
+        "ru": "Я по́варом.",
+        "de": "Ich „als Koch“.",
+        "hinweis": "по́вар – Nominativ, denn nach «я …» ohne Verb steht der erste Fall. по́варом erst bei «рабо́таю» (als was?)."
+       }
+      ],
+      "merke": "beruf"
+     },
+     {
+      "art": "frage",
+      "wer": "serezha",
+      "ru": "Ско́лько вам лет?",
+      "de": "Wie alt sind Sie?",
+      "antworten": [
+       {
+        "ru": "Мне два́дцать оди́н год.",
+        "de": "Ich bin einundzwanzig.",
+        "wert": "21"
+       },
+       {
+        "ru": "Мне три́дцать два го́да.",
+        "de": "Ich bin zweiunddreißig.",
+        "wert": "32"
+       },
+       {
+        "ru": "Мне со́рок пять лет.",
+        "de": "Ich bin fünfundvierzig.",
+        "wert": "45"
+       }
+      ],
+      "falsch": [
+       {
+        "ru": "Мне три́дцать два лет.",
+        "de": "Ich bin zweiunddreißig (falsche Form).",
+        "hinweis": "го́да – Genitiv Einzahl, denn nach 2, 3, 4 steht er. лет erst ab 5."
+       }
+      ],
+      "merke": "alter"
+     }
+    ]
+   },
+   {
+    "ru": "Доро́га",
+    "de": "Reise",
+    "schritte": [
+     {
+      "art": "sage",
+      "wer": "lida",
+      "ru": "Я всё запи́сываю.",
+      "de": "Ich schreibe alles auf."
+     },
+     {
+      "art": "frage",
+      "wer": "lida",
+      "ru": "На чём вы прие́хали?",
+      "de": "Womit sind Sie angereist?",
+      "antworten": [
+       {
+        "ru": "Мы прие́хали на по́езде.",
+        "de": "Wir sind mit dem Zug gekommen.",
+        "wert": "poezd"
+       },
+       {
+        "ru": "Мы прилете́ли на самолёте.",
+        "de": "Wir sind mit dem Flugzeug gekommen.",
+        "wert": "samolet"
+       },
+       {
+        "ru": "Мы прие́хали на соба́ках.",
+        "de": "Wir sind mit dem Hundeschlitten gekommen.",
+        "wert": "sobaki",
+        "echo": {
+         "ru": "А где же соба́ки?",
+         "de": "Und wo sind die Hunde?"
+        }
+       }
+      ],
+      "falsch": [
+       {
+        "ru": "Мы прие́хали на по́езд.",
+        "de": "Wir sind „auf den Zug“ gekommen.",
+        "hinweis": "на по́езде – Präpositiv, denn womit fährt man? Der Zug bekommt -е."
+       }
+      ],
+      "merke": "fahrt"
+     },
+     {
+      "art": "frage",
+      "wer": "serezha",
+      "ru": "Когда́ вы прие́хали?",
+      "de": "Wann sind Sie angekommen?",
+      "antworten": [
+       {
+        "ru": "Сего́дня у́тром.",
+        "de": "Heute Morgen.",
+        "wert": "utrom",
+        "echo": {
+         "ru": "У́тром? Здесь всегда́ ночь.",
+         "de": "Morgens? Hier ist immer Nacht."
+        }
+       },
+       {
+        "ru": "Вчера́ ве́чером.",
+        "de": "Gestern Abend.",
+        "wert": "vecherom"
+       },
+       {
+        "ru": "В пя́тницу.",
+        "de": "Am Freitag.",
+        "wert": "pyatnica"
+       }
+      ],
+      "falsch": [
+       {
+        "ru": "В пя́тница.",
+        "de": "Am Freitag (falsche Form).",
+        "hinweis": "в пя́тницу – Akkusativ, denn wann? Wochentag nach в: -а → -у."
+       }
+      ],
+      "merke": "wann"
+     },
+     {
+      "art": "frage",
+      "wer": "lida",
+      "ru": "С кем вы прие́хали?",
+      "de": "Mit wem sind Sie gekommen?",
+      "antworten": [
+       {
+        "ru": "С води́телем Ва́ней.",
+        "de": "Mit dem Fahrer Wanja.",
+        "wert": "vanya"
+       },
+       {
+        "ru": "С ба́бушкой.",
+        "de": "Mit der Oma.",
+        "wert": "babushka",
+        "echo": {
+         "ru": "Где ба́бушка? В рюкзаке́?",
+         "de": "Wo ist die Oma? Im Rucksack?"
+        }
+       },
+       {
+        "ru": "С соба́кой.",
+        "de": "Mit dem Hund.",
+        "wert": "sobaka"
+       }
+      ],
+      "falsch": [
+       {
+        "ru": "С ба́бушка.",
+        "de": "Mit Oma (falsche Form).",
+        "hinweis": "с ба́бушкой – Instrumental, denn с (mit) verlangt ihn: -а → -ой."
+       }
+      ],
+      "merke": "mit"
+     },
+     {
+      "art": "frage",
+      "wer": "serezha",
+      "ru": "Где вы бу́дете спать?",
+      "de": "Wo werden Sie schlafen?",
+      "antworten": [
+       {
+        "ru": "На ло́дке.",
+        "de": "Auf dem Boot.",
+        "wert": "lodka"
+       },
+       {
+        "ru": "В гости́нице.",
+        "de": "Im Hotel.",
+        "wert": "gostinica"
+       },
+       {
+        "ru": "В сугро́бе.",
+        "de": "In der Schneewehe.",
+        "wert": "sugrob",
+        "echo": {
+         "ru": "В сугро́бе? Ну, споко́йной но́чи!",
+         "de": "In der Schneewehe? Na dann, gute Nacht!"
+        }
+       }
+      ],
+      "falsch": [
+       {
+        "ru": "В гости́ница.",
+        "de": "Im Hotel (falsche Form).",
+        "hinweis": "в гости́нице – Präpositiv, denn wo? -а → -е."
+       }
+      ],
+      "merke": "nacht"
+     }
+    ]
+   },
+   {
+    "ru": "Зада́ние",
+    "de": "Auftrag",
+    "schritte": [
+     {
+      "art": "sage",
+      "wer": "serezha",
+      "ru": "Тепе́рь – ва́ше зада́ние.",
+      "de": "Jetzt zu Ihrem Auftrag."
+     },
+     {
+      "art": "frage",
+      "wer": "serezha",
+      "ru": "Куда́ вы идёте?",
+      "de": "Wohin gehen Sie?",
+      "antworten": [
+       {
+        "ru": "На подво́дную ло́дку.",
+        "de": "Zum U-Boot.",
+        "wert": "lodka"
+       },
+       {
+        "ru": "На прича́л.",
+        "de": "Zum Anleger.",
+        "wert": "prichal"
+       }
+      ],
+      "falsch": [
+       {
+        "ru": "На подво́дной ло́дке.",
+        "de": "Auf dem U-Boot.",
+        "hinweis": "на подво́дную ло́дку – Akkusativ, denn wohin? «на … ло́дке» heißt wo."
+       }
+      ],
+      "merke": "kuda"
+     },
+     {
+      "art": "frage",
+      "wer": "lida",
+      "ru": "Заче́м вы туда́ идёте?",
+      "de": "Wozu gehen Sie dorthin?",
+      "antworten": [
+       {
+        "ru": "Я несу́ реце́пт борща́.",
+        "de": "Ich bringe ein Borschtsch-Rezept.",
+        "wert": "recept"
+       },
+       {
+        "ru": "Я хочу́ снима́ть сия́ние.",
+        "de": "Ich will das Polarlicht fotografieren.",
+        "wert": "siyanie"
+       },
+       {
+        "ru": "Я бу́ду игра́ть на гармо́ни.",
+        "de": "Ich werde Ziehharmonika spielen.",
+        "wert": "garmon",
+        "echo": {
+         "ru": "Гармо́нь на моро́зе? Ну-ну.",
+         "de": "Ziehharmonika im Frost? Soso."
+        }
+       }
+      ],
+      "falsch": [
+       {
+        "ru": "Я несу́ реце́пт борщ.",
+        "de": "Ich bringe Rezept Borschtsch.",
+        "hinweis": "реце́пт борща́ – Genitiv, denn wessen Rezept? борщ → борща́."
+       }
+      ],
+      "merke": "zachem"
+     },
+     {
+      "art": "frage",
+      "wer": "serezha",
+      "ru": "К кому́ вы идёте?",
+      "de": "Zu wem gehen Sie?",
+      "antworten": [
+       {
+        "ru": "К ко́ку Бори́су.",
+        "de": "Zum Koch Boris.",
+        "wert": "kok"
+       },
+       {
+        "ru": "К капита́ну Моро́зову.",
+        "de": "Zu Kapitän Morosow.",
+        "wert": "kapitan"
+       },
+       {
+        "ru": "К коту́ Ми́чману.",
+        "de": "Zum Kater Mitschman.",
+        "wert": "kot",
+        "echo": {
+         "ru": "Кот – ва́жный челове́к.",
+         "de": "Der Kater ist ein wichtiger Mann."
+        }
+       }
+      ],
+      "falsch": [
+       {
+        "ru": "К капита́н Моро́зов.",
+        "de": "Zu Kapitän Morosow (falsche Form).",
+        "hinweis": "к капита́ну Моро́зову – Dativ, denn к (zu) verlangt ihn."
+       }
+      ],
+      "merke": "komu"
+     },
+     {
+      "art": "frage",
+      "wer": "lida",
+      "ru": "Надо́лго?",
+      "de": "Für lange?",
+      "antworten": [
+       {
+        "ru": "На оди́н день.",
+        "de": "Für einen Tag.",
+        "wert": "1"
+       },
+       {
+        "ru": "На три дня.",
+        "de": "Für drei Tage.",
+        "wert": "3"
+       },
+       {
+        "ru": "На неде́лю.",
+        "de": "Für eine Woche.",
+        "wert": "7"
+       }
+      ],
+      "falsch": [
+       {
+        "ru": "На три день.",
+        "de": "Für drei Tag.",
+        "hinweis": "три дня – Genitiv Einzahl, denn nach 2, 3, 4 steht er."
+       }
+      ],
+      "merke": "srok"
+     },
+     {
+      "art": "frage",
+      "wer": "serezha",
+      "ru": "Приду́майте паро́ль!",
+      "de": "Denken Sie sich eine Parole aus!",
+      "antworten": [
+       {
+        "ru": "Борщ горя́чий.",
+        "de": "Der Borschtsch ist heiß.",
+        "wert": "borshch",
+        "echo": {
+         "ru": "Хоро́ший паро́ль.",
+         "de": "Eine gute Parole."
+        }
+       },
+       {
+        "ru": "Кот спит.",
+        "de": "Der Kater schläft.",
+        "wert": "kot"
+       },
+       {
+        "ru": "Снег бе́лый.",
+        "de": "Der Schnee ist weiß.",
+        "wert": "sneg",
+        "echo": {
+         "ru": "Секре́тно!",
+         "de": "Streng geheim!"
+        }
+       }
+      ],
+      "falsch": [
+       {
+        "ru": "Кот спят.",
+        "de": "Der Kater schlafen.",
+        "hinweis": "спит – dritte Person Einzahl, denn кот ist einer. спят sind mehrere."
+       }
+      ],
+      "merke": "parol"
+     }
+    ]
+   },
+   {
+    "ru": "Бага́ж",
+    "de": "Gepäck",
+    "schritte": [
+     {
+      "art": "sage",
+      "wer": "lida",
+      "ru": "А тепе́рь – рюкза́к.",
+      "de": "Und jetzt der Rucksack."
+     },
+     {
+      "art": "frage",
+      "wer": "lida",
+      "ru": "Что у вас в рюкзаке́?",
+      "de": "Was haben Sie im Rucksack?",
+      "antworten": [
+       {
+        "ru": "Там бутербро́ды.",
+        "de": "Da sind belegte Brote.",
+        "wert": "buterbrody"
+       },
+       {
+        "ru": "Там тёплые носки́.",
+        "de": "Da sind warme Socken.",
+        "wert": "noski"
+       },
+       {
+        "ru": "Там ба́нка варе́нья.",
+        "de": "Da ist ein Glas Marmelade.",
+        "wert": "varenie",
+        "echo": {
+         "ru": "Прове́рим… с ча́ем.",
+         "de": "Das prüfen wir … zum Tee."
+        }
+       }
+      ],
+      "falsch": [
+       {
+        "ru": "Там ба́нка варе́нье.",
+        "de": "Da ist Glas Marmelade.",
+        "hinweis": "ба́нка варе́нья – Genitiv, denn ein Glas wovon? -е → -я."
+       }
+      ],
+      "merke": "rucksack"
+     },
+     {
+      "art": "frage",
+      "wer": "serezha",
+      "ru": "Чей э́то рюкза́к?",
+      "de": "Wessen Rucksack ist das?",
+      "antworten": [
+       {
+        "ru": "Э́то мой рюкза́к.",
+        "de": "Das ist mein Rucksack."
+       },
+       {
+        "ru": "Мой, и бо́льше ничей.",
+        "de": "Meiner, und niemandes sonst."
+       }
+      ],
+      "falsch": [
+       {
+        "ru": "Э́то моя́ рюкза́к.",
+        "de": "Das ist „meine“ Rucksack.",
+        "hinweis": "мой рюкза́к – Nominativ männlich, denn рюкза́к ist männlich: мой, nicht моя́."
+       }
+      ]
+     },
+     {
+      "art": "frage",
+      "wer": "lida",
+      "ru": "А что у вас в карма́не?",
+      "de": "Und was haben Sie in der Tasche?",
+      "antworten": [
+       {
+        "ru": "Там ключ.",
+        "de": "Da ist ein Schlüssel.",
+        "wert": "klyuch"
+       },
+       {
+        "ru": "Там конфе́та.",
+        "de": "Da ist ein Bonbon.",
+        "wert": "konfeta"
+       },
+       {
+        "ru": "Там ры́бка для кота́.",
+        "de": "Da ist ein Fischlein für den Kater.",
+        "wert": "rybka",
+        "echo": {
+         "ru": "Кот уже́ идёт сюда́.",
+         "de": "Der Kater kommt schon her."
+        }
+       }
+      ],
+      "falsch": [
+       {
+        "ru": "Там ры́бка для кот.",
+        "de": "Da ist Fischlein für Kater.",
+        "hinweis": "для кота́ – Genitiv, denn для (für) verlangt ihn."
+       }
+      ],
+      "merke": "tasche"
+     },
+     {
+      "art": "frage",
+      "wer": "serezha",
+      "ru": "Мо́жно посмотре́ть?",
+      "de": "Darf man nachsehen?",
+      "antworten": [
+       {
+        "ru": "Да, коне́чно.",
+        "de": "Ja, natürlich."
+       },
+       {
+        "ru": "Да, то́лько осторо́жно.",
+        "de": "Ja, aber vorsichtig.",
+        "echo": {
+         "ru": "Я всегда́ осторо́жен.",
+         "de": "Ich bin immer vorsichtig."
+        }
+       }
+      ],
+      "falsch": [
+       {
+        "ru": "Да, я мо́жно.",
+        "de": "Ja, ich „darf man“.",
+        "hinweis": "мо́жно steht ohne я, denn es heißt „man darf“. „Ich kann“ ist я могу́."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "ru": "Перекрёстный допро́с",
+    "de": "Kreuzverhör",
+    "schritte": [
+     {
+      "art": "sage",
+      "wer": "serezha",
+      "ru": "Внима́ние: перекрёстный допро́с!",
+      "de": "Achtung: Kreuzverhör!"
+     },
+     {
+      "art": "sage",
+      "wer": "lida",
+      "ru": "Сейча́с мы всё прове́рим.",
+      "de": "Jetzt prüfen wir alles."
+     },
+     {
+      "art": "pruefe",
+      "wer": "lida",
+      "feld": "name",
+      "ru": "Повтори́те ва́шу фами́лию!",
+      "de": "Wiederholen Sie Ihren Nachnamen!",
+      "antworten": {
+       "ogurcov": {
+        "ru": "Моя́ фами́лия Огурцо́в.",
+        "de": "Mein Nachname ist Ogurzow."
+       },
+       "pelmeneva": {
+        "ru": "Моя́ фами́лия Пельме́нева.",
+        "de": "Mein Nachname ist Pelmenewa."
+       },
+       "borshchev": {
+        "ru": "Моя́ фами́лия Борщёв.",
+        "de": "Mein Nachname ist Borschtschow."
+       }
+      },
+      "falsch": []
+     },
+     {
+      "art": "pruefe",
+      "wer": "serezha",
+      "feld": "stadt",
+      "ru": "Где вы живёте?",
+      "de": "Wo wohnen Sie?",
+      "antworten": {
+       "moskva": {
+        "ru": "Я живу́ в Москве́.",
+        "de": "Ich wohne in Moskau."
+       },
+       "kazan": {
+        "ru": "Я живу́ в Каза́ни.",
+        "de": "Ich wohne in Kasan."
+       },
+       "sochi": {
+        "ru": "Я живу́ в Со́чи.",
+        "de": "Ich wohne in Sotschi."
+       }
+      },
+      "falsch": [
+       {
+        "ru": "Я живу́ в Москву́.",
+        "de": "Ich wohne „nach Moskau“.",
+        "hinweis": "в Москве́ – Präpositiv, denn wo? «в Москву́» heißt wohin."
+       }
+      ]
+     },
+     {
+      "art": "pruefe",
+      "wer": "lida",
+      "feld": "beruf",
+      "ru": "Кем вы рабо́таете?",
+      "de": "Als was arbeiten Sie?",
+      "antworten": {
+       "povar": {
+        "ru": "Я рабо́таю по́варом.",
+        "de": "Ich arbeite als Koch."
+       },
+       "fotograf": {
+        "ru": "Я рабо́таю фото́графом.",
+        "de": "Ich arbeite als Fotograf."
+       },
+       "muzykant": {
+        "ru": "Я рабо́таю музыка́нтом.",
+        "de": "Ich arbeite als Musiker."
+       }
+      },
+      "falsch": [
+       {
+        "ru": "Я рабо́таю по́вар.",
+        "de": "Ich arbeite Koch.",
+        "hinweis": "по́варом – Instrumental, denn рабо́тать кем? (als was arbeiten)."
+       }
+      ]
+     },
+     {
+      "art": "pruefe",
+      "wer": "serezha",
+      "feld": "fahrt",
+      "ru": "Зна́чит, вы прилете́ли на самолёте?",
+      "de": "Sie sind also mit dem Flugzeug gekommen?",
+      "antworten": {
+       "poezd": {
+        "ru": "Нет, мы прие́хали на по́езде.",
+        "de": "Nein, wir sind mit dem Zug gekommen."
+       },
+       "samolet": {
+        "ru": "Да, мы прилете́ли на самолёте.",
+        "de": "Ja, wir sind mit dem Flugzeug gekommen."
+       },
+       "sobaki": {
+        "ru": "Нет, мы прие́хали на соба́ках.",
+        "de": "Nein, wir sind mit dem Hundeschlitten gekommen."
+       }
+      },
+      "falsch": []
+     },
+     {
+      "art": "pruefe",
+      "wer": "lida",
+      "feld": "mit",
+      "ru": "Кто был с ва́ми в доро́ге?",
+      "de": "Wer war unterwegs bei Ihnen?",
+      "antworten": {
+       "vanya": {
+        "ru": "Со мной был води́тель Ва́ня.",
+        "de": "Bei mir war der Fahrer Wanja."
+       },
+       "babushka": {
+        "ru": "Со мной была́ ба́бушка.",
+        "de": "Bei mir war die Oma."
+       },
+       "sobaka": {
+        "ru": "Со мной была́ соба́ка.",
+        "de": "Bei mir war der Hund."
+       }
+      },
+      "falsch": [
+       {
+        "ru": "Со мной был ба́бушка.",
+        "de": "Bei mir „war er“ die Oma.",
+        "hinweis": "была́ – weibliche Form, denn ба́бушка ist weiblich. был ist männlich."
+       }
+      ]
+     },
+     {
+      "art": "pruefe",
+      "wer": "serezha",
+      "feld": "komu",
+      "ru": "А кто вас ждёт?",
+      "de": "Und wer erwartet Sie?",
+      "antworten": {
+       "kok": {
+        "ru": "Меня́ ждёт кок Бори́с.",
+        "de": "Mich erwartet der Koch Boris."
+       },
+       "kapitan": {
+        "ru": "Меня́ ждёт капита́н Моро́зов.",
+        "de": "Mich erwartet Kapitän Morosow."
+       },
+       "kot": {
+        "ru": "Меня́ ждёт кот Ми́чман.",
+        "de": "Mich erwartet der Kater Mitschman."
+       }
+      },
+      "falsch": [
+       {
+        "ru": "Меня́ ждёт ко́ка Бори́са.",
+        "de": "Mich erwartet „den Koch Boris“.",
+        "hinweis": "кок Бори́с – Nominativ, denn wer wartet? Er ist das Subjekt."
+       }
+      ]
+     },
+     {
+      "art": "pruefe",
+      "wer": "lida",
+      "feld": "srok",
+      "ru": "Когда́ вы пойдёте наза́д?",
+      "de": "Wann gehen Sie zurück?",
+      "antworten": {
+       "1": {
+        "ru": "Че́рез оди́н день.",
+        "de": "In einem Tag."
+       },
+       "3": {
+        "ru": "Че́рез три дня.",
+        "de": "In drei Tagen."
+       },
+       "7": {
+        "ru": "Че́рез неде́лю.",
+        "de": "In einer Woche."
+       }
+      },
+      "falsch": [
+       {
+        "ru": "Че́рез неде́ля.",
+        "de": "In Woche (falsche Form).",
+        "hinweis": "че́рез неде́лю – Akkusativ, denn че́рез verlangt ihn: -я → -ю."
+       }
+      ]
+     },
+     {
+      "art": "pruefe",
+      "wer": "serezha",
+      "feld": "parol",
+      "ru": "Паро́ль! Бы́стро!",
+      "de": "Die Parole! Schnell!",
+      "antworten": {
+       "borshch": {
+        "ru": "Борщ горя́чий.",
+        "de": "Der Borschtsch ist heiß."
+       },
+       "kot": {
+        "ru": "Кот спит.",
+        "de": "Der Kater schläft."
+       },
+       "sneg": {
+        "ru": "Снег бе́лый.",
+        "de": "Der Schnee ist weiß."
+       }
+      },
+      "falsch": []
+     }
+    ]
+   }
+  ],
+  "wiederhole": {
+   "ru": "Как? Повтори́те, пожа́луйста!",
+   "de": "Wie bitte? Wiederholen Sie das bitte!"
+  },
+  "widerspruch": {
+   "serezha": {
+    "ru": "Стоп! Э́то не схо́дится.",
+    "de": "Halt! Das passt nicht zusammen."
+   },
+   "lida": {
+    "ru": "Стоп! Ра́ньше вы говори́ли друго́е.",
+    "de": "Halt! Vorhin haben Sie etwas anderes gesagt."
+   }
+  },
+  "ruhe": {
+   "ru": "Споко́йно! Вот вам горя́чий чай.",
+   "de": "Ganz ruhig! Hier ist heißer Tee für Sie."
+  },
+  "ende": [
+   {
+    "wer": "serezha",
+    "ru": "Всё в поря́дке.",
+    "de": "Alles in Ordnung."
+   },
+   {
+    "wer": "lida",
+    "ru": "Ла́дно. Печа́ть я поста́влю.",
+    "de": "Na gut. Den Stempel setze ich."
+   },
+   {
+    "wer": "serezha",
+    "auf": true,
+    "ru": "Шлагба́ум откры́т. Проходи́те!",
+    "de": "Die Schranke ist offen. Gehen Sie durch!"
+   }
+  ],
+  "stempel": {
+   "ru": "ПРОВЕ́РЕНО",
+   "de": "geprüft"
+  },
+  "ziele": [
+   {
+    "modul": "prichal",
+    "ru": "Пешко́м на прича́л",
+    "de": "zu Fuß zum Anleger",
+    "satz": "Я иду́ на прича́л.",
+    "satz_de": "Ich gehe zum Anleger."
+   },
+   {
+    "modul": "podlodka",
+    "ru": "Пешко́м на подво́дную ло́дку",
+    "de": "zu Fuß zum U-Boot",
+    "satz": "Я иду́ на подво́дную ло́дку.",
+    "satz_de": "Ich gehe zum U-Boot."
+   }
+  ]
+ }
+}

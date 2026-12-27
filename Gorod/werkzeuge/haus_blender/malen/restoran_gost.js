@@ -1,0 +1,22 @@
+const GROESSE = 2048;
+const BLAU = '#16324f', GOLD = '#d9b46a', CREME = '#f6f1e4';
+function eule(c, x, y, r) {
+    c.fillStyle = '#fdfdfb'; c.beginPath(); c.ellipse(x, y + r * 0.45, r * 0.82, r * 1.05, 0, 0, 7); c.fill(); kreis(c, x, y - r * 0.45, r * 0.68, '#fdfdfb');
+    [-1, 1].forEach(s => { kreis(c, x + s * r * 0.27, y - r * 0.5, r * 0.21, '#f2c230'); kreis(c, x + s * r * 0.27, y - r * 0.5, r * 0.1, '#14100c'); });
+    form(c, '#3a3128', [[x - r * 0.08, y - r * 0.32], [x + r * 0.08, y - r * 0.32], [x, y - r * 0.12]]);
+}
+function schild(t, px = 58) { return (c, w, h) => { voll(c, w, h, BLAU); c.strokeStyle = GOLD; c.lineWidth = 6; c.strokeRect(7, 7, w - 14, h - 14); schrift(c, t, w / 2, h / 2 + 3, px, '#f3e4bc', { max: w - 34 }); }; }
+function karte(t) { return (c, w, h) => { voll(c, w, h, '#fbfaf4'); c.strokeStyle = '#8a3b2f'; c.lineWidth = 6; c.strokeRect(5, 5, w - 10, h - 10); schrift(c, t, w / 2, h / 2 + 2, 54, '#24282e', { max: w - 24 }); }; }
+const FELDER = {
+    nadpis: [760, 210, (c, w, h) => { voll(c, w, h, BLAU); c.strokeStyle = GOLD; c.lineWidth = 7; c.strokeRect(9, 9, w - 18, h - 18); eule(c, 96, 98, 54); schrift(c, 'ЗАВТРАК', w / 2 + 60, 74, 84, '#f7edd0'); schrift(c, 'с 7:00 до 10:30', w / 2 + 60, 156, 46, GOLD); }],
+    tafel: [360, 460, (c, w, h) => { voll(c, w, h, '#26332c'); c.strokeStyle = '#a9845a'; c.lineWidth = 16; c.strokeRect(8, 8, w - 16, h - 16); schrift(c, 'Сегодня', w / 2, 62, 54, '#fdf6d8'); ['каша на молоке', 'блины с мёдом', 'сырники', 'яйца', 'свежий сок', 'кофе и чай'].forEach((t, i) => schrift(c, t, w / 2, 136 + i * 50, 34, '#f1f4ea', { max: w - 40, dick: 400 })); }],
+    k_kasha: [260, 100, karte('Каша')], k_bliny: [260, 100, karte('Блины')], k_syrniki: [260, 100, karte('Сырники')], k_yayca: [260, 100, karte('Яйца')],
+    k_kolbasa: [260, 100, karte('Колбаса')], k_syr: [260, 100, karte('Сыр')], k_sok: [260, 100, karte('Сок')], k_khleb: [260, 100, karte('Хлеб')],
+    liste: [260, 360, (c, w, h) => { voll(c, w, h, '#fbfaf4'); schrift(c, 'Номера гостей', w / 2, 34, 28, BLAU); ['101 ✓', '204 ✓', '303', '305', '402 ✓', '503', '505 ✓'].forEach((t, i) => { const y = 84 + i * 38; schrift(c, t, 40, y, 28, '#24282e', { mitte: false }); strich(c, '#c9bfa6', 2, [[30, y + 18], [w - 30, y + 18]]); }); }],
+    s_vhod: [520, 110, schild('Назовите номер комнаты', 34)],
+    bild1: [460, 340, (c, w, h) => { verlauf(c, w, h, '#f6e6c2', '#f3d49a'); voll(c, w, 0, '#fff'); c.fillStyle = '#8a5a36'; c.fillRect(0, 250, w, 90); c.fillStyle = '#d9ae5c'; c.beginPath(); c.ellipse(150, 196, 64, 62, 0, 0, 7); c.fill(); c.fillRect(132, 110, 36, 34); c.beginPath(); c.ellipse(150, 108, 34, 10, 0, 0, 7); c.fill(); strich(c, '#d9ae5c', 16, [[92, 170], [58, 190], [92, 222]]); strich(c, '#d9ae5c', 16, [[208, 170], [242, 190], [208, 222]]); c.fillRect(120, 250, 60, 14); for (let i = 0; i < 3; i++) { kreis(c, 320 + i * 44, 238, 22, '#c4342c'); } c.fillStyle = '#f1ece0'; c.beginPath(); c.ellipse(350, 264, 90, 16, 0, 0, 7); c.fill(); strich(c, '#fff', 6, [[150, 82], [140, 62], [156, 40]]); }],
+    bild2: [420, 320, (c, w, h) => { verlauf(c, w, h, '#a8c6e0', '#eef3f8'); c.fillStyle = '#f4f7fb'; c.fillRect(0, 210, w, 110); [70, 130, 340].forEach((x, i) => tanne(c, x, 260 + i * 8, 130, '#2f5a44')); haus(c, 240, 235, 120, '#b9774a', '#e8eef6'); const z = zufall(4); for (let i = 0; i < 70; i++) kreis(c, z() * w, z() * h, 1 + z() * 2.4, '#fff'); }],
+    uhr: [240, 240, (c, w, h) => { voll(c, w, h, '#b98f4a'); kreis(c, 120, 120, 112, '#fbfaf5'); for (let i = 1; i <= 12; i++) { const a = i * Math.PI / 6; schrift(c, String(i), 120 + Math.sin(a) * 86, 120 - Math.cos(a) * 86, 26, '#222', { font: 'Arial' }); } strich(c, '#111', 9, [[120, 120], [66, 100]]); strich(c, '#111', 6, [[120, 120], [120, 200]]); kreis(c, 120, 120, 8, '#a8322a'); }],
+    tuch: [400, 300, (c, w, h) => { voll(c, w, h, '#f4efe2'); c.strokeStyle = '#1d4466'; c.lineWidth = 8; c.strokeRect(18, 18, w - 36, h - 36); c.lineWidth = 3; c.strokeRect(36, 36, w - 72, h - 72); for (let x = 60; x < w - 40; x += 40) { flo(c, x, 27); flo(c, x, h - 27); } function flo(c, x, y) { kreis(c, x, y, 4, '#c4342c'); } }],
+    display: [300, 200, (c, w, h) => { voll(c, w, h, '#1c2430'); schrift(c, 'Кофемашина', w / 2, 34, 30, '#f3e4bc'); ['эспрессо', 'капучино', 'латте', 'вода'].forEach((t, i) => { const x = 14 + (i % 2) * 142, y = 66 + Math.floor(i / 2) * 62; c.fillStyle = '#394657'; c.fillRect(x, y, 130, 52); schrift(c, t, x + 65, y + 27, 24, '#fff', { font: 'Arial' }); }); }],
+};

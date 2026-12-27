@@ -1,0 +1,47 @@
+{
+  "titel": {
+    "ru": "Пресс-це́нтр",
+    "de": "Pressesaal"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в пресс-це́нтр.",
+  "satz_hin_de": "Ich gehe ins Pressezentrum.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Vor der Konferenz",
+    "istoriya": "Lektionen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🎙️",
+      "text": "Die Mikrofone werden geprüft …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "kreml",
+      "zeichen": "🏰",
+      "ru": "На Собо́рную пло́щадь",
+      "de": "Kathedralenplatz"
+    },
+    {
+      "id": "dvorets",
+      "zeichen": "🏛️",
+      "ru": "Во дворе́ц",
+      "de": "Kremlpalast: Staat und Verfassung"
+    }
+  ],
+  "farbe": "#1d4f96",
+  "breite": 250
+}

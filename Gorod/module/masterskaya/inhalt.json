@@ -1,0 +1,1933 @@
+{
+ "entdecken_hinweis": "Schau dich in Weras Atelier um. Tippe alles an: Jedes Ding hat einen Namen.",
+ "woerter": [
+  {
+   "id": "molbert",
+   "ru": "мольбе́рт",
+   "de": "die Staffelei",
+   "genus": "m",
+   "hotspot": "hs-molbert",
+   "satz": "Холст стои́т на мольбе́рте.",
+   "satz_de": "Die Leinwand steht auf der Staffelei.",
+   "hinweis": "на мольбе́рте – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "kholst",
+   "ru": "холст",
+   "de": "die Leinwand",
+   "genus": "m",
+   "hotspot": "hs-kholst",
+   "satz": "Ве́ра смо́трит на холст.",
+   "satz_de": "Wera schaut auf die Leinwand.",
+   "hinweis": "на холст – Akkusativ, denn wohin schaut sie? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "palitra",
+   "ru": "пали́тра",
+   "de": "die Palette",
+   "genus": "f",
+   "hotspot": "hs-palitra",
+   "satz": "Кра́ски на пали́тре.",
+   "satz_de": "Die Farben sind auf der Palette.",
+   "hinweis": "на пали́тре – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "kisti",
+   "ru": "ки́сти",
+   "de": "die Pinsel",
+   "genus": "pl",
+   "hotspot": "hs-kisti",
+   "satz": "Ки́сти стоя́т в ба́нке.",
+   "satz_de": "Die Pinsel stehen im Glas.",
+   "hinweis": "в ба́нке – Präpositiv, denn wo? Einzahl: кисть (weiblich)."
+  },
+  {
+   "id": "fartuk",
+   "ru": "фа́ртук",
+   "de": "die Schürze",
+   "genus": "m",
+   "hotspot": "hs-fartuk",
+   "satz": "Ве́ра надева́ет фа́ртук.",
+   "satz_de": "Wera zieht die Schürze an.",
+   "hinweis": "фа́ртук – Akkusativ, denn was zieht sie an? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "kraski",
+   "ru": "кра́ски",
+   "de": "die Farben",
+   "genus": "pl",
+   "hotspot": "hs-kraski",
+   "satz": "Она́ пи́шет кра́сками.",
+   "satz_de": "Sie malt mit Farben.",
+   "hinweis": "кра́сками – Instrumental Mehrzahl, denn womit? Endung -ами. Einzahl: кра́ска."
+  },
+  {
+   "id": "tyubik",
+   "ru": "тю́бик",
+   "de": "die Tube",
+   "genus": "m",
+   "hotspot": "hs-tyubik",
+   "satz": "В тю́бике си́няя кра́ска.",
+   "satz_de": "In der Tube ist blaue Farbe.",
+   "hinweis": "в тю́бике – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "kartina",
+   "ru": "карти́на",
+   "de": "das Bild",
+   "genus": "f",
+   "hotspot": "hs-kartina",
+   "satz": "На стене́ виси́т карти́на.",
+   "satz_de": "An der Wand hängt ein Bild.",
+   "hinweis": "на стене́ – Präpositiv, denn wo? карти́на – Nominativ: Sie ist es, die hängt."
+  },
+  {
+   "id": "vaza",
+   "ru": "ва́за",
+   "de": "die Vase",
+   "genus": "f",
+   "hotspot": "hs-vaza",
+   "satz": "Цветы́ стоя́т в ва́зе.",
+   "satz_de": "Die Blumen stehen in der Vase.",
+   "hinweis": "в ва́зе – Präpositiv, denn wo? Endung -а → -е. Hier: си́няя ва́за – blaue Vase."
+  },
+  {
+   "id": "kuvshin",
+   "ru": "кувши́н",
+   "de": "der Krug",
+   "genus": "m",
+   "hotspot": "hs-kuvshin",
+   "satz": "В кувши́не вода́.",
+   "satz_de": "Im Krug ist Wasser.",
+   "hinweis": "в кувши́не – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "yabloko",
+   "ru": "я́блоко",
+   "de": "der Apfel",
+   "genus": "n",
+   "hotspot": "hs-yabloko",
+   "satz": "Я рису́ю кра́сное я́блоко.",
+   "satz_de": "Ich zeichne einen roten Apfel.",
+   "hinweis": "я́блоко ist sächlich: кра́сное. Akkusativ, denn was? Sächlich: wie im Nominativ."
+  },
+  {
+   "id": "byust",
+   "ru": "бюст",
+   "de": "die Büste (Gipskopf)",
+   "genus": "m",
+   "hotspot": "hs-byust",
+   "satz": "Бюст стои́т в углу́.",
+   "satz_de": "Die Büste steht in der Ecke.",
+   "hinweis": "в углу́ – Präpositiv, denn wo? у́гол → в углу́ mit Sonderendung -у́."
+  },
+  {
+   "id": "vedro",
+   "ru": "ведро́",
+   "de": "der Eimer",
+   "genus": "n",
+   "hotspot": "hs-vedro",
+   "satz": "В ведре́ голуба́я кра́ска.",
+   "satz_de": "Im Eimer ist hellblaue Farbe.",
+   "hinweis": "в ведре́ – Präpositiv, denn wo? ведро́ → ведре́."
+  },
+  {
+   "id": "tryapka",
+   "ru": "тря́пка",
+   "de": "der Lappen",
+   "genus": "f",
+   "hotspot": "hs-tryapka",
+   "satz": "Ве́ра вытира́ет кисть тря́пкой.",
+   "satz_de": "Wera wischt den Pinsel mit einem Lappen ab.",
+   "hinweis": "тря́пкой – Instrumental, denn womit? Endung -а → -ой."
+  },
+  {
+   "id": "rama",
+   "ru": "ра́ма",
+   "de": "der Rahmen",
+   "genus": "f",
+   "hotspot": "hs-rama",
+   "satz": "Карти́на в ра́ме краси́вая.",
+   "satz_de": "Das Bild im Rahmen ist schön.",
+   "hinweis": "в ра́ме – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "eskiz",
+   "ru": "эски́з",
+   "de": "die Skizze",
+   "genus": "m",
+   "hotspot": "hs-eskiz",
+   "satz": "На стене́ виси́т эски́з.",
+   "satz_de": "An der Wand hängt eine Skizze.",
+   "hinweis": "на стене́ – Präpositiv, denn wo? эски́з – Nominativ."
+  },
+  {
+   "id": "albom",
+   "ru": "альбо́м",
+   "de": "der Zeichenblock",
+   "genus": "m",
+   "hotspot": "hs-albom",
+   "satz": "Я рису́ю в альбо́ме.",
+   "satz_de": "Ich zeichne in den Block.",
+   "hinweis": "в альбо́ме – Präpositiv, denn wo zeichne ich? Endung -е."
+  },
+  {
+   "id": "karandash",
+   "ru": "каранда́ш",
+   "de": "der Bleistift",
+   "genus": "m",
+   "hotspot": "hs-karandash",
+   "satz": "Я рису́ю карандашо́м.",
+   "satz_de": "Ich zeichne mit dem Bleistift.",
+   "hinweis": "карандашо́м – Instrumental, denn womit? Die Betonung wandert auf die Endung -о́м."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "stol",
+   "ru": "стол",
+   "de": "der Tisch",
+   "genus": "m",
+   "satz": "Ва́за стои́т на столе́.",
+   "satz_de": "Die Vase steht auf dem Tisch.",
+   "hinweis": "на столе́ – Präpositiv, denn wo? Endung -е́."
+  },
+  {
+   "id": "stolik",
+   "ru": "сто́лик",
+   "de": "der Beistelltisch",
+   "genus": "m",
+   "satz": "Пали́тра лежи́т на сто́лике.",
+   "satz_de": "Die Palette liegt auf dem Tischchen.",
+   "hinweis": "на сто́лике – Präpositiv, denn wo? сто́лик ist die Verkleinerung von стол."
+  },
+  {
+   "id": "skatert",
+   "ru": "ска́терть",
+   "de": "die Tischdecke",
+   "genus": "f",
+   "satz": "Ска́терть в кле́тку.",
+   "satz_de": "Die Tischdecke ist kariert.",
+   "hinweis": "в кле́тку – kariert: feste Wendung mit Akkusativ. ска́терть ist weiblich."
+  },
+  {
+   "id": "tsvetok",
+   "ru": "цвето́к",
+   "de": "die Blume",
+   "genus": "m",
+   "satz": "Э́тот цвето́к жёлтый.",
+   "satz_de": "Diese Blume ist gelb.",
+   "hinweis": "жёлтый – männlich, denn цвето́к ist männlich. Mehrzahl: цветы́."
+  },
+  {
+   "id": "banka",
+   "ru": "ба́нка",
+   "de": "das Glas (Behälter)",
+   "genus": "f",
+   "satz": "В ба́нке вода́ и ки́сти.",
+   "satz_de": "Im Glas sind Wasser und Pinsel.",
+   "hinweis": "в ба́нке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "taburetka",
+   "ru": "табуре́тка",
+   "de": "der Hocker",
+   "genus": "f",
+   "satz": "Альбо́м лежи́т на табуре́тке.",
+   "satz_de": "Der Block liegt auf dem Hocker.",
+   "hinweis": "на табуре́тке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "kot",
+   "ru": "кот",
+   "de": "der Kater",
+   "genus": "m",
+   "satz": "Кот сиди́т на подоко́ннике.",
+   "satz_de": "Der Kater sitzt auf der Fensterbank.",
+   "hinweis": "на подоко́ннике – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "radio",
+   "ru": "ра́дио",
+   "de": "das Radio",
+   "genus": "n",
+   "satz": "Ра́дио игра́ет ти́хо.",
+   "satz_de": "Das Radio spielt leise.",
+   "hinweis": "ра́дио ist sächlich und verändert sich nie."
+  },
+  {
+   "id": "kreslo",
+   "ru": "кре́сло",
+   "de": "der Sessel",
+   "genus": "n",
+   "satz": "Ба́бушка сиди́т в кре́сле.",
+   "satz_de": "Oma sitzt im Sessel.",
+   "hinweis": "в кре́сле – Präpositiv, denn wo? Endung -о → -е."
+  },
+  {
+   "id": "podushka",
+   "ru": "поду́шка",
+   "de": "das Kissen",
+   "genus": "f",
+   "satz": "На кре́сле лежи́т жёлтая поду́шка.",
+   "satz_de": "Auf dem Sessel liegt ein gelbes Kissen.",
+   "hinweis": "на кре́сле – Präpositiv, denn wo? жёлтая – weiblich, denn поду́шка."
+  },
+  {
+   "id": "stellazh",
+   "ru": "стелла́ж",
+   "de": "das Regal",
+   "genus": "m",
+   "satz": "Кра́ски стоя́т на стеллаже́.",
+   "satz_de": "Die Farben stehen im Regal.",
+   "hinweis": "на стеллаже́ – Präpositiv, denn wo? Die Betonung wandert ans Ende."
+  },
+  {
+   "id": "knigi",
+   "ru": "кни́ги",
+   "de": "die Bücher",
+   "genus": "pl",
+   "satz": "На стеллаже́ стоя́т кни́ги.",
+   "satz_de": "Im Regal stehen Bücher.",
+   "hinweis": "Einzahl: кни́га. на стеллаже́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "chaynik",
+   "ru": "ча́йник",
+   "de": "die Teekanne",
+   "genus": "m",
+   "satz": "Ча́йник ещё горя́чий.",
+   "satz_de": "Die Teekanne ist noch heiß.",
+   "hinweis": "горя́чий – männlich, denn ча́йник ist männlich."
+  },
+  {
+   "id": "chashka",
+   "ru": "ча́шка",
+   "de": "die Tasse",
+   "genus": "f",
+   "satz": "Ча́шка си́няя, а ча́йник бе́лый.",
+   "satz_de": "Die Tasse ist blau und die Kanne weiß.",
+   "hinweis": "си́няя – weiches Adjektiv, weiblich auf -яя."
+  },
+  {
+   "id": "korobka",
+   "ru": "коро́бка",
+   "de": "die Schachtel",
+   "genus": "f",
+   "satz": "Коро́бка стои́т на стеллаже́.",
+   "satz_de": "Die Schachtel steht im Regal.",
+   "hinweis": "на стеллаже́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "rakovina",
+   "ru": "ра́ковина",
+   "de": "das Waschbecken",
+   "genus": "f",
+   "satz": "Ки́сти мо́ют в ра́ковине.",
+   "satz_de": "Die Pinsel wäscht man im Waschbecken.",
+   "hinweis": "в ра́ковине – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "kran",
+   "ru": "кран",
+   "de": "der Wasserhahn",
+   "genus": "m",
+   "satz": "Закро́й, пожа́луйста, кран.",
+   "satz_de": "Mach bitte den Hahn zu.",
+   "hinweis": "кран – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "mylo",
+   "ru": "мы́ло",
+   "de": "die Seife",
+   "genus": "n",
+   "satz": "Мы́ло лежи́т на ра́ковине.",
+   "satz_de": "Die Seife liegt auf dem Becken.",
+   "hinweis": "на ра́ковине – Präpositiv, denn wo?"
+  },
+  {
+   "id": "polotentse",
+   "ru": "полоте́нце",
+   "de": "das Handtuch",
+   "genus": "n",
+   "satz": "Полоте́нце виси́т у ра́ковины.",
+   "satz_de": "Das Handtuch hängt am Becken.",
+   "hinweis": "у ра́ковины – Genitiv, denn у (an, bei) verlangt ihn."
+  },
+  {
+   "id": "klyaksa",
+   "ru": "кля́кса",
+   "de": "der Farbklecks",
+   "genus": "f",
+   "satz": "На полу́ больша́я кля́кса.",
+   "satz_de": "Auf dem Boden ist ein großer Klecks.",
+   "hinweis": "на полу́ – Präpositiv, denn wo? Sonderendung -у́. больша́я – weiblich."
+  },
+  {
+   "id": "lyustra",
+   "ru": "лю́стра",
+   "de": "die Deckenlampe",
+   "genus": "f",
+   "satz": "Лю́стра виси́т под потолко́м.",
+   "satz_de": "Die Lampe hängt unter der Decke.",
+   "hinweis": "под потолко́м – Instrumental, denn под bei „wo?“."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "Худо́жнику ну́жно большо́е окно́.",
+   "satz_de": "Ein Maler braucht ein großes Fenster.",
+   "hinweis": "Худо́жнику – Dativ, denn wem ist es nötig? большо́е – sächlich."
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "Кот лю́бит подоко́нник.",
+   "satz_de": "Der Kater liebt die Fensterbank.",
+   "hinweis": "подоко́нник – Akkusativ, denn was liebt er? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Андре́й закрыва́ет дверь.",
+   "satz_de": "Andrej macht die Tür zu.",
+   "hinweis": "дверь – Akkusativ, denn was? Weiblich auf -ь: unverändert."
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "Одна́ стена́ из кирпича́.",
+   "satz_de": "Eine Wand ist aus Ziegeln.",
+   "hinweis": "из кирпича́ – Genitiv, denn из (aus) verlangt ihn."
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (oben)",
+   "genus": "m",
+   "satz": "Потоло́к высо́кий и бе́лый.",
+   "satz_de": "Die Decke ist hoch und weiß.",
+   "hinweis": "высо́кий, бе́лый – männlich, denn потоло́к."
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Fußboden",
+   "genus": "m",
+   "satz": "На полу́ кра́ски.",
+   "satz_de": "Auf dem Boden ist Farbe.",
+   "hinweis": "на полу́ – Präpositiv, denn wo? Sonderendung -у́."
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Пли́нтус бе́лый.",
+   "satz_de": "Die Fußleiste ist weiß.",
+   "hinweis": "männlich: бе́лый пли́нтус."
+  },
+  {
+   "id": "batareya",
+   "ru": "батаре́я",
+   "de": "der Heizkörper",
+   "genus": "f",
+   "satz": "Зимо́й батаре́я тёплая.",
+   "satz_de": "Im Winter ist der Heizkörper warm.",
+   "hinweis": "зимо́й – im Winter: Instrumental der Zeit, ohne Präposition."
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель у две́ри.",
+   "satz_de": "Der Lichtschalter ist an der Tür.",
+   "hinweis": "у две́ри – Genitiv, denn у verlangt ihn: дверь → две́ри."
+  },
+  {
+   "id": "rozetka",
+   "ru": "розе́тка",
+   "de": "die Steckdose",
+   "genus": "f",
+   "satz": "Розе́тка на стене́.",
+   "satz_de": "Die Steckdose ist an der Wand.",
+   "hinweis": "на стене́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "mama",
+   "ru": "ма́ма",
+   "de": "die Mama",
+   "genus": "f",
+   "satz": "Ма́ма лю́бит рисова́ть.",
+   "satz_de": "Mama malt gern.",
+   "hinweis": "люби́ть + Verb im Infinitiv: etwas gern tun."
+  },
+  {
+   "id": "babushka",
+   "ru": "ба́бушка",
+   "de": "die Oma",
+   "genus": "f",
+   "satz": "Ве́ра пи́шет портре́т ба́бушки.",
+   "satz_de": "Wera malt ein Porträt der Oma.",
+   "hinweis": "ба́бушки – Genitiv, denn wessen Porträt? Endung -а → -и (nach к)."
+  }
+ ],
+ "raum": {
+  "start": {
+   "x": 3.1,
+   "z": -0.55,
+   "dreh": 0.42,
+   "neig": -0.17
+  },
+  "orte": [
+   {
+    "x": 3.1,
+    "z": -0.55,
+    "dreh": 0.42,
+    "neig": -0.17,
+    "ru": "Вся мастерска́я",
+    "de": "ganzes Atelier"
+   },
+   {
+    "x": 2.45,
+    "z": -1.3,
+    "dreh": 0.55,
+    "neig": -0.15,
+    "ru": "Мольбе́рт",
+    "de": "Staffelei"
+   },
+   {
+    "x": 2.9,
+    "z": -2.0,
+    "dreh": -0.35,
+    "neig": -0.22,
+    "ru": "Окно́ и натюрмо́рт",
+    "de": "Fenster und Stillleben"
+   },
+   {
+    "x": 2.4,
+    "z": -1.25,
+    "dreh": -1.15,
+    "neig": -0.18,
+    "ru": "Кре́сло",
+    "de": "Sessel"
+   },
+   {
+    "x": 2.0,
+    "z": -1.2,
+    "dreh": 1.5,
+    "neig": -0.3,
+    "ru": "Ра́ковина и ки́сти",
+    "de": "Becken und Pinsel"
+   },
+   {
+    "x": 3.2,
+    "z": -1.3,
+    "dreh": -1.9,
+    "neig": -0.22,
+    "ru": "Стелла́ж",
+    "de": "Regal"
+   }
+  ],
+  "spiegel": [
+   2.5,
+   1.5,
+   -2.3
+  ],
+  "figuren": {
+   "mama": {
+    "name": "Ве́ра",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#6b4226",
+    "oben": "#d9a7a0",
+    "hose": "#4a4f66",
+    "x": 0.72,
+    "z": -2.62,
+    "ry": 0.7,
+    "schuerze": "#4f7196"
+   },
+   "babushka": {
+    "name": "Ни́на Петро́вна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#c9c4bc",
+    "oben": "#8a6f9a",
+    "hose": "#5a4a58",
+    "x": 4.15,
+    "z": -2.15,
+    "ry": -1.5707963267948966,
+    "sitzt": true,
+    "beine": true
+   },
+   "papa": {
+    "name": "Андре́й",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#7d93ab",
+    "hose": "#3a3f4a",
+    "x": 2.9,
+    "z": -1.2,
+    "ry": -2.3,
+    "weg": true
+   },
+   "kolya": {
+    "name": "Ко́ля",
+    "stimme": "weiblich",
+    "haar": "#a8743e",
+    "oben": "#5f9a6a",
+    "hose": "#4a6a94",
+    "gross": 0.68,
+    "x": 1.3,
+    "z": -1.35,
+    "ry": -2.6,
+    "weg": true
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "portret",
+   "ru": "Портре́т ба́бушки",
+   "de": "Das Porträt der Oma",
+   "zeichen": "🖼️",
+   "thema": "Ein Porträt, das jemand anderem ähnelt",
+   "szenen": [
+    {
+     "ru": "Ве́ра пи́шет портре́т ба́бушки.",
+     "de": "Wera malt ein Porträt der Oma.",
+     "ort": 1,
+     "licht": "morgen"
+    },
+    {
+     "ru": "Ба́бушка сиди́т в кре́сле и не дви́гается.",
+     "de": "Oma sitzt im Sessel und bewegt sich nicht.",
+     "blick": "babushka"
+    },
+    {
+     "ru": "Мо́жно уже́ посмотре́ть?",
+     "de": "Darf ich schon schauen?",
+     "wer": "babushka"
+    },
+    {
+     "ru": "Ещё нет! Сиди́ ти́хо.",
+     "de": "Noch nicht! Sitz still.",
+     "wer": "mama"
+    },
+    {
+     "ru": "Ве́ра берёт си́нюю кра́ску для фо́на.",
+     "de": "Wera nimmt blaue Farbe für den Hintergrund.",
+     "blick": "tyubik"
+    },
+    {
+     "ru": "Пото́м она́ смо́трит на кота́ и берёт ора́нжевую.",
+     "de": "Dann schaut sie den Kater an und nimmt Orange.",
+     "blick": "kot"
+    },
+    {
+     "ru": "Ба́рсик сиди́т на подоко́ннике и пози́рует то́же.",
+     "de": "Barsik sitzt auf der Fensterbank und steht auch Modell.",
+     "blick": "kot"
+    },
+    {
+     "ru": "Гото́во! Посмотри́!",
+     "de": "Fertig! Schau!",
+     "wer": "mama"
+    },
+    {
+     "ru": "Ба́бушка встаёт и смо́трит на холст.",
+     "de": "Oma steht auf und schaut auf die Leinwand.",
+     "ort": 1,
+     "figuren": {
+      "babushka": {
+       "x": 2.9,
+       "z": -1.8,
+       "ry": -2.2,
+       "sitzt": false,
+       "beine": false
+      }
+     }
+    },
+    {
+     "ru": "У меня́ усы́? И у́ши?",
+     "de": "Ich habe einen Schnurrbart? Und Ohren?",
+     "wer": "babushka"
+    },
+    {
+     "ru": "Э́то не я, э́то Ба́рсик в очка́х!",
+     "de": "Das bin nicht ich, das ist Barsik mit Brille!",
+     "wer": "babushka"
+    },
+    {
+     "ru": "Зна́чит, у нас есть портре́т Ба́рсика!",
+     "de": "Dann haben wir ein Porträt von Barsik!",
+     "wer": "mama"
+    },
+    {
+     "ru": "Ба́бушка смеётся и ве́шает карти́ну на сте́ну.",
+     "de": "Oma lacht und hängt das Bild an die Wand.",
+     "blick": "kartina"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Чей портре́т пи́шет Ве́ра?",
+     "de": "Wessen Porträt malt Wera?",
+     "richtig": {
+      "ru": "Портре́т ба́бушки.",
+      "de": "Das Porträt der Oma."
+     },
+     "falsch": [
+      {
+       "ru": "Портре́т де́душки.",
+       "de": "Das Porträt des Opas.",
+       "hinweis": "Den Opa gibt es in dieser Geschichte nicht. Wer sitzt im Sessel?"
+      },
+      {
+       "ru": "Портре́т Ко́ли.",
+       "de": "Das Porträt von Kolja.",
+       "hinweis": "Kolja ist nicht im Atelier. Wer sitzt im Sessel?"
+      }
+     ]
+    },
+    {
+     "ru": "Где сиди́т Ба́рсик?",
+     "de": "Wo sitzt Barsik?",
+     "richtig": {
+      "ru": "Он сиди́т на подоко́ннике.",
+      "de": "Er sitzt auf der Fensterbank."
+     },
+     "falsch": [
+      {
+       "ru": "Он сиди́т в кре́сле.",
+       "de": "Er sitzt im Sessel.",
+       "hinweis": "Im Sessel sitzt jemand anderes."
+      },
+      {
+       "ru": "Он сиди́т на столе́.",
+       "de": "Er sitzt auf dem Tisch.",
+       "hinweis": "Auf dem Tisch stehen Vase und Äpfel. Schau zum Fenster."
+      }
+     ]
+    },
+    {
+     "ru": "Что у ба́бушки на карти́не?",
+     "de": "Was hat die Oma auf dem Bild?",
+     "richtig": {
+      "ru": "Усы́ и у́ши.",
+      "de": "Einen Schnurrbart und Ohren."
+     },
+     "falsch": [
+      {
+       "ru": "Борода́.",
+       "de": "Einen Vollbart.",
+       "hinweis": "борода́ ist ein Vollbart. Die Oma nennt etwas, das Katzen haben."
+      },
+      {
+       "ru": "Шля́па.",
+       "de": "Einen Hut.",
+       "hinweis": "Von einem Hut ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лает ба́бушка в конце́?",
+     "de": "Was tut die Oma am Ende?",
+     "richtig": {
+      "ru": "Она́ смеётся и ве́шает карти́ну.",
+      "de": "Sie lacht und hängt das Bild auf."
+     },
+     "falsch": [
+      {
+       "ru": "Она́ пла́чет.",
+       "de": "Sie weint.",
+       "hinweis": "Die Oma nimmt es mit Humor."
+      },
+      {
+       "ru": "Она́ сно́ва сади́тся в кре́сло.",
+       "de": "Sie setzt sich wieder in den Sessel.",
+       "hinweis": "Am Ende geht es um das Bild und die Wand."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    8,
+    9,
+    11
+   ]
+  },
+  {
+   "id": "nikogda",
+   "ru": "Карти́на, кото́рая не конча́ется",
+   "de": "Das Bild, das nie fertig wird",
+   "zeichen": "⏳",
+   "thema": "Noch nicht fertig: ещё, уже́, никогда́",
+   "szenen": [
+    {
+     "ru": "Ве́ра пи́шет э́ту карти́ну уже́ три неде́ли.",
+     "de": "Wera malt schon drei Wochen an diesem Bild.",
+     "ort": 1,
+     "licht": "morgen",
+     "figuren": {
+      "babushka": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Андре́й захо́дит в мастерску́ю с ча́шкой ко́фе.",
+     "de": "Andrej kommt mit einer Tasse Kaffee ins Atelier.",
+     "blick": "dver",
+     "figuren": {
+      "papa": {
+       "x": 1.35,
+       "z": -0.95,
+       "ry": 2.5,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Кака́я краси́вая карти́на! Она́ гото́ва?",
+     "de": "Was für ein schönes Bild! Ist es fertig?",
+     "wer": "papa"
+    },
+    {
+     "ru": "Почти́. Не хвата́ет одного́ я́блока.",
+     "de": "Fast. Es fehlt noch ein Apfel.",
+     "wer": "mama"
+    },
+    {
+     "ru": "Ве́ра пи́шет кра́сное я́блоко.",
+     "de": "Wera malt einen roten Apfel.",
+     "blick": "yabloko"
+    },
+    {
+     "ru": "Тепе́рь гото́во?",
+     "de": "Ist es jetzt fertig?",
+     "wer": "papa"
+    },
+    {
+     "ru": "Нет. Я́блоку ну́жен листо́к.",
+     "de": "Nein. Der Apfel braucht ein Blatt.",
+     "wer": "mama"
+    },
+    {
+     "ru": "Пото́м Ве́ра рису́ет на листке́ жука́.",
+     "de": "Dann zeichnet Wera einen Käfer auf das Blatt.",
+     "ort": 1
+    },
+    {
+     "ru": "Ве́чером Андре́й сно́ва захо́дит.",
+     "de": "Am Abend kommt Andrej wieder.",
+     "licht": "abend",
+     "blick": "dver"
+    },
+    {
+     "ru": "Тут уже́ це́лый сад!",
+     "de": "Da ist ja schon ein ganzer Garten!",
+     "wer": "papa"
+    },
+    {
+     "ru": "Да, но в саду́ нет ба́бочки.",
+     "de": "Ja, aber im Garten fehlt ein Schmetterling.",
+     "wer": "mama"
+    },
+    {
+     "ru": "Андре́й тихо́нько закрыва́ет за собо́й дверь.",
+     "de": "Andrej schließt leise die Tür hinter sich.",
+     "blick": "dver",
+     "figuren": {
+      "papa": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Наве́рное, э́та карти́на никогда́ не бу́дет гото́ва.",
+     "de": "Wahrscheinlich wird dieses Bild nie fertig.",
+     "ort": 1
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Ско́лько вре́мени Ве́ра пи́шет карти́ну?",
+     "de": "Wie lange malt Wera an dem Bild?",
+     "richtig": {
+      "ru": "Три неде́ли.",
+      "de": "Drei Wochen."
+     },
+     "falsch": [
+      {
+       "ru": "Три дня.",
+       "de": "Drei Tage.",
+       "hinweis": "Es ist viel länger her. Denk an den ersten Satz."
+      },
+      {
+       "ru": "Три ме́сяца.",
+       "de": "Drei Monate.",
+       "hinweis": "Nicht ganz so lange. Denk an den ersten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Что прино́сит Андре́й?",
+     "de": "Was bringt Andrej mit?",
+     "richtig": {
+      "ru": "Ча́шку ко́фе.",
+      "de": "Eine Tasse Kaffee."
+     },
+     "falsch": [
+      {
+       "ru": "Ча́шку ча́я.",
+       "de": "Eine Tasse Tee.",
+       "hinweis": "Die Tasse stimmt, das Getränk nicht."
+      },
+      {
+       "ru": "Кра́сное я́блоко.",
+       "de": "Einen roten Apfel.",
+       "hinweis": "Den Apfel malt Wera, Andrej bringt etwas zum Trinken."
+      }
+     ]
+    },
+    {
+     "ru": "Чего́ не хвата́ет снача́ла?",
+     "de": "Was fehlt zuerst?",
+     "richtig": {
+      "ru": "Одного́ я́блока.",
+      "de": "Ein Apfel."
+     },
+     "falsch": [
+      {
+       "ru": "Ба́бочки.",
+       "de": "Ein Schmetterling.",
+       "hinweis": "Der Schmetterling fehlt erst am Abend."
+      },
+      {
+       "ru": "Ва́зы.",
+       "de": "Eine Vase.",
+       "hinweis": "Von einer Vase ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ Андре́й захо́дит сно́ва?",
+     "de": "Wann kommt Andrej wieder?",
+     "richtig": {
+      "ru": "Ве́чером.",
+      "de": "Am Abend."
+     },
+     "falsch": [
+      {
+       "ru": "У́тром.",
+       "de": "Am Morgen.",
+       "hinweis": "Am Morgen kommt er das erste Mal."
+      },
+      {
+       "ru": "Но́чью.",
+       "de": "In der Nacht.",
+       "hinweis": "So spät ist es nicht."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    5,
+    9,
+    11
+   ]
+  },
+  {
+   "id": "kraski",
+   "ru": "Ора́нжевый и́ли кори́чневый?",
+   "de": "Orange oder braun?",
+   "zeichen": "🎨",
+   "thema": "Farben mischen",
+   "szenen": [
+    {
+     "ru": "Ко́ля хо́чет нарисова́ть большо́е со́лнце.",
+     "de": "Kolja will eine große Sonne malen.",
+     "ort": 1,
+     "figuren": {
+      "kolya": {
+       "x": 1.3,
+       "z": -1.35,
+       "ry": -2.6,
+       "weg": false
+      },
+      "babushka": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Ма́ма, где ора́нжевая кра́ска?",
+     "de": "Mama, wo ist die orange Farbe?",
+     "wer": "kolya"
+    },
+    {
+     "ru": "Её нет. Смеша́й кра́сную и жёлтую.",
+     "de": "Die gibt es nicht. Misch Rot und Gelb.",
+     "wer": "mama"
+    },
+    {
+     "ru": "Ко́ля берёт кра́сный и жёлтый тю́бик.",
+     "de": "Kolja nimmt die rote und die gelbe Tube.",
+     "blick": "tyubik"
+    },
+    {
+     "ru": "На пали́тре получа́ется краси́вый ора́нжевый цвет.",
+     "de": "Auf der Palette entsteht ein schönes Orange.",
+     "blick": "palitra"
+    },
+    {
+     "ru": "А мо́жно чуть-чу́ть си́ней?",
+     "de": "Und darf ein bisschen Blau dazu?",
+     "wer": "kolya"
+    },
+    {
+     "ru": "Не на́до, Ко́ля!",
+     "de": "Lieber nicht, Kolja!",
+     "wer": "mama"
+    },
+    {
+     "ru": "Но Ко́ля уже́ доба́вил си́нюю.",
+     "de": "Aber Kolja hat schon Blau dazugegeben.",
+     "blick": "tyubik"
+    },
+    {
+     "ru": "И зелёную, и чёрную, и фиоле́товую.",
+     "de": "Und Grün und Schwarz und Lila.",
+     "blick": "palitra"
+    },
+    {
+     "ru": "Тепе́рь на пали́тре то́лько кори́чневый цвет.",
+     "de": "Jetzt ist auf der Palette nur noch Braun.",
+     "blick": "palitra"
+    },
+    {
+     "ru": "Ой! Где моё со́лнце?",
+     "de": "Oh! Wo ist meine Sonne?",
+     "wer": "kolya"
+    },
+    {
+     "ru": "Не беда́! Нарису́ем бу́рого медве́дя.",
+     "de": "Macht nichts! Dann malen wir einen Braunbären.",
+     "wer": "mama"
+    },
+    {
+     "ru": "Ко́ля дово́лен: медве́дь о́чень большо́й.",
+     "de": "Kolja ist zufrieden: Der Bär ist sehr groß.",
+     "ort": 1
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что хо́чет нарисова́ть Ко́ля?",
+     "de": "Was will Kolja malen?",
+     "richtig": {
+      "ru": "Он хо́чет нарисова́ть со́лнце.",
+      "de": "Er will eine Sonne malen."
+     },
+     "falsch": [
+      {
+       "ru": "Он хо́чет нарисова́ть медве́дя.",
+       "de": "Er will einen Bären malen.",
+       "hinweis": "Der Bär kommt erst am Ende, als Ersatz."
+      },
+      {
+       "ru": "Он хо́чет нарисова́ть кота́.",
+       "de": "Er will einen Kater malen.",
+       "hinweis": "Vom Kater ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Каки́е кра́ски даю́т ора́нжевый цвет?",
+     "de": "Welche Farben ergeben Orange?",
+     "richtig": {
+      "ru": "Кра́сная и жёлтая.",
+      "de": "Rot und Gelb."
+     },
+     "falsch": [
+      {
+       "ru": "Кра́сная и си́няя.",
+       "de": "Rot und Blau.",
+       "hinweis": "Rot mit Blau gibt Violett."
+      },
+      {
+       "ru": "Жёлтая и си́няя.",
+       "de": "Gelb und Blau.",
+       "hinweis": "Gelb mit Blau gibt Grün."
+      }
+     ]
+    },
+    {
+     "ru": "Како́й цвет получа́ется в конце́?",
+     "de": "Welche Farbe entsteht am Ende?",
+     "richtig": {
+      "ru": "Кори́чневый.",
+      "de": "Braun."
+     },
+     "falsch": [
+      {
+       "ru": "Чёрный.",
+       "de": "Schwarz.",
+       "hinweis": "Schwarz war nur eine der Farben, die Kolja dazugegeben hat."
+      },
+      {
+       "ru": "Зелёный.",
+       "de": "Grün.",
+       "hinweis": "Auch Grün war nur eine Zutat."
+      }
+     ]
+    },
+    {
+     "ru": "Кого́ они́ нарису́ют в конце́?",
+     "de": "Wen wollen sie am Ende malen?",
+     "richtig": {
+      "ru": "Медве́дя.",
+      "de": "Einen Bären."
+     },
+     "falsch": [
+      {
+       "ru": "Ба́рсика.",
+       "de": "Barsik.",
+       "hinweis": "Ein Kater ist es nicht. Denk an das Tier, das braun ist."
+      },
+      {
+       "ru": "Ма́му.",
+       "de": "Die Mama.",
+       "hinweis": "Die Mama malt mit, wird aber nicht gemalt."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    2,
+    4,
+    5,
+    10
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-molbert": {
+    "ru": "мольбе́рт",
+    "de": "die Staffelei"
+   },
+   "ziel-u-kholst": {
+    "ru": "холст",
+    "de": "die Leinwand"
+   },
+   "ziel-u-palitra": {
+    "ru": "пали́тра",
+    "de": "die Palette"
+   },
+   "ziel-u-kisti": {
+    "ru": "ки́сти",
+    "de": "die Pinsel"
+   },
+   "ziel-u-fartuk": {
+    "ru": "фа́ртук",
+    "de": "die Schürze"
+   },
+   "ziel-u-kraski": {
+    "ru": "кра́ски",
+    "de": "die Farben"
+   },
+   "ziel-u-tyubik": {
+    "ru": "тю́бик",
+    "de": "die Tube"
+   },
+   "ziel-u-kartina": {
+    "ru": "карти́на",
+    "de": "das Bild"
+   },
+   "ziel-u-vaza": {
+    "ru": "ва́за",
+    "de": "die Vase"
+   },
+   "ziel-u-kuvshin": {
+    "ru": "кувши́н",
+    "de": "der Krug"
+   },
+   "ziel-u-yabloko": {
+    "ru": "я́блоко",
+    "de": "der Apfel"
+   },
+   "ziel-u-vedro": {
+    "ru": "ведро́",
+    "de": "der Eimer"
+   },
+   "ziel-u-tryapka": {
+    "ru": "тря́пка",
+    "de": "der Lappen"
+   },
+   "ziel-u-rama": {
+    "ru": "ра́ма",
+    "de": "der Rahmen"
+   },
+   "ziel-u-eskiz": {
+    "ru": "эски́з",
+    "de": "die Skizze"
+   },
+   "ziel-u-albom": {
+    "ru": "альбо́м",
+    "de": "der Zeichenblock"
+   },
+   "ziel-u-karandash": {
+    "ru": "каранда́ш",
+    "de": "der Bleistift"
+   },
+   "ziel-u-tsvetok": {
+    "ru": "цвето́к",
+    "de": "die Blume"
+   },
+   "ziel-u-banka": {
+    "ru": "ба́нка",
+    "de": "das Glas (Behälter)"
+   },
+   "ziel-u-kot": {
+    "ru": "кот",
+    "de": "der Kater"
+   },
+   "ziel-u-radio": {
+    "ru": "ра́дио",
+    "de": "das Radio"
+   },
+   "ziel-u-stellazh": {
+    "ru": "стелла́ж",
+    "de": "das Regal"
+   },
+   "ziel-u-knigi": {
+    "ru": "кни́ги",
+    "de": "die Bücher"
+   },
+   "ziel-u-chaynik": {
+    "ru": "ча́йник",
+    "de": "die Teekanne"
+   },
+   "ziel-u-rakovina": {
+    "ru": "ра́ковина",
+    "de": "das Waschbecken"
+   },
+   "ziel-u-kran": {
+    "ru": "кран",
+    "de": "der Wasserhahn"
+   },
+   "ziel-u-mylo": {
+    "ru": "мы́ло",
+    "de": "die Seife"
+   },
+   "ziel-u-polotentse": {
+    "ru": "полоте́нце",
+    "de": "das Handtuch"
+   },
+   "ziel-u-podokonnik": {
+    "ru": "подоко́нник",
+    "de": "die Fensterbank"
+   },
+   "ziel-u-batareya": {
+    "ru": "батаре́я",
+    "de": "der Heizkörper"
+   }
+  },
+  "zadaniya": {
+   "titel": "Im Atelier helfen",
+   "text": "Wera malt und hat die Hände voll Farbe. Hör zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "masterskaya01",
+     "ru": "Пода́й, пожа́луйста, пали́тру!",
+     "de": "Reich mir bitte die Palette!",
+     "ziel": "ziel-u-palitra",
+     "hinweis": "Ein flaches Holzbrett mit Farbtupfen auf dem Beistelltisch.",
+     "falsch": {
+      "ziel-u-kraski": "Das sind die кра́ски. Gesucht ist das Brett, auf dem man sie mischt."
+     },
+     "danach": {
+      "ru": "Спаси́бо! Тепе́рь есть кра́ски.",
+      "de": "Danke! Jetzt habe ich Farben."
+     }
+    },
+    {
+     "id": "masterskaya02",
+     "ru": "Мне нужны́ ки́сти.",
+     "de": "Ich brauche die Pinsel.",
+     "ziel": "ziel-u-kisti",
+     "hinweis": "Sie stehen im Glas auf dem Beistelltisch.",
+     "falsch": {
+      "ziel-u-banka": "ба́нка ist das Glas. Gesucht ist, was darin steht.",
+      "ziel-u-karandash": "каранда́ш ist der Bleistift. Ки́сти sind Pinsel."
+     },
+     "danach": {
+      "ru": "Тепе́рь мо́жно писа́ть.",
+      "de": "Jetzt kann ich malen."
+     }
+    },
+    {
+     "id": "masterskaya03",
+     "ru": "Наде́нь фа́ртук!",
+     "de": "Zieh die Schürze an!",
+     "ziel": "ziel-u-fartuk",
+     "hinweis": "Sie hängt an der Ziegelwand.",
+     "falsch": {
+      "ziel-u-polotentse": "полоте́нце ist das Handtuch. Die Schürze ist blau und voller Flecken."
+     },
+     "danach": {
+      "ru": "Тепе́рь не страшна́ никака́я кля́кса.",
+      "de": "Jetzt macht kein Klecks etwas aus."
+     }
+    },
+    {
+     "id": "masterskaya04",
+     "ru": "Откро́й кран!",
+     "de": "Dreh den Hahn auf!",
+     "ziel": "ziel-u-kran",
+     "hinweis": "Er ist über dem Waschbecken.",
+     "falsch": {
+      "ziel-u-rakovina": "ра́ковина ist das Becken. Gesucht ist der Hahn darüber."
+     },
+     "danach": {
+      "ru": "Вода́ течёт.",
+      "de": "Das Wasser läuft."
+     }
+    },
+    {
+     "id": "masterskaya05",
+     "ru": "Где мы́ло? Мои́ ру́ки в кра́ске!",
+     "de": "Wo ist die Seife? Meine Hände sind voll Farbe!",
+     "ziel": "ziel-u-mylo",
+     "hinweis": "Sie liegt am Waschbecken.",
+     "falsch": {
+      "ziel-u-tyubik": "Das ist eine Tube Farbe, damit werden die Hände noch bunter."
+     },
+     "danach": {
+      "ru": "Спаси́бо! Ру́ки чи́стые.",
+      "de": "Danke! Die Hände sind sauber."
+     }
+    },
+    {
+     "id": "masterskaya06",
+     "ru": "Вы́три кисть тря́пкой.",
+     "de": "Wisch den Pinsel mit dem Lappen ab.",
+     "ziel": "ziel-u-tryapka",
+     "hinweis": "Er hängt an der Staffelei.",
+     "falsch": {
+      "ziel-u-polotentse": "Das Handtuch ist für die Hände. Der Lappen ist gelb und hängt an der Staffelei."
+     },
+     "danach": {
+      "ru": "Кисть чи́стая.",
+      "de": "Der Pinsel ist sauber."
+     }
+    },
+    {
+     "id": "masterskaya07",
+     "ru": "Включи́ ра́дио!",
+     "de": "Mach das Radio an!",
+     "ziel": "ziel-u-radio",
+     "hinweis": "Es steht am Fenster.",
+     "falsch": {
+      "ziel-u-batareya": "батаре́я ist der Heizkörper. Ра́дио macht Musik."
+     },
+     "danach": {
+      "ru": "Кака́я хоро́шая му́зыка!",
+      "de": "Was für schöne Musik!"
+     }
+    },
+    {
+     "id": "masterskaya08",
+     "ru": "Покажи́ мне си́нюю ва́зу!",
+     "de": "Zeig mir die blaue Vase!",
+     "ziel": "ziel-u-vaza",
+     "hinweis": "Sie steht auf dem Tisch, mit Blumen.",
+     "falsch": {
+      "ziel-u-kuvshin": "кувши́н ist der Krug aus Ton. Die Vase ist blau.",
+      "ziel-u-tsvetok": "Das sind die Blumen. Gesucht ist, worin sie stehen."
+     },
+     "danach": {
+      "ru": "Да, вот э́та!",
+      "de": "Ja, genau die!"
+     }
+    },
+    {
+     "id": "masterskaya09",
+     "ru": "Дай мне я́блоко!",
+     "de": "Gib mir einen Apfel!",
+     "ziel": "ziel-u-yabloko",
+     "hinweis": "Auf dem Tisch liegen rote und grüne.",
+     "falsch": {
+      "ziel-u-vaza": "Die Vase kann man nicht essen. Я́блоко ist der Apfel."
+     },
+     "danach": {
+      "ru": "Спаси́бо! Я хочу́ есть.",
+      "de": "Danke! Ich habe Hunger."
+     }
+    },
+    {
+     "id": "masterskaya10",
+     "ru": "А где кувши́н?",
+     "de": "Und wo ist der Krug?",
+     "ziel": "ziel-u-kuvshin",
+     "hinweis": "Er steht auf dem Tisch, neben den Äpfeln.",
+     "falsch": {
+      "ziel-u-vaza": "ва́за ist die Vase. Der Krug hat einen Henkel.",
+      "ziel-u-chaynik": "ча́йник ist die Teekanne. Der Krug steht beim Stillleben."
+     },
+     "danach": {
+      "ru": "Вот он. В нём вода́.",
+      "de": "Da ist er. Darin ist Wasser."
+     }
+    },
+    {
+     "id": "masterskaya11",
+     "ru": "Посмотри́ на эски́зы!",
+     "de": "Schau dir die Skizzen an!",
+     "ziel": "ziel-u-eskiz",
+     "hinweis": "Sie hängen an der Ziegelwand.",
+     "falsch": {
+      "ziel-u-kartina": "карти́на ist das fertige Bild mit Rahmen. Die Skizzen sind mit Bleistift auf Papier."
+     },
+     "danach": {
+      "ru": "Нра́вится?",
+      "de": "Gefallen sie dir?"
+     }
+    },
+    {
+     "id": "masterskaya12",
+     "ru": "Принеси́ ведро́!",
+     "de": "Bring den Eimer!",
+     "ziel": "ziel-u-vedro",
+     "hinweis": "Er steht am Boden, mit hellblauer Farbe.",
+     "falsch": {
+      "ziel-u-banka": "ба́нка ist das kleine Glas. Der Eimer steht am Boden."
+     },
+     "danach": {
+      "ru": "Спаси́бо. Он тяжёлый.",
+      "de": "Danke. Er ist schwer."
+     }
+    },
+    {
+     "id": "masterskaya13",
+     "ru": "Откро́й альбо́м.",
+     "de": "Schlag den Zeichenblock auf.",
+     "ziel": "ziel-u-albom",
+     "hinweis": "Er liegt auf dem Hocker.",
+     "falsch": {
+      "ziel-u-knigi": "кни́ги sind die Bücher. Der Block ist zum Zeichnen."
+     },
+     "danach": {
+      "ru": "Тут чи́стый лист.",
+      "de": "Hier ist ein leeres Blatt."
+     }
+    },
+    {
+     "id": "masterskaya14",
+     "ru": "Не буди́ Ба́рсика! А где он?",
+     "de": "Weck Barsik nicht! Wo ist er denn?",
+     "ziel": "ziel-u-kot",
+     "hinweis": "Er sitzt am Fenster.",
+     "falsch": {
+      "ziel-u-podokonnik": "Das ist die Fensterbank. Darauf sitzt jemand.",
+      "ziel-u-kartina": "Das Bild mit Barsik ist nur gemalt. Er selbst sitzt am Fenster."
+     },
+     "danach": {
+      "ru": "Тсс! Он дре́млет.",
+      "de": "Pst! Er döst."
+     }
+    },
+    {
+     "id": "masterskaya15",
+     "ru": "Посмотри́, что на холсте́!",
+     "de": "Schau, was auf der Leinwand ist!",
+     "ziel": "ziel-u-kholst",
+     "hinweis": "Die Leinwand steht auf der Staffelei.",
+     "falsch": {
+      "ziel-u-molbert": "мольбе́рт ist das Gestell. Die Leinwand ist das Bild darauf."
+     },
+     "danach": {
+      "ru": "Ну как, похо́же?",
+      "de": "Na, ähnlich geworden?"
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "farben",
+   "titel": "Welche Form der Farbe?",
+   "zeichen": "🎨",
+   "art": "luecke",
+   "regel": "<p><b>Farben richten sich nach dem Wort</b> (Genus und Zahl). So heißt „rot“, „blau“, „hellblau“:</p><table><tr><th></th><th>rot</th><th>blau</th><th>hellblau</th></tr><tr><td>der (m)</td><td><b>кра́сный</b></td><td><b>си́ний</b></td><td><b>голубо́й</b></td></tr><tr><td>die (f)</td><td><b>кра́сная</b></td><td><b>си́няя</b></td><td><b>голуба́я</b></td></tr><tr><td>das (n)</td><td><b>кра́сное</b></td><td><b>си́нее</b></td><td><b>голубо́е</b></td></tr><tr><td>Mehrzahl</td><td><b>кра́сные</b></td><td><b>си́ние</b></td><td><b>голубы́е</b></td></tr></table><p><b>си́ний</b> ist ein „weiches“ Adjektiv: си́ний, си́няя, си́нее. Im Akkusativ (denn: was?) wird die weibliche Form zu <b>-ую/-юю</b>: кра́сную, си́нюю.</p>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "Э́то … я́блоко.",
+     "de": "Das ist ein roter Apfel.",
+     "richtig": {
+      "text": "кра́сное",
+      "erkl": "я́блоко ist sächlich: Endung -ое.",
+      "de": "Das ist ein roter Apfel."
+     },
+     "falsch": [
+      {
+       "text": "кра́сный",
+       "de": "rot (männlich)",
+       "hinweis": "Das ist die männliche Form. я́блоко endet auf -о, es ist sächlich."
+      },
+      {
+       "text": "кра́сная",
+       "de": "rot (weiblich)",
+       "hinweis": "Das ist die weibliche Form. я́блоко ist sächlich."
+      }
+     ],
+     "blick": "yabloko"
+    },
+    {
+     "text": "Вот … ва́за.",
+     "de": "Da ist eine blaue Vase.",
+     "richtig": {
+      "text": "си́няя",
+      "erkl": "ва́за ist weiblich. си́ний ist weich: weiblich -яя.",
+      "de": "Da ist eine blaue Vase."
+     },
+     "falsch": [
+      {
+       "text": "си́ний",
+       "de": "blau (männlich)",
+       "hinweis": "Das ist männlich. ва́за endet auf -а, sie ist weiblich."
+      },
+      {
+       "text": "си́нее",
+       "de": "blau (sächlich)",
+       "hinweis": "Das ist sächlich. ва́за ist weiblich."
+      }
+     ],
+     "blick": "vaza"
+    },
+    {
+     "text": "Где мой … фа́ртук?",
+     "de": "Wo ist meine blaue Schürze?",
+     "richtig": {
+      "text": "си́ний",
+      "erkl": "фа́ртук ist männlich: си́ний.",
+      "de": "Wo ist meine blaue Schürze?"
+     },
+     "falsch": [
+      {
+       "text": "си́няя",
+       "de": "blau (weiblich)",
+       "hinweis": "фа́ртук endet auf einen Konsonanten, er ist männlich."
+      },
+      {
+       "text": "си́нее",
+       "de": "blau (sächlich)",
+       "hinweis": "фа́ртук ist männlich."
+      }
+     ],
+     "blick": "fartuk"
+    },
+    {
+     "text": "Где … тю́бик?",
+     "de": "Wo ist die gelbe Tube?",
+     "richtig": {
+      "text": "жёлтый",
+      "erkl": "тю́бик ist männlich: жёлтый.",
+      "de": "Wo ist die gelbe Tube?"
+     },
+     "falsch": [
+      {
+       "text": "жёлтая",
+       "de": "gelb (weiblich)",
+       "hinweis": "Im Russischen ist тю́бик männlich, auch wenn „die Tube“ weiblich ist."
+      },
+      {
+       "text": "жёлтое",
+       "de": "gelb (sächlich)",
+       "hinweis": "тю́бик ist männlich."
+      }
+     ],
+     "blick": "tyubik"
+    },
+    {
+     "text": "На пали́тре … кра́ска.",
+     "de": "Auf der Palette ist grüne Farbe.",
+     "richtig": {
+      "text": "зелёная",
+      "erkl": "кра́ска ist weiblich: Endung -ая.",
+      "de": "Auf der Palette ist grüne Farbe."
+     },
+     "falsch": [
+      {
+       "text": "зелёный",
+       "de": "grün (männlich)",
+       "hinweis": "кра́ска ist weiblich: -а am Ende."
+      },
+      {
+       "text": "зелёные",
+       "de": "grün (Mehrzahl)",
+       "hinweis": "кра́ска steht hier in der Einzahl."
+      }
+     ],
+     "blick": "palitra"
+    },
+    {
+     "text": "Ве́ра берёт … кра́ску.",
+     "de": "Wera nimmt die rote Farbe.",
+     "richtig": {
+      "text": "кра́сную",
+      "erkl": "Akkusativ, denn was nimmt sie? Weiblich: -ая → -ую.",
+      "de": "Wera nimmt die rote Farbe."
+     },
+     "falsch": [
+      {
+       "text": "кра́сная",
+       "de": "rot (weiblich, Nominativ)",
+       "hinweis": "Nach „nimmt was?“ steht der Akkusativ: кра́сную кра́ску."
+      },
+      {
+       "text": "кра́сный",
+       "de": "rot (männlich)",
+       "hinweis": "кра́ска ist weiblich."
+      }
+     ],
+     "blick": "kraski"
+    },
+    {
+     "text": "На столе́ стоя́т … цветы́.",
+     "de": "Auf dem Tisch stehen gelbe Blumen.",
+     "richtig": {
+      "text": "жёлтые",
+      "erkl": "цветы́ ist Mehrzahl: Endung -ые.",
+      "de": "Auf dem Tisch stehen gelbe Blumen."
+     },
+     "falsch": [
+      {
+       "text": "жёлтый",
+       "de": "gelb (männlich)",
+       "hinweis": "цветы́ sind mehrere Blumen."
+      },
+      {
+       "text": "жёлтое",
+       "de": "gelb (sächlich)",
+       "hinweis": "цветы́ sind Mehrzahl."
+      }
+     ],
+     "blick": "tsvetok"
+    },
+    {
+     "text": "За окно́м … не́бо.",
+     "de": "Hinter dem Fenster ist ein hellblauer Himmel.",
+     "richtig": {
+      "text": "голубо́е",
+      "erkl": "не́бо ist sächlich: голубо́е.",
+      "de": "Hinter dem Fenster ist ein hellblauer Himmel."
+     },
+     "falsch": [
+      {
+       "text": "голубо́й",
+       "de": "hellblau (männlich)",
+       "hinweis": "не́бо endet auf -о, es ist sächlich."
+      },
+      {
+       "text": "голуба́я",
+       "de": "hellblau (weiblich)",
+       "hinweis": "не́бо ist sächlich."
+      }
+     ],
+     "blick": "okno"
+    },
+    {
+     "text": "Э́то … кре́сло.",
+     "de": "Das ist ein oranger Sessel.",
+     "richtig": {
+      "text": "ора́нжевое",
+      "erkl": "кре́сло ist sächlich: ора́нжевое.",
+      "de": "Das ist ein oranger Sessel."
+     },
+     "falsch": [
+      {
+       "text": "ора́нжевый",
+       "de": "orange (männlich)",
+       "hinweis": "кре́сло endet auf -о, es ist sächlich."
+      },
+      {
+       "text": "ора́нжевая",
+       "de": "orange (weiblich)",
+       "hinweis": "кре́сло ist sächlich."
+      }
+     ],
+     "blick": "kreslo"
+    },
+    {
+     "text": "Кра́сный и жёлтый – э́то … цвет.",
+     "de": "Rot und Gelb, das ist die Farbe Orange.",
+     "richtig": {
+      "text": "ора́нжевый",
+      "erkl": "Rot mit Gelb gemischt gibt Orange. цвет ist männlich.",
+      "de": "Rot und Gelb, das ist die Farbe Orange."
+     },
+     "falsch": [
+      {
+       "text": "зелёный",
+       "de": "grün",
+       "hinweis": "Grün mischt man aus Gelb und Blau."
+      },
+      {
+       "text": "фиоле́товый",
+       "de": "violett",
+       "hinweis": "Violett mischt man aus Rot und Blau."
+      }
+     ],
+     "blick": "palitra"
+    }
+   ]
+  },
+  {
+   "id": "risuem",
+   "titel": "Malen in Sätzen",
+   "zeichen": "🧩",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p><b>рисова́ть</b> heißt zeichnen oder malen (auch mit Stift): я <b>рису́ю</b>, ты рису́ешь, она́ рису́ет.</p><p><b>писа́ть карти́ну</b> – ein Gemälde malen: я <b>пишу́</b>, она́ пи́шет. Womit? Instrumental: <b>кра́сками</b> (mit Farben), <b>карандашо́м</b> (mit dem Bleistift).</p>",
+   "aufgaben": [
+    {
+     "ru": "Ве́ра пи́шет портре́т кра́сками.",
+     "de": "Wera malt ein Porträt mit Farben.",
+     "dazu": [
+      "пишу́"
+     ],
+     "namen": [
+      "Ве́ра"
+     ],
+     "auch": [
+      "Ве́ра кра́сками пи́шет портре́т.",
+      "Ве́ра пи́шет кра́сками портре́т."
+     ],
+     "erkl": "кра́сками – Instrumental Mehrzahl, denn womit? Endung -ами."
+    },
+    {
+     "ru": "Ко́ля рису́ет со́лнце жёлтой кра́ской.",
+     "de": "Kolja malt die Sonne mit gelber Farbe.",
+     "dazu": [
+      "жёлтый"
+     ],
+     "namen": [
+      "Ко́ля"
+     ],
+     "auch": [
+      "Ко́ля жёлтой кра́ской рису́ет со́лнце.",
+      "Ко́ля рису́ет жёлтой кра́ской со́лнце."
+     ],
+     "erkl": "жёлтой кра́ской – Instrumental, denn womit? Weiblich: -ой."
+    },
+    {
+     "ru": "Я рису́ю ва́зу и я́блоко.",
+     "de": "Ich male eine Vase und einen Apfel.",
+     "dazu": [
+      "рису́ет"
+     ],
+     "auch": [
+      "Я рису́ю я́блоко и ва́зу."
+     ],
+     "erkl": "ва́зу – Akkusativ, denn was male ich? Weiblich: -а → -у. я́блоко: sächlich, unverändert."
+    },
+    {
+     "ru": "Ве́ра пи́шет карти́ну ма́слом.",
+     "de": "Wera malt ein Bild in Öl.",
+     "dazu": [
+      "ма́сло"
+     ],
+     "namen": [
+      "Ве́ра"
+     ],
+     "auch": [
+      "Ве́ра ма́слом пи́шет карти́ну.",
+      "Ве́ра пи́шет ма́слом карти́ну."
+     ],
+     "erkl": "ма́слом – Instrumental, denn womit? Wörtlich „mit Öl“."
+    },
+    {
+     "ru": "Кра́сный и жёлтый даю́т ора́нжевый.",
+     "de": "Rot und Gelb ergeben Orange.",
+     "dazu": [
+      "даёт"
+     ],
+     "auch": [
+      "Жёлтый и кра́сный даю́т ора́нжевый."
+     ],
+     "erkl": "даю́т – Mehrzahl, denn zwei Farben ergeben zusammen eine."
+    },
+    {
+     "ru": "Жёлтый и си́ний даю́т зелёный.",
+     "de": "Gelb und Blau ergeben Grün.",
+     "dazu": [
+      "си́няя"
+     ],
+     "auch": [
+      "Си́ний и жёлтый даю́т зелёный."
+     ],
+     "erkl": "Die Farbnamen stehen männlich, denn gemeint ist цвет (die Farbe)."
+    },
+    {
+     "ru": "Сего́дня мы бу́дем рисова́ть кота́.",
+     "de": "Heute werden wir den Kater zeichnen.",
+     "dazu": [
+      "рису́ем"
+     ],
+     "auch": [
+      "Мы сего́дня бу́дем рисова́ть кота́.",
+      "Мы бу́дем сего́дня рисова́ть кота́.",
+      "Мы бу́дем рисова́ть кота́ сего́дня."
+     ],
+     "erkl": "бу́дем рисова́ть – Zukunft. кота́ – Akkusativ, denn wen? Lebewesen: wie im Genitiv."
+    },
+    {
+     "ru": "Э́та си́няя ва́за о́чень краси́вая.",
+     "de": "Diese blaue Vase ist sehr schön.",
+     "dazu": [
+      "си́ний"
+     ],
+     "auch": [
+      "О́чень краси́вая э́та си́няя ва́за."
+     ],
+     "erkl": "си́няя, краси́вая – weiblich, denn ва́за."
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Farben und Sachen",
+   "zeichen": "🌈",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Farben mischen: <b>кра́сный и жёлтый</b> – ора́нжевый, <b>жёлтый и си́ний</b> – зелёный. Im Russischen gibt es zwei Blau: <b>си́ний</b> (dunkel) und <b>голубо́й</b> (hell).</p><p>Tippe links ein russisches und rechts das passende deutsche Wort an.</p>",
+   "aufgaben": [
+    {
+     "titel": "Was kommt beim Mischen heraus?",
+     "paare": [
+      [
+       "кра́сный и жёлтый",
+       "orange"
+      ],
+      [
+       "жёлтый и си́ний",
+       "grün"
+      ],
+      [
+       "кра́сный и си́ний",
+       "violett"
+      ],
+      [
+       "кра́сный и бе́лый",
+       "rosa"
+      ],
+      [
+       "чёрный и бе́лый",
+       "grau"
+      ]
+     ]
+    },
+    {
+     "titel": "Farben",
+     "paare": [
+      [
+       "си́ний",
+       "dunkelblau"
+      ],
+      [
+       "голубо́й",
+       "hellblau"
+      ],
+      [
+       "кра́сный",
+       "rot"
+      ],
+      [
+       "жёлтый",
+       "gelb"
+      ],
+      [
+       "кори́чневый",
+       "braun"
+      ],
+      [
+       "фиоле́товый",
+       "lila"
+      ]
+     ]
+    },
+    {
+     "titel": "Im Atelier",
+     "paare": [
+      [
+       "холст",
+       "Leinwand"
+      ],
+      [
+       "ки́сти",
+       "Pinsel"
+      ],
+      [
+       "пали́тра",
+       "Palette"
+      ],
+      [
+       "мольбе́рт",
+       "Staffelei"
+      ],
+      [
+       "фа́ртук",
+       "Schürze"
+      ]
+     ]
+    },
+    {
+     "titel": "Was tut man?",
+     "paare": [
+      [
+       "рисова́ть",
+       "zeichnen"
+      ],
+      [
+       "писа́ть карти́ну",
+       "ein Gemälde malen"
+      ],
+      [
+       "сме́шивать",
+       "mischen"
+      ],
+      [
+       "мыть ки́сти",
+       "Pinsel waschen"
+      ],
+      [
+       "пози́ровать",
+       "Modell sitzen"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

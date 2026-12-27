@@ -1,0 +1,59 @@
+{
+  "titel": {
+    "ru": "Психологи́ческий факульте́т",
+    "de": "Psychologische Fakultät"
+  },
+  "praeposition": "на",
+  "satz_hin": "Я иду́ на психологи́ческий факульте́т.",
+  "satz_hin_de": "Ich gehe zur Psychologischen Fakultät.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "In der Bibliothek helfen",
+    "istoriya": "Lektionen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🧠",
+      "text": "Die Galerie öffnet …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "vysotka",
+      "zeichen": "🎓",
+      "ru": "В фойе́ университе́та",
+      "de": "Foyer der Universität"
+    },
+    {
+      "id": "psikhlab",
+      "zeichen": "🔬",
+      "ru": "В лаборато́рию",
+      "de": "Psychologisches Labor"
+    },
+    {
+      "id": "psikhseminar",
+      "zeichen": "🧩",
+      "ru": "В семина́рскую",
+      "de": "Seminarraum"
+    },
+    {
+      "id": "psikhkab",
+      "zeichen": "🛋️",
+      "ru": "В кабине́т консульта́ции",
+      "de": "Beratungszimmer"
+    }
+  ],
+  "farbe": "#7a2f6a",
+  "breite": 250
+}

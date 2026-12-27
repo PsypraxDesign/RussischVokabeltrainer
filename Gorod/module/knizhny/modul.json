@@ -1,0 +1,33 @@
+{
+  "titel": {
+    "ru": "Кни́жный магази́н",
+    "de": "Die Buchhandlung"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в кни́жный магази́н.",
+  "satz_hin_de": "Ich gehe in die Buchhandlung.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Im Laden helfen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "📚",
+      "text": "Die Verkäuferin rückt die Bücher gerade …"
+    }
+  },
+  "in_stadt": true,
+  "im_haus": false,
+  "nebenan": [],
+  "farbe": "#5a2830",
+  "breite": 250
+}

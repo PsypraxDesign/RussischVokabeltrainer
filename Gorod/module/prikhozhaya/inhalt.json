@@ -1,0 +1,2077 @@
+{
+ "entdecken_hinweis": "Schau dich im Flur um. Tippe alles an: Jedes Ding hat einen Namen.",
+ "woerter": [
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "hotspot": "hs-dver",
+   "satz": "Дверь в ко́мнату откры́та.",
+   "satz_de": "Die Tür zum Zimmer ist offen.",
+   "hinweis": "в ко́мнату – Akkusativ, denn wohin führt sie? Endung -а → -у. дверь ist weiblich: откры́та."
+  },
+  {
+   "id": "vkhodnaya_dver",
+   "ru": "входна́я дверь",
+   "de": "die Haustür",
+   "genus": "f",
+   "hotspot": "hs-vkhodnaya_dver",
+   "satz": "Закро́й, пожа́луйста, входну́ю дверь.",
+   "satz_de": "Mach bitte die Haustür zu.",
+   "hinweis": "входну́ю дверь – Akkusativ, denn was? Weibliches Adjektiv: -ая → -ую, дверь bleibt. входно́й kommt von вход – Eingang."
+  },
+  {
+   "id": "lestnitsa",
+   "ru": "ле́стница",
+   "de": "die Treppe",
+   "genus": "f",
+   "hotspot": "hs-lestnitsa",
+   "satz": "Спа́льня наверху́, нале́во по ле́стнице.",
+   "satz_de": "Das Schlafzimmer ist oben, die Treppe hinauf links.",
+   "hinweis": "по ле́стнице – Dativ, denn по (entlang, über) verlangt ihn. Endung -а → -е."
+  },
+  {
+   "id": "veshalka",
+   "ru": "ве́шалка",
+   "de": "die Garderobe",
+   "genus": "f",
+   "hotspot": "hs-veshalka",
+   "satz": "Пове́сь ку́ртку на ве́шалку.",
+   "satz_de": "Häng die Jacke an die Garderobe.",
+   "hinweis": "на ве́шалку – Akkusativ, denn wohin? Endung -а → -у."
+  },
+  {
+   "id": "zontik",
+   "ru": "зо́нтик",
+   "de": "der Regenschirm",
+   "genus": "m",
+   "hotspot": "hs-zontik",
+   "satz": "Возьми́ зо́нтик, на у́лице дождь.",
+   "satz_de": "Nimm den Schirm mit, draußen regnet es.",
+   "hinweis": "зо́нтик – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ. Auch: зонт."
+  },
+  {
+   "id": "palto",
+   "ru": "пальто́",
+   "de": "der Mantel",
+   "genus": "n",
+   "hotspot": "hs-palto",
+   "satz": "Па́па снима́ет пальто́.",
+   "satz_de": "Papa zieht den Mantel aus.",
+   "hinweis": "пальто́ – Akkusativ, denn was? Das Wort ändert sich nie. Es ist sächlich: моё пальто́."
+  },
+  {
+   "id": "kurtka",
+   "ru": "ку́ртка",
+   "de": "die Jacke",
+   "genus": "f",
+   "hotspot": "hs-kurtka",
+   "satz": "Ма́ша надева́ет ку́ртку.",
+   "satz_de": "Mascha zieht die Jacke an.",
+   "hinweis": "ку́ртку – Akkusativ, denn was? Endung -а → -у. надева́ть – etwas anziehen."
+  },
+  {
+   "id": "shapka",
+   "ru": "ша́пка",
+   "de": "die Mütze",
+   "genus": "f",
+   "hotspot": "hs-shapka",
+   "satz": "Зимо́й я всегда́ ношу́ ша́пку.",
+   "satz_de": "Im Winter trage ich immer eine Mütze.",
+   "hinweis": "ша́пку – Akkusativ, denn was? Endung -а → -у. зимо́й – Instrumental der Zeit."
+  },
+  {
+   "id": "sharf",
+   "ru": "шарф",
+   "de": "der Schal",
+   "genus": "m",
+   "hotspot": "hs-sharf",
+   "satz": "Наде́нь тёплый шарф!",
+   "satz_de": "Zieh einen warmen Schal an!",
+   "hinweis": "тёплый шарф – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ. наде́нь – Befehlsform von наде́ть."
+  },
+  {
+   "id": "perchatki",
+   "ru": "перча́тки",
+   "de": "die Handschuhe",
+   "genus": "pl",
+   "hotspot": "hs-perchatki",
+   "satz": "Где мои́ перча́тки?",
+   "satz_de": "Wo sind meine Handschuhe?",
+   "hinweis": "перча́тки – Mehrzahl. Einer davon: перча́тка."
+  },
+  {
+   "id": "botinki",
+   "ru": "боти́нки",
+   "de": "die Schuhe (feste)",
+   "genus": "pl",
+   "hotspot": "hs-botinki",
+   "satz": "Сними́ боти́нки, пожа́луйста.",
+   "satz_de": "Zieh bitte die Schuhe aus.",
+   "hinweis": "боти́нки – Akkusativ Mehrzahl, denn was? Unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "sapogi",
+   "ru": "сапоги́",
+   "de": "die Stiefel",
+   "genus": "pl",
+   "hotspot": "hs-sapogi",
+   "satz": "В дождь Ко́ля надева́ет сапоги́.",
+   "satz_de": "Bei Regen zieht Kolja die Stiefel an.",
+   "hinweis": "сапоги́ – Akkusativ Mehrzahl, denn was? в дождь – bei Regen (Akkusativ)."
+  },
+  {
+   "id": "zerkalo",
+   "ru": "зе́ркало",
+   "de": "der Spiegel",
+   "genus": "n",
+   "hotspot": "hs-zerkalo",
+   "satz": "Пе́ред вы́ходом я смотрю́сь в зе́ркало.",
+   "satz_de": "Bevor ich gehe, schaue ich in den Spiegel.",
+   "hinweis": "пе́ред вы́ходом – Instrumental, denn пе́ред verlangt ihn. в зе́ркало – Akkusativ, denn wohin schaue ich?"
+  },
+  {
+   "id": "klyuchi",
+   "ru": "ключи́",
+   "de": "die Schlüssel",
+   "genus": "pl",
+   "hotspot": "hs-klyuchi",
+   "satz": "Ключи́ лежа́т в ми́ске на комо́де.",
+   "satz_de": "Die Schlüssel liegen in der Schale auf der Kommode.",
+   "hinweis": "в ми́ске, на комо́де – Präpositiv, denn wo? Einzahl: ключ."
+  },
+  {
+   "id": "sumka",
+   "ru": "су́мка",
+   "de": "die Tasche",
+   "genus": "f",
+   "hotspot": "hs-sumka",
+   "satz": "В су́мке лежи́т кошелёк.",
+   "satz_de": "In der Tasche liegt der Geldbeutel.",
+   "hinweis": "в су́мке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "kovrik",
+   "ru": "ко́врик",
+   "de": "die Fußmatte",
+   "genus": "m",
+   "hotspot": "hs-kovrik",
+   "satz": "Вы́три но́ги о ко́врик!",
+   "satz_de": "Tritt dir die Füße auf der Matte ab!",
+   "hinweis": "о ко́врик – Akkusativ, denn о bedeutet hier „an etwas reiben“. но́ги – Füße (Beine)."
+  },
+  {
+   "id": "pismo",
+   "ru": "письмо́",
+   "de": "der Brief",
+   "genus": "n",
+   "hotspot": "hs-pismo",
+   "satz": "Почтальо́н принёс письмо́.",
+   "satz_de": "Der Briefträger hat einen Brief gebracht.",
+   "hinweis": "письмо́ – Akkusativ, denn was? Sächlich: wie im Nominativ."
+  },
+  {
+   "id": "domofon",
+   "ru": "домофо́н",
+   "de": "die Gegensprechanlage",
+   "genus": "m",
+   "hotspot": "hs-domofon",
+   "satz": "Кто́-то звони́т в домофо́н.",
+   "satz_de": "Jemand klingelt an der Gegensprechanlage.",
+   "hinweis": "в домофо́н – Akkusativ: звони́ть в + Akkusativ heißt „an etwas klingeln“."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "На стене́ вися́т фотогра́фии.",
+   "satz_de": "An der Wand hängen Fotos.",
+   "hinweis": "на стене́ – Präpositiv, denn wo? Endung -а́ → -е́."
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (oben)",
+   "genus": "m",
+   "satz": "Под потолко́м виси́т ла́мпа.",
+   "satz_de": "Unter der Decke hängt eine Lampe.",
+   "hinweis": "под потолко́м – Instrumental, denn под bei „wo?“. Das о fällt aus: потоло́к → потолко́м."
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Fußboden",
+   "genus": "m",
+   "satz": "На полу́ лежи́т мяч.",
+   "satz_de": "Auf dem Boden liegt ein Ball.",
+   "hinweis": "на полу́ – Präpositiv, denn wo? Sonderendung -у́."
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Пли́нтус бе́лый.",
+   "satz_de": "Die Fußleiste ist weiß.",
+   "hinweis": "пли́нтус ist männlich: бе́лый."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "Ба́бушка смо́трит в окно́.",
+   "satz_de": "Oma schaut aus dem Fenster.",
+   "hinweis": "в окно́ – Akkusativ, denn wohin? Auf Russisch schaut man „ins Fenster“."
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "Кот лю́бит сиде́ть на подоко́ннике.",
+   "satz_de": "Der Kater sitzt gern auf der Fensterbank.",
+   "hinweis": "на подоко́ннике – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "shtory",
+   "ru": "што́ры",
+   "de": "die Vorhänge",
+   "genus": "pl",
+   "satz": "Ве́чером мы закрыва́ем што́ры.",
+   "satz_de": "Abends ziehen wir die Vorhänge zu.",
+   "hinweis": "што́ры – Akkusativ Mehrzahl, denn was? ве́чером – abends."
+  },
+  {
+   "id": "karniz",
+   "ru": "карни́з",
+   "de": "die Gardinenstange",
+   "genus": "m",
+   "satz": "Што́ры вися́т на карни́зе.",
+   "satz_de": "Die Vorhänge hängen an der Stange.",
+   "hinweis": "на карни́зе – Präpositiv, denn wo?"
+  },
+  {
+   "id": "batareya",
+   "ru": "батаре́я",
+   "de": "der Heizkörper",
+   "genus": "f",
+   "satz": "Перча́тки су́шатся на батаре́е.",
+   "satz_de": "Die Handschuhe trocknen auf dem Heizkörper.",
+   "hinweis": "на батаре́е – Präpositiv, denn wo? Endung -я → -е."
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель ря́дом с две́рью.",
+   "satz_de": "Der Lichtschalter ist neben der Tür.",
+   "hinweis": "ря́дом с две́рью – Instrumental, denn ря́дом с verlangt ihn."
+  },
+  {
+   "id": "svetilnik",
+   "ru": "свети́льник",
+   "de": "die Deckenlampe",
+   "genus": "m",
+   "satz": "В прихо́жей гори́т свети́льник.",
+   "satz_de": "Im Flur brennt die Deckenlampe.",
+   "hinweis": "в прихо́жей – Präpositiv, denn wo? прихо́жая wird wie ein Adjektiv gebeugt. свети́льник ist männlich."
+  },
+  {
+   "id": "stupenka",
+   "ru": "ступе́нька",
+   "de": "die Stufe",
+   "genus": "f",
+   "satz": "На тре́тьей ступе́ньке сиди́т кот.",
+   "satz_de": "Auf der dritten Stufe sitzt der Kater.",
+   "hinweis": "на тре́тьей ступе́ньке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "perila",
+   "ru": "пери́ла",
+   "de": "das Geländer",
+   "genus": "pl",
+   "satz": "Держи́сь за пери́ла!",
+   "satz_de": "Halt dich am Geländer fest!",
+   "hinweis": "за пери́ла – Akkusativ, denn держа́ться за verlangt ihn. пери́ла gibt es nur in der Mehrzahl."
+  },
+  {
+   "id": "banketka",
+   "ru": "банке́тка",
+   "de": "die Sitzbank",
+   "genus": "f",
+   "satz": "Я сижу́ на банке́тке и надева́ю боти́нки.",
+   "satz_de": "Ich sitze auf der Bank und ziehe die Schuhe an.",
+   "hinweis": "на банке́тке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "tapochki",
+   "ru": "та́почки",
+   "de": "die Hausschuhe",
+   "genus": "pl",
+   "satz": "До́ма все хо́дят в та́почках.",
+   "satz_de": "Zu Hause gehen alle in Hausschuhen.",
+   "hinweis": "в та́почках – Präpositiv Mehrzahl, denn in was? Endung -ах."
+  },
+  {
+   "id": "korobka",
+   "ru": "коро́бка",
+   "de": "die Schachtel",
+   "genus": "f",
+   "satz": "Коро́бка стои́т на по́лке.",
+   "satz_de": "Die Schachtel steht auf der Ablage.",
+   "hinweis": "на по́лке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "komod",
+   "ru": "комо́д",
+   "de": "die Kommode",
+   "genus": "m",
+   "satz": "Письмо́ лежи́т на комо́де.",
+   "satz_de": "Der Brief liegt auf der Kommode.",
+   "hinweis": "на комо́де – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "yashchik",
+   "ru": "я́щик",
+   "de": "die Schublade",
+   "genus": "m",
+   "satz": "Перча́тки лежа́т в я́щике.",
+   "satz_de": "Die Handschuhe liegen in der Schublade.",
+   "hinweis": "в я́щике – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "vaza",
+   "ru": "ва́за",
+   "de": "die Vase",
+   "genus": "f",
+   "satz": "Цветы́ стоя́т в ва́зе.",
+   "satz_de": "Die Blumen stehen in der Vase.",
+   "hinweis": "в ва́зе – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "tsvetok",
+   "ru": "цветы́",
+   "de": "die Blumen",
+   "genus": "pl",
+   "satz": "Ма́ма лю́бит жёлтые цветы́.",
+   "satz_de": "Mama mag gelbe Blumen.",
+   "hinweis": "жёлтые цветы́ – Akkusativ Mehrzahl, denn was? Einzahl: цвето́к."
+  },
+  {
+   "id": "klyuchnitsa",
+   "ru": "ключни́ца",
+   "de": "das Schlüsselbrett",
+   "genus": "f",
+   "satz": "Ключи́ вися́т в ключни́це.",
+   "satz_de": "Die Schlüssel hängen am Schlüsselbrett.",
+   "hinweis": "в ключни́це – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "podstavka",
+   "ru": "подста́вка для зонто́в",
+   "de": "der Schirmständer",
+   "genus": "f",
+   "satz": "Зо́нтики стоя́т в подста́вке.",
+   "satz_de": "Die Schirme stehen im Ständer.",
+   "hinweis": "для зонто́в – Genitiv, denn для (für) verlangt ihn. в подста́вке – Präpositiv."
+  },
+  {
+   "id": "dorozhka",
+   "ru": "доро́жка",
+   "de": "der Läufer (Teppich)",
+   "genus": "f",
+   "satz": "Доро́жка лежи́т посреди́ прихо́жей.",
+   "satz_de": "Der Läufer liegt mitten im Flur.",
+   "hinweis": "посреди́ прихо́жей – Genitiv, denn посреди́ (mitten in) verlangt ihn."
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "satz": "Ста́рые часы́ бьют шесть раз.",
+   "satz_de": "Die alte Uhr schlägt sechsmal.",
+   "hinweis": "часы́ gibt es als Uhr nur in der Mehrzahl: ста́рые часы́ бьют."
+  },
+  {
+   "id": "rastenie",
+   "ru": "расте́ние",
+   "de": "die Zimmerpflanze",
+   "genus": "n",
+   "satz": "Расте́ние стои́т у две́ри.",
+   "satz_de": "Die Pflanze steht bei der Tür.",
+   "hinweis": "у две́ри – Genitiv, denn у (bei) verlangt ihn: дверь → две́ри."
+  },
+  {
+   "id": "fotografiya",
+   "ru": "фотогра́фия",
+   "de": "das Foto",
+   "genus": "f",
+   "satz": "На фотогра́фии вся семья́.",
+   "satz_de": "Auf dem Foto ist die ganze Familie.",
+   "hinweis": "на фотогра́фии – Präpositiv, denn wo? Wörter auf -ия bekommen -ии."
+  },
+  {
+   "id": "risunok",
+   "ru": "рису́нок",
+   "de": "die Kinderzeichnung",
+   "genus": "m",
+   "satz": "Ко́ля показа́л свой рису́нок.",
+   "satz_de": "Kolja hat seine Zeichnung gezeigt.",
+   "hinweis": "свой рису́нок – Akkusativ, denn was? свой = sein eigen."
+  },
+  {
+   "id": "kartina",
+   "ru": "карти́на",
+   "de": "das Bild",
+   "genus": "f",
+   "satz": "На карти́не на́ша да́ча.",
+   "satz_de": "Auf dem Bild ist unsere Datscha.",
+   "hinweis": "на карти́не – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "samokat",
+   "ru": "самока́т",
+   "de": "der Roller",
+   "genus": "m",
+   "satz": "Ко́ля е́здит на самока́те.",
+   "satz_de": "Kolja fährt Roller.",
+   "hinweis": "на самока́те – Präpositiv, denn womit man fährt, steht mit на."
+  },
+  {
+   "id": "myach",
+   "ru": "мяч",
+   "de": "der Ball",
+   "genus": "m",
+   "satz": "Мяч кати́тся по полу́.",
+   "satz_de": "Der Ball rollt über den Boden.",
+   "hinweis": "по полу́ – Dativ, denn по (über … hin) verlangt ihn: пол → полу́."
+  },
+  {
+   "id": "kot",
+   "ru": "кот",
+   "de": "der Kater",
+   "genus": "m",
+   "satz": "Кота́ зову́т Ба́рсик.",
+   "satz_de": "Der Kater heißt Barsik.",
+   "hinweis": "кота́ – Akkusativ, denn wen (nennt man so)? Lebewesen: wie im Genitiv."
+  },
+  {
+   "id": "mama",
+   "ru": "ма́ма",
+   "de": "die Mama",
+   "genus": "f",
+   "satz": "Ма́му зову́т Ве́ра.",
+   "satz_de": "Die Mama heißt Wera.",
+   "hinweis": "ма́му – Akkusativ, denn wen (nennt man so)? Endung -а → -у."
+  },
+  {
+   "id": "kolya",
+   "ru": "ма́льчик",
+   "de": "der Junge",
+   "genus": "m",
+   "satz": "Э́того ма́льчика зову́т Ко́ля.",
+   "satz_de": "Dieser Junge heißt Kolja.",
+   "hinweis": "ма́льчика – Akkusativ, denn wen? Lebewesen männlich: wie im Genitiv."
+  }
+ ],
+ "raum": {
+  "helligkeit": 1.5,
+  "start": {
+   "x": 2.3,
+   "z": -0.6,
+   "dreh": 0.6,
+   "neig": -0.2
+  },
+  "orte": [
+   {
+    "x": 2.3,
+    "z": -0.6,
+    "dreh": 0.6,
+    "neig": -0.2,
+    "ru": "Вся прихо́жая",
+    "de": "ganzer Flur"
+   },
+   {
+    "x": 2.0,
+    "z": -2.0,
+    "dreh": 3.141592653589793,
+    "neig": -0.1,
+    "ru": "Входна́я дверь",
+    "de": "Haustür"
+   },
+   {
+    "x": 1.8,
+    "z": -1.9,
+    "dreh": 1.5707963267948966,
+    "neig": -0.12,
+    "ru": "Ве́шалка",
+    "de": "Garderobe"
+   },
+   {
+    "x": 1.6,
+    "z": -3.2,
+    "dreh": 1.5707963267948966,
+    "neig": -0.2,
+    "ru": "Зе́ркало и комо́д",
+    "de": "Spiegel und Kommode"
+   },
+   {
+    "x": 1.1,
+    "z": -1.6,
+    "dreh": -1.5707963267948966,
+    "neig": 0.0,
+    "ru": "Ле́стница",
+    "de": "Treppe"
+   }
+  ],
+  "spiegel": [
+   2.0,
+   1.4,
+   -2.2
+  ],
+  "grenzen": [
+   0.6,
+   -4.05,
+   2.7,
+   -0.3
+  ],
+  "figuren": {
+   "mama": {
+    "name": "Ве́ра",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#6b4226",
+    "oben": "#d9a7a0",
+    "hose": "#4a4f66",
+    "x": 2.45,
+    "z": -3.6,
+    "ry": -0.6
+   },
+   "kolya": {
+    "name": "Ко́ля",
+    "stimme": "weiblich",
+    "haar": "#a8743e",
+    "oben": "#5f9a6a",
+    "hose": "#4a6a94",
+    "gross": 0.68,
+    "x": 0.28,
+    "z": -1.45,
+    "ry": 1.5707963267948966,
+    "sitzt": true,
+    "beine": true
+   },
+   "papa": {
+    "name": "Андре́й",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#7d93ab",
+    "hose": "#3a3f4a",
+    "x": 1.8,
+    "z": -2.5,
+    "ry": 0,
+    "weg": true
+   },
+   "masha": {
+    "name": "Ма́ша",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a5a30",
+    "oben": "#d8a23f",
+    "hose": "#4f6f8f",
+    "gross": 0.78,
+    "x": 1.2,
+    "z": -2.2,
+    "ry": 0,
+    "weg": true
+   },
+   "babushka": {
+    "name": "Ни́на Петро́вна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#c9c4bc",
+    "oben": "#8a6f9a",
+    "hose": "#5a4a58",
+    "x": 2.0,
+    "z": -1.0,
+    "ry": 3.141592653589793,
+    "weg": true
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "babushka",
+   "ru": "Ба́бушка прие́хала!",
+   "de": "Oma ist da!",
+   "zeichen": "👵",
+   "thema": "Ankommen und begrüßen: входи́ть, приезжа́ть",
+   "szenen": [
+    {
+     "ru": "Ве́чером в прихо́жей ти́хо.",
+     "de": "Am Abend ist es still im Flur.",
+     "licht": "abend",
+     "blick": "chasy",
+     "figuren": {
+      "mama": {
+       "x": 2.45,
+       "z": -3.6,
+       "ry": -0.6
+      },
+      "kolya": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Вдруг звони́т домофо́н.",
+     "de": "Plötzlich klingelt die Gegensprechanlage.",
+     "blick": "domofon"
+    },
+    {
+     "ru": "Кто там?",
+     "de": "Wer ist da?",
+     "wer": "mama",
+     "figuren": {
+      "mama": {
+       "x": 2.5,
+       "z": -0.85,
+       "ry": 0.1
+      }
+     }
+    },
+    {
+     "ru": "Э́то я, ба́бушка! Открыва́йте!",
+     "de": "Ich bin's, Oma! Macht auf!",
+     "blick": "domofon"
+    },
+    {
+     "ru": "Ма́ма открыва́ет входну́ю дверь.",
+     "de": "Mama öffnet die Haustür.",
+     "blick": "vkhodnaya_dver",
+     "figuren": {
+      "mama": {
+       "x": 1.15,
+       "z": -0.9,
+       "ry": 1.0
+      }
+     }
+    },
+    {
+     "ru": "Ба́бушка вхо́дит в прихо́жую.",
+     "de": "Oma kommt in den Flur herein.",
+     "blick": "vkhodnaya_dver",
+     "figuren": {
+      "babushka": {
+       "x": 2.0,
+       "z": -0.6,
+       "ry": 3.3415926535897933,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Ко́ля, смотри́, кто прие́хал!",
+     "de": "Kolja, schau, wer gekommen ist!",
+     "wer": "mama",
+     "figuren": {
+      "mama": {
+       "x": 1.15,
+       "z": -0.9,
+       "ry": 2.670353755551324
+      }
+     }
+    },
+    {
+     "ru": "Ко́ля бежи́т в прихо́жую и обнима́ет ба́бушку.",
+     "de": "Kolja rennt in den Flur und umarmt Oma.",
+     "blick": "veshalka",
+     "figuren": {
+      "babushka": {
+       "x": 0.95,
+       "z": -1.75,
+       "ry": 1.5707963267948966,
+       "weg": false
+      },
+      "kolya": {
+       "x": 1.05,
+       "z": -2.12,
+       "ry": 1.0471975511965976,
+       "sitzt": false,
+       "podest": 0.32,
+       "weg": false
+      },
+      "mama": {
+       "x": 2.55,
+       "z": -0.9,
+       "ry": 3.741592653589793
+      }
+     }
+    },
+    {
+     "ru": "Ба́бушка снима́ет пальто́ и ша́пку.",
+     "de": "Oma zieht Mantel und Mütze aus.",
+     "blick": "veshalka",
+     "figuren": {
+      "babushka": {
+       "x": 0.8,
+       "z": -1.75,
+       "ry": 1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Ба́бушка, а где пиро́г?",
+     "de": "Oma, und wo ist der Kuchen?",
+     "wer": "kolya",
+     "figuren": {
+      "kolya": {
+       "x": 1.7,
+       "z": -2.2,
+       "ry": -1.3,
+       "sitzt": false,
+       "podest": 0,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Ой! Пиро́г я забы́ла до́ма.",
+     "de": "Oh! Den Kuchen habe ich zu Hause vergessen.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "Тогда́ приезжа́й ещё раз, с пирого́м!",
+     "de": "Dann komm noch mal, mit dem Kuchen!",
+     "wer": "kolya"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кто прие́хал?",
+     "de": "Wer ist gekommen?",
+     "richtig": {
+      "ru": "Прие́хала ба́бушка.",
+      "de": "Oma ist gekommen."
+     },
+     "falsch": [
+      {
+       "ru": "Прие́хал де́душка.",
+       "de": "Opa ist gekommen.",
+       "hinweis": "Die Stimme an der Anlage sagt selbst, wer da ist."
+      },
+      {
+       "ru": "Пришёл почтальо́н.",
+       "de": "Der Briefträger ist gekommen.",
+       "hinweis": "Der Briefträger bringt in dieser Geschichte nichts. Hör auf die Stimme an der Anlage."
+      }
+     ]
+    },
+    {
+     "ru": "Кто открыва́ет входну́ю дверь?",
+     "de": "Wer öffnet die Haustür?",
+     "richtig": {
+      "ru": "Дверь открыва́ет ма́ма.",
+      "de": "Mama öffnet die Tür."
+     },
+     "falsch": [
+      {
+       "ru": "Дверь открыва́ет Ко́ля.",
+       "de": "Kolja öffnet die Tür.",
+       "hinweis": "Kolja kommt erst später in den Flur. Lies den Satz mit открыва́ет."
+      },
+      {
+       "ru": "Дверь открыва́ет ба́бушка.",
+       "de": "Oma öffnet die Tür.",
+       "hinweis": "Oma steht noch draußen und ruft, man soll ihr aufmachen."
+      }
+     ]
+    },
+    {
+     "ru": "Что снима́ет ба́бушка?",
+     "de": "Was zieht Oma aus?",
+     "richtig": {
+      "ru": "Она́ снима́ет пальто́ и ша́пку.",
+      "de": "Sie zieht Mantel und Mütze aus."
+     },
+     "falsch": [
+      {
+       "ru": "Она́ снима́ет ку́ртку и шарф.",
+       "de": "Sie zieht Jacke und Schal aus.",
+       "hinweis": "Die Jacke und der Schal gehören anderen. Hör noch einmal auf den Satz mit снима́ет."
+      },
+      {
+       "ru": "Она́ снима́ет боти́нки.",
+       "de": "Sie zieht die Schuhe aus.",
+       "hinweis": "Von Schuhen ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Где пиро́г?",
+     "de": "Wo ist der Kuchen?",
+     "richtig": {
+      "ru": "Он у ба́бушки до́ма.",
+      "de": "Er ist bei Oma zu Hause."
+     },
+     "falsch": [
+      {
+       "ru": "Он в су́мке.",
+       "de": "Er ist in der Tasche.",
+       "hinweis": "Oma sagt, sie hat ihn vergessen. Wo?"
+      },
+      {
+       "ru": "Он на ку́хне.",
+       "de": "Er ist in der Küche.",
+       "hinweis": "Er ist gar nicht im Haus. Denk an Omas Antwort."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    5,
+    6,
+    9,
+    11
+   ]
+  },
+  {
+   "id": "klyuchi",
+   "ru": "Где ключи́?",
+   "de": "Wo sind die Schlüssel?",
+   "zeichen": "🔑",
+   "thema": "Weggehen und suchen: ухо́дит, в, на + Fall",
+   "szenen": [
+    {
+     "ru": "У́тро. Андре́й ухо́дит на рабо́ту.",
+     "de": "Morgen. Andrej geht zur Arbeit.",
+     "licht": "morgen",
+     "blick": "vkhodnaya_dver",
+     "figuren": {
+      "papa": {
+       "x": 1.45,
+       "z": -0.7,
+       "ry": 2.8415926535897933,
+       "weg": false
+      },
+      "mama": {
+       "x": 2.45,
+       "z": -3.6,
+       "ry": -0.6
+      },
+      "kolya": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Он надева́ет ку́ртку и боти́нки.",
+     "de": "Er zieht Jacke und Schuhe an.",
+     "blick": "veshalka",
+     "figuren": {
+      "papa": {
+       "x": 0.95,
+       "z": -1.95,
+       "ry": -1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Ве́ра, где мои́ ключи́?",
+     "de": "Wera, wo sind meine Schlüssel?",
+     "wer": "papa"
+    },
+    {
+     "ru": "Посмотри́ на комо́де.",
+     "de": "Schau auf der Kommode nach.",
+     "wer": "mama",
+     "blick": "komod",
+     "figuren": {
+      "papa": {
+       "x": 1.1,
+       "z": -2.9,
+       "ry": -1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "На комо́де то́лько письмо́ и цветы́.",
+     "de": "Auf der Kommode sind nur ein Brief und Blumen.",
+     "blick": "pismo"
+    },
+    {
+     "ru": "А в су́мке ты смотре́л?",
+     "de": "Und hast du in der Tasche nachgesehen?",
+     "wer": "mama",
+     "blick": "sumka"
+    },
+    {
+     "ru": "В су́мке их то́же нет.",
+     "de": "In der Tasche sind sie auch nicht.",
+     "wer": "papa",
+     "figuren": {
+      "papa": {
+       "x": 1.0,
+       "z": -1.35,
+       "ry": -1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Андре́й смо́трит под банке́тку.",
+     "de": "Andrej schaut unter die Bank.",
+     "blick": "banketka",
+     "figuren": {
+      "papa": {
+       "x": 0.9,
+       "z": -1.7,
+       "ry": -1.5707963267948966,
+       "sitzt": true,
+       "beine": false,
+       "podest": -0.35,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Па́па, ты и́щешь э́то?",
+     "de": "Papa, suchst du das hier?",
+     "wer": "masha",
+     "figuren": {
+      "masha": {
+       "x": 2.3,
+       "z": -1.6,
+       "ry": -1.2,
+       "weg": false
+      },
+      "papa": {
+       "x": 1.2,
+       "z": -1.7,
+       "ry": 1.4,
+       "sitzt": false,
+       "podest": 0,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Где ты их взяла́?",
+     "de": "Wo hast du sie her?",
+     "wer": "papa"
+    },
+    {
+     "ru": "Они́ висе́ли в ключни́це.",
+     "de": "Sie hingen am Schlüsselbrett.",
+     "wer": "masha",
+     "blick": "klyuchnitsa"
+    },
+    {
+     "ru": "Стра́нно… Кто их туда́ пове́сил?",
+     "de": "Seltsam … Wer hat sie dahin gehängt?",
+     "wer": "papa"
+    },
+    {
+     "ru": "Ты сам, па́па!",
+     "de": "Du selbst, Papa!",
+     "wer": "masha"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что и́щет Андре́й?",
+     "de": "Was sucht Andrej?",
+     "richtig": {
+      "ru": "Он и́щет ключи́.",
+      "de": "Er sucht die Schlüssel."
+     },
+     "falsch": [
+      {
+       "ru": "Он и́щет письмо́.",
+       "de": "Er sucht den Brief.",
+       "hinweis": "Den Brief findet er zufällig. Was hat er gefragt?"
+      },
+      {
+       "ru": "Он и́щет су́мку.",
+       "de": "Er sucht die Tasche.",
+       "hinweis": "Die Tasche durchsucht er. Gesucht ist etwas anderes."
+      }
+     ]
+    },
+    {
+     "ru": "Что лежи́т на комо́де?",
+     "de": "Was liegt auf der Kommode?",
+     "richtig": {
+      "ru": "Там письмо́ и цветы́.",
+      "de": "Dort sind ein Brief und Blumen."
+     },
+     "falsch": [
+      {
+       "ru": "Там ключи́ и перча́тки.",
+       "de": "Dort sind Schlüssel und Handschuhe.",
+       "hinweis": "Gerade die Schlüssel sind nicht da."
+      },
+      {
+       "ru": "Там су́мка и ша́пка.",
+       "de": "Dort sind Tasche und Mütze.",
+       "hinweis": "Die Tasche hängt an der Garderobe. Hör den Satz mit на комо́де."
+      }
+     ]
+    },
+    {
+     "ru": "Где бы́ли ключи́?",
+     "de": "Wo waren die Schlüssel?",
+     "richtig": {
+      "ru": "Они́ бы́ли в ключни́це.",
+      "de": "Sie waren am Schlüsselbrett."
+     },
+     "falsch": [
+      {
+       "ru": "Они́ бы́ли под банке́ткой.",
+       "de": "Sie waren unter der Bank.",
+       "hinweis": "Dort hat Andrej gesucht, aber nichts gefunden."
+      },
+      {
+       "ru": "Они́ бы́ли в су́мке.",
+       "de": "Sie waren in der Tasche.",
+       "hinweis": "Andrej sagt, dort sind sie nicht."
+      }
+     ]
+    },
+    {
+     "ru": "Кто пове́сил туда́ ключи́?",
+     "de": "Wer hat die Schlüssel dahin gehängt?",
+     "richtig": {
+      "ru": "Андре́й сам.",
+      "de": "Andrej selbst."
+     },
+     "falsch": [
+      {
+       "ru": "Ма́ша.",
+       "de": "Mascha.",
+       "hinweis": "Mascha hat sie gefunden, aber nicht hingehängt."
+      },
+      {
+       "ru": "Ве́ра.",
+       "de": "Wera.",
+       "hinweis": "Wera fragt nur nach der Tasche. Hör auf den letzten Satz."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    2,
+    5,
+    7,
+    9
+   ]
+  },
+  {
+   "id": "dozhd",
+   "ru": "Ко́ля идёт гуля́ть",
+   "de": "Kolja geht raus",
+   "zeichen": "🌧️",
+   "thema": "Anziehen und hinausgehen: надева́ть, выходи́ть, заходи́ть",
+   "szenen": [
+    {
+     "ru": "За окно́м идёт дождь.",
+     "de": "Draußen vor dem Fenster regnet es.",
+     "blick": "okno",
+     "figuren": {
+      "kolya": {
+       "x": 1.7,
+       "z": -2.0,
+       "ry": 3.141592653589793,
+       "sitzt": false,
+       "weg": false
+      },
+      "mama": {
+       "x": 2.45,
+       "z": -3.6,
+       "ry": -0.6
+      }
+     }
+    },
+    {
+     "ru": "Ко́ля хо́чет вы́йти во двор.",
+     "de": "Kolja möchte in den Hof hinaus.",
+     "blick": "vkhodnaya_dver"
+    },
+    {
+     "ru": "Ма́ма, я ухожу́!",
+     "de": "Mama, ich gehe!",
+     "wer": "kolya"
+    },
+    {
+     "ru": "Стой! Ты в та́почках!",
+     "de": "Halt! Du hast Hausschuhe an!",
+     "wer": "mama"
+    },
+    {
+     "ru": "Ко́ля надева́ет жёлтые сапоги́.",
+     "de": "Kolja zieht die gelben Stiefel an.",
+     "blick": "sapogi",
+     "figuren": {
+      "kolya": {
+       "x": 0.28,
+       "z": -1.8,
+       "ry": 1.5707963267948966,
+       "sitzt": true,
+       "beine": true,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Пото́м он берёт кра́сный зо́нтик.",
+     "de": "Dann nimmt er den roten Schirm.",
+     "blick": "zontik",
+     "figuren": {
+      "kolya": {
+       "x": 1.35,
+       "z": -0.8,
+       "ry": -1.5707963267948966,
+       "sitzt": false,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "А ку́ртку?",
+     "de": "Und die Jacke?",
+     "wer": "mama"
+    },
+    {
+     "ru": "Мне не хо́лодно.",
+     "de": "Mir ist nicht kalt.",
+     "wer": "kolya"
+    },
+    {
+     "ru": "Наде́нь ку́ртку и шарф, пожа́луйста.",
+     "de": "Zieh bitte Jacke und Schal an.",
+     "wer": "mama"
+    },
+    {
+     "ru": "Ко́ля выхо́дит из до́ма.",
+     "de": "Kolja geht aus dem Haus.",
+     "blick": "vkhodnaya_dver",
+     "figuren": {
+      "kolya": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Че́рез мину́ту он захо́дит обра́тно.",
+     "de": "Nach einer Minute kommt er wieder herein.",
+     "blick": "zontik",
+     "figuren": {
+      "kolya": {
+       "x": 1.45,
+       "z": -0.8,
+       "ry": 3.141592653589793,
+       "sitzt": false,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Ма́ма, а дождь уже́ ко́нчился!",
+     "de": "Mama, der Regen hat schon aufgehört!",
+     "wer": "kolya"
+    },
+    {
+     "ru": "Зато́ тепе́рь ты о́чень краси́во оде́т.",
+     "de": "Dafür bist du jetzt sehr hübsch angezogen.",
+     "wer": "mama"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кака́я пого́да?",
+     "de": "Wie ist das Wetter?",
+     "richtig": {
+      "ru": "Идёт дождь.",
+      "de": "Es regnet."
+     },
+     "falsch": [
+      {
+       "ru": "Идёт снег.",
+       "de": "Es schneit.",
+       "hinweis": "Schnee kommt nicht vor. Hör den ersten Satz."
+      },
+      {
+       "ru": "Све́тит со́лнце.",
+       "de": "Die Sonne scheint.",
+       "hinweis": "Dafür bräuchte Kolja keinen Schirm."
+      }
+     ]
+    },
+    {
+     "ru": "Что надева́ет Ко́ля на но́ги?",
+     "de": "Was zieht Kolja an den Füßen an?",
+     "richtig": {
+      "ru": "Он надева́ет сапоги́.",
+      "de": "Er zieht Stiefel an."
+     },
+     "falsch": [
+      {
+       "ru": "Он надева́ет боти́нки.",
+       "de": "Er zieht Schuhe an.",
+       "hinweis": "Es regnet, da braucht man etwas Höheres."
+      },
+      {
+       "ru": "Он остаётся в та́почках.",
+       "de": "Er bleibt in Hausschuhen.",
+       "hinweis": "Das verbietet Mama. Was zieht er dann an?"
+      }
+     ]
+    },
+    {
+     "ru": "Како́й зо́нтик берёт Ко́ля?",
+     "de": "Welchen Schirm nimmt Kolja?",
+     "richtig": {
+      "ru": "Он берёт кра́сный зо́нтик.",
+      "de": "Er nimmt den roten Schirm."
+     },
+     "falsch": [
+      {
+       "ru": "Он берёт си́ний зо́нтик.",
+       "de": "Er nimmt den blauen Schirm.",
+       "hinweis": "Der blaue bleibt im Ständer. Welche Farbe wird genannt?"
+      },
+      {
+       "ru": "Он не берёт зо́нтик.",
+       "de": "Er nimmt keinen Schirm.",
+       "hinweis": "Doch, im Satz mit берёт nimmt er einen."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ Ко́ля захо́дит обра́тно?",
+     "de": "Warum kommt Kolja wieder herein?",
+     "richtig": {
+      "ru": "Дождь уже́ ко́нчился.",
+      "de": "Der Regen hat schon aufgehört."
+     },
+     "falsch": [
+      {
+       "ru": "Ему́ хо́лодно.",
+       "de": "Ihm ist kalt.",
+       "hinweis": "Er sagt vorher, dass ihm nicht kalt ist."
+      },
+      {
+       "ru": "Он забы́л зо́нтик.",
+       "de": "Er hat den Schirm vergessen.",
+       "hinweis": "Den Schirm hatte er dabei. Was ruft er Mama zu?"
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    3,
+    5,
+    6,
+    10,
+    11
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-dver": {
+    "ru": "дверь",
+    "de": "die Tür"
+   },
+   "ziel-u-vkhodnaya_dver": {
+    "ru": "входна́я дверь",
+    "de": "die Haustür"
+   },
+   "ziel-u-lestnitsa": {
+    "ru": "ле́стница",
+    "de": "die Treppe"
+   },
+   "ziel-u-veshalka": {
+    "ru": "ве́шалка",
+    "de": "die Garderobe"
+   },
+   "ziel-u-zontik": {
+    "ru": "зо́нтик",
+    "de": "der Regenschirm"
+   },
+   "ziel-u-shapka": {
+    "ru": "ша́пка",
+    "de": "die Mütze"
+   },
+   "ziel-u-sharf": {
+    "ru": "шарф",
+    "de": "der Schal"
+   },
+   "ziel-u-botinki": {
+    "ru": "боти́нки",
+    "de": "die Schuhe (feste)"
+   },
+   "ziel-u-sapogi": {
+    "ru": "сапоги́",
+    "de": "die Stiefel"
+   },
+   "ziel-u-zerkalo": {
+    "ru": "зе́ркало",
+    "de": "der Spiegel"
+   },
+   "ziel-u-klyuchi": {
+    "ru": "ключи́",
+    "de": "die Schlüssel"
+   },
+   "ziel-u-kovrik": {
+    "ru": "ко́врик",
+    "de": "die Fußmatte"
+   },
+   "ziel-u-pismo": {
+    "ru": "письмо́",
+    "de": "der Brief"
+   },
+   "ziel-u-domofon": {
+    "ru": "домофо́н",
+    "de": "die Gegensprechanlage"
+   },
+   "ziel-u-okno": {
+    "ru": "окно́",
+    "de": "das Fenster"
+   },
+   "ziel-u-vyklyuchatel": {
+    "ru": "выключа́тель",
+    "de": "der Lichtschalter"
+   },
+   "ziel-u-svetilnik": {
+    "ru": "свети́льник",
+    "de": "die Deckenlampe"
+   },
+   "ziel-u-stupenka": {
+    "ru": "ступе́нька",
+    "de": "die Stufe"
+   },
+   "ziel-u-perila": {
+    "ru": "пери́ла",
+    "de": "das Geländer"
+   },
+   "ziel-u-banketka": {
+    "ru": "банке́тка",
+    "de": "die Sitzbank"
+   },
+   "ziel-u-tapochki": {
+    "ru": "та́почки",
+    "de": "die Hausschuhe"
+   },
+   "ziel-u-klyuchnitsa": {
+    "ru": "ключни́ца",
+    "de": "das Schlüsselbrett"
+   },
+   "ziel-u-podstavka": {
+    "ru": "подста́вка для зонто́в",
+    "de": "der Schirmständer"
+   },
+   "ziel-u-dorozhka": {
+    "ru": "доро́жка",
+    "de": "der Läufer (Teppich)"
+   },
+   "ziel-u-fotografiya": {
+    "ru": "фотогра́фия",
+    "de": "das Foto"
+   },
+   "ziel-u-samokat": {
+    "ru": "самока́т",
+    "de": "der Roller"
+   },
+   "ziel-u-myach": {
+    "ru": "мяч",
+    "de": "der Ball"
+   },
+   "ziel-u-kot": {
+    "ru": "кот",
+    "de": "der Kater"
+   }
+  },
+  "zadaniya": {
+   "titel": "Hilf im Flur",
+   "text": "Wera bittet dich um Hilfe. Hör zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "prikhozhaya01",
+     "ru": "Закро́й, пожа́луйста, входну́ю дверь!",
+     "de": "Mach bitte die Haustür zu!",
+     "ziel": "ziel-u-vkhodnaya_dver",
+     "hinweis": "Sie ist aus dunklem Holz und hat ein kleines Fenster oben.",
+     "falsch": {
+      "ziel-u-dver": "Das ist eine Zimmertür. Die Haustür führt nach draußen: входна́я."
+     },
+     "danach": {
+      "ru": "Спаси́бо! Тепе́рь не ду́ет.",
+      "de": "Danke! Jetzt zieht es nicht mehr."
+     }
+    },
+    {
+     "id": "prikhozhaya02",
+     "ru": "Пове́сь плащ на ве́шалку.",
+     "de": "Häng den Regenmantel an die Garderobe.",
+     "ziel": "ziel-u-veshalka",
+     "hinweis": "на ве́шалку – Akkusativ, denn wohin?",
+     "falsch": {
+      "ziel-u-klyuchnitsa": "Am Schlüsselbrett hängen nur Schlüssel."
+     },
+     "danach": {
+      "ru": "Тепе́рь плащ виси́т на ве́шалке.",
+      "de": "Jetzt hängt der Mantel an der Garderobe."
+     }
+    },
+    {
+     "id": "prikhozhaya03",
+     "ru": "Возьми́ зо́нтик, идёт дождь.",
+     "de": "Nimm den Schirm, es regnet.",
+     "ziel": "ziel-u-zontik",
+     "hinweis": "Er steckt im Ständer neben der Haustür.",
+     "falsch": {
+      "ziel-u-podstavka": "Das ist der Schirmständer. Nimm den Schirm selbst."
+     },
+     "danach": {
+      "ru": "Молоде́ц! Не промо́кнешь.",
+      "de": "Gut gemacht! Du wirst nicht nass."
+     }
+    },
+    {
+     "id": "prikhozhaya04",
+     "ru": "Наде́нь ша́пку, там хо́лодно.",
+     "de": "Setz die Mütze auf, draußen ist es kalt.",
+     "ziel": "ziel-u-shapka",
+     "hinweis": "Sie liegt oben auf der Ablage.",
+     "falsch": {
+      "ziel-u-sharf": "шарф ist der Schal. Die Mütze setzt man auf den Kopf."
+     },
+     "danach": {
+      "ru": "Тепе́рь у́ши в тепле́.",
+      "de": "Jetzt sind die Ohren warm."
+     }
+    },
+    {
+     "id": "prikhozhaya05",
+     "ru": "Ко́ля, наде́нь сапоги́!",
+     "de": "Kolja, zieh die Stiefel an!",
+     "ziel": "ziel-u-sapogi",
+     "hinweis": "Die hohen gelben unter der Bank.",
+     "falsch": {
+      "ziel-u-botinki": "боти́нки sind die niedrigen Schuhe. Bei Regen braucht man Stiefel.",
+      "ziel-u-tapochki": "та́почки sind Hausschuhe, die bleiben drin."
+     },
+     "danach": {
+      "ru": "Тепе́рь мо́жно гуля́ть по лу́жам.",
+      "de": "Jetzt kann man durch die Pfützen laufen."
+     }
+    },
+    {
+     "id": "prikhozhaya06",
+     "ru": "Где ключи́? Дай мне, пожа́луйста, ключи́.",
+     "de": "Wo sind die Schlüssel? Gib mir bitte die Schlüssel.",
+     "ziel": "ziel-u-klyuchi",
+     "hinweis": "Sie hängen am Brett oder liegen in der Schale.",
+     "falsch": {
+      "ziel-u-klyuchnitsa": "Das ist das Brett. Die Schlüssel hängen daran."
+     },
+     "danach": {
+      "ru": "Спаси́бо, что нашли́!",
+      "de": "Danke, dass du sie gefunden hast!"
+     }
+    },
+    {
+     "id": "prikhozhaya07",
+     "ru": "Посмотри́сь в зе́ркало!",
+     "de": "Schau dich im Spiegel an!",
+     "ziel": "ziel-u-zerkalo",
+     "hinweis": "Über der Kommode.",
+     "falsch": {
+      "ziel-u-okno": "Das ist das Fenster. Du sollst dich selbst sehen."
+     },
+     "danach": {
+      "ru": "Отли́чно вы́глядишь!",
+      "de": "Du siehst prima aus!"
+     }
+    },
+    {
+     "id": "prikhozhaya08",
+     "ru": "Вы́три но́ги о ко́врик!",
+     "de": "Tritt dir die Füße auf der Matte ab!",
+     "ziel": "ziel-u-kovrik",
+     "hinweis": "Er liegt gleich hinter der Haustür.",
+     "falsch": {
+      "ziel-u-dorozhka": "Das ist der Läufer. Die Matte liegt an der Haustür."
+     },
+     "danach": {
+      "ru": "Вот тепе́рь чи́сто.",
+      "de": "So, jetzt ist es sauber."
+     }
+    },
+    {
+     "id": "prikhozhaya09",
+     "ru": "Звоня́т! Отве́ть по домофо́ну.",
+     "de": "Es klingelt! Antworte über die Gegensprechanlage.",
+     "ziel": "ziel-u-domofon",
+     "hinweis": "Ein weißer Kasten mit Hörer neben der Haustür.",
+     "falsch": {
+      "ziel-u-vyklyuchatel": "Das ist der Lichtschalter. Gesucht ist der Kasten mit dem Hörer."
+     },
+     "danach": {
+      "ru": "Алло́! Кто там?",
+      "de": "Hallo! Wer ist da?"
+     }
+    },
+    {
+     "id": "prikhozhaya10",
+     "ru": "Принеси́ мне письмо́, пожа́луйста.",
+     "de": "Bring mir bitte den Brief.",
+     "ziel": "ziel-u-pismo",
+     "hinweis": "Er liegt auf der Kommode.",
+     "falsch": {
+      "ziel-u-fotografiya": "Das ist ein Foto, kein Brief."
+     },
+     "danach": {
+      "ru": "О, э́то от ба́бушки!",
+      "de": "Oh, der ist von Oma!"
+     }
+    },
+    {
+     "id": "prikhozhaya11",
+     "ru": "Сади́сь на банке́тку и сними́ боти́нки.",
+     "de": "Setz dich auf die Bank und zieh die Schuhe aus.",
+     "ziel": "ziel-u-banketka",
+     "hinweis": "на банке́тку – Akkusativ, denn wohin?",
+     "falsch": {
+      "ziel-u-stupenka": "Die Stufe ist zum Steigen, setz dich auf die Bank."
+     },
+     "danach": {
+      "ru": "Так удо́бнее!",
+      "de": "So ist es bequemer!"
+     }
+    },
+    {
+     "id": "prikhozhaya12",
+     "ru": "Держи́сь за пери́ла!",
+     "de": "Halt dich am Geländer fest!",
+     "ziel": "ziel-u-perila",
+     "hinweis": "Es ist an der Treppe.",
+     "falsch": {
+      "ziel-u-lestnitsa": "ле́стница ist die ganze Treppe. Zum Festhalten ist das Geländer."
+     },
+     "danach": {
+      "ru": "Осторо́жно на ле́стнице!",
+      "de": "Vorsicht auf der Treppe!"
+     }
+    },
+    {
+     "id": "prikhozhaya13",
+     "ru": "Включи́, пожа́луйста, свет.",
+     "de": "Schalte bitte das Licht ein.",
+     "ziel": "ziel-u-vyklyuchatel",
+     "hinweis": "Neben der Haustür.",
+     "falsch": {
+      "ziel-u-svetilnik": "Das ist die Lampe an der Decke. Einschalten tut man sie am Schalter.",
+      "ziel-u-domofon": "Das ist die Gegensprechanlage."
+     },
+     "danach": {
+      "ru": "Тепе́рь всё ви́дно.",
+      "de": "Jetzt sieht man alles."
+     }
+    },
+    {
+     "id": "prikhozhaya14",
+     "ru": "Где твой самока́т? Убери́ его́!",
+     "de": "Wo ist dein Roller? Räum ihn weg!",
+     "ziel": "ziel-u-samokat",
+     "hinweis": "Er lehnt an der Treppe.",
+     "falsch": {
+      "ziel-u-myach": "мяч ist der Ball. Der Roller hat zwei Räder."
+     },
+     "danach": {
+      "ru": "Хорошо́, ма́ма!",
+      "de": "Gut, Mama!"
+     }
+    },
+    {
+     "id": "prikhozhaya15",
+     "ru": "Где Ба́рсик? Не наступи́ на кота́!",
+     "de": "Wo ist Barsik? Tritt nicht auf den Kater!",
+     "ziel": "ziel-u-kot",
+     "hinweis": "Er sitzt auf einer Stufe.",
+     "falsch": {
+      "ziel-u-stupenka": "Fast: Auf der Stufe sitzt jemand. Tippe ihn an."
+     },
+     "danach": {
+      "ru": "Мя́у!",
+      "de": "Miau!"
+     }
+    },
+    {
+     "id": "prikhozhaya16",
+     "ru": "Подними́сь наве́рх по ле́стнице.",
+     "de": "Geh die Treppe hinauf.",
+     "ziel": "ziel-u-lestnitsa",
+     "hinweis": "Sie führt nach oben.",
+     "falsch": {
+      "ziel-u-perila": "пери́ла ist nur das Geländer. Gesucht ist die ganze Treppe."
+     },
+     "danach": {
+      "ru": "Наверху́ спа́льни.",
+      "de": "Oben sind die Schlafzimmer."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "nadet",
+   "titel": "An, aus, rein, raus",
+   "zeichen": "🚪",
+   "art": "luecke",
+   "regel": "<p><b>надева́ть</b> (anziehen) und <b>снима́ть</b> (ausziehen) stehen mit dem <b>Akkusativ</b>: was ziehe ich an?</p><table><tr><th>Nominativ</th><th>Akkusativ</th></tr><tr><td>ку́ртка</td><td><b>ку́ртку</b></td></tr><tr><td>ша́пка</td><td><b>ша́пку</b></td></tr><tr><td>шарф</td><td><b>шарф</b></td></tr><tr><td>пальто́</td><td><b>пальто́</b></td></tr><tr><td>боти́нки</td><td><b>боти́нки</b></td></tr></table><p><b>Vorsilben beim Gehen:</b> <b>при-</b> ankommen (прихо́дит), <b>у-</b> weggehen (ухо́дит), <b>в-</b> hinein (вхо́дит), <b>вы-</b> hinaus (выхо́дит), <b>за-</b> kurz vorbeikommen (захо́дит).</p>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "На у́лице хо́лодно. Наде́нь …!",
+     "de": "Draußen ist es kalt. Setz die Mütze auf!",
+     "richtig": {
+      "text": "ша́пку",
+      "erkl": "наде́нь что? – Akkusativ, denn was? Endung -а → -у.",
+      "de": "Draußen ist es kalt. Setz die Mütze auf!"
+     },
+     "falsch": [
+      {
+       "text": "ша́пка",
+       "de": "die Mütze (Grundform)",
+       "hinweis": "Das ist der Nominativ. Nach наде́нь steht der Akkusativ."
+      },
+      {
+       "text": "ша́пке",
+       "de": "(auf) der Mütze",
+       "hinweis": "Endung -е ist der Präpositiv oder Dativ. Hier fragt man: was?"
+      }
+     ],
+     "blick": "shapka"
+    },
+    {
+     "text": "До́ма Ко́ля снима́ет ….",
+     "de": "Zu Hause zieht Kolja die Jacke aus.",
+     "richtig": {
+      "text": "ку́ртку",
+      "erkl": "снима́ть что? – Akkusativ. Endung -а → -у.",
+      "de": "Zu Hause zieht Kolja die Jacke aus."
+     },
+     "falsch": [
+      {
+       "text": "ку́ртка",
+       "de": "die Jacke (Grundform)",
+       "hinweis": "Nominativ: Er zieht die Jacke aus, sie ist nicht die, die handelt."
+      },
+      {
+       "text": "ку́ртки",
+       "de": "der Jacke",
+       "hinweis": "Das ist der Genitiv. Gefragt ist: was zieht er aus?"
+      }
+     ],
+     "blick": "kurtka"
+    },
+    {
+     "text": "Ба́бушка … пальто́ и ве́шает его́ на ве́шалку.",
+     "de": "Oma zieht den Mantel aus und hängt ihn an die Garderobe.",
+     "richtig": {
+      "text": "снима́ет",
+      "erkl": "Ausziehen heißt снима́ть; danach wird der Mantel aufgehängt.",
+      "de": "Oma zieht den Mantel aus und hängt ihn an die Garderobe."
+     },
+     "falsch": [
+      {
+       "text": "надева́ет",
+       "de": "zieht an",
+       "hinweis": "Wer den Mantel aufhängt, hat ihn vorher ausgezogen."
+      },
+      {
+       "text": "снима́ют",
+       "de": "ziehen aus (sie)",
+       "hinweis": "Das ist Mehrzahl. ба́бушка ist eine Person."
+      }
+     ],
+     "blick": "palto"
+    },
+    {
+     "text": "Ко́ля … сапоги́ и идёт гуля́ть.",
+     "de": "Kolja zieht die Stiefel an und geht raus.",
+     "richtig": {
+      "text": "надева́ет",
+      "erkl": "Vor dem Hinausgehen zieht man an: надева́ть. он → -ет.",
+      "de": "Kolja zieht die Stiefel an und geht raus."
+     },
+     "falsch": [
+      {
+       "text": "снима́ет",
+       "de": "zieht aus",
+       "hinweis": "Dann ginge er ohne Stiefel hinaus."
+      },
+      {
+       "text": "надева́ю",
+       "de": "ziehe an (ich)",
+       "hinweis": "Das ist die Form für я."
+      }
+     ],
+     "blick": "sapogi"
+    },
+    {
+     "text": "В во́семь часо́в па́па … из до́ма.",
+     "de": "Um acht Uhr geht Papa aus dem Haus.",
+     "richtig": {
+      "text": "выхо́дит",
+      "erkl": "из до́ма – heraus aus dem Haus: вы-. из + Genitiv.",
+      "de": "Um acht Uhr geht Papa aus dem Haus."
+     },
+     "falsch": [
+      {
+       "text": "вхо́дит",
+       "de": "geht hinein",
+       "hinweis": "вхо́дить braucht в (hinein). Hier steht из до́ма."
+      },
+      {
+       "text": "захо́дит",
+       "de": "kommt vorbei",
+       "hinweis": "за- heißt kurz hineingehen, mit в oder к. Hier steht aber из."
+      }
+     ]
+    },
+    {
+     "text": "Ба́бушка … к нам в го́сти.",
+     "de": "Oma kommt zu uns zu Besuch.",
+     "richtig": {
+      "text": "прихо́дит",
+      "erkl": "при- bedeutet ankommen: Oma kommt zu uns.",
+      "de": "Oma kommt zu uns zu Besuch."
+     },
+     "falsch": [
+      {
+       "text": "ухо́дит",
+       "de": "geht weg",
+       "hinweis": "у- heißt weggehen. Zu Besuch kommt man an."
+      },
+      {
+       "text": "выхо́дит",
+       "de": "geht hinaus",
+       "hinweis": "вы- heißt hinaus aus einem Raum."
+      }
+     ],
+     "blick": "vkhodnaya_dver"
+    },
+    {
+     "text": "До свида́ния! Я уже́ ….",
+     "de": "Auf Wiedersehen! Ich gehe schon.",
+     "richtig": {
+      "text": "ухожу́",
+      "erkl": "Beim Abschied geht man weg: у-. я → -у.",
+      "de": "Auf Wiedersehen! Ich gehe schon."
+     },
+     "falsch": [
+      {
+       "text": "прихожу́",
+       "de": "komme an",
+       "hinweis": "Beim Abschied kommt man nicht an."
+      },
+      {
+       "text": "ухо́дит",
+       "de": "geht weg (er, sie)",
+       "hinweis": "Das ist die Form für он, она́. Bei я heißt es ухожу́."
+      }
+     ]
+    },
+    {
+     "text": "По доро́ге домо́й мы … в магази́н.",
+     "de": "Auf dem Heimweg gehen wir kurz ins Geschäft.",
+     "richtig": {
+      "text": "захо́дим",
+      "erkl": "за- heißt: kurz vorbeigehen, auf dem Weg. мы → -им.",
+      "de": "Auf dem Heimweg gehen wir kurz ins Geschäft."
+     },
+     "falsch": [
+      {
+       "text": "захо́дите",
+       "de": "kommt vorbei (ihr)",
+       "hinweis": "Das ist die Form für вы."
+      },
+      {
+       "text": "захо́дят",
+       "de": "kommen vorbei (sie)",
+       "hinweis": "Das ist die Form für они́."
+      }
+     ]
+    },
+    {
+     "text": "Почтальо́н прино́сит письмо́ и бы́стро ….",
+     "de": "Der Briefträger bringt den Brief und geht schnell weg.",
+     "richtig": {
+      "text": "ухо́дит",
+      "erkl": "Er ist fertig und geht wieder: у-. он → -ит.",
+      "de": "Der Briefträger bringt den Brief und geht schnell weg."
+     },
+     "falsch": [
+      {
+       "text": "вхо́дит",
+       "de": "geht hinein",
+       "hinweis": "Er hat den Brief schon gebracht, jetzt geht er wieder."
+      },
+      {
+       "text": "ухожу́",
+       "de": "gehe weg (ich)",
+       "hinweis": "Das ist die Form für я."
+      }
+     ]
+    },
+    {
+     "text": "Я снима́ю боти́нки и надева́ю ….",
+     "de": "Ich ziehe die Schuhe aus und die Hausschuhe an.",
+     "richtig": {
+      "text": "та́почки",
+      "erkl": "надева́ть что? – Akkusativ Mehrzahl, unbelebt: wie im Nominativ.",
+      "de": "Ich ziehe die Schuhe aus und die Hausschuhe an."
+     },
+     "falsch": [
+      {
+       "text": "та́почек",
+       "de": "der Hausschuhe",
+       "hinweis": "Das ist der Genitiv Mehrzahl. Hier fragt man: was?"
+      },
+      {
+       "text": "та́почками",
+       "de": "mit den Hausschuhen",
+       "hinweis": "Instrumental steht nicht nach надева́ю."
+      }
+     ],
+     "blick": "tapochki"
+    }
+   ]
+  },
+  {
+   "id": "saetze",
+   "titel": "Kommen und gehen",
+   "zeichen": "🧩",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p>Lege den Satz aus den Wörtern. Im Flur begrüßt und verabschiedet man sich: <b>Проходи́те!</b> (Kommen Sie herein!), <b>До свида́ния!</b></p>",
+   "aufgaben": [
+    {
+     "ru": "Па́па прихо́дит домо́й в шесть часо́в.",
+     "de": "Papa kommt um sechs Uhr nach Hause.",
+     "dazu": [
+      "ухо́дит"
+     ],
+     "auch": [
+      "Па́па в шесть часо́в прихо́дит домо́й.",
+      "В шесть часо́в па́па прихо́дит домо́й."
+     ],
+     "erkl": "прихо́дит – при- heißt ankommen. домо́й – nach Hause (wohin?)."
+    },
+    {
+     "ru": "Проходи́те, пожа́луйста, в гости́ную!",
+     "de": "Kommen Sie bitte weiter ins Wohnzimmer!",
+     "dazu": [
+      "гости́ной"
+     ],
+     "auch": [
+      "Пожа́луйста, проходи́те в гости́ную!"
+     ],
+     "erkl": "в гости́ную – Akkusativ, denn wohin?"
+    },
+    {
+     "ru": "Мы ухо́дим без зо́нтика.",
+     "de": "Wir gehen ohne Schirm los.",
+     "dazu": [
+      "зо́нтик"
+     ],
+     "auch": [
+      "Без зо́нтика мы ухо́дим."
+     ],
+     "erkl": "без зо́нтика – Genitiv, denn без (ohne) verlangt ihn."
+    },
+    {
+     "ru": "Ко́ля выхо́дит из до́ма.",
+     "de": "Kolja geht aus dem Haus.",
+     "dazu": [
+      "в"
+     ],
+     "namen": [
+      "Ко́ля"
+     ],
+     "auch": [
+      "Из до́ма выхо́дит Ко́ля."
+     ],
+     "erkl": "из до́ма – Genitiv, denn из (aus) verlangt ihn."
+    },
+    {
+     "ru": "Ба́бушка, приходи́ к нам ещё!",
+     "de": "Oma, komm wieder zu uns!",
+     "dazu": [
+      "нас"
+     ],
+     "auch": [
+      "Приходи́ к нам ещё, ба́бушка!"
+     ],
+     "erkl": "к нам – Dativ, denn zu wem? к verlangt den Dativ."
+    },
+    {
+     "ru": "Я надева́ю ша́пку и шарф.",
+     "de": "Ich ziehe Mütze und Schal an.",
+     "dazu": [
+      "ша́пка"
+     ],
+     "auch": [
+      "Я надева́ю шарф и ша́пку."
+     ],
+     "erkl": "ша́пку – Akkusativ, denn was? шарф bleibt gleich."
+    },
+    {
+     "ru": "Сними́ боти́нки, пожа́луйста.",
+     "de": "Zieh bitte die Schuhe aus.",
+     "dazu": [
+      "наде́нь"
+     ],
+     "auch": [
+      "Пожа́луйста, сними́ боти́нки."
+     ],
+     "erkl": "сними́ – Befehlsform von снять (ausziehen). боти́нки – Akkusativ Mehrzahl."
+    },
+    {
+     "ru": "До свида́ния, до за́втра!",
+     "de": "Auf Wiedersehen, bis morgen!",
+     "dazu": [
+      "приве́т"
+     ],
+     "auch": [
+      "До за́втра, до свида́ния!"
+     ],
+     "erkl": "до + Genitiv: свида́ние → свида́ния, за́втра bleibt."
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Hallo und tschüss",
+   "zeichen": "👋",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Tippe links ein russisches und rechts das passende deutsche Wort an.</p>",
+   "aufgaben": [
+    {
+     "titel": "Begrüßen und verabschieden",
+     "paare": [
+      [
+       "Здра́вствуйте!",
+       "Guten Tag!"
+      ],
+      [
+       "Приве́т!",
+       "Hallo!"
+      ],
+      [
+       "До свида́ния!",
+       "Auf Wiedersehen!"
+      ],
+      [
+       "Пока́!",
+       "Tschüss!"
+      ],
+      [
+       "Проходи́те!",
+       "Kommen Sie herein!"
+      ]
+     ]
+    },
+    {
+     "titel": "Gehen mit Vorsilbe",
+     "paare": [
+      [
+       "приходи́ть",
+       "ankommen"
+      ],
+      [
+       "уходи́ть",
+       "weggehen"
+      ],
+      [
+       "входи́ть",
+       "hineingehen"
+      ],
+      [
+       "выходи́ть",
+       "hinausgehen"
+      ],
+      [
+       "заходи́ть",
+       "kurz vorbeikommen"
+      ]
+     ]
+    },
+    {
+     "titel": "An und aus",
+     "paare": [
+      [
+       "надева́ть",
+       "anziehen"
+      ],
+      [
+       "снима́ть",
+       "ausziehen"
+      ],
+      [
+       "ве́шать",
+       "aufhängen"
+      ],
+      [
+       "брать",
+       "nehmen"
+      ],
+      [
+       "открыва́ть",
+       "öffnen"
+      ]
+     ]
+    },
+    {
+     "titel": "Was man an die Füße zieht",
+     "paare": [
+      [
+       "боти́нки",
+       "Schuhe"
+      ],
+      [
+       "сапоги́",
+       "Stiefel"
+      ],
+      [
+       "та́почки",
+       "Hausschuhe"
+      ],
+      [
+       "перча́тки",
+       "Handschuhe"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

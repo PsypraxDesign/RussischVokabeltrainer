@@ -113,11 +113,23 @@
             }
             anzeigen(1);
 
+            // Stockwerke mit eigenem Modul (cfg.ziele[].modul, z. B. die Psychologische Fakultät): dort kann man aussteigen
+            const raus = document.createElement('button');
+            raus.type = 'button'; raus.className = 'knopf-zweit klein aufzug-raus'; raus.hidden = true;
+            lage.querySelector('#panel').appendChild(raus);
+            raus.addEventListener('click', () => G.oeffneModul(raus.dataset.modul));
+            function aussteigen(n) {
+                const z = (cfg.ziele || []).find(x => x.n === n && x.modul && G.module.some(m => m.id === x.modul));
+                raus.hidden = !z;
+                if (z) { raus.dataset.modul = z.modul; raus.textContent = `${z.zeichen} Вы́йти – ${z.schild_de}`; }
+            }
+
             // Kabine zur Etage fahren; Anzeige zählt mit, Gong, Türen auf
             async function fahre(ziel) {
                 const token = ++fahrt;
                 const start = aktuell, weg = Math.abs(ziel - start);
                 if (!weg) return tuer(true);
+                aussteigen(0);
                 await tuer(false);
                 if (token !== fahrt || !laufend) return undefined;
                 const dauer = weg * SEKUNDEN_JE_ETAGE * 1000 + 400;
@@ -132,7 +144,7 @@
                         if (!raum) kabine.style.transform = `translateY(${-(pos - 1) * H}px)`;
                         anzeigen(Math.round(pos), t < 1 ? pfeil : '');
                         if (t < 1) requestAnimationFrame(schritt);
-                        else { aktuell = ziel; gong(); if (raum) raum.aktion('etage', ziel); Promise.resolve(tuer(true)).then(fertig); }
+                        else { aktuell = ziel; gong(); if (raum) raum.aktion('etage', ziel); aussteigen(ziel); Promise.resolve(tuer(true)).then(fertig); }
                     }
                     requestAnimationFrame(schritt);
                 });

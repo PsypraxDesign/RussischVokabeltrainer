@@ -1,0 +1,175 @@
+"""Wortformen: U-Boot-Museum sowie Nachträge zu Dostojewski-Viertel und Filmatelier."""
+
+
+def _b(t):
+    return t.replace("'", "\u0301")
+
+
+_ROH = {
+    "аварийная": ("авари'йный", 'Not-, Alarm-', 'Nom. Sg. fem.'),
+    "агент": ("аге'нт", 'der Agent', 'Nom. Sg. m.'),
+    "аппарат": ("аппара'т", 'der Apparat; das Rohr', 'Nom./Akk. Sg. m.'),
+    "атаке": ("ата'ка", 'der Angriff', 'Präp. Sg. f.'),
+    "атаки": ("ата'ка", 'der Angriff', 'Gen. Sg. / Nom. Pl. f.'),
+    "б-о-р-щ": ('борщ', 'Borschtsch, buchstabiert', 'Buchstabenfolge'),
+    "балтийском": ("балти'йский", "baltisch (Балти'йское мо'ре = Ostsee)", 'Präp. Sg. n.'),
+    "баренцево": ("Ба'ренцев", "Barents- (Ба'ренцево мо'ре = Barentssee)", 'Nom. Sg. n.'),
+    "баренцевом": ("Ба'ренцев", 'Barents-', 'Präp. Sg. n.'),
+    "боевых": ("боево'й", 'Kampf-, Gefechts-', 'Gen. Pl.'),
+    "борту": ('борт', "die Bordwand; на борту' = an Bord", "Präp. Sg. m. (-у')"),
+    "восходит": ("восходи'ть", 'aufgehen (Sonne)', '3. Sg. Präsens'),
+    "всплытие": ("всплы'тие", 'das Auftauchen', 'Nom. Sg. n.'),
+    "г-р-о-м": ('гром', 'der Donner, buchstabiert', 'Buchstabenfolge'),
+    "готовить": ("гото'вить", 'kochen, zubereiten', 'Infinitiv'),
+    "громкое": ("гро'мкий", 'laut', 'Nom. Sg. n.'),
+    "грустный": ("гру'стный", 'traurig', 'Nom. Sg. m.'),
+    "д-е-н-ь": ('день', 'der Tag, buchstabiert', 'Buchstabenfolge'),
+    "двухтысячного": ("двухты'сячный", 'der zweitausendste (Jahr 2000)', 'Gen. Sg. m.'),
+    "держат": ("держа'ть", 'halten', '3. Pl. Präsens'),
+    "дизель": ("ди'зель", 'der Diesel(motor)', 'Nom./Akk. Sg. m.'),
+    "железа": ("желе'зо", 'das Eisen', 'Gen. Sg. n.'),
+    "июле": ("ию'ль", 'der Juli', 'Präp. Sg. m.'),
+    "к-о-т": ('кот', 'der Kater, buchstabiert', 'Buchstabenfolge'),
+    "камбуз": ("ка'мбуз", 'die Kombüse (Schiffsküche)', 'Nom./Akk. Sg. m.'),
+    "камбуза": ("ка'мбуз", 'die Kombüse', 'Gen. Sg. m.'),
+    "кит": ('кит', 'der Wal', 'Nom. Sg. m.'),
+    "код": ('код', 'der Code', 'Nom./Akk. Sg. m.'),
+    "койки": ("ко'йка", 'die Koje', 'Gen. Sg. / Nom. Pl. f.'),
+    "койкой": ("ко'йка", 'die Koje', 'Instr. Sg. f.'),
+    "кок": ('кок', 'der Schiffskoch', 'Nom. Sg. m.'),
+    "командир": ("команди'р", 'der Kommandant', 'Nom. Sg. m.'),
+    "командиром": ("команди'р", 'der Kommandant', 'Instr. Sg. m.'),
+    "компас": ("ко'мпас", 'der Kompass', 'Nom./Akk. Sg. m.'),
+    "константин": ("Константи'н", 'Konstantin (im Funkalphabet für К)', 'Nom. Sg. m., Vorname'),
+    "корпус": ("ко'рпус", 'der Rumpf; das Gebäude', 'Nom./Akk. Sg. m.'),
+    "кружку": ("кру'жка", 'der Becher', 'Akk. Sg. f.'),
+    "кубрик": ("ку'брик", 'der Mannschaftsraum (auf dem Schiff)', 'Nom./Akk. Sg. m.'),
+    "кубрике": ("ку'брик", 'der Mannschaftsraum', 'Präp. Sg. m.'),
+    "курск": ('Курск', 'Kursk (Stadt und Name des U-Boots)', 'Nom. Sg. m.'),
+    "лево": ("ле'во", "links (Seemannskommando: ле'во руля' = Ruder links)", 'Adverb'),
+    "линейный": ("лине'йный", "Linien- (лине'йный кора'бль = Schlachtschiff)", 'Nom./Akk. Sg. m.'),
+    "лодки": ("ло'дка", 'das Boot', 'Gen. Sg. / Nom. Pl. f.'),
+    "лодку": ("ло'дка", 'das Boot', 'Akk. Sg. f.'),
+    "лунин": ("Лу'нин", 'Lunin (Nachname)', 'Nom. Sg. m.'),
+    "люк": ('люк', 'die Luke', 'Nom./Akk. Sg. m.'),
+    "м-о-р-е": ("мо'ре", 'das Meer, buchstabiert', 'Buchstabenfolge'),
+    "м-о-р-с": ('морс', 'Beerensaft, buchstabiert', 'Buchstabenfolge'),
+    "м-о-с-т": ('мост', 'die Brücke, buchstabiert', 'Buchstabenfolge'),
+    "манометр": ("мано'метр", 'das Manometer', 'Nom./Akk. Sg. m.'),
+    "машинное": ("маши'нный", "Maschinen- (маши'нное отделе'ние = Maschinenraum)", 'Nom. Sg. n.'),
+    "маяка": ("мая'к", 'der Leuchtturm', 'Gen. Sg. m.'),
+    "местам": ("ме'сто", "der Platz (по места'м = auf die Plätze)", 'Dat. Pl. n.'),
+    "мичман": ("ми'чман", 'der Fähnrich zur See (Dienstgrad); hier Name des Katers', 'Nom. Sg. m.'),
+    "морда": ("мо'рда", 'die Schnauze', 'Nom. Sg. f.'),
+    "моряк": ("моря'к", 'der Seemann', 'Nom. Sg. m.'),
+    "морякам": ("моря'к", 'der Seemann', 'Dat. Pl. m.'),
+    "моряках": ("моря'к", 'der Seemann', 'Präp. Pl. m.'),
+    "мурманске": ("Му'рманск", 'Murmansk', 'Präp. Sg. m.'),
+    "накормите": ("накорми'ть", 'füttern, zu essen geben', 'Imperativ Pl./Sie'),
+    "немецким": ("неме'цкий", 'deutsch', 'Dat. Pl.'),
+    "норме": ("но'рма", "die Norm (в но'рме = in Ordnung)", 'Präp. Sg. f.'),
+    "отбой": ("отбо'й", 'die Entwarnung', 'Nom. Sg. m.'),
+    "отсек": ("отсе'к", 'die Abteilung (im Schiff)', 'Nom./Akk. Sg. m.'),
+    "п-о-р-т": ('порт', 'der Hafen, buchstabiert', 'Buchstabenfolge'),
+    "переборка": ("перебо'рка", 'das Schott (Trennwand)', 'Nom. Sg. f.'),
+    "переборке": ("перебо'рка", 'das Schott', 'Präp. Sg. f.'),
+    "переговорная": ("перегово'рный", "Sprech- (перегово'рная труба' = Sprachrohr)", 'Nom. Sg. f.'),
+    "переговорную": ("перегово'рный", 'Sprech-', 'Akk. Sg. f.'),
+    "перископ": ("периско'п", 'das Periskop', 'Nom./Akk. Sg. m.'),
+    "перископе": ("периско'п", 'das Periskop', 'Präp. Sg. m.'),
+    "погибла": ("поги'бнуть", 'untergehen, umkommen', 'Vergangenheit fem.'),
+    "погружение": ("погруже'ние", 'das Tauchen', 'Nom. Sg. n.'),
+    "подводная": ("подво'дный", "Unterwasser- (подво'дная ло'дка = U-Boot)", 'Nom. Sg. f.'),
+    "подводную": ("подво'дный", 'Unterwasser-', 'Akk. Sg. f.'),
+    "подволок": ("подволо'к", 'die Decke (im Schiff)', 'Nom. Sg. m.'),
+    "подушкой": ("поду'шка", 'das Kissen', 'Instr. Sg. f.'),
+    "полярная": ("поля'рный", "Polar- (поля'рная ночь = Polarnacht)", 'Nom. Sg. f.'),
+    "полярное": ("поля'рный", "Polar- (поля'рное сия'ние = Polarlicht)", 'Nom. Sg. n.'),
+    "полярным": ("поля'рный", "Polar- (поля'рный круг = Polarkreis)", 'Instr. Sg. m.'),
+    "помним": ("по'мнить", 'sich erinnern, gedenken', '1. Pl. Präsens'),
+    "помнит": ("по'мнить", 'sich erinnern', '3. Sg. Präsens'),
+    "попаданий": ("попада'ние", 'der Treffer', 'Gen. Pl. n.'),
+    "попаданиях": ("попада'ние", 'der Treffer', 'Präp. Pl. n.'),
+    "порт": ('порт', 'der Hafen', 'Nom./Akk. Sg. m.'),
+    "пост": ('пост', "der Posten (центра'льный пост = Zentrale)", 'Nom./Akk. Sg. m.'),
+    "походов": ("похо'д", 'die Fahrt, der Feldzug', 'Gen. Pl. m.'),
+    "пропускному": ("пропускно'й", "Durchlass- (пропускно'й пункт = Kontrollposten)", 'Dat. Sg. m.'),
+    "пункту": ('пункт', 'der Punkt, die Stelle', 'Dat. Sg. m.'),
+    "пушистое": ("пуши'стый", 'flauschig', 'Nom. Sg. n.'),
+    "радугу": ("ра'дуга", 'der Regenbogen', 'Akk. Sg. f.'),
+    "рецепта": ("реце'пт", 'das Rezept', 'Gen. Sg. m.'),
+    "рундук": ("рунду'к", 'die Seekiste', 'Nom./Akk. Sg. m.'),
+    "рундуке": ("рунду'к", 'die Seekiste', 'Präp. Sg. m.'),
+    "рыбачья": ("рыба'чий", 'Fischer-', 'Nom. Sg. f.'),
+    "рычаг": ("рыча'г", 'der Hebel', 'Nom./Akk. Sg. m.'),
+    "с-н-е-г": ('снег', 'der Schnee, buchstabiert', 'Buchstabenfolge'),
+    "север": ("се'вер", 'der Norden', 'Nom./Akk. Sg. m.'),
+    "северном": ("се'верный", "nördlich, Nord- (Се'верный флот = Nordflotte)", 'Präp. Sg. m.'),
+    "североморске": ("Северомо'рск", 'Seweromorsk (Stadt)', 'Präp. Sg. m.'),
+    "секретное": ("секре'тный", 'geheim', 'Nom. Sg. n.'),
+    "секретный": ("секре'тный", 'geheim', 'Nom. Sg. m.'),
+    "семен": ("Семё'н", 'Semjon (im Funkalphabet für С)', 'Nom. Sg. m., Vorname'),
+    "сзади": ("сза'ди", 'hinten', 'Adverb'),
+    "синим": ("си'ний", 'blau', 'Instr. Sg. m./n.'),
+    "сияние": ("сия'ние", 'das Leuchten', 'Nom. Sg. n.'),
+    "скала": ("скала'", 'der Felsen', 'Nom. Sg. f.'),
+    "скалу": ("скала'", 'der Felsen', 'Akk. Sg. f.'),
+    "служила": ("служи'ть", 'dienen', 'Vergangenheit fem.'),
+    "снежный": ("сне'жный", 'Schnee-, schneeig', 'Nom. Sg. m.'),
+    "соблюдай": ("соблюда'ть", 'einhalten, wahren', 'Imperativ Sg.'),
+    "соблюдайте": ("соблюда'ть", 'einhalten, wahren', 'Imperativ Pl./Sie'),
+    "соблюдать": ("соблюда'ть", 'einhalten, wahren', 'Infinitiv'),
+    "т-р-а-п": ('трап', 'die Schiffsleiter, buchstabiert', 'Buchstabenfolge'),
+    "таран": ("тара'н", 'der Rammstoß', 'Nom. Sg. m.'),
+    "татьяна": ("Татья'на", 'Tatjana (im Funkalphabet für Т)', 'Nom. Sg. f., Vorname'),
+    "тирпиц": ("«Ти'рпиц»", 'die „Tirpitz“ (deutsches Schlachtschiff)', 'Nom./Akk. Sg. m.'),
+    "тишину": ("тишина'", 'die Stille, Ruhe', 'Akk. Sg. f.'),
+    "товарищ": ("това'рищ", 'der Genosse, Kamerad', 'Nom./Anrede Sg. m.'),
+    "торпеда": ("торпе'да", 'der Torpedo', 'Nom. Sg. f.'),
+    "торпедный": ("торпе'дный", 'Torpedo-', 'Nom./Akk. Sg. m.'),
+    "торпеды": ("торпе'да", 'der Torpedo', 'Nom. Pl. f.'),
+    "тревога": ("трево'га", 'der Alarm', 'Nom. Sg. f.'),
+    "тревоги": ("трево'га", 'der Alarm', 'Gen. Sg. f.'),
+    "тревогу": ("трево'га", 'der Alarm', 'Akk. Sg. f.'),
+    "трубу": ("труба'", 'das Rohr, der Schornstein', 'Akk. Sg. f.'),
+    "уплывает": ("уплыва'ть", 'davonschwimmen, mit dem Schiff wegfahren', '3. Sg. Präsens'),
+    "учебная": ("уче'бный", 'Übungs-, Lehr-', 'Nom. Sg. f.'),
+    "фуражку": ("фура'жка", 'die Schirmmütze', 'Akk. Sg. f.'),
+    "циркуль": ("ци'ркуль", 'der Zirkel', 'Nom./Akk. Sg. m.'),
+    "чайку": ("ча'йка", 'die Möwe', 'Akk. Sg. f.'),
+    "шпангоут": ("шпанго'ут", 'der Spant', 'Nom. Sg. m.'),
+    "шпангоуты": ("шпанго'ут", 'der Spant', 'Nom. Pl. m.'),
+    "штурвал": ("штурва'л", 'das Steuerrad', 'Nom./Akk. Sg. m.'),
+    "штурвала": ("штурва'л", 'das Steuerrad', 'Gen. Sg. m.'),
+    "щука": ("щу'ка", 'der Hecht (im Funkalphabet für Щ)', 'Nom. Sg. f.'),
+    "юг": ('юг', 'der Süden', 'Nom./Akk. Sg. m.'),
+    "полностью": ("по'лностью", "vollständig (не по'лностью = nicht ganz)", 'Adverb'),
+    "путешествие": ("путеше'ствие", 'die Reise', 'Nom. Sg. n.'),
+    "сказали": ("сказа'ть", 'sagen', 'Vergangenheit Pl.'),
+    "спокойное": ("споко'йный", 'ruhig', 'Nom. Sg. n.'),
+}
+
+EINTRAEGE = {k: tuple(_b(x) for x in v) for k, v in _ROH.items()}
+EINTRAEGE["филиале"] = (_b("филиа'л"), _b('die Filiale, Zweigstelle'), 'Präp. Sg. m.')
+EINTRAEGE["фокуснику"] = (_b("фо'кусник"), _b('der Gaukler, Zauberkünstler'), 'Dat. Sg. m.')
+EINTRAEGE["выпускает"] = (_b("выпуска'ть"), "ausstoßen, herauslassen", "3. Sg. Präsens")
+EINTRAEGE["веха"] = (_b("ве'ха"), _b('die Markierungsstange'), 'Nom. Sg. f.')
+EINTRAEGE["вехи"] = (_b("ве'ха"), _b('die Markierungsstange'), 'Nom. Pl. f.')
+EINTRAEGE["глубокий"] = (_b("глубо'кий"), _b('tief'), 'Nom. Sg. m.')
+EINTRAEGE["заводите"] = (_b("заводи'ть"), _b('(den Motor) anlassen'), 'Imperativ Pl./Sie')
+EINTRAEGE["карликовая"] = (_b("ка'рликовый"), _b('Zwerg-'), 'Nom. Sg. f.')
+EINTRAEGE["карликовые"] = (_b("ка'рликовый"), _b('Zwerg-'), 'Nom. Pl.')
+EINTRAEGE["олени"] = (_b("оле'нь"), _b('das Rentier, der Hirsch'), 'Nom. Pl. m.')
+EINTRAEGE["олень"] = (_b("оле'нь"), _b('das Rentier, der Hirsch'), 'Nom. Sg. m.')
+EINTRAEGE["пристегнитесь"] = (_b("пристегну'ться"), _b('sich anschnallen'), 'Imperativ Pl./Sie')
+EINTRAEGE["сопка"] = (_b("со'пка"), _b('runder Berg, Kuppe (im Norden)'), 'Nom. Sg. f.')
+EINTRAEGE["тормозите"] = (_b("тормози'ть"), _b('bremsen'), 'Imperativ Pl./Sie')
+EINTRAEGE["тундре"] = (_b("ту'ндра"), _b('die Tundra'), 'Präp. Sg. f.')
+EINTRAEGE["тундру"] = (_b("ту'ндра"), _b('die Tundra'), 'Akk. Sg. f.')
+EINTRAEGE["указателе"] = (_b("указа'тель"), _b('der Wegweiser'), 'Präp. Sg. m.')
+EINTRAEGE["североморска"] = (_b("Северомо'рск"), _b('Seweromorsk (Stadt)'), 'Gen. Sg. m.')
+EINTRAEGE["перестроен"] = (_b("перестро'ить"), _b("umbauen, neu berechnen (перестро'ен = neu berechnet)"), 'Kurzform Partizip m.')
+EINTRAEGE["развернитесь"] = (_b("разверну'ться"), _b('wenden, umdrehen'), 'Imperativ Pl./Sie')
+EINTRAEGE["разворот"] = (_b("разворо'т"), _b('die Wende, das Wenden'), 'Nom. Sg. m.')
+EINTRAEGE["теплым"] = (_b("тёплый"), _b("warm (тёплым во'здухом = mit warmer Luft)"), 'Adj. Instr. m./n.')
+EINTRAEGE["ходу"] = (_b("ход"), _b("Gang, Fahrt (на ходу' = während der Fahrt)"), 'Präpositiv auf -у́')

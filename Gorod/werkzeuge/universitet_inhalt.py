@@ -53,6 +53,7 @@ modul = {
                "raum3d_laden": {"zeichen": "🎓", "text": "Die Universität öffnet ihre Türen …"}},
     "farbe": "#7c5ea8",
     "breite": 200,
+    "nebenan": [{"id": "psikhfak", "zeichen": "🧠", "ru": "На психологи́ческий факульте́т", "de": "Psychologische Fakultät"}, {"id": "metro", "zeichen": "🚇", "ru": "В метро́", "de": "Zur Metro"}],
 }
 schreibe("modul.json", modul, 2)
 schreibe("inhalt.json", {"entdecken_hinweis": "Du stehst im Foyer der Universität. Tippe auf die Garderobe, das Drehkreuz, den Stundenplan … und geh durch die offene Tür in den Hörsaal.", "woerter": w, "umgebung": u, "etagen": etagen}, 1)

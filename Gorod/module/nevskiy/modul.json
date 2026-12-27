@@ -1,0 +1,83 @@
+{
+  "titel": {
+    "ru": "Не́вский проспе́кт",
+    "de": "Der Newski-Prospekt"
+  },
+  "praeposition": "на",
+  "satz_hin": "Я иду́ на Не́вский проспе́кт.",
+  "satz_hin_de": "Ich gehe auf den Newski-Prospekt.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Stadtführung",
+    "istoriya": "Lektionen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🌉",
+      "text": "Die weiße Nacht beginnt …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": false,
+  "nebenan": [
+    {
+      "id": "poezd",
+      "zeichen": "🚆",
+      "ru": "В по́езд",
+      "de": "zurück in den Zug"
+    },
+    {
+      "id": "ermitazh",
+      "zeichen": "🖼️",
+      "ru": "В Эрмита́ж",
+      "de": "Eremitage"
+    },
+    {
+      "id": "russkiy_muzey",
+      "zeichen": "🖌️",
+      "ru": "В Ру́сский музе́й",
+      "de": "Russisches Museum"
+    },
+    {
+      "id": "krepost",
+      "zeichen": "⚓",
+      "ru": "В Петропа́вловскую кре́пость",
+      "de": "Peter-und-Paul-Festung"
+    },
+    {
+      "id": "dostoevskiy",
+      "zeichen": "🕯️",
+      "ru": "В кварта́л Достое́вского",
+      "de": "Dostojewskis Viertel"
+    },
+    {
+      "id": "yusupov",
+      "zeichen": "🕰️",
+      "ru": "В Юсу́повский дворе́ц",
+      "de": "Jussupow-Palais: Rasputin"
+    },
+    {
+      "id": "kronshtadt",
+      "zeichen": "🚢",
+      "ru": "В Кроншта́дт",
+      "de": "Kronstadt"
+    },
+    {
+      "id": "kinoatelye",
+      "zeichen": "🎬",
+      "ru": "На киносту́дию",
+      "de": "Filmatelier: Potemkin und Eisenstein"
+    }
+  ],
+  "farbe": "#2f5f8f",
+  "breite": 250
+}

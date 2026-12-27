@@ -22,6 +22,8 @@ const STATIONEN = {
     okhotny: ['Охотный Ряд', 'p', '#ebe7df', '#f0ece3', '#e42313'], lubyanka: ['Лубянка', 'p', '#f4f2ee', '#f3f0ea', '#e42313'],
     chistye: ['Чистые пруды', 's', '#8796a6', '#e6eaec', '#e42313'], krasnye: ['Красные Ворота', 'p', '#a03c30', '#f2ead9', '#e42313'],
     komsomol: ['Комсомольская', 's', '#dcb795', '#f3e6cb', '#e42313'],
+    universitet: ['Университет', 'p', '#f1eee8', '#e9e2d2', '#e42313'], vorobyovy: ['Воробьёвы горы', 's', '#e8e6e1', '#dfe4e6', '#e42313'],
+    teatralnaya: ['Театральная', 'p', '#efeae0', '#ece7db', '#2e9a47'],
     revolution: ['Площадь Революции', 'p', '#8c2f27', '#eee6d8', '#0072ba'], arbat: ['Арбатская', 'p', '#faf6ec', '#f7f1e4', '#0072ba'],
     smolensk: ['Смоленская', 'p', '#f6f3ee', '#f5f2ea', '#0072ba'], kiev: ['Киевская', 'p', '#f2eee6', '#f6f0e2', '#0072ba'],
     pobeda: ['Парк Победы', 'p', '#b3b6ba', '#d9dbdd', '#0072ba'],
@@ -215,7 +217,7 @@ export default function (k) {
         if (faehrt) k.grenzen(-28.6, -1.2, 28.6, 1.5);
         waende[0](a); tueren[0](a && A.auf < 0.9); waende[1](b && !faehrt); tueren[1](b && !faehrt && B.auf < 0.9);
         const typ = STATIONEN[hier][1];
-        pylone(!faehrt && typ === 'p'); saeulen(!faehrt && typ === 's'); baenke(!faehrt && ['okhotny', 'lubyanka', 'pobeda'].includes(hier));
+        pylone(!faehrt && typ === 'p'); saeulen(!faehrt && typ === 's'); baenke(!faehrt && ['okhotny', 'lubyanka', 'pobeda', 'universitet', 'teatralnaya'].includes(hier));
         flaechenStand();
     }
 
@@ -268,7 +270,8 @@ export default function (k) {
     gaeste.forEach(p => wort(gruppe(() => steht(A, xA) && p.zug === A), 'passazhir', DRIN, [p.x - 0.2, 0.45, p.s * 0.82, p.x + 0.2, 1.36, p.s * 1.12], [p.x - 0.14, 0, p.s * 0.42, p.x + 0.14, 0.56, p.s * 0.84]));
 
     // ---- Station (nur, solange sie steht)
-    const inSt = gruppe(() => !faehrt && !off), inOkh = gruppe(() => !faehrt && !off && hier === 'okhotny'), gleisB = gruppe(() => !faehrt && !off && !steht(B, xB));
+    const inSt = gruppe(() => !faehrt && !off), inOkh = gruppe(() => !faehrt && !off && ['okhotny', 'universitet', 'teatralnaya'].includes(hier)),
+        inTeatr = gruppe(() => !faehrt && !off && hier === 'teatralnaya'), inBruecke = gruppe(() => !faehrt && !off && hier === 'vorobyovy'), gleisB = gruppe(() => !faehrt && !off && !steht(B, xB));
     LEUTE.forEach(p => { k.hotspot('hs-passazhir', p.box, null); });
     k.beweglich('hs-passazhir');
     NAMEN_X.forEach(x => wort(inSt, 'nazvanie', null, [x - 1.8, 1.07, 2.24, x + 1.8, 1.67, 2.3], [-x - 1.8, 1.07, -20.3, -x + 1.8, 1.67, -20.24]));
@@ -283,6 +286,7 @@ export default function (k) {
         wort(inSt, 'tonnel', [e * 31, sp(-3.4, s)], [e * HALB, -1.15, sp(-1.45, s), e * (HALB + 1), 3.1, sp(2.0, s)]);
         name(inSt, 'stena', [e * (HALB - 0.02), 0, sp(-6, s), e * (HALB + 0.1), 4.4, sp(-1.5, s)], [-e * (HALB - 0.02), 0, sp(-6, s), -e * (HALB + 0.1), 4.4, sp(-1.5, s)]);
         wort(inSt, 'tonnel', null, [-e * HALB, -1.15, sp(-2.0, s), -e * (HALB + 1), 3.1, sp(1.45, s)]);
+        [-1, 1].forEach(v => name(inSt, 'stena', [v * (HALB + 1.02), -1.15, sp(-2.2, s), v * (HALB + 1.2), 3.2, sp(2.4, s)]));     // hinter den Tunnelmündungen: kein Spalt ins Leere
         name(inSt, 'stena', [HALB - 0.02, 3.1, sp(-1.5, s), HALB + 0.1, 4.4, sp(2.3, s)], [-HALB + 0.02, 3.1, sp(-1.5, s), -HALB - 0.1, 4.4, sp(2.3, s)]);
         wort(inSt, 'chasy', [e * 31, sp(-3.4, s)], [e * (HALB - 0.12), 3.23, sp(-0.47, s), e * (HALB - 0.02), 3.61, sp(0.87, s)]);
         const am = [e * 32.4, -9];
@@ -311,6 +315,15 @@ export default function (k) {
         wort(inOkh, 'skameyka', null, [x + 1.69, 0, -6.57, x + 2.97, 0.46, -6.08], [x - 2.97, 0, -11.92, x - 1.69, 0.46, -11.43]);
         wort(inOkh, 'lampa', null, [x - 0.26, 3.49, -9.26, x + 0.26, 4.05, -8.74]);
     });
+    // Театра́льная: Porzellanfiguren über den Bögen · Воробьёвы го́ры: Säulen und Fenster zum Fluss
+    // Die erste Fläche trägt den Pfeil beim Hinführen (plan.ansicht), deshalb die Joche von der Mitte aus
+    const NAH = [...JOCHE].sort((a, b) => Math.abs(a + 3) - Math.abs(b + 3));
+    [-0.72, 0.72, -2.2, 2.2].forEach(d => NAH.forEach(x => [-6.3, -11.84].forEach(z => name(inTeatr, 'figura', [x + d - 0.22, 2.96, z, x + d + 0.22, 3.75, z + 0.14]))));
+    NAH.forEach(x => [-5.2, -12.8].forEach(z => [-1.5, 1.5].forEach(d => name(inBruecke, 'kolonna', [x + d - 0.38, 0, z - 0.38, x + d + 0.38, 2.6, z + 0.38]))));
+    NAH.forEach(x => [-2.05, 0.05].forEach(d => [1, 0].forEach(s => {
+        wort(inBruecke, 'okno', null, [x + d, 2.2, sp(2.22, s), x + d + 2, 2.8, sp(2.29, s)]);
+        name(inBruecke, 'reka', [x + d, 1.82, sp(2.22, s), x + d + 2, 2.19, sp(2.29, s)]);
+    })));
     const boden = (x, z) => {
         if (z > -1.5 || z < -16.5) return faehrt || steht(z > -1.5 ? A : B, z > -1.5 ? xA : xB) ? 'pol' : null;
         const t = z > -9 ? z : -18 - z;                          // Abstand von der Bahnsteigkante, für beide Seiten gleich
@@ -394,6 +407,7 @@ export default function (k) {
 
     const befehle = {
         async stelle({ st, zug = false }) {                      // Ortswechsel zu Fuß (Übergang): schwarz, neue Station, man steht auf dem Bahnsteig
+            durchsageWeg();                                     // die Durchsage der alten Station gilt nicht mehr
             await Promise.all([blende(true), lade(st)]); if (tot) return;
             grundstellung(st, zug); k.geheZu(zug ? { x: -2.4, z: -3.9, dreh: PI + 0.18, neig: -0.03 } : { x: -3, z: -7.6, dreh: PI + 0.5, neig: 0.02 }, true);
             await pause(0.15); await blende(false);
@@ -521,7 +535,21 @@ export default function (k) {
     grundstellung();
     A.male(ruhigerPlan); B.male(ruhigerPlan);
 
+    // Manches gibt es nur auf bestimmten Stationen: beim Hinführen fährt man zuerst dorthin
+    const PYLONSTATIONEN = ['okhotny', 'universitet', 'teatralnaya'];
+    const NUR_AUF = { kolonna: ['vorobyovy'], reka: ['vorobyovy'], figura: ['teatralnaya'], pilon: PYLONSTATIONEN, arka: PYLONSTATIONEN, karniz: PYLONSTATIONEN, skameyka: PYLONSTATIONEN };
+    const vorFuehren = (id) => {
+        const wo_ = NUR_AUF[String(id).replace(/^hs-/, '')];
+        return wo_ && !faehrt && !wo_.includes(hier) ? befehle.stelle({ st: wo_[0], zug: A.g.visible }) : null;
+    };
+    const ansicht = {
+        figura: { x: -3.72, z: -9, auf: { x: -3.72, y: 3.35, z: -6.23 } },
+        kolonna: { x: -4.5, z: -9, auf: { x: -4.5, y: 1.3, z: -5.2 } },
+        reka: { x: -2.6, z: -14.6, auf: { x: -3.4, y: 2.0, z: -20.22 } },
+    };
+
     return {
+        ansicht, vorFuehren,
         start, umgebungVon: [0, 1.8, -9], umgebungStaerke: 0.55,
         boden, bodenNurInnen: true,
         orteHilfe: 'oben den <strong>Platz</strong> wählen',

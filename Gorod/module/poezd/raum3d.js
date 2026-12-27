@@ -536,11 +536,178 @@ export default function (k) {
     const landUhr = setInterval(() => {
         const jetzt = performance.now(), dt = Math.min(0.2, (jetzt - landZeit) / 1000);
         landZeit = jetzt;
-        if (document.hidden || pos.x < x7a - 1.5 || pos.x > 17.5) return;
+        if (!rollt || document.hidden || pos.x < x7a - 1.5 || pos.x > 17.5) return;
         landN.offset.x += dt * 0.3;
         landS.offset.x -= dt * 0.3;
         k.fordere(1);
     }, 50);
+
+    // ================================================================== Fahrt nach St. Petersburg (Stufe poezdka): Halt am Bahnsteig, Tageszeit
+    let rollt = true;
+    const LICHT = { tag: 0xffffff, morgen: 0xffdcc4, abend: 0xc89484, nacht: 0x39446a, polar: 0xc4d0f0 };
+    // Winter (Fahrt nach Murmansk): die gemalte Landschaft wird verschneit übermalt, oben Polarnacht mit Polarlicht; das Sommerbild bleibt als Kopie
+    const sommer = new Map();
+    let winter = false;
+    let polarbild = false;                                    // Polarlicht: der Himmel reicht tief herunter, damit man ihn durchs Kupéfenster sieht
+    function jahreszeit(an, polar = false) {
+        if (an === winter && polar === polarbild) return;
+        winter = an; polarbild = polar;
+        [landN, landS, kl.landschaftsBild].forEach(tex => {
+            if (!tex) return;
+            const cv = tex.image, c = cv.getContext('2d'), w = cv.width, h = cv.height, hz = an && polar ? h * 0.86 : (tex.userData.horizont || 0.58) * h;
+            if (!sommer.has(tex)) { const q = document.createElement('canvas'); q.width = w; q.height = h; q.getContext('2d').drawImage(cv, 0, 0); sommer.set(tex, q); }
+            c.clearRect(0, 0, w, h);
+            c.save();
+            c.filter = an ? 'saturate(0.15) brightness(1.15)' : 'none';
+            c.drawImage(sommer.get(tex), 0, 0);
+            c.filter = 'none';
+            if (an) {
+                const himmel = c.createLinearGradient(0, 0, 0, hz); himmel.addColorStop(0, 'rgba(8,14,46,.96)'); himmel.addColorStop(1, polar ? 'rgb(30,44,92)' : 'rgba(46,62,112,.72)');
+                c.fillStyle = himmel; c.fillRect(0, 0, w, hz - h * 0.09);
+                const rand = c.createLinearGradient(0, hz - h * 0.09, 0, hz); rand.addColorStop(0, polar ? 'rgb(30,44,92)' : 'rgba(46,62,112,.72)'); rand.addColorStop(1, polar ? 'rgb(58,76,128)' : 'rgba(46,62,112,.1)');
+                c.fillStyle = rand; c.fillRect(0, hz - h * 0.09, w, h * 0.09);
+                [['rgba(90,255,170,.34)', 0.28, 0], ['rgba(150,120,255,.30)', 0.42, 2.1], ['rgba(90,255,200,.22)', 0.55, 4]].forEach(([farbe, hoehe, phase]) => {
+                    c.strokeStyle = farbe; c.lineWidth = h * 0.05; c.beginPath();
+                    if (polar) { hoehe = 0.78 + hoehe * 0.14; c.strokeStyle = farbe.replace(/[\d.]+\)$/, '.75)'); }
+                    for (let x = 0; x <= w; x += 8) { const y = hz * hoehe + Math.sin(x / w * Math.PI * 6 + phase) * h * 0.04; x ? c.lineTo(x, y) : c.moveTo(x, y); }
+                    c.stroke();
+                });
+                const schnee = c.createLinearGradient(0, hz, 0, h); schnee.addColorStop(0, 'rgba(206,220,242,.55)'); schnee.addColorStop(1, 'rgba(244,248,255,.9)');
+                c.fillStyle = schnee; c.fillRect(0, hz, w, h - hz);
+                let sd = 99; const r = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
+                // Winterwald: dunkle Tannen mit Schnee auf den Zweigen (nahtlos, die Textur wiederholt sich)
+                const tanne = (x, fuss, hoch) => [-w, 0, w].forEach(o => {
+                    for (let k = 0; k < 3; k++) {
+                        const y = fuss - hoch * (0.12 + k * 0.26), b = hoch * (0.27 - k * 0.06), spitze = y - hoch * 0.4;
+                        c.fillStyle = k % 2 ? '#1f3d38' : '#24463f'; c.beginPath(); c.moveTo(x + o - b, y); c.lineTo(x + o, spitze); c.lineTo(x + o + b, y); c.fill();
+                        c.fillStyle = '#eef4fc'; c.beginPath(); c.moveTo(x + o - b * 0.45, spitze + (y - spitze) * 0.55); c.lineTo(x + o, spitze); c.lineTo(x + o + b * 0.45, spitze + (y - spitze) * 0.55); c.lineTo(x + o, spitze + (y - spitze) * 0.38); c.fill();
+                    }
+                });
+                // auch unterhalb des Horizonts: durchs Kupéfenster blickt man leicht nach unten; hintere Reihen zuerst
+                Array.from({ length: Math.round(w / (h * 0.04)) }, () => [r() * w, r(), r()]).sort((p, q) => p[1] - q[1])
+                    .forEach(([x, tief, gr]) => tanne(x, hz + tief * h * (polar ? 0.1 : 0.2), h * (0.07 + gr * 0.1 + tief * 0.06) * (polar ? 0.55 : 1)));
+                c.fillStyle = 'rgba(255,255,255,.85)';
+                for (let i = 0; i < 260; i++) { c.beginPath(); c.arc(r() * w, r() * h, 1 + r() * 2.2, 0, 7); c.fill(); }
+            }
+            c.restore();
+            tex.needsUpdate = true;
+        });
+    }
+    const HALT_ORTE = {                                        // Standplätze der Stufe; alle mit Blick aus einem Fenster
+        abteil: { x: -4.7, z: 2.95, dreh: 0, neig: -0.2 },           // von der Tür: Gesichter der Mitreisenden und das Fenster
+        gang: { x: -2.5, z: 2.45, dreh: Math.PI, neig: 0.0 },
+        sitz: { x: -29.1, z: 1.75, dreh: 0, neig: -0.05 },
+        abteil_halt: { x: -4.7, z: 1.15, dreh: 0, neig: 0.02 },      // nah ans Fenster: Bahnhof und Schild
+        sitz_halt: { x: -29.1, z: 1.1, dreh: 0, neig: -0.02 },
+    };
+    let haltOrt = '';
+    const SX1 = W9.x1 - 9, SX2 = W5.x2 + 9, SL = SX2 - SX1, SH = 3;
+    let stationName = '';
+    const stationBild = k.bild('zug-station', 1024, 384, () => {}, { kacheln: [SL / 8, 1] });
+    // Jeder Halt sieht anders aus. Die Mitte der Kachel (px 512 ± 140) ist das, was man durchs Fenster sieht: dort Schild, Uhr, Leute, Bank.
+    // Die beiden Endbahnhöfe mit Uhrturm (Leningrader und Moskauer Bahnhof), Petersburg dazu mit Bahnsteighalle; Twer und Bologoje schlicht.
+    const BAHNHOF = {
+        'МОСКВА': { wand: '#e6d3a8', dach: '#5f7d6a', boden: '#9a9c9e', schild: '#7a1f2b', turm: true, leute: ['#8a3b3b', '#2f4f6f', '#4f6f3f'] },
+        'ТВЕРЬ': { wand: '#b9d3c1', dach: '#7a6a5a', boden: '#a8a29a', schild: '#1f5c46', giebel: true, leute: ['#c07a2a', '#40406a'] },
+        'БОЛОГОЕ': { wand: '#b5654a', dach: '#3d4246', boden: '#8f9196', schild: '#1d3557', ziegel: true, leute: ['#2e6e6a', '#7a4a7a'] },
+        'ПЕТРОЗАВОДСК': { wand: '#d9c48f', dach: '#5a6a7a', boden: '#dfe6ee', schild: '#14365c', giebel: true, turm: true, leute: ['#5a3a2a', '#2f4f6f', '#7a3a3a'] },
+        'КАНДАЛАКША': { wand: '#9fb3c4', dach: '#3d4a58', boden: '#e4ebf2', schild: '#1d3557', leute: ['#404a5a', '#8a3b3b'] },
+        'МУРМАНСК': { wand: '#e0cfa8', dach: '#46586a', boden: '#e8eef5', schild: '#14365c', turm: true, leute: ['#4d6340', '#2f3f5f', '#8a5a32'] },
+        'САНКТ-ПЕТЕРБУРГ': { wand: '#d8c9b4', dach: '#4a6076', boden: '#b4b2ad', schild: '#14365c', turm: true, halle: true, leute: ['#8a2f4a', '#2f3f5f', '#5a5a5a', '#a0682a'] },
+    };
+    function zeichneStation(name) {
+        const c = stationBild.image.getContext('2d'), w = 1024, h = 384, py = (y) => h - y / SH * h, st = BAHNHOF[name] || BAHNHOF['ТВЕРЬ'];
+        const feld = (x1, x2, y1, y2, farbe) => { c.fillStyle = farbe; c.fillRect(x1, py(y2), x2 - x1, py(y1) - py(y2)); };
+        const dreieck = (x1, x2, y, spitze, farbe) => { c.fillStyle = farbe; c.beginPath(); c.moveTo(x1, py(y)); c.lineTo((x1 + x2) / 2, py(spitze)); c.lineTo(x2, py(y)); c.closePath(); c.fill(); };
+        const fenster = (x, y1, y2, bogen) => {
+            feld(x - 4, x + 32, y1 - 0.04, y2 + 0.04, '#f4efe2'); feld(x, x + 28, y1, y2, '#ffd98a');
+            if (bogen) { c.fillStyle = '#ffd98a'; c.beginPath(); c.arc(x + 14, py(y2), 14, Math.PI, 0); c.fill(); }
+        };
+        c.clearRect(0, 0, w, h);
+        // Gebäude
+        const oben = st.ziegel ? 2.05 : 2.3;
+        feld(150, 880, 0.8, oben, st.wand);
+        if (st.ziegel) { c.fillStyle = 'rgba(255,255,255,.22)'; for (let y = 0.9; y < oben; y += 0.12) c.fillRect(150, py(y), 730, 2); }
+        feld(130, 900, oben, oben + 0.14, st.dach);
+        if (st.giebel) { dreieck(360, 664, oben + 0.14, 2.85, st.dach); dreieck(400, 624, oben + 0.14, 2.7, '#f4efe2'); }
+        if (st.turm) {
+            feld(468, 556, oben, 2.72, st.wand); dreieck(458, 566, 2.72, 2.98, st.dach);
+            c.fillStyle = '#fff'; c.beginPath(); c.arc(512, py(2.52), 19, 0, 7); c.fill();
+        }
+        for (let x = 176; x < 860; x += 62) fenster(x, 1.15, st.ziegel ? 1.7 : 1.9, st.turm);
+        if (st.halle) {                                       // Bahnsteighalle: Bogenträger und Glasdach
+            c.strokeStyle = '#3c4a57'; c.lineWidth = 7;
+            for (let x = -64; x < w; x += 256) {
+                c.beginPath(); c.moveTo(x + 64, py(0.8)); c.lineTo(x + 64, py(2.2)); c.quadraticCurveTo(x + 192, py(3.45), x + 320, py(2.2)); c.stroke();
+            }
+            c.fillStyle = 'rgba(170,205,225,.55)'; c.fillRect(0, 0, w, py(2.72));
+            c.lineWidth = 3; for (let x = 0; x < w; x += 64) { c.beginPath(); c.moveTo(x, 0); c.lineTo(x, py(2.72)); c.stroke(); }
+            c.fillStyle = '#3c4a57'; c.fillRect(0, py(2.74), w, 6);
+        }
+        // Bahnsteig
+        feld(0, w, 0, 0.82, st.boden); feld(0, w, 0.82, 0.86, '#d4d6d4'); feld(0, w, 0.62, 0.68, '#e8c23a');
+        // Laternen, Uhr am Mast, Bank
+        [200, 340, 830].forEach(x => { feld(x - 4, x + 4, 0.82, 2.15, '#2d3133'); c.fillStyle = '#ffe9a8'; c.beginPath(); c.arc(x, py(2.2), 13, 0, 7); c.fill(); });
+        const uhr = (x, y) => {
+            c.fillStyle = '#fff'; c.beginPath(); c.arc(x, py(y), 18, 0, 7); c.fill();
+            c.strokeStyle = '#22262a'; c.lineWidth = 4; c.stroke();
+            c.lineWidth = 3; c.beginPath(); c.moveTo(x, py(y) - 12); c.lineTo(x, py(y)); c.lineTo(x + 9, py(y) + 3); c.stroke();
+        };
+        feld(653, 659, 0.82, 1.8, '#2d3133'); uhr(656, 1.93);
+        feld(440, 540, 1.02, 1.1, '#8a5a30'); feld(440, 540, 1.18, 1.28, '#8a5a30'); feld(448, 456, 0.82, 1.28, '#4a3018'); feld(524, 532, 0.82, 1.28, '#4a3018');
+        // Wartende
+        const mensch_ = (x, farbe, gross) => {
+            feld(x - 10, x - 2, 0.72, 1.05, '#2a2d33'); feld(x + 2, x + 10, 0.72, 1.05, '#2a2d33');
+            c.fillStyle = farbe; c.beginPath(); c.roundRect(x - 15, py(1.05 + gross * 0.45), 30, gross * 0.45 * 128, 9); c.fill();
+            const ky = py(1.16 + gross * 0.45);
+            c.fillStyle = '#e0b48c'; c.beginPath(); c.arc(x, ky, 12, 0, 7); c.fill();
+            c.fillStyle = '#2a2320';                                             // Augen und Mund
+            [-4, 4].forEach(dx => { c.beginPath(); c.arc(x + dx, ky - 2, 1.8, 0, 7); c.fill(); });
+            c.strokeStyle = '#7a3a30'; c.lineWidth = 1.8; c.beginPath(); c.arc(x, ky + 2, 4.5, 0.35, Math.PI - 0.35); c.stroke();
+        };
+        st.leute.forEach((f, i) => mensch_([386, 639, 735, 295][i], f, i % 2 ? 0.85 : 1));
+        feld(560, 578, 0.72, 0.95, '#6a4a2a');                 // Koffer
+        if (winter) {                                          // Schnee auf Dach, Lampen und Bahnsteigkante
+            feld(130, 900, oben + 0.14, oben + 0.21, '#f4f8ff'); feld(0, w, 0.86, 0.9, '#f4f8ff'); feld(440, 540, 1.28, 1.33, '#f4f8ff');
+            [200, 340, 830].forEach(x => feld(x - 14, x + 14, 2.29, 2.33, '#f4f8ff'));
+        }
+        // Stationsschild: schmal genug für ein Fenster, lange Namen zweizeilig
+        const zeilen = name.includes('-') ? [name.split('-')[0] + '-', name.split('-')[1]] : [name];
+        const y1 = zeilen.length > 1 ? 1.28 : 1.34, y2 = 1.74;        // ganz unter dem Querholm des Kupéfensters (von der Kamera aus bei 1,78 m)
+        feld(404, 620, y1, y2, st.schild);
+        c.strokeStyle = '#fff'; c.lineWidth = 4; c.strokeRect(409, py(y2) + 5, 206, py(y1) - py(y2) - 10);
+        c.fillStyle = '#fff'; c.textAlign = 'center'; c.textBaseline = 'middle';
+        let p = zeilen.length > 1 ? 20 : 34; do { c.font = `800 ${p}px Manrope`; p -= 2; } while (Math.max(...zeilen.map(t => c.measureText(t).width)) > 188 && p > 16);
+        zeilen.forEach((t, i) => c.fillText(t, 512, py((y1 + y2) / 2) + (i - (zeilen.length - 1) / 2) * 21));
+        stationBild.needsUpdate = true;
+    }
+    const stationMat = new THREE.MeshBasicMaterial({ map: stationBild, alphaTest: 0.5 });
+    const stationNetze = [[-1.45, 0], [Z2 + 1.45, Math.PI]].map(([z, ry]) => {
+        const m = netz(new THREE.PlaneGeometry(SL, SH), stationMat, (SX1 + SX2) / 2, SH / 2, z);
+        m.rotation.y = ry; m.castShadow = false; m.receiveShadow = false; m.userData.einzeln = true; m.visible = false;
+        return m;
+    });
+    function halt(name) {
+        stationName = name || '';
+        if (stationName) zeichneStation(stationName);
+        stationNetze.forEach(m => { m.visible = !!stationName; });
+    }
+    halt('');
+    function reise(d) {
+        const licht = LICHT[(d && d.licht) || 'tag'];
+        rollt = !d || d.faehrt !== false;
+        landN.userData.farbe = licht;
+        k.szene.traverse(o => { const m = o.isMesh && o.material; if (m && m.map && (m.map === landN || m.map === landS)) m.color.set(licht); });
+        stationMat.color.set(licht).lerp(new THREE.Color(0xffffff), 0.35);
+        jahreszeit(!!(d && d.winter), !!d && d.licht === 'polar');
+        halt(d && d.halt);
+        if (kl.fahrt) kl.fahrt(rollt, licht);
+        const ort = d && d.ort ? (d.ort === 'sitz' ? 'sitz' : 'abteil') + (d.halt ? '_halt' : '') : '';
+        if (ort && d.halt) stationBild.offset.x = ((0.5 - (HALT_ORTE[ort].x - SX1) / 8) % 1 + 1) % 1;    // das Schild steht genau vor dem Fenster
+        if (ort && ort !== haltOrt) k.geheZu(HALT_ORTE[ort], true);
+        haltOrt = ort;
+        k.fordere();
+    }
 
     // ================================================================== Fahrplan-Aushang (marshrut) an der Südwand beim Titan
     const ds = Object.assign({ fluege: [], ansagen: [] }, (k.inhalt && k.inhalt.durchsagen) || {});
@@ -753,6 +920,7 @@ export default function (k) {
             sosedi: { x: -4.7, z: 2.6, auf: new THREE.Vector3(-5.2, 1.2, 0.55) },
             dialog: { x: 14.3, z: 1.7, auf: new THREE.Vector3(12.9, 1.3, 2.95) },
             durchsagen: { x: 1.13, z: 1.95, dreh: Math.PI, neig: 0.05 },
+            poezdka: { x: -4.7, z: 2.95, dreh: 0, neig: -0.2 },
         },
         figuren: {
             provodnitsa: provodnitsa.kopfPunkt, sosed: sosed.kopfPunkt, sosedka: sosedka.kopfPunkt, ofitsiant: ofitsiant.kopfPunkt,
@@ -784,6 +952,7 @@ export default function (k) {
             if (kl.stufe) kl.stufe(name);
         },
         aktion(name, daten) {
+            if (name === 'poezdka') { reise(daten); return true; }
             if (name === 'tafel') { zustand = daten.zustand.map(f => ({ ...f })); markiert = daten.neu; zeichneAushang(); k.fordere(); return true; }
             if (name === 'verstauen') { zeige(daten && daten.ziel, daten && daten.ding); return true; }
             if (name === 'platz') {

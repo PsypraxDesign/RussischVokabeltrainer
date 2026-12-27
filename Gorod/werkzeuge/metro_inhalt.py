@@ -56,6 +56,18 @@ for k, (ru, de) in fahrt.TEXTE.items():
     betont(k, ru.replace("{st}", ""))
 
 namen = {h["st"]: h for z in ziele for l in z["linien"] for h in l["halte"] if h["st"]}
+for z in ziele:                                             # Stationen, zu denen man nur zu Fuß kommt, und die Texte dazu
+    for k in ("davor", "danach", "anfahrt"):
+        t = z.get(k)
+        if not t:
+            continue
+        betont(z["id"], t["ru"])
+        if t.get("info"):
+            betont(z["id"], t["info"]["ru"])
+        if t.get("st"):
+            namen.setdefault(t["st"], {"ru": t["name"], "de": fahrt.NAMEN_DE[t["name"]]})
+            if not os.path.exists(os.path.join(HIER, "metro_blender", f"st_{t['st']}.py")):
+                fehler.append(f"{z['id']}: Station {t['st']} hat kein Modell")
 ansagen = []
 for st, h in namen.items():
     ru, de = ds.STATION.get(st, ds.AUSGANG)
@@ -65,7 +77,7 @@ ansagen += [{"id": i, "ru": ru, "de": de} for i, ru, de in ds.ALLGEMEIN]
 for a in ansagen:
     betont("Durchsage " + a["id"], a["ru"].replace("–", " "))
 
-inhalt = {"entdecken_hinweis": "Du bist in der Station Охо́тный Ряд. Tippe auf den Zug, die Türen, die Rolltreppe – oder steig ein.",
+inhalt = {"entdecken_hinweis": "Du bist in der Moskauer Metro. Tippe auf den Zug, die Türen, die Rolltreppe – oder steig ein.",
           "woerter": w.BLOCK, "umgebung": u.BLOCK,
           "durchsagen": {"ansagen": ansagen},
           "fahrt": {"ziele": ziele, "texte": {k: {"ru": ru, "de": de} for k, (ru, de) in fahrt.TEXTE.items()}}}

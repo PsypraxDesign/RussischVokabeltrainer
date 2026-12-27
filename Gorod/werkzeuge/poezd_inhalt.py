@@ -5,7 +5,9 @@ Tabellen, damit alle Formen einheitlich sind. Alle Reisenden sind erfunden.
 Aufruf aus dem Gorod-Ordner:
     python werkzeuge/poezd_inhalt.py
 """
-import json, os
+import json, os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "petersburg"))
+from poezdka import POEZDKA          # Stufe „Fahrt nach St. Petersburg“
 B = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "module", "poezd")
 os.makedirs(os.path.join(B, "grafik"), exist_ok=True)
 
@@ -14,8 +16,8 @@ modul = {
   "praeposition": "в",
   "satz_hin": "Я сажу́сь в по́езд.",
   "satz_hin_de": "Ich steige in den Zug.",
-  "stufen": ["entdecken", "hoeren", "platz", "verstauen", "tee", "provodnitsa", "sosedi", "dialog", "klasse", "durchsagen"],
-  "stufen_titel": {"entdecken": "Entdecken", "hoeren": "Hören & Zeigen", "platz": "Platz finden", "verstauen": "Gepäck verstauen",
+  "stufen": ["poezdka", "entdecken", "hoeren", "platz", "verstauen", "tee", "provodnitsa", "sosedi", "dialog", "klasse", "durchsagen"],
+  "stufen_titel": {"poezdka": "Zugreise", "entdecken": "Entdecken", "hoeren": "Hören & Zeigen", "platz": "Platz finden", "verstauen": "Gepäck verstauen",
                    "tee": "Tee bestellen", "provodnitsa": "Bettwäsche & Wecken", "sosedi": "Mitreisende", "dialog": "Speisewagen",
                    "klasse": "Zugklassen", "durchsagen": "Durchsagen"},
   "grafik": {"aussen": "grafik/aussen.svg", "innen": "grafik/innen.svg", "raum3d": "raum3d.js",
@@ -931,6 +933,7 @@ inhalt = {
   "entdecken_hinweis": "Du sitzt im Zug nach Kasan! Tippe auf die Liege, den Teeglashalter, die Schaffnerin …",
   "umgebung": [dict(id=i, ru=ru, de=de, genus=g, satz=satz, **({"hinweis": h} if h else {}))
                for i, ru, de, g, satz, h in U],
+  "poezdka": POEZDKA,
   "woerter": [dict(id=i, ru=ru, de=de, genus=g, hotspot="hs-" + i, satz=satz, **({"hinweis": h} if h else {}))
               for i, ru, de, g, satz, h in W],
   "auftrag": auftrag,

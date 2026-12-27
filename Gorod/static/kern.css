@@ -90,6 +90,11 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 3px s
 }
 .zur-karte:hover { transform: translateY(-1px); box-shadow: 0 3px 0 var(--messing-tief); }
 .zur-karte:active { transform: translateY(1px); box-shadow: 0 1px 0 var(--messing-tief); }
+.direkt { position: relative; }
+.direkt-liste { position: absolute; top: calc(100% + 10px); left: 0; z-index: 60; width: max-content; max-width: 90vw; padding: 8px; border-radius: 14px; background: #fffdf6; color: var(--tinte); box-shadow: 0 12px 34px rgba(0,0,0,.32); }
+.direkt-liste button { display: block; width: 100%; padding: 9px 14px; border: 0; border-radius: 9px; background: none; color: inherit; text-align: left; font-size: 16px; cursor: pointer; }
+.direkt-liste button:hover, .direkt-liste button:focus-visible { background: #f3e6c4; }
+.direkt-liste small { opacity: .7; margin-left: 4px; }
 .kopf-rechts { margin-left: auto; display: flex; align-items: center; gap: 16px; font-size: 13.5px; }
 .kopf-geld {
     display: inline-flex; align-items: center; gap: 8px;
@@ -212,6 +217,10 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 3px s
 .modul-kopf h1 .ru { font-family: var(--schrift-titel); font-weight: 800; font-size: 40px; letter-spacing: -0.03em; color: var(--malachit); }
 .modul-kopf h1 .de { font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--akzent); }
 .nebenan { display: inline-flex; align-items: baseline; gap: 7px; margin-right: auto; padding: 8px 15px; border: 0; border-radius: 999px; cursor: pointer; background: var(--messing); color: var(--tinte); font-size: 15px; box-shadow: 0 2px 6px rgba(40, 30, 10, .18); transition: transform .15s, box-shadow .15s; }
+.tueren { display: flex; flex-wrap: wrap; gap: 8px; margin-right: auto; }
+.tueren .nebenan { margin-right: 0; }
+.tueren.viele .nebenan { padding: 6px 12px; gap: 5px; font-size: 14px; }
+.tueren.viele .nebenan .de { font-size: 11.5px; }
 .nebenan:hover { transform: translateY(-1px); box-shadow: 0 4px 10px rgba(40, 30, 10, .24); }
 .nebenan .ru { font-family: var(--schrift-ru); font-weight: 700; }
 .nebenan .de { font-size: 12.5px; font-weight: 600; opacity: .8; }
@@ -791,6 +800,7 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 3px s
 .aufzug-panel.gesperrt .taste { cursor: default; opacity: .55; }
 .aufzug-panel.gesperrt .taste:hover { transform: none; }
 .aufzug-schild { text-align: center; font: 700 12px var(--schrift-ru); color: #3a3f44; letter-spacing: .04em; }
+.aufzug-raus[hidden] { display: none; }
 .tasten-hinweis { margin: 4px 0 10px; padding: 9px 13px; border-radius: 10px; background: #fff6dd; border-left: 4px solid var(--messing); font-size: 14.5px; font-weight: 600; }
 .etagen-frage { font-size: 24px; }
 

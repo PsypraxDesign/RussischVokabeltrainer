@@ -1,0 +1,59 @@
+{
+  "titel": {
+    "ru": "Подво́дная ло́дка",
+    "de": "U-Boot"
+  },
+  "praeposition": "на",
+  "satz_hin": "Я иду́ на подво́дную ло́дку.",
+  "satz_hin_de": "Ich gehe auf das U-Boot.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Aufgaben an Bord"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🌊",
+      "text": "Die Luke wird geöffnet …"
+    },
+    "klang": {
+      "titel": "Motor",
+      "spuren": [
+        {
+          "datei": "klang/anlassen.ogg",
+          "laut": 0.22,
+          "erstmals": 1.5,
+          "pause": [
+            90000,
+            90001
+          ]
+        },
+        {
+          "datei": "klang/motor.ogg",
+          "laut": 0.1,
+          "erstmals": 22
+        }
+      ]
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "prichal",
+      "zeichen": "⚓",
+      "ru": "На прича́л",
+      "de": "Pier beim U-Boot"
+    }
+  ],
+  "farbe": "#2f5b73",
+  "breite": 250
+}

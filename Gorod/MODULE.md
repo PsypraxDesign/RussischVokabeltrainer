@@ -19,9 +19,9 @@ module/cafe/
 | Feld | Pflicht | Bedeutung |
 | --- | --- | --- |
 | `titel` | ja | `{ "ru": "кафе́", "de": "Café" }` |
-| `praeposition` | ja | `в` oder `на` (Я иду́ в/на …) |
+| `praeposition` | ja | `в`, `во`, `на` oder `у` (Я иду́ в/на …; bei `у` ist `satz_hin` Pflicht) |
 | `satz_hin`, `satz_hin_de` | nein | gesprochen beim Hineingehen |
-| `stufen` | ja | Reihenfolge der Bausteine: `entdecken`, `hoeren`, `dialog`, `bezahlen`, `wo`, `etagen`, `aufzug`, `pass`, `gepaeck`, `zoll`, `fahrplan`, `fahrkarte`, `zug`, `einkaufen`, `theke`, `kasse`, `stundenplan`, `unterricht`, `anprobe`, `rechnen`, `literatur`, `wege`, `durchsagen`, Zug: `platz`, `verstauen`, `tee`, `provodnitsa`, `sosedi`, `klasse`; Mode: `naryad`, `kto`, `poryadok`, `vozvrat`, `atele`; Küche: `produkty`, `kochen`, `zeiten`, `vkus`, `zdorovye`, `stol`, `obed`; Bad: `utro` (Morgenroutine, auftrag.js, Ziele `ziel-u-<wort>`, Inhalt `werkzeuge/vannaya/utro.py`) |
+| `stufen` | ja | Reihenfolge der Bausteine: `entdecken`, `hoeren`, `dialog`, `bezahlen`, `wo`, `etagen`, `aufzug`, `fahrt`, `poezdka`, `avto`, `dopros`, `kino`, `televizor`, `urok`, `spektakl`, `pass`, `gepaeck`, `zoll`, `fahrplan`, `fahrkarte`, `zug`, `einkaufen`, `theke`, `kasse`, `stundenplan`, `unterricht`, `anprobe`, `rechnen`, `literatur`, `wege`, `durchsagen`, Zug: `platz`, `verstauen`, `tee`, `provodnitsa`, `sosedi`, `klasse`; Mode: `naryad`, `kto`, `poryadok`, `vozvrat`, `atele`; Küche: `produkty`, `kochen`, `zeiten`, `vkus`, `zdorovye`, `stol`, `obed`; Bad: `utro` (Morgenroutine, auftrag.js, Ziele `ziel-u-<wort>`, Inhalt `werkzeuge/vannaya/utro.py`); Zimmer des Wohnhauses: `istoriya`, `zadaniya`, `uprazhneniya` |
 | `grafik` | ja | `{ "aussen": "grafik/aussen.svg", "innen": "grafik/innen.svg" }` |
 | `stufen_titel` | nein | eigene Namen in der Stufenleiste, z. B. `{ "einkaufen": "Ranzen packen" }` |
 | `farbe` | nein | Akzentfarbe des Gebäudes |
@@ -67,6 +67,9 @@ Stufenleiste: Module mit mehr als 8 Stufen (Zug: 10) bekommen die Klasse `.stufe
   richtig erst, wenn alles dieser Art vom Zettel bestellt ist.
   `dialog.zahlarten: true` würfelt pro Auftrag „bar“ oder „mit Karte“ aus; bei `aktion:
   "bezahlen"` öffnet sich dann Barkasse oder Kartenterminal (abgelehnt → bar).
+  Für Gespräche, die keine Bestellung sind (Termin am Telefon, `psikhkab`): `dialog.titel` (Überschrift statt „Bestellen“), `zettel`
+  (statt „Bestelle“), `knopf` (statt „Noch einmal bestellen“), `ergebnis` (Schlusssatz mit `{auftrag}`; dann ohne Summe und ohne
+  Zählung in `stand.bestellungen`).
 
 - `reise` (für die Schalter-Stufen `pass`, `gepaeck`, `zoll`, `fahrkarte`, `zug`, `theke`, `kasse`,
   Baustein `schalter.js`):
@@ -262,6 +265,29 @@ Stufenleiste: Module mit mehr als 8 Stufen (Zug: 10) bekommen die Klasse `.stufe
   angetippten Stelle („Der ganze Satz“) und auf jeder Wortkarte. Eigene Stücke über `G.satz(…, { teile })`; `knapp: true`, wenn der ganze Satz schon daneben steht. Satz in der Liste antippen: Bild und Erklärung, einmal vorlesen, **anhalten**; ▶ spielt weiter.
   **Unterricht** (Stufe `urok`, Modul `shkola`): ebenso mit `kino.art: 'urok'`; `jahr` ist die Stundennummer („№ 3“), `filme/index.js` liefert gemeinsame Bilder
   `vorspann`, `titel(c, t, film)` und `schluss`. Der Raum bekommt zusätzlich `aktion('spricht', name | null)`: Das Kind, das antwortet, meldet sich.
+  **Aufführung** (Stufe `spektakl`, Modul `bolshoi_zal`): `kino.art: 'teatr'` – wie Fernsehen (Stimmen, `teile`), aber der Vorhang geht auf. `filme[]` darf `farbe` (Titelbild)
+  und `musik` (Datei im Modulordner, z. B. `klang/<stück>.ogg`; läuft leise in Schleife, hält bei Pause an) haben; ohne Musik steht „· ohne Musik“ im Titel.
+  Stücke `werkzeuge/bolschoi/film_<id>.py` und `erklaerungen.py`, Zusammenbau `stuecke.py` (`kino()`, eingehängt über `DAZU` in `werkzeuge/haus/bolshoi_zal.py`).
+  Die Musik setzt und rendert `python -X utf8 werkzeuge/bolschoi/musik.py` selbst (keine fremde Aufnahme, nur gemeinfreie Komponisten; Rechte in `quellen.md`).
+- **`dopros` – Verhör** (`dopros.js` + `dopros.css`, Kontrollposten `kpp`): zwei Wachen fragen in Abschnitten, man antwortet nach der **Geheimakte**
+  (vorab ausgewürfelte Identität: je `merke`-Frage eine der guten Antworten; bleibt offen, beim ersten Fragen leuchtet die Zeile). Im Kreuzverhör wird anders formuliert nachgefragt
+  (Abweichung: ansprechen und neu wählen, kein Neustart). Alle Kombinationen der Antworten müssen zueinander passen. `inhalt.dopros = { wachen, felder, abschnitte[{ru,de,schritte}],
+  wiederhole, widerspruch, ruhe, ende, stempel, ziele }`, Schritte `sage` · `frage` (`merke`) · `pruefe` (`feld`, Antworten je Wert). Daten `werkzeuge/gorod_alltag/dopros.py`.
+  `ziele`: der erste vorhandene Ort (`prichal`, sonst `podlodka`) bekommt den Weiter-Knopf. Stand `stand.kpp.verhoer`.
+- **`avto` – Losfahren** (`avto.js`, Garage ↔ Tankstelle, Fahrt bei Murmansk): am Steuer, die Straße ist gemalt (kein 3D). `inhalt.avto = { titel, titel_de, knopf: {ru, de}, text,
+  landschaft: 'stadt'|'tundra', wagen: 'auto'|'jeep', start, wer: {id: [ru, de]}, worte: {id: [ru, de, satz, satz_de]}, schritte[], dinge: [{typ, s, seite}], ziel: {modul, knopf, satz, satz_de} }`.
+  Schritt: `art` `sage` · `tat` (`ziel` = id aus `worte` im Bild antippen, `hinweis`) · `wahl` (`richtung` links/rechts/gerade) · `frage` (`antworten[] {ru, de, ok, hinweis}`) ·
+  `ankunft`; dazu `wer`, `ru`, `de`, `m` (Meter Fahrt davor). `ziel.modul` = das eigene Modul → danach `entdecken`. Daten `werkzeuge/gorod_alltag/avto.py`
+  (`DAZU` in `haus/garazh.py`, `zapravka.py`, `kpp.py` mit der Jeepfahrt durch die Tundra `AVTO_KPP`);
+  neue Gegend: Eintrag in `LAND` im Baustein.
+  Kreuzung: der Satz der Ansage steht sofort in der Karte und im Navi (Tipp darauf liest vor), die Übersetzung auf Knopfdruck; links/rechts fährt das Auto wirklich um die Ecke (`biegeAb`). Gelenkt wird mit den Knöpfen, dem Lenkrad (links/rechts), Gas (geradeaus) oder den Pfeiltasten; falsch gewählt → Satz mit
+  Übersetzung, gleich noch einmal wählen (kein Wenden). Motorgeräusch erzeugt `motorklang()` im Browser (Anlasser, Leerlauf, drei Gänge, Jeep tiefer);
+  Schalter oben rechts (`stand.motor_aus`), Messwerte für Tests: `document.querySelector('.av-buehne').klang()`.
+- **`poezdka` – Zugreise** (`poezdka.js`, Modul `poezd`): Zug wählen und Szene für Szene mitfahren. `inhalt.poezdka = { titel, titel_de, text, halte[], halte_ru{id: {ru, de}},
+  wer{id: [ru, de]}, bahnsteig: [[ru, de, satz]], draussen[], zuege: [{ id, ru, de, icon, wagen, hin[], zurueck?[], halte?, winter?, draussen?, bahnsteig?, ziel? }] }`.
+  Szene: `art` `sage` | `frage` (`antworten[] {ru, de, ok, hinweis?}`) | `ankunft`, `wer`, `ru`, `de`, `ort`, `licht`, `halt`. Ein Zug mit `ziel {modul, stufe?, ru, de, satz, satz_de}`
+  endet dort (Geheimauftrag → `kpp`, Stufe `avto`); sonst geht es in Petersburg nach `nevskiy`, `G.ankunft = 'nevskiy'` wählt die Rückfahrt vor. Raum:
+  `aktion('poezdka', { ort, licht, halt, faehrt })`, `null` = zurück. Daten `werkzeuge/petersburg/poezdka.py` (über `poezd_inhalt.py`); der Server prüft die Szenen.
 
 ## Grammatik zum Antippen (alle Gebäude)
 
@@ -307,6 +333,55 @@ unterstrichen; Antippen zeigt die Erklärung. Antwort-Knöpfe bleiben ohne Stell
 - ids in Mustern/Verläufen mit Modul-Präfix (`cafe-…`), damit sich Module nicht stören.
 - Text im Bild: Schriften des Kerns (`Caveat`, `PT Serif`, `Playfair Display`).
 
+## Zimmer des Wohnhauses (`im_haus`)
+13 Module mit gleichem Aufbau (prikhozhaya, stolovaya, spalnya, detskaya, kabinet, sportzal, zimniy_sad, masterskaya, cherdak, podval, sauna, garazh, sad), erzeugt aus
+`werkzeuge/haus/<zimmer>.py` (Inhalt) und `werkzeuge/haus_blender/<zimmer>.py` (Raum). Vertrag, Befehle, Familie: `werkzeuge/haus_blender/LIESMICH.md`.
+- `modul.json`: `im_haus: true` = kein eigenes Haus auf der gezeichneten Straße. `nebenan[].etage` („Russisch|Deutsch“) ordnet die Türen des Wohnhauses nach Stockwerken in eine eigene Leiste (`.zimmerwahl`).
+- **Raum** (`static/raum3d_zimmer.js`): Klickflächen, Hindernisse, Einzelstücke (`k.ding`), Aussicht und Prüfpunkte stehen in `module/dom/modell/<zimmer>.json`, das beim Backen aus dem Modell entsteht.
+  Aktionen: `figuren` (Lagen je Figur oder `null`), `licht` (`nacht`, `abend`, `morgen`, `null`), `schau` (Kamera vor eine Figur). `zielVomStueck: true` im Bauplan: In Auftrags-Stufen entscheidet das angetippte Bauteil.
+- **`istoriya` – Geschichten** (`geschichte.js`): `inhalt.geschichten = [{ id, ru, de, zeichen, thema, szenen: [{ ru, de, wer?, blick?, figuren?, licht?, teile? }], fragen, ordnen }]`. Spielt im Raum: Figuren wandern, die Kamera
+  geht zum Ding (`blick`) oder zum Sprecher; danach Fragen und Sätze ordnen. Ohne 3D läuft sie mit Untertitel über der Fotowand.
+- **`zadaniya` – Aufträge**: `auftrag.js` mit Zielen `ziel-u-<wort>`; Titel des Knopfs je Zimmer über `stufen_titel`.
+  Wohin die Kamera schaut, in dieser Reihenfolge: `ort` = Nummer aus `raum.orte` oder `{ x, z, dreh, neig }` bzw. `{ x, z, auf: { x, y, z }, zeige?: [x1, y1, z1, x2, y2, z2] }` (`zeige` rahmt die Stelle ein), dann `blick` (Wort oder Drumherum), sonst wer spricht.
+  Handelt der Satz von einem Menschen, muss dieser zu sehen sein: `ort` statt `blick` auf ein Möbel. `figuren` ersetzt je Name die ganze Lage; wer ein `x` bekommt, ist sichtbar. `raum.helligkeit` (Menschen) erst nach dem endgültigen Licht einstellen.
+  Ansehen: `node werkzeuge/haus_szenen.js <raum> <ordner> <geschichte ab 0> <satz ab 1,…>`.
+- **`uprazhneniya` – Übungen** (`uebung.js`): `inhalt.uebungen = [{ id, titel, zeichen, art: luecke | bauen | paare | versuch, regel, runde, aufgaben, gruppe? }]`, Felder im Kopf der Datei. Auch für andere Module verwendbar.
+  `gruppe`: Zwischenüberschrift in der Auswahl, sobald sie wechselt (gleiche Gruppen also hintereinander).
+- **`versuch` – Selbstversuche** (`versuch.js`, Labor `psikhlab`): Aufgabe `{ versuch: 'wuerfe' | 'silben' | 'signal' | 'linie' | 'puzzle' }` = `Gorod.versuche[name](box, ctx, fertig, raum)`.
+  Keine Wertung, nichts gespeichert; `fertig()` zeigt „Weiter“, die Rückgabe hält Zeitgeber an, `raum(…)` steuert Dinge im Raum. `haus_inhalt.py` prüft diese Art nicht:
+  Sie kommt über `DAZU` (`uebungen`) dazu.
+- **Eigene Stufen eines Raums** (`haus/<raum>.py`): im Raum-Block `stufen_dazu` (Liste; kommt nach Entdecken und Hören) und `titel_dazu` (`{stufe: Name}`), im Modul `DAZU = dict(…)`
+  (eigene Blöcke von `inhalt.json`: `avto`, `kino`, `dialog`, `menue`; gleiche Schlüssel wie `uebungen` werden ersetzt).
+
+## Weitere Orte (Zimmer-Muster)
+Aufbau wie die Zimmer des Wohnhauses (`haus/<raum>.py`, `haus_blender/<raum>.py`; Entdecken, Hören, `istoriya`, `zadaniya`, `uprazhneniya`), alle ohne eigenes Haus in der 3D-Stadt außer `bolshoi`.
+Die Türen stehen in `modul.json` `nebenan`.
+
+**St. Petersburg** (Anreise: `poezdka`; alle Ausflüge führen zurück zu `nevskiy`)
+- `nevskiy` Newski-Prospekt: Verteiler zu `ermitazh`, `russkiy_muzey`, `krepost`, `dostoevskiy`, `yusupov`, `kronshtadt`, `kinoatelye`; zurück in den Zug (`poezd`).
+- `ermitazh` Eremitage: Säle und Bilder; Tür zu `koshki`.
+- `koshki` Katzenkeller der Eremitage mit Futterküche; zurück nach `ermitazh`.
+- `russkiy_muzey` Russisches Museum: Gemälde. · `krepost` Peter-und-Paul-Festung: Kathedrale, Zarengräber, Gefängnis.
+- `dostoevskiy` Dostojewskis Viertel. · `yusupov` Jussupow-Palais: Rasputin, Legende und Befund.
+- `kronshtadt` Kronstadt: Insel, Flutwehr, Marinekathedrale. · `kinoatelye` Filmatelier: „Panzerkreuzer Potemkin“, Eisenstein (nur selbst gemalte Bilder).
+
+**Bolschoi** (Metro-Strecke ab «Университе́т», Umstieg «Театра́льная»; zurück ebenso)
+- `bolshoi` Foyer: Karten, Garderobe, Theaterskandale; Tür in den Saal.
+- `bolshoi_zal` Zuschauerraum mit Bühne: dazu `spektakl`; zurück ins Foyer.
+
+**Borodino** (Vorortzug: Knopf am Bahnhof)
+- `borodino` Schlachtfeld; `borodino_muzey` Museum (Lermontow, Tolstoi). Beide führen zueinander und zum `vokzal`.
+
+**Auto und Geheimauftrag**
+- `zapravka` Tankstelle: dazu `avto` (Rückfahrt); Ankunft mit `avto` aus `garazh`, Tür zurück dorthin.
+- `kpp` Kontrollposten bei Murmansk (Ziel der `poezdka` „Arktika“): Türen zu `podlodka` und `poezd`.
+- `podlodka` U-Boot; zurück zum `kpp`.
+
+**Psychologische Fakultät** (Tür im Foyer der Universität, `vysotka`)
+- `psikhfak` Galerie und Bibliothek: Türen zu `vysotka`, `psikhlab`, `psikhseminar`, `psikhkab`.
+- `psikhlab` Labor mit Selbstversuchen; Türen zu `psikhfak`, `psikhkab`. · `psikhseminar` Seminarraum; zurück zu `psikhfak`.
+- `psikhkab` Beratungszimmer mit Telefongespräch (`dialog`); Türen zu `psikhfak`, `psikhlab`.
+
 ## 3D-Raum statt Bild (`grafik.raum3d`)
 
 Optional: `"grafik": { …, "raum3d": "raum3d.js" }` – dann zeigt die Modul-Ansicht statt `innen.svg` einen
@@ -340,11 +415,17 @@ begehbaren Raum (three.js). `innen.svg` bleibt Pflicht: es ist der Ersatz ohne W
 - **Sperren und Klickflächen:** Eine `k.sperre` (auch die von `k.hindernis(…, höhe)`) verdeckt alles dahinter. Die
   Klickfläche eines Wortes muss deshalb ein Stück vor der Sperre desselben Möbels beginnen, sonst schluckt die Sperre
   den Tipp (so geschehen bei Theke, Regal und Kasse). Nach Änderungen jedes Wort einmal vom Tipp-Standplatz antippen.
+- **Dinge unter Bodenhöhe** (Kanal, Fluss): Die Klickfläche oder Zone muss bis y = 0,02 heraufreichen (`zone(wort, x1, -0.7, z1, x2, 0.02, z2)`), sonst gewinnt beim
+  Tippen die gedachte Bodenebene. Liegt ein getroffenes Einzelstück (`k.ding`) unter y = −0,05, rechnet `raum3d.js` mit dem Abstand dieser Fläche desselben Wortes.
 - **Regel für die Ware:** Ein Wort der Stufen steht nur an seiner Klickfläche. Was sonst im Regal steht,
   bekommt einen eigenen Namen (`k.zone`) – sonst tippt man beim Hören „richtig“ und bekommt nichts.
 - **Prüfstand** `werkzeuge/raum_pruefen.js`: öffnet ein Modul headless gegen einen eigenen Testserver (nie 5083), prüft das Raster
   (kein Tipp ins Leere), alle Wörter und Drumherum auf Hinführen, Zeichenaufrufe/Dreiecke und die Konsole; auch als Baustein für
   eigene Testskripte (`starte`, `raster`, `hinfuehren`; Kopfkommentar der Datei).
+  **Zwei Prüfplätze** (`sperre()`, seit 27.12.): `starte` belegt den ersten freien von zweien (Sperrordner `gorod_pruefstand`, `…_2` im Temp-Ordner), Wartende kommen der Reihe
+  nach dran; `sperre({ allein: true })` (Zeitmessung mit `--disable-frame-rate-limit`, Lichtbacken) belegt beide. Plätze abgestürzter Läufe werden frei.
+- **Schutz des endgültigen Lichts** (`werkzeuge/zug_blender/backen.py`): Liegt schon ein Lichtbild ab 2048 px vor, bricht `--entwurf` ab. Stattdessen `--nur-flaechen` (nur
+  Klickflächen) oder `--ziel <ordner>` (Vorschau); `--trotzdem` ersetzt bewusst (danach neu endgültig backen).
 - **Zweiter Raum: Flughafen** (`module/aeroport/raum3d.js` + `raum3d_dinge.js`, seit 07.12.): Ankunftshalle mit
   Passkontrolle, Gepäckband, Gepäckermittlung, Zoll und Ausgang; draußen das Rollfeld mit dem Flugzeug. Dafür kam ins
   Gerüst:
@@ -365,6 +446,8 @@ begehbaren Raum (three.js). `innen.svg` bleibt Pflicht: es ist der Ersatz ohne W
     `python werkzeuge/klang_schleife.py <quelle> <ziel.ogg> --von 3 --bis 82`. Vorbild: `module/poezd/klang/fahrt.ogg`.
     Mehrere Spuren (`spuren`), einzelne Ereignisse mit Pausen (`pause`, Datei mit `--einmal` erzeugen) und Geräusche nur in einem Teil des Raums
     (`bereich`): Kopf von `static/klang.js`, Vorbild `module/vokzal/modul.json`.
+    Schritte beim Gehen (`schritte`): Datei mit `werkzeuge/klang_schritte.py` schneiden; Vorbild `klang` in `werkzeuge/haus/kpp.py`.
+  - Ferne Orte, die man sonst nur mit einer Fahrt erreicht, gehören zusätzlich in `DIREKT` (`static/kern.js`, Knopf „⏩ Direkt hin“ in der Kopfleiste).
   - `modul.json`: `grafik.raum3d_laden = { zeichen, text }` – was beim Aufbau des Raums zu lesen ist.
 - **Abflugbereich am Flughafen** (`module/aeroport/raum3d_abflug.js`, seit 08.12.): westlich der Passkontrolle, durch
   eine Öffnung in der Trennwand (x = −14). Gates 5 und 6 mit Schalter und Anzeigesäule, Glasfront mit Glastür und

@@ -1,0 +1,2615 @@
+{
+ "entdecken_hinweis": "Schau dich in der Garage und im Hof um. Tippe alles an: Jedes Ding hat einen Namen.",
+ "woerter": [
+  {
+   "id": "mashina",
+   "ru": "маши́на",
+   "de": "das Auto",
+   "genus": "f",
+   "hotspot": "hs-mashina",
+   "satz": "Па́па мо́ет маши́ну.",
+   "satz_de": "Papa wäscht das Auto.",
+   "hinweis": "маши́ну – Akkusativ, denn was wäscht er? Endung -а → -у."
+  },
+  {
+   "id": "koleso",
+   "ru": "колесо́",
+   "de": "das Rad",
+   "genus": "n",
+   "hotspot": "hs-koleso",
+   "satz": "У маши́ны четы́ре колеса́.",
+   "satz_de": "Das Auto hat vier Räder.",
+   "hinweis": "четы́ре колеса́ – nach 2, 3, 4 steht der Genitiv Einzahl: колесо́ → колеса́."
+  },
+  {
+   "id": "fara",
+   "ru": "фа́ра",
+   "de": "der Scheinwerfer",
+   "genus": "f",
+   "hotspot": "hs-fara",
+   "satz": "Ле́вая фа́ра не гори́т.",
+   "satz_de": "Der linke Scheinwerfer brennt nicht.",
+   "hinweis": "ле́вая – weibliches Adjektiv auf -ая, denn фа́ра ist weiblich."
+  },
+  {
+   "id": "kapot",
+   "ru": "капо́т",
+   "de": "die Motorhaube",
+   "genus": "m",
+   "hotspot": "hs-kapot",
+   "satz": "Па́па открыва́ет капо́т.",
+   "satz_de": "Papa öffnet die Motorhaube.",
+   "hinweis": "капо́т – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "dver_mashiny",
+   "ru": "дверь маши́ны",
+   "de": "die Autotür",
+   "genus": "f",
+   "hotspot": "hs-dver_mashiny",
+   "satz": "Закро́й дверь маши́ны.",
+   "satz_de": "Mach die Autotür zu.",
+   "hinweis": "маши́ны – Genitiv, denn wessen Tür? Endung -а → -ы."
+  },
+  {
+   "id": "bagazhnik",
+   "ru": "бага́жник",
+   "de": "der Kofferraum",
+   "genus": "m",
+   "hotspot": "hs-bagazhnik",
+   "satz": "Чемода́н лежи́т в бага́жнике.",
+   "satz_de": "Der Koffer liegt im Kofferraum.",
+   "hinweis": "в бага́жнике – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "rul",
+   "ru": "руль",
+   "de": "das Lenkrad",
+   "genus": "m",
+   "hotspot": "hs-rul",
+   "satz": "Ко́ля кру́тит руль.",
+   "satz_de": "Kolja dreht am Lenkrad.",
+   "hinweis": "руль – Akkusativ, denn was dreht er? Männlich (auf -ь!): мой руль. Genitiv: руля́."
+  },
+  {
+   "id": "velosiped",
+   "ru": "велосипе́д",
+   "de": "das Fahrrad",
+   "genus": "m",
+   "hotspot": "hs-velosiped",
+   "satz": "Ко́ля е́дет на велосипе́де.",
+   "satz_de": "Kolja fährt Fahrrad.",
+   "hinweis": "на велосипе́де – Präpositiv nach на: womit (mit welchem Fahrzeug) fährt man? Endung -е."
+  },
+  {
+   "id": "instrumenty",
+   "ru": "инструме́нты",
+   "de": "das Werkzeug",
+   "genus": "pl",
+   "hotspot": "hs-instrumenty",
+   "satz": "Инструме́нты вися́т на стене́.",
+   "satz_de": "Das Werkzeug hängt an der Wand.",
+   "hinweis": "инструме́нты – Mehrzahl von инструме́нт. на стене́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "verstak",
+   "ru": "верста́к",
+   "de": "die Werkbank",
+   "genus": "m",
+   "hotspot": "hs-verstak",
+   "satz": "Тиски́ стоя́т на верстаке́.",
+   "satz_de": "Der Schraubstock steht auf der Werkbank.",
+   "hinweis": "на верстаке́ – Präpositiv, denn wo? Die Betonung wandert auf die Endung: верста́к → верстаке́."
+  },
+  {
+   "id": "molotok",
+   "ru": "молото́к",
+   "de": "der Hammer",
+   "genus": "m",
+   "hotspot": "hs-molotok",
+   "satz": "Па́па забива́ет гвоздь молотко́м.",
+   "satz_de": "Papa schlägt den Nagel mit dem Hammer ein.",
+   "hinweis": "молотко́м – Instrumental, denn womit? Ohne Präposition. Das о fällt aus: молото́к → молотко́м."
+  },
+  {
+   "id": "klyuch",
+   "ru": "га́ечный ключ",
+   "de": "der Schraubenschlüssel",
+   "genus": "m",
+   "hotspot": "hs-klyuch",
+   "satz": "Он кру́тит га́йку ключо́м.",
+   "satz_de": "Er dreht die Mutter mit dem Schraubenschlüssel.",
+   "hinweis": "ключо́м – Instrumental, denn womit? Endung -о́м (betont)."
+  },
+  {
+   "id": "nasos",
+   "ru": "насо́с",
+   "de": "die Luftpumpe",
+   "genus": "m",
+   "hotspot": "hs-nasos",
+   "satz": "Ко́ля нака́чивает колесо́ насо́сом.",
+   "satz_de": "Kolja pumpt das Rad mit der Pumpe auf.",
+   "hinweis": "насо́сом – Instrumental, denn womit? Endung -ом."
+  },
+  {
+   "id": "domkrat",
+   "ru": "домкра́т",
+   "de": "der Wagenheber",
+   "genus": "m",
+   "hotspot": "hs-domkrat",
+   "satz": "Па́па поднима́ет маши́ну домкра́том.",
+   "satz_de": "Papa hebt das Auto mit dem Wagenheber an.",
+   "hinweis": "домкра́том – Instrumental, denn womit? Endung -ом."
+  },
+  {
+   "id": "vedro",
+   "ru": "ведро́",
+   "de": "der Eimer",
+   "genus": "n",
+   "hotspot": "hs-vedro",
+   "satz": "В ведре́ тёплая вода́.",
+   "satz_de": "Im Eimer ist warmes Wasser.",
+   "hinweis": "в ведре́ – Präpositiv, denn wo? Endung -о → -е́."
+  },
+  {
+   "id": "gubka",
+   "ru": "гу́бка",
+   "de": "der Schwamm",
+   "genus": "f",
+   "hotspot": "hs-gubka",
+   "satz": "Ма́ша мо́ет фа́ры гу́бкой.",
+   "satz_de": "Mascha wäscht die Scheinwerfer mit dem Schwamm.",
+   "hinweis": "гу́бкой – Instrumental, denn womit? Endung -а → -ой."
+  },
+  {
+   "id": "lestnitsa",
+   "ru": "ле́стница",
+   "de": "die Leiter",
+   "genus": "f",
+   "hotspot": "hs-lestnitsa",
+   "satz": "Ле́стница стои́т у стены́.",
+   "satz_de": "Die Leiter steht an der Wand.",
+   "hinweis": "у стены́ – Genitiv, denn у (bei, an) verlangt ihn: стена́ → стены́."
+  },
+  {
+   "id": "kanistra",
+   "ru": "кани́стра",
+   "de": "der Benzinkanister",
+   "genus": "f",
+   "hotspot": "hs-kanistra",
+   "satz": "В кани́стре бензи́н.",
+   "satz_de": "Im Kanister ist Benzin.",
+   "hinweis": "в кани́стре – Präpositiv, denn wo? Endung -а → -е."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "vorota",
+   "ru": "воро́та",
+   "de": "das Garagentor",
+   "genus": "pl",
+   "satz": "Воро́та гаража́ откры́ты.",
+   "satz_de": "Das Garagentor ist offen.",
+   "hinweis": "воро́та gibt es nur in der Mehrzahl, darum откры́ты. гаража́ – Genitiv, denn wessen Tor?"
+  },
+  {
+   "id": "vyveska",
+   "ru": "вы́веска",
+   "de": "das Schild",
+   "genus": "f",
+   "satz": "На вы́веске напи́сано «Гара́ж».",
+   "satz_de": "Auf dem Schild steht „Garage“.",
+   "hinweis": "на вы́веске – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "krysha",
+   "ru": "кры́ша",
+   "de": "das Dach",
+   "genus": "f",
+   "satz": "На кры́ше сиди́т пти́ца.",
+   "satz_de": "Auf dem Dach sitzt ein Vogel.",
+   "hinweis": "на кры́ше – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "zabor",
+   "ru": "забо́р",
+   "de": "die Mauer, der Zaun",
+   "genus": "m",
+   "satz": "За забо́ром сосе́дский сад.",
+   "satz_de": "Hinter der Mauer ist der Garten der Nachbarn.",
+   "hinweis": "за забо́ром – Instrumental, denn за (hinter) bei „wo?“ verlangt ihn."
+  },
+  {
+   "id": "kalitka",
+   "ru": "кали́тка",
+   "de": "die Gartenpforte",
+   "genus": "f",
+   "satz": "Закро́й кали́тку.",
+   "satz_de": "Mach die Pforte zu.",
+   "hinweis": "кали́тку – Akkusativ, denn was? Endung -а → -у."
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка",
+   "de": "das Warnschild",
+   "genus": "f",
+   "satz": "На табли́чке нарисо́вана ко́шка.",
+   "satz_de": "Auf dem Schild ist eine Katze gezeichnet.",
+   "hinweis": "на табли́чке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "derevo",
+   "ru": "де́рево",
+   "de": "der Baum",
+   "genus": "n",
+   "satz": "За забо́ром растёт де́рево.",
+   "satz_de": "Hinter der Mauer wächst ein Baum.",
+   "hinweis": "за забо́ром – Instrumental, denn за bei „wo?“."
+  },
+  {
+   "id": "kust",
+   "ru": "куст",
+   "de": "der Busch",
+   "genus": "m",
+   "satz": "Под кусто́м спит кот.",
+   "satz_de": "Unter dem Busch schläft der Kater.",
+   "hinweis": "под кусто́м – Instrumental, denn под bei „wo?“: куст → кусто́м."
+  },
+  {
+   "id": "klumba",
+   "ru": "клу́мба",
+   "de": "das Blumenbeet",
+   "genus": "f",
+   "satz": "Ба́бушка сде́лала клу́мбу из ши́ны.",
+   "satz_de": "Oma hat aus einem Reifen ein Blumenbeet gemacht.",
+   "hinweis": "клу́мбу – Akkusativ, denn was? из ши́ны – Genitiv, denn из (aus) verlangt ihn."
+  },
+  {
+   "id": "trava",
+   "ru": "трава́",
+   "de": "das Gras",
+   "genus": "f",
+   "satz": "Трава́ зелёная.",
+   "satz_de": "Das Gras ist grün.",
+   "hinweis": "зелёная – weibliches Adjektiv auf -ая, denn трава́ ist weiblich."
+  },
+  {
+   "id": "dvor",
+   "ru": "двор",
+   "de": "der Hof",
+   "genus": "m",
+   "satz": "Де́ти игра́ют во дворе́.",
+   "satz_de": "Die Kinder spielen im Hof.",
+   "hinweis": "во дворе́ – Präpositiv, denn wo? во statt в, weil zwei Konsonanten folgen: во дворе́."
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Betonboden",
+   "genus": "m",
+   "satz": "На полу́ пятно́ ма́сла.",
+   "satz_de": "Auf dem Boden ist ein Ölfleck.",
+   "hinweis": "на полу́ – Präpositiv, denn wo? Sonderendung -у́. пятно́ ма́сла – Genitiv: wovon?"
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "На стене́ вися́т са́нки.",
+   "satz_de": "An der Wand hängt ein Schlitten.",
+   "hinweis": "на стене́ – Präpositiv, denn wo? Endung -а → -е́."
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (oben)",
+   "genus": "m",
+   "satz": "Ла́мпы вися́т под потолко́м.",
+   "satz_de": "Die Lampen hängen unter der Decke.",
+   "hinweis": "под потолко́м – Instrumental, denn под bei „wo?“: потоло́к → потолко́м."
+  },
+  {
+   "id": "lyuzha",
+   "ru": "лу́жа",
+   "de": "die Pfütze, der Fleck",
+   "genus": "f",
+   "satz": "Ко́ля пры́гает по лу́жам.",
+   "satz_de": "Kolja hüpft durch die Pfützen.",
+   "hinweis": "по лу́жам – Dativ Mehrzahl nach по: durch, über (etwas hin)."
+  },
+  {
+   "id": "motor",
+   "ru": "мото́р",
+   "de": "der Motor",
+   "genus": "m",
+   "satz": "Мото́р молчи́т.",
+   "satz_de": "Der Motor ist stumm.",
+   "hinweis": "мото́р ist männlich. молча́ть – schweigen: мото́р молчи́т."
+  },
+  {
+   "id": "akkumulyator",
+   "ru": "аккумуля́тор",
+   "de": "die Batterie",
+   "genus": "m",
+   "satz": "Па́па проверя́ет аккумуля́тор.",
+   "satz_de": "Papa prüft die Batterie.",
+   "hinweis": "аккумуля́тор – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "bamper",
+   "ru": "ба́мпер",
+   "de": "die Stoßstange",
+   "genus": "m",
+   "satz": "Ба́мпер блести́т.",
+   "satz_de": "Die Stoßstange glänzt.",
+   "hinweis": "ба́мпер ist männlich: блестя́щий ба́мпер."
+  },
+  {
+   "id": "nomer",
+   "ru": "но́мер",
+   "de": "das Nummernschild",
+   "genus": "m",
+   "satz": "На но́мере три ци́фры.",
+   "satz_de": "Auf dem Nummernschild stehen drei Ziffern.",
+   "hinweis": "на но́мере – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "sidenye",
+   "ru": "сиде́нье",
+   "de": "der Sitz",
+   "genus": "n",
+   "satz": "На сиде́нье лежи́т ка́рта.",
+   "satz_de": "Auf dem Sitz liegt eine Karte.",
+   "hinweis": "на сиде́нье – Präpositiv. Wörter auf -ье behalten oft -ье: на сиде́нье."
+  },
+  {
+   "id": "zerkalo",
+   "ru": "зе́ркало",
+   "de": "der Seitenspiegel",
+   "genus": "n",
+   "satz": "Па́па смо́трит в зе́ркало.",
+   "satz_de": "Papa schaut in den Spiegel.",
+   "hinweis": "в зе́ркало – Akkusativ, denn wohin schaut er?"
+  },
+  {
+   "id": "chemodan",
+   "ru": "чемода́н",
+   "de": "der Koffer",
+   "genus": "m",
+   "satz": "Чемода́н о́чень тяжёлый.",
+   "satz_de": "Der Koffer ist sehr schwer.",
+   "hinweis": "тяжёлый – männliches Adjektiv auf -ый, denn чемода́н ist männlich."
+  },
+  {
+   "id": "arbuz",
+   "ru": "арбу́з",
+   "de": "die Wassermelone",
+   "genus": "m",
+   "satz": "Мы везём арбу́з на да́чу.",
+   "satz_de": "Wir bringen eine Wassermelone auf die Datsche.",
+   "hinweis": "арбу́з – Akkusativ, denn was? на да́чу – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "tiski",
+   "ru": "тиски́",
+   "de": "der Schraubstock",
+   "genus": "pl",
+   "satz": "Дед зажима́ет до́ску в тиска́х.",
+   "satz_de": "Opa spannt das Brett im Schraubstock ein.",
+   "hinweis": "тиски́ gibt es nur in der Mehrzahl. в тиска́х – Präpositiv Mehrzahl."
+  },
+  {
+   "id": "gvozdi",
+   "ru": "гво́зди",
+   "de": "die Nägel",
+   "genus": "pl",
+   "satz": "Гво́зди лежа́т в ба́нке.",
+   "satz_de": "Die Nägel liegen im Glas.",
+   "hinweis": "Einzahl: гвоздь (männlich). в ба́нке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "yashchik_instr",
+   "ru": "я́щик с инструме́нтами",
+   "de": "der Werkzeugkasten",
+   "genus": "m",
+   "satz": "Откро́й я́щик с инструме́нтами.",
+   "satz_de": "Öffne den Werkzeugkasten.",
+   "hinweis": "с инструме́нтами – Instrumental Mehrzahl nach с (mit): -ами."
+  },
+  {
+   "id": "maslyonka",
+   "ru": "маслёнка",
+   "de": "die Ölkanne",
+   "genus": "f",
+   "satz": "В маслёнке ма́ло ма́сла.",
+   "satz_de": "In der Ölkanne ist wenig Öl.",
+   "hinweis": "ма́ло ма́сла – nach ма́ло (wenig) steht der Genitiv: ма́сло → ма́сла."
+  },
+  {
+   "id": "tryapka",
+   "ru": "тря́пка",
+   "de": "der Lappen",
+   "genus": "f",
+   "satz": "Па́па вытира́ет ру́ки тря́пкой.",
+   "satz_de": "Papa wischt sich die Hände mit dem Lappen ab.",
+   "hinweis": "тря́пкой – Instrumental, denn womit? Endung -а → -ой."
+  },
+  {
+   "id": "pila",
+   "ru": "пила́",
+   "de": "die Säge",
+   "genus": "f",
+   "satz": "Дед пи́лит до́ску пило́й.",
+   "satz_de": "Opa sägt das Brett mit der Säge.",
+   "hinweis": "пило́й – Instrumental, denn womit? Endung -а → -о́й."
+  },
+  {
+   "id": "otvertka",
+   "ru": "отвёртка",
+   "de": "der Schraubendreher",
+   "genus": "f",
+   "satz": "Он кру́тит винт отвёрткой.",
+   "satz_de": "Er dreht die Schraube mit dem Schraubendreher.",
+   "hinweis": "отвёрткой – Instrumental, denn womit? Endung -а → -ой."
+  },
+  {
+   "id": "polka",
+   "ru": "по́лка",
+   "de": "das Regal",
+   "genus": "f",
+   "satz": "Кра́ска стои́т на по́лке.",
+   "satz_de": "Die Farbe steht auf dem Regal.",
+   "hinweis": "на по́лке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "kraska",
+   "ru": "кра́ска",
+   "de": "die Farbe (zum Streichen)",
+   "genus": "f",
+   "satz": "Ба́нка с кра́ской закры́та.",
+   "satz_de": "Die Farbdose ist zu.",
+   "hinweis": "с кра́ской – Instrumental nach с (mit)."
+  },
+  {
+   "id": "kist",
+   "ru": "кисть",
+   "de": "der Pinsel",
+   "genus": "f",
+   "satz": "Ки́сти лежа́т на по́лке.",
+   "satz_de": "Die Pinsel liegen auf dem Regal.",
+   "hinweis": "кисть ist weiblich (auf -ь): больша́я кисть. Mehrzahl: ки́сти."
+  },
+  {
+   "id": "korobka",
+   "ru": "коро́бка",
+   "de": "die Schachtel",
+   "genus": "f",
+   "satz": "Что в коро́бке?",
+   "satz_de": "Was ist in der Schachtel?",
+   "hinweis": "в коро́бке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "plakat",
+   "ru": "плака́т",
+   "de": "das Plakat",
+   "genus": "m",
+   "satz": "Плака́т виси́т над верстако́м.",
+   "satz_de": "Das Plakat hängt über der Werkbank.",
+   "hinweis": "над верстако́м – Instrumental, denn над (über) verlangt ihn."
+  },
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die Lampe",
+   "genus": "f",
+   "satz": "Ла́мпа гори́т я́рко.",
+   "satz_de": "Die Lampe leuchtet hell.",
+   "hinweis": "ла́мпа ist weiblich: я́ркая ла́мпа."
+  },
+  {
+   "id": "shiny",
+   "ru": "ши́ны",
+   "de": "die Reifen",
+   "genus": "pl",
+   "satz": "Ши́ны лежа́т в углу́.",
+   "satz_de": "Die Reifen liegen in der Ecke.",
+   "hinweis": "Einzahl: ши́на. в углу́ – Präpositiv, Sonderendung -у́."
+  },
+  {
+   "id": "lopata",
+   "ru": "лопа́та",
+   "de": "die Schneeschaufel",
+   "genus": "f",
+   "satz": "Зимо́й дед убира́ет снег лопа́той.",
+   "satz_de": "Im Winter räumt Opa den Schnee mit der Schaufel weg.",
+   "hinweis": "лопа́той – Instrumental, denn womit? Endung -а → -ой."
+  },
+  {
+   "id": "sanki",
+   "ru": "са́нки",
+   "de": "der Schlitten",
+   "genus": "pl",
+   "satz": "Ле́том са́нки вися́т на стене́.",
+   "satz_de": "Im Sommer hängt der Schlitten an der Wand.",
+   "hinweis": "са́нки gibt es nur in der Mehrzahl. ле́том – im Sommer: Instrumental der Zeit."
+  },
+  {
+   "id": "ognetushitel",
+   "ru": "огнетуши́тель",
+   "de": "der Feuerlöscher",
+   "genus": "m",
+   "satz": "Огнетуши́тель кра́сный.",
+   "satz_de": "Der Feuerlöscher ist rot.",
+   "hinweis": "огнетуши́тель ist männlich (auf -тель)."
+  },
+  {
+   "id": "shlang",
+   "ru": "шланг",
+   "de": "der Gartenschlauch",
+   "genus": "m",
+   "satz": "Из шла́нга течёт вода́.",
+   "satz_de": "Aus dem Schlauch fließt Wasser.",
+   "hinweis": "из шла́нга – Genitiv, denn из (aus) verlangt ihn: шланг → шла́нга."
+  },
+  {
+   "id": "myach",
+   "ru": "мяч",
+   "de": "der Ball",
+   "genus": "m",
+   "satz": "Ма́ша игра́ет с мячо́м.",
+   "satz_de": "Mascha spielt mit dem Ball.",
+   "hinweis": "с мячо́м – Instrumental nach с (mit): мяч → мячо́м."
+  },
+  {
+   "id": "kot",
+   "ru": "кот",
+   "de": "der Kater",
+   "genus": "m",
+   "satz": "Ба́рсик спит на кры́ше маши́ны.",
+   "satz_de": "Barsik schläft auf dem Autodach.",
+   "hinweis": "на кры́ше маши́ны – wo? Präpositiv кры́ше, dazu Genitiv: wessen Dach?"
+  },
+  {
+   "id": "nebo",
+   "ru": "не́бо",
+   "de": "der Himmel",
+   "genus": "n",
+   "satz": "Сего́дня не́бо голубо́е.",
+   "satz_de": "Heute ist der Himmel blau.",
+   "hinweis": "голубо́е – sächliches Adjektiv auf -ое, denn не́бо ist sächlich."
+  },
+  {
+   "id": "papa",
+   "ru": "па́па",
+   "de": "der Papa",
+   "genus": "m",
+   "satz": "Па́па чи́нит маши́ну.",
+   "satz_de": "Papa repariert das Auto.",
+   "hinweis": "па́па endet auf -а, ist aber männlich. маши́ну – Akkusativ, denn was?"
+  },
+  {
+   "id": "kolya",
+   "ru": "Ко́ля",
+   "de": "Kolja (der Junge)",
+   "genus": "m",
+   "satz": "Ко́ле пять лет.",
+   "satz_de": "Kolja ist fünf Jahre alt.",
+   "hinweis": "Ко́ле – Dativ, denn beim Alter steht die Person im Dativ. пять лет – nach 5 Genitiv Mehrzahl."
+  }
+ ],
+ "raum": {
+  "helligkeit": 1.3,
+  "start": {
+   "x": 3.9,
+   "z": -0.6,
+   "dreh": 0.12,
+   "neig": -0.16
+  },
+  "orte": [
+   {
+    "x": 3.9,
+    "z": -0.6,
+    "dreh": 0.12,
+    "neig": -0.16,
+    "ru": "Весь гара́ж",
+    "de": "Garage und Hof"
+   },
+   {
+    "x": 3.3,
+    "z": -4.3,
+    "dreh": 0.0,
+    "neig": -0.28,
+    "ru": "Маши́на",
+    "de": "Auto"
+   },
+   {
+    "x": 1.0,
+    "z": -4.4,
+    "dreh": -0.75,
+    "neig": -0.4,
+    "ru": "Мото́р",
+    "de": "Motorraum"
+   },
+   {
+    "x": 2.4,
+    "z": -7.9,
+    "dreh": 0.0,
+    "neig": -0.2,
+    "ru": "Верста́к",
+    "de": "Werkbank"
+   },
+   {
+    "x": 5.7,
+    "z": -4.3,
+    "dreh": 0.45,
+    "neig": -0.4,
+    "ru": "Бага́жник",
+    "de": "Kofferraum"
+   },
+   {
+    "x": 2.0,
+    "z": -0.8,
+    "dreh": 0.35,
+    "neig": -0.4,
+    "ru": "Велосипе́д",
+    "de": "Fahrrad"
+   },
+   {
+    "x": 4.2,
+    "z": -1.3,
+    "dreh": -0.4,
+    "neig": -0.55,
+    "ru": "Ведро́",
+    "de": "Eimer und Ball"
+   }
+  ],
+  "spiegel": [
+   3.25,
+   1.5,
+   -5.0
+  ],
+  "himmel": true,
+  "boeden": [
+   [
+    "dvor",
+    0.0,
+    -3.95,
+    6.5,
+    0.0
+   ]
+  ],
+  "figuren": {
+   "papa": {
+    "name": "Андре́й",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#7d93ab",
+    "hose": "#3a3f4a",
+    "x": 6.15,
+    "z": -3.5,
+    "ry": -1.5707963267948966
+   },
+   "kolya": {
+    "name": "Ко́ля",
+    "stimme": "weiblich",
+    "haar": "#a8743e",
+    "oben": "#5f9a6a",
+    "hose": "#4a6a94",
+    "gross": 0.68,
+    "x": 1.5,
+    "z": -1.65,
+    "ry": 3.141592653589793
+   },
+   "masha": {
+    "name": "Ма́ша",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a5a30",
+    "oben": "#d8a23f",
+    "hose": "#4f6f8f",
+    "gross": 0.78,
+    "x": 4.3,
+    "z": -4.5,
+    "ry": 3.141592653589793,
+    "weg": true
+   },
+   "mama": {
+    "name": "Ве́ра",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#6b4226",
+    "oben": "#d9a7a0",
+    "hose": "#4a4f66",
+    "x": 3.2,
+    "z": -2.6,
+    "ry": 3.141592653589793,
+    "weg": true
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "motor",
+   "ru": "Маши́на не заво́дится",
+   "de": "Das Auto springt nicht an",
+   "zeichen": "🚗",
+   "thema": "Reparieren: womit? (Instrumental)",
+   "szenen": [
+    {
+     "ru": "Суббо́та. Андре́й хо́чет пое́хать на да́чу.",
+     "de": "Samstag. Andrej will auf die Datsche fahren.",
+     "ort": {
+      "x": 2.6,
+      "z": -1.2,
+      "auf": {
+       "x": 1.7,
+       "y": 1.0,
+       "z": -5.0
+      }
+     },
+     "licht": "morgen",
+     "figuren": {
+      "papa": {
+       "x": 0.85,
+       "z": -4.75,
+       "ry": 0.5
+      },
+      "kolya": {
+       "x": 1.5,
+       "z": -1.65,
+       "ry": 3.141592653589793
+      }
+     }
+    },
+    {
+     "ru": "Он сади́тся в маши́ну и пово́рачивает ключ.",
+     "de": "Er setzt sich ins Auto und dreht den Schlüssel.",
+     "blick": "rul",
+     "figuren": {
+      "papa": {
+       "x": 3.35,
+       "z": -6.1,
+       "ry": -1.5707963267948966,
+       "sitzt": true,
+       "beine": true
+      }
+     }
+    },
+    {
+     "ru": "Мото́р молчи́т.",
+     "de": "Der Motor bleibt stumm.",
+     "blick": "motor"
+    },
+    {
+     "ru": "Что же тако́е?",
+     "de": "Was ist denn das?",
+     "wer": "papa"
+    },
+    {
+     "ru": "Андре́й открыва́ет капо́т и смо́трит внутрь.",
+     "de": "Andrej öffnet die Haube und schaut hinein.",
+     "ort": {
+      "x": 2.3,
+      "z": -3.2,
+      "auf": {
+       "x": 1.1,
+       "y": 1.1,
+       "z": -4.9
+      }
+     },
+     "figuren": {
+      "papa": {
+       "x": 0.85,
+       "z": -4.75,
+       "ry": 2.3,
+       "sitzt": false
+      }
+     }
+    },
+    {
+     "ru": "Он проверя́ет аккумуля́тор ключо́м.",
+     "de": "Er prüft die Batterie mit dem Schraubenschlüssel.",
+     "blick": "akkumulyator"
+    },
+    {
+     "ru": "Прихо́дит Ко́ля с гу́бкой в руке́.",
+     "de": "Kolja kommt mit einem Schwamm in der Hand.",
+     "blick": "kolya",
+     "figuren": {
+      "kolya": {
+       "x": 2.0,
+       "z": -3.7,
+       "ry": 2.8
+      }
+     }
+    },
+    {
+     "ru": "Па́па, а бензи́н есть?",
+     "de": "Papa, ist denn Benzin da?",
+     "wer": "kolya"
+    },
+    {
+     "ru": "Коне́чно есть! Я вчера́ запра́вил маши́ну.",
+     "de": "Natürlich! Ich habe gestern getankt.",
+     "wer": "papa"
+    },
+    {
+     "ru": "Андре́й смо́трит на прибо́ры. Бензи́на нет!",
+     "de": "Andrej schaut auf die Anzeigen. Kein Benzin!",
+     "blick": "rul",
+     "figuren": {
+      "papa": {
+       "x": 3.35,
+       "z": -6.1,
+       "ry": -1.5707963267948966,
+       "sitzt": true,
+       "beine": true
+      }
+     }
+    },
+    {
+     "ru": "Он нали́л бензи́н из кани́стры.",
+     "de": "Er hat Benzin aus dem Kanister eingefüllt.",
+     "blick": "kanistra",
+     "figuren": {
+      "papa": {
+       "x": 0.9,
+       "z": -6.35,
+       "ry": -1.5707963267948966,
+       "sitzt": false
+      }
+     }
+    },
+    {
+     "ru": "Молоде́ц, Ко́ля! Тепе́рь ты гла́вный меха́ник.",
+     "de": "Gut gemacht, Kolja! Jetzt bist du der Chefmechaniker.",
+     "wer": "papa",
+     "blick": "kolya",
+     "figuren": {
+      "papa": {
+       "x": 2.9,
+       "z": -3.8,
+       "ry": -1.2
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Почему́ маши́на не заво́дится?",
+     "de": "Warum springt das Auto nicht an?",
+     "richtig": {
+      "ru": "В маши́не нет бензи́на.",
+      "de": "Im Auto ist kein Benzin."
+     },
+     "falsch": [
+      {
+       "ru": "Мото́р слома́лся.",
+       "de": "Der Motor ist kaputt.",
+       "hinweis": "Andrej schaut nach dem Motor, aber der ist nicht das Problem. Denk an Koljas Frage."
+      },
+      {
+       "ru": "Аккумуля́тор разряди́лся.",
+       "de": "Die Batterie ist leer.",
+       "hinweis": "Die Batterie prüft Andrej zwar, aber die Lösung liegt woanders."
+      }
+     ]
+    },
+    {
+     "ru": "Чем Андре́й проверя́ет аккумуля́тор?",
+     "de": "Womit prüft Andrej die Batterie?",
+     "richtig": {
+      "ru": "Он проверя́ет ключо́м.",
+      "de": "Er prüft sie mit dem Schraubenschlüssel."
+     },
+     "falsch": [
+      {
+       "ru": "Он проверя́ет молотко́м.",
+       "de": "Er prüft sie mit dem Hammer.",
+       "hinweis": "Mit dem Hammer schlägt man Nägel ein. Lies den sechsten Satz."
+      },
+      {
+       "ru": "Он проверя́ет гу́бкой.",
+       "de": "Er prüft sie mit dem Schwamm.",
+       "hinweis": "Den Schwamm hat Kolja in der Hand, nicht Andrej."
+      }
+     ]
+    },
+    {
+     "ru": "Что у Ко́ли в руке́?",
+     "de": "Was hat Kolja in der Hand?",
+     "richtig": {
+      "ru": "У него́ гу́бка.",
+      "de": "Er hat einen Schwamm."
+     },
+     "falsch": [
+      {
+       "ru": "У него́ кани́стра.",
+       "de": "Er hat einen Kanister.",
+       "hinweis": "Den Kanister holt erst Andrej."
+      },
+      {
+       "ru": "У него́ насо́с.",
+       "de": "Er hat eine Pumpe.",
+       "hinweis": "Die Pumpe kommt in dieser Geschichte nicht vor."
+      }
+     ]
+    },
+    {
+     "ru": "Кто тепе́рь Ко́ля?",
+     "de": "Was ist Kolja jetzt?",
+     "richtig": {
+      "ru": "Он гла́вный меха́ник.",
+      "de": "Er ist der Chefmechaniker."
+     },
+     "falsch": [
+      {
+       "ru": "Он гла́вный води́тель.",
+       "de": "Er ist der Cheffahrer.",
+       "hinweis": "Fahren darf Kolja noch nicht. Andrej lobt ihn anders."
+      },
+      {
+       "ru": "Он гла́вный по́вар.",
+       "de": "Er ist der Chefkoch.",
+       "hinweis": "Ums Kochen geht es hier nicht. Es geht um das Auto."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    5,
+    8,
+    11
+   ]
+  },
+  {
+   "id": "shina",
+   "ru": "Мы чи́ним велосипе́д",
+   "de": "Wir reparieren das Fahrrad",
+   "zeichen": "🚲",
+   "thema": "чини́ть – почини́ть: gerade dabei oder fertig",
+   "szenen": [
+    {
+     "ru": "Ко́ля стои́т во дворе́ и пла́чет.",
+     "de": "Kolja steht im Hof und weint.",
+     "blick": "kolya",
+     "licht": null,
+     "figuren": {
+      "kolya": {
+       "x": 1.5,
+       "z": -1.65,
+       "ry": 0
+      },
+      "papa": {
+       "x": 0.85,
+       "z": -4.75,
+       "ry": 2.3
+      }
+     }
+    },
+    {
+     "ru": "Па́па, колесо́ мя́гкое!",
+     "de": "Papa, das Rad ist weich!",
+     "wer": "kolya",
+     "blick": "velosiped"
+    },
+    {
+     "ru": "Не плачь! Сейча́с мы почи́ним его́.",
+     "de": "Nicht weinen! Gleich reparieren wir es.",
+     "wer": "papa",
+     "figuren": {
+      "papa": {
+       "x": 2.6,
+       "z": -1.8,
+       "ry": -1.9707963267948965
+      }
+     }
+    },
+    {
+     "ru": "Андре́й нака́чивает колесо́ насо́сом.",
+     "de": "Andrej pumpt das Rad mit der Pumpe auf.",
+     "blick": "nasos"
+    },
+    {
+     "ru": "Но во́здух сно́ва выхо́дит.",
+     "de": "Aber die Luft geht wieder heraus.",
+     "blick": "velosiped"
+    },
+    {
+     "ru": "Где же ды́рка?",
+     "de": "Wo ist denn das Loch?",
+     "wer": "papa"
+    },
+    {
+     "ru": "Ко́ля мо́чит ши́ну в ведре́ с водо́й.",
+     "de": "Kolja taucht den Reifen in den Eimer mit Wasser.",
+     "blick": "vedro",
+     "figuren": {
+      "kolya": {
+       "x": 4.3,
+       "z": -3.05,
+       "ry": 1.5707963267948966
+      }
+     }
+    },
+    {
+     "ru": "Па́па, смотри́: пузырьки́!",
+     "de": "Papa, schau: Blasen!",
+     "wer": "kolya"
+    },
+    {
+     "ru": "В ши́не торчи́т ма́ленький гвоздь.",
+     "de": "Im Reifen steckt ein kleiner Nagel.",
+     "blick": "velosiped",
+     "figuren": {
+      "kolya": {
+       "x": 1.5,
+       "z": -1.65,
+       "ry": 3.141592653589793
+      }
+     }
+    },
+    {
+     "ru": "Андре́й вы́тащил гвоздь и закле́ил ды́рку.",
+     "de": "Andrej hat den Nagel gezogen und das Loch zugeklebt.",
+     "blick": "velosiped"
+    },
+    {
+     "ru": "Всё, мы почини́ли велосипе́д!",
+     "de": "Fertig, wir haben das Fahrrad repariert!",
+     "wer": "papa"
+    },
+    {
+     "ru": "Э́то мой гвоздь! Я его́ вчера́ иска́л.",
+     "de": "Das ist mein Nagel! Den habe ich gestern gesucht.",
+     "wer": "papa",
+     "blick": "papa"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Почему́ Ко́ля пла́чет?",
+     "de": "Warum weint Kolja?",
+     "richtig": {
+      "ru": "У него́ мя́гкое колесо́.",
+      "de": "Sein Rad ist weich."
+     },
+     "falsch": [
+      {
+       "ru": "Он потеря́л гвоздь.",
+       "de": "Er hat den Nagel verloren.",
+       "hinweis": "Den Nagel hat jemand anderes gesucht. Lies den zweiten Satz."
+      },
+      {
+       "ru": "Он упа́л в ведро́.",
+       "de": "Er ist in den Eimer gefallen.",
+       "hinweis": "Das passiert nicht. Kolja taucht nur den Reifen ins Wasser."
+      }
+     ]
+    },
+    {
+     "ru": "Чем Андре́й нака́чивает колесо́?",
+     "de": "Womit pumpt Andrej das Rad auf?",
+     "richtig": {
+      "ru": "Он нака́чивает насо́сом.",
+      "de": "Er pumpt mit der Pumpe."
+     },
+     "falsch": [
+      {
+       "ru": "Он нака́чивает шла́нгом.",
+       "de": "Er pumpt mit dem Schlauch.",
+       "hinweis": "Durch den Schlauch kommt Wasser, keine Luft."
+      },
+      {
+       "ru": "Он нака́чивает домкра́том.",
+       "de": "Er pumpt mit dem Wagenheber.",
+       "hinweis": "Der домкра́т hebt das Auto an. Gefragt ist das Gerät für Luft."
+      }
+     ]
+    },
+    {
+     "ru": "Как Ко́ля нашёл ды́рку?",
+     "de": "Wie hat Kolja das Loch gefunden?",
+     "richtig": {
+      "ru": "Он уви́дел пузырьки́ в воде́.",
+      "de": "Er hat Blasen im Wasser gesehen."
+     },
+     "falsch": [
+      {
+       "ru": "Он нашёл её рука́ми в траве́.",
+       "de": "Er hat es mit den Händen im Gras gefunden.",
+       "hinweis": "Vom Gras steht nichts da. Kolja benutzt den Eimer."
+      },
+      {
+       "ru": "Он услы́шал свист.",
+       "de": "Er hat ein Pfeifen gehört.",
+       "hinweis": "Gehört hat er nichts. Er sieht etwas im Wasser."
+      }
+     ]
+    },
+    {
+     "ru": "Что сказа́л па́па в конце́?",
+     "de": "Was sagte Papa am Ende?",
+     "richtig": {
+      "ru": "Э́то его́ гвоздь.",
+      "de": "Das ist sein Nagel."
+     },
+     "falsch": [
+      {
+       "ru": "Э́то гвоздь Ко́ли.",
+       "de": "Das ist Koljas Nagel.",
+       "hinweis": "Wer hat den Nagel gestern gesucht? Lies den letzten Satz."
+      },
+      {
+       "ru": "Э́то не гвоздь.",
+       "de": "Das ist kein Nagel.",
+       "hinweis": "Es ist sehr wohl ein Nagel: Er steckte im Reifen."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    7,
+    9,
+    11
+   ]
+  },
+  {
+   "id": "moika",
+   "ru": "Автомо́йка",
+   "de": "Autowäsche",
+   "zeichen": "🧽",
+   "thema": "мыть – помы́ть: Waschen mit Schwamm und Schlauch",
+   "szenen": [
+    {
+     "ru": "Ма́ша и Ко́ля мо́ют маши́ну.",
+     "de": "Mascha und Kolja waschen das Auto.",
+     "ort": {
+      "x": 3.4,
+      "z": -1.2,
+      "auf": {
+       "x": 3.2,
+       "y": 0.9,
+       "z": -4.8
+      }
+     },
+     "licht": "morgen",
+     "figuren": {
+      "masha": {
+       "x": 4.3,
+       "z": -4.5,
+       "ry": 3.141592653589793,
+       "weg": false
+      },
+      "kolya": {
+       "x": 2.0,
+       "z": -4.4,
+       "ry": 3.141592653589793
+      },
+      "papa": {
+       "x": 0.85,
+       "z": -4.75,
+       "ry": 2.3,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "В ведре́ тёплая вода́ и мно́го пе́ны.",
+     "de": "Im Eimer ist warmes Wasser mit viel Schaum.",
+     "blick": "vedro"
+    },
+    {
+     "ru": "Ма́ша трёт фа́ры гу́бкой.",
+     "de": "Mascha reibt die Scheinwerfer mit dem Schwamm.",
+     "ort": {
+      "x": 2.3,
+      "z": -2.9,
+      "auf": {
+       "x": 1.1,
+       "y": 0.9,
+       "z": -4.9
+      }
+     },
+     "figuren": {
+      "masha": {
+       "x": 0.85,
+       "z": -4.75,
+       "ry": 2.3,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Ко́ля берёт шланг и включа́ет во́ду.",
+     "de": "Kolja nimmt den Schlauch und dreht das Wasser auf.",
+     "blick": "shlang",
+     "figuren": {
+      "kolya": {
+       "x": 5.3,
+       "z": -2.3,
+       "ry": 1.5707963267948966
+      }
+     }
+    },
+    {
+     "ru": "Осторо́жно! Не на меня́!",
+     "de": "Vorsicht! Nicht auf mich!",
+     "wer": "masha",
+     "figuren": {
+      "kolya": {
+       "x": 4.6,
+       "z": -3.8,
+       "ry": -2.1707963267948966
+      },
+      "masha": {
+       "x": 2.2,
+       "z": -4.5,
+       "ry": 1.6,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Но уже́ по́здно: Ма́ша вся мо́края.",
+     "de": "Aber es ist schon zu spät: Mascha ist ganz nass.",
+     "blick": "lyuzha"
+    },
+    {
+     "ru": "Ма́ша броса́ет в бра́та мо́крую гу́бку.",
+     "de": "Mascha wirft den nassen Schwamm nach ihrem Bruder.",
+     "ort": {
+      "x": 3.6,
+      "z": -1.0,
+      "auf": {
+       "x": 3.4,
+       "y": 0.8,
+       "z": -4.2
+      }
+     }
+    },
+    {
+     "ru": "Начина́ется настоя́щая во́дная би́тва!",
+     "de": "Eine richtige Wasserschlacht beginnt!",
+     "ort": {
+      "x": 3.6,
+      "z": -1.0,
+      "auf": {
+       "x": 3.4,
+       "y": 0.6,
+       "z": -4.2
+      }
+     }
+    },
+    {
+     "ru": "Во двор выхо́дит Ве́ра.",
+     "de": "Wera kommt auf den Hof.",
+     "ort": {
+      "x": 3.0,
+      "z": -3.9,
+      "auf": {
+       "x": 3.3,
+       "y": 1.2,
+       "z": -1.6
+      }
+     },
+     "figuren": {
+      "mama": {
+       "x": 3.3,
+       "z": -1.6,
+       "ry": 3.141592653589793,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Кто мне объясни́т э́тот пото́п?",
+     "de": "Wer erklärt mir diese Überschwemmung?",
+     "wer": "mama"
+    },
+    {
+     "ru": "Ма́ма, мы мы́ли маши́ну!",
+     "de": "Mama, wir haben das Auto gewaschen!",
+     "wer": "masha"
+    },
+    {
+     "ru": "Ве́ра берёт шланг: тепе́рь моя́ о́чередь!",
+     "de": "Wera nimmt den Schlauch: Jetzt bin ich dran!",
+     "wer": "mama",
+     "figuren": {
+      "mama": {
+       "x": 5.3,
+       "z": -2.3,
+       "ry": -1.5707963267948966,
+       "weg": false
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что де́лают де́ти?",
+     "de": "Was machen die Kinder?",
+     "richtig": {
+      "ru": "Они́ мо́ют маши́ну.",
+      "de": "Sie waschen das Auto."
+     },
+     "falsch": [
+      {
+       "ru": "Они́ чи́нят маши́ну.",
+       "de": "Sie reparieren das Auto.",
+       "hinweis": "Repariert wird hier nichts. Schau auf den ersten Satz."
+      },
+      {
+       "ru": "Они́ мо́ют велосипе́д.",
+       "de": "Sie waschen das Fahrrad.",
+       "hinweis": "Sie waschen etwas Größeres."
+      }
+     ]
+    },
+    {
+     "ru": "Чем Ма́ша трёт фа́ры?",
+     "de": "Womit reibt Mascha die Scheinwerfer?",
+     "richtig": {
+      "ru": "Она́ трёт гу́бкой.",
+      "de": "Sie reibt mit dem Schwamm."
+     },
+     "falsch": [
+      {
+       "ru": "Она́ трёт тря́пкой.",
+       "de": "Sie reibt mit dem Lappen.",
+       "hinweis": "Ein Lappen wäre möglich, aber hier steht ein anderes Wort: Es kommt aus dem Eimer."
+      },
+      {
+       "ru": "Она́ трёт шла́нгом.",
+       "de": "Sie reibt mit dem Schlauch.",
+       "hinweis": "Den Schlauch hat Kolja."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ Ма́ша вся мо́края?",
+     "de": "Warum ist Mascha ganz nass?",
+     "richtig": {
+      "ru": "Ко́ля поли́л её из шла́нга.",
+      "de": "Kolja hat sie mit dem Schlauch bespritzt."
+     },
+     "falsch": [
+      {
+       "ru": "Она́ упа́ла в ведро́.",
+       "de": "Sie ist in den Eimer gefallen.",
+       "hinweis": "Sie ist nicht gefallen. Was hat Kolja in der Hand?"
+      },
+      {
+       "ru": "Начался́ дождь.",
+       "de": "Es fing an zu regnen.",
+       "hinweis": "Vom Regen ist keine Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лает Ве́ра в конце́?",
+     "de": "Was macht Wera am Ende?",
+     "richtig": {
+      "ru": "Она́ берёт шланг.",
+      "de": "Sie nimmt den Schlauch."
+     },
+     "falsch": [
+      {
+       "ru": "Она́ ухо́дит домо́й.",
+       "de": "Sie geht nach Hause.",
+       "hinweis": "Sie bleibt und macht selbst mit."
+      },
+      {
+       "ru": "Она́ берёт гу́бку.",
+       "de": "Sie nimmt den Schwamm.",
+       "hinweis": "Den Schwamm hat Mascha geworfen. Wera nimmt etwas, das noch mehr spritzt."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    4,
+    6,
+    9,
+    12
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-mashina": {
+    "ru": "маши́на",
+    "de": "das Auto"
+   },
+   "ziel-u-koleso": {
+    "ru": "колесо́",
+    "de": "das Rad"
+   },
+   "ziel-u-kapot": {
+    "ru": "капо́т",
+    "de": "die Motorhaube"
+   },
+   "ziel-u-bagazhnik": {
+    "ru": "бага́жник",
+    "de": "der Kofferraum"
+   },
+   "ziel-u-rul": {
+    "ru": "руль",
+    "de": "das Lenkrad"
+   },
+   "ziel-u-velosiped": {
+    "ru": "велосипе́д",
+    "de": "das Fahrrad"
+   },
+   "ziel-u-molotok": {
+    "ru": "молото́к",
+    "de": "der Hammer"
+   },
+   "ziel-u-klyuch": {
+    "ru": "га́ечный ключ",
+    "de": "der Schraubenschlüssel"
+   },
+   "ziel-u-nasos": {
+    "ru": "насо́с",
+    "de": "die Luftpumpe"
+   },
+   "ziel-u-domkrat": {
+    "ru": "домкра́т",
+    "de": "der Wagenheber"
+   },
+   "ziel-u-vedro": {
+    "ru": "ведро́",
+    "de": "der Eimer"
+   },
+   "ziel-u-gubka": {
+    "ru": "гу́бка",
+    "de": "der Schwamm"
+   },
+   "ziel-u-lestnitsa": {
+    "ru": "ле́стница",
+    "de": "die Leiter"
+   },
+   "ziel-u-kanistra": {
+    "ru": "кани́стра",
+    "de": "der Benzinkanister"
+   },
+   "ziel-u-maslyonka": {
+    "ru": "маслёнка",
+    "de": "die Ölkanne"
+   },
+   "ziel-u-tryapka": {
+    "ru": "тря́пка",
+    "de": "der Lappen"
+   },
+   "ziel-u-otvertka": {
+    "ru": "отвёртка",
+    "de": "der Schraubendreher"
+   },
+   "ziel-u-sanki": {
+    "ru": "са́нки",
+    "de": "der Schlitten"
+   },
+   "ziel-u-ognetushitel": {
+    "ru": "огнетуши́тель",
+    "de": "der Feuerlöscher"
+   }
+  },
+  "zadaniya": {
+   "titel": "In der Werkstatt helfen",
+   "text": "Andrej braucht deine Hilfe beim Schrauben. Hör zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "garazh01",
+     "ru": "Дай мне молото́к. Я хочу́ заби́ть гвоздь.",
+     "de": "Gib mir den Hammer. Ich will einen Nagel einschlagen.",
+     "ziel": "ziel-u-molotok",
+     "hinweis": "Er liegt auf der Werkbank oder hängt an der Lochwand.",
+     "falsch": {
+      "ziel-u-klyuch": "Das ist der Schraubenschlüssel: Damit dreht man, man schlägt nicht."
+     },
+     "danach": {
+      "ru": "Спаси́бо! Бах – и гото́во.",
+      "de": "Danke! Peng – und fertig."
+     }
+    },
+    {
+     "id": "garazh02",
+     "ru": "Накача́й колесо́. Чем? Насо́сом!",
+     "de": "Pump das Rad auf. Womit? Mit der Pumpe!",
+     "ziel": "ziel-u-nasos",
+     "hinweis": "Sie steht im Hof neben dem Fahrrad.",
+     "falsch": {
+      "ziel-u-velosiped": "Das ist das Fahrrad. Gesucht ist das Gerät für die Luft."
+     },
+     "danach": {
+      "ru": "Тепе́рь колесо́ твёрдое.",
+      "de": "Jetzt ist das Rad hart."
+     }
+    },
+    {
+     "id": "garazh03",
+     "ru": "Подними́ маши́ну. Где домкра́т?",
+     "de": "Heb das Auto an. Wo ist der Wagenheber?",
+     "ziel": "ziel-u-domkrat",
+     "hinweis": "Rot, liegt am Boden vor dem Auto.",
+     "falsch": {
+      "ziel-u-mashina": "Das ist das Auto selbst. Gesucht ist das Werkzeug, mit dem man es anhebt."
+     },
+     "danach": {
+      "ru": "Отли́чно, маши́на подняла́сь.",
+      "de": "Prima, das Auto ist oben."
+     }
+    },
+    {
+     "id": "garazh04",
+     "ru": "Помо́й фа́ру гу́бкой.",
+     "de": "Wasch den Scheinwerfer mit dem Schwamm.",
+     "ziel": "ziel-u-gubka",
+     "hinweis": "гу́бкой – Instrumental, denn womit? Such den Schwamm am Eimer.",
+     "falsch": {
+      "ziel-u-tryapka": "Das ist der Lappen. Der Schwamm ist gelb und liegt am Eimer."
+     },
+     "danach": {
+      "ru": "Фа́ра блести́т!",
+      "de": "Der Scheinwerfer glänzt!"
+     }
+    },
+    {
+     "id": "garazh05",
+     "ru": "Открути́ га́йку. Мне ну́жен ключ.",
+     "de": "Dreh die Mutter los. Ich brauche den Schlüssel.",
+     "ziel": "ziel-u-klyuch",
+     "hinweis": "Er hängt an der Lochwand oder liegt auf der Werkbank.",
+     "falsch": {
+      "ziel-u-otvertka": "Das ist der Schraubendreher: Er dreht Schrauben, keine Muttern."
+     },
+     "danach": {
+      "ru": "Га́йка открути́лась.",
+      "de": "Die Mutter ist los."
+     }
+    },
+    {
+     "id": "garazh06",
+     "ru": "Принеси́ ведро́ с водо́й.",
+     "de": "Bring den Eimer mit Wasser.",
+     "ziel": "ziel-u-vedro",
+     "hinweis": "Er ist blau und steht im Hof.",
+     "falsch": {
+      "ziel-u-kanistra": "Im Kanister ist Benzin, kein Wasser."
+     },
+     "danach": {
+      "ru": "Вот спаси́бо!",
+      "de": "Na, vielen Dank!"
+     }
+    },
+    {
+     "id": "garazh07",
+     "ru": "Поста́вь ле́стницу к стене́.",
+     "de": "Stell die Leiter an die Wand.",
+     "ziel": "ziel-u-lestnitsa",
+     "hinweis": "ле́стницу – Akkusativ, denn was? Sie steht links hinten in der Garage.",
+     "falsch": {
+      "ziel-u-sanki": "Das ist der Schlitten an der Wand, keine Leiter."
+     },
+     "danach": {
+      "ru": "Осторо́жно на ле́стнице!",
+      "de": "Vorsicht auf der Leiter!"
+     }
+    },
+    {
+     "id": "garazh08",
+     "ru": "Зале́й бензи́н. Возьми́ кани́стру.",
+     "de": "Füll Benzin ein. Nimm den Kanister.",
+     "ziel": "ziel-u-kanistra",
+     "hinweis": "Er ist grün und steht an der linken Wand.",
+     "falsch": {
+      "ziel-u-maslyonka": "Das ist die Ölkanne. Gesucht ist, was Benzin enthält.",
+      "ziel-u-vedro": "Im Eimer ist Wasser zum Waschen."
+     },
+     "danach": {
+      "ru": "По́лный бак!",
+      "de": "Voller Tank!"
+     }
+    },
+    {
+     "id": "garazh09",
+     "ru": "Откро́й бага́жник.",
+     "de": "Öffne den Kofferraum.",
+     "ziel": "ziel-u-bagazhnik",
+     "hinweis": "Er ist hinten am Auto.",
+     "falsch": {
+      "ziel-u-kapot": "Das ist die Motorhaube: Sie ist vorn."
+     },
+     "danach": {
+      "ru": "Ой, там арбу́з!",
+      "de": "Oh, da ist eine Wassermelone!"
+     }
+    },
+    {
+     "id": "garazh10",
+     "ru": "Загляни́ под капо́т.",
+     "de": "Schau unter die Motorhaube.",
+     "ziel": "ziel-u-kapot",
+     "hinweis": "капо́т ist vorn am Auto.",
+     "falsch": {
+      "ziel-u-bagazhnik": "Das ist der Kofferraum: Er ist hinten."
+     },
+     "danach": {
+      "ru": "Мото́р чи́стый.",
+      "de": "Der Motor ist sauber."
+     }
+    },
+    {
+     "id": "garazh11",
+     "ru": "Возьми́ маслёнку и сма́жь цепь.",
+     "de": "Nimm die Ölkanne und öle die Kette.",
+     "ziel": "ziel-u-maslyonka",
+     "hinweis": "Sie steht rechts auf der Werkbank.",
+     "falsch": {
+      "ziel-u-kanistra": "Der Kanister ist für Benzin. Gesucht ist die kleine Ölkanne."
+     },
+     "danach": {
+      "ru": "Тепе́рь не скрипи́т.",
+      "de": "Jetzt quietscht nichts mehr."
+     }
+    },
+    {
+     "id": "garazh12",
+     "ru": "Ско́ро прие́дет па́па. Вы́три ру́ки!",
+     "de": "Papa kommt gleich. Wisch dir die Hände ab!",
+     "ziel": "ziel-u-tryapka",
+     "hinweis": "Der rote Lappen liegt auf der Werkbank.",
+     "falsch": {
+      "ziel-u-gubka": "Der Schwamm ist zum Waschen des Autos. Für die Hände nimmst du den Lappen."
+     },
+     "danach": {
+      "ru": "Ру́ки чи́стые.",
+      "de": "Die Hände sind sauber."
+     }
+    },
+    {
+     "id": "garazh13",
+     "ru": "Пожа́р! Чем туши́ть?",
+     "de": "Feuer! Womit löschen?",
+     "ziel": "ziel-u-ognetushitel",
+     "hinweis": "Er ist rot und hängt an der linken Wand.",
+     "falsch": {
+      "ziel-u-domkrat": "Der Wagenheber löscht kein Feuer."
+     },
+     "danach": {
+      "ru": "Споко́йно, э́то то́лько игра́.",
+      "de": "Keine Angst, es ist nur ein Spiel."
+     }
+    },
+    {
+     "id": "garazh14",
+     "ru": "Нажми́ на сигна́л. Где руль?",
+     "de": "Drück auf die Hupe. Wo ist das Lenkrad?",
+     "ziel": "ziel-u-rul",
+     "hinweis": "Er ist im Auto, hinter der offenen Tür.",
+     "falsch": {
+      "ziel-u-koleso": "Das ist ein Rad. руль ist das Lenkrad im Auto."
+     },
+     "danach": {
+      "ru": "Би-би́п! Все во дворе́ слы́шат.",
+      "de": "Tut-tut! Das hört man auf dem ganzen Hof."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "chem",
+   "titel": "Womit? Und: fertig?",
+   "zeichen": "🔧",
+   "art": "luecke",
+   "regel": "<p><b>Womit?</b> – das Werkzeug steht im <b>Instrumental</b>, ohne Präposition.</p><table><tr><th>Nominativ</th><th>Instrumental</th></tr><tr><td>молото́к</td><td><b>молотко́м</b></td></tr><tr><td>насо́с</td><td><b>насо́сом</b></td></tr><tr><td>гу́бка</td><td><b>гу́бкой</b></td></tr><tr><td>пила́</td><td><b>пило́й</b></td></tr></table><p><b>чини́ть</b> (gerade dabei, immer wieder) → <b>почини́ть</b> (fertig, mit Ergebnis). <b>мыть</b> → <b>помы́ть</b>.</p>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "Па́па забива́ет гвоздь …",
+     "de": "Papa schlägt den Nagel mit dem Hammer ein.",
+     "richtig": {
+      "text": "молотко́м",
+      "erkl": "молотко́м – Instrumental, denn womit? Endung -о́м, das о fällt aus.",
+      "de": "Papa schlägt den Nagel mit dem Hammer ein."
+     },
+     "falsch": [
+      {
+       "text": "молото́к",
+       "de": "der Hammer",
+       "hinweis": "Das ist der Nominativ. Womit? verlangt den Instrumental."
+      },
+      {
+       "text": "молотка́",
+       "de": "des Hammers",
+       "hinweis": "Das ist der Genitiv. Womit? verlangt den Instrumental."
+      }
+     ],
+     "blick": "molotok"
+    },
+    {
+     "text": "Ко́ля нака́чивает колесо́ …",
+     "de": "Kolja pumpt das Rad mit der Pumpe auf.",
+     "richtig": {
+      "text": "насо́сом",
+      "erkl": "насо́сом – Instrumental, denn womit? Endung -ом.",
+      "de": "Kolja pumpt das Rad mit der Pumpe auf."
+     },
+     "falsch": [
+      {
+       "text": "насо́с",
+       "de": "die Pumpe",
+       "hinweis": "Das ist der Nominativ. Womit? verlangt den Instrumental."
+      },
+      {
+       "text": "насо́са",
+       "de": "der Pumpe",
+       "hinweis": "Das ist der Genitiv. Womit? verlangt den Instrumental."
+      }
+     ],
+     "blick": "nasos"
+    },
+    {
+     "text": "Ма́ша мо́ет фа́ры …",
+     "de": "Mascha wäscht die Scheinwerfer mit dem Schwamm.",
+     "richtig": {
+      "text": "гу́бкой",
+      "erkl": "гу́бкой – Instrumental, denn womit? Endung -а → -ой.",
+      "de": "Mascha wäscht die Scheinwerfer mit dem Schwamm."
+     },
+     "falsch": [
+      {
+       "text": "гу́бка",
+       "de": "der Schwamm",
+       "hinweis": "Das ist der Nominativ. Womit? verlangt den Instrumental."
+      },
+      {
+       "text": "гу́бку",
+       "de": "den Schwamm",
+       "hinweis": "Das ist der Akkusativ. Die Scheinwerfer werden gewaschen, der Schwamm ist das Werkzeug."
+      }
+     ],
+     "blick": "gubka"
+    },
+    {
+     "text": "Дед пи́лит до́ску …",
+     "de": "Opa sägt das Brett mit der Säge.",
+     "richtig": {
+      "text": "пило́й",
+      "erkl": "пило́й – Instrumental, denn womit? Endung -а → -о́й.",
+      "de": "Opa sägt das Brett mit der Säge."
+     },
+     "falsch": [
+      {
+       "text": "пила́",
+       "de": "die Säge",
+       "hinweis": "Das ist der Nominativ. Womit? verlangt den Instrumental."
+      },
+      {
+       "text": "пилу́",
+       "de": "die Säge (Akk.)",
+       "hinweis": "Das ist der Akkusativ. Gesägt wird das Brett, die Säge ist das Werkzeug."
+      }
+     ],
+     "blick": "pila"
+    },
+    {
+     "text": "Па́па поднима́ет маши́ну …",
+     "de": "Papa hebt das Auto mit dem Wagenheber an.",
+     "richtig": {
+      "text": "домкра́том",
+      "erkl": "домкра́том – Instrumental, denn womit? Endung -ом.",
+      "de": "Papa hebt das Auto mit dem Wagenheber an."
+     },
+     "falsch": [
+      {
+       "text": "домкра́т",
+       "de": "der Wagenheber",
+       "hinweis": "Das ist der Nominativ. Womit? verlangt den Instrumental."
+      },
+      {
+       "text": "домкра́ту",
+       "de": "dem Wagenheber",
+       "hinweis": "Das ist der Dativ. Womit? verlangt den Instrumental."
+      }
+     ],
+     "blick": "domkrat"
+    },
+    {
+     "text": "Вчера́ Андре́й це́лый час … маши́ну, но не почини́л её.",
+     "de": "Gestern hat Andrej eine ganze Stunde am Auto repariert, es aber nicht fertig bekommen.",
+     "richtig": {
+      "text": "чини́л",
+      "erkl": "чини́л – unvollendet: Es geht um die Dauer (це́лый час), nicht um das Ergebnis.",
+      "de": "Gestern hat Andrej eine ganze Stunde am Auto repariert, es aber nicht fertig bekommen."
+     },
+     "falsch": [
+      {
+       "text": "почини́л",
+       "de": "hat (fertig) repariert",
+       "hinweis": "почини́л heißt „fertig repariert“. Der Satz sagt aber, dass es nicht geklappt hat."
+      },
+      {
+       "text": "почини́т",
+       "de": "wird reparieren",
+       "hinweis": "Das ist Zukunft. Der Satz spricht von gestern."
+      }
+     ]
+    },
+    {
+     "text": "Всё, гото́во! Я … маши́ну.",
+     "de": "Fertig! Ich habe das Auto gewaschen.",
+     "richtig": {
+      "text": "помы́л",
+      "erkl": "помы́л – vollendet: Die Arbeit ist getan, das Ergebnis ist da (гото́во).",
+      "de": "Fertig! Ich habe das Auto gewaschen."
+     },
+     "falsch": [
+      {
+       "text": "мыл",
+       "de": "habe gewaschen (war dabei)",
+       "hinweis": "мыл sagt nur, dass du dabei warst. гото́во verlangt das Ergebnis."
+      },
+      {
+       "text": "помо́ю",
+       "de": "werde waschen",
+       "hinweis": "Das ist Zukunft. гото́во zeigt: Es ist schon geschehen."
+      }
+     ]
+    },
+    {
+     "text": "Ка́ждую суббо́ту па́па … маши́ну.",
+     "de": "Jeden Samstag wäscht Papa das Auto.",
+     "richtig": {
+      "text": "мо́ет",
+      "erkl": "мо́ет – unvollendet: etwas wiederholt sich (ка́ждую суббо́ту).",
+      "de": "Jeden Samstag wäscht Papa das Auto."
+     },
+     "falsch": [
+      {
+       "text": "помы́л",
+       "de": "hat (einmal) gewaschen",
+       "hinweis": "Bei ка́ждую суббо́ту wiederholt es sich: dafür nimmt man den unvollendeten Aspekt."
+      },
+      {
+       "text": "помо́ет",
+       "de": "wird (einmal) waschen",
+       "hinweis": "помо́ет ist einmalige Zukunft. Hier geht es um jede Woche."
+      }
+     ]
+    },
+    {
+     "text": "Ско́лько раз ты уже́ … э́тот велосипе́д?",
+     "de": "Wie oft hast du dieses Fahrrad schon repariert?",
+     "richtig": {
+      "text": "чини́л",
+      "erkl": "чини́л – unvollendet: Gefragt ist, wie oft etwas geschehen ist.",
+      "de": "Wie oft hast du dieses Fahrrad schon repariert?"
+     },
+     "falsch": [
+      {
+       "text": "почини́т",
+       "de": "wird reparieren (er, sie)",
+       "hinweis": "Die Frage ist nach der Vergangenheit, und zu ты passt почини́т nicht."
+      },
+      {
+       "text": "чи́нишь",
+       "de": "reparierst",
+       "hinweis": "уже́ fragt hier nach früher: Vergangenheit чини́л."
+      }
+     ]
+    },
+    {
+     "text": "Подожди́ мину́тку, я сейча́с … насо́с.",
+     "de": "Warte einen Moment, ich hole gleich die Pumpe.",
+     "richtig": {
+      "text": "принесу́",
+      "erkl": "принесу́ – vollendet: eine einzelne Handlung, die gleich fertig ist.",
+      "de": "Warte einen Moment, ich hole gleich die Pumpe."
+     },
+     "falsch": [
+      {
+       "text": "приношу́",
+       "de": "bringe (immer wieder)",
+       "hinweis": "приношу́ ist unvollendet: für etwas Wiederholtes. Gemeint ist ein einziges Mal."
+      },
+      {
+       "text": "принёс",
+       "de": "habe gebracht",
+       "hinweis": "Das ist Vergangenheit. сейча́с zeigt: Es kommt noch."
+      }
+     ],
+     "blick": "nasos"
+    }
+   ]
+  },
+  {
+   "id": "bau",
+   "titel": "Sätze aus der Werkstatt",
+   "zeichen": "🧩",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p>Lege den Satz aus den Wörtern. Das Werkzeug steht im <b>Instrumental</b>, der Gegenstand, an dem man arbeitet, im <b>Akkusativ</b>: Па́па забива́ет гвоздь молотко́м.</p>",
+   "aufgaben": [
+    {
+     "ru": "Па́па чи́нит маши́ну.",
+     "de": "Papa repariert das Auto.",
+     "dazu": [
+      "маши́на"
+     ],
+     "auch": [
+      "Маши́ну чи́нит па́па."
+     ],
+     "erkl": "маши́ну – Akkusativ, denn was repariert er? Endung -а → -у."
+    },
+    {
+     "ru": "Ко́ля мо́ет колесо́ гу́бкой.",
+     "de": "Kolja wäscht das Rad mit dem Schwamm.",
+     "dazu": [
+      "гу́бка"
+     ],
+     "namen": [
+      "Ко́ля"
+     ],
+     "auch": [
+      "Ко́ля гу́бкой мо́ет колесо́.",
+      "Колесо́ Ко́ля мо́ет гу́бкой."
+     ],
+     "erkl": "гу́бкой – Instrumental, denn womit? Endung -а → -ой."
+    },
+    {
+     "ru": "Мы почини́ли велосипе́д.",
+     "de": "Wir haben das Fahrrad repariert (und es ist fertig).",
+     "dazu": [
+      "чини́ли"
+     ],
+     "auch": [
+      "Велосипе́д мы почини́ли."
+     ],
+     "erkl": "почини́ли – vollendet: die Reparatur ist fertig."
+    },
+    {
+     "ru": "Инструме́нты вися́т на стене́.",
+     "de": "Das Werkzeug hängt an der Wand.",
+     "dazu": [
+      "сте́ну"
+     ],
+     "auch": [
+      "На стене́ вися́т инструме́нты."
+     ],
+     "erkl": "на стене́ – Präpositiv, denn wo? Endung -а → -е."
+    },
+    {
+     "ru": "Чемода́н лежи́т в бага́жнике.",
+     "de": "Der Koffer liegt im Kofferraum.",
+     "dazu": [
+      "бага́жник"
+     ],
+     "auch": [
+      "В бага́жнике лежи́т чемода́н.",
+      "Чемода́н в бага́жнике лежи́т."
+     ],
+     "erkl": "в бага́жнике – Präpositiv, denn wo? Endung -е."
+    },
+    {
+     "ru": "Ма́ша берёт ведро́ и гу́бку.",
+     "de": "Mascha nimmt den Eimer und den Schwamm.",
+     "dazu": [
+      "гу́бкой"
+     ],
+     "namen": [
+      "Ма́ша"
+     ],
+     "auch": [
+      "Ма́ша берёт гу́бку и ведро́."
+     ],
+     "erkl": "гу́бку – Akkusativ, denn was nimmt sie? Endung -а → -у. ведро́ bleibt im Akkusativ unverändert."
+    },
+    {
+     "ru": "Дай мне, пожа́луйста, ключ.",
+     "de": "Gib mir bitte den Schlüssel.",
+     "dazu": [
+      "ключо́м"
+     ],
+     "auch": [
+      "Пожа́луйста, дай мне ключ.",
+      "Дай мне ключ, пожа́луйста."
+     ],
+     "erkl": "ключ – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ. мне – Dativ, denn wem?"
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Werkzeug und Tätigkeit",
+   "zeichen": "🛠️",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Viele russische Verben haben ein <b>Paar</b>: unvollendet (ich bin dabei) und vollendet (es ist fertig). Oft kommt beim vollendeten eine <b>Vorsilbe</b> dazu: мыть – <b>по</b>мы́ть, чини́ть – <b>по</b>чини́ть.</p>",
+   "aufgaben": [
+    {
+     "titel": "Was macht man damit?",
+     "paare": [
+      [
+       "молото́к",
+       "Nägel einschlagen"
+      ],
+      [
+       "пила́",
+       "sägen"
+      ],
+      [
+       "насо́с",
+       "aufpumpen"
+      ],
+      [
+       "гу́бка",
+       "abwaschen"
+      ],
+      [
+       "домкра́т",
+       "anheben"
+      ]
+     ]
+    },
+    {
+     "titel": "Fertig! (vollendet)",
+     "paare": [
+      [
+       "помы́ть",
+       "waschen und fertig sein"
+      ],
+      [
+       "почини́ть",
+       "reparieren und fertig sein"
+      ],
+      [
+       "накача́ть",
+       "aufpumpen"
+      ],
+      [
+       "открути́ть",
+       "losdrehen"
+      ],
+      [
+       "поста́вить",
+       "hinstellen"
+      ]
+     ]
+    },
+    {
+     "titel": "Autoteile",
+     "paare": [
+      [
+       "колесо́",
+       "das Rad"
+      ],
+      [
+       "руль",
+       "das Lenkrad"
+      ],
+      [
+       "фа́ра",
+       "der Scheinwerfer"
+      ],
+      [
+       "капо́т",
+       "die Haube"
+      ],
+      [
+       "бага́жник",
+       "der Kofferraum"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "avto": {
+  "titel": "Пое́хали на запра́вку!",
+  "titel_de": "Mit dem Auto zur Tankstelle",
+  "knopf": {
+   "ru": "Пое́хали!",
+   "de": "Los geht’s!"
+  },
+  "text": "Du sitzt am Steuer. Hör gut zu: Andrej und das Navi sagen, was zu tun ist. Im Auto und draußen kannst du alles antippen.",
+  "landschaft": "stadt",
+  "wagen": "auto",
+  "start": "garage",
+  "wer": {
+   "papa": [
+    "Андре́й",
+    "Andrej, Beifahrer"
+   ],
+   "navi": [
+    "Навига́тор",
+    "Navigationsgerät"
+   ],
+   "mama": [
+    "Ве́ра",
+    "Wera"
+   ]
+  },
+  "worte": {
+   "rul": [
+    "руль",
+    "das Lenkrad",
+    "Держи́ руль обе́ими рука́ми.",
+    "Halte das Lenkrad mit beiden Händen."
+   ],
+   "remen": [
+    "реме́нь",
+    "der Sicherheitsgurt",
+    "Пристегни́ реме́нь.",
+    "Schnall den Gurt an."
+   ],
+   "klyuch": [
+    "ключ",
+    "der Zündschlüssel",
+    "Поверни́ ключ.",
+    "Dreh den Schlüssel."
+   ],
+   "gaz": [
+    "газ",
+    "das Gaspedal",
+    "Нажми́ на газ.",
+    "Gib Gas."
+   ],
+   "tormoz": [
+    "то́рмоз",
+    "die Bremse",
+    "Нажми́ на то́рмоз.",
+    "Tritt auf die Bremse."
+   ],
+   "zerkalo": [
+    "зе́ркало",
+    "der Spiegel",
+    "Посмотри́ в зе́ркало.",
+    "Schau in den Spiegel."
+   ],
+   "pribory": [
+    "прибо́ры",
+    "die Anzeigen am Armaturenbrett",
+    "Прибо́ры пока́зывают ско́рость.",
+    "Die Anzeigen zeigen die Geschwindigkeit."
+   ],
+   "navigator": [
+    "навига́тор",
+    "das Navi",
+    "Навига́тор пока́зывает доро́гу.",
+    "Das Navi zeigt den Weg."
+   ],
+   "steklo": [
+    "лобово́е стекло́",
+    "die Windschutzscheibe",
+    "Лобово́е стекло́ чи́стое.",
+    "Die Windschutzscheibe ist sauber."
+   ],
+   "panel": [
+    "прибо́рная пане́ль",
+    "das Armaturenbrett",
+    "На прибо́рной пане́ли гори́т ла́мпочка.",
+    "Am Armaturenbrett leuchtet ein Lämpchen."
+   ],
+   "doroga": [
+    "доро́га",
+    "die Straße",
+    "Доро́га пряма́я и широ́кая.",
+    "Die Straße ist gerade und breit."
+   ],
+   "nebo": [
+    "не́бо",
+    "der Himmel",
+    "Не́бо голубо́е.",
+    "Der Himmel ist blau."
+   ],
+   "oblako": [
+    "о́блако",
+    "die Wolke",
+    "На не́бе бе́лое о́блако.",
+    "Am Himmel ist eine weiße Wolke."
+   ],
+   "trava": [
+    "трава́",
+    "das Gras",
+    "Трава́ зелёная.",
+    "Das Gras ist grün."
+   ],
+   "dom": [
+    "дом",
+    "das Haus",
+    "Сле́ва стои́т высо́кий дом.",
+    "Links steht ein hohes Haus."
+   ],
+   "derevo": [
+    "де́рево",
+    "der Baum",
+    "У доро́ги расту́т дере́вья.",
+    "An der Straße wachsen Bäume."
+   ],
+   "fonar": [
+    "фона́рь",
+    "die Straßenlaterne",
+    "Фона́рь стои́т у доро́ги.",
+    "Die Laterne steht an der Straße."
+   ],
+   "ostanovka": [
+    "остано́вка",
+    "die Haltestelle",
+    "Лю́ди ждут на остано́вке.",
+    "Die Leute warten an der Haltestelle."
+   ],
+   "mashina": [
+    "маши́на",
+    "das Auto",
+    "Навстре́чу е́дет маши́на.",
+    "Ein Auto kommt entgegen."
+   ],
+   "svetofor": [
+    "светофо́р",
+    "die Ampel",
+    "На светофо́ре кра́сный свет.",
+    "Die Ampel ist rot."
+   ],
+   "znak60": [
+    "знак «шестьдеся́т»",
+    "das Schild „60“",
+    "Э́тот знак ограни́чивает ско́рость.",
+    "Dieses Schild begrenzt die Geschwindigkeit."
+   ],
+   "perekhod": [
+    "пешехо́дный перехо́д",
+    "der Zebrastreifen",
+    "Пе́ред перехо́дом на́до тормози́ть.",
+    "Vor dem Zebrastreifen muss man bremsen."
+   ],
+   "peshekhod": [
+    "пешехо́д",
+    "der Fußgänger",
+    "Пешехо́д перехо́дит доро́гу.",
+    "Ein Fußgänger überquert die Straße."
+   ],
+   "zapravka": [
+    "запра́вка",
+    "die Tankstelle",
+    "Спра́ва запра́вка.",
+    "Rechts ist eine Tankstelle."
+   ],
+   "garazh": [
+    "гара́ж",
+    "die Garage",
+    "Маши́на стои́т в гараже́.",
+    "Das Auto steht in der Garage."
+   ],
+   "vorota": [
+    "воро́та",
+    "das Tor",
+    "Воро́та открыва́ются.",
+    "Das Tor geht auf."
+   ],
+   "tserkov": [
+    "це́рковь",
+    "die Kirche",
+    "У це́ркви поверни́те нале́во.",
+    "Biegen Sie an der Kirche links ab."
+   ],
+   "kiosk": [
+    "кио́ск",
+    "der Kiosk",
+    "По́сле кио́ска поверни́те напра́во.",
+    "Biegen Sie nach dem Kiosk rechts ab."
+   ],
+   "gruzovik": [
+    "грузови́к",
+    "der Lastwagen",
+    "Впереди́ е́дет грузови́к.",
+    "Vor uns fährt ein Lastwagen."
+   ],
+   "passazhir": [
+    "пассажи́р",
+    "der Fahrgast",
+    "Пассажи́р ждёт авто́бус.",
+    "Ein Fahrgast wartet auf den Bus."
+   ],
+   "ventilyatsiya": [
+    "вентиля́ция",
+    "die Lüftung",
+    "Вентиля́ция ду́ет тёплым во́здухом.",
+    "Die Lüftung bläst warme Luft."
+   ],
+   "ruchka": [
+    "ру́чка две́ри",
+    "der Türgriff",
+    "Не тро́гай ру́чку две́ри на ходу́.",
+    "Fass während der Fahrt den Türgriff nicht an."
+   ],
+   "talisman": [
+    "талисма́н",
+    "der Glücksbringer",
+    "На зе́ркале виси́т талисма́н.",
+    "Am Spiegel hängt ein Glücksbringer."
+   ],
+   "perekryostok": [
+    "перекрёсток",
+    "die Kreuzung",
+    "На перекрёстке поверни́ напра́во.",
+    "Bieg an der Kreuzung rechts ab."
+   ]
+  },
+  "schritte": [
+   {
+    "art": "sage",
+    "wer": "papa",
+    "ru": "Бензи́на почти́ нет. Пое́дем на запра́вку!",
+    "de": "Es ist fast kein Benzin mehr da. Fahren wir zur Tankstelle!",
+    "m": 0
+   },
+   {
+    "art": "tat",
+    "wer": "papa",
+    "ru": "Сядь за руль.",
+    "de": "Setz dich ans Steuer.",
+    "ziel": "rul",
+    "hinweis": "руль ist das Lenkrad – сесть за руль = sich ans Steuer setzen.",
+    "m": 0
+   },
+   {
+    "art": "tat",
+    "wer": "papa",
+    "ru": "Пристегни́сь!",
+    "de": "Schnall dich an!",
+    "ziel": "remen",
+    "hinweis": "пристегну́ться = sich anschnallen. Tippe auf den Gurt.",
+    "m": 0
+   },
+   {
+    "art": "tat",
+    "wer": "papa",
+    "ru": "Заведи́ мото́р.",
+    "de": "Lass den Motor an.",
+    "ziel": "klyuch",
+    "hinweis": "завести́ мото́р = den Motor anlassen – das macht man mit dem Schlüssel.",
+    "m": 0
+   },
+   {
+    "art": "tat",
+    "wer": "papa",
+    "ru": "Выезжа́й из гаража́.",
+    "de": "Fahr aus der Garage.",
+    "ziel": "gaz",
+    "hinweis": "выезжа́ть = hinausfahren. Zum Fahren braucht man das Gas.",
+    "m": 0,
+    "tor": true
+   },
+   {
+    "art": "frage",
+    "wer": "papa",
+    "ru": "Куда́ мы пое́дем?",
+    "de": "Wohin fahren wir?",
+    "m": 0,
+    "antworten": [
+     {
+      "ru": "На запра́вку.",
+      "de": "Zur Tankstelle.",
+      "ok": true,
+      "hinweis": ""
+     },
+     {
+      "ru": "На запра́вке.",
+      "de": "An der Tankstelle.",
+      "ok": false,
+      "hinweis": "на запра́вке ist Präpositiv und antwortet auf «где?» (wo). «Куда́?» (wohin) verlangt den Akkusativ: на запра́вку."
+     },
+     {
+      "ru": "В гара́ж.",
+      "de": "In die Garage.",
+      "ok": false,
+      "hinweis": "Aus der Garage sind wir gerade herausgefahren. Hör noch einmal, warum wir losfahren."
+     }
+    ]
+   },
+   {
+    "art": "wahl",
+    "wer": "navi",
+    "ru": "Тепе́рь поверни́те напра́во.",
+    "de": "Biegen Sie jetzt rechts ab.",
+    "richtung": "rechts",
+    "m": 60
+   },
+   {
+    "art": "tat",
+    "wer": "papa",
+    "ru": "Кра́сный свет! Стой!",
+    "de": "Rot! Halt!",
+    "ziel": "tormoz",
+    "hinweis": "стой = bleib stehen. Zum Anhalten braucht man die Bremse.",
+    "m": 90,
+    "ampel": "rot"
+   },
+   {
+    "art": "tat",
+    "wer": "papa",
+    "ru": "Зелёный! Поезжа́й.",
+    "de": "Grün! Fahr los.",
+    "ziel": "gaz",
+    "hinweis": "поезжа́й = fahr! Dafür braucht man das Gas.",
+    "m": 0,
+    "ampel": "gruen"
+   },
+   {
+    "art": "wahl",
+    "wer": "navi",
+    "ru": "У це́ркви поверни́те нале́во.",
+    "de": "Biegen Sie an der Kirche links ab.",
+    "richtung": "links",
+    "m": 70,
+    "merkmal": "tserkov"
+   },
+   {
+    "art": "tat",
+    "wer": "papa",
+    "ru": "Впереди́ пешехо́дный перехо́д. Тормози́!",
+    "de": "Vor uns ist ein Zebrastreifen. Brems!",
+    "ziel": "tormoz",
+    "hinweis": "тормози́ = bremse! – von то́рмоз, die Bremse.",
+    "m": 80,
+    "leute": true
+   },
+   {
+    "art": "tat",
+    "wer": "papa",
+    "ru": "Лю́ди прошли́. Мо́жно е́хать.",
+    "de": "Die Leute sind vorbei. Du kannst fahren.",
+    "ziel": "gaz",
+    "hinweis": "мо́жно е́хать = man kann fahren. Dafür braucht man das Gas.",
+    "m": 0
+   },
+   {
+    "art": "wahl",
+    "wer": "navi",
+    "ru": "Поезжа́йте пря́мо.",
+    "de": "Fahren Sie geradeaus.",
+    "richtung": "gerade",
+    "m": 60
+   },
+   {
+    "art": "frage",
+    "wer": "papa",
+    "ru": "Ви́дишь знак? С како́й ско́ростью мо́жно е́хать?",
+    "de": "Siehst du das Schild? Wie schnell darf man fahren?",
+    "m": 55,
+    "antworten": [
+     {
+      "ru": "Шестьдеся́т киломе́тров в час.",
+      "de": "Sechzig Kilometer pro Stunde.",
+      "ok": true,
+      "hinweis": ""
+     },
+     {
+      "ru": "Шестна́дцать киломе́тров в час.",
+      "de": "Sechzehn Kilometer pro Stunde.",
+      "ok": false,
+      "hinweis": "шестна́дцать ist 16. Auf dem Schild steht 60 – шестьдеся́т."
+     },
+     {
+      "ru": "Семьдеся́т киломе́тров в час.",
+      "de": "Siebzig Kilometer pro Stunde.",
+      "ok": false,
+      "hinweis": "семьдеся́т ist 70. Auf dem Schild steht 60 – шестьдеся́т."
+     }
+    ]
+   },
+   {
+    "art": "frage",
+    "wer": "papa",
+    "ru": "Где запра́вка? Ты её ви́дишь?",
+    "de": "Wo ist die Tankstelle? Siehst du sie?",
+    "m": 60,
+    "antworten": [
+     {
+      "ru": "Вон там, спра́ва.",
+      "de": "Da drüben, rechts.",
+      "ok": true,
+      "hinweis": ""
+     },
+     {
+      "ru": "Вон там, сле́ва.",
+      "de": "Da drüben, links.",
+      "ok": false,
+      "hinweis": "сле́ва = links. Schau auf die andere Seite."
+     },
+     {
+      "ru": "Она́ сза́ди.",
+      "de": "Sie ist hinter uns.",
+      "ok": false,
+      "hinweis": "сза́ди = hinten. Die Tankstelle liegt noch vor uns."
+     }
+    ],
+    "sicht": "zapravka"
+   },
+   {
+    "art": "wahl",
+    "wer": "navi",
+    "ru": "Поверни́те напра́во и заезжа́йте на запра́вку.",
+    "de": "Biegen Sie rechts ab und fahren Sie auf die Tankstelle.",
+    "richtung": "rechts",
+    "m": 20
+   },
+   {
+    "art": "ankunft",
+    "wer": "navi",
+    "ru": "Вы прие́хали. Мы на запра́вке!",
+    "de": "Sie haben Ihr Ziel erreicht. Wir sind an der Tankstelle!",
+    "m": 25,
+    "am": "am_ziel_tanke"
+   }
+  ],
+  "dinge": [
+   {
+    "typ": "kreuzung",
+    "s": 73,
+    "seite": 0
+   },
+   {
+    "typ": "svetofor",
+    "s": 177,
+    "seite": 1
+   },
+   {
+    "typ": "kreuzung",
+    "s": 249,
+    "seite": 0
+   },
+   {
+    "typ": "tserkov",
+    "s": 259,
+    "seite": -1
+   },
+   {
+    "typ": "perekhod",
+    "s": 342,
+    "seite": 0
+   },
+   {
+    "typ": "znak60",
+    "s": 479,
+    "seite": 1
+   },
+   {
+    "typ": "zapravka",
+    "s": 571,
+    "seite": 1
+   },
+   {
+    "typ": "kreuzung",
+    "s": 556,
+    "seite": 0
+   },
+   {
+    "typ": "am_ziel_tanke",
+    "s": 593,
+    "seite": 0
+   }
+  ],
+  "ziel": {
+   "modul": "zapravka",
+   "knopf": {
+    "ru": "Вы́йти из маши́ны",
+    "de": "Aussteigen"
+   },
+   "satz": "Я выхожу́ из маши́ны.",
+   "satz_de": "Ich steige aus dem Auto."
+  }
+ }
+}

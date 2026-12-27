@@ -15,12 +15,19 @@
     <link rel="stylesheet" href="/static/bausteine/zdorovye.css">
     <link rel="stylesheet" href="/static/bausteine/kasus.css">
     <link rel="stylesheet" href="/static/bausteine/metro.css">
+    <link rel="stylesheet" href="/static/bausteine/poezdka.css">
+    <link rel="stylesheet" href="/static/bausteine/avto.css">
+    <link rel="stylesheet" href="/static/bausteine/geschichte.css">
 </head>
 <body data-ansicht="stadt">
 
 <header class="kopf">
     <button class="logo" id="logo" title="Zur Stadt">Город</button>
     <button class="zur-karte" id="zur-karte" hidden>🗺️ Zur Karte</button>
+    <div class="direkt">
+        <button class="zur-karte" id="direkt-knopf" aria-expanded="false" aria-controls="direkt-liste" title="Ohne Zug- und Autofahrt an ferne Orte">⏩ Direkt hin</button>
+        <div class="direkt-liste" id="direkt-liste" hidden></div>
+    </div>
     <div class="kopf-rechts">
         <span class="kopf-geld" title="Bargeld in deiner Geldbörse"><span class="geld-zeichen">₽</span><span id="geld-betrag">–</span></span>
         <span class="kopf-geld" title="Guthaben auf deiner Bankkarte"><span class="karten-zeichen"></span><span id="konto-betrag">–</span></span>
@@ -62,6 +69,8 @@
 <script src="/static/bausteine/wege.js"></script>
 <script src="/static/bausteine/kasus.js"></script>
 <script src="/static/bausteine/durchsage.js"></script>
+<script src="/static/bausteine/poezdka.js"></script>
+<script src="/static/bausteine/avto.js"></script>
 <script src="/static/bausteine/naryad.js"></script>
 <script src="/static/bausteine/auftrag.js"></script>
 <script src="/static/bausteine/kino.js"></script>
@@ -71,5 +80,10 @@
 <script src="/static/bausteine/vkus.js"></script>
 <script src="/static/bausteine/zdorovye.js"></script>
 <script src="/static/bausteine/metro.js"></script>
+<script src="/static/bausteine/geschichte.js"></script>
+<script src="/static/bausteine/uebung.js"></script>
+<link rel="stylesheet" href="/static/bausteine/dopros.css">
+<script src="/static/bausteine/dopros.js"></script>
+<script src="/static/bausteine/versuch.js"></script>
 </body>
 </html>

@@ -1,0 +1,33 @@
+{
+  "titel": {
+    "ru": "Поли́ция",
+    "de": "Die Polizeiwache"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в поли́цию.",
+  "satz_hin_de": "Ich gehe zur Polizei.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Phantombild und Fundbüro"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "👮",
+      "text": "Der Diensthabende spitzt die Bleistifte …"
+    }
+  },
+  "in_stadt": true,
+  "im_haus": false,
+  "nebenan": [],
+  "farbe": "#3f5f8a",
+  "breite": 250
+}

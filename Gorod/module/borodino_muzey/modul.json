@@ -1,0 +1,47 @@
+{
+  "titel": {
+    "ru": "Музе́й Бородина́",
+    "de": "Das Borodino-Museum"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в музе́й.",
+  "satz_hin_de": "Ich gehe ins Museum.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Rallye durchs Museum",
+    "istoriya": "Lektionen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🎖️",
+      "text": "Die Vitrinen werden poliert …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "borodino",
+      "zeichen": "🥁",
+      "ru": "На Бороди́нское по́ле",
+      "de": "Schlachtfeld von Borodino"
+    },
+    {
+      "id": "vokzal",
+      "zeichen": "🚉",
+      "ru": "На вокза́л",
+      "de": "zum Bahnhof"
+    }
+  ],
+  "farbe": "#8f4a44",
+  "breite": 250
+}

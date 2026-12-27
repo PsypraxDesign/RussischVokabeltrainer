@@ -1,0 +1,40 @@
+{
+  "titel": {
+    "ru": "Приёмный поко́й",
+    "de": "Die Notaufnahme"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я е́ду в приёмный поко́й.",
+  "satz_hin_de": "Ich fahre in die Notaufnahme.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Notruf und Hilfe"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🚑",
+      "text": "Die Trage wird bereitgestellt …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "poliklinika",
+      "zeichen": "🩺",
+      "ru": "В поликли́нику",
+      "de": "Anmeldung und Hausarzt"
+    }
+  ],
+  "farbe": "#3f8f7d",
+  "breite": 250
+}

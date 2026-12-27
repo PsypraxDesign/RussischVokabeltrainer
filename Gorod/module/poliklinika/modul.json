@@ -1,0 +1,46 @@
+{
+  "titel": {
+    "ru": "Поликли́ника",
+    "de": "Poliklinik"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в поликли́нику.",
+  "satz_hin_de": "Ich gehe in die Poliklinik.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Wo tut es weh?"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🩺",
+      "text": "Die Bahilen werden verteilt …"
+    }
+  },
+  "in_stadt": true,
+  "im_haus": false,
+  "nebenan": [
+    {
+      "id": "zubnoy",
+      "zeichen": "🦷",
+      "ru": "К зубно́му врачу́",
+      "de": "Zahnarzt"
+    },
+    {
+      "id": "neotlozhka",
+      "zeichen": "🚑",
+      "ru": "В приёмный поко́й",
+      "de": "Notaufnahme"
+    }
+  ],
+  "farbe": "#4f8f96",
+  "breite": 250
+}

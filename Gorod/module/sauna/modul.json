@@ -1,0 +1,58 @@
+{
+  "titel": {
+    "ru": "Са́уна",
+    "de": "Sauna"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в са́уну.",
+  "satz_hin_de": "Ich gehe in die Sauna.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Banja vorbereiten"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🧖",
+      "text": "Die Steine werden heiß …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "dom",
+      "zeichen": "🏠",
+      "ru": "В дом",
+      "de": "alle Zimmer"
+    },
+    {
+      "id": "podval",
+      "zeichen": "🫙",
+      "ru": "В подва́л",
+      "de": "Keller"
+    },
+    {
+      "id": "prikhozhaya",
+      "zeichen": "🧥",
+      "ru": "В прихо́жую",
+      "de": "Flur"
+    },
+    {
+      "id": "garazh",
+      "zeichen": "🚗",
+      "ru": "В гара́ж",
+      "de": "Garage und Hof"
+    }
+  ],
+  "farbe": "#b3702f",
+  "breite": 250
+}

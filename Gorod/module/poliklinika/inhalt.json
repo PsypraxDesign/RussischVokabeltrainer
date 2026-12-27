@@ -1,0 +1,2419 @@
+{
+ "entdecken_hinweis": "Du bist in der Poliklinik: vorne Anmeldung und Wartezimmer, rechts hinter der Tür das Sprechzimmer. Tippe alles an, auch die Körperteile auf der Schautafel.",
+ "woerter": [
+  {
+   "id": "registratura",
+   "ru": "регистрату́ра",
+   "de": "die Anmeldung",
+   "genus": "f",
+   "hotspot": "hs-registratura",
+   "satz": "Запиши́тесь в регистрату́ре.",
+   "satz_de": "Melden Sie sich an der Anmeldung an.",
+   "hinweis": "в регистрату́ре – Präpositiv, denn wo? Endung -а → -е. Запиши́тесь ist die Sie-Form: sich eintragen lassen."
+  },
+  {
+   "id": "polis",
+   "ru": "по́лис",
+   "de": "die Versichertenkarte",
+   "genus": "m",
+   "hotspot": "hs-polis",
+   "satz": "Покажи́те, пожа́луйста, по́лис.",
+   "satz_de": "Zeigen Sie bitte die Versichertenkarte.",
+   "hinweis": "по́лис – Akkusativ, denn was zeigen? Männlich und unbelebt: wie im Nominativ. Вollständig heißt er по́лис ОМС."
+  },
+  {
+   "id": "talon",
+   "ru": "тало́н",
+   "de": "der Terminzettel",
+   "genus": "m",
+   "hotspot": "hs-talon",
+   "satz": "Вот ваш тало́н на де́сять часо́в.",
+   "satz_de": "Hier ist Ihr Terminzettel für zehn Uhr.",
+   "hinweis": "на де́сять часо́в – Akkusativ, denn für wann? Nach де́сять steht der Genitiv Mehrzahl: часо́в."
+  },
+  {
+   "id": "medkarta",
+   "ru": "медици́нская ка́рта",
+   "de": "die Patientenakte",
+   "genus": "f",
+   "hotspot": "hs-medkarta",
+   "satz": "Медици́нская ка́рта лежи́т на сто́йке.",
+   "satz_de": "Die Patientenakte liegt auf dem Tresen.",
+   "hinweis": "на сто́йке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "vrach",
+   "ru": "врач",
+   "de": "die Ärztin",
+   "genus": "m",
+   "hotspot": "hs-vrach",
+   "satz": "Врач спра́шивает: «На что жа́луетесь?»",
+   "satz_de": "Die Ärztin fragt: „Was fehlt Ihnen?“",
+   "hinweis": "врач ist grammatisch männlich, auch für eine Frau. на что жа́луетесь – на + Akkusativ: worüber klagen Sie?"
+  },
+  {
+   "id": "kushetka",
+   "ru": "куше́тка",
+   "de": "die Untersuchungsliege",
+   "genus": "f",
+   "hotspot": "hs-kushetka",
+   "satz": "Ложи́тесь на куше́тку.",
+   "satz_de": "Legen Sie sich auf die Liege.",
+   "hinweis": "на куше́тку – Akkusativ, denn wohin? Endung -а → -у."
+  },
+  {
+   "id": "gradusnik",
+   "ru": "гра́дусник",
+   "de": "das Fieberthermometer",
+   "genus": "m",
+   "hotspot": "hs-gradusnik",
+   "satz": "Возьми́те гра́дусник.",
+   "satz_de": "Nehmen Sie das Fieberthermometer.",
+   "hinweis": "гра́дусник – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ. Von гра́дус – Grad."
+  },
+  {
+   "id": "tonometr",
+   "ru": "тоно́метр",
+   "de": "das Blutdruckmessgerät",
+   "genus": "m",
+   "hotspot": "hs-tonometr",
+   "satz": "Врач берёт тоно́метр.",
+   "satz_de": "Die Ärztin nimmt das Blutdruckmessgerät.",
+   "hinweis": "тоно́метр – Akkusativ, denn was nimmt sie? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "fonendoskop",
+   "ru": "фонендоско́п",
+   "de": "das Stethoskop",
+   "genus": "m",
+   "hotspot": "hs-fonendoskop",
+   "satz": "Врач слу́шает лёгкие фонендоско́пом.",
+   "satz_de": "Die Ärztin hört die Lunge mit dem Stethoskop ab.",
+   "hinweis": "фонендоско́пом – Instrumental, denn womit? Endung -ом."
+  },
+  {
+   "id": "retsept",
+   "ru": "реце́пт",
+   "de": "das Rezept",
+   "genus": "m",
+   "hotspot": "hs-retsept",
+   "satz": "С э́тим реце́птом иди́те в апте́ку.",
+   "satz_de": "Gehen Sie mit diesem Rezept in die Apotheke.",
+   "hinweis": "с э́тим реце́птом – Instrumental, denn с (mit) verlangt ihn. в апте́ку – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "bahily",
+   "ru": "бахи́лы",
+   "de": "die Überschuhe",
+   "genus": "pl",
+   "hotspot": "hs-bahily",
+   "satz": "Наде́ньте бахи́лы, пожа́луйста.",
+   "satz_de": "Ziehen Sie bitte Überschuhe an.",
+   "hinweis": "бахи́лы – Akkusativ Mehrzahl, denn was anziehen? In russischen Kliniken trägt man sie über den Straßenschuhen."
+  },
+  {
+   "id": "golova",
+   "ru": "голова́",
+   "de": "der Kopf",
+   "genus": "f",
+   "hotspot": "hs-golova",
+   "satz": "У меня́ боли́т голова́.",
+   "satz_de": "Ich habe Kopfschmerzen.",
+   "hinweis": "голова́ – Nominativ, denn was tut weh? Wörtlich: „Bei mir tut der Kopf weh“. у меня́ – Genitiv nach у."
+  },
+  {
+   "id": "gorlo",
+   "ru": "го́рло",
+   "de": "der Hals (Rachen)",
+   "genus": "n",
+   "hotspot": "hs-gorlo",
+   "satz": "У меня́ боли́т го́рло.",
+   "satz_de": "Ich habe Halsschmerzen.",
+   "hinweis": "го́рло – Nominativ, denn was tut weh? Sächlich, боли́т in der Einzahl."
+  },
+  {
+   "id": "spina",
+   "ru": "спина́",
+   "de": "der Rücken",
+   "genus": "f",
+   "hotspot": "hs-spina",
+   "satz": "У де́душки боли́т спина́.",
+   "satz_de": "Opa hat Rückenschmerzen.",
+   "hinweis": "У де́душки – Genitiv, denn у verlangt ihn. спина́ – Nominativ, denn was tut weh?"
+  },
+  {
+   "id": "zhivot",
+   "ru": "живо́т",
+   "de": "der Bauch",
+   "genus": "m",
+   "hotspot": "hs-zhivot",
+   "satz": "У ребёнка боли́т живо́т.",
+   "satz_de": "Das Kind hat Bauchschmerzen.",
+   "hinweis": "у ребёнка – Genitiv, denn у verlangt ihn: ребёнок → ребёнка (das о fällt aus). живо́т – Nominativ."
+  },
+  {
+   "id": "serdtse",
+   "ru": "се́рдце",
+   "de": "das Herz",
+   "genus": "n",
+   "hotspot": "hs-serdtse",
+   "satz": "Врач слу́шает се́рдце.",
+   "satz_de": "Die Ärztin hört das Herz ab.",
+   "hinweis": "се́рдце – Akkusativ, denn was hört sie ab? Sächlich: wie im Nominativ."
+  },
+  {
+   "id": "ruka",
+   "ru": "рука́",
+   "de": "der Arm (auch: die Hand)",
+   "genus": "f",
+   "hotspot": "hs-ruka",
+   "satz": "Дай мне ру́ку.",
+   "satz_de": "Gib mir die Hand.",
+   "hinweis": "ру́ку – Akkusativ, denn was? Endung -а → -у. Die Betonung springt nach vorn: ру́ку."
+  },
+  {
+   "id": "noga",
+   "ru": "нога́",
+   "de": "das Bein (auch: der Fuß)",
+   "genus": "f",
+   "hotspot": "hs-noga",
+   "satz": "У меня́ боли́т нога́.",
+   "satz_de": "Mein Bein tut weh.",
+   "hinweis": "нога́ – Nominativ, denn was tut weh? Mehrzahl: но́ги – боля́т."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "sheya",
+   "ru": "ше́я",
+   "de": "der Nacken (auch: der Hals außen)",
+   "genus": "f",
+   "satz": "Ше́я и спина́ боля́т от компью́тера.",
+   "satz_de": "Nacken und Rücken tun vom Computer weh.",
+   "hinweis": "боля́т – Mehrzahl, denn zwei Dinge tun weh. от компью́тера – Genitiv, denn от (vom) verlangt ihn."
+  },
+  {
+   "id": "plecho",
+   "ru": "плечо́",
+   "de": "die Schulter",
+   "genus": "n",
+   "satz": "У меня́ боли́т пра́вое плечо́.",
+   "satz_de": "Meine rechte Schulter tut weh.",
+   "hinweis": "пра́вое плечо́ – Nominativ, denn was tut weh? Sächlich: -ое."
+  },
+  {
+   "id": "grud",
+   "ru": "грудь",
+   "de": "die Brust",
+   "genus": "f",
+   "satz": "Врач слу́шает грудь и спи́ну.",
+   "satz_de": "Die Ärztin hört Brust und Rücken ab.",
+   "hinweis": "грудь, спи́ну – Akkusativ, denn was? грудь bleibt unverändert, спина́ → спи́ну."
+  },
+  {
+   "id": "koleno",
+   "ru": "коле́но",
+   "de": "das Knie",
+   "genus": "n",
+   "satz": "Я уда́рился коле́ном.",
+   "satz_de": "Ich habe mir das Knie gestoßen.",
+   "hinweis": "коле́ном – Instrumental, denn womit gestoßen? Endung -о → -ом. Mehrzahl: коле́ни."
+  },
+  {
+   "id": "stopa",
+   "ru": "стопа́",
+   "de": "der Fuß (unten)",
+   "genus": "f",
+   "satz": "Стопа́ боли́т по́сле прогу́лки.",
+   "satz_de": "Der Fuß tut nach dem Spaziergang weh.",
+   "hinweis": "по́сле прогу́лки – Genitiv, denn по́сле verlangt ihn. стопа́ ist der Fuß selbst; im Alltag sagt man oft нога́."
+  },
+  {
+   "id": "glaz",
+   "ru": "глаз",
+   "de": "das Auge",
+   "genus": "m",
+   "satz": "У меня́ кра́сный глаз.",
+   "satz_de": "Ich habe ein rotes Auge.",
+   "hinweis": "кра́сный глаз – Nominativ. Mehrzahl mit -а́: глаза́."
+  },
+  {
+   "id": "nos",
+   "ru": "нос",
+   "de": "die Nase",
+   "genus": "m",
+   "satz": "У ребёнка зало́жен нос.",
+   "satz_de": "Die Nase des Kindes ist verstopft.",
+   "hinweis": "у ребёнка – Genitiv, denn у verlangt ihn. зало́жен – Kurzform: ist zu."
+  },
+  {
+   "id": "ukho",
+   "ru": "у́хо",
+   "de": "das Ohr",
+   "genus": "n",
+   "satz": "Боли́т у́хо.",
+   "satz_de": "Das Ohr tut weh.",
+   "hinweis": "у́хо – Nominativ, denn was tut weh? Mehrzahl: у́ши."
+  },
+  {
+   "id": "rot",
+   "ru": "рот",
+   "de": "der Mund",
+   "genus": "m",
+   "satz": "Откро́йте рот и скажи́те «а-а»!",
+   "satz_de": "Machen Sie den Mund auf und sagen Sie „aah“!",
+   "hinweis": "рот – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ. Im Genitiv fällt das о aus: рта."
+  },
+  {
+   "id": "lokot",
+   "ru": "ло́коть",
+   "de": "der Ellbogen",
+   "genus": "m",
+   "satz": "Согни́те ру́ку в ло́кте.",
+   "satz_de": "Beugen Sie den Arm im Ellbogen.",
+   "hinweis": "в ло́кте – Präpositiv, denn wo? ло́коть ist männlich, das о fällt aus: ло́коть → ло́кте."
+  },
+  {
+   "id": "poyasnitsa",
+   "ru": "поясни́ца",
+   "de": "das Kreuz (unterer Rücken)",
+   "genus": "f",
+   "satz": "Боли́т поясни́ца.",
+   "satz_de": "Das Kreuz tut weh.",
+   "hinweis": "поясни́ца – Nominativ, denn was tut weh?"
+  },
+  {
+   "id": "registratorsha",
+   "ru": "регистра́тор",
+   "de": "die Frau an der Anmeldung",
+   "genus": "m",
+   "satz": "Регистра́тор даёт тало́н.",
+   "satz_de": "Die Frau an der Anmeldung gibt den Terminzettel aus.",
+   "hinweis": "тало́н – Akkusativ, denn was gibt sie? регистра́тор ist grammatisch männlich."
+  },
+  {
+   "id": "babushka",
+   "ru": "ба́бушка",
+   "de": "die ältere Dame",
+   "genus": "f",
+   "satz": "Ба́бушка давно́ ждёт.",
+   "satz_de": "Die ältere Dame wartet schon lange.",
+   "hinweis": "давно́ – schon lange. Im Russischen steht dabei die Gegenwart."
+  },
+  {
+   "id": "skameyka",
+   "ru": "скаме́йка",
+   "de": "die Bank",
+   "genus": "f",
+   "satz": "Сади́тесь на скаме́йку.",
+   "satz_de": "Setzen Sie sich auf die Bank.",
+   "hinweis": "на скаме́йку – Akkusativ, denn wohin? Endung -а → -у."
+  },
+  {
+   "id": "terminal",
+   "ru": "термина́л",
+   "de": "der Automat für die Nummern",
+   "genus": "m",
+   "satz": "Возьми́те тало́н в термина́ле.",
+   "satz_de": "Ziehen Sie den Terminzettel am Automaten.",
+   "hinweis": "в термина́ле – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "tablo",
+   "ru": "табло́",
+   "de": "die Anzeigetafel",
+   "genus": "n",
+   "satz": "На табло́ мой но́мер.",
+   "satz_de": "Auf der Anzeige steht meine Nummer.",
+   "hinweis": "на табло́ – Präpositiv; табло́ wird nicht gebeugt."
+  },
+  {
+   "id": "kompyuter",
+   "ru": "компью́тер",
+   "de": "der Computer",
+   "genus": "m",
+   "satz": "Врач пи́шет в компью́тере.",
+   "satz_de": "Die Ärztin schreibt am Computer.",
+   "hinweis": "в компью́тере – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "ruchka",
+   "ru": "ру́чка",
+   "de": "der Kugelschreiber",
+   "genus": "f",
+   "satz": "Напиши́те фами́лию ру́чкой.",
+   "satz_de": "Schreiben Sie den Nachnamen mit dem Kugelschreiber.",
+   "hinweis": "фами́лию – Akkusativ, denn was? ру́чкой – Instrumental, denn womit?"
+  },
+  {
+   "id": "pechat",
+   "ru": "печа́ть",
+   "de": "der Stempel",
+   "genus": "f",
+   "satz": "Без печа́ти спра́вка не де́йствует.",
+   "satz_de": "Ohne Stempel gilt die Bescheinigung nicht.",
+   "hinweis": "без печа́ти – Genitiv, denn без (ohne) verlangt ihn. Weiblich auf -ь."
+  },
+  {
+   "id": "bolnichnyy",
+   "ru": "больни́чный лист",
+   "de": "die Krankschreibung",
+   "genus": "m",
+   "satz": "Врач открыва́ет больни́чный.",
+   "satz_de": "Die Ärztin stellt eine Krankschreibung aus.",
+   "hinweis": "больни́чный – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ. Kurz sagt man nur больни́чный."
+  },
+  {
+   "id": "stellazh",
+   "ru": "стелла́ж",
+   "de": "das Aktenregal",
+   "genus": "m",
+   "satz": "Ка́рты стоя́т на стеллаже́.",
+   "satz_de": "Die Akten stehen im Regal.",
+   "hinweis": "на стеллаже́ – Präpositiv, denn wo? Betonung auf der Endung: стелла́ж → на стеллаже́."
+  },
+  {
+   "id": "kuler",
+   "ru": "ку́лер",
+   "de": "der Wasserspender",
+   "genus": "m",
+   "satz": "Воды́ мо́жно нали́ть из ку́лера.",
+   "satz_de": "Wasser kann man sich am Wasserspender holen.",
+   "hinweis": "воды́ – Genitiv, denn etwas Wasser. из ку́лера – Genitiv, denn из (aus) verlangt ihn."
+  },
+  {
+   "id": "stakanchik",
+   "ru": "стака́нчик",
+   "de": "der Pappbecher",
+   "genus": "m",
+   "satz": "Стака́нчик пусто́й.",
+   "satz_de": "Der Becher ist leer.",
+   "hinweis": "Verkleinerung von стака́н. пусто́й – männliches Adjektiv."
+  },
+  {
+   "id": "plakat",
+   "ru": "плака́т",
+   "de": "das Plakat",
+   "genus": "m",
+   "satz": "Плака́т про здоро́вье.",
+   "satz_de": "Ein Plakat über Gesundheit.",
+   "hinweis": "про + Akkusativ: über. здоро́вье ist sächlich und bleibt gleich."
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "satz": "Часы́ пока́зывают де́сять.",
+   "satz_de": "Die Uhr zeigt zehn.",
+   "hinweis": "часы́ gibt es nur in der Mehrzahl, deshalb пока́зывают."
+  },
+  {
+   "id": "veshalka",
+   "ru": "ве́шалка",
+   "de": "die Garderobe",
+   "genus": "f",
+   "satz": "Ку́ртка виси́т на ве́шалке.",
+   "satz_de": "Die Jacke hängt an der Garderobe.",
+   "hinweis": "на ве́шалке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "kurtka",
+   "ru": "ку́ртка",
+   "de": "die Jacke",
+   "genus": "f",
+   "satz": "Сними́те ку́ртку.",
+   "satz_de": "Ziehen Sie die Jacke aus.",
+   "hinweis": "ку́ртку – Akkusativ, denn was? Endung -а → -у."
+  },
+  {
+   "id": "urna",
+   "ru": "у́рна",
+   "de": "der Mülleimer",
+   "genus": "f",
+   "satz": "Ста́рые бахи́лы – в у́рну.",
+   "satz_de": "Die alten Überschuhe in den Eimer.",
+   "hinweis": "в у́рну – Akkusativ, denn wohin? Endung -а → -у."
+  },
+  {
+   "id": "tsvetok",
+   "ru": "цвето́к",
+   "de": "die Zimmerpflanze",
+   "genus": "m",
+   "satz": "Цвето́к стои́т в углу́.",
+   "satz_de": "Die Pflanze steht in der Ecke.",
+   "hinweis": "в углу́ – Präpositiv mit Sonderendung -у́: у́гол → в углу́."
+  },
+  {
+   "id": "ognetushitel",
+   "ru": "огнетуши́тель",
+   "de": "der Feuerlöscher",
+   "genus": "m",
+   "satz": "Огнетуши́тель виси́т на стене́.",
+   "satz_de": "Der Feuerlöscher hängt an der Wand.",
+   "hinweis": "на стене́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "stol",
+   "ru": "стол",
+   "de": "der Schreibtisch",
+   "genus": "m",
+   "satz": "Реце́пт лежи́т на столе́.",
+   "satz_de": "Das Rezept liegt auf dem Tisch.",
+   "hinweis": "на столе́ – Präpositiv, denn wo? Betonung auf der Endung."
+  },
+  {
+   "id": "stul",
+   "ru": "стул",
+   "de": "der Stuhl",
+   "genus": "m",
+   "satz": "Сади́тесь на стул.",
+   "satz_de": "Setzen Sie sich auf den Stuhl.",
+   "hinweis": "на стул – Akkusativ, denn wohin? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "vesy",
+   "ru": "весы́",
+   "de": "die Waage",
+   "genus": "pl",
+   "satz": "Вста́ньте на весы́.",
+   "satz_de": "Stellen Sie sich auf die Waage.",
+   "hinweis": "на весы́ – Akkusativ, denn wohin? весы́ gibt es nur in der Mehrzahl."
+  },
+  {
+   "id": "rostomer",
+   "ru": "ростоме́р",
+   "de": "die Messlatte für die Körpergröße",
+   "genus": "m",
+   "satz": "Вста́ньте под ростоме́р.",
+   "satz_de": "Stellen Sie sich unter die Messlatte.",
+   "hinweis": "под ростоме́р – Akkusativ, denn wohin? Von рост – Körpergröße."
+  },
+  {
+   "id": "shkaf",
+   "ru": "шкаф",
+   "de": "der Medizinschrank",
+   "genus": "m",
+   "satz": "Лека́рства стоя́т в шкафу́.",
+   "satz_de": "Die Medikamente stehen im Schrank.",
+   "hinweis": "в шкафу́ – Präpositiv, denn wo? Sonderendung -у́."
+  },
+  {
+   "id": "lekarstvo",
+   "ru": "лека́рство",
+   "de": "das Medikament",
+   "genus": "n",
+   "satz": "Принима́йте лека́рство по́сле еды́.",
+   "satz_de": "Nehmen Sie das Medikament nach dem Essen.",
+   "hinweis": "лека́рство – Akkusativ, denn was? по́сле еды́ – Genitiv, denn по́сле verlangt ihn."
+  },
+  {
+   "id": "rakovina",
+   "ru": "ра́ковина",
+   "de": "das Waschbecken",
+   "genus": "f",
+   "satz": "Врач мо́ет ру́ки над ра́ковиной.",
+   "satz_de": "Die Ärztin wäscht sich die Hände am Waschbecken.",
+   "hinweis": "над ра́ковиной – Instrumental, denn над (über) verlangt ihn."
+  },
+  {
+   "id": "mylo",
+   "ru": "мы́ло",
+   "de": "die Seife",
+   "genus": "n",
+   "satz": "Мы́ло стои́т у ра́ковины.",
+   "satz_de": "Die Seife steht am Waschbecken.",
+   "hinweis": "у ра́ковины – Genitiv, denn у (bei, an) verlangt ihn."
+  },
+  {
+   "id": "polotentse",
+   "ru": "полоте́нце",
+   "de": "das Handtuch",
+   "genus": "n",
+   "satz": "Ру́ки вытира́ют полоте́нцем.",
+   "satz_de": "Die Hände trocknet man mit dem Handtuch ab.",
+   "hinweis": "полоте́нцем – Instrumental, denn womit?"
+  },
+  {
+   "id": "zerkalo",
+   "ru": "зе́ркало",
+   "de": "der Spiegel",
+   "genus": "n",
+   "satz": "Зе́ркало виси́т над ра́ковиной.",
+   "satz_de": "Der Spiegel hängt über dem Waschbecken.",
+   "hinweis": "над ра́ковиной – Instrumental, denn над verlangt ihn."
+  },
+  {
+   "id": "shirma",
+   "ru": "ши́рма",
+   "de": "der Sichtschutz",
+   "genus": "f",
+   "satz": "Разде́ньтесь за ши́рмой.",
+   "satz_de": "Ziehen Sie sich hinter dem Sichtschutz aus.",
+   "hinweis": "за ши́рмой – Instrumental, denn wo? за + Instrumental: hinter."
+  },
+  {
+   "id": "khalat",
+   "ru": "хала́т",
+   "de": "der Arztkittel",
+   "genus": "m",
+   "satz": "Бе́лый хала́т виси́т у две́ри.",
+   "satz_de": "Ein weißer Kittel hängt an der Tür.",
+   "hinweis": "у две́ри – Genitiv, denn у verlangt ihn."
+  },
+  {
+   "id": "kalendar",
+   "ru": "календа́рь",
+   "de": "der Kalender",
+   "genus": "m",
+   "satz": "Запиши́те да́ту в календа́рь.",
+   "satz_de": "Tragen Sie das Datum in den Kalender ein.",
+   "hinweis": "да́ту – Akkusativ, denn was? в календа́рь – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка",
+   "de": "das Türschild",
+   "genus": "f",
+   "satz": "На табли́чке фами́лия врача́.",
+   "satz_de": "Auf dem Schild steht der Name der Ärztin.",
+   "hinweis": "на табли́чке – Präpositiv, denn wo? врача́ – Genitiv, denn wessen Name?"
+  },
+  {
+   "id": "kartina",
+   "ru": "карти́на",
+   "de": "das Bild",
+   "genus": "f",
+   "satz": "Карти́на с берёзами.",
+   "satz_de": "Ein Bild mit Birken.",
+   "hinweis": "с берёзами – Instrumental Mehrzahl, denn с (mit) verlangt ihn."
+  },
+  {
+   "id": "mishka",
+   "ru": "ми́шка",
+   "de": "der Teddybär",
+   "genus": "m",
+   "satz": "Ми́шка ждёт врача́ вме́сте с ма́льчиком.",
+   "satz_de": "Der Teddy wartet zusammen mit dem Jungen auf die Ärztin.",
+   "hinweis": "врача́ – Akkusativ, denn auf wen wartet er? Bei Personen sieht er aus wie der Genitiv: -а́. ми́шка endet auf -а, ist aber männlich."
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Fußboden",
+   "genus": "m",
+   "satz": "Пол чи́стый: ходи́те в бахи́лах.",
+   "satz_de": "Der Boden ist sauber: Gehen Sie in Überschuhen.",
+   "hinweis": "в бахи́лах – Präpositiv Mehrzahl, denn worin?"
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (oben)",
+   "genus": "m",
+   "satz": "На потолке́ ла́мпы.",
+   "satz_de": "An der Decke sind Lampen.",
+   "hinweis": "на потолке́ – Präpositiv, denn wo? Das о fällt aus: потоло́к → потолке́."
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "Плака́т виси́т на стене́.",
+   "satz_de": "Das Plakat hängt an der Wand.",
+   "hinweis": "на стене́ – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Пли́нтус бе́лый.",
+   "satz_de": "Die Fußleiste ist weiß.",
+   "hinweis": "männlich: бе́лый пли́нтус."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "Откро́йте, пожа́луйста, окно́.",
+   "satz_de": "Öffnen Sie bitte das Fenster.",
+   "hinweis": "окно́ – Akkusativ, denn was? Sächlich: wie im Nominativ."
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "На подоко́ннике стои́т цвето́к.",
+   "satz_de": "Auf der Fensterbank steht eine Pflanze.",
+   "hinweis": "на подоко́ннике – Präpositiv, denn wo?"
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Закро́йте дверь.",
+   "satz_de": "Schließen Sie die Tür.",
+   "hinweis": "дверь – Akkusativ, denn was? Weiblich auf -ь: unverändert."
+  },
+  {
+   "id": "batareya",
+   "ru": "батаре́я",
+   "de": "der Heizkörper",
+   "genus": "f",
+   "satz": "Зимо́й батаре́я горя́чая.",
+   "satz_de": "Im Winter ist der Heizkörper heiß.",
+   "hinweis": "зимо́й – Instrumental der Zeit: im Winter."
+  },
+  {
+   "id": "lyustra",
+   "ru": "свети́льник",
+   "de": "die Deckenlampe",
+   "genus": "m",
+   "satz": "Свети́льник гори́т весь день.",
+   "satz_de": "Die Lampe brennt den ganzen Tag.",
+   "hinweis": "весь день – Akkusativ der Dauer: wie lange?"
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель у две́ри.",
+   "satz_de": "Der Lichtschalter ist an der Tür.",
+   "hinweis": "у две́ри – Genitiv, denn у verlangt ihn."
+  },
+  {
+   "id": "rozetka",
+   "ru": "розе́тка",
+   "de": "die Steckdose",
+   "genus": "f",
+   "satz": "Розе́тка под столо́м.",
+   "satz_de": "Die Steckdose ist unter dem Tisch.",
+   "hinweis": "под столо́м – Instrumental, denn под (wo?) verlangt ihn."
+  }
+ ],
+ "raum": {
+  "start": {
+   "x": 4.45,
+   "z": -0.9,
+   "dreh": 0.62,
+   "neig": -0.1
+  },
+  "wegpunkte": [
+   [
+    5.1,
+    -1.7
+   ],
+   [
+    5.9,
+    -1.7
+   ]
+  ],
+  "orte": [
+   {
+    "x": 4.45,
+    "z": -0.9,
+    "dreh": 0.62,
+    "neig": -0.1,
+    "ru": "Вся поликли́ника",
+    "de": "alles"
+   },
+   {
+    "x": 2.0,
+    "z": -2.45,
+    "dreh": 0.1,
+    "neig": -0.1,
+    "ru": "Регистрату́ра",
+    "de": "Anmeldung"
+   },
+   {
+    "x": 3.1,
+    "z": -2.0,
+    "dreh": 1.7,
+    "neig": -0.15,
+    "ru": "Коридо́р",
+    "de": "Wartezimmer"
+   },
+   {
+    "x": 6.4,
+    "z": -1.6,
+    "dreh": -0.7,
+    "neig": -0.15,
+    "ru": "Кабине́т врача́",
+    "de": "Sprechzimmer"
+   },
+   {
+    "x": 6.7,
+    "z": -3.5,
+    "dreh": 0.02,
+    "neig": -0.1,
+    "ru": "Те́ло челове́ка",
+    "de": "Körpertafel"
+   }
+  ],
+  "spiegel": [
+   2.8,
+   1.5,
+   -2.0
+  ],
+  "figuren": {
+   "registratorsha": {
+    "name": "Оле́ся",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a5a30",
+    "oben": "#4f8f96",
+    "hose": "#3a4a55",
+    "schild": true,
+    "x": 1.75,
+    "z": -4.85,
+    "ry": 0.1
+   },
+   "vrach": {
+    "name": "Ири́на Серге́евна",
+    "wort": "vrach",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#5a3a2a",
+    "oben": "#f4f4f0",
+    "hose": "#3f5a6e",
+    "kragen": "#4f8f96",
+    "schild": true,
+    "x": 8.8,
+    "z": -4.0,
+    "ry": -1.5707963267948966,
+    "sitzt": true,
+    "beine": true
+   },
+   "babushka": {
+    "name": "Зинаи́да Па́вловна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#c9c4bc",
+    "oben": "#8a6f9a",
+    "hose": "#5a4a58",
+    "tuch": "#b0674a",
+    "x": 0.4,
+    "z": -2.0,
+    "ry": 1.5707963267948966,
+    "sitzt": true,
+    "beine": true
+   },
+   "igor": {
+    "name": "И́горь",
+    "stimme": "maennlich",
+    "haar": "#4a2c1a",
+    "oben": "#c2704a",
+    "hose": "#3a4a60",
+    "x": 4.2,
+    "z": -1.2,
+    "ry": -2.2,
+    "weg": true
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "ochered",
+   "ru": "Кто после́дний?",
+   "de": "Wer ist der Letzte?",
+   "zeichen": "🪑",
+   "thema": "Die Schlange vor dem Sprechzimmer",
+   "szenen": [
+    {
+     "ru": "И́горь прихо́дит в поликли́нику.",
+     "de": "Igor kommt in die Poliklinik.",
+     "blick": "dver",
+     "figuren": {
+      "igor": {
+       "x": 4.2,
+       "z": -1.2,
+       "ry": -2.2,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "У него́ боли́т го́рло.",
+     "de": "Er hat Halsschmerzen.",
+     "blick": "gorlo"
+    },
+    {
+     "ru": "В коридо́ре сиди́т ба́бушка.",
+     "de": "Im Flur sitzt eine alte Dame.",
+     "blick": "babushka",
+     "figuren": {
+      "igor": {
+       "x": 1.7,
+       "z": -2.1,
+       "ry": -1.57,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Кто после́дний к терапе́вту?",
+     "de": "Wer ist der Letzte zum Hausarzt?",
+     "wer": "igor"
+    },
+    {
+     "ru": "Я после́дняя. Но за мной ещё де́душка.",
+     "de": "Ich bin die Letzte. Aber hinter mir ist noch ein Opa.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "А где де́душка?",
+     "de": "Und wo ist der Opa?",
+     "wer": "igor"
+    },
+    {
+     "ru": "Он пошёл в апте́ку. Сейча́с придёт.",
+     "de": "Er ist in die Apotheke gegangen. Er kommt gleich.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "И ещё же́нщина с ребёнком. Она́ пьёт ко́фе.",
+     "de": "Und noch eine Frau mit Kind. Sie trinkt Kaffee.",
+     "wer": "babushka",
+     "blick": "kuler"
+    },
+    {
+     "ru": "Но у меня́ тало́н на де́сять часо́в!",
+     "de": "Aber ich habe einen Termin um zehn Uhr!",
+     "wer": "igor",
+     "blick": "talon"
+    },
+    {
+     "ru": "Ми́лый, у нас у всех тало́н на де́сять.",
+     "de": "Mein Lieber, wir haben alle einen Termin um zehn.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "И́горь сади́тся на скаме́йку и ждёт.",
+     "ort": {
+      "x": 2.6,
+      "z": -2.0,
+      "auf": {
+       "x": 1.35,
+       "y": 0.95,
+       "z": -0.33
+      }
+     },
+     "de": "Igor setzt sich auf die Bank und wartet.",
+     "figuren": {
+      "igor": {
+       "x": 1.35,
+       "z": -0.33,
+       "ry": 3.141592653589793,
+       "sitzt": true,
+       "beine": true,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Че́рез час он спит. Зато́ го́рло уже́ не боли́т.",
+     "ort": {
+      "x": 2.6,
+      "z": -2.0,
+      "auf": {
+       "x": 1.35,
+       "y": 0.95,
+       "z": -0.33
+      }
+     },
+     "de": "Nach einer Stunde schläft er. Dafür tut der Hals nicht mehr weh."
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что боли́т у И́горя?",
+     "de": "Was tut Igor weh?",
+     "richtig": {
+      "ru": "У него́ боли́т го́рло.",
+      "de": "Er hat Halsschmerzen."
+     },
+     "falsch": [
+      {
+       "ru": "У него́ боли́т спина́.",
+       "de": "Er hat Rückenschmerzen.",
+       "hinweis": "Vom Rücken ist keine Rede. Denk an den zweiten Satz."
+      },
+      {
+       "ru": "У него́ боли́т нога́.",
+       "de": "Sein Bein tut weh.",
+       "hinweis": "Er kommt auf seinen eigenen Beinen ganz gut. Es ist etwas anderes."
+      }
+     ]
+    },
+    {
+     "ru": "Кто после́дний, когда́ прихо́дит И́горь?",
+     "de": "Wer ist der Letzte, als Igor kommt?",
+     "richtig": {
+      "ru": "Ба́бушка говори́т, что она́.",
+      "de": "Die alte Dame sagt, sie sei es."
+     },
+     "falsch": [
+      {
+       "ru": "Врач.",
+       "de": "Die Ärztin.",
+       "hinweis": "Die Ärztin sitzt im Sprechzimmer und wartet in keiner Schlange."
+      },
+      {
+       "ru": "Регистра́тор.",
+       "de": "Die Frau an der Anmeldung.",
+       "hinweis": "Sie arbeitet an der Anmeldung und steht nicht an."
+      }
+     ]
+    },
+    {
+     "ru": "Куда́ пошёл де́душка?",
+     "de": "Wohin ist der Opa gegangen?",
+     "richtig": {
+      "ru": "Он пошёл в апте́ку.",
+      "de": "Er ist in die Apotheke gegangen."
+     },
+     "falsch": [
+      {
+       "ru": "Он пошёл домо́й.",
+       "de": "Er ist nach Hause gegangen.",
+       "hinweis": "Er will ja wiederkommen: Сейча́с придёт."
+      },
+      {
+       "ru": "Он пошёл пить ко́фе.",
+       "de": "Er ist Kaffee trinken gegangen.",
+       "hinweis": "Kaffee trinkt jemand anderes in der Schlange."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лает И́горь в конце́?",
+     "de": "Was macht Igor am Ende?",
+     "richtig": {
+      "ru": "Он спит.",
+      "de": "Er schläft."
+     },
+     "falsch": [
+      {
+       "ru": "Он у врача́.",
+       "de": "Er ist bei der Ärztin.",
+       "hinweis": "So weit kommt er nicht. Nach einer Stunde sitzt er noch auf der Bank."
+      },
+      {
+       "ru": "Он ухо́дит.",
+       "de": "Er geht weg.",
+       "hinweis": "Er bleibt auf der Bank und tut etwas sehr Ruhiges."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    4,
+    7,
+    9,
+    12
+   ]
+  },
+  {
+   "id": "dyshite",
+   "ru": "Дыши́те! Не дыши́те!",
+   "de": "Atmen! Nicht atmen!",
+   "zeichen": "🩺",
+   "thema": "Die Untersuchung: Imperativ mit Sie",
+   "szenen": [
+    {
+     "ru": "И́горь захо́дит в кабине́т.",
+     "de": "Igor kommt ins Sprechzimmer.",
+     "blick": "vrach",
+     "figuren": {
+      "igor": {
+       "x": 7.35,
+       "z": -3.75,
+       "ry": 1.5707963267948966,
+       "sitzt": true,
+       "beine": true,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Здра́вствуйте. На что жа́луетесь?",
+     "de": "Guten Tag. Was fehlt Ihnen?",
+     "wer": "vrach"
+    },
+    {
+     "ru": "Я ка́шляю уже́ три дня.",
+     "de": "Ich huste schon seit drei Tagen.",
+     "wer": "igor"
+    },
+    {
+     "ru": "Откро́йте рот и скажи́те «а-а».",
+     "de": "Machen Sie den Mund auf und sagen Sie „aah“.",
+     "wer": "vrach"
+    },
+    {
+     "ru": "Го́рло кра́сное. Тепе́рь послу́шаем лёгкие.",
+     "de": "Der Hals ist rot. Jetzt hören wir die Lunge ab.",
+     "wer": "vrach",
+     "blick": "fonendoskop"
+    },
+    {
+     "ru": "Дыши́те глубоко́.",
+     "de": "Atmen Sie tief.",
+     "wer": "vrach"
+    },
+    {
+     "ru": "Тепе́рь не дыши́те.",
+     "de": "Jetzt nicht atmen.",
+     "wer": "vrach"
+    },
+    {
+     "ru": "Врач до́лго пи́шет в компью́тере.",
+     "de": "Die Ärztin schreibt lange am Computer.",
+     "blick": "kompyuter"
+    },
+    {
+     "ru": "До́ктор... мо́жно уже́ дыша́ть?",
+     "de": "Frau Doktor … darf ich schon atmen?",
+     "wer": "igor"
+    },
+    {
+     "ru": "Ой, коне́чно! Дыши́те, дыши́те!",
+     "de": "Oh, natürlich! Atmen Sie, atmen Sie!",
+     "wer": "vrach"
+    },
+    {
+     "ru": "Ничего́ стра́шного: э́то просту́да.",
+     "de": "Nichts Schlimmes: Es ist eine Erkältung.",
+     "wer": "vrach"
+    },
+    {
+     "ru": "Пе́йте тёплый чай и отдыха́йте три дня.",
+     "de": "Trinken Sie warmen Tee und ruhen Sie sich drei Tage aus.",
+     "wer": "vrach",
+     "blick": "retsept"
+    },
+    {
+     "ru": "Три дня без рабо́ты? Я уже́ здоро́в!",
+     "de": "Drei Tage ohne Arbeit? Ich bin schon gesund!",
+     "wer": "igor"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Ско́лько дней И́горь ка́шляет?",
+     "de": "Seit wie vielen Tagen hustet Igor?",
+     "richtig": {
+      "ru": "Он ка́шляет три дня.",
+      "de": "Er hustet seit drei Tagen."
+     },
+     "falsch": [
+      {
+       "ru": "Он ка́шляет оди́н день.",
+       "de": "Er hustet seit einem Tag.",
+       "hinweis": "Es sind mehr Tage. Er sagt: уже́ … дня."
+      },
+      {
+       "ru": "Он ка́шляет неде́лю.",
+       "de": "Er hustet seit einer Woche.",
+       "hinweis": "So lange nicht. Hör noch einmal den dritten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Что говори́т врач по́сле «Дыши́те»?",
+     "de": "Was sagt die Ärztin nach „Atmen Sie“?",
+     "richtig": {
+      "ru": "Тепе́рь не дыши́те.",
+      "de": "Jetzt nicht atmen."
+     },
+     "falsch": [
+      {
+       "ru": "Тепе́рь ка́шляйте.",
+       "de": "Jetzt husten Sie.",
+       "hinweis": "Husten soll er nicht. Sie will gut hören."
+      },
+      {
+       "ru": "Тепе́рь засни́те.",
+       "de": "Jetzt schlafen Sie ein.",
+       "hinweis": "Geschlafen wird in der anderen Geschichte."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ И́горь спра́шивает, мо́жно ли дыша́ть?",
+     "de": "Warum fragt Igor, ob er atmen darf?",
+     "richtig": {
+      "ru": "Врач забы́ла про него́.",
+      "de": "Die Ärztin hat ihn vergessen."
+     },
+     "falsch": [
+      {
+       "ru": "Он не уме́ет дыша́ть.",
+       "de": "Er kann nicht atmen.",
+       "hinweis": "Er kann es schon, er hört nur brav auf die Ärztin."
+      },
+      {
+       "ru": "Ему́ хо́чется спать.",
+       "de": "Er möchte schlafen.",
+       "hinweis": "Ums Schlafen geht es nicht. Was tut die Ärztin am Computer?"
+      }
+     ]
+    },
+    {
+     "ru": "Что у И́горя?",
+     "de": "Was hat Igor?",
+     "richtig": {
+      "ru": "У него́ просту́да.",
+      "de": "Er hat eine Erkältung."
+     },
+     "falsch": [
+      {
+       "ru": "У него́ перело́м.",
+       "de": "Er hat einen Knochenbruch.",
+       "hinweis": "Gebrochen ist nichts. Es geht um Hals und Husten."
+      },
+      {
+       "ru": "У него́ аллерги́я.",
+       "de": "Er hat eine Allergie.",
+       "hinweis": "Die Ärztin nennt etwas anderes, das viele im Winter haben."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    6,
+    9,
+    11
+   ]
+  },
+  {
+   "id": "temperatura",
+   "ru": "Со́рок два гра́дуса",
+   "de": "Zweiundvierzig Grad",
+   "zeichen": "🌡️",
+   "thema": "Krankschreibung mit einem Trick",
+   "szenen": [
+    {
+     "ru": "За́втра по телеви́зору футбо́л.",
+     "de": "Morgen kommt Fußball im Fernsehen.",
+     "blick": "kalendar",
+     "figuren": {
+      "igor": {
+       "x": 7.3,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "sitzt": true,
+       "beine": true,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "И́горь хо́чет получи́ть больни́чный.",
+     "de": "Igor will sich krankschreiben lassen.",
+     "blick": "bolnichnyy"
+    },
+    {
+     "ru": "До́ктор, мне о́чень пло́хо. Мне хо́лодно!",
+     "de": "Frau Doktor, mir ist sehr schlecht. Mir ist kalt!",
+     "wer": "igor"
+    },
+    {
+     "ru": "Возьми́те гра́дусник и полежи́те.",
+     "de": "Nehmen Sie das Thermometer und bleiben Sie kurz liegen.",
+     "wer": "vrach",
+     "blick": "gradusnik"
+    },
+    {
+     "ru": "Врач выхо́дит на мину́ту.",
+     "de": "Die Ärztin geht für eine Minute hinaus.",
+     "figuren": {
+      "vrach": {
+       "x": 6.3,
+       "z": -1.7,
+       "ry": -1.5707963267948966,
+       "sitzt": false,
+       "beine": false
+      }
+     }
+    },
+    {
+     "ru": "И́горь прикла́дывает гра́дусник к батаре́е.",
+     "ort": {
+      "x": 6.8,
+      "z": -3.0,
+      "auf": {
+       "x": 8.8,
+       "y": 1.1,
+       "z": -2.0
+      }
+     },
+     "de": "Igor hält das Thermometer an den Heizkörper.",
+     "figuren": {
+      "igor": {
+       "x": 8.65,
+       "z": -2.1,
+       "ry": 0.1,
+       "sitzt": false,
+       "beine": false,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Врач возвраща́ется.",
+     "ort": {
+      "x": 6.0,
+      "z": -3.9,
+      "auf": {
+       "x": 7.3,
+       "y": 1.0,
+       "z": -1.0
+      }
+     },
+     "de": "Die Ärztin kommt zurück.",
+     "figuren": {
+      "igor": {
+       "x": 7.3,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "sitzt": true,
+       "beine": true,
+       "weg": false
+      },
+      "vrach": {
+       "x": 6.3,
+       "z": -1.7,
+       "ry": 0.6,
+       "sitzt": false,
+       "beine": false
+      }
+     }
+    },
+    {
+     "ru": "Со́рок два гра́дуса! Как вы себя́ чу́вствуете?",
+     "ort": {
+      "x": 6.0,
+      "z": -3.9,
+      "auf": {
+       "x": 7.3,
+       "y": 1.0,
+       "z": -1.0
+      }
+     },
+     "de": "Zweiundvierzig Grad! Wie fühlen Sie sich?",
+     "wer": "vrach"
+    },
+    {
+     "ru": "Пло́хо... но мо́жно смотре́ть телеви́зор.",
+     "de": "Schlecht … aber fernsehen geht.",
+     "wer": "igor"
+    },
+    {
+     "ru": "Тако́й больно́й не улыба́ется.",
+     "ort": {
+      "x": 6.0,
+      "z": -3.9,
+      "auf": {
+       "x": 7.3,
+       "y": 1.0,
+       "z": -1.0
+      }
+     },
+     "de": "So ein Kranker lächelt nicht.",
+     "wer": "vrach"
+    },
+    {
+     "ru": "По-мо́ему, заболе́ла на́ша батаре́я.",
+     "de": "Ich glaube, unsere Heizung ist krank.",
+     "wer": "vrach",
+     "blick": "batareya"
+    },
+    {
+     "ru": "За́втра вы идёте на рабо́ту.",
+     "ort": {
+      "x": 6.0,
+      "z": -3.9,
+      "auf": {
+       "x": 7.3,
+       "y": 1.0,
+       "z": -1.0
+      }
+     },
+     "de": "Morgen gehen Sie zur Arbeit.",
+     "wer": "vrach"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Почему́ И́горь хо́чет больни́чный?",
+     "de": "Warum will Igor eine Krankschreibung?",
+     "richtig": {
+      "ru": "За́втра футбо́л.",
+      "de": "Morgen ist Fußball."
+     },
+     "falsch": [
+      {
+       "ru": "У него́ боли́т зуб.",
+       "de": "Ein Zahn tut ihm weh.",
+       "hinweis": "Zähne kommen nicht vor. Denk an den ersten Satz."
+      },
+      {
+       "ru": "Он о́чень уста́л.",
+       "de": "Er ist sehr müde.",
+       "hinweis": "Von Müdigkeit ist nicht die Rede. Morgen läuft etwas im Fernsehen."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лает И́горь, когда́ врач выхо́дит?",
+     "de": "Was tut Igor, während die Ärztin draußen ist?",
+     "richtig": {
+      "ru": "Он гре́ет гра́дусник.",
+      "de": "Er wärmt das Thermometer."
+     },
+     "falsch": [
+      {
+       "ru": "Он ухо́дит домо́й.",
+       "de": "Er geht nach Hause.",
+       "hinweis": "Er bleibt. Schau, was er zum Heizkörper trägt."
+      },
+      {
+       "ru": "Он чита́ет плака́т.",
+       "de": "Er liest das Plakat.",
+       "hinweis": "Er hat Wichtigeres vor: Er will Fieber bekommen."
+      }
+     ]
+    },
+    {
+     "ru": "Что пока́зывает гра́дусник?",
+     "de": "Was zeigt das Thermometer?",
+     "richtig": {
+      "ru": "Со́рок два гра́дуса.",
+      "de": "Zweiundvierzig Grad."
+     },
+     "falsch": [
+      {
+       "ru": "Три́дцать семь гра́дусов.",
+       "de": "Siebenunddreißig Grad.",
+       "hinweis": "So wenig nicht: Er hat es zu gut gemeint."
+      },
+      {
+       "ru": "Два гра́дуса.",
+       "de": "Zwei Grad.",
+       "hinweis": "Es ist nur die zweite Hälfte der Zahl."
+      }
+     ]
+    },
+    {
+     "ru": "Что реши́ла врач?",
+     "de": "Was hat die Ärztin beschlossen?",
+     "richtig": {
+      "ru": "За́втра И́горь идёт на рабо́ту.",
+      "de": "Morgen geht Igor zur Arbeit."
+     },
+     "falsch": [
+      {
+       "ru": "И́горь до́ма три дня.",
+       "de": "Igor bleibt drei Tage zu Hause.",
+       "hinweis": "Das hätte er gern. Die Ärztin hat den Trick durchschaut."
+      },
+      {
+       "ru": "И́горь идёт в апте́ку.",
+       "de": "Igor geht in die Apotheke.",
+       "hinweis": "Ein Rezept gibt es nicht: Er ist gesund."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    6,
+    8,
+    11
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-polis": {
+    "ru": "по́лис",
+    "de": "die Versichertenkarte"
+   },
+   "ziel-u-talon": {
+    "ru": "тало́н",
+    "de": "der Terminzettel"
+   },
+   "ziel-u-medkarta": {
+    "ru": "медици́нская ка́рта",
+    "de": "die Patientenakte"
+   },
+   "ziel-u-kushetka": {
+    "ru": "куше́тка",
+    "de": "die Untersuchungsliege"
+   },
+   "ziel-u-bahily": {
+    "ru": "бахи́лы",
+    "de": "die Überschuhe"
+   },
+   "ziel-u-golova": {
+    "ru": "голова́",
+    "de": "der Kopf"
+   },
+   "ziel-u-gorlo": {
+    "ru": "го́рло",
+    "de": "der Hals (Rachen)"
+   },
+   "ziel-u-spina": {
+    "ru": "спина́",
+    "de": "der Rücken"
+   },
+   "ziel-u-zhivot": {
+    "ru": "живо́т",
+    "de": "der Bauch"
+   },
+   "ziel-u-serdtse": {
+    "ru": "се́рдце",
+    "de": "das Herz"
+   },
+   "ziel-u-ruka": {
+    "ru": "рука́",
+    "de": "der Arm (auch: die Hand)"
+   },
+   "ziel-u-noga": {
+    "ru": "нога́",
+    "de": "das Bein (auch: der Fuß)"
+   },
+   "ziel-u-sheya": {
+    "ru": "ше́я",
+    "de": "der Nacken (auch: der Hals außen)"
+   },
+   "ziel-u-grud": {
+    "ru": "грудь",
+    "de": "die Brust"
+   },
+   "ziel-u-koleno": {
+    "ru": "коле́но",
+    "de": "das Knie"
+   },
+   "ziel-u-stopa": {
+    "ru": "стопа́",
+    "de": "der Fuß (unten)"
+   },
+   "ziel-u-ukho": {
+    "ru": "у́хо",
+    "de": "das Ohr"
+   },
+   "ziel-u-rot": {
+    "ru": "рот",
+    "de": "der Mund"
+   },
+   "ziel-u-lokot": {
+    "ru": "ло́коть",
+    "de": "der Ellbogen"
+   },
+   "ziel-u-poyasnitsa": {
+    "ru": "поясни́ца",
+    "de": "das Kreuz (unterer Rücken)"
+   },
+   "ziel-u-terminal": {
+    "ru": "термина́л",
+    "de": "der Automat für die Nummern"
+   },
+   "ziel-u-stul": {
+    "ru": "стул",
+    "de": "der Stuhl"
+   },
+   "ziel-u-vesy": {
+    "ru": "весы́",
+    "de": "die Waage"
+   },
+   "ziel-u-rostomer": {
+    "ru": "ростоме́р",
+    "de": "die Messlatte für die Körpergröße"
+   },
+   "ziel-u-shirma": {
+    "ru": "ши́рма",
+    "de": "der Sichtschutz"
+   },
+   "ziel-u-dver": {
+    "ru": "дверь",
+    "de": "die Tür"
+   }
+  },
+  "zadaniya": {
+   "titel": "Wo tut es weh?",
+   "text": "Hör zu und tippe das richtige Körperteil oder Ding an. Die Körperteile stehen auf der Tafel im Sprechzimmer.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "poliklinika01",
+     "ru": "У меня́ боли́т голова́.",
+     "de": "Ich habe Kopfschmerzen.",
+     "ziel": "ziel-u-golova",
+     "hinweis": "голова́ ist oben auf der Figur.",
+     "danach": {
+      "ru": "Я изме́рю вам давле́ние.",
+      "de": "Ich messe Ihnen den Blutdruck."
+     }
+    },
+    {
+     "id": "poliklinika02",
+     "ru": "У меня́ боли́т го́рло.",
+     "de": "Ich habe Halsschmerzen.",
+     "ziel": "ziel-u-gorlo",
+     "hinweis": "го́рло ist der Hals von vorn, innen tut es weh.",
+     "falsch": {
+      "ziel-u-sheya": "ше́я ist der Nacken auf der Rückseite. го́рло ist vorn.",
+      "ziel-u-rot": "рот ist der Mund. го́рло liegt darunter."
+     },
+     "danach": {
+      "ru": "Пе́йте тёплый чай.",
+      "de": "Trinken Sie warmen Tee."
+     }
+    },
+    {
+     "id": "poliklinika03",
+     "ru": "У меня́ боли́т живо́т.",
+     "de": "Ich habe Bauchschmerzen.",
+     "ziel": "ziel-u-zhivot",
+     "hinweis": "живо́т liegt unter der Brust.",
+     "falsch": {
+      "ziel-u-grud": "грудь ist die Brust, darunter liegt der Bauch."
+     },
+     "danach": {
+      "ru": "Что вы е́ли?",
+      "de": "Was haben Sie gegessen?"
+     }
+    },
+    {
+     "id": "poliklinika04",
+     "ru": "У меня́ боли́т спина́.",
+     "de": "Ich habe Rückenschmerzen.",
+     "ziel": "ziel-u-spina",
+     "hinweis": "Den Rücken sieht man nur an der zweiten Figur, von hinten.",
+     "falsch": {
+      "ziel-u-poyasnitsa": "поясни́ца ist der untere Rücken. спина́ ist der ganze Rücken, oben."
+     },
+     "danach": {
+      "ru": "Вам ну́жно бо́льше ходи́ть.",
+      "de": "Sie sollten mehr spazieren gehen."
+     }
+    },
+    {
+     "id": "poliklinika05",
+     "ru": "Дед: «У меня́ боли́т се́рдце».",
+     "de": "Opa: „Mein Herz tut weh.“",
+     "ziel": "ziel-u-serdtse",
+     "hinweis": "се́рдце ist rot, auf der Brust.",
+     "falsch": {
+      "ziel-u-grud": "грудь ist die ganze Brust. Gesucht ist das Herz darauf."
+     },
+     "danach": {
+      "ru": "Сейча́с сде́лаем кардиогра́мму.",
+      "de": "Wir machen gleich ein EKG."
+     }
+    },
+    {
+     "id": "poliklinika06",
+     "ru": "У меня́ боля́т но́ги.",
+     "de": "Mir tun die Beine weh.",
+     "ziel": "ziel-u-noga",
+     "hinweis": "боля́т, denn но́ги sind zwei.",
+     "falsch": {
+      "ziel-u-koleno": "коле́но ist nur das Knie. Gesucht ist das ganze Bein.",
+      "ziel-u-stopa": "стопа́ ist nur der Fuß unten."
+     },
+     "danach": {
+      "ru": "Отдыха́йте и не сто́йте так до́лго.",
+      "de": "Ruhen Sie sich aus und stehen Sie nicht so lange."
+     }
+    },
+    {
+     "id": "poliklinika07",
+     "ru": "У ребёнка боли́т у́хо.",
+     "de": "Dem Kind tut das Ohr weh.",
+     "ziel": "ziel-u-ukho",
+     "hinweis": "у́хо ist seitlich am Kopf.",
+     "falsch": {
+      "ziel-u-golova": "Das ist der ganze Kopf. у́хо ist klein, an der Seite."
+     },
+     "danach": {
+      "ru": "Не беспоко́йтесь, мы посмо́трим.",
+      "de": "Keine Sorge, wir schauen nach."
+     }
+    },
+    {
+     "id": "poliklinika08",
+     "ru": "У меня́ боли́т коле́но.",
+     "de": "Mein Knie tut weh.",
+     "ziel": "ziel-u-koleno",
+     "hinweis": "коле́но ist in der Mitte des Beins.",
+     "falsch": {
+      "ziel-u-noga": "нога́ ist das ganze Bein. Gesucht ist die Mitte.",
+      "ziel-u-lokot": "Der ло́коть ist der Ellbogen am Arm. Das коле́но ist das Knie am Bein."
+     },
+     "danach": {
+      "ru": "Согни́те но́гу, пожа́луйста.",
+      "de": "Beugen Sie bitte das Bein."
+     }
+    },
+    {
+     "id": "poliklinika09",
+     "ru": "Покажи́те, пожа́луйста, по́лис.",
+     "de": "Zeigen Sie bitte Ihre Versichertenkarte.",
+     "ziel": "ziel-u-polis",
+     "hinweis": "Die blau-weiße Karte liegt auf dem Tresen.",
+     "falsch": {
+      "ziel-u-talon": "тало́н ist der Terminzettel aus dem Automaten.",
+      "ziel-u-medkarta": "ка́рта ist die dicke Akte. по́лис ist eine kleine Karte."
+     },
+     "danach": {
+      "ru": "Всё в поря́дке.",
+      "de": "Alles in Ordnung."
+     }
+    },
+    {
+     "id": "poliklinika10",
+     "ru": "Возьми́те тало́н.",
+     "de": "Ziehen Sie eine Nummer.",
+     "ziel": "ziel-u-talon",
+     "hinweis": "Er kommt aus dem Automaten neben der Tür.",
+     "falsch": {
+      "ziel-u-terminal": "термина́л ist der Automat. Du sollst den Zettel nehmen."
+     },
+     "danach": {
+      "ru": "Ваш но́мер два́дцать три.",
+      "de": "Ihre Nummer ist dreiundzwanzig."
+     }
+    },
+    {
+     "id": "poliklinika11",
+     "ru": "Наде́ньте бахи́лы!",
+     "de": "Ziehen Sie Überschuhe an!",
+     "ziel": "ziel-u-bahily",
+     "hinweis": "Sie liegen in der Kiste bei der Tür.",
+     "danach": {
+      "ru": "Тепе́рь мо́жно идти́.",
+      "de": "Jetzt dürfen Sie gehen."
+     }
+    },
+    {
+     "id": "poliklinika12",
+     "ru": "Разде́ньтесь до по́яса за ши́рмой.",
+     "de": "Machen Sie den Oberkörper frei, hinter dem Sichtschutz.",
+     "ziel": "ziel-u-shirma",
+     "hinweis": "за ши́рмой – hinter dem Sichtschutz.",
+     "falsch": {
+      "ziel-u-dver": "дверь ist die Tür."
+     },
+     "danach": {
+      "ru": "Я жду.",
+      "de": "Ich warte."
+     }
+    },
+    {
+     "id": "poliklinika13",
+     "ru": "Ложи́тесь на куше́тку!",
+     "de": "Legen Sie sich auf die Liege!",
+     "ziel": "ziel-u-kushetka",
+     "hinweis": "на куше́тку – Akkusativ, denn wohin?",
+     "falsch": {
+      "ziel-u-stul": "Auf dem Stuhl sitzt man. Du sollst dich hinlegen: ложи́тесь."
+     },
+     "danach": {
+      "ru": "Рассла́бьтесь.",
+      "de": "Entspannen Sie sich."
+     }
+    },
+    {
+     "id": "poliklinika14",
+     "ru": "Вста́ньте на весы́.",
+     "de": "Stellen Sie sich auf die Waage.",
+     "ziel": "ziel-u-vesy",
+     "hinweis": "на весы́ – wohin? Sie steht am Boden.",
+     "falsch": {
+      "ziel-u-rostomer": "ростоме́р misst die Größe, die Waage das Gewicht."
+     },
+     "danach": {
+      "ru": "Шестьдеся́т во́семь килогра́ммов.",
+      "de": "Achtundsechzig Kilogramm."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "bolit",
+   "titel": "Mir tut etwas weh: у меня́ боли́т …",
+   "zeichen": "🤕",
+   "art": "luecke",
+   "regel": "<p><b>Was tut weh?</b> <b>У меня́ боли́т</b> + Nominativ (Einzahl) · <b>У меня́ боля́т</b> + Nominativ (Mehrzahl).</p><p>Wörtlich: „Bei mir tut … weh“. Wer Schmerzen hat, steht nach <b>у</b> im Genitiv: у меня́, у тебя́, у него́, у неё, у ребёнка.</p>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "У меня́ … голова́.",
+     "de": "Ich habe Kopfschmerzen.",
+     "richtig": {
+      "text": "боли́т",
+      "erkl": "голова́ ist Einzahl, deshalb боли́т.",
+      "de": "Ich habe Kopfschmerzen."
+     },
+     "falsch": [
+      {
+       "text": "боля́т",
+       "de": "tun weh",
+       "hinweis": "боля́т ist Mehrzahl. голова́ ist nur eine."
+      },
+      {
+       "text": "боле́ю",
+       "de": "bin krank",
+       "hinweis": "боле́ю heißt „ich bin krank“. Hier tut ein Körperteil weh."
+      }
+     ],
+     "blick": "golova"
+    },
+    {
+     "text": "У меня́ … но́ги.",
+     "de": "Mir tun die Beine weh.",
+     "richtig": {
+      "text": "боля́т",
+      "erkl": "но́ги ist Mehrzahl, deshalb боля́т.",
+      "de": "Mir tun die Beine weh."
+     },
+     "falsch": [
+      {
+       "text": "боли́т",
+       "de": "tut weh",
+       "hinweis": "но́ги sind mehrere, also die Mehrzahlform."
+      },
+      {
+       "text": "боле́ют",
+       "de": "sind krank",
+       "hinweis": "боле́ть (krank sein) ist ein anderes Verb als боли́ть (wehtun)."
+      }
+     ],
+     "blick": "noga"
+    },
+    {
+     "text": "У де́душки боли́т …",
+     "de": "Opa hat Rückenschmerzen.",
+     "richtig": {
+      "text": "спина́",
+      "erkl": "Was tut weh, steht im Nominativ: спина́.",
+      "de": "Opa hat Rückenschmerzen."
+     },
+     "falsch": [
+      {
+       "text": "спи́ну",
+       "de": "den Rücken (Akkusativ)",
+       "hinweis": "Nach боли́т steht der Nominativ, nicht der Akkusativ."
+      },
+      {
+       "text": "спины́",
+       "de": "des Rückens (Genitiv)",
+       "hinweis": "Gefragt ist, was wehtut: Nominativ."
+      }
+     ],
+     "blick": "spina"
+    },
+    {
+     "text": "У … боли́т живо́т.",
+     "de": "Das Kind hat Bauchschmerzen.",
+     "richtig": {
+      "text": "ребёнка",
+      "erkl": "у + Genitiv: ребёнок → ребёнка (das о fällt aus).",
+      "de": "Das Kind hat Bauchschmerzen."
+     },
+     "falsch": [
+      {
+       "text": "ребёнок",
+       "de": "das Kind (Nominativ)",
+       "hinweis": "Nach у steht der Genitiv."
+      },
+      {
+       "text": "ребёнку",
+       "de": "dem Kind (Dativ)",
+       "hinweis": "у verlangt den Genitiv, nicht den Dativ."
+      }
+     ],
+     "blick": "zhivot"
+    },
+    {
+     "text": "У … боли́т го́рло.",
+     "de": "Sie hat Halsschmerzen.",
+     "richtig": {
+      "text": "неё",
+      "erkl": "у + Genitiv: она́ → неё.",
+      "de": "Sie hat Halsschmerzen."
+     },
+     "falsch": [
+      {
+       "text": "она́",
+       "de": "sie",
+       "hinweis": "Nach у steht nie der Nominativ."
+      },
+      {
+       "text": "ей",
+       "de": "ihr (Dativ)",
+       "hinweis": "у verlangt den Genitiv: неё."
+      }
+     ],
+     "blick": "gorlo"
+    },
+    {
+     "text": "У меня́ боли́т пра́вое …",
+     "de": "Meine rechte Schulter tut weh.",
+     "richtig": {
+      "text": "плечо́",
+      "erkl": "пра́вое ist sächlich, also ein sächliches Wort: плечо́.",
+      "de": "Meine rechte Schulter tut weh."
+     },
+     "falsch": [
+      {
+       "text": "рука́",
+       "de": "der Arm",
+       "hinweis": "рука́ ist weiblich: пра́вая рука́."
+      },
+      {
+       "text": "нога́",
+       "de": "das Bein",
+       "hinweis": "нога́ ist weiblich: пра́вая нога́."
+      }
+     ],
+     "blick": "plecho"
+    },
+    {
+     "text": "Вчера́ у меня́ … голова́.",
+     "de": "Gestern hatte ich Kopfschmerzen.",
+     "richtig": {
+      "text": "боле́ла",
+      "erkl": "голова́ ist weiblich: Vergangenheit боле́ла.",
+      "de": "Gestern hatte ich Kopfschmerzen."
+     },
+     "falsch": [
+      {
+       "text": "боле́л",
+       "de": "tat weh (männlich)",
+       "hinweis": "голова́ ist weiblich, deshalb -ла."
+      },
+      {
+       "text": "боле́ли",
+       "de": "taten weh",
+       "hinweis": "Mehrzahl passt nicht: nur ein Kopf."
+      }
+     ],
+     "blick": "golova"
+    },
+    {
+     "text": "Что у вас …?",
+     "de": "Was tut Ihnen weh?",
+     "richtig": {
+      "text": "боли́т",
+      "erkl": "Nach что steht das Verb in der Einzahl: что боли́т?",
+      "de": "Was tut Ihnen weh?"
+     },
+     "falsch": [
+      {
+       "text": "боля́т",
+       "de": "tun weh",
+       "hinweis": "что verlangt die Einzahl."
+      },
+      {
+       "text": "боле́ть",
+       "de": "wehtun",
+       "hinweis": "Hier braucht man die gebeugte Form, nicht die Grundform."
+      }
+     ]
+    },
+    {
+     "text": "Уже́ три дня у меня́ боли́т …",
+     "de": "Seit drei Tagen tut mein Zahn weh.",
+     "richtig": {
+      "text": "зуб",
+      "erkl": "зуб ist der Nominativ: was tut weh?",
+      "de": "Seit drei Tagen tut mein Zahn weh."
+     },
+     "falsch": [
+      {
+       "text": "зу́ба",
+       "de": "des Zahns",
+       "hinweis": "Nach боли́т steht der Nominativ."
+      },
+      {
+       "text": "зу́бы",
+       "de": "die Zähne",
+       "hinweis": "Dann müsste das Verb боля́т heißen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dativ",
+   "titel": "Mir ist schlecht: мне пло́хо",
+   "zeichen": "🥶",
+   "art": "luecke",
+   "regel": "<p><b>Mir ist kalt</b> heißt auf Russisch: <b>мне хо́лодно</b> – die Person steht im <b>Dativ</b>, ohne „ist“.</p><table><tr><th>wer?</th><th>Dativ</th></tr><tr><td>я</td><td><b>мне</b></td></tr><tr><td>ты</td><td><b>тебе́</b></td></tr><tr><td>он</td><td><b>ему́</b></td></tr><tr><td>она́</td><td><b>ей</b></td></tr><tr><td>вы</td><td><b>вам</b></td></tr></table>",
+   "runde": 7,
+   "aufgaben": [
+    {
+     "text": "… хо́лодно.",
+     "de": "Mir ist kalt.",
+     "richtig": {
+      "text": "Мне",
+      "erkl": "я → Dativ мне. Das „ist“ fehlt im Russischen.",
+      "de": "Mir ist kalt."
+     },
+     "falsch": [
+      {
+       "text": "Я",
+       "de": "ich",
+       "hinweis": "я хо́лодно geht nicht: Die Person steht im Dativ."
+      },
+      {
+       "text": "Меня́",
+       "de": "mich",
+       "hinweis": "меня́ ist Akkusativ/Genitiv. Hier braucht man den Dativ."
+      }
+     ]
+    },
+    {
+     "text": "Ба́бушке пло́хо: … жа́рко.",
+     "de": "Der Oma geht es schlecht: Ihr ist heiß.",
+     "richtig": {
+      "text": "ей",
+      "erkl": "она́ → Dativ ей.",
+      "de": "Der Oma geht es schlecht: Ihr ist heiß."
+     },
+     "falsch": [
+      {
+       "text": "её",
+       "de": "sie (Akkusativ), ihr (besitzanzeigend)",
+       "hinweis": "её ist Genitiv/Akkusativ. Gebraucht wird der Dativ ей."
+      },
+      {
+       "text": "она́",
+       "de": "sie",
+       "hinweis": "Bei жа́рко steht die Person im Dativ."
+      }
+     ],
+     "blick": "babushka"
+    },
+    {
+     "text": "Ма́льчику пло́хо. … о́чень хо́лодно.",
+     "de": "Dem Jungen ist schlecht. Ihm ist sehr kalt.",
+     "richtig": {
+      "text": "Ему́",
+      "erkl": "он → Dativ ему́.",
+      "de": "Dem Jungen ist schlecht. Ihm ist sehr kalt."
+     },
+     "falsch": [
+      {
+       "text": "Его́",
+       "de": "ihn, sein",
+       "hinweis": "его́ ist Genitiv/Akkusativ."
+      },
+      {
+       "text": "Он",
+       "de": "er",
+       "hinweis": "Die Person steht im Dativ."
+      }
+     ]
+    },
+    {
+     "text": "Как … себя́ чу́вствуете?",
+     "de": "Wie fühlen Sie sich?",
+     "richtig": {
+      "text": "вы",
+      "erkl": "Bei чу́вствовать себя́ ist die Person Nominativ: вы.",
+      "de": "Wie fühlen Sie sich?"
+     },
+     "falsch": [
+      {
+       "text": "вам",
+       "de": "Ihnen",
+       "hinweis": "Dativ passt nur zu пло́хо/хо́лодно, nicht zu чу́вствуете."
+      },
+      {
+       "text": "вас",
+       "de": "Sie (Akkusativ)",
+       "hinweis": "Die handelnde Person steht im Nominativ."
+      }
+     ]
+    },
+    {
+     "text": "Ско́лько … лет?",
+     "de": "Wie alt sind Sie?",
+     "richtig": {
+      "text": "вам",
+      "erkl": "Alter: die Person im Dativ (вам).",
+      "de": "Wie alt sind Sie?"
+     },
+     "falsch": [
+      {
+       "text": "вы",
+       "de": "Sie",
+       "hinweis": "Beim Alter steht die Person im Dativ."
+      },
+      {
+       "text": "вас",
+       "de": "Sie (Akkusativ)",
+       "hinweis": "Dativ вам, nicht вас."
+      }
+     ]
+    },
+    {
+     "text": "… ну́жен больни́чный.",
+     "de": "Ich brauche eine Krankschreibung.",
+     "richtig": {
+      "text": "Мне",
+      "erkl": "ну́жен: die Person im Dativ, das Benötigte im Nominativ.",
+      "de": "Ich brauche eine Krankschreibung."
+     },
+     "falsch": [
+      {
+       "text": "Я",
+       "de": "ich",
+       "hinweis": "Bei ну́жен steht die Person im Dativ."
+      },
+      {
+       "text": "Меня́",
+       "de": "mich",
+       "hinweis": "Dativ мне."
+      }
+     ],
+     "blick": "bolnichnyy"
+    },
+    {
+     "text": "Ба́бушке ну́жно … воды́.",
+     "de": "Die Oma braucht etwas Wasser.",
+     "richtig": {
+      "text": "вы́пить",
+      "erkl": "ну́жно + Infinitiv: etwas tun müssen.",
+      "de": "Die Oma braucht etwas Wasser."
+     },
+     "falsch": [
+      {
+       "text": "пьёт",
+       "de": "trinkt",
+       "hinweis": "Nach ну́жно steht die Grundform."
+      },
+      {
+       "text": "пил",
+       "de": "trank",
+       "hinweis": "Nach ну́жно steht der Infinitiv."
+      }
+     ],
+     "blick": "kuler"
+    }
+   ]
+  },
+  {
+   "id": "imperativ",
+   "titel": "Bitten an Sie: дыши́те, не дыши́те",
+   "zeichen": "🗣️",
+   "art": "luecke",
+   "regel": "<p><b>Höfliche Bitten</b> (Sie): die Form endet auf <b>-йте</b>, <b>-ите</b> oder <b>-ьте</b>: принима́<b>йте</b>, дыши́<b>те</b>, <b>наде́ньте</b>.</p><p>Bei sich-Verben kommt <b>-сь</b> ans Ende: ложи́тесь, разде́ньтесь. Verbot: <b>не</b> + unvollendeter Aspekt (не дыши́те, не кури́те).</p>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "… глубоко́!",
+     "de": "Atmen Sie tief!",
+     "richtig": {
+      "text": "Дыши́те",
+      "erkl": "Bitte an Sie: дыша́ть → дыши́те.",
+      "de": "Atmen Sie tief!"
+     },
+     "falsch": [
+      {
+       "text": "Дыша́ть",
+       "de": "atmen",
+       "hinweis": "Die Grundform ist keine Bitte."
+      },
+      {
+       "text": "Ды́шите",
+       "de": "Sie atmen (Aussage)",
+       "hinweis": "Als Bitte liegt die Betonung am Ende: дыши́те."
+      }
+     ],
+     "blick": "grud"
+    },
+    {
+     "text": "Тепе́рь не …!",
+     "de": "Jetzt nicht atmen!",
+     "richtig": {
+      "text": "дыши́те",
+      "erkl": "Verbot: не + Imperativ unvollendet.",
+      "de": "Jetzt nicht atmen!"
+     },
+     "falsch": [
+      {
+       "text": "подыши́те",
+       "de": "atmen Sie kurz",
+       "hinweis": "Das ist vollendet und nicht verboten."
+      },
+      {
+       "text": "вдохни́те",
+       "de": "atmen Sie ein",
+       "hinweis": "Ein Verbot braucht den unvollendeten Aspekt."
+      }
+     ]
+    },
+    {
+     "text": "… го́рло.",
+     "de": "Zeigen Sie den Hals.",
+     "richtig": {
+      "text": "Покажи́те",
+      "erkl": "показа́ть (vollendet): покажи́те – einmal, mit Ergebnis.",
+      "de": "Zeigen Sie den Hals."
+     },
+     "falsch": [
+      {
+       "text": "Показа́ть",
+       "de": "zeigen",
+       "hinweis": "Grundform, keine Bitte."
+      },
+      {
+       "text": "Пока́жете",
+       "de": "Sie werden zeigen",
+       "hinweis": "Das ist die Zukunft, keine Bitte."
+      }
+     ],
+     "blick": "gorlo"
+    },
+    {
+     "text": "… на куше́тку.",
+     "de": "Legen Sie sich auf die Liege.",
+     "richtig": {
+      "text": "Ложи́тесь",
+      "erkl": "Aus ложи́ться wird die Bitte ложи́тесь, mit -сь.",
+      "de": "Legen Sie sich auf die Liege."
+     },
+     "falsch": [
+      {
+       "text": "Положи́те",
+       "de": "legen Sie (etwas) hin",
+       "hinweis": "положи́ть heißt etwas hinlegen. Wer sich selbst hinlegt, braucht das Verb mit -ся: ложи́тесь."
+      },
+      {
+       "text": "Лежи́те",
+       "de": "bleiben Sie liegen; Sie liegen",
+       "hinweis": "лежа́ть heißt schon liegen (wo?). Sich hinlegen (wohin?) ist ложи́ться."
+      }
+     ],
+     "blick": "kushetka"
+    },
+    {
+     "text": "… табле́тку три ра́за в день.",
+     "de": "Nehmen Sie die Tablette dreimal am Tag.",
+     "richtig": {
+      "text": "Принима́йте",
+      "erkl": "Regelmäßig: unvollendeter Aspekt принима́йте.",
+      "de": "Nehmen Sie die Tablette dreimal am Tag."
+     },
+     "falsch": [
+      {
+       "text": "Прими́те",
+       "de": "nehmen Sie (einmal)",
+       "hinweis": "Dreimal am Tag ist regelmäßig: unvollendet."
+      },
+      {
+       "text": "Принима́ть",
+       "de": "einnehmen",
+       "hinweis": "Grundform, keine Bitte."
+      }
+     ],
+     "blick": "lekarstvo"
+    },
+    {
+     "text": "… по́лис, пожа́луйста.",
+     "de": "Zeigen Sie bitte die Versichertenkarte.",
+     "richtig": {
+      "text": "Покажи́те",
+      "erkl": "Einmalig: vollendet покажи́те.",
+      "de": "Zeigen Sie bitte die Versichertenkarte."
+     },
+     "falsch": [
+      {
+       "text": "Пока́зывайте",
+       "de": "zeigen Sie (immer wieder)",
+       "hinweis": "Einmal zeigen: vollendeter Aspekt."
+      },
+      {
+       "text": "Покажу́",
+       "de": "ich zeige",
+       "hinweis": "Das sagst du über dich selbst."
+      }
+     ],
+     "blick": "polis"
+    },
+    {
+     "text": "… бахи́лы у две́ри.",
+     "de": "Ziehen Sie an der Tür die Überschuhe an.",
+     "richtig": {
+      "text": "Наде́ньте",
+      "erkl": "Aus наде́ть wird die Bitte наде́ньте.",
+      "de": "Ziehen Sie an der Tür die Überschuhe an."
+     },
+     "falsch": [
+      {
+       "text": "Оде́ньте",
+       "de": "kleiden Sie (jemanden) an",
+       "hinweis": "оде́ть kleidet eine Person an, наде́ть zieht ein Ding an."
+      },
+      {
+       "text": "Надева́ть",
+       "de": "anziehen",
+       "hinweis": "Grundform."
+      }
+     ],
+     "blick": "bahily"
+    },
+    {
+     "text": "Не … на у́лице без ша́пки.",
+     "de": "Gehen Sie draußen nicht ohne Mütze.",
+     "richtig": {
+      "text": "ходи́те",
+      "erkl": "Verbot: не + unvollendet.",
+      "de": "Gehen Sie draußen nicht ohne Mütze."
+     },
+     "falsch": [
+      {
+       "text": "пойди́те",
+       "de": "gehen Sie los",
+       "hinweis": "Im Verbot steht der unvollendete Aspekt."
+      },
+      {
+       "text": "идёте",
+       "de": "Sie gehen",
+       "hinweis": "Das ist eine Aussage."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Körper und Praxis",
+   "zeichen": "🩻",
+   "art": "paare",
+   "runde": 4,
+   "regel": "<p>Tippe links ein russisches und rechts das passende deutsche Wort an.</p>",
+   "aufgaben": [
+    {
+     "titel": "Kopf",
+     "paare": [
+      [
+       "глаз",
+       "Auge"
+      ],
+      [
+       "нос",
+       "Nase"
+      ],
+      [
+       "у́хо",
+       "Ohr"
+      ],
+      [
+       "рот",
+       "Mund"
+      ],
+      [
+       "голова́",
+       "Kopf"
+      ]
+     ]
+    },
+    {
+     "titel": "Körper",
+     "paare": [
+      [
+       "спина́",
+       "Rücken"
+      ],
+      [
+       "живо́т",
+       "Bauch"
+      ],
+      [
+       "грудь",
+       "Brust"
+      ],
+      [
+       "плечо́",
+       "Schulter"
+      ],
+      [
+       "коле́но",
+       "Knie"
+      ]
+     ]
+    },
+    {
+     "titel": "In der Praxis",
+     "paare": [
+      [
+       "по́лис",
+       "Versichertenkarte"
+      ],
+      [
+       "тало́н",
+       "Terminzettel"
+      ],
+      [
+       "реце́пт",
+       "Rezept"
+      ],
+      [
+       "куше́тка",
+       "Liege"
+      ],
+      [
+       "бахи́лы",
+       "Überschuhe"
+      ]
+     ]
+    },
+    {
+     "titel": "Wann nimmt man Tabletten?",
+     "paare": [
+      [
+       "до еды́",
+       "vor dem Essen"
+      ],
+      [
+       "по́сле еды́",
+       "nach dem Essen"
+      ],
+      [
+       "три ра́за в день",
+       "dreimal am Tag"
+      ],
+      [
+       "на ночь",
+       "zur Nacht"
+      ],
+      [
+       "у́тром",
+       "morgens"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

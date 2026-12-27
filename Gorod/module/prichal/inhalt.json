@@ -1,0 +1,2178 @@
+{
+ "entdecken_hinweis": "Polarnacht am Fjord. Geh den Weg hinunter, über den Pier und den Steg bis zur Luke – und tippe unterwegs alles an.",
+ "woerter": [
+  {
+   "id": "prichal",
+   "ru": "прича́л",
+   "de": "der Pier",
+   "genus": "m",
+   "hotspot": "hs-prichal",
+   "satz": "Мы идём по прича́лу.",
+   "satz_de": "Wir gehen den Pier entlang.",
+   "hinweis": "по прича́лу – Dativ, denn по (entlang) verlangt ihn."
+  },
+  {
+   "id": "tropinka",
+   "ru": "тропи́нка",
+   "de": "der Pfad",
+   "genus": "f",
+   "hotspot": "hs-tropinka",
+   "satz": "Тропи́нка ведёт к мо́рю.",
+   "satz_de": "Der Pfad führt zum Meer.",
+   "hinweis": "к мо́рю – Dativ, denn к (zu) verlangt ihn."
+  },
+  {
+   "id": "sledy",
+   "ru": "следы́",
+   "de": "die Stiefelspuren",
+   "genus": "pl",
+   "hotspot": "hs-sledy",
+   "satz": "Следы́ веду́т к ло́дке.",
+   "satz_de": "Die Spuren führen zum Boot.",
+   "hinweis": "к ло́дке – Dativ, denn к verlangt ihn."
+  },
+  {
+   "id": "lodka",
+   "ru": "подво́дная ло́дка",
+   "de": "das U-Boot",
+   "genus": "f",
+   "hotspot": "hs-lodka",
+   "satz": "Подво́дная ло́дка стои́т у прича́ла.",
+   "satz_de": "Das U-Boot liegt am Pier.",
+   "hinweis": "у прича́ла – Genitiv, denn у (bei) verlangt ihn."
+  },
+  {
+   "id": "trap",
+   "ru": "трап",
+   "de": "der Steg",
+   "genus": "m",
+   "hotspot": "hs-trap",
+   "satz": "Мы идём по тра́пу на ло́дку.",
+   "satz_de": "Wir gehen über den Steg auf das Boot.",
+   "hinweis": "на ло́дку – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "lyuk",
+   "ru": "люк",
+   "de": "die Luke",
+   "genus": "m",
+   "hotspot": "hs-lyuk",
+   "satz": "Люк откры́т.",
+   "satz_de": "Die Luke ist offen.",
+   "hinweis": "люк ist männlich: откры́т."
+  },
+  {
+   "id": "rubka",
+   "ru": "ру́бка",
+   "de": "der Turm des U-Boots",
+   "genus": "f",
+   "hotspot": "hs-rubka",
+   "satz": "На ру́бке но́мер пятьдеся́т оди́н.",
+   "satz_de": "Auf dem Turm steht die Nummer 51.",
+   "hinweis": "на ру́бке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "yakor",
+   "ru": "я́корь",
+   "de": "der Anker",
+   "genus": "m",
+   "hotspot": "hs-yakor",
+   "satz": "Я́корь о́чень тяжёлый.",
+   "satz_de": "Der Anker ist sehr schwer.",
+   "hinweis": "я́корь ist männlich: тяжёлый."
+  },
+  {
+   "id": "kanat",
+   "ru": "кана́т",
+   "de": "das Tau",
+   "genus": "m",
+   "hotspot": "hs-kanat",
+   "satz": "Кана́т де́ржит ло́дку.",
+   "satz_de": "Das Tau hält das Boot.",
+   "hinweis": "ло́дку – Akkusativ, denn wen oder was?"
+  },
+  {
+   "id": "knekht",
+   "ru": "кнехт",
+   "de": "der Poller",
+   "genus": "m",
+   "hotspot": "hs-knekht",
+   "satz": "Кана́т привя́зан к кне́хту.",
+   "satz_de": "Das Tau ist am Poller festgemacht.",
+   "hinweis": "к кне́хту – Dativ, denn к verlangt ihn."
+  },
+  {
+   "id": "krug",
+   "ru": "спаса́тельный круг",
+   "de": "der Rettungsring",
+   "genus": "m",
+   "hotspot": "hs-krug",
+   "satz": "Спаса́тельный круг виси́т на столбе́.",
+   "satz_de": "Der Rettungsring hängt am Pfosten.",
+   "hinweis": "на столбе́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "chaika",
+   "ru": "ча́йка",
+   "de": "die Möwe",
+   "genus": "f",
+   "hotspot": "hs-chaika",
+   "satz": "Ча́йка сиди́т на сва́е.",
+   "satz_de": "Die Möwe sitzt auf dem Pfahl.",
+   "hinweis": "на сва́е – Präpositiv, denn wo?"
+  },
+  {
+   "id": "kot",
+   "ru": "кот",
+   "de": "der Kater",
+   "genus": "m",
+   "hotspot": "hs-kot",
+   "satz": "Кот идёт впереди́.",
+   "satz_de": "Der Kater geht voraus.",
+   "hinweis": "впереди́ – „vorn, voraus“."
+  },
+  {
+   "id": "sugrob",
+   "ru": "сугро́б",
+   "de": "die Schneewehe",
+   "genus": "m",
+   "hotspot": "hs-sugrob",
+   "satz": "Мы обхо́дим сугро́б.",
+   "satz_de": "Wir gehen um die Schneewehe herum.",
+   "hinweis": "обходи́ть = um etwas herumgehen, mit Akkusativ."
+  },
+  {
+   "id": "fonar",
+   "ru": "фона́рь",
+   "de": "die Laterne",
+   "genus": "m",
+   "hotspot": "hs-fonar",
+   "satz": "Мы идём от фонаря́ до фонаря́.",
+   "satz_de": "Wir gehen von Laterne zu Laterne.",
+   "hinweis": "от … до … – beide mit Genitiv."
+  },
+  {
+   "id": "matros",
+   "ru": "матро́с",
+   "de": "der Matrose",
+   "genus": "m",
+   "hotspot": "hs-matros",
+   "satz": "Матро́с ждёт нас у тра́па.",
+   "satz_de": "Der Matrose erwartet uns am Steg.",
+   "hinweis": "у тра́па – Genitiv, denn у verlangt ihn."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "shlagbaum",
+   "ru": "шлагба́ум",
+   "de": "die Schranke",
+   "genus": "m",
+   "satz": "Шлагба́ум откры́т.",
+   "satz_de": "Die Schranke ist offen.",
+   "hinweis": "шлагба́ум ist männlich: откры́т."
+  },
+  {
+   "id": "vertolet",
+   "ru": "вертолёт",
+   "de": "der Hubschrauber",
+   "genus": "m",
+   "satz": "Вертолёт лети́т над фьо́рдом.",
+   "satz_de": "Der Hubschrauber fliegt über den Fjord.",
+   "hinweis": "над фьо́рдом – Instrumental, denn над (über) verlangt ihn."
+  },
+  {
+   "id": "voda",
+   "ru": "вода́",
+   "de": "das Wasser",
+   "genus": "f",
+   "satz": "Вода́ чёрная и холо́дная.",
+   "satz_de": "Das Wasser ist schwarz und kalt.",
+   "hinweis": "вода́ ist weiblich: чёрная, холо́дная."
+  },
+  {
+   "id": "lapki",
+   "ru": "следы́ кота́",
+   "de": "die Pfotenspuren",
+   "genus": "pl",
+   "satz": "Следы́ кота́ веду́т к ры́бе.",
+   "satz_de": "Die Pfotenspuren führen zum Fisch.",
+   "hinweis": "кота́ – Genitiv, denn wessen Spuren?"
+  },
+  {
+   "id": "les",
+   "ru": "лес",
+   "de": "der Wald",
+   "genus": "m",
+   "satz": "Мы прошли́ че́рез лес.",
+   "satz_de": "Wir sind durch den Wald gegangen.",
+   "hinweis": "че́рез лес – Akkusativ, denn че́рез verlangt ihn."
+  },
+  {
+   "id": "yolka",
+   "ru": "ёлка",
+   "de": "die Fichte",
+   "genus": "f",
+   "satz": "Ёлка вся в снегу́.",
+   "satz_de": "Die Fichte ist ganz verschneit.",
+   "hinweis": "в снегу́ – Präpositiv mit -у́."
+  },
+  {
+   "id": "sneg",
+   "ru": "снег",
+   "de": "der Schnee",
+   "genus": "m",
+   "satz": "Снег скрипи́т под нога́ми.",
+   "satz_de": "Der Schnee knirscht unter den Füßen.",
+   "hinweis": "под нога́ми – Instrumental, denn wo?"
+  },
+  {
+   "id": "bereg",
+   "ru": "бе́рег",
+   "de": "das Ufer",
+   "genus": "m",
+   "satz": "Мы вы́шли на бе́рег.",
+   "satz_de": "Wir sind ans Ufer gekommen.",
+   "hinweis": "на бе́рег – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "kamen",
+   "ru": "ка́мень",
+   "de": "der Stein",
+   "genus": "m",
+   "satz": "За ка́мнем не ду́ет.",
+   "satz_de": "Hinter dem Stein zieht es nicht.",
+   "hinweis": "за ка́мнем – Instrumental, denn wo?"
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка",
+   "de": "das Schild",
+   "genus": "f",
+   "satz": "На табли́чке напи́сано «Прича́л».",
+   "satz_de": "Auf dem Schild steht „Pier“.",
+   "hinweis": "на табли́чке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "ukazatel",
+   "ru": "указа́тель",
+   "de": "der Wegweiser",
+   "genus": "m",
+   "satz": "Указа́тель пока́зывает доро́гу.",
+   "satz_de": "Der Wegweiser zeigt den Weg.",
+   "hinweis": "доро́гу – Akkusativ, denn was?"
+  },
+  {
+   "id": "skameika",
+   "ru": "скаме́йка",
+   "de": "die Bank",
+   "genus": "f",
+   "satz": "Мы дошли́ до скаме́йки.",
+   "satz_de": "Wir sind bis zur Bank gegangen.",
+   "hinweis": "до скаме́йки – Genitiv, denn до (bis) verlangt ihn."
+  },
+  {
+   "id": "lopata",
+   "ru": "лопа́та",
+   "de": "die Schneeschaufel",
+   "genus": "f",
+   "satz": "Лопа́той чи́стят тропи́нку.",
+   "satz_de": "Mit der Schaufel räumt man den Pfad.",
+   "hinweis": "лопа́той – Instrumental, denn womit?"
+  },
+  {
+   "id": "yashchik",
+   "ru": "я́щик",
+   "de": "die Kiste",
+   "genus": "m",
+   "satz": "В я́щике рыба́цкие сна́сти.",
+   "satz_de": "In der Kiste ist Angelzeug.",
+   "hinweis": "в я́щике – Präpositiv, denn wo?"
+  },
+  {
+   "id": "set",
+   "ru": "сеть",
+   "de": "das Netz",
+   "genus": "f",
+   "satz": "Сеть со́хнет на я́щиках.",
+   "satz_de": "Das Netz trocknet auf den Kisten.",
+   "hinweis": "сеть ist weiblich."
+  },
+  {
+   "id": "bochka",
+   "ru": "бо́чка",
+   "de": "das Fass",
+   "genus": "f",
+   "satz": "Бо́чка стои́т на берегу́.",
+   "satz_de": "Das Fass steht am Ufer.",
+   "hinweis": "на берегу́ – Präpositiv mit -у́."
+  },
+  {
+   "id": "vedro",
+   "ru": "ведро́",
+   "de": "der Eimer",
+   "genus": "n",
+   "satz": "В ведре́ ры́ба.",
+   "satz_de": "Im Eimer ist Fisch.",
+   "hinweis": "в ведре́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "ryba",
+   "ru": "ры́ба",
+   "de": "der Fisch",
+   "genus": "f",
+   "satz": "Кот лю́бит ры́бу.",
+   "satz_de": "Der Kater mag Fisch.",
+   "hinweis": "ры́бу – Akkusativ, denn was?"
+  },
+  {
+   "id": "svaya",
+   "ru": "сва́я",
+   "de": "der Pfahl",
+   "genus": "f",
+   "satz": "Прича́л стои́т на сва́ях.",
+   "satz_de": "Der Pier steht auf Pfählen.",
+   "hinweis": "на сва́ях – Präpositiv Mehrzahl."
+  },
+  {
+   "id": "perila",
+   "ru": "пери́ла",
+   "de": "das Geländer",
+   "genus": "pl",
+   "satz": "Держи́тесь за пери́ла!",
+   "satz_de": "Halten Sie sich am Geländer fest!",
+   "hinweis": "за пери́ла – Akkusativ nach держа́ться за."
+  },
+  {
+   "id": "paluba",
+   "ru": "па́луба",
+   "de": "das Deck",
+   "genus": "f",
+   "satz": "На па́лубе скользко́.",
+   "satz_de": "Auf dem Deck ist es glatt.",
+   "hinweis": "на па́лубе – Präpositiv, denn wo?"
+  },
+  {
+   "id": "nomer",
+   "ru": "но́мер",
+   "de": "die Nummer",
+   "genus": "m",
+   "satz": "Како́й но́мер у ло́дки?",
+   "satz_de": "Welche Nummer hat das Boot?",
+   "hinweis": "у ло́дки – Genitiv: wörtlich „bei dem Boot“."
+  },
+  {
+   "id": "lampochka",
+   "ru": "ла́мпочка",
+   "de": "die Lampe am Turm",
+   "genus": "f",
+   "satz": "На ру́бке гори́т ла́мпочка.",
+   "satz_de": "Am Turm brennt eine Lampe.",
+   "hinweis": "на ру́бке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "periskop",
+   "ru": "периско́п",
+   "de": "das Periskop",
+   "genus": "m",
+   "satz": "Периско́п смо́трит на бе́рег.",
+   "satz_de": "Das Periskop schaut ans Ufer.",
+   "hinweis": "на бе́рег – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "antenna",
+   "ru": "анте́нна",
+   "de": "die Antenne",
+   "genus": "f",
+   "satz": "Анте́нна вы́ше ру́бки.",
+   "satz_de": "Die Antenne ist höher als der Turm.",
+   "hinweis": "вы́ше ру́бки – Genitiv nach der Steigerung."
+  },
+  {
+   "id": "flag",
+   "ru": "флаг",
+   "de": "die Flagge",
+   "genus": "m",
+   "satz": "На фла́ге напи́сано «Борщ».",
+   "satz_de": "Auf der Flagge steht „Borschtsch“.",
+   "hinweis": "на фла́ге – Präpositiv, denn wo?"
+  },
+  {
+   "id": "lestnitsa",
+   "ru": "ле́стница",
+   "de": "die Leiter",
+   "genus": "f",
+   "satz": "По ле́стнице поднима́ются на ру́бку.",
+   "satz_de": "Über die Leiter steigt man auf den Turm.",
+   "hinweis": "по ле́стнице – Dativ nach по."
+  },
+  {
+   "id": "svet",
+   "ru": "свет",
+   "de": "das Licht",
+   "genus": "m",
+   "satz": "Из лю́ка идёт тёплый свет.",
+   "satz_de": "Aus der Luke kommt warmes Licht.",
+   "hinweis": "из лю́ка – Genitiv, denn из verlangt ihn."
+  },
+  {
+   "id": "kryshka",
+   "ru": "кры́шка лю́ка",
+   "de": "der Lukendeckel",
+   "genus": "f",
+   "satz": "Кры́шка лю́ка откры́та.",
+   "satz_de": "Der Lukendeckel ist offen.",
+   "hinweis": "лю́ка – Genitiv, denn wessen Deckel?"
+  },
+  {
+   "id": "led",
+   "ru": "льди́на",
+   "de": "die Eisscholle",
+   "genus": "f",
+   "satz": "Льди́на плывёт ми́мо прича́ла.",
+   "satz_de": "Eine Eisscholle treibt am Pier vorbei.",
+   "hinweis": "ми́мо прича́ла – Genitiv, denn ми́мо verlangt ihn."
+  },
+  {
+   "id": "shlyupka",
+   "ru": "спаса́тельная шлю́пка",
+   "de": "das Rettungsboot",
+   "genus": "f",
+   "satz": "Шлю́пка стои́т на корабле́.",
+   "satz_de": "Das Rettungsboot steht auf dem Schiff.",
+   "hinweis": "на корабле́ – Präpositiv, denn wo? Die Betonung wandert ans Ende."
+  },
+  {
+   "id": "gora",
+   "ru": "гора́",
+   "de": "der Berg",
+   "genus": "f",
+   "satz": "За фьо́рдом го́ры.",
+   "satz_de": "Hinter dem Fjord sind Berge.",
+   "hinweis": "за фьо́рдом – Instrumental, denn wo?"
+  },
+  {
+   "id": "doma",
+   "ru": "дома́",
+   "de": "die Häuser",
+   "genus": "pl",
+   "satz": "В дома́х гори́т свет.",
+   "satz_de": "In den Häusern brennt Licht.",
+   "hinweis": "в дома́х – Präpositiv Mehrzahl."
+  },
+  {
+   "id": "mayak",
+   "ru": "мая́к",
+   "de": "der Leuchtturm",
+   "genus": "m",
+   "satz": "Мая́к све́тит над мо́рем.",
+   "satz_de": "Der Leuchtturm leuchtet über dem Meer.",
+   "hinweis": "над мо́рем – Instrumental, denn над verlangt ihn."
+  },
+  {
+   "id": "kreyser",
+   "ru": "кре́йсер",
+   "de": "der Kreuzer",
+   "genus": "m",
+   "satz": "Кре́йсер стои́т за ло́дкой.",
+   "satz_de": "Der Kreuzer liegt hinter dem Boot.",
+   "hinweis": "за ло́дкой – Instrumental, denn за bei „wo?“."
+  },
+  {
+   "id": "ledokol",
+   "ru": "ледоко́л",
+   "de": "der Eisbrecher",
+   "genus": "m",
+   "satz": "Ледоко́л лома́ет лёд.",
+   "satz_de": "Der Eisbrecher bricht das Eis.",
+   "hinweis": "лёд – Akkusativ; das ё fällt im Genitiv aus: льда."
+  },
+  {
+   "id": "korvet",
+   "ru": "корве́т",
+   "de": "die Korvette",
+   "genus": "m",
+   "satz": "Корве́т охраня́ет бе́рег.",
+   "satz_de": "Die Korvette bewacht die Küste.",
+   "hinweis": "корве́т ist im Russischen männlich."
+  },
+  {
+   "id": "storozhevik",
+   "ru": "сторожево́й ка́тер",
+   "de": "das Wachboot",
+   "genus": "m",
+   "satz": "Сторожево́й ка́тер ма́ленький и бы́стрый.",
+   "satz_de": "Das Wachboot ist klein und schnell.",
+   "hinweis": "ка́тер ist männlich: ма́ленький, бы́стрый."
+  },
+  {
+   "id": "avianosets",
+   "ru": "авиано́сец",
+   "de": "der Flugzeugträger",
+   "genus": "m",
+   "satz": "Авиано́сец стои́т далеко́.",
+   "satz_de": "Der Flugzeugträger liegt weit entfernt.",
+   "hinweis": "Im Genitiv fällt das е aus: авиано́сца."
+  },
+  {
+   "id": "pushka",
+   "ru": "пу́шка",
+   "de": "das Geschütz",
+   "genus": "f",
+   "satz": "Пу́шка накры́та сне́гом.",
+   "satz_de": "Das Geschütz ist mit Schnee bedeckt.",
+   "hinweis": "сне́гом – Instrumental, denn womit?"
+  },
+  {
+   "id": "radar",
+   "ru": "рада́р",
+   "de": "das Radar",
+   "genus": "m",
+   "satz": "Рада́р смо́трит в не́бо.",
+   "satz_de": "Das Radar schaut in den Himmel.",
+   "hinweis": "в не́бо – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "machta",
+   "ru": "ма́чта",
+   "de": "der Mast",
+   "genus": "f",
+   "satz": "На ма́чте виси́т флаг.",
+   "satz_de": "Am Mast hängt eine Flagge.",
+   "hinweis": "на ма́чте – Präpositiv, denn wo?"
+  },
+  {
+   "id": "illyuminator",
+   "ru": "иллюмина́тор",
+   "de": "das Bullauge",
+   "genus": "m",
+   "satz": "В иллюмина́торе гори́т свет.",
+   "satz_de": "Im Bullauge brennt Licht.",
+   "hinweis": "в иллюмина́торе – Präpositiv, denn wo?"
+  },
+  {
+   "id": "sosulka",
+   "ru": "сосу́лька",
+   "de": "der Eiszapfen",
+   "genus": "f",
+   "satz": "На борту́ вися́т сосу́льки.",
+   "satz_de": "An der Bordwand hängen Eiszapfen.",
+   "hinweis": "на борту́ – Präpositiv mit -у́."
+  },
+  {
+   "id": "siyanie",
+   "ru": "поля́рное сия́ние",
+   "de": "das Polarlicht",
+   "genus": "n",
+   "satz": "Над фьо́рдом поля́рное сия́ние.",
+   "satz_de": "Über dem Fjord ist Polarlicht.",
+   "hinweis": "над фьо́рдом – Instrumental."
+  },
+  {
+   "id": "nebo",
+   "ru": "не́бо",
+   "de": "der Himmel",
+   "genus": "n",
+   "satz": "Не́бо тёмное, хотя́ сейча́с день.",
+   "satz_de": "Der Himmel ist dunkel, obwohl Tag ist.",
+   "hinweis": "хотя́ = obwohl."
+  },
+  {
+   "id": "luna",
+   "ru": "луна́",
+   "de": "der Mond",
+   "genus": "f",
+   "satz": "Луна́ све́тит над гора́ми.",
+   "satz_de": "Der Mond scheint über den Bergen.",
+   "hinweis": "над гора́ми – Instrumental Mehrzahl."
+  }
+ ],
+ "raum": {
+  "helligkeit": 4.5,
+  "raster": 1.5,
+  "boden": "sneg",
+  "boeden": [
+   [
+    "voda",
+    -20,
+    -45,
+    30,
+    -12.6
+   ]
+  ],
+  "start": {
+   "x": 6.0,
+   "z": -0.9,
+   "dreh": 0,
+   "neig": -0.05
+  },
+  "grenzen": [
+   1.8,
+   -23.5,
+   10.2,
+   -0.35
+  ],
+  "wegpunkte": [
+   [
+    6.0,
+    -12.0
+   ],
+   [
+    6.0,
+    -13.5
+   ],
+   [
+    6.0,
+    -15.0
+   ],
+   [
+    6.0,
+    -16.5
+   ],
+   [
+    6.0,
+    -17.8
+   ],
+   [
+    6.0,
+    -19.4
+   ],
+   [
+    4.4,
+    -19.6
+   ],
+   [
+    7.6,
+    -19.4
+   ],
+   [
+    6.0,
+    -20.6
+   ],
+   [
+    6.0,
+    -21.6
+   ],
+   [
+    6.0,
+    -22.9
+   ],
+   [
+    4.6,
+    -23.0
+   ],
+   [
+    7.0,
+    -23.0
+   ]
+  ],
+  "orte": [
+   {
+    "x": 6.0,
+    "z": -0.9,
+    "dreh": 0,
+    "neig": -0.05,
+    "ru": "У шлагба́ума",
+    "de": "An der Schranke"
+   },
+   {
+    "x": 6.0,
+    "z": -5.0,
+    "dreh": 0,
+    "neig": -0.05,
+    "ru": "На тропи́нке",
+    "de": "Auf dem Pfad"
+   },
+   {
+    "x": 6.0,
+    "z": -10.6,
+    "dreh": 0,
+    "neig": -0.05,
+    "ru": "На берегу́",
+    "de": "Am Ufer"
+   },
+   {
+    "x": 6.0,
+    "z": -15.0,
+    "dreh": 0,
+    "neig": -0.05,
+    "ru": "На прича́ле",
+    "de": "Auf dem Pier"
+   },
+   {
+    "x": 6.0,
+    "z": -19.6,
+    "dreh": -0.15,
+    "neig": -0.05,
+    "ru": "У тра́па",
+    "de": "Am Steg"
+   },
+   {
+    "x": 6.0,
+    "z": -22.7,
+    "dreh": 0.12,
+    "neig": -0.62,
+    "ru": "У лю́ка",
+    "de": "An der Luke"
+   },
+   {
+    "x": 4.6,
+    "z": -18.7,
+    "dreh": -0.4,
+    "neig": -0.02,
+    "ru": "Вид на ло́дку",
+    "de": "Blick aufs Boot"
+   },
+   {
+    "x": 6.0,
+    "z": -18.6,
+    "dreh": 0.0,
+    "neig": 0.03,
+    "ru": "Вид на корабли́",
+    "de": "Blick auf die Schiffe"
+   }
+  ],
+  "ansicht": {
+   "lodka": 6,
+   "rubka": 4,
+   "mayak": 4,
+   "gora": 3,
+   "doma": 3,
+   "kreyser": {
+    "x": 4.0,
+    "z": -20.0,
+    "dreh": 0.25,
+    "neig": 0.05
+   },
+   "ledokol": {
+    "x": 7.6,
+    "z": -19.4,
+    "dreh": -0.85,
+    "neig": 0.0
+   },
+   "korvet": {
+    "x": 7.2,
+    "z": -15.5,
+    "dreh": -1.57,
+    "neig": 0.0
+   },
+   "storozhevik": {
+    "x": 4.9,
+    "z": -16.7,
+    "dreh": 1.45,
+    "neig": -0.08
+   },
+   "avianosets": {
+    "x": 4.4,
+    "z": -19.6,
+    "dreh": -0.42,
+    "neig": 0.02
+   },
+   "pushka": {
+    "x": 5.9,
+    "z": -20.3,
+    "dreh": 0.69,
+    "neig": 0.0
+   },
+   "siyanie": 2,
+   "nebo": 2,
+   "luna": 2,
+   "voda": 3,
+   "prichal": 2,
+   "vertolet": 3
+  },
+  "figuren": {
+   "matros": {
+    "name": "Матро́с Ко́ля",
+    "stimme": "maennlich",
+    "haar": "#8a6a3c",
+    "oben": "#1f2f4a",
+    "hose": "#1a1f2a",
+    "x": 3.7,
+    "z": -19.6,
+    "ry": 0.8,
+    "wort": "matros"
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "metel",
+   "ru": "Доро́га в мете́ль",
+   "de": "Der Weg im Schneesturm",
+   "zeichen": "🌨️",
+   "thema": "идти́ · дойти́ · перейти́ · до + Genitiv",
+   "szenen": [
+    {
+     "ru": "Начина́ется мете́ль.",
+     "de": "Ein Schneesturm beginnt.",
+     "blick": "nebo"
+    },
+    {
+     "ru": "Мы идём от шлагба́ума к мо́рю.",
+     "de": "Wir gehen von der Schranke zum Meer.",
+     "ort": {
+      "x": 6,
+      "z": -1.5,
+      "auf": {
+       "x": 6,
+       "y": 1.0,
+       "z": -8
+      }
+     }
+    },
+    {
+     "ru": "Сне́га мно́го, и идти́ тру́дно.",
+     "de": "Es liegt viel Schnee, und das Gehen ist schwer.",
+     "blick": "sugrob"
+    },
+    {
+     "ru": "Наконе́ц мы дошли́ до фонаря́.",
+     "de": "Endlich sind wir bis zur Laterne gekommen.",
+     "blick": "fonar"
+    },
+    {
+     "ru": "От фонаря́ мы идём до скаме́йки.",
+     "de": "Von der Laterne gehen wir bis zur Bank.",
+     "blick": "skameika"
+    },
+    {
+     "ru": "Мы обошли́ бо́чку и вы́шли на бе́рег.",
+     "de": "Wir sind um das Fass herumgegangen und ans Ufer gekommen.",
+     "blick": "bochka"
+    },
+    {
+     "ru": "Тепе́рь на́до перейти́ че́рез прича́л.",
+     "de": "Jetzt müssen wir über den Pier gehen.",
+     "ort": {
+      "x": 6,
+      "z": -12,
+      "auf": {
+       "x": 6,
+       "y": 0.5,
+       "z": -20
+      }
+     }
+    },
+    {
+     "ru": "Мы медле́нно перешли́ че́рез трап.",
+     "de": "Wir sind langsam über den Steg gegangen.",
+     "blick": "trap"
+    },
+    {
+     "ru": "Вот и ло́дка. Мы пришли́!",
+     "de": "Da ist das Boot. Wir sind angekommen!",
+     "blick": "lodka"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Отку́да иду́т лю́ди?",
+     "de": "Woher gehen die Leute los?",
+     "richtig": {
+      "ru": "От шлагба́ума.",
+      "de": "Von der Schranke."
+     },
+     "falsch": [
+      {
+       "ru": "От вокза́ла.",
+       "de": "Vom Bahnhof.",
+       "hinweis": "Vom Bahnhof ist nicht die Rede."
+      },
+      {
+       "ru": "От мая́ка.",
+       "de": "Vom Leuchtturm.",
+       "hinweis": "Lies den zweiten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "До чего́ они́ сна́чала дошли́?",
+     "de": "Bis wohin sind sie zuerst gekommen?",
+     "richtig": {
+      "ru": "До фонаря́.",
+      "de": "Bis zur Laterne."
+     },
+     "falsch": [
+      {
+       "ru": "До я́коря.",
+       "de": "Bis zum Anker.",
+       "hinweis": "Der Anker kommt nicht vor."
+      },
+      {
+       "ru": "До мая́ка.",
+       "de": "Bis zum Leuchtturm.",
+       "hinweis": "Der Leuchtturm steht drüben am Fjord."
+      }
+     ]
+    },
+    {
+     "ru": "Че́рез что на́до перейти́?",
+     "de": "Worüber muss man gehen?",
+     "richtig": {
+      "ru": "Че́рез прича́л.",
+      "de": "Über den Pier."
+     },
+     "falsch": [
+      {
+       "ru": "Че́рез лес.",
+       "de": "Durch den Wald.",
+       "hinweis": "Durch den Wald geht man hier nicht."
+      },
+      {
+       "ru": "Че́рез фьорд.",
+       "de": "Über den Fjord.",
+       "hinweis": "Zu Fuß geht das nicht."
+      }
+     ]
+    },
+    {
+     "ru": "Куда́ они́ пришли́?",
+     "de": "Wo sind sie angekommen?",
+     "richtig": {
+      "ru": "К ло́дке.",
+      "de": "Beim Boot."
+     },
+     "falsch": [
+      {
+       "ru": "К бу́дке.",
+       "de": "Beim Wachhäuschen.",
+       "hinweis": "Von dort sind sie losgegangen."
+      },
+      {
+       "ru": "К по́езду.",
+       "de": "Beim Zug.",
+       "hinweis": "Lies den letzten Satz."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    4,
+    6,
+    7,
+    9
+   ]
+  },
+  {
+   "id": "kot",
+   "ru": "Кот идёт впереди́",
+   "de": "Der Kater geht voraus",
+   "zeichen": "🐈",
+   "thema": "вы́йти · подойти́ · зайти́ · к + Dativ",
+   "szenen": [
+    {
+     "ru": "Кот вы́шел из бу́дки.",
+     "de": "Der Kater ist aus dem Wachhäuschen gekommen.",
+     "ort": {
+      "x": 6,
+      "z": -1.5,
+      "auf": {
+       "x": 6,
+       "y": 0.2,
+       "z": -5
+      }
+     }
+    },
+    {
+     "ru": "Он идёт по тропи́нке.",
+     "de": "Er geht den Pfad entlang.",
+     "blick": "tropinka"
+    },
+    {
+     "ru": "Мы идём за ним.",
+     "de": "Wir gehen ihm nach.",
+     "blick": "lapki"
+    },
+    {
+     "ru": "Кот подошёл к бо́чке, но там пу́сто.",
+     "de": "Der Kater ist zum Fass gegangen, aber dort ist nichts.",
+     "blick": "bochka"
+    },
+    {
+     "ru": "Пото́м он пошёл на прича́л.",
+     "de": "Dann ist er auf den Pier gegangen.",
+     "blick": "prichal"
+    },
+    {
+     "ru": "Он прошёл ми́мо круга́.",
+     "de": "Er ist am Rettungsring vorbeigegangen.",
+     "blick": "krug"
+    },
+    {
+     "ru": "Кот подошёл к ведру́.",
+     "de": "Der Kater ist zum Eimer gegangen.",
+     "blick": "vedro"
+    },
+    {
+     "ru": "В ведре́ ры́ба!",
+     "de": "Im Eimer ist Fisch!",
+     "blick": "ryba"
+    },
+    {
+     "ru": "Тепе́рь кот никуда́ не идёт.",
+     "de": "Jetzt geht der Kater nirgendwohin mehr.",
+     "blick": "kot"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Отку́да вы́шел кот?",
+     "de": "Woraus ist der Kater gekommen?",
+     "richtig": {
+      "ru": "Из бу́дки.",
+      "de": "Aus dem Wachhäuschen."
+     },
+     "falsch": [
+      {
+       "ru": "Из лю́ка.",
+       "de": "Aus der Luke.",
+       "hinweis": "Lies den ersten Satz."
+      },
+      {
+       "ru": "Из ведра́.",
+       "de": "Aus dem Eimer.",
+       "hinweis": "Beim Eimer endet die Geschichte."
+      }
+     ]
+    },
+    {
+     "ru": "К чему́ он подошёл сна́чала?",
+     "de": "Wohin ist er zuerst gegangen?",
+     "richtig": {
+      "ru": "К бо́чке.",
+      "de": "Zum Fass."
+     },
+     "falsch": [
+      {
+       "ru": "К ведру́.",
+       "de": "Zum Eimer.",
+       "hinweis": "Zum Eimer geht er später."
+      },
+      {
+       "ru": "К я́корю.",
+       "de": "Zum Anker.",
+       "hinweis": "Der Anker kommt nicht vor."
+      }
+     ]
+    },
+    {
+     "ru": "Ми́мо чего́ он прошёл?",
+     "de": "Woran ist er vorbeigegangen?",
+     "richtig": {
+      "ru": "Ми́мо круга́.",
+      "de": "Am Rettungsring."
+     },
+     "falsch": [
+      {
+       "ru": "Ми́мо мая́ка.",
+       "de": "Am Leuchtturm.",
+       "hinweis": "Der steht weit drüben."
+      },
+      {
+       "ru": "Ми́мо шко́лы.",
+       "de": "An der Schule.",
+       "hinweis": "Eine Schule gibt es hier nicht."
+      }
+     ]
+    },
+    {
+     "ru": "Что в ведре́?",
+     "de": "Was ist im Eimer?",
+     "richtig": {
+      "ru": "Ры́ба.",
+      "de": "Fisch."
+     },
+     "falsch": [
+      {
+       "ru": "Борщ.",
+       "de": "Borschtsch.",
+       "hinweis": "Borschtsch gibt es erst an Bord."
+      },
+      {
+       "ru": "Снег.",
+       "de": "Schnee.",
+       "hinweis": "Lies den vorletzten Satz."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    2,
+    4,
+    5,
+    7
+   ]
+  },
+  {
+   "id": "parol",
+   "ru": "Паро́ль у тра́па",
+   "de": "Die Losung am Steg",
+   "zeichen": "🔑",
+   "thema": "Losung: пройти́ · перейти́ че́рез · войти́ в",
+   "szenen": [
+    {
+     "ru": "У тра́па стои́т матро́с Ко́ля.",
+     "de": "Am Steg steht Matrose Kolja.",
+     "wer": "matros"
+    },
+    {
+     "ru": "— Стой! Кто идёт?",
+     "de": "„Halt! Wer da?“",
+     "wer": "matros"
+    },
+    {
+     "ru": "— Свои́! Мы идём на ло́дку.",
+     "de": "„Gut Freund! Wir gehen zum Boot.“",
+     "blick": "lodka"
+    },
+    {
+     "ru": "— Скажи́те паро́ль!",
+     "de": "„Sagen Sie die Losung!“",
+     "blick": "tablichka"
+    },
+    {
+     "ru": "— Паро́ль: «Борщ горя́чий».",
+     "de": "„Die Losung: Der Borschtsch ist heiß.“",
+     "wer": "matros"
+    },
+    {
+     "ru": "— О́тзыв: «Ло́жки гото́вы».",
+     "de": "„Die Antwort: Die Löffel sind bereit.“",
+     "wer": "matros"
+    },
+    {
+     "ru": "— Мо́жно пройти́ по тра́пу.",
+     "de": "„Sie dürfen über den Steg gehen.“",
+     "blick": "trap"
+    },
+    {
+     "ru": "Мы перехо́дим че́рез трап.",
+     "de": "Wir gehen über den Steg.",
+     "ort": {
+      "x": 6,
+      "z": -20.4,
+      "auf": {
+       "x": 6,
+       "y": 0,
+       "z": -24
+      }
+     }
+    },
+    {
+     "ru": "И вхо́дим в люк, где тепло́.",
+     "de": "Und wir gehen durch die Luke hinein, wo es warm ist.",
+     "blick": "lyuk"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кто стои́т у тра́па?",
+     "de": "Wer steht am Steg?",
+     "richtig": {
+      "ru": "Матро́с Ко́ля.",
+      "de": "Matrose Kolja."
+     },
+     "falsch": [
+      {
+       "ru": "Капита́н.",
+       "de": "Der Kapitän.",
+       "hinweis": "Der Kapitän ist an Bord."
+      },
+      {
+       "ru": "Часово́й Серёжа.",
+       "de": "Posten Serjoscha.",
+       "hinweis": "Er steht an der Schranke."
+      }
+     ]
+    },
+    {
+     "ru": "Како́й паро́ль?",
+     "de": "Wie lautet die Losung?",
+     "richtig": {
+      "ru": "«Борщ горя́чий».",
+      "de": "„Der Borschtsch ist heiß.“"
+     },
+     "falsch": [
+      {
+       "ru": "«Ло́жки гото́вы».",
+       "de": "„Die Löffel sind bereit.“",
+       "hinweis": "Das ist die Antwort darauf."
+      },
+      {
+       "ru": "«Снег бе́лый».",
+       "de": "„Der Schnee ist weiß.“",
+       "hinweis": "Lies den fünften Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Че́рез что они́ перехо́дят?",
+     "de": "Worüber gehen sie?",
+     "richtig": {
+      "ru": "Че́рез трап.",
+      "de": "Über den Steg."
+     },
+     "falsch": [
+      {
+       "ru": "Че́рез шлагба́ум.",
+       "de": "Über die Schranke.",
+       "hinweis": "Die Schranke liegt weit hinten."
+      },
+      {
+       "ru": "Че́рез го́ру.",
+       "de": "Über den Berg.",
+       "hinweis": "Lies den vorletzten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Куда́ они́ вхо́дят?",
+     "de": "Wo gehen sie hinein?",
+     "richtig": {
+      "ru": "В люк.",
+      "de": "In die Luke."
+     },
+     "falsch": [
+      {
+       "ru": "В бу́дку.",
+       "de": "Ins Wachhäuschen.",
+       "hinweis": "Das steht an der Schranke."
+      },
+      {
+       "ru": "В по́езд.",
+       "de": "In den Zug.",
+       "hinweis": "Lies den letzten Satz."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    2,
+    4,
+    5,
+    8
+   ]
+  },
+  {
+   "id": "port",
+   "ru": "Корабли́ в порту́",
+   "de": "Schiffe im Hafen",
+   "zeichen": "🚢",
+   "thema": "Wer macht was? · Akkusativ und в + Präpositiv",
+   "szenen": [
+    {
+     "ru": "В порту́ мно́го корабле́й.",
+     "de": "Im Hafen sind viele Schiffe.",
+     "ort": {
+      "x": 6,
+      "z": -18.6,
+      "auf": {
+       "x": 6,
+       "y": 1.0,
+       "z": -31
+      }
+     }
+    },
+    {
+     "ru": "За ло́дкой стои́т большо́й кре́йсер.",
+     "de": "Hinter dem Boot liegt ein großer Kreuzer.",
+     "blick": "kreyser"
+    },
+    {
+     "ru": "У него́ высо́кая ма́чта и рада́р.",
+     "de": "Er hat einen hohen Mast und ein Radar.",
+     "blick": "radar"
+    },
+    {
+     "ru": "Корве́т охраня́ет бе́рег.",
+     "de": "Die Korvette bewacht die Küste.",
+     "blick": "korvet"
+    },
+    {
+     "ru": "Ма́ленький ка́тер следи́т за поря́дком.",
+     "de": "Das kleine Wachboot sorgt für Ordnung.",
+     "blick": "storozhevik"
+    },
+    {
+     "ru": "Кра́сный ледоко́л лома́ет лёд.",
+     "de": "Der rote Eisbrecher bricht das Eis.",
+     "blick": "ledokol"
+    },
+    {
+     "ru": "Без него́ корабли́ не пройду́т.",
+     "de": "Ohne ihn kommen die Schiffe nicht durch.",
+     "blick": "led"
+    },
+    {
+     "ru": "Далеко́ стои́т авиано́сец.",
+     "de": "Weit draußen liegt ein Flugzeugträger.",
+     "blick": "avianosets"
+    },
+    {
+     "ru": "Матро́сы пьют чай и ждут весну́.",
+     "de": "Die Matrosen trinken Tee und warten auf den Frühling.",
+     "wer": "matros"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Како́й кора́бль стои́т за ло́дкой?",
+     "de": "Welches Schiff liegt hinter dem Boot?",
+     "richtig": {
+      "ru": "Кре́йсер.",
+      "de": "Der Kreuzer."
+     },
+     "falsch": [
+      {
+       "ru": "Ледоко́л.",
+       "de": "Der Eisbrecher.",
+       "hinweis": "Er ist rot und liegt seitlich. Lies den zweiten Satz."
+      },
+      {
+       "ru": "Корве́т.",
+       "de": "Die Korvette.",
+       "hinweis": "Sie bewacht die Küste."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лает корве́т?",
+     "de": "Was macht die Korvette?",
+     "richtig": {
+      "ru": "Он охраня́ет бе́рег.",
+      "de": "Sie bewacht die Küste."
+     },
+     "falsch": [
+      {
+       "ru": "Он лома́ет лёд.",
+       "de": "Sie bricht das Eis.",
+       "hinweis": "Das macht der Eisbrecher."
+      },
+      {
+       "ru": "Он ло́вит ры́бу.",
+       "de": "Sie fängt Fisch.",
+       "hinweis": "Lies den vierten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Что лома́ет ледоко́л?",
+     "de": "Was bricht der Eisbrecher?",
+     "richtig": {
+      "ru": "Лёд.",
+      "de": "Das Eis."
+     },
+     "falsch": [
+      {
+       "ru": "Ма́чту.",
+       "de": "Den Mast.",
+       "hinweis": "Er macht den Weg durch das Eis frei."
+      },
+      {
+       "ru": "Прича́л.",
+       "de": "Den Pier.",
+       "hinweis": "Lies den sechsten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Чего́ ждут матро́сы?",
+     "de": "Worauf warten die Matrosen?",
+     "richtig": {
+      "ru": "Весны́.",
+      "de": "Auf den Frühling."
+     },
+     "falsch": [
+      {
+       "ru": "Зимы́.",
+       "de": "Auf den Winter.",
+       "hinweis": "Winter ist es schon."
+      },
+      {
+       "ru": "По́езда.",
+       "de": "Auf den Zug.",
+       "hinweis": "Lies den letzten Satz."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    2,
+    4,
+    6,
+    8
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-prichal": {
+    "ru": "прича́л",
+    "de": "der Pier"
+   },
+   "ziel-u-tropinka": {
+    "ru": "тропи́нка",
+    "de": "der Pfad"
+   },
+   "ziel-u-trap": {
+    "ru": "трап",
+    "de": "der Steg"
+   },
+   "ziel-u-lyuk": {
+    "ru": "люк",
+    "de": "die Luke"
+   },
+   "ziel-u-rubka": {
+    "ru": "ру́бка",
+    "de": "der Turm des U-Boots"
+   },
+   "ziel-u-yakor": {
+    "ru": "я́корь",
+    "de": "der Anker"
+   },
+   "ziel-u-kanat": {
+    "ru": "кана́т",
+    "de": "das Tau"
+   },
+   "ziel-u-krug": {
+    "ru": "спаса́тельный круг",
+    "de": "der Rettungsring"
+   },
+   "ziel-u-chaika": {
+    "ru": "ча́йка",
+    "de": "die Möwe"
+   },
+   "ziel-u-kot": {
+    "ru": "кот",
+    "de": "der Kater"
+   },
+   "ziel-u-fonar": {
+    "ru": "фона́рь",
+    "de": "die Laterne"
+   },
+   "ziel-u-kamen": {
+    "ru": "ка́мень",
+    "de": "der Stein"
+   },
+   "ziel-u-tablichka": {
+    "ru": "табли́чка",
+    "de": "das Schild"
+   },
+   "ziel-u-lopata": {
+    "ru": "лопа́та",
+    "de": "die Schneeschaufel"
+   },
+   "ziel-u-set": {
+    "ru": "сеть",
+    "de": "das Netz"
+   },
+   "ziel-u-ryba": {
+    "ru": "ры́ба",
+    "de": "der Fisch"
+   },
+   "ziel-u-svaya": {
+    "ru": "сва́я",
+    "de": "der Pfahl"
+   },
+   "ziel-u-perila": {
+    "ru": "пери́ла",
+    "de": "das Geländer"
+   },
+   "ziel-u-nomer": {
+    "ru": "но́мер",
+    "de": "die Nummer"
+   },
+   "ziel-u-lampochka": {
+    "ru": "ла́мпочка",
+    "de": "die Lampe am Turm"
+   },
+   "ziel-u-antenna": {
+    "ru": "анте́нна",
+    "de": "die Antenne"
+   },
+   "ziel-u-kryshka": {
+    "ru": "кры́шка лю́ка",
+    "de": "der Lukendeckel"
+   },
+   "ziel-u-mayak": {
+    "ru": "мая́к",
+    "de": "der Leuchtturm"
+   },
+   "ziel-u-kreyser": {
+    "ru": "кре́йсер",
+    "de": "der Kreuzer"
+   },
+   "ziel-u-ledokol": {
+    "ru": "ледоко́л",
+    "de": "der Eisbrecher"
+   },
+   "ziel-u-korvet": {
+    "ru": "корве́т",
+    "de": "die Korvette"
+   },
+   "ziel-u-storozhevik": {
+    "ru": "сторожево́й ка́тер",
+    "de": "das Wachboot"
+   },
+   "ziel-u-radar": {
+    "ru": "рада́р",
+    "de": "das Radar"
+   }
+  },
+  "zadaniya": {
+   "titel": "Am Steg",
+   "text": "Matrose Kolja hat ein paar Bitten. Hör zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "prichal01",
+     "ru": "Держи́тесь за пери́ла!",
+     "de": "Halten Sie sich am Geländer fest!",
+     "ziel": "ziel-u-perila",
+     "hinweis": "Pfosten und Seil am Rand.",
+     "falsch": {
+      "ziel-u-svaya": "Das ist ein Pfahl unter dem Pier."
+     },
+     "danach": {
+      "ru": "Молоде́ц!",
+      "de": "Sehr gut!"
+     }
+    },
+    {
+     "id": "prichal02",
+     "ru": "Дойди́те до фонаря́.",
+     "de": "Gehen Sie bis zur Laterne.",
+     "ziel": "ziel-u-fonar",
+     "hinweis": "до + Genitiv: фона́рь → фонаря́.",
+     "falsch": {
+      "ziel-u-lampochka": "Das ist die kleine Lampe am Turm."
+     },
+     "danach": {
+      "ru": "Гото́во!",
+      "de": "Geschafft!"
+     }
+    },
+    {
+     "id": "prichal03",
+     "ru": "Подойди́те к я́корю.",
+     "de": "Gehen Sie zum Anker.",
+     "ziel": "ziel-u-yakor",
+     "hinweis": "Er lehnt am Ufer.",
+     "falsch": {
+      "ziel-u-kamen": "Das ist ein Stein, nicht der Anker."
+     },
+     "danach": {
+      "ru": "Тяжёлый, пра́вда?",
+      "de": "Schwer, nicht wahr?"
+     }
+    },
+    {
+     "id": "prichal04",
+     "ru": "Возьми́те спаса́тельный круг.",
+     "de": "Nehmen Sie den Rettungsring.",
+     "ziel": "ziel-u-krug",
+     "hinweis": "Rot-weiß, am Pfosten.",
+     "falsch": {
+      "ziel-u-kanat": "Das ist ein Tau."
+     },
+     "danach": {
+      "ru": "На вся́кий слу́чай.",
+      "de": "Für alle Fälle."
+     }
+    },
+    {
+     "id": "prichal05",
+     "ru": "Накорми́те кота́!",
+     "de": "Füttern Sie den Kater!",
+     "ziel": "ziel-u-ryba",
+     "hinweis": "Was frisst der Kater? Schau in den Eimer.",
+     "falsch": {
+      "ziel-u-kot": "Das ist der Kater selbst. Gib ihm den Fisch."
+     },
+     "danach": {
+      "ru": "Мур-мур!",
+      "de": "Schnurr!"
+     }
+    },
+    {
+     "id": "prichal06",
+     "ru": "Покажи́те, где ча́йка.",
+     "de": "Zeigen Sie, wo die Möwe ist.",
+     "ziel": "ziel-u-chaika",
+     "hinweis": "Weiß, auf einem Pfahl.",
+     "falsch": {
+      "ziel-u-kot": "Das ist der Kater."
+     },
+     "danach": {
+      "ru": "Вот она́!",
+      "de": "Da ist sie!"
+     }
+    },
+    {
+     "id": "prichal07",
+     "ru": "Прове́рьте кана́т.",
+     "de": "Prüfen Sie das Tau.",
+     "ziel": "ziel-u-kanat",
+     "hinweis": "Vom Poller zum Boot.",
+     "falsch": {
+      "ziel-u-set": "Das ist das Fischernetz."
+     },
+     "danach": {
+      "ru": "Де́ржит кре́пко.",
+      "de": "Hält fest."
+     }
+    },
+    {
+     "id": "prichal08",
+     "ru": "Посмотри́те на но́мер ло́дки.",
+     "de": "Schauen Sie sich die Nummer des Bootes an.",
+     "ziel": "ziel-u-nomer",
+     "hinweis": "Weiß am Turm.",
+     "falsch": {
+      "ziel-u-tablichka": "Das ist ein Schild an Land."
+     },
+     "danach": {
+      "ru": "Пятьдеся́т оди́н.",
+      "de": "Einundfünfzig."
+     }
+    },
+    {
+     "id": "prichal09",
+     "ru": "Перейди́те че́рез трап!",
+     "de": "Gehen Sie über den Steg!",
+     "ziel": "ziel-u-trap",
+     "hinweis": "че́рез + Akkusativ.",
+     "falsch": {
+      "ziel-u-prichal": "Das ist der Pier. Der Steg führt zum Boot."
+     },
+     "danach": {
+      "ru": "Осторо́жно!",
+      "de": "Vorsicht!"
+     }
+    },
+    {
+     "id": "prichal10",
+     "ru": "Откро́йте люк пошире́.",
+     "de": "Öffnen Sie die Luke weiter.",
+     "ziel": "ziel-u-kryshka",
+     "hinweis": "Der runde Deckel.",
+     "falsch": {
+      "ziel-u-lyuk": "Das ist die Öffnung. Zieh am Deckel."
+     },
+     "danach": {
+      "ru": "Там тепло́!",
+      "de": "Drinnen ist es warm!"
+     }
+    },
+    {
+     "id": "prichal11",
+     "ru": "Расчи́стите тропи́нку!",
+     "de": "Räumen Sie den Pfad frei!",
+     "ziel": "ziel-u-lopata",
+     "hinweis": "Womit? Mit der Schaufel.",
+     "falsch": {
+      "ziel-u-tropinka": "Das ist der Pfad. Womit räumst du ihn?"
+     },
+     "danach": {
+      "ru": "Тепе́рь ви́дно.",
+      "de": "Jetzt sieht man ihn."
+     }
+    },
+    {
+     "id": "prichal12",
+     "ru": "Покажи́те ледоко́л!",
+     "de": "Zeigen Sie den Eisbrecher!",
+     "ziel": "ziel-u-ledokol",
+     "hinweis": "Rot mit weißem Aufbau.",
+     "falsch": {
+      "ziel-u-kreyser": "Das ist der große graue Kreuzer."
+     },
+     "danach": {
+      "ru": "Он лома́ет лёд.",
+      "de": "Er bricht das Eis."
+     }
+    },
+    {
+     "id": "prichal13",
+     "ru": "Найди́те рада́р.",
+     "de": "Finden Sie das Radar.",
+     "ziel": "ziel-u-radar",
+     "hinweis": "Eine weiße Schüssel über dem Deck.",
+     "falsch": {
+      "ziel-u-antenna": "Das ist die Antenne des U-Boots."
+     },
+     "danach": {
+      "ru": "Он всё ви́дит.",
+      "de": "Es sieht alles."
+     }
+    },
+    {
+     "id": "prichal14",
+     "ru": "Покажи́те сторожево́й ка́тер!",
+     "de": "Zeigen Sie das Wachboot!",
+     "ziel": "ziel-u-storozhevik",
+     "hinweis": "Klein und türkis, links vom Pier.",
+     "falsch": {
+      "ziel-u-korvet": "Das ist die Korvette rechts vom Pier."
+     },
+     "danach": {
+      "ru": "Ма́ленький, но бы́стрый!",
+      "de": "Klein, aber schnell!"
+     }
+    },
+    {
+     "id": "prichal15",
+     "ru": "Где мая́к? Покажи́те!",
+     "de": "Wo ist der Leuchtturm? Zeigen Sie!",
+     "ziel": "ziel-u-mayak",
+     "hinweis": "Weiß und rot, rechts drüben.",
+     "falsch": {
+      "ziel-u-rubka": "Das ist der Turm des U-Boots."
+     },
+     "danach": {
+      "ru": "Све́тит!",
+      "de": "Er leuchtet!"
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "vorsilbe",
+   "titel": "Welches „gehen“?",
+   "zeichen": "👣",
+   "art": "luecke",
+   "regel": "<p><b>Gehen mit Vorsilben:</b> <b>пойти́</b> losgehen · <b>прийти́</b> ankommen · <b>дойти́ до</b> bis hin gehen · <b>подойти́ к</b> herangehen · <b>перейти́ че́рез</b> hinübergehen · <b>вы́йти из</b> hinausgehen · <b>войти́ в</b> hineingehen · <b>пройти́ ми́мо</b> vorbeigehen · <b>обойти́</b> herumgehen.</p>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "Мы … до фонаря́.",
+     "de": "Wir sind bis zur Laterne gegangen.",
+     "richtig": {
+      "text": "дошли́",
+      "erkl": "Bei до heißt es дойти́: bis hin.",
+      "de": "Wir sind bis zur Laterne gegangen."
+     },
+     "falsch": [
+      {
+       "text": "вы́шли",
+       "de": "sind hinausgegangen",
+       "hinweis": "вы́йти passt zu из."
+      },
+      {
+       "text": "вошли́",
+       "de": "sind hineingegangen",
+       "hinweis": "войти́ passt zu в."
+      }
+     ]
+    },
+    {
+     "text": "Кот … к ведру́.",
+     "de": "Der Kater ist zum Eimer gegangen.",
+     "richtig": {
+      "text": "подошёл",
+      "erkl": "к … → подойти́: herangehen.",
+      "de": "Der Kater ist zum Eimer gegangen."
+     },
+     "falsch": [
+      {
+       "text": "перешёл",
+       "de": "ist hinübergegangen",
+       "hinweis": "перейти́ passt zu че́рез."
+      },
+      {
+       "text": "вы́шел",
+       "de": "ist hinausgegangen",
+       "hinweis": "вы́йти passt zu из."
+      }
+     ]
+    },
+    {
+     "text": "Мы … че́рез трап.",
+     "de": "Wir sind über den Steg gegangen.",
+     "richtig": {
+      "text": "перешли́",
+      "erkl": "че́рез … → перейти́: hinüber.",
+      "de": "Wir sind über den Steg gegangen."
+     },
+     "falsch": [
+      {
+       "text": "дошли́",
+       "de": "sind bis hin gegangen",
+       "hinweis": "дойти́ verlangt до."
+      },
+      {
+       "text": "пришли́",
+       "de": "sind angekommen",
+       "hinweis": "прийти́ steht ohne че́рез."
+      }
+     ]
+    },
+    {
+     "text": "Матро́с … из лю́ка.",
+     "de": "Der Matrose ist aus der Luke gekommen.",
+     "richtig": {
+      "text": "вы́шел",
+      "erkl": "из … → вы́йти: hinaus.",
+      "de": "Der Matrose ist aus der Luke gekommen."
+     },
+     "falsch": [
+      {
+       "text": "вошёл",
+       "de": "ist hineingegangen",
+       "hinweis": "войти́ passt zu в, nicht zu из."
+      },
+      {
+       "text": "подошёл",
+       "de": "ist herangegangen",
+       "hinweis": "подойти́ passt zu к."
+      }
+     ]
+    },
+    {
+     "text": "Мы … в люк.",
+     "de": "Wir sind in die Luke hineingegangen.",
+     "richtig": {
+      "text": "вошли́",
+      "erkl": "в + Akkusativ → войти́: hinein.",
+      "de": "Wir sind in die Luke hineingegangen."
+     },
+     "falsch": [
+      {
+       "text": "вы́шли",
+       "de": "sind hinausgegangen",
+       "hinweis": "Das wäre из лю́ка."
+      },
+      {
+       "text": "обошли́",
+       "de": "sind herumgegangen",
+       "hinweis": "обойти́ steht ohne в."
+      }
+     ]
+    },
+    {
+     "text": "Кот … ми́мо круга́.",
+     "de": "Der Kater ist am Rettungsring vorbeigegangen.",
+     "richtig": {
+      "text": "прошёл",
+      "erkl": "ми́мо … → пройти́: vorbei.",
+      "de": "Der Kater ist am Rettungsring vorbeigegangen."
+     },
+     "falsch": [
+      {
+       "text": "подошёл",
+       "de": "ist herangegangen",
+       "hinweis": "подойти́ braucht к."
+      },
+      {
+       "text": "дошёл",
+       "de": "ist bis hin gegangen",
+       "hinweis": "дойти́ braucht до."
+      }
+     ]
+    },
+    {
+     "text": "Мы … сугро́б.",
+     "de": "Wir sind um die Schneewehe herumgegangen.",
+     "richtig": {
+      "text": "обошли́",
+      "erkl": "обойти́ + Akkusativ: herumgehen.",
+      "de": "Wir sind um die Schneewehe herumgegangen."
+     },
+     "falsch": [
+      {
+       "text": "вошли́",
+       "de": "sind hineingegangen",
+       "hinweis": "Dann hieße es в сугро́б."
+      },
+      {
+       "text": "дошли́",
+       "de": "sind bis hin gegangen",
+       "hinweis": "Dann hieße es до сугро́ба."
+      }
+     ]
+    },
+    {
+     "text": "Наконе́ц мы …!",
+     "de": "Endlich sind wir da!",
+     "richtig": {
+      "text": "пришли́",
+      "erkl": "прийти́: ankommen.",
+      "de": "Endlich sind wir da!"
+     },
+     "falsch": [
+      {
+       "text": "пошли́",
+       "de": "sind losgegangen",
+       "hinweis": "пойти́ ist der Anfang, nicht das Ziel."
+      },
+      {
+       "text": "ушли́",
+       "de": "sind weggegangen",
+       "hinweis": "уйти́ = weggehen."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wohin",
+   "titel": "Wohin mit к, до und че́рез?",
+   "zeichen": "🧭",
+   "art": "luecke",
+   "regel": "<p><b>Wohin zu Fuß?</b></p><table><tr><th>Wort</th><th>Fall</th><th>Beispiel</th></tr><tr><td><b>к</b> – auf … zu</td><td>Dativ</td><td>к ло́дке</td></tr><tr><td><b>до</b> – bis</td><td>Genitiv</td><td>до фонаря́</td></tr><tr><td><b>че́рез</b> – über, durch</td><td>Akkusativ</td><td>че́рез трап</td></tr><tr><td><b>по</b> – entlang</td><td>Dativ</td><td>по прича́лу</td></tr><tr><td><b>ми́мо</b> – vorbei an</td><td>Genitiv</td><td>ми́мо круга́</td></tr></table>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "Мы идём к …",
+     "de": "Wir gehen zum Boot.",
+     "richtig": {
+      "text": "ло́дке",
+      "erkl": "к + Dativ: ло́дка → ло́дке.",
+      "de": "Wir gehen zum Boot."
+     },
+     "falsch": [
+      {
+       "text": "ло́дку",
+       "de": "das Boot (Akkusativ)",
+       "hinweis": "к verlangt den Dativ."
+      },
+      {
+       "text": "ло́дки",
+       "de": "des Bootes",
+       "hinweis": "Genitiv steht nach до, nicht nach к."
+      }
+     ]
+    },
+    {
+     "text": "Мы дошли́ до …",
+     "de": "Wir sind bis zum Steg gegangen.",
+     "richtig": {
+      "text": "тра́па",
+      "erkl": "до + Genitiv: трап → тра́па.",
+      "de": "Wir sind bis zum Steg gegangen."
+     },
+     "falsch": [
+      {
+       "text": "тра́пу",
+       "de": "dem Steg",
+       "hinweis": "до verlangt den Genitiv."
+      },
+      {
+       "text": "трап",
+       "de": "der Steg",
+       "hinweis": "Nach до steht nicht die Grundform."
+      }
+     ]
+    },
+    {
+     "text": "Мы идём че́рез …",
+     "de": "Wir gehen über die Brücke.",
+     "richtig": {
+      "text": "мост",
+      "erkl": "че́рез + Akkusativ; unbelebt: unverändert.",
+      "de": "Wir gehen über die Brücke."
+     },
+     "falsch": [
+      {
+       "text": "мо́ста",
+       "de": "der Brücke",
+       "hinweis": "че́рез verlangt den Akkusativ."
+      },
+      {
+       "text": "мосту́",
+       "de": "auf der Brücke",
+       "hinweis": "Das steht nach на."
+      }
+     ]
+    },
+    {
+     "text": "Кот идёт по …",
+     "de": "Der Kater geht den Pfad entlang.",
+     "richtig": {
+      "text": "тропи́нке",
+      "erkl": "по + Dativ.",
+      "de": "Der Kater geht den Pfad entlang."
+     },
+     "falsch": [
+      {
+       "text": "тропи́нку",
+       "de": "den Pfad",
+       "hinweis": "по (entlang) verlangt den Dativ."
+      },
+      {
+       "text": "тропи́нки",
+       "de": "des Pfades",
+       "hinweis": "Genitiv passt nicht nach по."
+      }
+     ]
+    },
+    {
+     "text": "Подойди́те к …",
+     "de": "Gehen Sie zum Anker.",
+     "richtig": {
+      "text": "я́корю",
+      "erkl": "я́корь ist männlich: Dativ я́корю.",
+      "de": "Gehen Sie zum Anker."
+     },
+     "falsch": [
+      {
+       "text": "я́коря",
+       "de": "des Ankers",
+       "hinweis": "Das wäre nach до."
+      },
+      {
+       "text": "я́корем",
+       "de": "mit dem Anker",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ]
+    },
+    {
+     "text": "Мы прошли́ ми́мо …",
+     "de": "Wir sind am Eimer vorbeigegangen.",
+     "richtig": {
+      "text": "ведра́",
+      "erkl": "ми́мо + Genitiv: ведро́ → ведра́.",
+      "de": "Wir sind am Eimer vorbeigegangen."
+     },
+     "falsch": [
+      {
+       "text": "ведру́",
+       "de": "dem Eimer",
+       "hinweis": "ми́мо verlangt den Genitiv."
+      },
+      {
+       "text": "ведро́м",
+       "de": "mit dem Eimer",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ]
+    },
+    {
+     "text": "Мы перешли́ че́рез …",
+     "de": "Wir sind über den Weg gegangen.",
+     "richtig": {
+      "text": "доро́гу",
+      "erkl": "че́рез + Akkusativ: доро́га → доро́гу.",
+      "de": "Wir sind über den Weg gegangen."
+     },
+     "falsch": [
+      {
+       "text": "доро́ге",
+       "de": "auf dem Weg",
+       "hinweis": "че́рез verlangt den Akkusativ."
+      },
+      {
+       "text": "доро́ги",
+       "de": "des Weges",
+       "hinweis": "Genitiv passt nicht."
+      }
+     ]
+    },
+    {
+     "text": "От шлагба́ума до …",
+     "de": "Von der Schranke bis zum Meer.",
+     "richtig": {
+      "text": "мо́ря",
+      "erkl": "до + Genitiv: мо́ре → мо́ря.",
+      "de": "Von der Schranke bis zum Meer."
+     },
+     "falsch": [
+      {
+       "text": "мо́рю",
+       "de": "dem Meer",
+       "hinweis": "Dativ steht nach к."
+      },
+      {
+       "text": "мо́ре",
+       "de": "das Meer",
+       "hinweis": "Nach до steht der Genitiv."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bauen",
+   "titel": "Sag den Weg",
+   "zeichen": "🧩",
+   "art": "bauen",
+   "runde": 6,
+   "regel": "<p><b>Wohin zu Fuß?</b></p><table><tr><th>Wort</th><th>Fall</th><th>Beispiel</th></tr><tr><td><b>к</b> – auf … zu</td><td>Dativ</td><td>к ло́дке</td></tr><tr><td><b>до</b> – bis</td><td>Genitiv</td><td>до фонаря́</td></tr><tr><td><b>че́рез</b> – über, durch</td><td>Akkusativ</td><td>че́рез трап</td></tr><tr><td><b>по</b> – entlang</td><td>Dativ</td><td>по прича́лу</td></tr><tr><td><b>ми́мо</b> – vorbei an</td><td>Genitiv</td><td>ми́мо круга́</td></tr></table>",
+   "aufgaben": [
+    {
+     "ru": "Мы идём к ло́дке.",
+     "de": "Wir gehen zum Boot.",
+     "dazu": [
+      "ло́дку"
+     ],
+     "auch": [
+      "К ло́дке идём мы."
+     ],
+     "erkl": "к ло́дке – Dativ."
+    },
+    {
+     "ru": "Иди́те до фонаря́.",
+     "de": "Gehen Sie bis zur Laterne.",
+     "dazu": [
+      "фона́рь"
+     ],
+     "auch": [],
+     "erkl": "до фонаря́ – Genitiv."
+    },
+    {
+     "ru": "Кот перешёл че́рез трап.",
+     "de": "Der Kater ist über den Steg gegangen.",
+     "dazu": [
+      "тра́пу"
+     ],
+     "auch": [
+      "Че́рез трап перешёл кот."
+     ],
+     "erkl": "че́рез трап – Akkusativ."
+    },
+    {
+     "ru": "Мы идём по прича́лу.",
+     "de": "Wir gehen den Pier entlang.",
+     "dazu": [
+      "прича́ле"
+     ],
+     "auch": [
+      "По прича́лу мы идём."
+     ],
+     "erkl": "по прича́лу – Dativ."
+    },
+    {
+     "ru": "Матро́с ждёт нас у тра́па.",
+     "de": "Der Matrose erwartet uns am Steg.",
+     "dazu": [
+      "трап"
+     ],
+     "auch": [
+      "У тра́па нас ждёт матро́с."
+     ],
+     "erkl": "у тра́па – Genitiv."
+    },
+    {
+     "ru": "Мы вошли́ в люк.",
+     "de": "Wir sind durch die Luke hineingegangen.",
+     "dazu": [
+      "лю́ке"
+     ],
+     "auch": [
+      "В люк вошли́ мы."
+     ],
+     "erkl": "в люк – Akkusativ, denn wohin?"
+    }
+   ]
+  }
+ ]
+}

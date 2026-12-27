@@ -1,0 +1,2067 @@
+{
+ "entdecken_hinweis": "Schau dich im Fitnessraum um. Tippe alles an – auch die Körperteile auf dem Plakat.",
+ "woerter": [
+  {
+   "id": "dorozhka",
+   "ru": "бегова́я доро́жка",
+   "de": "das Laufband",
+   "genus": "f",
+   "hotspot": "hs-dorozhka",
+   "satz": "Па́па бежи́т по бегово́й доро́жке.",
+   "satz_de": "Papa läuft auf dem Laufband.",
+   "hinweis": "по доро́жке – Dativ, denn по (auf … entlang) verlangt ihn. Adjektiv -ая → -ой, Substantiv -а → -е."
+  },
+  {
+   "id": "ganteli",
+   "ru": "ганте́ли",
+   "de": "die Hanteln",
+   "genus": "pl",
+   "hotspot": "hs-ganteli",
+   "satz": "Де́душка поднима́ет ганте́ли.",
+   "satz_de": "Opa hebt die Hanteln.",
+   "hinweis": "ганте́ли – Akkusativ Mehrzahl, denn was? Unbelebt: wie im Nominativ. Einzahl: ганте́ль (weiblich)."
+  },
+  {
+   "id": "fitbol",
+   "ru": "фитбо́л",
+   "de": "der Gymnastikball",
+   "genus": "m",
+   "hotspot": "hs-fitbol",
+   "satz": "Ма́ша сиди́т на фитбо́ле.",
+   "satz_de": "Mascha sitzt auf dem Gymnastikball.",
+   "hinweis": "на фитбо́ле – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "kovrik",
+   "ru": "ко́врик",
+   "de": "die Matte",
+   "genus": "m",
+   "hotspot": "hs-kovrik",
+   "satz": "Я ложу́сь на ко́врик.",
+   "satz_de": "Ich lege mich auf die Matte.",
+   "hinweis": "на ко́врик – Akkusativ, denn wohin? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "velotrenazher",
+   "ru": "велотренажёр",
+   "de": "der Heimtrainer",
+   "genus": "m",
+   "hotspot": "hs-velotrenazher",
+   "satz": "Ма́ма кру́тит педа́ли на велотренажёре.",
+   "satz_de": "Mama tritt auf dem Heimtrainer in die Pedale.",
+   "hinweis": "на велотренажёре – Präpositiv, denn wo? Endung -е. Wörtlich „Fahrrad-Trainer“."
+  },
+  {
+   "id": "shvedskaya_stenka",
+   "ru": "шве́дская сте́нка",
+   "de": "die Sprossenwand",
+   "genus": "f",
+   "hotspot": "hs-shvedskaya_stenka",
+   "satz": "Ма́ша ле́зет по шве́дской сте́нке.",
+   "satz_de": "Mascha klettert an der Sprossenwand hoch.",
+   "hinweis": "по сте́нке – Dativ, denn по (an … entlang) verlangt ihn. шве́дская → шве́дской. Wörtlich „schwedische Wand“."
+  },
+  {
+   "id": "grusha",
+   "ru": "боксёрская гру́ша",
+   "de": "der Boxsack",
+   "genus": "f",
+   "hotspot": "hs-grusha",
+   "satz": "Андре́й бьёт по боксёрской гру́ше.",
+   "satz_de": "Andrej schlägt auf den Boxsack.",
+   "hinweis": "по гру́ше – Dativ, denn бить по = auf etwas schlagen. -а → -е. Wörtlich „Boxer-Birne“."
+  },
+  {
+   "id": "skakalka",
+   "ru": "скака́лка",
+   "de": "das Springseil",
+   "genus": "f",
+   "hotspot": "hs-skakalka",
+   "satz": "Ма́ша пры́гает со скака́лкой.",
+   "satz_de": "Mascha springt mit dem Springseil.",
+   "hinweis": "со скака́лкой – Instrumental, denn с (mit) verlangt ihn: -а → -ой."
+  },
+  {
+   "id": "vesy",
+   "ru": "весы́",
+   "de": "die Waage",
+   "genus": "pl",
+   "hotspot": "hs-vesy",
+   "satz": "Ба́рсик сиди́т на веса́х.",
+   "satz_de": "Barsik sitzt auf der Waage.",
+   "hinweis": "весы́ gibt es nur in der Mehrzahl. на веса́х – Präpositiv Mehrzahl, denn wo?"
+  },
+  {
+   "id": "zerkalo",
+   "ru": "зе́ркало",
+   "de": "der Spiegel",
+   "genus": "n",
+   "hotspot": "hs-zerkalo",
+   "satz": "Де́ти смо́трят в зе́ркало.",
+   "satz_de": "Die Kinder schauen in den Spiegel.",
+   "hinweis": "в зе́ркало – Akkusativ, denn wohin schauen sie? Sächlich: wie im Nominativ."
+  },
+  {
+   "id": "polotentse",
+   "ru": "полоте́нце",
+   "de": "das Handtuch",
+   "genus": "n",
+   "hotspot": "hs-polotentse",
+   "satz": "Па́па вытира́ет лицо́ полоте́нцем.",
+   "satz_de": "Papa trocknet sich das Gesicht mit dem Handtuch ab.",
+   "hinweis": "полоте́нцем – Instrumental, denn womit? Endung -е → -ем."
+  },
+  {
+   "id": "butylka",
+   "ru": "буты́лка",
+   "de": "die Wasserflasche",
+   "genus": "f",
+   "hotspot": "hs-butylka",
+   "satz": "В буты́лке холо́дная вода́.",
+   "satz_de": "In der Flasche ist kaltes Wasser.",
+   "hinweis": "в буты́лке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "skameyka",
+   "ru": "скаме́йка",
+   "de": "die Bank",
+   "genus": "f",
+   "hotspot": "hs-skameyka",
+   "satz": "Ма́ма сиди́т на скаме́йке.",
+   "satz_de": "Mama sitzt auf der Bank.",
+   "hinweis": "на скаме́йке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "plakat",
+   "ru": "плака́т",
+   "de": "das Plakat",
+   "genus": "m",
+   "hotspot": "hs-plakat",
+   "satz": "На плака́те ча́сти те́ла.",
+   "satz_de": "Auf dem Plakat sind die Körperteile.",
+   "hinweis": "на плака́те – Präpositiv, denn wo? Endung -е. ча́сти те́ла: те́ла – Genitiv, denn wessen Teile?"
+  },
+  {
+   "id": "obruch",
+   "ru": "о́бруч",
+   "de": "der Hula-Hoop-Reifen",
+   "genus": "m",
+   "hotspot": "hs-obruch",
+   "satz": "Ма́ша кру́тит о́бруч.",
+   "satz_de": "Mascha lässt den Reifen kreisen.",
+   "hinweis": "о́бруч – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "myach",
+   "ru": "мяч",
+   "de": "der Ball",
+   "genus": "m",
+   "hotspot": "hs-myach",
+   "satz": "Ко́ля броса́ет мяч.",
+   "satz_de": "Kolja wirft den Ball.",
+   "hinweis": "мяч – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "shtanga",
+   "ru": "шта́нга",
+   "de": "die Langhantel",
+   "genus": "f",
+   "satz": "Шта́нга о́чень тяжёлая.",
+   "satz_de": "Die Langhantel ist sehr schwer.",
+   "hinweis": "тяжёлая – weiblich, denn шта́нга ist weiblich: -ая."
+  },
+  {
+   "id": "girya",
+   "ru": "ги́ря",
+   "de": "die Kugelhantel",
+   "genus": "f",
+   "satz": "Де́душка берёт ги́рю.",
+   "satz_de": "Opa nimmt die Kugelhantel.",
+   "hinweis": "ги́рю – Akkusativ, denn was? Endung -я → -ю."
+  },
+  {
+   "id": "turnik",
+   "ru": "турни́к",
+   "de": "die Klimmzugstange",
+   "genus": "m",
+   "satz": "Па́па виси́т на турнике́.",
+   "satz_de": "Papa hängt an der Klimmzugstange.",
+   "hinweis": "на турнике́ – Präpositiv, denn wo? Die Betonung wandert auf -е́."
+  },
+  {
+   "id": "perchatki",
+   "ru": "перча́тки",
+   "de": "die Boxhandschuhe",
+   "genus": "pl",
+   "satz": "Перча́тки вися́т на стене́.",
+   "satz_de": "Die Handschuhe hängen an der Wand.",
+   "hinweis": "на стене́ – Präpositiv, denn wo? Einzahl: перча́тка."
+  },
+  {
+   "id": "kolonka",
+   "ru": "коло́нка",
+   "de": "der Lautsprecher",
+   "genus": "f",
+   "satz": "Из коло́нки игра́ет му́зыка.",
+   "satz_de": "Aus dem Lautsprecher kommt Musik.",
+   "hinweis": "из коло́нки – Genitiv, denn из (aus) verlangt ihn: -а → -и."
+  },
+  {
+   "id": "kubok",
+   "ru": "ку́бок",
+   "de": "der Pokal",
+   "genus": "m",
+   "satz": "Э́тот ку́бок вы́играл де́душка.",
+   "satz_de": "Diesen Pokal hat Opa gewonnen.",
+   "hinweis": "ку́бок – Akkusativ, denn was wurde gewonnen? де́душка ist der Handelnde (Nominativ). Beim Beugen fällt das о aus: ку́бка."
+  },
+  {
+   "id": "medal",
+   "ru": "меда́ль",
+   "de": "die Medaille",
+   "genus": "f",
+   "satz": "На по́лке лежи́т меда́ль.",
+   "satz_de": "Auf dem Regal liegt eine Medaille.",
+   "hinweis": "на по́лке – Präpositiv, denn wo? меда́ль endet auf -ь und ist weiblich."
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "satz": "Часы́ пока́зывают четы́ре часа́.",
+   "satz_de": "Die Uhr zeigt vier Uhr.",
+   "hinweis": "часы́ gibt es als Uhr nur in der Mehrzahl. четы́ре часа́ – nach 2, 3, 4 steht der Genitiv Einzahl."
+  },
+  {
+   "id": "polka",
+   "ru": "по́лка",
+   "de": "das Regal",
+   "genus": "f",
+   "satz": "По́лка виси́т на стене́.",
+   "satz_de": "Das Regal hängt an der Wand.",
+   "hinweis": "на стене́ – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "sekundomer",
+   "ru": "секундоме́р",
+   "de": "die Stoppuhr",
+   "genus": "m",
+   "satz": "Ма́ма берёт секундоме́р.",
+   "satz_de": "Mama nimmt die Stoppuhr.",
+   "hinweis": "секундоме́р – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "krossovki",
+   "ru": "кроссо́вки",
+   "de": "die Turnschuhe",
+   "genus": "pl",
+   "satz": "Я надева́ю кроссо́вки.",
+   "satz_de": "Ich ziehe die Turnschuhe an.",
+   "hinweis": "кроссо́вки – Akkusativ Mehrzahl, denn was? Einzahl: кроссо́вка."
+  },
+  {
+   "id": "sumka",
+   "ru": "су́мка",
+   "de": "die Sporttasche",
+   "genus": "f",
+   "satz": "Су́мка стои́т под скаме́йкой.",
+   "satz_de": "Die Tasche steht unter der Bank.",
+   "hinweis": "под скаме́йкой – Instrumental, denn под bei „wo?“: -а → -ой."
+  },
+  {
+   "id": "knopka",
+   "ru": "кно́пка",
+   "de": "der Knopf",
+   "genus": "f",
+   "satz": "Нажми́ кра́сную кно́пку!",
+   "satz_de": "Drück den roten Knopf!",
+   "hinweis": "кра́сную кно́пку – Akkusativ, denn was? -ая → -ую, -а → -у."
+  },
+  {
+   "id": "kot",
+   "ru": "кот",
+   "de": "der Kater",
+   "genus": "m",
+   "satz": "Кот сиди́т на веса́х.",
+   "satz_de": "Der Kater sitzt auf der Waage.",
+   "hinweis": "кот – Nominativ, denn er ist es, der sitzt."
+  },
+  {
+   "id": "golova",
+   "ru": "голова́",
+   "de": "der Kopf",
+   "genus": "f",
+   "satz": "У меня́ боли́т голова́.",
+   "satz_de": "Mir tut der Kopf weh.",
+   "hinweis": "голова́ – Nominativ: der Körperteil ist das Subjekt. у меня́ – Genitiv, denn у verlangt ihn."
+  },
+  {
+   "id": "sheya",
+   "ru": "ше́я",
+   "de": "der Hals",
+   "genus": "f",
+   "satz": "У ма́мы боли́т ше́я.",
+   "satz_de": "Mama tut der Hals weh.",
+   "hinweis": "у ма́мы – Genitiv, denn у verlangt ihn: -а → -ы. Das ist der Hals von außen (Kehle: го́рло)."
+  },
+  {
+   "id": "plecho",
+   "ru": "плечо́",
+   "de": "die Schulter",
+   "genus": "n",
+   "satz": "Пра́вое плечо́ боли́т.",
+   "satz_de": "Die rechte Schulter tut weh.",
+   "hinweis": "пра́вое – sächlich: -ое, denn плечо́ ist sächlich. Mehrzahl: пле́чи."
+  },
+  {
+   "id": "grud",
+   "ru": "грудь",
+   "de": "die Brust",
+   "genus": "f",
+   "satz": "Грудь поднима́ется при вдо́хе.",
+   "satz_de": "Die Brust hebt sich beim Einatmen.",
+   "hinweis": "при вдо́хе – Präpositiv, denn при (bei) verlangt ihn. грудь ist weiblich."
+  },
+  {
+   "id": "zhivot",
+   "ru": "живо́т",
+   "de": "der Bauch",
+   "genus": "m",
+   "satz": "У Ко́ли боли́т живо́т.",
+   "satz_de": "Kolja tut der Bauch weh.",
+   "hinweis": "у Ко́ли – Genitiv, denn у verlangt ihn: -я → -и."
+  },
+  {
+   "id": "ruka",
+   "ru": "рука́",
+   "de": "der Arm / die Hand",
+   "genus": "f",
+   "satz": "Подними́ пра́вую ру́ку!",
+   "satz_de": "Heb den rechten Arm!",
+   "hinweis": "пра́вую ру́ку – Akkusativ, denn was? -ая → -ую, -а → -у. рука́ heißt Arm und Hand."
+  },
+  {
+   "id": "koleno",
+   "ru": "коле́но",
+   "de": "das Knie",
+   "genus": "n",
+   "satz": "У де́душки боли́т коле́но.",
+   "satz_de": "Opa tut das Knie weh.",
+   "hinweis": "у де́душки – Genitiv, denn у verlangt ihn. Mehrzahl: коле́ни."
+  },
+  {
+   "id": "noga",
+   "ru": "нога́",
+   "de": "das Bein / der Fuß",
+   "genus": "f",
+   "satz": "Я поднима́ю ле́вую но́гу.",
+   "satz_de": "Ich hebe das linke Bein.",
+   "hinweis": "ле́вую но́гу – Akkusativ, denn was? нога́ heißt Bein und Fuß. Die Betonung springt: но́гу."
+  },
+  {
+   "id": "spina",
+   "ru": "спина́",
+   "de": "der Rücken",
+   "genus": "f",
+   "satz": "Держи́ спи́ну пря́мо!",
+   "satz_de": "Halt den Rücken gerade!",
+   "hinweis": "спи́ну – Akkusativ, denn was? -а → -у; die Betonung springt nach vorn."
+  },
+  {
+   "id": "dedushka",
+   "ru": "де́душка",
+   "de": "der Opa",
+   "genus": "m",
+   "satz": "Де́душка занима́ется спо́ртом ка́ждый день.",
+   "satz_de": "Opa treibt jeden Tag Sport.",
+   "hinweis": "спо́ртом – Instrumental, denn занима́ться verlangt ihn. де́душка endet auf -а, ist aber männlich."
+  },
+  {
+   "id": "papa",
+   "ru": "па́па",
+   "de": "der Papa",
+   "genus": "m",
+   "satz": "Па́па бежи́т по доро́жке.",
+   "satz_de": "Papa läuft auf dem Band.",
+   "hinweis": "по доро́жке – Dativ, denn по verlangt ihn. па́па endet auf -а, ist aber männlich."
+  },
+  {
+   "id": "masha",
+   "ru": "Ма́ша",
+   "de": "Mascha (Tochter)",
+   "genus": "f",
+   "satz": "Ма́ше во́семь лет.",
+   "satz_de": "Mascha ist acht Jahre alt.",
+   "hinweis": "Ма́ше – Dativ, denn das Alter steht im Dativ. во́семь лет – nach 5 und mehr Genitiv Mehrzahl."
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Fußboden",
+   "genus": "m",
+   "satz": "Ко́врик лежи́т на полу́.",
+   "satz_de": "Die Matte liegt auf dem Boden.",
+   "hinweis": "на полу́ – Präpositiv, denn wo? Sonderendung -у́."
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "На стене́ виси́т плака́т.",
+   "satz_de": "An der Wand hängt ein Plakat.",
+   "hinweis": "на стене́ – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (oben)",
+   "genus": "m",
+   "satz": "Гру́ша виси́т под потолко́м.",
+   "satz_de": "Der Boxsack hängt unter der Decke.",
+   "hinweis": "под потолко́м – Instrumental, denn под bei „wo?“. Das о fällt aus: потоло́к → потолко́м."
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Пли́нтус бе́лый.",
+   "satz_de": "Die Fußleiste ist weiß.",
+   "hinweis": "бе́лый – männlich, denn пли́нтус ist männlich."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "Откро́й окно́!",
+   "satz_de": "Mach das Fenster auf!",
+   "hinweis": "окно́ – Akkusativ, denn was? Sächlich: wie im Nominativ."
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "Подоко́нник широ́кий.",
+   "satz_de": "Die Fensterbank ist breit.",
+   "hinweis": "широ́кий – männlich: -ий nach к."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Закро́й дверь!",
+   "satz_de": "Mach die Tür zu!",
+   "hinweis": "дверь – Akkusativ, denn was? Weiblich auf -ь: unverändert."
+  },
+  {
+   "id": "shtory",
+   "ru": "што́ры",
+   "de": "die Vorhänge",
+   "genus": "pl",
+   "satz": "Што́ры жёлтые.",
+   "satz_de": "Die Vorhänge sind gelb.",
+   "hinweis": "жёлтые – Mehrzahl, denn што́ры ist Mehrzahl."
+  },
+  {
+   "id": "karniz",
+   "ru": "карни́з",
+   "de": "die Gardinenstange",
+   "genus": "m",
+   "satz": "Што́ры вися́т на карни́зе.",
+   "satz_de": "Die Vorhänge hängen an der Stange.",
+   "hinweis": "на карни́зе – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "batareya",
+   "ru": "батаре́я",
+   "de": "der Heizkörper",
+   "genus": "f",
+   "satz": "Батаре́я под окно́м тёплая.",
+   "satz_de": "Der Heizkörper unter dem Fenster ist warm.",
+   "hinweis": "под окно́м – Instrumental, denn под bei „wo?“: окно́ → окно́м."
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель у две́ри.",
+   "satz_de": "Der Schalter ist an der Tür.",
+   "hinweis": "у две́ри – Genitiv, denn у (bei) verlangt ihn: дверь → две́ри."
+  },
+  {
+   "id": "rozetka",
+   "ru": "розе́тка",
+   "de": "die Steckdose",
+   "genus": "f",
+   "satz": "Коло́нка включена́ в розе́тку.",
+   "satz_de": "Der Lautsprecher steckt in der Steckdose.",
+   "hinweis": "в розе́тку – Akkusativ, denn wohin (eingesteckt)? -а → -у."
+  },
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die Lampe",
+   "genus": "f",
+   "satz": "Ла́мпы вися́т под потолко́м.",
+   "satz_de": "Die Lampen hängen unter der Decke.",
+   "hinweis": "под потолко́м – Instrumental, denn под bei „wo?“."
+  }
+ ],
+ "raum": {
+  "start": {
+   "x": 3.45,
+   "z": -0.9,
+   "dreh": 0.68,
+   "neig": -0.2
+  },
+  "orte": [
+   {
+    "x": 3.45,
+    "z": -0.9,
+    "dreh": 0.68,
+    "neig": -0.2,
+    "ru": "Весь спортза́л",
+    "de": "ganzer Raum"
+   },
+   {
+    "x": 2.6,
+    "z": -1.2,
+    "dreh": 0.9,
+    "neig": -0.25,
+    "ru": "Бегова́я доро́жка",
+    "de": "Laufband"
+   },
+   {
+    "x": 2.9,
+    "z": -2.1,
+    "dreh": -1.5707963267948966,
+    "neig": -0.2,
+    "ru": "Зе́ркало",
+    "de": "Spiegelwand"
+   },
+   {
+    "x": 2.35,
+    "z": -2.55,
+    "dreh": 0,
+    "neig": -0.1,
+    "ru": "Плака́т",
+    "de": "Plakat"
+   },
+   {
+    "x": 2.55,
+    "z": -1.65,
+    "dreh": 3.141592653589793,
+    "neig": -0.4,
+    "ru": "Скаме́йка",
+    "de": "Bank"
+   }
+  ],
+  "spiegel": [
+   3.6,
+   1.45,
+   -2.2
+  ],
+  "figuren": {
+   "dedushka": {
+    "name": "Ива́н Ильи́ч",
+    "stimme": "maennlich",
+    "haar": "#d8d5ce",
+    "oben": "#7a6a4a",
+    "hose": "#4a4238",
+    "x": 1.15,
+    "z": -0.36,
+    "ry": 2.7,
+    "arme": "vor"
+   },
+   "papa": {
+    "name": "Андре́й",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#7d93ab",
+    "hose": "#3a3f4a",
+    "x": 1.3,
+    "z": -2.42,
+    "ry": -1.5707963267948966,
+    "podest": 0.16
+   },
+   "masha": {
+    "name": "Ма́ша",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a5a30",
+    "oben": "#d8a23f",
+    "hose": "#4f6f8f",
+    "gross": 0.78,
+    "x": 0.42,
+    "z": -0.42,
+    "ry": 2.4
+   },
+   "mama": {
+    "name": "Ве́ра",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#6b4226",
+    "oben": "#d9a7a0",
+    "hose": "#4a4f66",
+    "x": 1.4,
+    "z": -0.9,
+    "ry": 2.641592653589793,
+    "weg": true
+   },
+   "kolya": {
+    "name": "Ко́ля",
+    "stimme": "weiblich",
+    "haar": "#a8743e",
+    "oben": "#5f9a6a",
+    "hose": "#4a6a94",
+    "gross": 0.68,
+    "x": 3.0,
+    "z": -1.6,
+    "ry": 0,
+    "weg": true
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "plany",
+   "ru": "Больши́е пла́ны",
+   "de": "Große Pläne",
+   "zeichen": "🏃",
+   "thema": "Gute Vorsätze: бежа́ть, у меня́ боля́т",
+   "szenen": [
+    {
+     "ru": "Па́па вхо́дит в спортза́л.",
+     "de": "Papa kommt in den Fitnessraum.",
+     "blick": "papa",
+     "licht": "morgen",
+     "figuren": {
+      "papa": {
+       "x": 1.2,
+       "z": -1.2,
+       "ry": 1.2,
+       "podest": 0
+      },
+      "dedushka": {
+       "weg": true
+      },
+      "masha": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "С э́того дня я бе́гаю ка́ждое у́тро!",
+     "de": "Ab heute laufe ich jeden Morgen!",
+     "wer": "papa"
+    },
+    {
+     "ru": "Но на веса́х уже́ сиди́т Ба́рсик.",
+     "de": "Aber auf der Waage sitzt schon Barsik.",
+     "blick": "kot"
+    },
+    {
+     "ru": "Ба́рсик, уйди́, пожа́луйста!",
+     "de": "Barsik, geh bitte weg!",
+     "wer": "papa"
+    },
+    {
+     "ru": "Па́па бежи́т по бегово́й доро́жке.",
+     "de": "Papa läuft auf dem Laufband.",
+     "ort": {
+      "x": 3.1,
+      "z": -1.3,
+      "auf": {
+       "x": 1.3,
+       "y": 1.1,
+       "z": -2.42
+      }
+     },
+     "figuren": {
+      "papa": {
+       "x": 1.3,
+       "z": -2.42,
+       "ry": -1.5707963267948966,
+       "podest": 0.16
+      }
+     }
+    },
+    {
+     "ru": "Че́рез пять мину́т он остана́вливается.",
+     "de": "Nach fünf Minuten bleibt er stehen.",
+     "blick": "papa"
+    },
+    {
+     "ru": "Ой, как у меня́ боля́т но́ги!",
+     "de": "Oh, wie mir die Beine wehtun!",
+     "wer": "papa"
+    },
+    {
+     "ru": "Ве́ра вхо́дит с ча́шкой ко́фе.",
+     "de": "Wera kommt mit einer Tasse Kaffee herein.",
+     "figuren": {
+      "mama": {
+       "x": 2.2,
+       "z": -1.3,
+       "ry": -1.9,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Ты бе́гал всего́ пять мину́т!",
+     "de": "Du bist nur fünf Minuten gelaufen!",
+     "wer": "mama"
+    },
+    {
+     "ru": "Зато́ о́чень бы́стро!",
+     "de": "Dafür sehr schnell!",
+     "wer": "papa"
+    },
+    {
+     "ru": "Па́па сади́тся на фитбо́л и отдыха́ет.",
+     "de": "Papa setzt sich auf den Gymnastikball und ruht sich aus.",
+     "ort": {
+      "x": 2.5,
+      "z": -1.0,
+      "auf": {
+       "x": 3.6,
+       "y": 0.8,
+       "z": -2.95
+      }
+     },
+     "figuren": {
+      "papa": {
+       "x": 3.62,
+       "z": -2.95,
+       "ry": -0.55,
+       "sitzt": true,
+       "beine": true,
+       "podest": 0.14
+      }
+     }
+    },
+    {
+     "ru": "Ба́рсик зева́ет. Он занима́ется спо́ртом то́лько во сне.",
+     "de": "Barsik gähnt. Er treibt nur im Schlaf Sport.",
+     "blick": "kot"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кто сиди́т на веса́х?",
+     "de": "Wer sitzt auf der Waage?",
+     "richtig": {
+      "ru": "На веса́х сиди́т Ба́рсик.",
+      "de": "Auf der Waage sitzt Barsik."
+     },
+     "falsch": [
+      {
+       "ru": "На веса́х сиди́т па́па.",
+       "de": "Auf der Waage sitzt Papa.",
+       "hinweis": "Papa will auf die Waage, aber dort ist schon jemand."
+      },
+      {
+       "ru": "На веса́х сиди́т Ве́ра.",
+       "de": "Auf der Waage sitzt Wera.",
+       "hinweis": "Wera kommt erst später mit Kaffee."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько мину́т бе́гал па́па?",
+     "de": "Wie viele Minuten ist Papa gelaufen?",
+     "richtig": {
+      "ru": "Он бе́гал пять мину́т.",
+      "de": "Er ist fünf Minuten gelaufen."
+     },
+     "falsch": [
+      {
+       "ru": "Он бе́гал пятна́дцать мину́т.",
+       "de": "Er ist fünfzehn Minuten gelaufen.",
+       "hinweis": "пятна́дцать klingt ähnlich, ist aber 15. Wera nennt eine kleinere Zahl."
+      },
+      {
+       "ru": "Он бе́гал пятьдеся́т мину́т.",
+       "de": "Er ist fünfzig Minuten gelaufen.",
+       "hinweis": "пятьдеся́т ist 50. Dann hätte Wera nicht gelacht."
+      }
+     ]
+    },
+    {
+     "ru": "Что боли́т у па́пы?",
+     "de": "Was tut Papa weh?",
+     "richtig": {
+      "ru": "У него́ боля́т но́ги.",
+      "de": "Ihm tun die Beine weh."
+     },
+     "falsch": [
+      {
+       "ru": "У него́ боли́т голова́.",
+       "de": "Ihm tut der Kopf weh.",
+       "hinweis": "Er hat gerade gelaufen. Womit läuft man?"
+      },
+      {
+       "ru": "У него́ боли́т спина́.",
+       "de": "Ihm tut der Rücken weh.",
+       "hinweis": "Der Rücken kommt in dieser Geschichte nicht vor."
+      }
+     ]
+    },
+    {
+     "ru": "Где отдыха́ет па́па?",
+     "de": "Wo ruht sich Papa aus?",
+     "richtig": {
+      "ru": "Он отдыха́ет на фитбо́ле.",
+      "de": "Er ruht sich auf dem Gymnastikball aus."
+     },
+     "falsch": [
+      {
+       "ru": "Он отдыха́ет на крова́ти.",
+       "de": "Er ruht sich auf dem Bett aus.",
+       "hinweis": "Im Fitnessraum steht kein Bett. Er setzt sich auf etwas Rundes."
+      },
+      {
+       "ru": "Он отдыха́ет на ко́врике.",
+       "de": "Er ruht sich auf der Matte aus.",
+       "hinweis": "Er setzt sich, er legt sich nicht. Worauf?"
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    5,
+    7,
+    11
+   ]
+  },
+  {
+   "id": "dedushka",
+   "ru": "Де́душка — чемпио́н",
+   "de": "Opa ist Meister",
+   "zeichen": "🏋️",
+   "thema": "Опа turnt besser als alle: Imperative, боли́т",
+   "szenen": [
+    {
+     "ru": "Де́душка де́лает заря́дку.",
+     "de": "Opa macht Morgengymnastik.",
+     "blick": "dedushka",
+     "licht": "morgen",
+     "figuren": {
+      "dedushka": {
+       "x": 2.7,
+       "z": -1.75,
+       "ry": 0.2,
+       "arme": "vor"
+      },
+      "papa": {
+       "weg": true
+      },
+      "masha": {
+       "x": 1.4,
+       "z": -1.3,
+       "ry": 2.0
+      }
+     }
+    },
+    {
+     "ru": "Ма́ша смо́трит на него́ и смеётся.",
+     "de": "Mascha schaut ihm zu und lacht.",
+     "blick": "masha"
+    },
+    {
+     "ru": "Де́душка, в твои́ го́ды э́то тру́дно!",
+     "de": "Opa, in deinem Alter ist das schwer!",
+     "wer": "masha"
+    },
+    {
+     "ru": "Тру́дно? Смотри́ внима́тельно!",
+     "de": "Schwer? Schau genau hin!",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "Он поднима́ет тяжёлые ганте́ли.",
+     "de": "Er hebt schwere Hanteln.",
+     "blick": "ganteli",
+     "figuren": {
+      "dedushka": {
+       "x": 3.9,
+       "z": -2.2,
+       "ry": 1.5707963267948966,
+       "arme": "vor"
+      }
+     }
+    },
+    {
+     "ru": "Пото́м кру́тит о́бруч.",
+     "de": "Dann lässt er den Reifen kreisen.",
+     "blick": "obruch",
+     "figuren": {
+      "dedushka": {
+       "x": 3.5,
+       "z": -3.55,
+       "ry": 0,
+       "arme": "unten"
+      }
+     }
+    },
+    {
+     "ru": "Ого́! Вот э́то да!",
+     "de": "Wow! Nicht zu fassen!",
+     "wer": "masha"
+    },
+    {
+     "ru": "Тепе́рь твоя́ о́чередь, Ма́ша!",
+     "de": "Jetzt bist du dran, Mascha!",
+     "wer": "dedushka",
+     "figuren": {
+      "masha": {
+       "x": 2.6,
+       "z": -3.2,
+       "ry": 1.3
+      },
+      "dedushka": {
+       "x": 3.5,
+       "z": -2.4,
+       "ry": -2.4,
+       "arme": "unten"
+      }
+     }
+    },
+    {
+     "ru": "Ма́ша берёт о́бруч, и о́бруч сра́зу па́дает.",
+     "de": "Mascha nimmt den Reifen, und er fällt sofort hin.",
+     "blick": "obruch",
+     "figuren": {
+      "masha": {
+       "x": 3.45,
+       "z": -3.55,
+       "ry": 0
+      }
+     }
+    },
+    {
+     "ru": "Ой, у меня́ боли́т спина́!",
+     "de": "Oh, mir tut der Rücken weh!",
+     "wer": "masha"
+    },
+    {
+     "ru": "Ничего́, трениру́йся ка́ждый день!",
+     "de": "Macht nichts, trainiere jeden Tag!",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "А ско́лько лет трениру́ешься ты?",
+     "de": "Und wie viele Jahre trainierst du schon?",
+     "wer": "masha"
+    },
+    {
+     "ru": "Шестьдеся́т. Так что начни́ сего́дня!",
+     "de": "Sechzig. Also fang heute an!",
+     "wer": "dedushka"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что де́лает де́душка в нача́ле?",
+     "de": "Was macht Opa am Anfang?",
+     "richtig": {
+      "ru": "Он де́лает заря́дку.",
+      "de": "Er macht Morgengymnastik."
+     },
+     "falsch": [
+      {
+       "ru": "Он спит на скаме́йке.",
+       "de": "Er schläft auf der Bank.",
+       "hinweis": "Opa ist sehr wach. Denk an den ersten Satz."
+      },
+      {
+       "ru": "Он чита́ет газе́ту.",
+       "de": "Er liest die Zeitung.",
+       "hinweis": "Eine Zeitung kommt nicht vor. Er bewegt sich."
+      }
+     ]
+    },
+    {
+     "ru": "Что кру́тит де́душка?",
+     "de": "Was lässt Opa kreisen?",
+     "richtig": {
+      "ru": "Он кру́тит о́бруч.",
+      "de": "Er lässt den Reifen kreisen."
+     },
+     "falsch": [
+      {
+       "ru": "Он кру́тит мяч.",
+       "de": "Er dreht den Ball.",
+       "hinweis": "Ein Ball wird geworfen. Gesucht ist der runde Reifen."
+      },
+      {
+       "ru": "Он кру́тит ги́рю.",
+       "de": "Er dreht die Kugelhantel.",
+       "hinweis": "Die ги́ря ist schwer und wird gehoben, nicht gedreht."
+      }
+     ]
+    },
+    {
+     "ru": "Что боли́т у Ма́ши?",
+     "de": "Was tut Mascha weh?",
+     "richtig": {
+      "ru": "У неё боли́т спина́.",
+      "de": "Ihr tut der Rücken weh."
+     },
+     "falsch": [
+      {
+       "ru": "У неё боли́т нога́.",
+       "de": "Ihr tut das Bein weh.",
+       "hinweis": "Mascha nennt einen Körperteil, den man beim Reifen besonders braucht – nicht das Bein."
+      },
+      {
+       "ru": "У неё боли́т голова́.",
+       "de": "Ihr tut der Kopf weh.",
+       "hinweis": "Schau im Satz mit «Ой» nach."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько лет трениру́ется де́душка?",
+     "de": "Seit wie vielen Jahren trainiert Opa?",
+     "richtig": {
+      "ru": "Шестьдеся́т лет.",
+      "de": "Sechzig Jahre."
+     },
+     "falsch": [
+      {
+       "ru": "Шестна́дцать лет.",
+       "de": "Sechzehn Jahre.",
+       "hinweis": "шестна́дцать ist 16. Opa nennt eine viel größere Zahl."
+      },
+      {
+       "ru": "Шесть лет.",
+       "de": "Sechs Jahre.",
+       "hinweis": "шесть ist 6. Er trainiert viel länger."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    4,
+    6,
+    9,
+    13
+   ]
+  },
+  {
+   "id": "sorevnovanie",
+   "ru": "Соревнова́ние",
+   "de": "Der Wettkampf",
+   "zeichen": "🥇",
+   "thema": "Wettstreit zwischen Kindern: раз, быстре́е всех",
+   "szenen": [
+    {
+     "ru": "Ко́ля и Ма́ша реша́ют соревнова́ться.",
+     "de": "Kolja und Mascha beschließen, um die Wette zu springen.",
+     "ort": {
+      "x": 2.7,
+      "z": -3.4,
+      "auf": {
+       "x": 2.8,
+       "y": 0.9,
+       "z": -1.2
+      }
+     },
+     "licht": null,
+     "figuren": {
+      "kolya": {
+       "x": 3.2,
+       "z": -1.3,
+       "ry": -0.9,
+       "weg": false
+      },
+      "masha": {
+       "x": 2.3,
+       "z": -1.45,
+       "ry": 1.2
+      },
+      "dedushka": {
+       "weg": true
+      },
+      "papa": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Кто бо́льше раз пры́гнет че́рез скака́лку?",
+     "de": "Wer springt öfter über das Seil?",
+     "wer": "masha"
+    },
+    {
+     "ru": "Я! Коне́чно, я!",
+     "de": "Ich! Natürlich ich!",
+     "wer": "kolya"
+    },
+    {
+     "ru": "Ма́ма берёт секундоме́р.",
+     "de": "Mama nimmt die Stoppuhr.",
+     "figuren": {
+      "mama": {
+       "x": 2.2,
+       "z": -2.5,
+       "ry": 0.4,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Ма́ша пры́гает два́дцать раз.",
+     "de": "Mascha springt zwanzigmal.",
+     "blick": "masha"
+    },
+    {
+     "ru": "Тепе́рь ты, Ко́ля!",
+     "de": "Jetzt du, Kolja!",
+     "wer": "mama"
+    },
+    {
+     "ru": "Ко́ля пры́гает оди́н раз и сади́тся.",
+     "de": "Kolja springt einmal und setzt sich hin.",
+     "ort": {
+      "x": 2.1,
+      "z": -0.85,
+      "auf": {
+       "x": 2.9,
+       "y": 0.6,
+       "z": -1.7
+      }
+     },
+     "figuren": {
+      "kolya": {
+       "x": 3.0,
+       "z": -1.6,
+       "ry": -0.9,
+       "sitzt": true,
+       "beine": true,
+       "podest": -0.42,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "У меня́ боли́т коле́но!",
+     "de": "Mir tut das Knie weh!",
+     "wer": "kolya"
+    },
+    {
+     "ru": "Где боли́т? Покажи́!",
+     "de": "Wo tut es weh? Zeig her!",
+     "wer": "mama",
+     "figuren": {
+      "mama": {
+       "x": 2.55,
+       "z": -1.6,
+       "ry": 1.6,
+       "weg": false
+      },
+      "masha": {
+       "x": 1.6,
+       "z": -1.45,
+       "ry": 1.4
+      }
+     }
+    },
+    {
+     "ru": "Ко́ля пока́зывает на живо́т.",
+     "de": "Kolja zeigt auf den Bauch.",
+     "ort": {
+      "x": 2.1,
+      "z": -0.85,
+      "auf": {
+       "x": 2.9,
+       "y": 0.6,
+       "z": -1.7
+      }
+     }
+    },
+    {
+     "ru": "Я про́сто хочу́ есть!",
+     "de": "Ich habe einfach Hunger!",
+     "wer": "kolya"
+    },
+    {
+     "ru": "Тогда́ пойдёмте есть пиро́г!",
+     "de": "Dann lasst uns Kuchen essen gehen!",
+     "wer": "mama"
+    },
+    {
+     "ru": "И вот тут Ко́ля бежи́т быстре́е всех!",
+     "de": "Und jetzt rennt Kolja schneller als alle!",
+     "blick": "dver",
+     "figuren": {
+      "kolya": {
+       "x": 1.0,
+       "z": -0.9,
+       "ry": 0,
+       "weg": false
+      },
+      "masha": {
+       "x": 1.6,
+       "z": -1.7,
+       "ry": -0.3
+      },
+      "mama": {
+       "x": 2.3,
+       "z": -1.9,
+       "ry": -0.6,
+       "weg": false
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кто суди́т соревнова́ние?",
+     "de": "Wer ist Schiedsrichter?",
+     "richtig": {
+      "ru": "Ма́ма.",
+      "de": "Mama."
+     },
+     "falsch": [
+      {
+       "ru": "Де́душка.",
+       "de": "Opa.",
+       "hinweis": "Opa ist in dieser Geschichte nicht da. Wer holt die Stoppuhr?"
+      },
+      {
+       "ru": "Па́па.",
+       "de": "Papa.",
+       "hinweis": "Papa kommt nicht vor. Wer nimmt den секундоме́р?"
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько раз пры́гает Ма́ша?",
+     "de": "Wie oft springt Mascha?",
+     "richtig": {
+      "ru": "Два́дцать раз.",
+      "de": "Zwanzigmal."
+     },
+     "falsch": [
+      {
+       "ru": "Оди́н раз.",
+       "de": "Einmal.",
+       "hinweis": "Einmal springt jemand anderes – ihr Bruder."
+      },
+      {
+       "ru": "Двена́дцать раз.",
+       "de": "Zwölfmal.",
+       "hinweis": "двена́дцать ist 12. Mascha schafft mehr."
+      }
+     ]
+    },
+    {
+     "ru": "На что пока́зывает Ко́ля?",
+     "de": "Worauf zeigt Kolja?",
+     "richtig": {
+      "ru": "Он пока́зывает на живо́т.",
+      "de": "Er zeigt auf den Bauch."
+     },
+     "falsch": [
+      {
+       "ru": "Он пока́зывает на коле́но.",
+       "de": "Er zeigt auf das Knie.",
+       "hinweis": "Über das Knie klagt er erst – gezeigt wird dann etwas anderes."
+      },
+      {
+       "ru": "Он пока́зывает на ку́хню.",
+       "de": "Er zeigt auf die Küche.",
+       "hinweis": "Die Küche kommt erst am Ende."
+      }
+     ]
+    },
+    {
+     "ru": "Чего́ хо́чет Ко́ля?",
+     "de": "Was will Kolja?",
+     "richtig": {
+      "ru": "Он хо́чет есть.",
+      "de": "Er will essen."
+     },
+     "falsch": [
+      {
+       "ru": "Он хо́чет спать.",
+       "de": "Er will schlafen.",
+       "hinweis": "Er sagt selbst, was er will – es hat mit dem Bauch zu tun."
+      },
+      {
+       "ru": "Он хо́чет пить.",
+       "de": "Er will trinken.",
+       "hinweis": "пить ist trinken. Er sagt etwas anderes."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    4,
+    5,
+    8,
+    13
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-dorozhka": {
+    "ru": "бегова́я доро́жка",
+    "de": "das Laufband"
+   },
+   "ziel-u-ganteli": {
+    "ru": "ганте́ли",
+    "de": "die Hanteln"
+   },
+   "ziel-u-fitbol": {
+    "ru": "фитбо́л",
+    "de": "der Gymnastikball"
+   },
+   "ziel-u-kovrik": {
+    "ru": "ко́врик",
+    "de": "die Matte"
+   },
+   "ziel-u-velotrenazher": {
+    "ru": "велотренажёр",
+    "de": "der Heimtrainer"
+   },
+   "ziel-u-shvedskaya_stenka": {
+    "ru": "шве́дская сте́нка",
+    "de": "die Sprossenwand"
+   },
+   "ziel-u-grusha": {
+    "ru": "боксёрская гру́ша",
+    "de": "der Boxsack"
+   },
+   "ziel-u-skakalka": {
+    "ru": "скака́лка",
+    "de": "das Springseil"
+   },
+   "ziel-u-vesy": {
+    "ru": "весы́",
+    "de": "die Waage"
+   },
+   "ziel-u-zerkalo": {
+    "ru": "зе́ркало",
+    "de": "der Spiegel"
+   },
+   "ziel-u-obruch": {
+    "ru": "о́бруч",
+    "de": "der Hula-Hoop-Reifen"
+   },
+   "ziel-u-myach": {
+    "ru": "мяч",
+    "de": "der Ball"
+   },
+   "ziel-u-shtanga": {
+    "ru": "шта́нга",
+    "de": "die Langhantel"
+   },
+   "ziel-u-turnik": {
+    "ru": "турни́к",
+    "de": "die Klimmzugstange"
+   },
+   "ziel-u-perchatki": {
+    "ru": "перча́тки",
+    "de": "die Boxhandschuhe"
+   },
+   "ziel-u-kolonka": {
+    "ru": "коло́нка",
+    "de": "der Lautsprecher"
+   },
+   "ziel-u-chasy": {
+    "ru": "часы́",
+    "de": "die Uhr"
+   },
+   "ziel-u-kot": {
+    "ru": "кот",
+    "de": "der Kater"
+   },
+   "ziel-u-grud": {
+    "ru": "грудь",
+    "de": "die Brust"
+   },
+   "ziel-u-koleno": {
+    "ru": "коле́но",
+    "de": "das Knie"
+   },
+   "ziel-u-noga": {
+    "ru": "нога́",
+    "de": "das Bein / der Fuß"
+   },
+   "ziel-u-spina": {
+    "ru": "спина́",
+    "de": "der Rücken"
+   },
+   "ziel-u-pol": {
+    "ru": "пол",
+    "de": "der Fußboden"
+   },
+   "ziel-u-okno": {
+    "ru": "окно́",
+    "de": "das Fenster"
+   }
+  },
+  "zadaniya": {
+   "titel": "Sportstunde mit Opa",
+   "text": "Opa gibt die Kommandos. Hör zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "sportzal01",
+     "ru": "Возьми́ ганте́ли!",
+     "de": "Nimm die Hanteln!",
+     "ziel": "ziel-u-ganteli",
+     "hinweis": "Sie liegen auf dem Ständer vor dem Spiegel.",
+     "falsch": {
+      "ziel-u-shtanga": "Das ist die шта́нга – die große Langhantel. ганте́ли sind die kleinen."
+     },
+     "danach": {
+      "ru": "Молоде́ц! Де́сять раз!",
+      "de": "Prima! Zehnmal!"
+     }
+    },
+    {
+     "id": "sportzal02",
+     "ru": "Встань на весы́!",
+     "de": "Stell dich auf die Waage!",
+     "ziel": "ziel-u-vesy",
+     "hinweis": "Die weiße Platte auf dem Boden.",
+     "falsch": {
+      "ziel-u-kot": "Das ist der Kater, der schon auf der Waage sitzt. Tippe die Waage darunter an."
+     },
+     "danach": {
+      "ru": "Ого́, ты растёшь!",
+      "de": "Oh, du wächst!"
+     }
+    },
+    {
+     "id": "sportzal03",
+     "ru": "Ляг на ко́врик!",
+     "de": "Leg dich auf die Matte!",
+     "ziel": "ziel-u-kovrik",
+     "hinweis": "Sie ist lila und liegt in der Mitte.",
+     "falsch": {
+      "ziel-u-pol": "Das ist der Boden – пол. Gesucht ist die weiche Matte."
+     },
+     "danach": {
+      "ru": "Тепе́рь отдыха́й.",
+      "de": "Jetzt ruh dich aus."
+     }
+    },
+    {
+     "id": "sportzal04",
+     "ru": "Сядь на фитбо́л!",
+     "de": "Setz dich auf den Gymnastikball!",
+     "ziel": "ziel-u-fitbol",
+     "hinweis": "Der große türkise Ball.",
+     "falsch": {
+      "ziel-u-myach": "Das ist мяч – der kleine Ball. фитбо́л ist der große zum Sitzen."
+     },
+     "danach": {
+      "ru": "Держи́ спи́ну пря́мо!",
+      "de": "Halt den Rücken gerade!"
+     }
+    },
+    {
+     "id": "sportzal05",
+     "ru": "Побе́гай на бегово́й доро́жке!",
+     "de": "Lauf ein bisschen auf dem Laufband!",
+     "ziel": "ziel-u-dorozhka",
+     "hinweis": "Am Fenster.",
+     "falsch": {
+      "ziel-u-velotrenazher": "Das ist der Heimtrainer. доро́жка ist das lange Band zum Laufen."
+     },
+     "danach": {
+      "ru": "Хва́тит, ты уже́ уста́л!",
+      "de": "Es reicht, du bist schon müde!"
+     }
+    },
+    {
+     "id": "sportzal06",
+     "ru": "Покрути́ педа́ли на велотренажёре!",
+     "de": "Tritt auf dem Heimtrainer in die Pedale!",
+     "ziel": "ziel-u-velotrenazher",
+     "hinweis": "Er steht neben der Bank.",
+     "falsch": {
+      "ziel-u-dorozhka": "Auf der доро́жка läuft man. Gesucht ist das Rad."
+     },
+     "danach": {
+      "ru": "Бы́стрее, бы́стрее!",
+      "de": "Schneller, schneller!"
+     }
+    },
+    {
+     "id": "sportzal07",
+     "ru": "Уда́рь по боксёрской гру́ше!",
+     "de": "Schlag auf den Boxsack!",
+     "ziel": "ziel-u-grusha",
+     "hinweis": "Er hängt rot an der Decke.",
+     "falsch": {
+      "ziel-u-perchatki": "Die Handschuhe ziehst du an. Schlage auf den großen Sack."
+     },
+     "danach": {
+      "ru": "Ух! Вот э́то уда́р!",
+      "de": "Uff! Was für ein Schlag!"
+     }
+    },
+    {
+     "id": "sportzal08",
+     "ru": "Посмотри́ на себя́ в зе́ркало!",
+     "de": "Schau dich im Spiegel an!",
+     "ziel": "ziel-u-zerkalo",
+     "hinweis": "Die große Spiegelwand.",
+     "falsch": {
+      "ziel-u-okno": "Das ist окно́ – das Fenster."
+     },
+     "danach": {
+      "ru": "Како́й ты си́льный!",
+      "de": "Wie stark du bist!"
+     }
+    },
+    {
+     "id": "sportzal09",
+     "ru": "Пры́гай со скака́лкой!",
+     "de": "Spring mit dem Springseil!",
+     "ziel": "ziel-u-skakalka",
+     "hinweis": "Es hängt rot an der Wand neben der Bank.",
+     "falsch": {
+      "ziel-u-obruch": "Das ist о́бруч – der Reifen. скака́лка ist das Seil."
+     },
+     "danach": {
+      "ru": "Раз, два, три!",
+      "de": "Eins, zwei, drei!"
+     }
+    },
+    {
+     "id": "sportzal10",
+     "ru": "Покрути́ о́бруч!",
+     "de": "Lass den Reifen kreisen!",
+     "ziel": "ziel-u-obruch",
+     "hinweis": "Er hängt an der grünen Wand.",
+     "falsch": {
+      "ziel-u-skakalka": "Das ist das Springseil. о́бруч ist der Ring."
+     },
+     "danach": {
+      "ru": "Как у циркача́!",
+      "de": "Wie beim Zirkus!"
+     }
+    },
+    {
+     "id": "sportzal11",
+     "ru": "Зале́зь на шве́дскую сте́нку!",
+     "de": "Klettere auf die Sprossenwand!",
+     "ziel": "ziel-u-shvedskaya_stenka",
+     "hinweis": "Sie steht an der grünen Wand links.",
+     "falsch": {
+      "ziel-u-turnik": "Das ist der турни́к – die Stange oben. сте́нка sind die vielen Sprossen."
+     },
+     "danach": {
+      "ru": "Осторо́жно, не упади́!",
+      "de": "Vorsicht, fall nicht runter!"
+     }
+    },
+    {
+     "id": "sportzal12",
+     "ru": "Покажи́ на плака́те коле́но!",
+     "de": "Zeig auf dem Plakat das Knie!",
+     "ziel": "ziel-u-koleno",
+     "hinweis": "Ein Gelenk zwischen Oberschenkel und Unterschenkel.",
+     "falsch": {
+      "ziel-u-noga": "Das ist das Bein – нога́. Gesucht ist das Gelenk in der Mitte."
+     },
+     "danach": {
+      "ru": "Ве́рно!",
+      "de": "Richtig!"
+     }
+    },
+    {
+     "id": "sportzal13",
+     "ru": "Покажи́ на плака́те спи́ну!",
+     "de": "Zeig auf dem Plakat den Rücken!",
+     "ziel": "ziel-u-spina",
+     "hinweis": "Man sieht ihn auf der Figur von hinten.",
+     "falsch": {
+      "ziel-u-grud": "Das ist die грудь – die Brust vorn. спина́ ist hinten."
+     },
+     "danach": {
+      "ru": "Пра́вильно!",
+      "de": "Stimmt!"
+     }
+    },
+    {
+     "id": "sportzal14",
+     "ru": "Включи́ му́зыку!",
+     "de": "Schalte Musik ein!",
+     "ziel": "ziel-u-kolonka",
+     "hinweis": "Der Lautsprecher steht auf dem Regal.",
+     "falsch": {
+      "ziel-u-chasy": "Das ist die Uhr. Musik kommt aus der коло́нка."
+     },
+     "danach": {
+      "ru": "С му́зыкой веселе́е!",
+      "de": "Mit Musik ist es lustiger!"
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "imp",
+   "titel": "Befehle und Wehwehchen",
+   "zeichen": "💪",
+   "art": "luecke",
+   "regel": "<p><b>Befehle (Imperativ)</b>: an eine Person (ты) <b>-и</b>, <b>-й</b> oder <b>-ь</b>; an mehrere oder höflich (вы) noch <b>-те</b> dazu.</p><table><tr><th>ты</th><th>вы</th><th></th></tr><tr><td><b>подними́</b></td><td><b>подними́те</b></td><td>heb, hebt</td></tr><tr><td><b>пры́гай</b></td><td><b>пры́гайте</b></td><td>spring, springt</td></tr><tr><td><b>сядь</b></td><td><b>ся́дьте</b></td><td>setz dich, setzt euch</td></tr></table><p><b>Wehtun</b>: у + Genitiv + <b>боли́т</b> (ein Körperteil) oder <b>боля́т</b> (mehrere): <b>У меня́ боли́т голова́.</b> · <b>У меня́ боля́т но́ги.</b></p>",
+   "runde": 10,
+   "aufgaben": [
+    {
+     "text": "Ма́ша, … ру́ки!",
+     "de": "Mascha, heb die Arme!",
+     "richtig": {
+      "text": "подними́",
+      "erkl": "Du-Befehl an eine Person → -и́.",
+      "de": "Mascha, heb die Arme!"
+     },
+     "falsch": [
+      {
+       "text": "подними́те",
+       "de": "hebt, heben Sie",
+       "hinweis": "Das -те ist für mehrere oder für „Sie“. Mascha ist eine Person."
+      },
+      {
+       "text": "поднима́ешь",
+       "de": "du hebst",
+       "hinweis": "Das ist eine Feststellung, kein Befehl."
+      }
+     ],
+     "blick": "ruka"
+    },
+    {
+     "text": "Ребя́та, … вме́сте!",
+     "de": "Kinder, springt zusammen!",
+     "richtig": {
+      "text": "пры́гайте",
+      "erkl": "Mehrere werden angesprochen → -йте.",
+      "de": "Kinder, springt zusammen!"
+     },
+     "falsch": [
+      {
+       "text": "пры́гай",
+       "de": "spring (du)",
+       "hinweis": "Das gilt nur für eine Person. ребя́та sind mehrere."
+      },
+      {
+       "text": "пры́гают",
+       "de": "sie springen",
+       "hinweis": "Das ist eine Feststellung über andere, kein Befehl."
+      }
+     ],
+     "blick": "skakalka"
+    },
+    {
+     "text": "Ни́на Петро́вна, …, пожа́луйста!",
+     "de": "Nina Petrowna, setzen Sie sich bitte!",
+     "richtig": {
+      "text": "ся́дьте",
+      "erkl": "Vorname + Vatersname = höfliches вы → -те.",
+      "de": "Nina Petrowna, setzen Sie sich bitte!"
+     },
+     "falsch": [
+      {
+       "text": "сядь",
+       "de": "setz dich",
+       "hinweis": "Das ist die Du-Form. Mit Vornamen und Vatersnamen siezt man."
+      },
+      {
+       "text": "ся́дете",
+       "de": "Sie werden sich setzen",
+       "hinweis": "Das ist Zukunft, kein Befehl. Der Befehl endet auf -ьте."
+      }
+     ],
+     "blick": "skameyka"
+    },
+    {
+     "text": "Па́па, … спи́ну пря́мо!",
+     "de": "Papa, halt den Rücken gerade!",
+     "richtig": {
+      "text": "держи́",
+      "erkl": "Du-Befehl von держа́ть → -и́.",
+      "de": "Papa, halt den Rücken gerade!"
+     },
+     "falsch": [
+      {
+       "text": "держи́те",
+       "de": "haltet, halten Sie",
+       "hinweis": "Zum Papa sagt man ты."
+      },
+      {
+       "text": "де́ржишь",
+       "de": "du hältst",
+       "hinweis": "Das ist eine Feststellung, kein Befehl."
+      }
+     ],
+     "blick": "spina"
+    },
+    {
+     "text": "Ко́ля, … на ко́врик!",
+     "de": "Kolja, leg dich auf die Matte!",
+     "richtig": {
+      "text": "ляг",
+      "erkl": "Kurzer Befehl von лечь: ляг.",
+      "de": "Kolja, leg dich auf die Matte!"
+     },
+     "falsch": [
+      {
+       "text": "ля́гте",
+       "de": "legt euch",
+       "hinweis": "Das -те ist für mehrere. Kolja ist einer."
+      },
+      {
+       "text": "ложи́шься",
+       "de": "du legst dich",
+       "hinweis": "Das ist eine Feststellung, kein Befehl."
+      }
+     ],
+     "blick": "kovrik"
+    },
+    {
+     "text": "У меня́ … голова́.",
+     "de": "Mir tut der Kopf weh.",
+     "richtig": {
+      "text": "боли́т",
+      "erkl": "Ein Körperteil: голова́ → боли́т.",
+      "de": "Mir tut der Kopf weh."
+     },
+     "falsch": [
+      {
+       "text": "боля́т",
+       "de": "tun weh (mehrere)",
+       "hinweis": "боля́т steht bei mehreren Teilen, голова́ ist einer."
+      },
+      {
+       "text": "боле́ю",
+       "de": "ich bin krank",
+       "hinweis": "боле́ю heißt „ich bin krank“, nicht „tut weh“."
+      }
+     ],
+     "blick": "golova"
+    },
+    {
+     "text": "У па́пы … но́ги.",
+     "de": "Papa tun die Beine weh.",
+     "richtig": {
+      "text": "боля́т",
+      "erkl": "но́ги ist Mehrzahl → боля́т.",
+      "de": "Papa tun die Beine weh."
+     },
+     "falsch": [
+      {
+       "text": "боли́т",
+       "de": "tut weh (ein Teil)",
+       "hinweis": "но́ги sind zwei. Dann steht die Mehrzahl."
+      },
+      {
+       "text": "боле́ют",
+       "de": "sie sind krank",
+       "hinweis": "боле́ют sagt man von Personen, die krank sind."
+      }
+     ],
+     "blick": "noga"
+    },
+    {
+     "text": "У де́душки … коле́ни.",
+     "de": "Opa tun die Knie weh.",
+     "richtig": {
+      "text": "боля́т",
+      "erkl": "коле́ни ist Mehrzahl → боля́т.",
+      "de": "Opa tun die Knie weh."
+     },
+     "falsch": [
+      {
+       "text": "боли́т",
+       "de": "tut weh (ein Teil)",
+       "hinweis": "Zwei Knie sind Mehrzahl."
+      },
+      {
+       "text": "боле́ет",
+       "de": "er ist krank",
+       "hinweis": "боле́ет heißt „ist krank“."
+      }
+     ],
+     "blick": "koleno"
+    },
+    {
+     "text": "У … боли́т плечо́.",
+     "de": "Mir tut die Schulter weh.",
+     "richtig": {
+      "text": "меня́",
+      "erkl": "Wer Schmerzen hat: у + Genitiv. я → меня́.",
+      "de": "Mir tut die Schulter weh."
+     },
+     "falsch": [
+      {
+       "text": "я",
+       "de": "ich",
+       "hinweis": "Nach у steht nicht der Nominativ."
+      },
+      {
+       "text": "мне",
+       "de": "mir",
+       "hinweis": "мне ist Dativ. Nach у braucht man den Genitiv."
+      }
+     ],
+     "blick": "plecho"
+    },
+    {
+     "text": "У Ма́ши боли́т …",
+     "de": "Mascha tut der Rücken weh.",
+     "richtig": {
+      "text": "спина́",
+      "erkl": "Der Körperteil ist Subjekt → Nominativ: спина́.",
+      "de": "Mascha tut der Rücken weh."
+     },
+     "falsch": [
+      {
+       "text": "спи́ну",
+       "de": "den Rücken",
+       "hinweis": "спи́ну ist Akkusativ. Das, was wehtut, steht im Nominativ."
+      },
+      {
+       "text": "спине́",
+       "de": "am Rücken",
+       "hinweis": "Das ist Präpositiv/Dativ. Hier brauchen wir den Nominativ."
+      }
+     ],
+     "blick": "spina"
+    }
+   ]
+  },
+  {
+   "id": "zal",
+   "titel": "Sätze im Sportraum",
+   "zeichen": "🧩",
+   "art": "bauen",
+   "runde": 8,
+   "regel": "<p>Lege den Satz aus den Wörtern. Bei Befehlen steht das Verb meist vorn: <b>Подними́те ру́ки!</b></p><p>Wer Schmerzen hat: <b>у + Genitiv</b> (у меня́), was wehtut: Nominativ.</p>",
+   "aufgaben": [
+    {
+     "ru": "Де́душка ка́ждое у́тро де́лает заря́дку.",
+     "de": "Opa macht jeden Morgen Gymnastik.",
+     "dazu": [
+      "де́лают"
+     ],
+     "namen": [
+      "Де́душка"
+     ],
+     "auch": [
+      "Ка́ждое у́тро де́душка де́лает заря́дку.",
+      "Де́душка де́лает заря́дку ка́ждое у́тро."
+     ],
+     "erkl": "заря́дку – Akkusativ, denn was macht er? Endung -а → -у."
+    },
+    {
+     "ru": "Ма́ша поднима́ет пра́вую ру́ку.",
+     "de": "Mascha hebt den rechten Arm.",
+     "dazu": [
+      "пра́вая"
+     ],
+     "namen": [
+      "Ма́ша"
+     ],
+     "auch": [
+      "Пра́вую ру́ку поднима́ет Ма́ша."
+     ],
+     "erkl": "пра́вую ру́ку – Akkusativ, denn was hebt sie?"
+    },
+    {
+     "ru": "У меня́ боля́т но́ги.",
+     "de": "Mir tun die Beine weh.",
+     "dazu": [
+      "боли́т"
+     ],
+     "auch": [
+      "Но́ги у меня́ боля́т.",
+      "У меня́ но́ги боля́т."
+     ],
+     "erkl": "но́ги sind mehrere → боля́т."
+    },
+    {
+     "ru": "Кот сиди́т на веса́х.",
+     "de": "Der Kater sitzt auf der Waage.",
+     "dazu": [
+      "весы́"
+     ],
+     "auch": [
+      "На веса́х сиди́т кот."
+     ],
+     "erkl": "на веса́х – Präpositiv Mehrzahl, denn wo?"
+    },
+    {
+     "ru": "Па́па бежи́т по бегово́й доро́жке.",
+     "de": "Papa läuft auf dem Laufband.",
+     "dazu": [
+      "бегова́я"
+     ],
+     "namen": [
+      "Па́па"
+     ],
+     "auch": [
+      "По бегово́й доро́жке бежи́т па́па."
+     ],
+     "erkl": "по доро́жке – Dativ, denn по verlangt ihn."
+    },
+    {
+     "ru": "Сядь на мяч и отдыха́й!",
+     "de": "Setz dich auf den Ball und ruh dich aus!",
+     "dazu": [
+      "сиди́т"
+     ],
+     "erkl": "сядь = setz dich (Befehl von сесть); сиди́т wäre nur eine Feststellung (er sitzt). на мяч – Akkusativ, denn wohin?"
+    },
+    {
+     "ru": "Мы занима́емся спо́ртом в спортза́ле.",
+     "de": "Wir treiben Sport im Fitnessraum.",
+     "dazu": [
+      "спорт"
+     ],
+     "auch": [
+      "В спортза́ле мы занима́емся спо́ртом."
+     ],
+     "erkl": "спо́ртом – Instrumental, denn занима́ться verlangt ihn. в спортза́ле – Präpositiv, denn wo?"
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Körper und Kommandos",
+   "zeichen": "🧍",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Merke die Körperteile mit ihrem Geschlecht: <b>голова́</b> (f), <b>живо́т</b> (m), <b>плечо́</b> (n).</p><p>Tippe links ein russisches und rechts das passende deutsche Wort an.</p>",
+   "aufgaben": [
+    {
+     "titel": "Der Körper",
+     "paare": [
+      [
+       "голова́",
+       "der Kopf"
+      ],
+      [
+       "ше́я",
+       "der Hals"
+      ],
+      [
+       "плечо́",
+       "die Schulter"
+      ],
+      [
+       "живо́т",
+       "der Bauch"
+      ],
+      [
+       "спина́",
+       "der Rücken"
+      ],
+      [
+       "коле́но",
+       "das Knie"
+      ]
+     ]
+    },
+    {
+     "titel": "Kommandos",
+     "paare": [
+      [
+       "беги́",
+       "lauf"
+      ],
+      [
+       "пры́гай",
+       "spring"
+      ],
+      [
+       "ляг",
+       "leg dich hin"
+      ],
+      [
+       "сядь",
+       "setz dich"
+      ],
+      [
+       "дыши́",
+       "atme"
+      ]
+     ]
+    },
+    {
+     "titel": "Im Sportraum",
+     "paare": [
+      [
+       "ганте́ли",
+       "die Hanteln"
+      ],
+      [
+       "скака́лка",
+       "das Springseil"
+      ],
+      [
+       "о́бруч",
+       "der Reifen"
+      ],
+      [
+       "весы́",
+       "die Waage"
+      ],
+      [
+       "гру́ша",
+       "der Boxsack"
+      ]
+     ]
+    },
+    {
+     "titel": "Gegenteile",
+     "paare": [
+      [
+       "тяжёлый",
+       "schwer"
+      ],
+      [
+       "лёгкий",
+       "leicht"
+      ],
+      [
+       "бы́стрый",
+       "schnell"
+      ],
+      [
+       "ме́дленный",
+       "langsam"
+      ],
+      [
+       "си́льный",
+       "stark"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

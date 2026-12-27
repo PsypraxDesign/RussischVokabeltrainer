@@ -1,0 +1,47 @@
+{
+  "titel": {
+    "ru": "Храм Васи́лия Блаже́нного",
+    "de": "Die Basilius-Kathedrale"
+  },
+  "praeposition": "у",
+  "satz_hin": "Я иду́ к хра́му.",
+  "satz_hin_de": "Ich gehe zur Kathedrale.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Rätsel vor der Kirche",
+    "istoriya": "Lektionen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "⛪",
+      "text": "Die Kuppeln werden gedreht und gemustert …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": false,
+  "nebenan": [
+    {
+      "id": "khram_vnutri",
+      "zeichen": "🕯️",
+      "ru": "В храм",
+      "de": "in der Kathedrale"
+    },
+    {
+      "id": "kreml",
+      "zeichen": "🏰",
+      "ru": "На Собо́рную пло́щадь",
+      "de": "Kathedralenplatz"
+    }
+  ],
+  "farbe": "#3f7a55",
+  "breite": 250
+}

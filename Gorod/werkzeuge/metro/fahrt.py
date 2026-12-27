@@ -32,13 +32,36 @@ ZIELE = [
     (None, "…", "По́езд проезжа́ет ещё не́сколько ста́нций.", "Der Zug fährt an noch ein paar Stationen vorbei."),
     ("vnukovo", "Аэропо́рт Вну́ково", "Э́та ста́нция рабо́тает с 2023 го́да.", "Diese Station ist seit 2023 in Betrieb."),
    ]}]},
+ # Zum Bolschoi: ab der Universität mit der roten Linie, dann zu Fuß zur Station «Театра́льная» (Plan: werkzeuge/bolschoi/quellen.md)
+ {"id": "bolshoi", "ab": "universitet", "ab_name": "Университе́т", "richtung": "к Большо́му теа́тру", "richtung_de": "zum Bolschoi-Theater", "ru": "Большо́й теа́тр", "zusatz": "от ста́нции «Университе́т» · перехо́д на «Театра́льную»", "zusatz_de": "ab der Universität, Übergang zur Theaterstation", "de": "Zum Bolschoi-Theater", "icon": "🎭",
+  "anfahrt": {"ru": "Снача́ла – на ста́нцию «Университе́т». Там начина́ется пое́здка.", "de": "Zuerst zur Station Universität. Dort beginnt die Fahrt."},
+  "danach": {"st": "teatralnaya", "name": "Театра́льная", "knopf": "Zur Station «Театра́льная»", "ru": "Переходи́те на ста́нцию «Театра́льная».", "de": "Gehen Sie hinüber zur Station Teatralnaja.",
+             "info": {"ru": "Здесь есть ма́ленькие фарфо́ровые фигу́ры в национа́льных костю́мах.", "de": "Hier gibt es kleine Porzellanfiguren in Nationaltrachten."}},
+  "ankunft": "Вы́ход к Большо́му теа́тру.", "ankunft_de": "Ausgang zum Bolschoi-Theater.", "satz": "Я иду́ в Большо́й теа́тр.", "satz_de": "Ich gehe ins Bolschoi-Theater.",
+  "linien": [{"farbe": ROT, "nr": 1, "halte": [
+    ("universitet", "Университе́т", "Э́та ста́нция рабо́тает с 1959 го́да.", "Diese Station ist seit 1959 in Betrieb."),
+    ("vorobyovy", "Воробьёвы го́ры", "Э́та ста́нция нахо́дится на мосту́. Из о́кон видна́ Москва́-река́.", "Diese Station liegt auf einer Brücke. Aus den Fenstern sieht man die Moskwa."),
+    (None, "…", "По́езд проезжа́ет Спорти́вную, Фру́нзенскую и ещё не́сколько ста́нций.", "Der Zug fährt an Sportiwnaja, Frunsenskaja und ein paar weiteren Stationen vorbei."),
+    ("okhotny", "Охо́тный Ряд", "Здесь перехо́д на ста́нцию «Театра́льная».", "Hier ist der Übergang zur Station Teatralnaja."),
+  ]}]},
+ # Zurück zur Universität: vom Theater zu Fuß zur roten Linie
+ {"id": "vysotka", "ab": "teatralnaya", "ab_name": "Театра́льная", "richtung": "к университе́ту", "richtung_de": "zur Universität", "ru": "Университе́т", "zusatz": "от ста́нции «Театра́льная» · перехо́д на «Охо́тный Ряд»", "zusatz_de": "ab der Theaterstation, Übergang zur roten Linie", "de": "Zur Universität", "icon": "🎓",
+  "davor": {"st": "teatralnaya", "name": "Театра́льная", "knopf": "Zur roten Linie", "ru": "Переходи́те на ста́нцию «Охо́тный Ряд».", "de": "Gehen Sie hinüber zur Station Ochotny Rjad."},
+  "ankunft": "Вы́ход к университе́ту.", "ankunft_de": "Ausgang zur Universität.", "satz": "Я иду́ в университе́т.", "satz_de": "Ich gehe in die Universität.",
+  "linien": [{"farbe": ROT, "nr": 1, "halte": [
+    ("okhotny", "Охо́тный Ряд", "Э́та ста́нция рабо́тает с 1935 го́да.", "Diese Station ist seit 1935 in Betrieb."),
+    (None, "…", "По́езд проезжа́ет Парк культу́ры, Фру́нзенскую и ещё не́сколько ста́нций.", "Der Zug fährt an Park Kultury, Frunsenskaja und ein paar weiteren Stationen vorbei."),
+    ("vorobyovy", "Воробьёвы го́ры", "Э́та ста́нция нахо́дится на мосту́. Из о́кон видна́ Москва́-река́.", "Diese Station liegt auf einer Brücke. Aus den Fenstern sieht man die Moskwa."),
+    ("universitet", "Университе́т", "Ря́дом Моско́вский университе́т.", "In der Nähe ist die Moskauer Universität."),
+  ]}]},
 ]
 
 # Stationsnamen auf Deutsch (Bedeutung des Namens)
 NAMEN_DE = {"Охо́тный Ряд": "Ochotny Rjad („Wildbret-Reihe“)", "Лубя́нка": "Lubjanka", "Чи́стые пруды́": "Tschistyje Prudy („Saubere Teiche“)",
  "Кра́сные Воро́та": "Krasnyje Worota („Rotes Tor“)", "Комсомо́льская": "Komsomolskaja", "Пло́щадь Револю́ции": "Ploschtschad Rewoljuzii („Platz der Revolution“)",
  "Арба́тская": "Arbatskaja (am Arbat)", "Смоле́нская": "Smolenskaja (nach Smolensk)", "Ки́евская": "Kijewskaja (nach Kiew)", "Парк Побе́ды": "Park Pobedy („Siegespark“)",
- "Ми́нская": "Minskaja (nach Minsk)", "Со́лнцево": "Solnzewo", "Аэропо́рт Вну́ково": "Flughafen Wnukowo", "…": "weitere Stationen"}
+ "Ми́нская": "Minskaja (nach Minsk)", "Со́лнцево": "Solnzewo", "Аэропо́рт Вну́ково": "Flughafen Wnukowo", "…": "weitere Stationen",
+ "Университе́т": "Universitet („Universität“)", "Воробьёвы го́ры": "Worobjowy Gory („Sperlingsberge“)", "Театра́льная": "Teatralnaja („Theaterstation“)"}
 
 # Texte rund um die Fahrt; {st} = Name der Station
 TEXTE = {

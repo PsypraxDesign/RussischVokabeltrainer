@@ -1,0 +1,2430 @@
+{
+ "entdecken_hinweis": "Schau dich in der Hotelhalle um. Tippe alles an: Jedes Ding hat einen Namen. (Verwechsle nicht: гости́ница – Hotel, гости́ная – Wohnzimmer, гость – Gast.)",
+ "woerter": [
+  {
+   "id": "stoyka",
+   "ru": "сто́йка регистра́ции",
+   "de": "die Rezeption",
+   "genus": "f",
+   "hotspot": "hs-stoyka",
+   "satz": "Мы стои́м у сто́йки регистра́ции.",
+   "satz_de": "Wir stehen an der Rezeption.",
+   "hinweis": "у сто́йки – Genitiv, denn у (bei, an) verlangt ihn. регистра́ции – Genitiv, denn welche Theke?"
+  },
+  {
+   "id": "administrator",
+   "ru": "администра́тор",
+   "de": "die Empfangsdame",
+   "genus": "f",
+   "hotspot": "hs-administrator",
+   "satz": "Администра́тор улыба́ется го́стю.",
+   "satz_de": "Die Empfangsdame lächelt dem Gast zu.",
+   "hinweis": "администра́тор hat keine weibliche Form: Man sagt es für Mann und Frau. го́стю – Dativ, denn wem?"
+  },
+  {
+   "id": "klyuch",
+   "ru": "ключ",
+   "de": "der Schlüssel",
+   "genus": "m",
+   "hotspot": "hs-klyuch",
+   "satz": "Вот ключ от но́мера.",
+   "satz_de": "Hier ist der Zimmerschlüssel.",
+   "hinweis": "ключ от но́мера – от verlangt den Genitiv: der Schlüssel „vom“ Zimmer."
+  },
+  {
+   "id": "yacheyka",
+   "ru": "яче́йка",
+   "de": "das Schlüsselfach",
+   "genus": "f",
+   "hotspot": "hs-yacheyka",
+   "satz": "Ключ лежи́т в яче́йке.",
+   "satz_de": "Der Schlüssel liegt im Fach.",
+   "hinweis": "в яче́йке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "zvonok",
+   "ru": "звоно́к",
+   "de": "die Klingel",
+   "genus": "m",
+   "hotspot": "hs-zvonok",
+   "satz": "Нажми́те на звоно́к.",
+   "satz_de": "Drücken Sie auf die Klingel.",
+   "hinweis": "на звоно́к – Akkusativ, denn нажа́ть на (wohin drückt man?)."
+  },
+  {
+   "id": "anketa",
+   "ru": "анке́та",
+   "de": "der Anmeldezettel",
+   "genus": "f",
+   "hotspot": "hs-anketa",
+   "satz": "Запо́лните, пожа́луйста, анке́ту.",
+   "satz_de": "Füllen Sie bitte den Zettel aus.",
+   "hinweis": "анке́ту – Akkusativ, denn was ausfüllen? Endung -а → -у."
+  },
+  {
+   "id": "pasport",
+   "ru": "па́спорт",
+   "de": "der Pass",
+   "genus": "m",
+   "hotspot": "hs-pasport",
+   "satz": "Ваш па́спорт, пожа́луйста.",
+   "satz_de": "Ihren Pass, bitte.",
+   "hinweis": "Ausländische Gäste meldet das Hotel selbst an – dafür braucht es den Pass und die Migrationskarte."
+  },
+  {
+   "id": "kartochka",
+   "ru": "ключ-ка́рта",
+   "de": "die Schlüsselkarte",
+   "genus": "f",
+   "hotspot": "hs-kartochka",
+   "satz": "Э́то ва́ша ключ-ка́рта.",
+   "satz_de": "Das ist Ihre Schlüsselkarte.",
+   "hinweis": "Zwei Wörter mit Bindestrich; gebeugt wird vor allem ка́рта: ключ-ка́ртой."
+  },
+  {
+   "id": "chemodan",
+   "ru": "чемода́н",
+   "de": "der Koffer",
+   "genus": "m",
+   "hotspot": "hs-chemodan",
+   "satz": "Мой чемода́н о́чень тяжёлый.",
+   "satz_de": "Mein Koffer ist sehr schwer.",
+   "hinweis": "чемода́н – männlich; тяжёлый passt sich an."
+  },
+  {
+   "id": "telezhka",
+   "ru": "теле́жка",
+   "de": "der Gepäckwagen",
+   "genus": "f",
+   "hotspot": "hs-telezhka",
+   "satz": "Носи́льщик везёт чемода́ны на теле́жке.",
+   "satz_de": "Der Gepäckträger fährt die Koffer auf dem Wagen.",
+   "hinweis": "на теле́жке – Präpositiv, denn wo liegen die Koffer?"
+  },
+  {
+   "id": "nosilshchik",
+   "ru": "носи́льщик",
+   "de": "der Gepäckträger",
+   "genus": "m",
+   "hotspot": "hs-nosilshchik",
+   "satz": "Носи́льщик несёт су́мку.",
+   "satz_de": "Der Gepäckträger trägt die Tasche.",
+   "hinweis": "су́мку – Akkusativ, denn was trägt er? Endung -а → -у."
+  },
+  {
+   "id": "konserzh",
+   "ru": "консье́рж",
+   "de": "der Concierge",
+   "genus": "m",
+   "hotspot": "hs-konserzh",
+   "satz": "Консье́рж зака́жет биле́ты.",
+   "satz_de": "Der Concierge bestellt die Karten.",
+   "hinweis": "биле́ты – Akkusativ Mehrzahl, denn was? Unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "lift",
+   "ru": "лифт",
+   "de": "der Aufzug",
+   "genus": "m",
+   "hotspot": "hs-lift",
+   "satz": "Но́мер на пя́том этаже́. Вот лифт.",
+   "satz_de": "Das Zimmer ist im fünften Stock. Da ist der Aufzug.",
+   "hinweis": "на пя́том этаже́ – Präpositiv der Ordnungszahl: пя́тый → пя́том."
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Wanduhren",
+   "genus": "pl",
+   "hotspot": "hs-chasy",
+   "satz": "Часы́ пока́зывают моско́вское вре́мя.",
+   "satz_de": "Die Uhren zeigen Moskauer Zeit.",
+   "hinweis": "часы́ gibt es nur in der Mehrzahl. вре́мя ist sächlich: моско́вское."
+  },
+  {
+   "id": "kreslo",
+   "ru": "кре́сло",
+   "de": "der Sessel",
+   "genus": "n",
+   "hotspot": "hs-kreslo",
+   "satz": "Гость ждёт в кре́сле.",
+   "satz_de": "Der Gast wartet im Sessel.",
+   "hinweis": "в кре́сле – Präpositiv, denn wo? Sächlich -о → -е."
+  },
+  {
+   "id": "plan",
+   "ru": "план го́рода",
+   "de": "der Stadtplan",
+   "genus": "m",
+   "hotspot": "hs-plan",
+   "satz": "Посмотри́те на план го́рода.",
+   "satz_de": "Schauen Sie auf den Stadtplan.",
+   "hinweis": "на план – Akkusativ, denn wohin schaut man? го́рода – Genitiv, denn welcher Plan?"
+  },
+  {
+   "id": "kamera_hraneniya",
+   "ru": "ка́мера хране́ния",
+   "de": "die Gepäckaufbewahrung",
+   "genus": "f",
+   "hotspot": "hs-kamera_hraneniya",
+   "satz": "Оста́вьте чемода́н в ка́мере хране́ния.",
+   "satz_de": "Lassen Sie den Koffer in der Gepäckaufbewahrung.",
+   "hinweis": "в ка́мере – Präpositiv, denn wo? хране́ния – Genitiv, denn welche Kammer?"
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Boden",
+   "genus": "m",
+   "satz": "Пол здесь о́чень чи́стый.",
+   "satz_de": "Der Boden hier ist sehr sauber.",
+   "hinweis": "чи́стый passt zu männlich пол."
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke",
+   "genus": "m",
+   "satz": "Потоло́к высо́кий.",
+   "satz_de": "Die Decke ist hoch.",
+   "hinweis": "Kurzes Wort mit Betonung am Ende: потоло́к, потолка́."
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "На стене́ вися́т часы́.",
+   "satz_de": "An der Wand hängen Uhren.",
+   "hinweis": "на стене́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "За окно́м идёт снег.",
+   "satz_de": "Draußen vor dem Fenster schneit es.",
+   "hinweis": "за окно́м – Instrumental, denn за bei „wo?“."
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "Цвето́к стои́т на подоко́ннике.",
+   "satz_de": "Die Blume steht auf der Fensterbank.",
+   "hinweis": "на подоко́ннике – Präpositiv, denn wo?"
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Вдоль стены́ идёт пли́нтус.",
+   "satz_de": "Entlang der Wand läuft die Fußleiste.",
+   "hinweis": "вдоль verlangt den Genitiv: стены́."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Откро́йте дверь, пожа́луйста.",
+   "satz_de": "Öffnen Sie bitte die Tür.",
+   "hinweis": "дверь ist weiblich, obwohl sie auf -ь endet."
+  },
+  {
+   "id": "lyustra",
+   "ru": "лю́стра",
+   "de": "der Kronleuchter",
+   "genus": "f",
+   "satz": "Под потолко́м вися́т лю́стры.",
+   "satz_de": "Unter der Decke hängen Kronleuchter.",
+   "hinweis": "под потолко́м – Instrumental, denn под bei „wo?“."
+  },
+  {
+   "id": "svetilnik",
+   "ru": "свети́льник",
+   "de": "die Deckenlampe",
+   "genus": "m",
+   "satz": "Свети́льники горя́т всю ночь.",
+   "satz_de": "Die Deckenlampen brennen die ganze Nacht.",
+   "hinweis": "всю ночь – Akkusativ der Dauer."
+  },
+  {
+   "id": "kolonna",
+   "ru": "коло́нна",
+   "de": "die Säule",
+   "genus": "f",
+   "satz": "Два кре́сла стоя́т у коло́нны.",
+   "satz_de": "Zwei Sessel stehen an der Säule.",
+   "hinweis": "у коло́нны – Genitiv. Nach два steht кре́сла (Genitiv Einzahl)."
+  },
+  {
+   "id": "palma",
+   "ru": "па́льма",
+   "de": "die Palme",
+   "genus": "f",
+   "satz": "В углу́ стои́т па́льма.",
+   "satz_de": "In der Ecke steht eine Palme.",
+   "hinweis": "в углу́ – Lokativ auf -у: угол → в углу́."
+  },
+  {
+   "id": "rastenie",
+   "ru": "расте́ние",
+   "de": "die Pflanze",
+   "genus": "n",
+   "satz": "Расте́ние на́до полива́ть.",
+   "satz_de": "Die Pflanze muss man gießen.",
+   "hinweis": "на́до + Infinitiv: man muss."
+  },
+  {
+   "id": "vaza",
+   "ru": "ва́за",
+   "de": "die Vase",
+   "genus": "f",
+   "satz": "Цветы́ стоя́т в ва́зе.",
+   "satz_de": "Die Blumen stehen in der Vase.",
+   "hinweis": "в ва́зе – Präpositiv, denn wo?"
+  },
+  {
+   "id": "tsvety",
+   "ru": "цветы́",
+   "de": "die Blumen",
+   "genus": "pl",
+   "satz": "Цветы́ па́хнут весно́й.",
+   "satz_de": "Die Blumen duften nach Frühling.",
+   "hinweis": "цветы́ ist die Mehrzahl von цвето́к."
+  },
+  {
+   "id": "stolik",
+   "ru": "сто́лик",
+   "de": "das Tischchen",
+   "genus": "m",
+   "satz": "Газе́та лежи́т на сто́лике.",
+   "satz_de": "Die Zeitung liegt auf dem Tischchen.",
+   "hinweis": "на сто́лике – Präpositiv, denn wo?"
+  },
+  {
+   "id": "gazeta",
+   "ru": "газе́та",
+   "de": "die Zeitung",
+   "genus": "f",
+   "satz": "Гость чита́ет газе́ту.",
+   "satz_de": "Der Gast liest die Zeitung.",
+   "hinweis": "газе́ту – Akkusativ, denn was liest er?"
+  },
+  {
+   "id": "divan",
+   "ru": "дива́н",
+   "de": "das Sofa",
+   "genus": "m",
+   "satz": "На дива́не лежи́т поду́шка.",
+   "satz_de": "Auf dem Sofa liegt ein Kissen.",
+   "hinweis": "на дива́не – Präpositiv, denn wo?"
+  },
+  {
+   "id": "podushka",
+   "ru": "поду́шка",
+   "de": "das Kissen",
+   "genus": "f",
+   "satz": "Поду́шка мя́гкая.",
+   "satz_de": "Das Kissen ist weich.",
+   "hinweis": "мя́гкая passt zu weiblich поду́шка."
+  },
+  {
+   "id": "kovyor",
+   "ru": "ковёр",
+   "de": "der Teppich",
+   "genus": "m",
+   "satz": "На ковре́ стои́т стол.",
+   "satz_de": "Auf dem Teppich steht ein Tisch.",
+   "hinweis": "на ковре́ – das ё fällt weg: ковёр → ковра́, на ковре́."
+  },
+  {
+   "id": "dorozhka",
+   "ru": "ковро́вая доро́жка",
+   "de": "der Läufer",
+   "genus": "f",
+   "satz": "Ковро́вая доро́жка ведёт к сто́йке.",
+   "satz_de": "Der Läufer führt zur Rezeption.",
+   "hinweis": "к сто́йке – Dativ, denn к (zu) verlangt ihn."
+  },
+  {
+   "id": "torsher",
+   "ru": "торше́р",
+   "de": "die Stehlampe",
+   "genus": "m",
+   "satz": "Торше́р стои́т в углу́.",
+   "satz_de": "Die Stehlampe steht in der Ecke.",
+   "hinweis": "в углу́ – Lokativ auf -у."
+  },
+  {
+   "id": "sumka",
+   "ru": "су́мка",
+   "de": "die Tasche",
+   "genus": "f",
+   "satz": "Су́мка лежи́т на теле́жке.",
+   "satz_de": "Die Tasche liegt auf dem Wagen.",
+   "hinweis": "на теле́жке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "ryukzak",
+   "ru": "рюкза́к",
+   "de": "der Rucksack",
+   "genus": "m",
+   "satz": "У него́ большо́й рюкза́к.",
+   "satz_de": "Er hat einen großen Rucksack.",
+   "hinweis": "у него́ – „er hat“: него́ ist Genitiv nach у."
+  },
+  {
+   "id": "zontik",
+   "ru": "зо́нтик",
+   "de": "der Regenschirm",
+   "genus": "m",
+   "satz": "Не забу́дьте зо́нтик!",
+   "satz_de": "Vergessen Sie den Schirm nicht!",
+   "hinweis": "зо́нтик – Akkusativ, denn was? Unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "podstavka",
+   "ru": "подста́вка для зонто́в",
+   "de": "der Schirmständer",
+   "genus": "f",
+   "satz": "Мо́крый зо́нтик стои́т в подста́вке.",
+   "satz_de": "Der nasse Schirm steht im Ständer.",
+   "hinweis": "для зонто́в – для verlangt den Genitiv: die Schirme → зонто́в."
+  },
+  {
+   "id": "kovrik",
+   "ru": "ко́врик",
+   "de": "die Fußmatte",
+   "genus": "m",
+   "satz": "Вы́трите но́ги о ко́врик.",
+   "satz_de": "Putzen Sie die Füße an der Matte ab.",
+   "hinweis": "о ко́врик – о + Akkusativ: gegen, an etwas reiben."
+  },
+  {
+   "id": "urna",
+   "ru": "у́рна",
+   "de": "der Abfalleimer",
+   "genus": "f",
+   "satz": "Бро́сьте бума́гу в у́рну.",
+   "satz_de": "Werfen Sie das Papier in den Eimer.",
+   "hinweis": "в у́рну – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "ognetushitel",
+   "ru": "огнетуши́тель",
+   "de": "der Feuerlöscher",
+   "genus": "m",
+   "satz": "Огнетуши́тель стои́т в углу́.",
+   "satz_de": "Der Feuerlöscher steht in der Ecke.",
+   "hinweis": "огнетуши́тель ist männlich (-ь)."
+  },
+  {
+   "id": "kartina",
+   "ru": "карти́на",
+   "de": "das Gemälde",
+   "genus": "f",
+   "satz": "На карти́не — зима́ в Москве́.",
+   "satz_de": "Auf dem Bild ist Winter in Moskau.",
+   "hinweis": "на карти́не – Präpositiv, denn wo?"
+  },
+  {
+   "id": "sova",
+   "ru": "карти́на с сово́й",
+   "de": "das Eulenbild",
+   "genus": "f",
+   "satz": "Сова́ — си́мвол гости́ницы.",
+   "satz_de": "Die Eule ist das Symbol des Hotels.",
+   "hinweis": "с сово́й – Instrumental, denn с (mit) verlangt ihn. гости́ницы – Genitiv."
+  },
+  {
+   "id": "shtory",
+   "ru": "што́ры",
+   "de": "die Vorhänge",
+   "genus": "pl",
+   "satz": "Што́ры закры́ты.",
+   "satz_de": "Die Vorhänge sind zu.",
+   "hinweis": "закры́ты – Kurzform in der Mehrzahl."
+  },
+  {
+   "id": "telefon",
+   "ru": "телефо́н",
+   "de": "das Telefon",
+   "genus": "m",
+   "satz": "Администра́тор говори́т по телефо́ну.",
+   "satz_de": "Die Empfangsdame telefoniert.",
+   "hinweis": "по телефо́ну – Dativ nach по."
+  },
+  {
+   "id": "kompyuter",
+   "ru": "компью́тер",
+   "de": "der Computer",
+   "genus": "m",
+   "satz": "Бронь есть в компью́тере.",
+   "satz_de": "Die Reservierung steht im Computer.",
+   "hinweis": "в компью́тере – Präpositiv, denn wo? Бронь (Reservierung) ist weiblich."
+  },
+  {
+   "id": "ruchka",
+   "ru": "ру́чка",
+   "de": "der Kugelschreiber",
+   "genus": "f",
+   "satz": "Напиши́те ру́чкой.",
+   "satz_de": "Schreiben Sie mit dem Kugelschreiber.",
+   "hinweis": "ру́чкой – Instrumental, denn womit?"
+  },
+  {
+   "id": "preyskurant",
+   "ru": "прейскура́нт",
+   "de": "die Preistafel",
+   "genus": "m",
+   "satz": "Прейскура́нт стои́т на сто́йке.",
+   "satz_de": "Die Preistafel steht auf der Theke.",
+   "hinweis": "на сто́йке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "vayfay",
+   "ru": "вай-фа́й",
+   "de": "das WLAN",
+   "genus": "m",
+   "satz": "Здесь беспла́тный вай-фа́й.",
+   "satz_de": "Hier gibt es kostenloses WLAN.",
+   "hinweis": "Fremdwort, männlich: беспла́тный."
+  },
+  {
+   "id": "konfety",
+   "ru": "конфе́ты",
+   "de": "die Bonbons",
+   "genus": "pl",
+   "satz": "Возьми́те конфе́ты!",
+   "satz_de": "Nehmen Sie Bonbons!",
+   "hinweis": "конфе́ты – Akkusativ Mehrzahl, denn was?"
+  },
+  {
+   "id": "samovar",
+   "ru": "самова́р",
+   "de": "der Samowar",
+   "genus": "m",
+   "satz": "Чай налива́ют из самова́ра.",
+   "satz_de": "Der Tee wird aus dem Samowar eingeschenkt.",
+   "hinweis": "из самова́ра – из (aus) verlangt den Genitiv."
+  },
+  {
+   "id": "chashka",
+   "ru": "ча́шка",
+   "de": "die Tasse",
+   "genus": "f",
+   "satz": "Ча́шка ча́я стои́т на столе́.",
+   "satz_de": "Eine Tasse Tee steht auf dem Tisch.",
+   "hinweis": "ча́шка ча́я – Genitiv: eine Tasse „von“ Tee."
+  },
+  {
+   "id": "vyveska",
+   "ru": "вы́веска",
+   "de": "das Hotelschild",
+   "genus": "f",
+   "satz": "На вы́веске напи́сано «Сне́жная сова́».",
+   "satz_de": "Auf dem Schild steht „Schneeeule“.",
+   "hinweis": "на вы́веске – Präpositiv, denn wo?"
+  },
+  {
+   "id": "knopka",
+   "ru": "кно́пка вы́зова",
+   "de": "der Rufknopf",
+   "genus": "f",
+   "satz": "Нажми́те кно́пку вы́зова.",
+   "satz_de": "Drücken Sie den Rufknopf.",
+   "hinweis": "кно́пку – Akkusativ, denn was drückt man? вы́зова – Genitiv: der Knopf „des Rufs“."
+  },
+  {
+   "id": "afisha",
+   "ru": "афи́ша",
+   "de": "das Theaterplakat",
+   "genus": "f",
+   "satz": "На афи́ше — бале́т «Лебеди́ное о́зеро».",
+   "satz_de": "Auf dem Plakat: das Ballett „Schwanensee“.",
+   "hinweis": "на афи́ше – Präpositiv, denn wo?"
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка",
+   "de": "das Schild auf dem Tisch",
+   "genus": "f",
+   "satz": "Табли́чка пока́зывает, где консье́рж.",
+   "satz_de": "Das Schild zeigt, wo der Concierge ist.",
+   "hinweis": "где – wo? Nebensatz."
+  },
+  {
+   "id": "stol",
+   "ru": "стол",
+   "de": "der Schreibtisch",
+   "genus": "m",
+   "satz": "Консье́рж сиди́т за столо́м.",
+   "satz_de": "Der Concierge sitzt am Tisch.",
+   "hinweis": "за столо́м – Instrumental bei „wo?“."
+  },
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die Tischlampe",
+   "genus": "f",
+   "satz": "Ла́мпа гори́т на столе́.",
+   "satz_de": "Die Lampe brennt auf dem Tisch.",
+   "hinweis": "на столе́ – Präpositiv."
+  },
+  {
+   "id": "zhurnal",
+   "ru": "букле́т",
+   "de": "das Faltblatt",
+   "genus": "m",
+   "satz": "Возьми́те букле́т об экску́рсиях.",
+   "satz_de": "Nehmen Sie das Faltblatt über Ausflüge.",
+   "hinweis": "об экску́рсиях – о/об + Präpositiv: worüber?"
+  },
+  {
+   "id": "bilet",
+   "ru": "биле́ты",
+   "de": "die Eintrittskarten",
+   "genus": "pl",
+   "satz": "Биле́ты в теа́тр лежа́т на столе́.",
+   "satz_de": "Die Theaterkarten liegen auf dem Tisch.",
+   "hinweis": "в теа́тр – Akkusativ: Karten „ins“ Theater."
+  },
+  {
+   "id": "broshyura",
+   "ru": "брошю́ры",
+   "de": "die Prospekte",
+   "genus": "pl",
+   "satz": "Брошю́ры стоя́т на подста́вке.",
+   "satz_de": "Die Prospekte stehen auf dem Ständer.",
+   "hinweis": "на подста́вке – Präpositiv."
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель ря́дом с две́рью.",
+   "satz_de": "Der Schalter ist neben der Tür.",
+   "hinweis": "ря́дом с две́рью – с + Instrumental."
+  },
+  {
+   "id": "rozetka",
+   "ru": "розе́тка",
+   "de": "die Steckdose",
+   "genus": "f",
+   "satz": "Здесь есть розе́тка для телефо́на.",
+   "satz_de": "Hier gibt es eine Steckdose fürs Handy.",
+   "hinweis": "для телефо́на – для + Genitiv."
+  },
+  {
+   "id": "batareya",
+   "ru": "батаре́я",
+   "de": "die Heizung",
+   "genus": "f",
+   "satz": "Батаре́я горя́чая.",
+   "satz_de": "Die Heizung ist heiß.",
+   "hinweis": "горя́чая passt zu weiblich батаре́я."
+  },
+  {
+   "id": "karniz",
+   "ru": "карни́з",
+   "de": "die Gardinenstange",
+   "genus": "m",
+   "satz": "Што́ры вися́т на карни́зе.",
+   "satz_de": "Die Vorhänge hängen an der Stange.",
+   "hinweis": "на карни́зе – Präpositiv."
+  }
+ ],
+ "raum": {
+  "helligkeit": 1.6,
+  "start": {
+   "x": 5.5,
+   "z": -1.2,
+   "dreh": 0,
+   "neig": -0.06
+  },
+  "boden": "pol",
+  "orte": [
+   {
+    "x": 5.5,
+    "z": -1.2,
+    "dreh": 0,
+    "neig": -0.06,
+    "ru": "Весь холл",
+    "de": "ganze Halle"
+   },
+   {
+    "x": 4.3,
+    "z": -4.6,
+    "dreh": 0,
+    "neig": -0.08,
+    "ru": "Регистра́ция",
+    "de": "Rezeption"
+   },
+   {
+    "x": 8.3,
+    "z": -5.6,
+    "dreh": -0.15,
+    "neig": -0.05,
+    "ru": "Лифт",
+    "de": "Aufzug"
+   },
+   {
+    "x": 7.6,
+    "z": -3.1,
+    "dreh": -1.5707963267948966,
+    "neig": -0.06,
+    "ru": "Консье́рж",
+    "de": "Concierge und Stadtplan"
+   },
+   {
+    "x": 3.9,
+    "z": -2.8,
+    "dreh": 1.5707963267948966,
+    "neig": -0.18,
+    "ru": "Кре́сла",
+    "de": "Sitzecke"
+   },
+   {
+    "x": 5.5,
+    "z": -3.3,
+    "dreh": 2.691592653589793,
+    "neig": -0.2,
+    "ru": "Вход",
+    "de": "Eingang und Gepäckwagen"
+   }
+  ],
+  "spiegel": [
+   5.5,
+   1.5,
+   -4.5
+  ],
+  "hindernisse": [
+   [
+    1.8,
+    -9.0,
+    6.5,
+    -7.2
+   ]
+  ],
+  "figuren": {
+   "administrator": {
+    "name": "Мари́на",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#5a3a24",
+    "oben": "#16324f",
+    "hose": "#23262d",
+    "x": 2.55,
+    "z": -7.75,
+    "ry": 0
+   },
+   "konserzh": {
+    "name": "Лев Бори́сович",
+    "stimme": "maennlich",
+    "haar": "#8a8580",
+    "oben": "#3a2f55",
+    "hose": "#2a2a30",
+    "x": 10.45,
+    "z": -3.9,
+    "ry": -1.5707963267948966
+   },
+   "nosilshchik": {
+    "name": "Пётр",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#7e2a32",
+    "hose": "#1c1e22",
+    "x": 9.25,
+    "z": -2.0,
+    "ry": -1.5707963267948966
+   },
+   "anna": {
+    "name": "А́нна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#c9a35a",
+    "oben": "#2f6a62",
+    "hose": "#4f6f8f",
+    "x": 4.5,
+    "z": -6.2,
+    "ry": 3.141592653589793,
+    "weg": true
+   },
+   "petrov": {
+    "name": "Господи́н Петро́в",
+    "stimme": "maennlich",
+    "haar": "#4a3424",
+    "oben": "#6a6d74",
+    "hose": "#32343a",
+    "x": 5.6,
+    "z": -6.1,
+    "ry": 3.141592653589793,
+    "weg": true
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "bron",
+   "ru": "Брони́руем но́мер",
+   "de": "Wir reservieren ein Zimmer",
+   "zeichen": "📞",
+   "thema": "Am Telefon: Datum, Nächte, Zimmer mit Frühstück",
+   "szenen": [
+    {
+     "ru": "А́нна из Фра́нкфурта звони́т в гости́ницу.",
+     "de": "Anna aus Frankfurt ruft im Hotel an.",
+     "blick": "telefon"
+    },
+    {
+     "ru": "Администра́тор берёт тру́бку.",
+     "de": "Die Empfangsdame nimmt ab.",
+     "blick": "administrator"
+    },
+    {
+     "ru": "Гости́ница «Сне́жная сова́», до́брый день!",
+     "de": "Hotel „Schneeeule“, guten Tag!",
+     "wer": "administrator"
+    },
+    {
+     "ru": "Здра́вствуйте! Я хочу́ заброни́ровать но́мер.",
+     "de": "Guten Tag! Ich möchte ein Zimmer reservieren.",
+     "wer": "anna"
+    },
+    {
+     "ru": "На каки́е чи́сла?",
+     "de": "Für welche Tage?",
+     "wer": "administrator",
+     "blick": "kompyuter"
+    },
+    {
+     "ru": "С пя́того по седьмо́е, на две но́чи.",
+     "de": "Vom fünften bis zum siebten, für zwei Nächte.",
+     "wer": "anna"
+    },
+    {
+     "ru": "Вам одноме́стный и́ли двухме́стный но́мер?",
+     "de": "Ein Einzel- oder ein Doppelzimmer für Sie?",
+     "wer": "administrator"
+    },
+    {
+     "ru": "Одноме́стный, с за́втраком, пожа́луйста.",
+     "de": "Ein Einzelzimmer mit Frühstück, bitte.",
+     "wer": "anna"
+    },
+    {
+     "ru": "Четы́ре ты́сячи пятьсо́т рубле́й за ночь.",
+     "de": "4500 Rubel pro Nacht.",
+     "wer": "administrator",
+     "blick": "preyskurant"
+    },
+    {
+     "ru": "Хорошо́. Моя́ фами́лия — Ме́йер.",
+     "de": "Gut. Mein Familienname ist Meyer.",
+     "wer": "anna"
+    },
+    {
+     "ru": "Ваш но́мер заброни́рован. Ждём вас!",
+     "de": "Ihr Zimmer ist reserviert. Wir erwarten Sie!",
+     "wer": "administrator",
+     "blick": "kompyuter"
+    },
+    {
+     "ru": "Спаси́бо, до свида́ния!",
+     "de": "Danke, auf Wiederhören!",
+     "wer": "anna"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "На ско́лько ноче́й А́нна брони́рует но́мер?",
+     "de": "Für wie viele Nächte reserviert Anna?",
+     "richtig": {
+      "ru": "На две но́чи.",
+      "de": "Für zwei Nächte."
+     },
+     "falsch": [
+      {
+       "ru": "На три но́чи.",
+       "de": "Für drei Nächte.",
+       "hinweis": "С пя́того по седьмо́е: zwei Nächte, sagt Anna selbst."
+      },
+      {
+       "ru": "На одну́ ночь.",
+       "de": "Für eine Nacht.",
+       "hinweis": "Lies den sechsten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Како́й но́мер ей ну́жен?",
+     "de": "Was für ein Zimmer braucht sie?",
+     "richtig": {
+      "ru": "Одноме́стный с за́втраком.",
+      "de": "Ein Einzelzimmer mit Frühstück."
+     },
+     "falsch": [
+      {
+       "ru": "Двухме́стный без за́втрака.",
+       "de": "Ein Doppelzimmer ohne Frühstück.",
+       "hinweis": "Anna sagt genau das Gegenteil."
+      },
+      {
+       "ru": "Люкс с балко́ном.",
+       "de": "Eine Suite mit Balkon.",
+       "hinweis": "Davon ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько сто́ит ночь?",
+     "de": "Wie viel kostet die Nacht?",
+     "richtig": {
+      "ru": "Четы́ре ты́сячи пятьсо́т рубле́й.",
+      "de": "4500 Rubel."
+     },
+     "falsch": [
+      {
+       "ru": "Шесть ты́сяч две́сти рубле́й.",
+       "de": "6200 Rubel.",
+       "hinweis": "Das ist der Preis für das Doppelzimmer auf der Tafel."
+      },
+      {
+       "ru": "Пятьсо́т рубле́й.",
+       "de": "500 Rubel.",
+       "hinweis": "Es fehlen die Tausender."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    4,
+    6,
+    8,
+    11
+   ]
+  },
+  {
+   "id": "zaezd",
+   "ru": "Засели́ться в гости́ницу",
+   "de": "Einchecken",
+   "zeichen": "🛎️",
+   "thema": "Pass, Anmeldezettel, Schlüsselkarte, Etage",
+   "szenen": [
+    {
+     "ru": "Пя́того числа́ А́нна вхо́дит в гости́ницу.",
+     "de": "Am fünften betritt Anna das Hotel.",
+     "ort": 5,
+     "licht": "abend",
+     "figuren": {
+      "anna": {
+       "x": 5.3,
+       "z": -1.5,
+       "ry": 3.141592653589793,
+       "weg": false
+      },
+      "petrov": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Она́ подхо́дит к сто́йке регистра́ции.",
+     "de": "Sie tritt an die Rezeption.",
+     "ort": 1,
+     "figuren": {
+      "anna": {
+       "x": 4.5,
+       "z": -6.25,
+       "ry": 3.141592653589793,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Здра́вствуйте! У меня́ заброни́рован но́мер на и́мя Ме́йер.",
+     "de": "Guten Tag! Ich habe ein Zimmer auf den Namen Meyer reserviert.",
+     "wer": "anna"
+    },
+    {
+     "ru": "Да, вот он. Ваш па́спорт, пожа́луйста.",
+     "de": "Ja, da ist er. Ihren Pass bitte.",
+     "wer": "administrator",
+     "blick": "pasport"
+    },
+    {
+     "ru": "И миграцио́нную ка́рту, е́сли мо́жно.",
+     "de": "Und die Migrationskarte, wenn es geht.",
+     "wer": "administrator",
+     "blick": "pasport"
+    },
+    {
+     "ru": "Регистра́цию мы офо́рмим са́ми.",
+     "de": "Die Anmeldung erledigen wir selbst für Sie.",
+     "wer": "administrator"
+    },
+    {
+     "ru": "Запо́лните, пожа́луйста, анке́ту.",
+     "de": "Füllen Sie bitte den Zettel aus.",
+     "wer": "administrator",
+     "blick": "anketa"
+    },
+    {
+     "ru": "А́нна берёт ру́чку и пи́шет.",
+     "de": "Anna nimmt den Stift und schreibt.",
+     "blick": "ruchka"
+    },
+    {
+     "ru": "Ваш но́мер три́ста пять, на тре́тьем этаже́.",
+     "de": "Ihr Zimmer ist die 305, im dritten Stock.",
+     "wer": "administrator"
+    },
+    {
+     "ru": "Вот ва́ша ключ-ка́рта и паро́ль от вай-фа́я.",
+     "de": "Hier sind Ihre Schlüsselkarte und das WLAN-Passwort.",
+     "wer": "administrator",
+     "blick": "vayfay"
+    },
+    {
+     "ru": "Во ско́лько за́втрак?",
+     "de": "Um wie viel Uhr ist Frühstück?",
+     "wer": "anna"
+    },
+    {
+     "ru": "С семи́ до полови́ны оди́ннадцатого.",
+     "de": "Von sieben bis halb elf.",
+     "wer": "administrator",
+     "blick": "preyskurant"
+    },
+    {
+     "ru": "Носи́льщик отнесёт чемода́н к ли́фту.",
+     "de": "Der Gepäckträger bringt den Koffer zum Aufzug.",
+     "blick": "nosilshchik",
+     "figuren": {
+      "anna": {
+       "x": 8.8,
+       "z": -7.4,
+       "ry": 1.5707963267948966,
+       "weg": false
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что даёт А́нна администра́тору?",
+     "de": "Was gibt Anna der Empfangsdame?",
+     "richtig": {
+      "ru": "Па́спорт и миграцио́нную ка́рту.",
+      "de": "Pass und Migrationskarte."
+     },
+     "falsch": [
+      {
+       "ru": "То́лько биле́т на самолёт.",
+       "de": "Nur das Flugticket.",
+       "hinweis": "Gefragt werden Pass und Migrationskarte."
+      },
+      {
+       "ru": "Де́ньги за за́втрак.",
+       "de": "Geld fürs Frühstück.",
+       "hinweis": "Vom Bezahlen ist noch nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "На како́м этаже́ но́мер А́нны?",
+     "de": "In welchem Stock ist Annas Zimmer?",
+     "richtig": {
+      "ru": "На тре́тьем.",
+      "de": "Im dritten."
+     },
+     "falsch": [
+      {
+       "ru": "На пя́том.",
+       "de": "Im fünften.",
+       "hinweis": "Fünfter ist der Tag der Ankunft, nicht der Stock."
+      },
+      {
+       "ru": "На пе́рвом.",
+       "de": "Im ersten.",
+       "hinweis": "Lies den neunten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ конча́ется за́втрак?",
+     "de": "Wann endet das Frühstück?",
+     "richtig": {
+      "ru": "В полови́не оди́ннадцатого.",
+      "de": "Um halb elf."
+     },
+     "falsch": [
+      {
+       "ru": "В полови́не деся́того.",
+       "de": "Um halb zehn.",
+       "hinweis": "полови́на оди́ннадцатого ist halb elf."
+      },
+      {
+       "ru": "В семь часо́в.",
+       "de": "Um sieben Uhr.",
+       "hinweis": "Um sieben beginnt es."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    7,
+    9,
+    13
+   ]
+  },
+  {
+   "id": "konserzh_ist",
+   "ru": "Консье́рж помога́ет",
+   "de": "Der Concierge hilft",
+   "zeichen": "🎭",
+   "thema": "Theaterkarten und der Weg zum Roten Platz",
+   "szenen": [
+    {
+     "ru": "У́тром А́нна подхо́дит к консье́ржу.",
+     "de": "Am Morgen geht Anna zum Concierge.",
+     "ort": 3,
+     "licht": "morgen",
+     "figuren": {
+      "anna": {
+       "x": 8.7,
+       "z": -3.9,
+       "ry": 1.5707963267948966,
+       "weg": false
+      },
+      "petrov": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Здра́вствуйте! Мо́жно заказа́ть биле́ты в теа́тр?",
+     "de": "Guten Tag! Kann man Theaterkarten bestellen?",
+     "wer": "anna"
+    },
+    {
+     "ru": "Коне́чно! В Большо́м сего́дня «Лебеди́ное о́зеро».",
+     "de": "Natürlich! Im Bolschoi gibt es heute „Schwanensee“.",
+     "wer": "konserzh",
+     "blick": "afisha"
+    },
+    {
+     "ru": "Оди́н биле́т, пожа́луйста, в парте́р.",
+     "de": "Eine Karte im Parkett, bitte.",
+     "wer": "anna",
+     "blick": "bilet"
+    },
+    {
+     "ru": "Э́то три ты́сячи пятьсо́т рубле́й.",
+     "de": "Das macht 3500 Rubel.",
+     "wer": "konserzh",
+     "blick": "bilet"
+    },
+    {
+     "ru": "А как пройти́ на Кра́сную пло́щадь?",
+     "de": "Und wie komme ich zum Roten Platz?",
+     "wer": "anna"
+    },
+    {
+     "ru": "Посмотри́те на план: мы вот здесь.",
+     "de": "Schauen Sie auf den Plan: Wir sind hier.",
+     "wer": "konserzh",
+     "blick": "plan"
+    },
+    {
+     "ru": "Иди́те пря́мо, пото́м нале́во. Мину́т де́сять.",
+     "de": "Gehen Sie geradeaus, dann links. Etwa zehn Minuten.",
+     "wer": "konserzh"
+    },
+    {
+     "ru": "Консье́рж даёт ей букле́т об экску́рсиях.",
+     "de": "Der Concierge gibt ihr ein Faltblatt über Ausflüge.",
+     "blick": "zhurnal"
+    },
+    {
+     "ru": "Возьми́те зо́нтик: бу́дет снег.",
+     "de": "Nehmen Sie den Schirm: Es wird schneien.",
+     "wer": "konserzh",
+     "blick": "zontik"
+    },
+    {
+     "ru": "Спаси́бо большо́е! Вы о́чень добры́.",
+     "de": "Vielen Dank! Sie sind sehr nett.",
+     "wer": "anna"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что даю́т в Большо́м теа́тре?",
+     "de": "Was wird im Bolschoi gegeben?",
+     "richtig": {
+      "ru": "«Лебеди́ное о́зеро».",
+      "de": "„Schwanensee“."
+     },
+     "falsch": [
+      {
+       "ru": "«Щелку́нчик».",
+       "de": "Der „Nussknacker“.",
+       "hinweis": "Lies den dritten Satz."
+      },
+      {
+       "ru": "Конце́рт ро́ка.",
+       "de": "Ein Rockkonzert.",
+       "hinweis": "Es ist ein Ballett."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько сто́ит биле́т?",
+     "de": "Wie viel kostet die Karte?",
+     "richtig": {
+      "ru": "Три ты́сячи пятьсо́т рубле́й.",
+      "de": "3500 Rubel."
+     },
+     "falsch": [
+      {
+       "ru": "Три ты́сячи пятьдеся́т рубле́й.",
+       "de": "3050 Rubel.",
+       "hinweis": "пятьсо́т ist 500, пятьдеся́т ist 50."
+      },
+      {
+       "ru": "Пять ты́сяч три́ста рубле́й.",
+       "de": "5300 Rubel.",
+       "hinweis": "Die Zahlen sind vertauscht."
+      }
+     ]
+    },
+    {
+     "ru": "Как идти́ на Кра́сную пло́щадь?",
+     "de": "Wie geht man zum Roten Platz?",
+     "richtig": {
+      "ru": "Пря́мо, пото́м нале́во.",
+      "de": "Geradeaus, dann links."
+     },
+     "falsch": [
+      {
+       "ru": "Напра́во, пото́м наза́д.",
+       "de": "Rechts, dann zurück.",
+       "hinweis": "Lies den achten Satz."
+      },
+      {
+       "ru": "Пря́мо, пото́м напра́во.",
+       "de": "Geradeaus, dann rechts.",
+       "hinweis": "нале́во heißt links."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  {
+   "id": "nomera",
+   "ru": "Три́ста пять и пятьсо́т три",
+   "de": "305 und 503",
+   "zeichen": "🔑",
+   "thema": "Zahlen genau hören: verwechselte Zimmer",
+   "szenen": [
+    {
+     "ru": "Ве́чером господи́н Петро́в прихо́дит за ключо́м.",
+     "de": "Abends holt Herr Petrow seinen Schlüssel.",
+     "ort": 1,
+     "licht": "abend",
+     "figuren": {
+      "petrov": {
+       "x": 5.6,
+       "z": -6.2,
+       "ry": 3.141592653589793,
+       "weg": false
+      },
+      "anna": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Ключ, пожа́луйста. Пятьсо́т три.",
+     "de": "Den Schlüssel bitte. 503.",
+     "wer": "petrov"
+    },
+    {
+     "ru": "Администра́тор даёт ему́ ключ от три́ста пя́того.",
+     "de": "Die Empfangsdame gibt ihm den Schlüssel von 305.",
+     "blick": "yacheyka"
+    },
+    {
+     "ru": "Господи́н Петро́в идёт наве́рх.",
+     "de": "Herr Petrow geht nach oben.",
+     "ort": 2,
+     "figuren": {
+      "petrov": {
+       "x": 8.8,
+       "z": -7.4,
+       "ry": 1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Че́рез пять мину́т звони́т А́нна.",
+     "de": "Fünf Minuten später ruft Anna an.",
+     "blick": "telefon"
+    },
+    {
+     "ru": "Алло́! В моём но́мере чужо́й челове́к!",
+     "de": "Hallo! In meinem Zimmer ist ein Fremder!",
+     "wer": "anna"
+    },
+    {
+     "ru": "Како́й у вас но́мер?",
+     "de": "Welche Zimmernummer haben Sie?",
+     "wer": "administrator"
+    },
+    {
+     "ru": "Три́ста пять! А он говори́т, что пятьсо́т три!",
+     "de": "305! Und er sagt, 503!",
+     "wer": "anna"
+    },
+    {
+     "ru": "Ой, я перепу́тала ци́фры.",
+     "de": "Oh, ich habe die Ziffern vertauscht.",
+     "wer": "administrator",
+     "blick": "yacheyka"
+    },
+    {
+     "ru": "Господи́н Петро́в спуска́ется и смеётся.",
+     "de": "Herr Petrow kommt herunter und lacht.",
+     "figuren": {
+      "petrov": {
+       "x": 5.6,
+       "z": -6.2,
+       "ry": 3.141592653589793,
+       "weg": false
+      }
+     },
+     "blick": "nosilshchik"
+    },
+    {
+     "ru": "Ничего́ стра́шного: она́ угости́ла меня́ ча́ем!",
+     "de": "Macht nichts: Sie hat mich zum Tee eingeladen!",
+     "wer": "petrov",
+     "ort": 1
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Како́й но́мер у господи́на Петро́ва?",
+     "de": "Welche Zimmernummer hat Herr Petrow?",
+     "richtig": {
+      "ru": "Пятьсо́т три.",
+      "de": "503."
+     },
+     "falsch": [
+      {
+       "ru": "Три́ста пять.",
+       "de": "305.",
+       "hinweis": "305 ist Annas Zimmer."
+      },
+      {
+       "ru": "Пятьсо́т пять.",
+       "de": "505.",
+       "hinweis": "Er sagt 503."
+      }
+     ]
+    },
+    {
+     "ru": "Что перепу́тала администра́тор?",
+     "de": "Was hat die Empfangsdame vertauscht?",
+     "richtig": {
+      "ru": "Ци́фры но́мера.",
+      "de": "Die Ziffern der Zimmernummer."
+     },
+     "falsch": [
+      {
+       "ru": "Ключ от маши́ны.",
+       "de": "Den Autoschlüssel.",
+       "hinweis": "Ein Auto kommt nicht vor."
+      },
+      {
+       "ru": "Па́спорт го́стя.",
+       "de": "Den Pass des Gastes.",
+       "hinweis": "Es geht um Zahlen, nicht um Papiere."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ смеётся господи́н Петро́в?",
+     "de": "Warum lacht Herr Petrow?",
+     "richtig": {
+      "ru": "Его́ угости́ли ча́ем.",
+      "de": "Man hat ihn zum Tee eingeladen."
+     },
+     "falsch": [
+      {
+       "ru": "Он потеря́л чемода́н.",
+       "de": "Er hat den Koffer verloren.",
+       "hinweis": "Sein Koffer kommt nicht vor."
+      },
+      {
+       "ru": "Ему́ подари́ли конфе́ты.",
+       "de": "Er hat Bonbons geschenkt bekommen.",
+       "hinweis": "Lies den letzten Satz."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    5,
+    6,
+    9
+   ]
+  },
+  {
+   "id": "vyezd",
+   "ru": "Выпи́сываемся",
+   "de": "Auschecken",
+   "zeichen": "🧾",
+   "thema": "Rechnung prüfen: Minibar, die niemand benutzt hat",
+   "szenen": [
+    {
+     "ru": "Седьмо́го числа́ А́нна выпи́сывается.",
+     "de": "Am siebten checkt Anna aus.",
+     "ort": 1,
+     "licht": "morgen",
+     "figuren": {
+      "anna": {
+       "x": 4.5,
+       "z": -6.25,
+       "ry": 3.141592653589793,
+       "weg": false
+      },
+      "petrov": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Расчётный час в гости́нице — двена́дцать.",
+     "de": "Auschecken ist in diesem Hotel bis zwölf.",
+     "blick": "preyskurant"
+    },
+    {
+     "ru": "Вот ваш счёт, пожа́луйста.",
+     "de": "Hier ist Ihre Rechnung, bitte.",
+     "wer": "administrator",
+     "blick": "kompyuter"
+    },
+    {
+     "ru": "Извини́те, а что э́то за ми́ни-ба́р?",
+     "de": "Entschuldigung, was ist das für eine Minibar?",
+     "wer": "anna"
+    },
+    {
+     "ru": "Вода́ и шокола́д, четы́реста рубле́й.",
+     "de": "Wasser und Schokolade, 400 Rubel.",
+     "wer": "administrator"
+    },
+    {
+     "ru": "Я ничего́ не брала́ из ми́ни-ба́ра!",
+     "de": "Ich habe nichts aus der Minibar genommen!",
+     "wer": "anna"
+    },
+    {
+     "ru": "Мину́точку, я прове́рю.",
+     "de": "Einen Moment, ich prüfe das.",
+     "wer": "administrator",
+     "blick": "kompyuter"
+    },
+    {
+     "ru": "Вы пра́вы: э́то счёт из но́мера пятьсо́т три.",
+     "de": "Sie haben recht: Das ist die Rechnung von Zimmer 503.",
+     "wer": "administrator"
+    },
+    {
+     "ru": "Тогда́ с вас то́лько де́вять ты́сяч рубле́й.",
+     "de": "Dann sind es nur 9000 Rubel.",
+     "wer": "administrator",
+     "blick": "preyskurant"
+    },
+    {
+     "ru": "Мо́жно оста́вить чемода́н до ве́чера?",
+     "de": "Darf ich den Koffer bis abends hierlassen?",
+     "wer": "anna",
+     "ort": 1
+    },
+    {
+     "ru": "Коне́чно, в ка́мере хране́ния.",
+     "de": "Natürlich, in der Gepäckaufbewahrung.",
+     "wer": "administrator",
+     "ort": 1
+    },
+    {
+     "ru": "И вы́зовите мне такси́ на вокза́л к шести́.",
+     "de": "Und rufen Sie mir ein Taxi zum Bahnhof für sechs Uhr.",
+     "wer": "anna"
+    },
+    {
+     "ru": "Обяза́тельно. Вот ва́ша квита́нция.",
+     "de": "Aber sicher. Hier ist Ihre Quittung.",
+     "wer": "administrator",
+     "blick": "kompyuter"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что не так в счёте?",
+     "de": "Was stimmt nicht an der Rechnung?",
+     "richtig": {
+      "ru": "Там ми́ни-ба́р, кото́рым А́нна не по́льзовалась.",
+      "de": "Darauf steht die Minibar, die Anna nicht benutzt hat."
+     },
+     "falsch": [
+      {
+       "ru": "Там два за́втрака.",
+       "de": "Darauf stehen zwei Frühstücke.",
+       "hinweis": "Es geht um die Minibar."
+      },
+      {
+       "ru": "Там тре́тья ночь.",
+       "de": "Darauf steht eine dritte Nacht.",
+       "hinweis": "Es geht um Wasser und Schokolade."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько пла́тит А́нна?",
+     "de": "Wie viel zahlt Anna?",
+     "richtig": {
+      "ru": "Де́вять ты́сяч рубле́й.",
+      "de": "9000 Rubel."
+     },
+     "falsch": [
+      {
+       "ru": "Девятьсо́т рубле́й.",
+       "de": "900 Rubel.",
+       "hinweis": "де́вять ты́сяч = 9000."
+      },
+      {
+       "ru": "Де́вять ты́сяч четы́реста.",
+       "de": "9400.",
+       "hinweis": "Die 400 Rubel für die Minibar fallen weg."
+      }
+     ]
+    },
+    {
+     "ru": "Где оста́нется чемода́н?",
+     "de": "Wo bleibt der Koffer?",
+     "richtig": {
+      "ru": "В ка́мере хране́ния.",
+      "de": "In der Gepäckaufbewahrung."
+     },
+     "falsch": [
+      {
+       "ru": "В но́мере пятьсо́т три.",
+       "de": "Im Zimmer 503.",
+       "hinweis": "Lies den elften Satz."
+      },
+      {
+       "ru": "В такси́.",
+       "de": "Im Taxi.",
+       "hinweis": "Das Taxi kommt erst um sechs."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    4,
+    6,
+    8,
+    11
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-administrator": {
+    "ru": "администра́тор",
+    "de": "die Empfangsdame"
+   },
+   "ziel-u-klyuch": {
+    "ru": "ключ",
+    "de": "der Schlüssel"
+   },
+   "ziel-u-yacheyka": {
+    "ru": "яче́йка",
+    "de": "das Schlüsselfach"
+   },
+   "ziel-u-zvonok": {
+    "ru": "звоно́к",
+    "de": "die Klingel"
+   },
+   "ziel-u-anketa": {
+    "ru": "анке́та",
+    "de": "der Anmeldezettel"
+   },
+   "ziel-u-pasport": {
+    "ru": "па́спорт",
+    "de": "der Pass"
+   },
+   "ziel-u-kartochka": {
+    "ru": "ключ-ка́рта",
+    "de": "die Schlüsselkarte"
+   },
+   "ziel-u-telezhka": {
+    "ru": "теле́жка",
+    "de": "der Gepäckwagen"
+   },
+   "ziel-u-nosilshchik": {
+    "ru": "носи́льщик",
+    "de": "der Gepäckträger"
+   },
+   "ziel-u-konserzh": {
+    "ru": "консье́рж",
+    "de": "der Concierge"
+   },
+   "ziel-u-lift": {
+    "ru": "лифт",
+    "de": "der Aufzug"
+   },
+   "ziel-u-chasy": {
+    "ru": "часы́",
+    "de": "die Wanduhren"
+   },
+   "ziel-u-kreslo": {
+    "ru": "кре́сло",
+    "de": "der Sessel"
+   },
+   "ziel-u-plan": {
+    "ru": "план го́рода",
+    "de": "der Stadtplan"
+   },
+   "ziel-u-kamera_hraneniya": {
+    "ru": "ка́мера хране́ния",
+    "de": "die Gepäckaufbewahrung"
+   },
+   "ziel-u-dver": {
+    "ru": "дверь",
+    "de": "die Tür"
+   },
+   "ziel-u-divan": {
+    "ru": "дива́н",
+    "de": "das Sofa"
+   },
+   "ziel-u-telefon": {
+    "ru": "телефо́н",
+    "de": "das Telefon"
+   },
+   "ziel-u-kompyuter": {
+    "ru": "компью́тер",
+    "de": "der Computer"
+   },
+   "ziel-u-ruchka": {
+    "ru": "ру́чка",
+    "de": "der Kugelschreiber"
+   },
+   "ziel-u-preyskurant": {
+    "ru": "прейскура́нт",
+    "de": "die Preistafel"
+   },
+   "ziel-u-konfety": {
+    "ru": "конфе́ты",
+    "de": "die Bonbons"
+   },
+   "ziel-u-knopka": {
+    "ru": "кно́пка вы́зова",
+    "de": "der Rufknopf"
+   },
+   "ziel-u-afisha": {
+    "ru": "афи́ша",
+    "de": "das Theaterplakat"
+   }
+  },
+  "zadaniya": {
+   "titel": "An der Rezeption",
+   "text": "Marina braucht Hilfe an der Rezeption. Hör zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "gostinitsa01",
+     "ru": "Нажми́те на звоно́к.",
+     "de": "Drücken Sie auf die Klingel.",
+     "ziel": "ziel-u-zvonok",
+     "hinweis": "Eine kleine goldene Glocke auf der Theke.",
+     "falsch": {
+      "ziel-u-konfety": "Das sind Bonbons.",
+      "ziel-u-knopka": "Das ist der Rufknopf am Aufzug."
+     },
+     "danach": {
+      "ru": "Дзынь! Иду́, иду́!",
+      "de": "Kling! Ich komme schon!"
+     }
+    },
+    {
+     "id": "gostinitsa02",
+     "ru": "Возьми́те ключ из яче́йки.",
+     "de": "Nehmen Sie den Schlüssel aus dem Fach.",
+     "ziel": "ziel-u-yacheyka",
+     "hinweis": "Das Holzregal mit den Nummern hinter der Rezeption.",
+     "falsch": {
+      "ziel-u-klyuch": "Das ist der Schlüssel selbst. Gesucht ist das Fach, aus dem man ihn holt."
+     },
+     "danach": {
+      "ru": "Три́ста пять – ваш но́мер.",
+      "de": "305 ist Ihr Zimmer."
+     }
+    },
+    {
+     "id": "gostinitsa03",
+     "ru": "Покажи́те ваш па́спорт.",
+     "de": "Zeigen Sie Ihren Pass.",
+     "ziel": "ziel-u-pasport",
+     "hinweis": "Ein dunkelrotes Heft auf der Theke.",
+     "falsch": {
+      "ziel-u-anketa": "Das ist der Anmeldezettel zum Ausfüllen.",
+      "ziel-u-kartochka": "Das ist die Schlüsselkarte."
+     },
+     "danach": {
+      "ru": "Спаси́бо, всё в поря́дке.",
+      "de": "Danke, alles in Ordnung."
+     }
+    },
+    {
+     "id": "gostinitsa04",
+     "ru": "Запо́лните анке́ту.",
+     "de": "Füllen Sie den Zettel aus.",
+     "ziel": "ziel-u-anketa",
+     "hinweis": "Das weiße Blatt mit den Linien.",
+     "falsch": {
+      "ziel-u-preyskurant": "Das ist die Preistafel.",
+      "ziel-u-pasport": "Das ist der Pass. Ausfüllen kann man den Zettel."
+     },
+     "danach": {
+      "ru": "Распиши́тесь внизу́.",
+      "de": "Unterschreiben Sie unten."
+     }
+    },
+    {
+     "id": "gostinitsa05",
+     "ru": "Вот ва́ша ключ-ка́рта. Возьми́те её!",
+     "de": "Hier ist Ihre Schlüsselkarte. Nehmen Sie sie!",
+     "ziel": "ziel-u-kartochka",
+     "hinweis": "Eine blaue Karte auf der Theke.",
+     "falsch": {
+      "ziel-u-klyuch": "Das ist der alte Metallschlüssel.",
+      "ziel-u-pasport": "Das ist der Pass."
+     },
+     "danach": {
+      "ru": "Приложи́те к замку́.",
+      "de": "Halten Sie sie ans Schloss."
+     }
+    },
+    {
+     "id": "gostinitsa06",
+     "ru": "Позвони́те в такси́.",
+     "de": "Rufen Sie beim Taxi an.",
+     "ziel": "ziel-u-telefon",
+     "hinweis": "Der schwarze Apparat auf der Theke.",
+     "falsch": {
+      "ziel-u-kompyuter": "Das ist der Computer. Anrufen kann man mit dem Telefon."
+     },
+     "danach": {
+      "ru": "Такси́ бу́дет в шесть.",
+      "de": "Das Taxi kommt um sechs."
+     }
+    },
+    {
+     "id": "gostinitsa07",
+     "ru": "Напиши́те свой а́дрес ру́чкой.",
+     "de": "Schreiben Sie Ihre Adresse mit dem Stift.",
+     "ziel": "ziel-u-ruchka",
+     "hinweis": "ру́чкой – womit? Sie liegt neben dem Zettel.",
+     "falsch": {
+      "ziel-u-anketa": "Das ist das Blatt. Schreiben tut man mit dem Stift."
+     },
+     "danach": {
+      "ru": "Гото́во!",
+      "de": "Fertig!"
+     }
+    },
+    {
+     "id": "gostinitsa08",
+     "ru": "Посмотри́те, ско́лько вре́мени в Москве́.",
+     "de": "Sehen Sie nach, wie spät es in Moskau ist.",
+     "ziel": "ziel-u-chasy",
+     "hinweis": "Die Uhr mit dem Schild МОСКВА an der rechten Wand.",
+     "falsch": {
+      "ziel-u-plan": "Das ist der Stadtplan."
+     },
+     "danach": {
+      "ru": "Два часа́ де́сять мину́т.",
+      "de": "Zehn nach zwei."
+     }
+    },
+    {
+     "id": "gostinitsa09",
+     "ru": "Найди́те на пла́не Кремль.",
+     "de": "Suchen Sie auf dem Plan den Kreml.",
+     "ziel": "ziel-u-plan",
+     "hinweis": "Die große Karte an der rechten Wand.",
+     "falsch": {
+      "ziel-u-afisha": "Das ist das Theaterplakat."
+     },
+     "danach": {
+      "ru": "Э́то бли́зко!",
+      "de": "Das ist nah!"
+     }
+    },
+    {
+     "id": "gostinitsa10",
+     "ru": "Оста́вьте чемода́н в ка́мере хране́ния.",
+     "de": "Stellen Sie den Koffer in die Gepäckaufbewahrung.",
+     "ziel": "ziel-u-kamera_hraneniya",
+     "hinweis": "Die blaue Tür links von der Rezeption.",
+     "falsch": {
+      "ziel-u-dver": "Das ist die Haustür. Gesucht ist die Tür mit dem Schild КАМЕРА ХРАНЕНИЯ."
+     },
+     "danach": {
+      "ru": "Вот ва́ша би́рка.",
+      "de": "Hier ist Ihre Marke."
+     }
+    },
+    {
+     "id": "gostinitsa11",
+     "ru": "Вы́зовите лифт.",
+     "de": "Holen Sie den Aufzug.",
+     "ziel": "ziel-u-knopka",
+     "hinweis": "Der kleine Knopf rechts neben der Aufzugtür.",
+     "falsch": {
+      "ziel-u-lift": "Das ist die Aufzugtür. Man ruft ihn mit dem Knopf daneben.",
+      "ziel-u-zvonok": "Das ist die Klingel an der Rezeption."
+     },
+     "danach": {
+      "ru": "Лифт уже́ е́дет.",
+      "de": "Der Aufzug ist unterwegs."
+     }
+    },
+    {
+     "id": "gostinitsa12",
+     "ru": "Отда́йте чемода́н носи́льщику.",
+     "de": "Geben Sie den Koffer dem Gepäckträger.",
+     "ziel": "ziel-u-nosilshchik",
+     "hinweis": "Der Mann in Rot neben dem Gepäckwagen.",
+     "falsch": {
+      "ziel-u-telezhka": "Das ist der Wagen, nicht der Mann.",
+      "ziel-u-konserzh": "Das ist der Concierge."
+     },
+     "danach": {
+      "ru": "Я отнесу́ в но́мер.",
+      "de": "Ich bringe ihn aufs Zimmer."
+     }
+    },
+    {
+     "id": "gostinitsa13",
+     "ru": "Спроси́те консье́ржа о биле́тах.",
+     "de": "Fragen Sie den Concierge nach den Karten.",
+     "ziel": "ziel-u-konserzh",
+     "hinweis": "Er sitzt am Tisch mit dem Schild КОНСЬЕРЖ.",
+     "falsch": {
+      "ziel-u-administrator": "Das ist die Empfangsdame. Karten bestellt der Concierge."
+     },
+     "danach": {
+      "ru": "Чем могу́ помо́чь?",
+      "de": "Womit kann ich helfen?"
+     }
+    },
+    {
+     "id": "gostinitsa14",
+     "ru": "Ся́дьте в кре́сло и отдохни́те.",
+     "de": "Setzen Sie sich in den Sessel und ruhen Sie sich aus.",
+     "ziel": "ziel-u-kreslo",
+     "hinweis": "Die blauen Sessel beim Fenster.",
+     "falsch": {
+      "ziel-u-divan": "Das ist das Sofa. Gesucht ist ein Sessel."
+     },
+     "danach": {
+      "ru": "Прия́тного о́тдыха!",
+      "de": "Angenehme Erholung!"
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "etazh",
+   "titel": "Ein Schlüssel im fünften Stock",
+   "zeichen": "🔑",
+   "art": "luecke",
+   "runde": 8,
+   "regel": "<p><b>Wo?</b> на + <b>Präpositiv</b> der Ordnungszahl: пе́рвый → на <b>пе́рвом</b> этаже́, тре́тий → на <b>тре́тьем</b>, пя́тый → на <b>пя́том</b>.</p>",
+   "aufgaben": [
+    {
+     "text": "Ваш но́мер на … этаже́.",
+     "de": "Ihr Zimmer ist im dritten Stock.",
+     "richtig": {
+      "text": "тре́тьем",
+      "erkl": "тре́тий → на тре́тьем (Präpositiv).",
+      "de": "Ihr Zimmer ist im dritten Stock."
+     },
+     "falsch": [
+      {
+       "text": "тре́тий",
+       "de": "der dritte",
+       "hinweis": "Das ist der Nominativ. Nach на (wo?) steht der Präpositiv."
+      },
+      {
+       "text": "три",
+       "de": "drei",
+       "hinweis": "три ist die Grundzahl, gesucht ist die Ordnungszahl."
+      }
+     ],
+     "blick": "lift"
+    },
+    {
+     "text": "За́втрак на … этаже́.",
+     "de": "Das Frühstück ist im ersten Stock.",
+     "richtig": {
+      "text": "пе́рвом",
+      "erkl": "Nach на (wo?) steht der Präpositiv: пе́рвый → на пе́рвом.",
+      "de": "Das Frühstück ist im ersten Stock."
+     },
+     "falsch": [
+      {
+       "text": "пе́рвый",
+       "de": "der erste",
+       "hinweis": "Nominativ passt nach на hier nicht."
+      },
+      {
+       "text": "одно́м",
+       "de": "in einem",
+       "hinweis": "одно́м heißt „in einem“, nicht „im ersten“."
+      }
+     ],
+     "blick": "lift"
+    },
+    {
+     "text": "Ресе́пшн на … этаже́, а мой но́мер на пя́том.",
+     "de": "Die Rezeption ist im Erdgeschoss, mein Zimmer im fünften.",
+     "richtig": {
+      "text": "пе́рвом",
+      "erkl": "Das russische Erdgeschoss ist пе́рвый эта́ж.",
+      "de": "Die Rezeption ist im Erdgeschoss, mein Zimmer im fünften."
+     },
+     "falsch": [
+      {
+       "text": "пе́рвое",
+       "de": "das erste",
+       "hinweis": "этаж ist männlich und steht hier im Präpositiv."
+      },
+      {
+       "text": "пе́рвые",
+       "de": "die ersten",
+       "hinweis": "Es ist nur ein Stockwerk."
+      }
+     ],
+     "blick": "stoyka"
+    },
+    {
+     "text": "Но́мер три́ста пять — … этаже́.",
+     "de": "Zimmer 305 ist im dritten Stock.",
+     "richtig": {
+      "text": "на тре́тьем",
+      "erkl": "на + Präpositiv: на тре́тьем.",
+      "de": "Zimmer 305 ist im dritten Stock."
+     },
+     "falsch": [
+      {
+       "text": "в тре́тий",
+       "de": "in den dritten",
+       "hinweis": "в тре́тий wäre „wohin?“; hier fragt man „wo?“, und bei этаж steht на."
+      },
+      {
+       "text": "на тре́тий",
+       "de": "in den dritten (hinein)",
+       "hinweis": "на тре́тий heißt „in den dritten (fahren)“, nicht „wo“."
+      }
+     ],
+     "blick": "yacheyka"
+    },
+    {
+     "text": "Лифт идёт … пя́тый эта́ж.",
+     "de": "Der Aufzug fährt in den fünften Stock.",
+     "richtig": {
+      "text": "на",
+      "erkl": "Wohin? на + Akkusativ: на пя́тый эта́ж.",
+      "de": "Der Aufzug fährt in den fünften Stock."
+     },
+     "falsch": [
+      {
+       "text": "в",
+       "de": "in",
+       "hinweis": "Beim Stockwerk steht на, nicht в."
+      },
+      {
+       "text": "у",
+       "de": "bei",
+       "hinweis": "у verlangt den Genitiv und heißt „bei“."
+      }
+     ],
+     "blick": "lift"
+    },
+    {
+     "text": "Вам на́до подня́ться на тре́тий ….",
+     "de": "Sie müssen in den dritten Stock hinauf.",
+     "richtig": {
+      "text": "эта́ж",
+      "erkl": "на + Akkusativ: эта́ж, wie im Nominativ.",
+      "de": "Sie müssen in den dritten Stock hinauf."
+     },
+     "falsch": [
+      {
+       "text": "этаже́",
+       "de": "im Stock",
+       "hinweis": "этаже́ ist Präpositiv (wo?). Hier: wohin?"
+      },
+      {
+       "text": "этажа́",
+       "de": "des Stocks",
+       "hinweis": "Das ist der Genitiv."
+      }
+     ],
+     "blick": "lift"
+    },
+    {
+     "text": "Ключ от но́мера лежи́т в ….",
+     "de": "Der Zimmerschlüssel liegt im Fach.",
+     "richtig": {
+      "text": "яче́йке",
+      "erkl": "в + Präpositiv, denn wo?",
+      "de": "Der Zimmerschlüssel liegt im Fach."
+     },
+     "falsch": [
+      {
+       "text": "яче́йку",
+       "de": "in das Fach",
+       "hinweis": "Akkusativ wäre „wohin?“; hier liegt er schon."
+      },
+      {
+       "text": "яче́йка",
+       "de": "das Fach",
+       "hinweis": "Nach в braucht man einen Fall."
+      }
+     ],
+     "blick": "yacheyka"
+    },
+    {
+     "text": "Мо́жно заказа́ть такси́ … шесть часо́в?",
+     "de": "Kann ich ein Taxi für sechs Uhr bestellen?",
+     "richtig": {
+      "text": "на",
+      "erkl": "на + Akkusativ: „für sechs Uhr“.",
+      "de": "Kann ich ein Taxi für sechs Uhr bestellen?"
+     },
+     "falsch": [
+      {
+       "text": "из",
+       "de": "aus",
+       "hinweis": "из verlangt den Genitiv und heißt „aus“. Man bestellt für eine Zeit: на шесть."
+      },
+      {
+       "text": "к",
+       "de": "zu",
+       "hinweis": "к verlangt den Dativ (к шести́)."
+      }
+     ],
+     "blick": "telefon"
+    }
+   ]
+  },
+  {
+   "id": "schet",
+   "titel": "Die Rechnung prüfen",
+   "zeichen": "🧾",
+   "art": "luecke",
+   "runde": 8,
+   "regel": "<p><b>из, от, без, для</b> verlangen den Genitiv: из <b>ми́ни-ба́ра</b>, без <b>за́втрака</b>. <b>с + Instrumental</b>: с <b>за́втраком</b>.</p>",
+   "aufgaben": [
+    {
+     "text": "Ночь сто́ит четы́ре ты́сячи пятьсо́т ….",
+     "de": "Die Nacht kostet 4500 Rubel.",
+     "richtig": {
+      "text": "рубле́й",
+      "erkl": "Nach 500 steht der Genitiv Mehrzahl.",
+      "de": "Die Nacht kostet 4500 Rubel."
+     },
+     "falsch": [
+      {
+       "text": "рубль",
+       "de": "Rubel (1)",
+       "hinweis": "рубль steht nach 1, 21 …"
+      },
+      {
+       "text": "рубля́",
+       "de": "Rubel (2–4)",
+       "hinweis": "рубля́ steht nach 2, 3, 4."
+      }
+     ],
+     "blick": "preyskurant"
+    },
+    {
+     "text": "Два за́втрака — ты́сяча две́сти ….",
+     "de": "Zwei Frühstücke – 1200 Rubel.",
+     "richtig": {
+      "text": "рубле́й",
+      "erkl": "Nach 200 steht рубле́й.",
+      "de": "Zwei Frühstücke – 1200 Rubel."
+     },
+     "falsch": [
+      {
+       "text": "рубли́",
+       "de": "die Rubel",
+       "hinweis": "Die Mehrzahl рубли́ steht nie nach einer Zahl."
+      },
+      {
+       "text": "рубля́",
+       "de": "Rubel (2–4)",
+       "hinweis": "рубля́ steht nach zwei bis vier; nach Hunderten steht рубле́й."
+      }
+     ],
+     "blick": "preyskurant"
+    },
+    {
+     "text": "Я не брала́ ничего́ из ….",
+     "de": "Ich habe nichts aus der Minibar genommen.",
+     "richtig": {
+      "text": "ми́ни-ба́ра",
+      "erkl": "из + Genitiv.",
+      "de": "Ich habe nichts aus der Minibar genommen."
+     },
+     "falsch": [
+      {
+       "text": "ми́ни-ба́р",
+       "de": "die Minibar",
+       "hinweis": "из verlangt den Genitiv."
+      },
+      {
+       "text": "ми́ни-ба́ре",
+       "de": "in der Minibar",
+       "hinweis": "Das ist der Präpositiv."
+      }
+     ],
+     "blick": "kompyuter"
+    },
+    {
+     "text": "Но́мер с за́втраком и́ли без …?",
+     "de": "Zimmer mit Frühstück oder ohne?",
+     "richtig": {
+      "text": "за́втрака",
+      "erkl": "без + Genitiv.",
+      "de": "Zimmer mit Frühstück oder ohne?"
+     },
+     "falsch": [
+      {
+       "text": "за́втраком",
+       "de": "mit Frühstück",
+       "hinweis": "без verlangt den Genitiv."
+      },
+      {
+       "text": "за́втрак",
+       "de": "das Frühstück",
+       "hinweis": "Nach без steht der Genitiv."
+      }
+     ],
+     "blick": "preyskurant"
+    },
+    {
+     "text": "Оста́вьте чемода́н в ка́мере ….",
+     "de": "Lassen Sie den Koffer in der Gepäckaufbewahrung.",
+     "richtig": {
+      "text": "хране́ния",
+      "erkl": "ка́мера хране́ния: Genitiv.",
+      "de": "Lassen Sie den Koffer in der Gepäckaufbewahrung."
+     },
+     "falsch": [
+      {
+       "text": "хране́нии",
+       "de": "bei der Aufbewahrung",
+       "hinweis": "Die Kammer „der Aufbewahrung“: Genitiv auf -ия."
+      },
+      {
+       "text": "хране́ние",
+       "de": "die Aufbewahrung",
+       "hinweis": "Hier braucht man den Genitiv."
+      }
+     ],
+     "blick": "kamera_hraneniya"
+    },
+    {
+     "text": "Квита́нцию … го́стю.",
+     "de": "Die Quittung wird dem Gast gegeben.",
+     "richtig": {
+      "text": "даю́т",
+      "erkl": "дава́ть → они́ даю́т (man gibt).",
+      "de": "Die Quittung wird dem Gast gegeben."
+     },
+     "falsch": [
+      {
+       "text": "даёт",
+       "de": "er gibt",
+       "hinweis": "Es fehlt das Subjekt; „man“ ist die 3. Person Mehrzahl."
+      },
+      {
+       "text": "даётся",
+       "de": "wird gegeben",
+       "hinweis": "Mit -ся stünde die Quittung im Nominativ: квита́нция даётся. Hier steht aber квита́нцию."
+      }
+     ],
+     "blick": "kompyuter"
+    },
+    {
+     "text": "Расчётный час — в двена́дцать ….",
+     "de": "Ausgecheckt wird um zwölf Uhr.",
+     "richtig": {
+      "text": "часо́в",
+      "erkl": "Nach 12 steht часо́в.",
+      "de": "Ausgecheckt wird um zwölf Uhr."
+     },
+     "falsch": [
+      {
+       "text": "час",
+       "de": "die Stunde",
+       "hinweis": "час steht nach 1."
+      },
+      {
+       "text": "часа́",
+       "de": "der Stunde",
+       "hinweis": "часа́ steht nach 2–4."
+      }
+     ],
+     "blick": "preyskurant"
+    },
+    {
+     "text": "Вы мо́жете заплати́ть ….",
+     "de": "Sie können mit Karte zahlen.",
+     "richtig": {
+      "text": "ка́ртой",
+      "erkl": "Instrumental: womit?",
+      "de": "Sie können mit Karte zahlen."
+     },
+     "falsch": [
+      {
+       "text": "ка́рта",
+       "de": "die Karte",
+       "hinweis": "Womit? Instrumental."
+      },
+      {
+       "text": "ка́рту",
+       "de": "die Karte (Akk.)",
+       "hinweis": "Akkusativ wäre „was“ bezahlen."
+      }
+     ],
+     "blick": "kartochka"
+    }
+   ]
+  },
+  {
+   "id": "datum",
+   "titel": "Reservieren wie ein Profi",
+   "zeichen": "📅",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p><b>Wann?</b> Das Datum steht im <b>Genitiv</b>: <b>пя́того</b> числа́. <b>Von … bis</b>: <b>с</b> <b>пя́того</b> <b>по</b> <b>седьмо́е</b>.</p><p><b>Für wie lange?</b> на + Akkusativ: на две но́чи, на неде́лю.</p>",
+   "aufgaben": [
+    {
+     "ru": "Я хочу́ заброни́ровать но́мер на две но́чи.",
+     "de": "Ich möchte ein Zimmer für zwei Nächte reservieren.",
+     "dazu": [
+      "ночь"
+     ],
+     "erkl": "на две но́чи – zwei Nächte, Akkusativ."
+    },
+    {
+     "ru": "С пя́того по седьмо́е декабря́.",
+     "de": "Vom fünften bis zum siebten Dezember.",
+     "dazu": [
+      "пя́тое"
+     ],
+     "erkl": "с + Genitiv, по + Akkusativ."
+    },
+    {
+     "ru": "У меня́ заброни́рован но́мер на и́мя Ме́йер.",
+     "de": "Ich habe ein Zimmer auf den Namen Meyer reserviert.",
+     "dazu": [
+      "на и́мени"
+     ],
+     "namen": [
+      "Ме́йер"
+     ],
+     "erkl": "на и́мя – auf den Namen."
+    },
+    {
+     "ru": "Во ско́лько у вас за́втрак?",
+     "de": "Um wie viel Uhr ist bei Ihnen Frühstück?",
+     "dazu": [
+      "Ско́лько"
+     ],
+     "erkl": "во ско́лько – um wie viel Uhr."
+    },
+    {
+     "ru": "Мо́жно оста́вить чемода́н до ве́чера?",
+     "de": "Darf ich den Koffer bis abends lassen?",
+     "dazu": [
+      "ве́чер"
+     ],
+     "erkl": "до + Genitiv: ве́чера."
+    },
+    {
+     "ru": "Вы́зовите, пожа́луйста, такси́ на вокза́л.",
+     "de": "Rufen Sie bitte ein Taxi zum Bahnhof.",
+     "dazu": [
+      "вокза́ле"
+     ],
+     "erkl": "на вокза́л – wohin?"
+    },
+    {
+     "ru": "Како́й паро́ль от вай-фа́я?",
+     "de": "Wie lautet das WLAN-Passwort?",
+     "dazu": [
+      "на"
+     ],
+     "erkl": "паро́ль от + Genitiv."
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Wörter der Rezeption",
+   "zeichen": "🧳",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Die Wörter rund ums Hotel. Tippe links ein russisches und rechts das passende deutsche Wort an.</p>",
+   "aufgaben": [
+    {
+     "titel": "An der Rezeption",
+     "paare": [
+      [
+       "сто́йка",
+       "die Theke"
+      ],
+      [
+       "анке́та",
+       "der Zettel"
+      ],
+      [
+       "бронь",
+       "die Reservierung"
+      ],
+      [
+       "счёт",
+       "die Rechnung"
+      ],
+      [
+       "ключ",
+       "der Schlüssel"
+      ]
+     ]
+    },
+    {
+     "titel": "Gepäck",
+     "paare": [
+      [
+       "чемода́н",
+       "der Koffer"
+      ],
+      [
+       "су́мка",
+       "die Tasche"
+      ],
+      [
+       "теле́жка",
+       "der Gepäckwagen"
+      ],
+      [
+       "носи́льщик",
+       "der Gepäckträger"
+      ],
+      [
+       "рюкза́к",
+       "der Rucksack"
+      ]
+     ]
+    },
+    {
+     "titel": "Zeiten",
+     "paare": [
+      [
+       "ночь",
+       "die Nacht"
+      ],
+      [
+       "у́тро",
+       "der Morgen"
+      ],
+      [
+       "ве́чер",
+       "der Abend"
+      ],
+      [
+       "неде́ля",
+       "die Woche"
+      ],
+      [
+       "расчётный час",
+       "die Auscheckzeit"
+      ]
+     ]
+    },
+    {
+     "titel": "Handlungen",
+     "paare": [
+      [
+       "брони́ровать",
+       "reservieren"
+      ],
+      [
+       "засели́ться",
+       "einchecken"
+      ],
+      [
+       "вы́писаться",
+       "auschecken"
+      ],
+      [
+       "оплати́ть",
+       "bezahlen"
+      ],
+      [
+       "разбуди́ть",
+       "wecken"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

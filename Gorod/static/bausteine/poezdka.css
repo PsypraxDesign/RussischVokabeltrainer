@@ -1,0 +1,38 @@
+/* Stufe „Fahrt nach St. Petersburg“ (poezdka.js) */
+.pz-richtung { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 12px 0; }
+.pz-richtung button { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px; border: 2px solid rgba(0,0,0,.12); border-radius: 12px; background: #fff; cursor: pointer; font: inherit; font-size: .85rem; }
+.pz-richtung button.an { border-color: var(--akzent, #1f6b4a); background: #eef6f1; }
+.pz-zuege { display: grid; gap: 10px; }
+.pz-zug { display: flex; align-items: center; gap: 14px; text-align: left; padding: 14px; border: 2px solid rgba(0,0,0,.12); border-radius: 14px; background: #fff; cursor: pointer; font: inherit; }
+.pz-zug:hover { border-color: var(--akzent, #1f6b4a); transform: translateY(-1px); }
+.pz-zug .pz-icon { font-size: 2rem; }
+.pz-zug .ru { display: block; font-size: 1.25rem; font-weight: 700; }
+.pz-zug .de { display: block; color: #5d625f; font-size: .9rem; }
+.pz-strecke { display: flex; list-style: none; margin: 8px 0 12px; padding: 0; justify-content: space-between; position: relative; font-size: .78rem; }
+.pz-strecke::before { content: ''; position: absolute; left: 7%; right: 7%; top: 6px; height: 3px; background: #c9ccc7; }
+.pz-strecke li { position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; flex: 1; text-align: center; color: #6b6f6c; }
+.pz-strecke .punkt { width: 14px; height: 14px; border-radius: 50%; background: #fff; border: 3px solid #c9ccc7; box-sizing: border-box; }
+.pz-strecke li.war .punkt { border-color: var(--akzent, #1f6b4a); background: var(--akzent, #1f6b4a); }
+.pz-strecke li.hier { color: #1d1f1e; font-weight: 700; }
+.pz-strecke li.hier .punkt { border-color: #d9481c; background: #d9481c; animation: pz-puls 1.4s ease-in-out infinite; }
+@keyframes pz-puls { 50% { box-shadow: 0 0 0 7px rgba(217,72,28,.18); } }
+.pz-karte { border: 2px solid rgba(0,0,0,.1); border-radius: 14px; background: #fff; padding: 12px 14px; }
+.pz-karte.neu { animation: pz-ein .45s ease; }
+@keyframes pz-ein { from { opacity: 0; transform: translateX(18px); } }
+.pz-wer { display: flex; gap: 4px; font-size: .8rem; color: #6b6f6c; margin-bottom: 6px; }
+.pz-nr { margin-left: auto; }
+.pz-satz { display: flex; align-items: flex-start; gap: 8px; font-size: 1.2rem; }
+.pz-karte > .de { display: block; margin-top: 6px; color: #5d625f; font-size: .95rem; }
+.pz-antworten { display: grid; gap: 8px; margin-top: 10px; }
+.pz-antwort button { width: 100%; text-align: left; padding: 10px 12px; border: 2px solid rgba(0,0,0,.12); border-radius: 12px; background: #fff; cursor: pointer; font: inherit; font-size: 1.05rem; }
+.pz-antwort button:hover:not(:disabled) { border-color: var(--akzent, #1f6b4a); }
+.pz-antwort button.richtig { border-color: #2f8f4e; background: #e8f6ec; }
+.pz-antwort button.falsch { border-color: #c0392b; background: #fbeceb; }
+.pz-antwort .de { display: block; font-size: .9rem; color: #5d625f; margin-top: 3px; }
+.pz-hinweis { margin-top: 8px; }
+.pz-tat { margin-top: 10px; }
+.pz-bahnsteig[hidden] { display: none; }
+.pz-bahnsteig { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 10px; }
+.pz-wort { border: 2px solid rgba(0,0,0,.12); border-radius: 999px; background: #fff; padding: 4px 12px; cursor: pointer; font: inherit; }
+.pz-zug.pz-auftrag { border-style: dashed; border-color: #2c4a7a; background: #eef3fb; }
+.pz-ziel { margin: 16px 0 6px; font-size: 1rem; }

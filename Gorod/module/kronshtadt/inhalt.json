@@ -1,0 +1,2398 @@
+{
+ "entdecken_hinweis": "Die Seefestung vor Sankt Petersburg. Tippe alles an: Jedes Ding hat einen Namen. Links ist der berühmte Pegel, rechts der Hafen.",
+ "woerter": [
+  {
+   "id": "sobor",
+   "ru": "собо́р",
+   "de": "die Kathedrale",
+   "genus": "m",
+   "hotspot": "hs-sobor",
+   "satz": "Морско́й собо́р ви́ден издалека́.",
+   "satz_de": "Die Marinekathedrale sieht man von weitem.",
+   "hinweis": "собо́р ist männlich: морско́й."
+  },
+  {
+   "id": "kupol",
+   "ru": "ку́пол",
+   "de": "die Kuppel",
+   "genus": "m",
+   "hotspot": "hs-kupol",
+   "satz": "У собо́ра огро́мный ку́пол.",
+   "satz_de": "Die Kathedrale hat eine riesige Kuppel.",
+   "hinweis": "у собо́ра – Genitiv: „die Kathedrale hat …“ heißt у + Genitiv."
+  },
+  {
+   "id": "yakor",
+   "ru": "я́корь",
+   "de": "der Anker",
+   "genus": "m",
+   "hotspot": "hs-yakor",
+   "satz": "На пло́щади стои́т большо́й я́корь.",
+   "satz_de": "Auf dem Platz steht ein großer Anker.",
+   "hinweis": "на пло́щади – Präpositiv, denn wo? Endung -ь → -и."
+  },
+  {
+   "id": "most",
+   "ru": "мост",
+   "de": "die Brücke",
+   "genus": "m",
+   "hotspot": "hs-most",
+   "satz": "Че́рез кана́л ведёт си́ний мост.",
+   "satz_de": "Über den Kanal führt eine blaue Brücke.",
+   "hinweis": "че́рез кана́л – Akkusativ, denn че́рез (über, durch) verlangt ihn."
+  },
+  {
+   "id": "kanal",
+   "ru": "кана́л",
+   "de": "der Kanal",
+   "genus": "m",
+   "hotspot": "hs-kanal",
+   "satz": "В кана́ле пла́вают у́тки.",
+   "satz_de": "Im Kanal schwimmen Enten.",
+   "hinweis": "в кана́ле – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "futshtok",
+   "ru": "футшто́к",
+   "de": "der Pegel (die Messlatte)",
+   "genus": "m",
+   "hotspot": "hs-futshtok",
+   "satz": "Футшто́к пока́зывает у́ровень воды́.",
+   "satz_de": "Der Pegel zeigt den Wasserstand.",
+   "hinweis": "у́ровень – Akkusativ, denn was? воды́ – Genitiv, denn wessen Stand?"
+  },
+  {
+   "id": "korabl",
+   "ru": "кора́бль",
+   "de": "das Schiff",
+   "genus": "m",
+   "hotspot": "hs-korabl",
+   "satz": "У прича́ла стои́т вое́нный кора́бль.",
+   "satz_de": "Am Kai liegt ein Kriegsschiff.",
+   "hinweis": "у прича́ла – Genitiv, denn у (an, bei). кора́бль ist männlich; Genitiv: корабля́."
+  },
+  {
+   "id": "prichal",
+   "ru": "прича́л",
+   "de": "der Kai (die Anlegestelle)",
+   "genus": "m",
+   "hotspot": "hs-prichal",
+   "satz": "Ка́тер подхо́дит к прича́лу.",
+   "satz_de": "Das Boot kommt an den Kai.",
+   "hinweis": "к прича́лу – Dativ, denn к (zu, an … heran)."
+  },
+  {
+   "id": "more",
+   "ru": "мо́ре",
+   "de": "das Meer",
+   "genus": "n",
+   "hotspot": "hs-more",
+   "satz": "Вокру́г о́строва мо́ре.",
+   "satz_de": "Rings um die Insel ist Meer.",
+   "hinweis": "вокру́г о́строва – Genitiv, denn вокру́г verlangt ihn."
+  },
+  {
+   "id": "damba",
+   "ru": "да́мба",
+   "de": "der Damm",
+   "genus": "f",
+   "hotspot": "hs-damba",
+   "satz": "Да́мба защища́ет го́род от наводне́ний.",
+   "satz_de": "Der Damm schützt die Stadt vor Überschwemmungen.",
+   "hinweis": "от наводне́ний – Genitiv Mehrzahl, denn от (vor, von)."
+  },
+  {
+   "id": "mayak",
+   "ru": "мая́к",
+   "de": "der Leuchtturm",
+   "genus": "m",
+   "hotspot": "hs-mayak",
+   "satz": "Но́чью све́тит мая́к.",
+   "satz_de": "Nachts leuchtet der Leuchtturm.",
+   "hinweis": "но́чью – nachts: Instrumental der Zeit."
+  },
+  {
+   "id": "fort",
+   "ru": "форт",
+   "de": "das Fort",
+   "genus": "m",
+   "hotspot": "hs-fort",
+   "satz": "В мо́ре стои́т ста́рый форт.",
+   "satz_de": "Im Meer steht ein altes Fort.",
+   "hinweis": "в мо́ре – Präpositiv, denn wo? мо́ре → в мо́ре."
+  },
+  {
+   "id": "chayka",
+   "ru": "ча́йка",
+   "de": "die Möwe",
+   "genus": "f",
+   "hotspot": "hs-chayka",
+   "satz": "Ча́йка сиди́т на ма́чте.",
+   "satz_de": "Die Möwe sitzt auf dem Mast.",
+   "hinweis": "на ма́чте – Präpositiv, denn wo? ма́чта → на ма́чте."
+  },
+  {
+   "id": "kanat",
+   "ru": "кана́т",
+   "de": "das Tau",
+   "genus": "m",
+   "hotspot": "hs-kanat",
+   "satz": "Матро́с тя́нет кана́т.",
+   "satz_de": "Der Matrose zieht am Tau.",
+   "hinweis": "кана́т – Akkusativ, denn тяну́ть nimmt das Objekt direkt."
+  },
+  {
+   "id": "machta",
+   "ru": "ма́чта",
+   "de": "der Mast",
+   "genus": "f",
+   "hotspot": "hs-machta",
+   "satz": "Ма́чта вы́ше труб.",
+   "satz_de": "Der Mast ist höher als die Schornsteine.",
+   "hinweis": "труб – Genitiv Mehrzahl: nach dem Komparativ вы́ше steht „als“ ohne чем mit Genitiv."
+  },
+  {
+   "id": "truba",
+   "ru": "труба́",
+   "de": "der Schornstein",
+   "genus": "f",
+   "hotspot": "hs-truba",
+   "satz": "Из трубы́ идёт дым.",
+   "satz_de": "Aus dem Schornstein kommt Rauch.",
+   "hinweis": "из трубы́ – Genitiv, denn из (aus)."
+  },
+  {
+   "id": "krug",
+   "ru": "спаса́тельный круг",
+   "de": "der Rettungsring",
+   "genus": "m",
+   "hotspot": "hs-krug",
+   "satz": "Спаса́тельный круг виси́т на столбе́.",
+   "satz_de": "Der Rettungsring hängt am Pfosten.",
+   "hinweis": "на столбе́ – Präpositiv, denn wo? столб → на столбе́ (Betonung auf der Endung)."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "bruschatka",
+   "ru": "брусча́тка",
+   "de": "das Kopfsteinpflaster",
+   "genus": "f",
+   "satz": "По брусча́тке е́дет велосипе́д.",
+   "satz_de": "Über das Pflaster fährt ein Fahrrad.",
+   "hinweis": "по брусча́тке – Dativ, denn по (über, entlang)."
+  },
+  {
+   "id": "naberezhnaya",
+   "ru": "на́бережная",
+   "de": "die Uferstraße (Ufermauer)",
+   "genus": "f",
+   "satz": "Мы гуля́ем по на́бережной.",
+   "satz_de": "Wir spazieren am Ufer entlang.",
+   "hinweis": "на́бережная wird wie ein Adjektiv gebeugt: по на́бережной."
+  },
+  {
+   "id": "perila",
+   "ru": "пери́ла",
+   "de": "das Geländer",
+   "genus": "pl",
+   "satz": "Держи́сь за пери́ла!",
+   "satz_de": "Halt dich am Geländer fest!",
+   "hinweis": "пери́ла gibt es nur in der Mehrzahl. за + Akkusativ: woran festhalten."
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка",
+   "de": "das Schild",
+   "genus": "f",
+   "satz": "На табли́чке напи́сано назва́ние.",
+   "satz_de": "Auf dem Schild steht der Name.",
+   "hinweis": "на табли́чке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "plastinka",
+   "ru": "пласти́на",
+   "de": "die Kupferplatte",
+   "genus": "f",
+   "satz": "На пласти́не горизонта́льная черта́.",
+   "satz_de": "Auf der Platte ist ein waagerechter Strich.",
+   "hinweis": "на пласти́не – Präpositiv, denn wo?"
+  },
+  {
+   "id": "domik",
+   "ru": "до́мик",
+   "de": "das Häuschen",
+   "genus": "m",
+   "satz": "В до́мике рабо́тает самопи́сец.",
+   "satz_de": "In dem Häuschen arbeitet der Schreibpegel.",
+   "hinweis": "в до́мике – Präpositiv, denn wo?"
+  },
+  {
+   "id": "samopisets",
+   "ru": "самопи́сец",
+   "de": "der Schreibpegel",
+   "genus": "m",
+   "satz": "Самопи́сец рису́ет ли́нию.",
+   "satz_de": "Der Schreibpegel zeichnet eine Linie.",
+   "hinweis": "ли́нию – Akkusativ, denn was? самопи́сец → самопи́сца: das е fällt aus."
+  },
+  {
+   "id": "postament",
+   "ru": "постаме́нт",
+   "de": "der Sockel",
+   "genus": "m",
+   "satz": "Постаме́нт из грани́та.",
+   "satz_de": "Der Sockel ist aus Granit.",
+   "hinweis": "из грани́та – Genitiv, denn из (aus)."
+  },
+  {
+   "id": "tsep",
+   "ru": "цепь",
+   "de": "die Kette",
+   "genus": "f",
+   "satz": "Цепь о́чень тяжёлая.",
+   "satz_de": "Die Kette ist sehr schwer.",
+   "hinweis": "цепь ist weiblich: тяжёлая."
+  },
+  {
+   "id": "kamen",
+   "ru": "ка́мень",
+   "de": "der Gedenkstein",
+   "genus": "m",
+   "satz": "На ка́мне стои́т год.",
+   "satz_de": "Auf dem Stein steht eine Jahreszahl.",
+   "hinweis": "на ка́мне – Präpositiv; das е fällt aus: ка́мень → ка́мне."
+  },
+  {
+   "id": "plakat",
+   "ru": "плака́т",
+   "de": "die Tafel mit den Forderungen",
+   "genus": "m",
+   "satz": "На плака́те тре́бования матро́сов.",
+   "satz_de": "Auf der Tafel stehen die Forderungen der Matrosen.",
+   "hinweis": "матро́сов – Genitiv Mehrzahl, denn wessen Forderungen?"
+  },
+  {
+   "id": "plan",
+   "ru": "план",
+   "de": "der Plan (die Karte)",
+   "genus": "m",
+   "satz": "На пла́не видна́ вся да́мба.",
+   "satz_de": "Auf dem Plan sieht man den ganzen Damm.",
+   "hinweis": "на пла́не – Präpositiv, denn wo? вся да́мба – Nominativ."
+  },
+  {
+   "id": "derevo",
+   "ru": "де́рево",
+   "de": "der Baum",
+   "genus": "n",
+   "satz": "Под де́ревом ла́вочка.",
+   "satz_de": "Unter dem Baum ist eine Bank.",
+   "hinweis": "под де́ревом – Instrumental, denn wo? под."
+  },
+  {
+   "id": "fonar",
+   "ru": "фона́рь",
+   "de": "die Laterne",
+   "genus": "m",
+   "satz": "Фона́рь стои́т у скаме́йки.",
+   "satz_de": "Die Laterne steht bei der Bank.",
+   "hinweis": "у скаме́йки – Genitiv, denn у."
+  },
+  {
+   "id": "skameyka",
+   "ru": "скаме́йка",
+   "de": "die Bank",
+   "genus": "f",
+   "satz": "Дава́й ся́дем на скаме́йку.",
+   "satz_de": "Komm, wir setzen uns auf die Bank.",
+   "hinweis": "на скаме́йку – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "lodka",
+   "ru": "ло́дка",
+   "de": "das Ruderboot",
+   "genus": "f",
+   "satz": "Ло́дка плывёт под мосто́м.",
+   "satz_de": "Das Boot fährt unter der Brücke durch.",
+   "hinweis": "под мосто́м – Instrumental: unter (wo?)."
+  },
+  {
+   "id": "veslo",
+   "ru": "весло́",
+   "de": "das Ruder",
+   "genus": "n",
+   "satz": "В ло́дке два весла́.",
+   "satz_de": "Im Boot sind zwei Ruder.",
+   "hinweis": "два весла́ – nach два der Genitiv Einzahl."
+  },
+  {
+   "id": "utka",
+   "ru": "у́тка",
+   "de": "die Ente",
+   "genus": "f",
+   "satz": "У́тка ныря́ет за ры́бой.",
+   "satz_de": "Die Ente taucht nach einem Fisch.",
+   "hinweis": "за ры́бой – Instrumental, denn за bei „holen, nach“."
+  },
+  {
+   "id": "illyuminator",
+   "ru": "иллюмина́тор",
+   "de": "das Bullauge",
+   "genus": "m",
+   "satz": "В иллюмина́торе ви́ден матро́с.",
+   "satz_de": "Im Bullauge sieht man einen Matrosen.",
+   "hinweis": "в иллюмина́торе – Präpositiv, denn wo?"
+  },
+  {
+   "id": "flag",
+   "ru": "флаг",
+   "de": "die Flagge",
+   "genus": "m",
+   "satz": "На ма́чте Андре́евский флаг.",
+   "satz_de": "Am Mast weht die Andreasflagge.",
+   "hinweis": "Андре́евский флаг: die Flagge der russischen Marine, weiß mit blauem Kreuz."
+  },
+  {
+   "id": "pushka",
+   "ru": "пу́шка",
+   "de": "das Geschütz",
+   "genus": "f",
+   "satz": "Пу́шка смо́трит в мо́ре.",
+   "satz_de": "Das Geschütz zeigt aufs Meer.",
+   "hinweis": "в мо́ре – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "kater",
+   "ru": "ка́тер",
+   "de": "das Motorboot (Schlepper)",
+   "genus": "m",
+   "satz": "Ка́тер везёт тури́стов на форт.",
+   "satz_de": "Das Boot bringt Touristen zum Fort.",
+   "hinweis": "на форт – Akkusativ, denn wohin? тури́стов – Akkusativ wie Genitiv, denn Personen."
+  },
+  {
+   "id": "yashchik",
+   "ru": "я́щик",
+   "de": "die Kiste",
+   "genus": "m",
+   "satz": "В я́щике ры́ба и лёд.",
+   "satz_de": "In der Kiste sind Fisch und Eis.",
+   "hinweis": "в я́щике – Präpositiv, denn wo?"
+  },
+  {
+   "id": "bochka",
+   "ru": "бо́чка",
+   "de": "das Fass",
+   "genus": "f",
+   "satz": "Бо́чка по́лная.",
+   "satz_de": "Das Fass ist voll.",
+   "hinweis": "по́лный – voll: по́лная (weiblich)."
+  },
+  {
+   "id": "tumba",
+   "ru": "кне́хт",
+   "de": "der Poller",
+   "genus": "m",
+   "satz": "Кана́т намо́тан на кне́хт.",
+   "satz_de": "Das Tau ist um den Poller gewickelt.",
+   "hinweis": "на кне́хт – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "stolb",
+   "ru": "столб",
+   "de": "der Pfosten",
+   "genus": "m",
+   "satz": "Круг виси́т на столбе́.",
+   "satz_de": "Der Ring hängt am Pfosten.",
+   "hinweis": "на столбе́ – Präpositiv; Betonung auf der Endung."
+  },
+  {
+   "id": "dom",
+   "ru": "дом",
+   "de": "das Haus",
+   "genus": "m",
+   "satz": "Дом стои́т на на́бережной.",
+   "satz_de": "Das Haus steht an der Uferstraße.",
+   "hinweis": "на на́бережной – Präpositiv wie ein Adjektiv."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "Из окна́ ви́ден кана́л.",
+   "satz_de": "Aus dem Fenster sieht man den Kanal.",
+   "hinweis": "из окна́ – Genitiv, denn из."
+  },
+  {
+   "id": "krysha",
+   "ru": "кры́ша",
+   "de": "das Dach",
+   "genus": "f",
+   "satz": "У до́мика зелёная кры́ша.",
+   "satz_de": "Das Häuschen hat ein grünes Dach.",
+   "hinweis": "у до́мика – Genitiv: „hat“."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Дверь до́мика закры́та.",
+   "satz_de": "Die Tür des Häuschens ist zu.",
+   "hinweis": "до́мика – Genitiv, denn wessen Tür?"
+  },
+  {
+   "id": "krest",
+   "ru": "крест",
+   "de": "das Kreuz",
+   "genus": "m",
+   "satz": "На ку́поле золото́й крест.",
+   "satz_de": "Auf der Kuppel ist ein goldenes Kreuz.",
+   "hinweis": "на ку́поле – Präpositiv, denn wo?"
+  },
+  {
+   "id": "bashnya",
+   "ru": "ба́шня",
+   "de": "der Turm",
+   "genus": "f",
+   "satz": "Сле́ва и спра́ва стоя́т две ба́шни.",
+   "satz_de": "Links und rechts stehen zwei Türme.",
+   "hinweis": "две ба́шни – nach две der Genitiv Einzahl."
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Mauer",
+   "genus": "f",
+   "satz": "За стено́й у́лица.",
+   "satz_de": "Hinter der Mauer ist eine Straße.",
+   "hinweis": "за стено́й – Instrumental, denn за bei „wo?“."
+  },
+  {
+   "id": "nebo",
+   "ru": "не́бо",
+   "de": "der Himmel",
+   "genus": "n",
+   "satz": "Не́бо над мо́рем се́рое.",
+   "satz_de": "Der Himmel über dem Meer ist grau.",
+   "hinweis": "над мо́рем – Instrumental, denn над."
+  },
+  {
+   "id": "gid",
+   "ru": "экскурсово́д",
+   "de": "der Fremdenführer",
+   "genus": "m",
+   "satz": "Экскурсово́д слу́жил на фло́те.",
+   "satz_de": "Der Führer hat bei der Marine gedient.",
+   "hinweis": "на фло́те – bei der Marine: на + Präpositiv."
+  },
+  {
+   "id": "masha",
+   "ru": "Ма́ша",
+   "de": "Mascha (Tochter)",
+   "genus": "f",
+   "satz": "Ма́ше во́семь лет.",
+   "satz_de": "Mascha ist acht Jahre alt.",
+   "hinweis": "Ма́ше – Dativ, denn das Alter steht im Dativ."
+  },
+  {
+   "id": "kolya",
+   "ru": "Ко́ля",
+   "de": "Kolja (Sohn)",
+   "genus": "m",
+   "satz": "Ко́ля хо́чет стать матро́сом.",
+   "satz_de": "Kolja will Matrose werden.",
+   "hinweis": "матро́сом – Instrumental, denn стать + Instrumental."
+  },
+  {
+   "id": "papa",
+   "ru": "па́па",
+   "de": "der Papa",
+   "genus": "m",
+   "satz": "Па́па смо́трит на план.",
+   "satz_de": "Papa schaut auf den Plan.",
+   "hinweis": "на план – Akkusativ, denn смотре́ть на."
+  }
+ ],
+ "raum": {
+  "start": {
+   "x": 19,
+   "z": -3.0,
+   "dreh": 0.02,
+   "neig": 0.17
+  },
+  "boden": "bruschatka",
+  "himmel": true,
+  "helligkeit": 1.8,
+  "raster": 3.0,
+  "grenzen": [
+   0.8,
+   -34.2,
+   33.4,
+   -0.9
+  ],
+  "orte": [
+   {
+    "x": 19,
+    "z": -3.0,
+    "dreh": 0.02,
+    "neig": 0.17,
+    "ru": "Вся пло́щадь",
+    "de": "ganzer Platz"
+   },
+   {
+    "x": 19,
+    "z": -18.8,
+    "dreh": 0,
+    "neig": 0.45,
+    "ru": "Собо́р",
+    "de": "Marinekathedrale"
+   },
+   {
+    "x": 9.6,
+    "z": -8.6,
+    "dreh": 0.6,
+    "neig": -0.2,
+    "ru": "Футшто́к",
+    "de": "Pegel an der Blauen Brücke"
+   },
+   {
+    "x": 27,
+    "z": -12,
+    "dreh": -1.5707963267948966,
+    "neig": 0.05,
+    "ru": "Га́вань",
+    "de": "Hafen"
+   },
+   {
+    "x": 27,
+    "z": -11.6,
+    "dreh": 0,
+    "neig": -0.05,
+    "ru": "Да́мба",
+    "de": "Plan des Damms"
+   },
+   {
+    "x": 12.2,
+    "z": -16.0,
+    "dreh": 0.1,
+    "neig": -0.1,
+    "ru": "Ка́мень",
+    "de": "Gedenkstein 1921"
+   }
+  ],
+  "spiegel": [
+   19,
+   2.5,
+   -10
+  ],
+  "ansicht": {
+   "most": {
+    "x": 9.6,
+    "z": -12.8,
+    "auf": {
+     "x": 5.0,
+     "y": 0.0,
+     "z": -13.6
+    }
+   },
+   "kanal": {
+    "x": 8.8,
+    "z": -19.0,
+    "auf": {
+     "x": 6.0,
+     "y": -0.55,
+     "z": -23.0
+    }
+   },
+   "korabl": {
+    "x": 24.0,
+    "z": -18.5,
+    "auf": {
+     "x": 37.0,
+     "y": 3.0,
+     "z": -18.5
+    }
+   }
+  },
+  "figuren": {
+   "gid": {
+    "name": "Пётр Ива́нович",
+    "stimme": "maennlich",
+    "haar": "#d8d5ce",
+    "oben": "#1f2f4a",
+    "hose": "#1d2028",
+    "x": 16.0,
+    "z": -12.0,
+    "ry": 0.2
+   },
+   "masha": {
+    "name": "Ма́ша",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a5a30",
+    "oben": "#d8a23f",
+    "hose": "#4f6f8f",
+    "gross": 0.78,
+    "x": 14.6,
+    "z": -11.6,
+    "ry": 0.3
+   },
+   "kolya": {
+    "name": "Ко́ля",
+    "stimme": "weiblich",
+    "haar": "#a8743e",
+    "oben": "#5f9a6a",
+    "hose": "#4a6a94",
+    "gross": 0.68,
+    "x": 21.6,
+    "z": -11.8,
+    "ry": -0.2
+   },
+   "papa": {
+    "name": "Андре́й",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#7d93ab",
+    "hose": "#3a3f4a",
+    "x": 22.9,
+    "z": -12.2,
+    "ry": -0.2
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "ostrov",
+   "ru": "О́стров с коро́ной",
+   "de": "Die Insel mit der Krone",
+   "zeichen": "⚓",
+   "thema": "Kotlin, 1704: eine Festung im Meer",
+   "quellen": [
+    [
+     "Путеводитель по Кронштадту",
+     "https://experience.tripster.ru/articles/kronshtadt/"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Кроншта́дт стои́т на о́строве Ко́тлин.",
+     "de": "Kronstadt liegt auf der Insel Kotlin.",
+     "wer": "gid",
+     "blick": "plan",
+     "ort": 4,
+     "figuren": {
+      "gid": {
+       "x": 25.6,
+       "z": -13.6,
+       "ry": 0.5
+      },
+      "masha": {
+       "x": 24.8,
+       "z": -12.8,
+       "ry": 1.6
+      },
+      "kolya": {
+       "x": 28.8,
+       "z": -13.6,
+       "ry": -0.6
+      },
+      "papa": {
+       "x": 29.4,
+       "z": -12.8,
+       "ry": -1.2
+      }
+     }
+    },
+    {
+     "ru": "Вокру́г о́строва – мо́ре.",
+     "de": "Rings um die Insel ist Meer.",
+     "wer": "gid",
+     "blick": "more",
+     "ort": 3,
+     "figuren": {
+      "gid": {
+       "x": 30.6,
+       "z": -15.4,
+       "ry": 1.2
+      },
+      "masha": {
+       "x": 31.0,
+       "z": -13.8,
+       "ry": 1.6
+      },
+      "kolya": {
+       "x": 31.4,
+       "z": -17.0,
+       "ry": 1.4
+      },
+      "papa": {
+       "x": 29.6,
+       "z": -14.2,
+       "ry": 1.3
+      }
+     }
+    },
+    {
+     "ru": "В 1704 году́ Пётр постро́ил здесь форт.",
+     "de": "1704 baute Peter hier ein Fort.",
+     "wer": "gid",
+     "blick": "fort",
+     "ort": 3
+    },
+    {
+     "ru": "Форт называ́лся Кроншло́т.",
+     "de": "Das Fort hieß Kronschlot.",
+     "wer": "gid",
+     "blick": "fort",
+     "ort": 3
+    },
+    {
+     "ru": "Крон – э́то коро́на?",
+     "de": "Kron – ist das die Krone?",
+     "wer": "masha",
+     "ort": 3
+    },
+    {
+     "ru": "Да. А «штадт» – э́то го́род.",
+     "de": "Ja. Und „stadt“ bedeutet Stadt.",
+     "wer": "papa",
+     "ort": 3
+    },
+    {
+     "ru": "Вокру́г о́строва постро́или о́коло двадцати́ фо́ртов.",
+     "de": "Rings um die Insel baute man etwa zwanzig Forts.",
+     "wer": "gid",
+     "blick": "fort",
+     "ort": 3
+    },
+    {
+     "ru": "Они́ защища́ли Петербу́рг с мо́ря.",
+     "de": "Sie schützten Petersburg von der Seeseite.",
+     "wer": "gid",
+     "blick": "pushka",
+     "ort": 3
+    },
+    {
+     "ru": "А э́то мая́к?",
+     "de": "Und ist das ein Leuchtturm?",
+     "wer": "kolya",
+     "blick": "mayak",
+     "ort": 3
+    },
+    {
+     "ru": "Да, он пока́зывает корабля́м путь.",
+     "de": "Ja, er zeigt den Schiffen den Weg.",
+     "wer": "gid",
+     "blick": "mayak",
+     "ort": 3
+    },
+    {
+     "ru": "Я бу́ду капита́ном!",
+     "de": "Ich werde Kapitän!",
+     "wer": "kolya",
+     "blick": "korabl",
+     "ort": 3
+    },
+    {
+     "ru": "Снача́ла научи́сь пла́вать.",
+     "de": "Lerne erst einmal schwimmen.",
+     "wer": "papa",
+     "blick": "krug",
+     "ort": 3
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Где стои́т Кроншта́дт?",
+     "de": "Wo liegt Kronstadt?",
+     "richtig": {
+      "ru": "На о́строве Ко́тлин.",
+      "de": "Auf der Insel Kotlin."
+     },
+     "falsch": [
+      {
+       "ru": "На За́ячьем о́строве.",
+       "de": "Auf der Haseninsel.",
+       "hinweis": "Dort steht die Peter-und-Paul-Festung."
+      },
+      {
+       "ru": "На реке́ Во́лге.",
+       "de": "An der Wolga.",
+       "hinweis": "Die Wolga fließt weit weg."
+      }
+     ]
+    },
+    {
+     "ru": "Что постро́ил Пётр в 1704 году́?",
+     "de": "Was baute Peter 1704?",
+     "richtig": {
+      "ru": "Форт.",
+      "de": "Ein Fort."
+     },
+     "falsch": [
+      {
+       "ru": "Теа́тр.",
+       "de": "Ein Theater.",
+       "hinweis": "Es ging um Verteidigung."
+      },
+      {
+       "ru": "Да́мбу.",
+       "de": "Den Damm.",
+       "hinweis": "Der Damm ist viel jünger."
+      }
+     ]
+    },
+    {
+     "ru": "Заче́м стро́или фо́рты?",
+     "de": "Wozu baute man die Forts?",
+     "richtig": {
+      "ru": "Что́бы защища́ть го́род.",
+      "de": "Um die Stadt zu schützen."
+     },
+     "falsch": [
+      {
+       "ru": "Что́бы лови́ть ры́бу.",
+       "de": "Um zu fischen.",
+       "hinweis": "Auf den Forts standen Kanonen."
+      },
+      {
+       "ru": "Что́бы принима́ть тури́стов.",
+       "de": "Um Touristen zu empfangen.",
+       "hinweis": "Damals reiste niemand zum Vergnügen hierher."
+      }
+     ]
+    },
+    {
+     "ru": "Что пока́зывает мая́к?",
+     "de": "Was zeigt der Leuchtturm?",
+     "richtig": {
+      "ru": "Корабля́м путь.",
+      "de": "Den Schiffen den Weg."
+     },
+     "falsch": [
+      {
+       "ru": "Вре́мя.",
+       "de": "Die Zeit.",
+       "hinweis": "Eine Uhr ist er nicht."
+      },
+      {
+       "ru": "Пого́ду.",
+       "de": "Das Wetter.",
+       "hinweis": "Sein Licht dient den Seeleuten anders."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    7,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "futshtok",
+   "ru": "Ноль Росси́и",
+   "de": "Der Nullpunkt Russlands",
+   "zeichen": "📏",
+   "thema": "Der Pegel: вы́ше, ни́же, у́ровень мо́ря",
+   "quellen": [
+    [
+     "ru.wikipedia: Кронштадтский футшток",
+     "https://ru.wikipedia.org/wiki/Кронштадтский_футшток"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Ви́дите ре́йку у моста́?",
+     "de": "Sehen Sie die Latte an der Brücke?",
+     "wer": "gid",
+     "blick": "futshtok",
+     "ort": 2,
+     "figuren": {
+      "gid": {
+       "x": 10.6,
+       "z": -9.6,
+       "ry": -2.2
+      },
+      "masha": {
+       "x": 9.3,
+       "z": -8.6,
+       "ry": -2.6
+      },
+      "kolya": {
+       "x": 9.1,
+       "z": -10.2,
+       "ry": -1.9
+      },
+      "papa": {
+       "x": 11.4,
+       "z": -8.2,
+       "ry": -2.4
+      }
+     }
+    },
+    {
+     "ru": "Э́то кроншта́дтский футшто́к.",
+     "de": "Das ist der Kronstädter Pegel.",
+     "wer": "gid",
+     "blick": "futshtok",
+     "ort": 2
+    },
+    {
+     "ru": "У́ровень воды́ здесь изме́ряют с 1707 го́да.",
+     "de": "Den Wasserstand misst man hier seit 1707.",
+     "wer": "gid",
+     "blick": "futshtok",
+     "ort": 2
+    },
+    {
+     "ru": "Ты ви́дишь на ре́йке ноль?",
+     "de": "Siehst du die Null auf der Latte?",
+     "wer": "papa",
+     "blick": "plastinka",
+     "ort": 2
+    },
+    {
+     "ru": "Ви́жу! Жёлтая пласти́на.",
+     "de": "Ja! Die gelbe Platte.",
+     "wer": "masha",
+     "blick": "plastinka",
+     "ort": 2
+    },
+    {
+     "ru": "От э́того нуля́ счита́ют высоту́ гор.",
+     "de": "Von dieser Null aus misst man die Höhe der Berge.",
+     "wer": "gid",
+     "blick": "plastinka",
+     "ort": 2
+    },
+    {
+     "ru": "Эльбру́с – 5642 ме́тра над у́ровнем мо́ря.",
+     "de": "Der Elbrus ist 5642 Meter über dem Meeresspiegel.",
+     "wer": "papa",
+     "ort": 2
+    },
+    {
+     "ru": "То есть над э́той пласти́ной?",
+     "de": "Also über dieser Platte?",
+     "wer": "kolya",
+     "blick": "plastinka",
+     "ort": 2
+    },
+    {
+     "ru": "Да, почти́ так.",
+     "de": "Ja, fast so.",
+     "wer": "gid",
+     "ort": 2
+    },
+    {
+     "ru": "А в до́мике самопи́сец рису́ет ли́нию.",
+     "de": "Und im Häuschen zeichnet ein Schreibpegel eine Linie.",
+     "wer": "gid",
+     "blick": "samopisets",
+     "ort": 2
+    },
+    {
+     "ru": "Когда́ вода́ поднима́ется, ли́ния идёт вверх.",
+     "de": "Wenn das Wasser steigt, geht die Linie nach oben.",
+     "wer": "gid",
+     "blick": "samopisets",
+     "ort": 2
+    },
+    {
+     "ru": "Я то́же нарису́ю ли́нию вверх!",
+     "de": "Ich male auch eine Linie nach oben!",
+     "wer": "kolya",
+     "blick": "samopisets",
+     "ort": 2
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что тако́е футшто́к?",
+     "de": "Was ist ein Pegel?",
+     "richtig": {
+      "ru": "Ре́йка для у́ровня воды́.",
+      "de": "Eine Latte für den Wasserstand."
+     },
+     "falsch": [
+      {
+       "ru": "Большо́й мост.",
+       "de": "Eine große Brücke.",
+       "hinweis": "Er hängt nur an der Brücke."
+      },
+      {
+       "ru": "Ста́рый кора́бль.",
+       "de": "Ein altes Schiff.",
+       "hinweis": "Er schwimmt nicht."
+      }
+     ]
+    },
+    {
+     "ru": "С како́го го́да изме́ряют у́ровень?",
+     "de": "Seit welchem Jahr misst man den Stand?",
+     "richtig": {
+      "ru": "С 1707 го́да.",
+      "de": "Seit 1707."
+     },
+     "falsch": [
+      {
+       "ru": "С 1913 го́да.",
+       "de": "Seit 1913.",
+       "hinweis": "Da weihte man die Kathedrale."
+      },
+      {
+       "ru": "С 2011 го́да.",
+       "de": "Seit 2011.",
+       "hinweis": "Da ging der Damm in Betrieb."
+      }
+     ]
+    },
+    {
+     "ru": "Что счита́ют от нуля́ футшто́ка?",
+     "de": "Was misst man von der Null des Pegels aus?",
+     "richtig": {
+      "ru": "Высоту́ и глубину́.",
+      "de": "Höhe und Tiefe."
+     },
+     "falsch": [
+      {
+       "ru": "Температу́ру.",
+       "de": "Die Temperatur.",
+       "hinweis": "Dafür braucht man ein Thermometer."
+      },
+      {
+       "ru": "Вре́мя.",
+       "de": "Die Zeit.",
+       "hinweis": "Dafür gibt es Uhren."
+      }
+     ]
+    },
+    {
+     "ru": "Кто рису́ет ли́нию в до́мике?",
+     "de": "Wer zeichnet im Häuschen die Linie?",
+     "richtig": {
+      "ru": "Самопи́сец.",
+      "de": "Der Schreibpegel."
+     },
+     "falsch": [
+      {
+       "ru": "Ко́ля.",
+       "de": "Kolja.",
+       "hinweis": "Er möchte es, tut es aber nicht."
+      },
+      {
+       "ru": "Матро́с.",
+       "de": "Der Matrose.",
+       "hinweis": "Das macht ein Gerät."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    3,
+    4,
+    6,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "damba",
+   "ru": "Как останови́ли наводне́ния",
+   "de": "Wie man die Fluten stoppte",
+   "zeichen": "🌊",
+   "thema": "Die große Flut 1824 und der Damm",
+   "quellen": [
+    [
+     "dambaspb.ru: Защита от наводнений",
+     "https://dambaspb.ru/flood"
+    ],
+    [
+     "ru.wikipedia: КЗС",
+     "https://ru.wikipedia.org/wiki/Комплекс_защитных_сооружений_Санкт-Петербурга_от_наводнений"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Петербу́рг ча́сто затопля́ло.",
+     "de": "Petersburg wurde oft überflutet.",
+     "wer": "gid",
+     "blick": "plan",
+     "ort": 4,
+     "figuren": {
+      "gid": {
+       "x": 25.6,
+       "z": -13.6,
+       "ry": 0.5
+      },
+      "masha": {
+       "x": 24.8,
+       "z": -12.8,
+       "ry": 1.6
+      },
+      "kolya": {
+       "x": 28.8,
+       "z": -13.6,
+       "ry": -0.6
+      },
+      "papa": {
+       "x": 29.4,
+       "z": -12.8,
+       "ry": -1.2
+      }
+     }
+    },
+    {
+     "ru": "В 1824 году́ бы́ло стра́шное наводне́ние.",
+     "de": "1824 gab es eine schreckliche Flut.",
+     "wer": "gid",
+     "blick": "more",
+     "ort": 4
+    },
+    {
+     "ru": "Пото́м инжене́р Базе́н предложи́л постро́ить да́мбу.",
+     "de": "Danach schlug der Ingenieur Bazaine einen Damm vor.",
+     "wer": "gid",
+     "blick": "plan",
+     "ort": 4
+    },
+    {
+     "ru": "Тогда́ ду́мали, что э́то невозмо́жно.",
+     "de": "Damals hielt man das für unmöglich.",
+     "wer": "gid",
+     "ort": 4
+    },
+    {
+     "ru": "Да́мбу на́чали стро́ить то́лько в 1979 году́.",
+     "de": "Erst 1979 begann man, den Damm zu bauen.",
+     "wer": "gid",
+     "blick": "damba",
+     "ort": 3
+    },
+    {
+     "ru": "В 1990-х года́х стро́йка стоя́ла.",
+     "de": "In den 1990er Jahren ruhte der Bau.",
+     "wer": "papa",
+     "blick": "damba",
+     "ort": 3
+    },
+    {
+     "ru": "С 2011 го́да да́мба рабо́тает.",
+     "de": "Seit 2011 ist der Damm in Betrieb.",
+     "wer": "gid",
+     "blick": "damba",
+     "ort": 3
+    },
+    {
+     "ru": "Она́ дли́ной два́дцать пять киломе́тров.",
+     "de": "Er ist fünfundzwanzig Kilometer lang.",
+     "wer": "gid",
+     "blick": "plan",
+     "ort": 4
+    },
+    {
+     "ru": "А по да́мбе е́здят маши́ны?",
+     "de": "Und fahren auf dem Damm Autos?",
+     "wer": "kolya",
+     "blick": "damba",
+     "ort": 3
+    },
+    {
+     "ru": "Да, а под мо́рем есть тунне́ль.",
+     "de": "Ja, und unter dem Meer gibt es einen Tunnel.",
+     "wer": "gid",
+     "blick": "plan",
+     "ort": 4
+    },
+    {
+     "ru": "К ию́лю 2025 го́да она́ останови́ла три́дцать во́семь наводне́ний.",
+     "de": "Bis Juli 2025 hat er 38 Fluten aufgehalten.",
+     "wer": "gid",
+     "blick": "damba",
+     "ort": 3
+    },
+    {
+     "ru": "Молоде́ц да́мба!",
+     "de": "Toll, Damm!",
+     "wer": "kolya",
+     "blick": "damba",
+     "ort": 3
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Когда́ бы́ло стра́шное наводне́ние?",
+     "de": "Wann war die schreckliche Flut?",
+     "richtig": {
+      "ru": "В 1824 году́.",
+      "de": "Im Jahr 1824."
+     },
+     "falsch": [
+      {
+       "ru": "В 1979 году́.",
+       "de": "Im Jahr 1979.",
+       "hinweis": "Da begann der Bau des Damms."
+      },
+      {
+       "ru": "В 2011 году́.",
+       "de": "Im Jahr 2011.",
+       "hinweis": "Da ging der Damm in Betrieb."
+      }
+     ]
+    },
+    {
+     "ru": "Кто предложи́л постро́ить да́мбу?",
+     "de": "Wer schlug den Damm vor?",
+     "richtig": {
+      "ru": "Инжене́р Базе́н.",
+      "de": "Der Ingenieur Bazaine."
+     },
+     "falsch": [
+      {
+       "ru": "Пётр Пе́рвый.",
+       "de": "Peter der Erste.",
+       "hinweis": "Er war 1824 längst tot."
+      },
+      {
+       "ru": "Матро́сы.",
+       "de": "Die Matrosen.",
+       "hinweis": "Es war ein Ingenieur."
+      }
+     ]
+    },
+    {
+     "ru": "Что есть под мо́рем?",
+     "de": "Was gibt es unter dem Meer?",
+     "richtig": {
+      "ru": "Тунне́ль.",
+      "de": "Einen Tunnel."
+     },
+     "falsch": [
+      {
+       "ru": "Метро́.",
+       "de": "Eine Metro.",
+       "hinweis": "Autos fahren dort, keine Züge."
+      },
+      {
+       "ru": "Теа́тр.",
+       "de": "Ein Theater.",
+       "hinweis": "Es geht um den Verkehr."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лает да́мба?",
+     "de": "Was tut der Damm?",
+     "richtig": {
+      "ru": "Остана́вливает наводне́ния.",
+      "de": "Er hält Fluten auf."
+     },
+     "falsch": [
+      {
+       "ru": "Даёт электри́чество.",
+       "de": "Er liefert Strom.",
+       "hinweis": "Davon ist nicht die Rede."
+      },
+      {
+       "ru": "Ло́вит ры́бу.",
+       "de": "Er fängt Fische.",
+       "hinweis": "Er schützt die Stadt."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    3,
+    5,
+    7,
+    11
+   ]
+  },
+  {
+   "id": "sobor",
+   "ru": "Морско́й собо́р",
+   "de": "Die Marinekathedrale",
+   "zeichen": "⛪",
+   "thema": "Die Kirche der Seeleute",
+   "quellen": [
+    [
+     "Путеводитель по Кронштадту",
+     "https://experience.tripster.ru/articles/kronshtadt/"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Кака́я огро́мная це́рковь!",
+     "de": "Was für eine riesige Kirche!",
+     "wer": "masha",
+     "blick": "sobor",
+     "ort": 1,
+     "figuren": {
+      "gid": {
+       "x": 16.4,
+       "z": -24.0,
+       "ry": 0.2
+      },
+      "masha": {
+       "x": 15.2,
+       "z": -23.6,
+       "ry": 0.5
+      },
+      "kolya": {
+       "x": 21.6,
+       "z": -24.2,
+       "ry": -0.3
+      },
+      "papa": {
+       "x": 22.2,
+       "z": -23.4,
+       "ry": -0.3
+      }
+     }
+    },
+    {
+     "ru": "Э́то Морско́й собо́р свято́го Никола́я.",
+     "de": "Das ist die Marinekathedrale des heiligen Nikolaus.",
+     "wer": "gid",
+     "blick": "sobor",
+     "ort": 1
+    },
+    {
+     "ru": "Никола́й – покрови́тель моряко́в.",
+     "de": "Nikolaus ist der Schutzpatron der Seeleute.",
+     "wer": "gid",
+     "blick": "krest",
+     "ort": 1
+    },
+    {
+     "ru": "Собо́р освяти́ли в 1913 году́.",
+     "de": "Die Kathedrale weihte man 1913.",
+     "wer": "gid",
+     "blick": "tablichka",
+     "ort": 1
+    },
+    {
+     "ru": "Он похо́ж на Свята́ю Софи́ю в Стамбу́ле.",
+     "de": "Sie ähnelt der Hagia Sophia in Istanbul.",
+     "wer": "papa",
+     "blick": "kupol",
+     "ort": 1
+    },
+    {
+     "ru": "Ку́пол тако́й большо́й!",
+     "de": "Die Kuppel ist so groß!",
+     "wer": "masha",
+     "blick": "kupol",
+     "ort": 1
+    },
+    {
+     "ru": "Под ку́полом круг из о́кон.",
+     "de": "Unter der Kuppel ist ein Kranz von Fenstern.",
+     "wer": "gid",
+     "blick": "okno",
+     "ort": 1
+    },
+    {
+     "ru": "Моряки́ ви́дели ку́пол с мо́ря.",
+     "de": "Die Seeleute sahen die Kuppel vom Meer aus.",
+     "wer": "gid",
+     "blick": "kupol",
+     "ort": 1
+    },
+    {
+     "ru": "Зна́чит, он как мая́к?",
+     "de": "Also ist sie wie ein Leuchtturm?",
+     "wer": "masha",
+     "blick": "mayak",
+     "ort": 3
+    },
+    {
+     "ru": "Да, немно́го.",
+     "de": "Ja, ein bisschen.",
+     "wer": "gid",
+     "ort": 1
+    },
+    {
+     "ru": "Внутрь то́же мо́жно зайти́.",
+     "de": "Man kann auch hineingehen.",
+     "wer": "gid",
+     "blick": "dver",
+     "ort": 1
+    },
+    {
+     "ru": "Пойдём посмо́трим, то́лько ти́хо.",
+     "de": "Gehen wir schauen, aber leise.",
+     "wer": "papa",
+     "blick": "dver",
+     "ort": 1
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кому́ посвящён собо́р?",
+     "de": "Wem ist die Kathedrale geweiht?",
+     "richtig": {
+      "ru": "Свято́му Никола́ю.",
+      "de": "Dem heiligen Nikolaus."
+     },
+     "falsch": [
+      {
+       "ru": "Петру́ Пе́рвому.",
+       "de": "Peter dem Ersten.",
+       "hinweis": "Er war kein Heiliger."
+      },
+      {
+       "ru": "Васи́лию Блаже́нному.",
+       "de": "Wassili dem Seligen.",
+       "hinweis": "Seine Kirche steht in Moskau."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ его́ освяти́ли?",
+     "de": "Wann wurde sie geweiht?",
+     "richtig": {
+      "ru": "В 1913 году́.",
+      "de": "Im Jahr 1913."
+     },
+     "falsch": [
+      {
+       "ru": "В 1704 году́.",
+       "de": "Im Jahr 1704.",
+       "hinweis": "Da entstand das erste Fort."
+      },
+      {
+       "ru": "В 1824 году́.",
+       "de": "Im Jahr 1824.",
+       "hinweis": "Da kam die große Flut."
+      }
+     ]
+    },
+    {
+     "ru": "На что похо́ж собо́р?",
+     "de": "Woran erinnert die Kathedrale?",
+     "richtig": {
+      "ru": "На Свята́ю Софи́ю.",
+      "de": "An die Hagia Sophia."
+     },
+     "falsch": [
+      {
+       "ru": "На кре́мль.",
+       "de": "An einen Kreml.",
+       "hinweis": "Sie hat eine große Kuppel wie eine Kirche in Istanbul."
+      },
+      {
+       "ru": "На вокза́л.",
+       "de": "An einen Bahnhof.",
+       "hinweis": "Es geht um ein berühmtes Gotteshaus."
+      }
+     ]
+    },
+    {
+     "ru": "Что ви́дели моряки́ с мо́ря?",
+     "de": "Was sahen die Seeleute vom Meer aus?",
+     "richtig": {
+      "ru": "Ку́пол.",
+      "de": "Die Kuppel."
+     },
+     "falsch": [
+      {
+       "ru": "Крова́ть.",
+       "de": "Ein Bett.",
+       "hinweis": "Etwas Großes und Hohes."
+      },
+      {
+       "ru": "Ка́мень.",
+       "de": "Einen Stein.",
+       "hinweis": "Ein Stein wäre vom Meer nicht zu sehen."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "vosstanie",
+   "ru": "Восста́ние 1921 го́да",
+   "de": "Der Aufstand von 1921",
+   "zeichen": "✊",
+   "thema": "Die Matrosen fordern Freiheit. Vorsichtig: die Zahlen sind teils umstritten",
+   "quellen": [
+    [
+     "ru.wikipedia: Кронштадтское восстание",
+     "https://ru.wikipedia.org/wiki/Кронштадтское_восстание_(1921)"
+    ],
+    [
+     "RFE/RL: The crushing of the Kronstadt uprising",
+     "https://www.rferl.org/a/crushing-of-kronstadt-uprising-lenin/31102658.html"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Что напи́сано на э́том ка́мне?",
+     "de": "Was steht auf diesem Stein?",
+     "wer": "masha",
+     "blick": "kamen",
+     "ort": 5,
+     "figuren": {
+      "gid": {
+       "x": 14.9,
+       "z": -18.2,
+       "ry": 0.0
+      },
+      "masha": {
+       "x": 15.9,
+       "z": -18.6,
+       "ry": -1.2
+      },
+      "kolya": {
+       "x": 9.4,
+       "z": -18.8,
+       "ry": 0.9
+      },
+      "papa": {
+       "x": 11.9,
+       "z": -17.2,
+       "ry": 3.0
+      }
+     }
+    },
+    {
+     "ru": "Здесь пи́шут о восста́нии 1921 го́да.",
+     "de": "Hier steht etwas über den Aufstand von 1921.",
+     "wer": "gid",
+     "blick": "tablichka",
+     "ort": 5
+    },
+    {
+     "ru": "По́сле гражда́нской войны́ бы́ло го́лодно.",
+     "de": "Nach dem Bürgerkrieg herrschte Hunger.",
+     "wer": "gid",
+     "ort": 5
+    },
+    {
+     "ru": "Матро́сы вы́ставили свои́ тре́бования.",
+     "de": "Die Matrosen stellten ihre Forderungen.",
+     "wer": "gid",
+     "blick": "plakat",
+     "ort": 5
+    },
+    {
+     "ru": "Они́ хоте́ли свобо́дных вы́боров в Сове́ты.",
+     "de": "Sie wollten freie Wahlen in die Räte.",
+     "wer": "gid",
+     "blick": "plakat",
+     "ort": 5
+    },
+    {
+     "ru": "И свобо́ды сло́ва.",
+     "de": "Und Redefreiheit.",
+     "wer": "papa",
+     "blick": "plakat",
+     "ort": 5
+    },
+    {
+     "ru": "Пе́рвого ма́рта на пло́щади бы́ло о́коло пятна́дцати ты́сяч челове́к.",
+     "de": "Am 1. März waren etwa 15.000 Menschen auf dem Platz.",
+     "wer": "gid",
+     "blick": "yakor",
+     "ort": 0
+    },
+    {
+     "ru": "Кра́сная а́рмия атакова́ла по льду.",
+     "de": "Die Rote Armee griff über das Eis an.",
+     "wer": "gid",
+     "blick": "more",
+     "ort": 3
+    },
+    {
+     "ru": "Восста́ние подави́ли в ма́рте.",
+     "de": "Der Aufstand wurde im März niedergeschlagen.",
+     "wer": "gid",
+     "blick": "kamen",
+     "ort": 5
+    },
+    {
+     "ru": "Мно́гих расстреля́ли, а ты́сячи бежа́ли в Финля́ндию.",
+     "de": "Viele wurden erschossen, Tausende flohen nach Finnland.",
+     "wer": "gid",
+     "ort": 5
+    },
+    {
+     "ru": "Ско́лько поги́бло, то́чно неизве́стно.",
+     "de": "Wie viele starben, weiß man nicht genau.",
+     "wer": "gid",
+     "ort": 5
+    },
+    {
+     "ru": "В 1994 году́ матро́сов реабилити́ровали.",
+     "de": "1994 wurden die Matrosen rehabilitiert.",
+     "wer": "gid",
+     "blick": "tablichka",
+     "ort": 5
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Когда́ бы́ло восста́ние?",
+     "de": "Wann war der Aufstand?",
+     "richtig": {
+      "ru": "В 1921 году́.",
+      "de": "Im Jahr 1921."
+     },
+     "falsch": [
+      {
+       "ru": "В 1905 году́.",
+       "de": "Im Jahr 1905.",
+       "hinweis": "Da gab es frühere Unruhen, hier geht es um die Zeit nach dem Bürgerkrieg."
+      },
+      {
+       "ru": "В 1941 году́.",
+       "de": "Im Jahr 1941.",
+       "hinweis": "Da begann der Krieg mit Deutschland."
+      }
+     ]
+    },
+    {
+     "ru": "Чего́ хоте́ли матро́сы?",
+     "de": "Was wollten die Matrosen?",
+     "richtig": {
+      "ru": "Свобо́дных вы́боров.",
+      "de": "Freie Wahlen."
+     },
+     "falsch": [
+      {
+       "ru": "Но́вого царя́.",
+       "de": "Einen neuen Zaren.",
+       "hinweis": "Sie wollten die Räte, keine Monarchie."
+      },
+      {
+       "ru": "Бо́льше корабле́й.",
+       "de": "Mehr Schiffe.",
+       "hinweis": "Es ging um Rechte und Versorgung."
+      }
+     ]
+    },
+    {
+     "ru": "Куда́ бежа́ли ты́сячи?",
+     "de": "Wohin flohen Tausende?",
+     "richtig": {
+      "ru": "В Финля́ндию.",
+      "de": "Nach Finnland."
+     },
+     "falsch": [
+      {
+       "ru": "В По́льшу.",
+       "de": "Nach Polen.",
+       "hinweis": "Das nächste Land ist im Norden."
+      },
+      {
+       "ru": "В Москву́.",
+       "de": "Nach Moskau.",
+       "hinweis": "Dort saß die Regierung, gegen die sie sich wandten."
+      }
+     ]
+    },
+    {
+     "ru": "Что изве́стно о поги́бших?",
+     "de": "Was weiß man über die Toten?",
+     "richtig": {
+      "ru": "То́чное число́ неизве́стно.",
+      "de": "Die genaue Zahl ist unbekannt."
+     },
+     "falsch": [
+      {
+       "ru": "Поги́бших не́ было.",
+       "de": "Es gab keine Toten.",
+       "hinweis": "Es gab heftige Kämpfe."
+      },
+      {
+       "ru": "Поги́б оди́н челове́к.",
+       "de": "Ein Mensch starb.",
+       "hinweis": "Es waren viele, aber die Angaben gehen auseinander."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    3,
+    4,
+    7,
+    9,
+    12
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-kupol": {
+    "ru": "ку́пол",
+    "de": "die Kuppel"
+   },
+   "ziel-u-yakor": {
+    "ru": "я́корь",
+    "de": "der Anker"
+   },
+   "ziel-u-most": {
+    "ru": "мост",
+    "de": "die Brücke"
+   },
+   "ziel-u-kanal": {
+    "ru": "кана́л",
+    "de": "der Kanal"
+   },
+   "ziel-u-futshtok": {
+    "ru": "футшто́к",
+    "de": "der Pegel (die Messlatte)"
+   },
+   "ziel-u-korabl": {
+    "ru": "кора́бль",
+    "de": "das Schiff"
+   },
+   "ziel-u-more": {
+    "ru": "мо́ре",
+    "de": "das Meer"
+   },
+   "ziel-u-damba": {
+    "ru": "да́мба",
+    "de": "der Damm"
+   },
+   "ziel-u-mayak": {
+    "ru": "мая́к",
+    "de": "der Leuchtturm"
+   },
+   "ziel-u-fort": {
+    "ru": "форт",
+    "de": "das Fort"
+   },
+   "ziel-u-chayka": {
+    "ru": "ча́йка",
+    "de": "die Möwe"
+   },
+   "ziel-u-machta": {
+    "ru": "ма́чта",
+    "de": "der Mast"
+   },
+   "ziel-u-krug": {
+    "ru": "спаса́тельный круг",
+    "de": "der Rettungsring"
+   },
+   "ziel-u-domik": {
+    "ru": "до́мик",
+    "de": "das Häuschen"
+   },
+   "ziel-u-samopisets": {
+    "ru": "самопи́сец",
+    "de": "der Schreibpegel"
+   },
+   "ziel-u-postament": {
+    "ru": "постаме́нт",
+    "de": "der Sockel"
+   },
+   "ziel-u-kamen": {
+    "ru": "ка́мень",
+    "de": "der Gedenkstein"
+   },
+   "ziel-u-plakat": {
+    "ru": "плака́т",
+    "de": "die Tafel mit den Forderungen"
+   },
+   "ziel-u-plan": {
+    "ru": "план",
+    "de": "der Plan (die Karte)"
+   },
+   "ziel-u-skameyka": {
+    "ru": "скаме́йка",
+    "de": "die Bank"
+   },
+   "ziel-u-kater": {
+    "ru": "ка́тер",
+    "de": "das Motorboot (Schlepper)"
+   },
+   "ziel-u-tumba": {
+    "ru": "кне́хт",
+    "de": "der Poller"
+   },
+   "ziel-u-stolb": {
+    "ru": "столб",
+    "de": "der Pfosten"
+   },
+   "ziel-u-krest": {
+    "ru": "крест",
+    "de": "das Kreuz"
+   }
+  },
+  "zadaniya": {
+   "titel": "Landgang in Kronstadt",
+   "text": "Der alte Seemann stellt Aufgaben. Hör zu und tippe an, was gemeint ist. Der Knopf „Hinführen“ hilft.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "kronshtadt01",
+     "ru": "Покажи́ футшто́к.",
+     "de": "Zeig den Pegel.",
+     "ziel": "ziel-u-futshtok",
+     "hinweis": "Eine Latte am Brückenpfeiler, unten im Kanal.",
+     "falsch": {
+      "ziel-u-most": "Das ist die Brücke. Der Pegel hängt an ihrem Pfeiler.",
+      "ziel-u-domik": "Das ist das Häuschen. Die Latte steht am Kanal."
+     },
+     "danach": {
+      "ru": "Молоде́ц, э́то он.",
+      "de": "Gut, das ist er."
+     }
+    },
+    {
+     "id": "kronshtadt02",
+     "ru": "Где я́корь?",
+     "de": "Wo ist der Anker?",
+     "ziel": "ziel-u-yakor",
+     "hinweis": "Mitten auf dem Platz.",
+     "falsch": {
+      "ziel-u-postament": "Das ist nur der Sockel. Schau darüber."
+     },
+     "danach": {
+      "ru": "Тяжёлый, пра́вда?",
+      "de": "Schwer, nicht wahr?"
+     }
+    },
+    {
+     "id": "kronshtadt03",
+     "ru": "Как перейти́ че́рез кана́л?",
+     "de": "Wie kommt man über den Kanal?",
+     "ziel": "ziel-u-most",
+     "hinweis": "Blau mit goldenen Knöpfen.",
+     "falsch": {
+      "ziel-u-kanal": "Das ist der Kanal selbst. Gesucht ist der Weg hinüber."
+     },
+     "danach": {
+      "ru": "По Си́нему мосту́.",
+      "de": "Über die Blaue Brücke."
+     }
+    },
+    {
+     "id": "kronshtadt04",
+     "ru": "Покажи́ самопи́сец.",
+     "de": "Zeig den Schreibpegel.",
+     "ziel": "ziel-u-samopisets",
+     "hinweis": "Vor dem gelben Häuschen.",
+     "falsch": {
+      "ziel-u-domik": "Das ist das Häuschen. Das Gerät steht davor."
+     },
+     "danach": {
+      "ru": "Он рису́ет у́ровень воды́.",
+      "de": "Er zeichnet den Wasserstand."
+     }
+    },
+    {
+     "id": "kronshtadt05",
+     "ru": "Где мо́жно взять спаса́тельный круг?",
+     "de": "Wo bekommt man einen Rettungsring?",
+     "ziel": "ziel-u-krug",
+     "hinweis": "Rot-weiß, am Hafen.",
+     "falsch": {
+      "ziel-u-stolb": "Das ist der Pfosten. Der Ring hängt daran."
+     },
+     "danach": {
+      "ru": "То́лько для беды́!",
+      "de": "Nur für den Notfall!"
+     }
+    },
+    {
+     "id": "kronshtadt06",
+     "ru": "Найди́ мая́к.",
+     "de": "Finde den Leuchtturm.",
+     "ziel": "ziel-u-mayak",
+     "hinweis": "Weit hinten am Meer.",
+     "falsch": {
+      "ziel-u-fort": "Das ist ein Fort. Der Leuchtturm ist schlank und weiß."
+     },
+     "danach": {
+      "ru": "Но́чью он све́тит.",
+      "de": "Nachts leuchtet er."
+     }
+    },
+    {
+     "id": "kronshtadt07",
+     "ru": "Что лежи́т за мо́рем, дли́нное?",
+     "de": "Was liegt draußen im Meer, ganz lang?",
+     "ziel": "ziel-u-damba",
+     "hinweis": "Ein grauer Streifen am Horizont.",
+     "falsch": {
+      "ziel-u-more": "Das ist das Meer. Gesucht ist der lange Streifen darauf."
+     },
+     "danach": {
+      "ru": "Да, э́то да́мба.",
+      "de": "Ja, das ist der Damm."
+     }
+    },
+    {
+     "id": "kronshtadt08",
+     "ru": "Покажи́ план да́мбы.",
+     "de": "Zeig den Plan des Damms.",
+     "ziel": "ziel-u-plan",
+     "hinweis": "Eine große Karte auf dem Platz.",
+     "falsch": {
+      "ziel-u-damba": "Das ist der Damm selbst. Gesucht ist die Karte."
+     },
+     "danach": {
+      "ru": "Два́дцать пять киломе́тров!",
+      "de": "Fünfundzwanzig Kilometer!"
+     }
+    },
+    {
+     "id": "kronshtadt09",
+     "ru": "Где тре́бования матро́сов?",
+     "de": "Wo stehen die Forderungen der Matrosen?",
+     "ziel": "ziel-u-plakat",
+     "hinweis": "Eine Tafel links vom Stein.",
+     "falsch": {
+      "ziel-u-kamen": "Das ist der Gedenkstein. Die Forderungen stehen daneben."
+     },
+     "danach": {
+      "ru": "Прочита́йте внима́тельно.",
+      "de": "Lesen Sie aufmerksam."
+     }
+    },
+    {
+     "id": "kronshtadt10",
+     "ru": "Кто сиди́т на ма́чте?",
+     "de": "Wer sitzt auf dem Mast?",
+     "ziel": "ziel-u-chayka",
+     "hinweis": "Ein weißer Vogel.",
+     "falsch": {
+      "ziel-u-machta": "Das ist der Mast. Wer sitzt ganz oben?"
+     },
+     "danach": {
+      "ru": "Ча́йка хо́чет ры́бу.",
+      "de": "Die Möwe will Fisch."
+     }
+    },
+    {
+     "id": "kronshtadt11",
+     "ru": "Покажи́ вое́нный кора́бль.",
+     "de": "Zeig das Kriegsschiff.",
+     "ziel": "ziel-u-korabl",
+     "hinweis": "Grau, am Kai.",
+     "falsch": {
+      "ziel-u-kater": "Das ist das kleine rote Boot."
+     },
+     "danach": {
+      "ru": "Како́й большо́й!",
+      "de": "Wie groß!"
+     }
+    },
+    {
+     "id": "kronshtadt12",
+     "ru": "Где пла́вают у́тки?",
+     "de": "Wo schwimmen die Enten?",
+     "ziel": "ziel-u-kanal",
+     "hinweis": "Unter der Brücke.",
+     "falsch": {
+      "ziel-u-more": "Im Meer sind keine Enten zu sehen."
+     },
+     "danach": {
+      "ru": "В кана́ле, коне́чно.",
+      "de": "Im Kanal natürlich."
+     }
+    },
+    {
+     "id": "kronshtadt13",
+     "ru": "Мы хоти́м посиде́ть. Где?",
+     "de": "Wir möchten sitzen. Wo?",
+     "ziel": "ziel-u-skameyka",
+     "hinweis": "Am Rand des Platzes.",
+     "falsch": {
+      "ziel-u-tumba": "Auf dem Poller sitzt man nicht gern."
+     },
+     "danach": {
+      "ru": "Дава́йте отдохнём.",
+      "de": "Ruhen wir uns aus."
+     }
+    },
+    {
+     "id": "kronshtadt14",
+     "ru": "Найди́ крест на собо́ре.",
+     "de": "Finde das Kreuz auf der Kathedrale.",
+     "ziel": "ziel-u-krest",
+     "hinweis": "Ganz oben auf der Kuppel.",
+     "falsch": {
+      "ziel-u-kupol": "Das ist die Kuppel. Schau höher."
+     },
+     "danach": {
+      "ru": "Отли́чно.",
+      "de": "Ausgezeichnet."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "hoehe",
+   "titel": "Höher, tiefer, länger",
+   "zeichen": "📏",
+   "art": "luecke",
+   "runde": 8,
+   "regel": "<p><b>над</b> + Instrumental: über. <b>под</b> + Instrumental: unter. Komparativ: <b>вы́ше</b> (höher), <b>ни́же</b> (tiefer), <b>длинне́е</b> (länger) – danach Genitiv oder <b>чем</b>.</p>",
+   "aufgaben": [
+    {
+     "text": "Эльбру́с высоко́ над …",
+     "de": "Der Elbrus liegt hoch über dem Meer.",
+     "richtig": {
+      "text": "мо́рем",
+      "erkl": "над + Instrumental, denn wo? Endung -ем.",
+      "de": "Der Elbrus liegt hoch über dem Meer."
+     },
+     "falsch": [
+      {
+       "text": "мо́ре",
+       "de": "das Meer",
+       "hinweis": "Nach над braucht man den Instrumental."
+      },
+      {
+       "text": "мо́ря",
+       "de": "des Meeres",
+       "hinweis": "Genitiv passt nach у́ровнем: над у́ровнем мо́ря."
+      }
+     ],
+     "blick": "more"
+    },
+    {
+     "text": "5642 ме́тра над у́ровнем …",
+     "de": "5642 Meter über dem Meeresspiegel.",
+     "richtig": {
+      "text": "мо́ря",
+      "erkl": "Genitiv, denn wessen Spiegel? мо́ре → мо́ря.",
+      "de": "5642 Meter über dem Meeresspiegel."
+     },
+     "falsch": [
+      {
+       "text": "мо́рем",
+       "de": "dem Meer",
+       "hinweis": "Nach у́ровнем steht der Genitiv."
+      },
+      {
+       "text": "мо́ре",
+       "de": "das Meer",
+       "hinweis": "Genitiv: мо́ря."
+      }
+     ]
+    },
+    {
+     "text": "Ма́чта … трубы́.",
+     "de": "Der Mast ist höher als der Schornstein.",
+     "richtig": {
+      "text": "вы́ше",
+      "erkl": "Komparativ von высо́кий, danach Genitiv.",
+      "de": "Der Mast ist höher als der Schornstein."
+     },
+     "falsch": [
+      {
+       "text": "высо́кая",
+       "de": "hoch (weibl.)",
+       "hinweis": "Für „höher als“ braucht man den Komparativ."
+      },
+      {
+       "text": "ни́же",
+       "de": "tiefer",
+       "hinweis": "Der Mast ist der höhere."
+      }
+     ],
+     "blick": "machta"
+    },
+    {
+     "text": "Да́мба … моста́.",
+     "de": "Der Damm ist länger als die Brücke.",
+     "richtig": {
+      "text": "длинне́е",
+      "erkl": "Komparativ von дли́нный, danach Genitiv.",
+      "de": "Der Damm ist länger als die Brücke."
+     },
+     "falsch": [
+      {
+       "text": "дли́нная",
+       "de": "lang",
+       "hinweis": "Für den Vergleich braucht man den Komparativ."
+      },
+      {
+       "text": "коро́че",
+       "de": "kürzer",
+       "hinweis": "Der Damm ist viel länger."
+      }
+     ]
+    },
+    {
+     "text": "Ло́дка плывёт под …",
+     "de": "Das Boot fährt unter der Brücke durch.",
+     "richtig": {
+      "text": "мосто́м",
+      "erkl": "под + Instrumental, denn wo?",
+      "de": "Das Boot fährt unter der Brücke durch."
+     },
+     "falsch": [
+      {
+       "text": "мосту́",
+       "de": "der Brücke",
+       "hinweis": "Dativ steht nach по, nicht nach под."
+      },
+      {
+       "text": "мост",
+       "de": "die Brücke",
+       "hinweis": "Nach под braucht man einen Fall."
+      }
+     ],
+     "blick": "most"
+    },
+    {
+     "text": "Мы идём по … .",
+     "de": "Wir gehen über das Pflaster.",
+     "richtig": {
+      "text": "брусча́тке",
+      "erkl": "по + Dativ.",
+      "de": "Wir gehen über das Pflaster."
+     },
+     "falsch": [
+      {
+       "text": "брусча́тку",
+       "de": "das Pflaster (Akk.)",
+       "hinweis": "по verlangt den Dativ."
+      },
+      {
+       "text": "брусча́тка",
+       "de": "das Pflaster",
+       "hinweis": "Nach по: брусча́тке."
+      }
+     ]
+    },
+    {
+     "text": "С 2011 … да́мба рабо́тает.",
+     "de": "Seit 2011 ist der Damm in Betrieb.",
+     "richtig": {
+      "text": "го́да",
+      "erkl": "Genitiv, denn с (seit).",
+      "de": "Seit 2011 ist der Damm in Betrieb."
+     },
+     "falsch": [
+      {
+       "text": "году́",
+       "de": "im Jahr",
+       "hinweis": "с verlangt den Genitiv."
+      },
+      {
+       "text": "год",
+       "de": "das Jahr",
+       "hinweis": "с verlangt den Genitiv: го́да."
+      }
+     ]
+    },
+    {
+     "text": "Да́мба защища́ет от …",
+     "de": "Der Damm schützt vor Fluten.",
+     "richtig": {
+      "text": "наводне́ний",
+      "erkl": "от + Genitiv Mehrzahl.",
+      "de": "Der Damm schützt vor Fluten."
+     },
+     "falsch": [
+      {
+       "text": "наводне́ния",
+       "de": "eine Flut / Fluten",
+       "hinweis": "Nach от der Genitiv Mehrzahl auf -ий."
+      },
+      {
+       "text": "наводне́ниям",
+       "de": "den Fluten",
+       "hinweis": "Dativ passt nicht: от verlangt den Genitiv."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "saetze",
+   "titel": "Kronstadt in Sätzen",
+   "zeichen": "🧩",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p>Lege den Satz aus den Wörtern.</p>",
+   "aufgaben": [
+    {
+     "ru": "Кроншта́дт стои́т на о́строве.",
+     "de": "Kronstadt liegt auf einer Insel.",
+     "dazu": [
+      "о́стров"
+     ],
+     "auch": [
+      "На о́строве стои́т Кроншта́дт."
+     ],
+     "erkl": "на о́строве – Präpositiv, denn wo?"
+    },
+    {
+     "ru": "Да́мба защища́ет го́род от наводне́ний.",
+     "de": "Der Damm schützt die Stadt vor Fluten.",
+     "dazu": [
+      "наводне́ния"
+     ],
+     "auch": [
+      "От наводне́ний го́род защища́ет да́мба."
+     ],
+     "erkl": "го́род – Akkusativ, denn was? от наводне́ний – Genitiv."
+    },
+    {
+     "ru": "Мая́к пока́зывает корабля́м путь.",
+     "de": "Der Leuchtturm zeigt den Schiffen den Weg.",
+     "dazu": [
+      "корабли́"
+     ],
+     "auch": [
+      "Мая́к пока́зывает путь корабля́м."
+     ],
+     "erkl": "корабля́м – Dativ, denn wem? путь – Akkusativ, denn was?"
+    },
+    {
+     "ru": "У собо́ра огро́мный ку́пол.",
+     "de": "Die Kathedrale hat eine riesige Kuppel.",
+     "dazu": [
+      "собо́р"
+     ],
+     "auch": [
+      "Ку́пол у собо́ра огро́мный."
+     ],
+     "erkl": "у собо́ра – Genitiv: „hat“."
+    },
+    {
+     "ru": "Матро́сы хоте́ли свобо́дных вы́боров.",
+     "de": "Die Matrosen wollten freie Wahlen.",
+     "dazu": [
+      "вы́боры"
+     ],
+     "auch": [
+      "Свобо́дных вы́боров хоте́ли матро́сы."
+     ],
+     "erkl": "вы́боров – Genitiv, denn хоте́ть mit etwas, das es noch nicht gibt, nimmt oft den Genitiv."
+    },
+    {
+     "ru": "Ча́йка сиди́т на ма́чте.",
+     "de": "Die Möwe sitzt auf dem Mast.",
+     "dazu": [
+      "ма́чту"
+     ],
+     "auch": [
+      "На ма́чте сиди́т ча́йка."
+     ],
+     "erkl": "на ма́чте – Präpositiv, denn wo?"
+    },
+    {
+     "ru": "Вода́ поднима́ется вы́ше нуля́.",
+     "de": "Das Wasser steigt über Null.",
+     "dazu": [
+      "ноль"
+     ],
+     "auch": [
+      "Вы́ше нуля́ поднима́ется вода́."
+     ],
+     "erkl": "вы́ше нуля́ – Genitiv nach dem Komparativ."
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Wörter rund um den Hafen",
+   "zeichen": "🗝️",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Tippe links ein russisches und rechts das passende deutsche Wort an.</p>",
+   "aufgaben": [
+    {
+     "titel": "Am Wasser",
+     "paare": [
+      [
+       "прича́л",
+       "der Kai"
+      ],
+      [
+       "да́мба",
+       "der Damm"
+      ],
+      [
+       "мая́к",
+       "der Leuchtturm"
+      ],
+      [
+       "о́стров",
+       "die Insel"
+      ],
+      [
+       "наводне́ние",
+       "die Überschwemmung"
+      ]
+     ]
+    },
+    {
+     "titel": "Auf dem Schiff",
+     "paare": [
+      [
+       "кора́бль",
+       "das Schiff"
+      ],
+      [
+       "ма́чта",
+       "der Mast"
+      ],
+      [
+       "матро́с",
+       "der Matrose"
+      ],
+      [
+       "капита́н",
+       "der Kapitän"
+      ],
+      [
+       "кана́т",
+       "das Tau"
+      ]
+     ]
+    },
+    {
+     "titel": "Was man tut",
+     "paare": [
+      [
+       "пла́вать",
+       "schwimmen"
+      ],
+      [
+       "защища́ть",
+       "schützen"
+      ],
+      [
+       "изме́рить",
+       "messen"
+      ],
+      [
+       "тяну́ть",
+       "ziehen"
+      ],
+      [
+       "стро́ить",
+       "bauen"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

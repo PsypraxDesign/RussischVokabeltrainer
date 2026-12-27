@@ -13,28 +13,61 @@ const path = require('path');
 const puppeteer = require(path.join(__dirname, '..', '..', 'Vokabeltrainer', 'node_modules', 'puppeteer-core'));
 const CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 
-// Nur ein Prüflauf zur Zeit (schwache Grafikkarte → sonst falsche Meldungen): Sperrordner mit der PID des Inhabers
+// Höchstens zwei Prüfläufe zur Zeit (schwache Grafikkarte → sonst falsche Meldungen): Sperrordner mit der PID des Inhabers
 const fs = require('fs'), os = require('os'), SPERRE = path.join(os.tmpdir(), 'gorod_pruefstand');
-async function sperre(max = 1500000) {
-    const start = Date.now();
+// Gerechte Reihenfolge: jeder Wartende legt eine Marke <startzeit>_<pid> ab, die älteste lebende ist dran
+const SCHLANGE = path.join(os.tmpdir(), 'gorod_pruefstand_schlange');
+const lebtNoch = (pid) => { try { process.kill(pid, 0); return true; } catch (e) { return e.code === 'EPERM'; } };
+// Windows sperrt Dateien kurz, wenn zwei Wartende dieselbe tote Marke wegräumen (EPERM/EBUSY): kein Grund abzubrechen, der nächste Umlauf räumt auf
+const raeume = (pfad) => { try { fs.rmSync(pfad, { recursive: true, force: true }); } catch (e) { if (!['EPERM', 'EBUSY', 'ENOTEMPTY', 'ENOENT', 'EACCES'].includes(e.code)) throw e; } };
+function vorMir(marke) {
+    return fs.readdirSync(SCHLANGE).sort().filter(n => n < marke).find(n => {
+        if (lebtNoch(+n.split('_')[1])) return true;
+        raeume(path.join(SCHLANGE, n)); return false;
+    });
+}
+// Zwei Prüfplätze (27.12.2026): gewöhnliche Läufe nehmen den ersten freien, { allein: true } (Zeitmessung, Lichtbacken) belegt beide.
+const PLAETZE = [SPERRE, SPERRE + '_2'];
+function belege(platz) {
+    try { fs.mkdirSync(platz); } catch (e) {
+        if (e.code === 'EPERM' || e.code === 'EBUSY') return -1;                          // Platz wird gerade geräumt: gleich noch einmal
+        if (e.code !== 'EEXIST') throw e;
+        return besetzt(platz);
+    }
+    try { fs.writeFileSync(path.join(platz, 'pid'), String(process.pid)); return 0; } catch (e) { raeume(platz); return -1; }
+}
+function besetzt(platz) {
+    let pid = 0;
+    try { pid = +fs.readFileSync(path.join(platz, 'pid'), 'utf8'); } catch (e) { /* wird gerade angelegt */ }
+    if (pid && !lebtNoch(pid)) raeume(platz);      // Inhaber abgestürzt: beim nächsten Versuch frei
+    return pid || -1;
+}
+async function sperre({ allein = false, max = 5400000 } = {}) {
+    const start = Date.now(), marke = `${start}_${process.pid}`, mein = new Set();
+    fs.mkdirSync(SCHLANGE, { recursive: true }); fs.writeFileSync(path.join(SCHLANGE, marke), '');
+    const weg = () => raeume(path.join(SCHLANGE, marke));
+    const frei = () => { for (const p of mein) { try { if (+fs.readFileSync(path.join(p, 'pid'), 'utf8') === process.pid) fs.rmSync(p, { recursive: true, force: true }); } catch (e) { /* schon frei */ } } mein.clear(); };
+    process.on('exit', () => { weg(); frei(); });
     for (let gesagt = false; ; gesagt = true) {
-        try { fs.mkdirSync(SPERRE); fs.writeFileSync(path.join(SPERRE, 'pid'), String(process.pid)); break; } catch (e) { if (e.code !== 'EEXIST') throw e; }
-        let pid = 0, lebt = true;
-        try { pid = +fs.readFileSync(path.join(SPERRE, 'pid'), 'utf8'); } catch (e) { /* wird gerade angelegt */ }
-        if (pid) { try { process.kill(pid, 0); } catch (e) { lebt = e.code === 'EPERM'; } }
-        if (!lebt) { fs.rmSync(SPERRE, { recursive: true, force: true }); continue; }
+        let pid = 0;
+        if (!vorMir(marke)) for (const p of PLAETZE) {
+            if (mein.has(p)) continue;
+            const wer = belege(p);
+            if (!wer) mein.add(p); else pid = wer;
+            if (mein.size && !allein) break;
+        }
+        if (mein.size >= (allein ? PLAETZE.length : 1)) break;
         if (Date.now() - start > max) throw new Error('Prüfstand seit langem belegt (PID ' + pid + ')');
-        if (!gesagt) console.log('warte auf den Prüfstand (PID ' + pid + ') …');
+        if (!gesagt) console.log('warte auf den Prüfstand …');
         await new Promise(r => setTimeout(r, 500 + Math.random() * 500));
     }
-    const frei = () => { try { if (+fs.readFileSync(path.join(SPERRE, 'pid'), 'utf8') === process.pid) fs.rmSync(SPERRE, { recursive: true, force: true }); } catch (e) { /* schon frei */ } };
-    process.on('exit', frei);
+    weg();
     return frei;
 }
 
 async function starte({ port = 5090, breite = 1440, hoehe = 900, args = [] } = {}) {
     if (+port === 5083) throw new Error('5083 ist der Server des Nutzers – eigenen Testserver starten');
-    const frei = await sperre();
+    const frei = await sperre({ allein: args.includes('--disable-frame-rate-limit') });
     const browser = await puppeteer.launch({
         executablePath: CHROME, headless: 'new',
         args: ['--ignore-gpu-blocklist', '--enable-gpu', '--mute-audio', '--no-first-run', ...args],
@@ -48,7 +81,7 @@ async function starte({ port = 5090, breite = 1440, hoehe = 900, args = [] } = {
     await page.setRequestInterception(true);
     page.on('request', r => (/^(data|blob):|^http:\/\/(localhost|127\.0\.0\.1)[:/]/.test(r.url()) ? r.continue() : r.abort()));
     await page.goto(`http://localhost:${port}/`, { waitUntil: 'load' });
-    await page.waitForFunction(() => window.Gorod && Gorod.module && Gorod.module.length && document.querySelector('.stadt'), { timeout: 30000 });
+    await page.waitForFunction(() => window.Gorod && Gorod.module && Gorod.module.length && document.querySelector('.stadt'), { timeout: 120000 });
     await page.evaluate(() => {
         window.__gesagt = [];
         Stimmen.sage = (t, f) => { window.__gesagt.push([t, f || 'erzaehler']); return new Promise(r => setTimeout(r, 30)); };
@@ -157,7 +190,7 @@ async function hinfuehren(t, ids, start) {
     return schlecht;
 }
 
-module.exports = { starte, raster, richtig, hinfuehren };
+module.exports = { sperre, starte, raster, richtig, hinfuehren };
 
 if (require.main === module) (async () => {
     const a = process.argv.slice(2), modul = a[0], wert = (n, s) => (a.includes(n) ? a[a.indexOf(n) + 1] : s);

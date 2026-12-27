@@ -1,0 +1,2202 @@
+{
+ "entdecken_hinweis": "Schau dich im Zimmer um. Tippe alles an: Jedes Ding hat einen Namen. Das Bad ist rechts hinten.",
+ "woerter": [
+  {
+   "id": "krovat",
+   "ru": "крова́ть",
+   "de": "das Bett",
+   "genus": "f",
+   "hotspot": "hs-krovat",
+   "satz": "Крова́ть широ́кая и мя́гкая.",
+   "satz_de": "Das Bett ist breit und weich.",
+   "hinweis": "крова́ть ist weiblich, obwohl sie auf -ь endet: широ́кая."
+  },
+  {
+   "id": "podushka",
+   "ru": "поду́шка",
+   "de": "das Kissen",
+   "genus": "f",
+   "hotspot": "hs-podushka",
+   "satz": "Мо́жно ещё одну́ поду́шку?",
+   "satz_de": "Noch ein Kissen, bitte?",
+   "hinweis": "ещё одну́ поду́шку – Akkusativ, denn was? Weiblich: -у."
+  },
+  {
+   "id": "odeyalo",
+   "ru": "одея́ло",
+   "de": "die Bettdecke",
+   "genus": "n",
+   "hotspot": "hs-odeyalo",
+   "satz": "Под одея́лом тепло́.",
+   "satz_de": "Unter der Decke ist es warm.",
+   "hinweis": "под одея́лом – Instrumental bei „wo?“."
+  },
+  {
+   "id": "tumbochka",
+   "ru": "ту́мбочка",
+   "de": "der Nachttisch",
+   "genus": "f",
+   "hotspot": "hs-tumbochka",
+   "satz": "Телефо́н стои́т на ту́мбочке.",
+   "satz_de": "Das Telefon steht auf dem Nachttisch.",
+   "hinweis": "на ту́мбочке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die Nachttischlampe",
+   "genus": "f",
+   "hotspot": "hs-lampa",
+   "satz": "Включи́те ла́мпу.",
+   "satz_de": "Machen Sie die Lampe an.",
+   "hinweis": "ла́мпу – Akkusativ, denn was? Endung -а → -у."
+  },
+  {
+   "id": "shkaf",
+   "ru": "шкаф",
+   "de": "der Schrank",
+   "genus": "m",
+   "hotspot": "hs-shkaf",
+   "satz": "Пове́сьте пальто́ в шкаф.",
+   "satz_de": "Hängen Sie den Mantel in den Schrank.",
+   "hinweis": "в шкаф – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "seyf",
+   "ru": "сейф",
+   "de": "der Safe",
+   "genus": "m",
+   "hotspot": "hs-seyf",
+   "satz": "Па́спорт лежи́т в се́йфе.",
+   "satz_de": "Der Pass liegt im Safe.",
+   "hinweis": "в се́йфе – Präpositiv, denn wo?"
+  },
+  {
+   "id": "minibar",
+   "ru": "ми́ни-ба́р",
+   "de": "die Minibar",
+   "genus": "m",
+   "hotspot": "hs-minibar",
+   "satz": "В ми́ни-ба́ре вода́ и сок.",
+   "satz_de": "In der Minibar sind Wasser und Saft.",
+   "hinweis": "в ми́ни-ба́ре – Präpositiv, denn wo?"
+  },
+  {
+   "id": "televizor",
+   "ru": "телеви́зор",
+   "de": "der Fernseher",
+   "genus": "m",
+   "hotspot": "hs-televizor",
+   "satz": "Телеви́зор не включа́ется.",
+   "satz_de": "Der Fernseher geht nicht an.",
+   "hinweis": "включа́ется – reflexiv: er „schaltet sich ein“."
+  },
+  {
+   "id": "pult",
+   "ru": "пульт",
+   "de": "die Fernbedienung",
+   "genus": "m",
+   "hotspot": "hs-pult",
+   "satz": "Где пульт от телеви́зора?",
+   "satz_de": "Wo ist die Fernbedienung vom Fernseher?",
+   "hinweis": "пульт от телеви́зора – от + Genitiv."
+  },
+  {
+   "id": "konditsioner",
+   "ru": "кондиционе́р",
+   "de": "die Klimaanlage",
+   "genus": "m",
+   "hotspot": "hs-konditsioner",
+   "satz": "Кондиционе́р не рабо́тает.",
+   "satz_de": "Die Klimaanlage funktioniert nicht.",
+   "hinweis": "не рабо́тает – „funktioniert nicht“."
+  },
+  {
+   "id": "halat",
+   "ru": "хала́т",
+   "de": "der Bademantel",
+   "genus": "m",
+   "hotspot": "hs-halat",
+   "satz": "Хала́т виси́т в ва́нной.",
+   "satz_de": "Der Bademantel hängt im Bad.",
+   "hinweis": "в ва́нной – ва́нная ist wie ein Adjektiv gebeugt."
+  },
+  {
+   "id": "tapochki",
+   "ru": "та́почки",
+   "de": "die Hausschuhe",
+   "genus": "pl",
+   "hotspot": "hs-tapochki",
+   "satz": "Та́почки стоя́т у крова́ти.",
+   "satz_de": "Die Hausschuhe stehen am Bett.",
+   "hinweis": "у крова́ти – Genitiv, denn у (bei, an)."
+  },
+  {
+   "id": "polotentse",
+   "ru": "полоте́нце",
+   "de": "das Handtuch",
+   "genus": "n",
+   "hotspot": "hs-polotentse",
+   "satz": "Мне нужны́ чи́стые полоте́нца.",
+   "satz_de": "Ich brauche saubere Handtücher.",
+   "hinweis": "нужны́ passt zur Mehrzahl полоте́нца. мне – Dativ: „mir sind nötig“."
+  },
+  {
+   "id": "dush",
+   "ru": "душ",
+   "de": "die Dusche",
+   "genus": "m",
+   "hotspot": "hs-dush",
+   "satz": "В ду́ше нет горя́чей воды́.",
+   "satz_de": "In der Dusche gibt es kein heißes Wasser.",
+   "hinweis": "нет горя́чей воды́ – нет verlangt den Genitiv."
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка «Не беспоко́ить!»",
+   "de": "das Bitte-nicht-stören-Schild",
+   "genus": "f",
+   "hotspot": "hs-tablichka",
+   "satz": "Пове́сьте табли́чку на дверь.",
+   "satz_de": "Hängen Sie das Schild an die Tür.",
+   "hinweis": "на дверь – Akkusativ, denn wohin hängen?"
+  },
+  {
+   "id": "telefon",
+   "ru": "телефо́н",
+   "de": "das Telefon",
+   "genus": "m",
+   "hotspot": "hs-telefon",
+   "satz": "Позвони́те по телефо́ну.",
+   "satz_de": "Rufen Sie an.",
+   "hinweis": "по телефо́ну – Dativ nach по."
+  },
+  {
+   "id": "utyug",
+   "ru": "утю́г",
+   "de": "das Bügeleisen",
+   "genus": "m",
+   "hotspot": "hs-utyug",
+   "satz": "Мо́жно утю́г?",
+   "satz_de": "Kann ich ein Bügeleisen bekommen?",
+   "hinweis": "утю́г – Akkusativ wie Nominativ, unbelebt."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "anna",
+   "ru": "го́стья",
+   "de": "der Gast (eine Frau)",
+   "genus": "f",
+   "satz": "Го́стья живёт в но́мере три́ста пять.",
+   "satz_de": "Die Gästin wohnt in Zimmer 305.",
+   "hinweis": "гость – der Gast, го́стья – die weibliche Form. Nicht mit гости́ница (Hotel) verwechseln."
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Boden",
+   "genus": "m",
+   "satz": "Пол деревя́нный.",
+   "satz_de": "Der Boden ist aus Holz.",
+   "hinweis": "деревя́нный – „hölzern“."
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke",
+   "genus": "m",
+   "satz": "Потоло́к бе́лый.",
+   "satz_de": "Die Decke ist weiß.",
+   "hinweis": "потоло́к, потолка́."
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "За стено́й шу́мно.",
+   "satz_de": "Hinter der Wand ist es laut.",
+   "hinweis": "за стено́й – Instrumental, denn за bei „wo?“."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "Из окна́ ви́ден Кремль.",
+   "satz_de": "Aus dem Fenster sieht man den Kreml.",
+   "hinweis": "из окна́ – из + Genitiv. ви́ден: „ist zu sehen“."
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "На подоко́ннике ничего́ нет.",
+   "satz_de": "Auf der Fensterbank ist nichts.",
+   "hinweis": "ничего́ нет – doppelte Verneinung."
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Пли́нтус ко́ричневый.",
+   "satz_de": "Die Fußleiste ist braun.",
+   "hinweis": "ко́ричневый – braun."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Кто́-то стучи́т в дверь.",
+   "satz_de": "Jemand klopft an die Tür.",
+   "hinweis": "в дверь – Akkusativ, denn wohin klopft man?"
+  },
+  {
+   "id": "shtory",
+   "ru": "што́ры",
+   "de": "die Vorhänge",
+   "genus": "pl",
+   "satz": "Закро́йте што́ры.",
+   "satz_de": "Ziehen Sie die Vorhänge zu.",
+   "hinweis": "што́ры – Akkusativ Mehrzahl, wie Nominativ."
+  },
+  {
+   "id": "kreml",
+   "ru": "Кремль",
+   "de": "der Kreml",
+   "genus": "m",
+   "satz": "Из но́мера ви́ден Кремль.",
+   "satz_de": "Vom Zimmer aus sieht man den Kreml.",
+   "hinweis": "из но́мера – из + Genitiv."
+  },
+  {
+   "id": "kovyor",
+   "ru": "ковёр",
+   "de": "der Teppich",
+   "genus": "m",
+   "satz": "Ковёр лежи́т у крова́ти.",
+   "satz_de": "Der Teppich liegt am Bett.",
+   "hinweis": "ковёр → ковра́ (das ё fällt weg)."
+  },
+  {
+   "id": "kartina",
+   "ru": "карти́на",
+   "de": "das Bild",
+   "genus": "f",
+   "satz": "Над крова́тью виси́т карти́на.",
+   "satz_de": "Über dem Bett hängt ein Bild.",
+   "hinweis": "над крова́тью – Instrumental, denn над (über) bei „wo?“."
+  },
+  {
+   "id": "svetilnik",
+   "ru": "свети́льник",
+   "de": "die Deckenlampe",
+   "genus": "m",
+   "satz": "Выключи́те свети́льник.",
+   "satz_de": "Machen Sie die Deckenlampe aus.",
+   "hinweis": "свети́льник – Akkusativ wie Nominativ."
+  },
+  {
+   "id": "stol",
+   "ru": "стол",
+   "de": "der Schreibtisch",
+   "genus": "m",
+   "satz": "За столо́м мо́жно рабо́тать.",
+   "satz_de": "Am Tisch kann man arbeiten.",
+   "hinweis": "за столо́м – Instrumental."
+  },
+  {
+   "id": "stul",
+   "ru": "стул",
+   "de": "der Stuhl",
+   "genus": "m",
+   "satz": "Стул стои́т пе́ред столо́м.",
+   "satz_de": "Der Stuhl steht vor dem Tisch.",
+   "hinweis": "пе́ред столо́м – Instrumental, denn пе́ред (vor) bei „wo?“."
+  },
+  {
+   "id": "kreslo",
+   "ru": "кре́сло",
+   "de": "der Sessel",
+   "genus": "n",
+   "satz": "В кре́сле удо́бно.",
+   "satz_de": "Im Sessel ist es bequem.",
+   "hinweis": "удо́бно – unpersönlich: „es ist bequem“."
+  },
+  {
+   "id": "stolik",
+   "ru": "сто́лик",
+   "de": "das Tischchen",
+   "genus": "m",
+   "satz": "Фру́кты лежа́т на сто́лике.",
+   "satz_de": "Die Früchte liegen auf dem Tischchen.",
+   "hinweis": "на сто́лике – Präpositiv."
+  },
+  {
+   "id": "frukty",
+   "ru": "фру́кты",
+   "de": "das Obst",
+   "genus": "pl",
+   "satz": "Э́то фру́кты от гости́ницы.",
+   "satz_de": "Das ist Obst vom Hotel.",
+   "hinweis": "от гости́ницы – от + Genitiv: „vom Hotel“."
+  },
+  {
+   "id": "chaynik",
+   "ru": "ча́йник",
+   "de": "der Wasserkocher",
+   "genus": "m",
+   "satz": "Вскипяти́те ча́йник.",
+   "satz_de": "Setzen Sie den Wasserkocher auf.",
+   "hinweis": "ча́йник – Akkusativ wie Nominativ."
+  },
+  {
+   "id": "chashka",
+   "ru": "ча́шка",
+   "de": "die Tasse",
+   "genus": "f",
+   "satz": "Две ча́шки стоя́т на столе́.",
+   "satz_de": "Zwei Tassen stehen auf dem Tisch.",
+   "hinweis": "две ча́шки – nach две der Genitiv Einzahl."
+  },
+  {
+   "id": "stakan",
+   "ru": "стака́н",
+   "de": "das Glas",
+   "genus": "m",
+   "satz": "Стака́н воды́, пожа́луйста.",
+   "satz_de": "Ein Glas Wasser, bitte.",
+   "hinweis": "стака́н воды́ – Genitiv: ein Glas „von“ Wasser."
+  },
+  {
+   "id": "menyu",
+   "ru": "меню́ услу́г",
+   "de": "das Serviceblatt",
+   "genus": "n",
+   "satz": "Меню́ услу́г лежи́т на столе́.",
+   "satz_de": "Das Serviceblatt liegt auf dem Tisch.",
+   "hinweis": "меню́ ist sächlich und wird nicht gebeugt. услу́г – Genitiv: „der Dienste“."
+  },
+  {
+   "id": "tsennik",
+   "ru": "це́нник",
+   "de": "die Preisliste",
+   "genus": "m",
+   "satz": "Це́нник стои́т на ми́ни-ба́ре.",
+   "satz_de": "Die Preisliste steht auf der Minibar.",
+   "hinweis": "на ми́ни-ба́ре – Präpositiv."
+  },
+  {
+   "id": "butylka",
+   "ru": "буты́лка",
+   "de": "die Flasche",
+   "genus": "f",
+   "satz": "Буты́лка воды́ сто́ит сто пятьдеся́т рубле́й.",
+   "satz_de": "Eine Flasche Wasser kostet 150 Rubel.",
+   "hinweis": "буты́лка воды́ – Genitiv. сто пятьдеся́т рубле́й."
+  },
+  {
+   "id": "plan",
+   "ru": "план эвакуа́ции",
+   "de": "der Fluchtplan",
+   "genus": "m",
+   "satz": "План эвакуа́ции виси́т на стене́.",
+   "satz_de": "Der Fluchtplan hängt an der Wand.",
+   "hinweis": "эвакуа́ции – Genitiv: Plan „der Evakuierung“."
+  },
+  {
+   "id": "chemodan",
+   "ru": "чемода́н",
+   "de": "der Koffer",
+   "genus": "m",
+   "satz": "Чемода́н лежи́т на подста́вке.",
+   "satz_de": "Der Koffer liegt auf der Ablage.",
+   "hinweis": "на подста́вке – Präpositiv."
+  },
+  {
+   "id": "taburet",
+   "ru": "подста́вка для чемода́на",
+   "de": "die Kofferablage",
+   "genus": "f",
+   "satz": "Поста́вьте чемода́н на подста́вку.",
+   "satz_de": "Stellen Sie den Koffer auf die Ablage.",
+   "hinweis": "на подста́вку – Akkusativ, denn wohin stellen?"
+  },
+  {
+   "id": "polka",
+   "ru": "по́лка",
+   "de": "das Regalbrett",
+   "genus": "f",
+   "satz": "Сейф стои́т на по́лке.",
+   "satz_de": "Der Safe steht auf dem Brett.",
+   "hinweis": "на по́лке – Präpositiv."
+  },
+  {
+   "id": "korzina",
+   "ru": "корзи́на для белья́",
+   "de": "der Wäschekorb",
+   "genus": "f",
+   "satz": "Бельё — в корзи́ну!",
+   "satz_de": "Die Wäsche in den Korb!",
+   "hinweis": "в корзи́ну – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "pled",
+   "ru": "плед",
+   "de": "die Wolldecke",
+   "genus": "m",
+   "satz": "Плед лежи́т на крова́ти.",
+   "satz_de": "Die Wolldecke liegt auf dem Bett.",
+   "hinweis": "на крова́ти – Präpositiv der weiblichen -ь-Wörter: -и."
+  },
+  {
+   "id": "gladilnaya_doska",
+   "ru": "глади́льная доска́",
+   "de": "das Bügelbrett",
+   "genus": "f",
+   "satz": "Глади́льная доска́ у окна́.",
+   "satz_de": "Das Bügelbrett ist am Fenster.",
+   "hinweis": "у окна́ – Genitiv nach у."
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель у две́ри.",
+   "satz_de": "Der Schalter ist an der Tür.",
+   "hinweis": "у две́ри – Genitiv."
+  },
+  {
+   "id": "rozetka",
+   "ru": "розе́тка",
+   "de": "die Steckdose",
+   "genus": "f",
+   "satz": "Розе́тка у стола́ не рабо́тает.",
+   "satz_de": "Die Steckdose am Tisch geht nicht.",
+   "hinweis": "у стола́ – Genitiv: стол → стола́."
+  },
+  {
+   "id": "batareya",
+   "ru": "батаре́я",
+   "de": "die Heizung",
+   "genus": "f",
+   "satz": "Батаре́я о́чень горя́чая.",
+   "satz_de": "Die Heizung ist sehr heiß.",
+   "hinweis": "горя́чая passt zu weiblich."
+  },
+  {
+   "id": "karniz",
+   "ru": "карни́з",
+   "de": "die Gardinenstange",
+   "genus": "m",
+   "satz": "Карни́з лату́нный.",
+   "satz_de": "Die Stange ist aus Messing.",
+   "hinweis": "лату́нный – aus Messing, von лату́нь."
+  },
+  {
+   "id": "rastenie",
+   "ru": "расте́ние",
+   "de": "die Pflanze",
+   "genus": "n",
+   "satz": "Расте́ние стои́т в углу́.",
+   "satz_de": "Die Pflanze steht in der Ecke.",
+   "hinweis": "в углу́ – Lokativ auf -у."
+  },
+  {
+   "id": "rakovina",
+   "ru": "ра́ковина",
+   "de": "das Waschbecken",
+   "genus": "f",
+   "satz": "Ра́ковина бе́лая.",
+   "satz_de": "Das Waschbecken ist weiß.",
+   "hinweis": "бе́лая passt zu weiblich."
+  },
+  {
+   "id": "kran",
+   "ru": "кран",
+   "de": "der Wasserhahn",
+   "genus": "m",
+   "satz": "Из кра́на ка́пает вода́.",
+   "satz_de": "Aus dem Hahn tropft Wasser.",
+   "hinweis": "из кра́на – из + Genitiv."
+  },
+  {
+   "id": "zerkalo",
+   "ru": "зе́ркало",
+   "de": "der Spiegel",
+   "genus": "n",
+   "satz": "Посмотри́те в зе́ркало.",
+   "satz_de": "Schauen Sie in den Spiegel.",
+   "hinweis": "в зе́ркало – Akkusativ, denn wohin schaut man?"
+  },
+  {
+   "id": "mylo",
+   "ru": "мы́ло",
+   "de": "die Seife",
+   "genus": "n",
+   "satz": "В ва́нной нет мы́ла.",
+   "satz_de": "Im Bad gibt es keine Seife.",
+   "hinweis": "нет мы́ла – Genitiv nach нет."
+  },
+  {
+   "id": "shampun",
+   "ru": "шампу́нь",
+   "de": "das Shampoo",
+   "genus": "m",
+   "satz": "Шампу́нь стои́т на ра́ковине.",
+   "satz_de": "Das Shampoo steht auf dem Becken.",
+   "hinweis": "шампу́нь ist männlich (-ь)."
+  },
+  {
+   "id": "fen",
+   "ru": "фен",
+   "de": "der Föhn",
+   "genus": "m",
+   "satz": "Фен виси́т на стене́.",
+   "satz_de": "Der Föhn hängt an der Wand.",
+   "hinweis": "на стене́ – Präpositiv."
+  },
+  {
+   "id": "unitaz",
+   "ru": "унита́з",
+   "de": "die Toilette",
+   "genus": "m",
+   "satz": "Унита́з стои́т у стены́.",
+   "satz_de": "Die Toilette steht an der Wand.",
+   "hinweis": "у стены́ – Genitiv."
+  },
+  {
+   "id": "bumaga",
+   "ru": "туале́тная бума́га",
+   "de": "das Toilettenpapier",
+   "genus": "f",
+   "satz": "Туале́тная бума́га зако́нчилась.",
+   "satz_de": "Das Toilettenpapier ist zu Ende.",
+   "hinweis": "зако́нчилась – Vergangenheit, weiblich."
+  },
+  {
+   "id": "plitka",
+   "ru": "пли́тка",
+   "de": "die Fliesen",
+   "genus": "f",
+   "satz": "Пли́тка в ва́нной холо́дная.",
+   "satz_de": "Die Fliesen im Bad sind kalt.",
+   "hinweis": "пли́тка ist im Russischen ein Sammelwort, Einzahl."
+  },
+  {
+   "id": "kovrik",
+   "ru": "ко́врик",
+   "de": "die Badematte",
+   "genus": "m",
+   "satz": "Ко́врик лежи́т на полу́.",
+   "satz_de": "Die Matte liegt auf dem Boden.",
+   "hinweis": "на полу́ – Lokativ auf -у."
+  },
+  {
+   "id": "nomer",
+   "ru": "номеро́к на двери́",
+   "de": "das Türschild",
+   "genus": "m",
+   "satz": "На двери́ номеро́к три́ста пять.",
+   "satz_de": "An der Tür steht die Nummer 305.",
+   "hinweis": "на двери́ – Präpositiv: -и, hier betont."
+  }
+ ],
+ "raum": {
+  "helligkeit": 1.5,
+  "start": {
+   "x": 1.2,
+   "z": -1.0,
+   "dreh": -0.55,
+   "neig": -0.14
+  },
+  "boden": "pol",
+  "orte": [
+   {
+    "x": 1.2,
+    "z": -1.0,
+    "dreh": -0.55,
+    "neig": -0.14,
+    "ru": "Весь но́мер",
+    "de": "ganzes Zimmer"
+   },
+   {
+    "x": 3.3,
+    "z": -3.3,
+    "dreh": 1.5707963267948966,
+    "neig": -0.25,
+    "ru": "Крова́ть",
+    "de": "Bett"
+   },
+   {
+    "x": 5.3,
+    "z": -4.3,
+    "dreh": -1.5707963267948966,
+    "neig": -0.15,
+    "ru": "Стол",
+    "de": "Schreibtisch und Minibar"
+   },
+   {
+    "x": 3.4,
+    "z": -2.5,
+    "dreh": 3.141592653589793,
+    "neig": -0.15,
+    "ru": "Шкаф",
+    "de": "Schrank und Koffer"
+   },
+   {
+    "x": 5.95,
+    "z": -1.25,
+    "dreh": -2.0,
+    "neig": -0.3,
+    "ru": "Ва́нная",
+    "de": "Bad"
+   },
+   {
+    "x": 3.7,
+    "z": -4.3,
+    "dreh": 0,
+    "neig": -0.02,
+    "ru": "Окно́",
+    "de": "Fenster mit Kreml"
+   }
+  ],
+  "spiegel": [
+   4.0,
+   1.5,
+   -3.2
+  ],
+  "figuren": {
+   "anna": {
+    "name": "А́нна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#c9a35a",
+    "oben": "#2f6a62",
+    "hose": "#4f6f8f",
+    "x": 0.45,
+    "z": -1.4,
+    "ry": 1.2
+   },
+   "ofitsiant": {
+    "name": "Серге́й",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#1c1e22",
+    "hose": "#1c1e22",
+    "x": 1.05,
+    "z": -0.85,
+    "ry": 3.141592653589793,
+    "weg": true
+   },
+   "master": {
+    "name": "Бори́с Ива́нович",
+    "stimme": "maennlich",
+    "haar": "#6a5a4a",
+    "oben": "#3a4a6a",
+    "hose": "#2c3038",
+    "x": 6.4,
+    "z": -3.0,
+    "ry": 3.141592653589793,
+    "weg": true
+   },
+   "gornichnaya": {
+    "name": "Зи́на",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#4a3424",
+    "oben": "#6a1f30",
+    "hose": "#23262d",
+    "x": 1.6,
+    "z": -1.2,
+    "ry": 3.141592653589793,
+    "weg": true
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "mangel",
+   "ru": "Здесь что-то не так",
+   "de": "Hier stimmt etwas nicht",
+   "zeichen": "🔧",
+   "thema": "Beschwerden: не рабо́тает, нет + Genitiv",
+   "szenen": [
+    {
+     "ru": "А́нна захо́дит в но́мер три́ста пять.",
+     "de": "Anna betritt Zimmer 305.",
+     "blick": "dver",
+     "figuren": {
+      "anna": {
+       "x": 0.45,
+       "z": -1.4,
+       "ry": 1.2,
+       "weg": false
+      },
+      "ofitsiant": {
+       "weg": true
+      },
+      "master": {
+       "weg": true
+      },
+      "gornichnaya": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Но́мер краси́вый, из окна́ ви́ден Кремль.",
+     "de": "Das Zimmer ist schön, aus dem Fenster sieht man den Kreml.",
+     "ort": 5
+    },
+    {
+     "ru": "Но в ко́мнате о́чень жа́рко.",
+     "de": "Aber im Zimmer ist es sehr heiß.",
+     "blick": "konditsioner"
+    },
+    {
+     "ru": "Кондиционе́р не включа́ется.",
+     "de": "Die Klimaanlage geht nicht an.",
+     "blick": "konditsioner"
+    },
+    {
+     "ru": "В ду́ше нет горя́чей воды́.",
+     "de": "In der Dusche gibt es kein heißes Wasser.",
+     "ort": 4
+    },
+    {
+     "ru": "А́нна берёт телефо́н и набира́ет ноль.",
+     "de": "Anna nimmt das Telefon und wählt die Null.",
+     "blick": "telefon"
+    },
+    {
+     "ru": "Алло́! У меня́ не рабо́тает кондиционе́р.",
+     "de": "Hallo! Meine Klimaanlage funktioniert nicht.",
+     "wer": "anna"
+    },
+    {
+     "ru": "И нет горя́чей воды́.",
+     "de": "Und es gibt kein heißes Wasser.",
+     "wer": "anna"
+    },
+    {
+     "ru": "Че́рез де́сять мину́т прихо́дит ма́стер.",
+     "de": "Zehn Minuten später kommt der Handwerker.",
+     "blick": "konditsioner",
+     "figuren": {
+      "master": {
+       "x": 6.4,
+       "z": -4.2,
+       "ry": 0,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Ма́стер нажима́ет кно́пку на пу́льте.",
+     "de": "Der Handwerker drückt einen Knopf auf der Fernbedienung.",
+     "blick": "pult"
+    },
+    {
+     "ru": "Ну вот: он был вы́ключен с пу́льта.",
+     "de": "Na also: Sie war über die Fernbedienung aus.",
+     "wer": "master",
+     "blick": "konditsioner"
+    },
+    {
+     "ru": "А вода́? Вода́ у нас горя́чая спра́ва.",
+     "de": "Und das Wasser? Bei uns ist rechts warm.",
+     "wer": "master",
+     "blick": "kran"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что не рабо́тает в но́мере?",
+     "de": "Was funktioniert im Zimmer nicht?",
+     "richtig": {
+      "ru": "Кондиционе́р.",
+      "de": "Die Klimaanlage."
+     },
+     "falsch": [
+      {
+       "ru": "Телеви́зор.",
+       "de": "Der Fernseher.",
+       "hinweis": "Vom Fernseher ist nicht die Rede."
+      },
+      {
+       "ru": "Лифт.",
+       "de": "Der Aufzug.",
+       "hinweis": "Lies den vierten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Чего́ нет в ду́ше?",
+     "de": "Was fehlt in der Dusche?",
+     "richtig": {
+      "ru": "Горя́чей воды́.",
+      "de": "Heißes Wasser."
+     },
+     "falsch": [
+      {
+       "ru": "Мы́ла.",
+       "de": "Seife.",
+       "hinweis": "Es geht ums Wasser."
+      },
+      {
+       "ru": "Полоте́нца.",
+       "de": "Ein Handtuch.",
+       "hinweis": "Lies den fünften Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ кондиционе́р не рабо́тал?",
+     "de": "Warum ging die Klimaanlage nicht?",
+     "richtig": {
+      "ru": "Он был вы́ключен с пу́льта.",
+      "de": "Sie war über die Fernbedienung aus."
+     },
+     "falsch": [
+      {
+       "ru": "Он был слома́н.",
+       "de": "Sie war kaputt.",
+       "hinweis": "Der Handwerker findet keinen Defekt."
+      },
+      {
+       "ru": "В но́мере нет све́та.",
+       "de": "Im Zimmer gibt es keinen Strom.",
+       "hinweis": "Davon ist nicht die Rede."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    4,
+    6,
+    9,
+    11
+   ]
+  },
+  {
+   "id": "room",
+   "ru": "Обслу́живание в номера́х",
+   "de": "Der Zimmerservice",
+   "zeichen": "🥞",
+   "thema": "Bestellen: принеси́те + Akkusativ, Trinkgeld, aufs Zimmer",
+   "szenen": [
+    {
+     "ru": "Ве́чером А́нна о́чень голо́дная.",
+     "de": "Am Abend ist Anna sehr hungrig.",
+     "licht": "abend",
+     "blick": "krovat",
+     "figuren": {
+      "anna": {
+       "x": 3.0,
+       "z": -3.0,
+       "ry": 1.5707963267948966,
+       "weg": false
+      },
+      "master": {
+       "weg": true
+      },
+      "ofitsiant": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Она́ чита́ет меню́ услу́г.",
+     "de": "Sie liest das Serviceblatt.",
+     "blick": "menyu",
+     "figuren": {
+      "anna": {
+       "x": 4.6,
+       "z": -4.5,
+       "ry": -1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "До́брый ве́чер! Э́то но́мер три́ста пять.",
+     "de": "Guten Abend! Hier ist Zimmer 305.",
+     "wer": "anna",
+     "blick": "telefon",
+     "figuren": {
+      "anna": {
+       "x": 1.7,
+       "z": -4.0,
+       "ry": -1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Принеси́те, пожа́луйста, блины́ и чай.",
+     "de": "Bringen Sie bitte Pfannkuchen und Tee.",
+     "wer": "anna"
+    },
+    {
+     "ru": "С мёдом и́ли с варе́ньем?",
+     "de": "Mit Honig oder mit Marmelade?",
+     "wer": "ofitsiant"
+    },
+    {
+     "ru": "С мёдом, пожа́луйста, и ещё буты́лку воды́.",
+     "de": "Mit Honig, bitte, und noch eine Flasche Wasser.",
+     "wer": "anna"
+    },
+    {
+     "ru": "Че́рез два́дцать мину́т стуча́т в дверь.",
+     "de": "Zwanzig Minuten später klopft es an die Tür.",
+     "ort": {
+      "x": 2.6,
+      "z": -2.6,
+      "dreh": 2.5,
+      "neig": -0.1
+     },
+     "figuren": {
+      "anna": {
+       "x": 1.7,
+       "z": -2.2,
+       "ry": 0,
+       "weg": false
+      },
+      "ofitsiant": {
+       "x": 1.05,
+       "z": -0.85,
+       "ry": 3.141592653589793,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Обслу́живание в номера́х! Мо́жно войти́?",
+     "de": "Zimmerservice! Darf ich eintreten?",
+     "wer": "ofitsiant"
+    },
+    {
+     "ru": "Поста́вьте, пожа́луйста, на стол.",
+     "de": "Stellen Sie es bitte auf den Tisch.",
+     "wer": "anna",
+     "blick": "stol"
+    },
+    {
+     "ru": "Официа́нт ста́вит подно́с на стол.",
+     "de": "Der Kellner stellt das Tablett auf den Tisch.",
+     "blick": "stol",
+     "figuren": {
+      "ofitsiant": {
+       "x": 6.3,
+       "z": -4.9,
+       "ry": -1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Запиши́те на мой но́мер, пожа́луйста.",
+     "de": "Schreiben Sie es bitte aufs Zimmer.",
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 5.3,
+       "z": -4.3,
+       "ry": -1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Вот вам на чай. Спаси́бо!",
+     "de": "Hier ist Trinkgeld für Sie. Danke!",
+     "wer": "anna"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что зака́зывает А́нна?",
+     "de": "Was bestellt Anna?",
+     "richtig": {
+      "ru": "Блины́ и чай.",
+      "de": "Pfannkuchen und Tee."
+     },
+     "falsch": [
+      {
+       "ru": "Суп и хлеб.",
+       "de": "Suppe und Brot.",
+       "hinweis": "Lies den vierten Satz."
+      },
+      {
+       "ru": "Ка́шу и ко́фе.",
+       "de": "Brei und Kaffee.",
+       "hinweis": "Kaffee wird nicht bestellt."
+      }
+     ]
+    },
+    {
+     "ru": "С чем блины́?",
+     "de": "Womit gibt es die Pfannkuchen?",
+     "richtig": {
+      "ru": "С мёдом.",
+      "de": "Mit Honig."
+     },
+     "falsch": [
+      {
+       "ru": "С варе́ньем.",
+       "de": "Mit Marmelade.",
+       "hinweis": "Der Kellner fragt danach, aber Anna wählt Honig."
+      },
+      {
+       "ru": "Со смета́ной.",
+       "de": "Mit saurer Sahne.",
+       "hinweis": "Die kommt nicht vor."
+      }
+     ]
+    },
+    {
+     "ru": "Куда́ официа́нт ста́вит подно́с?",
+     "de": "Wohin stellt der Kellner das Tablett?",
+     "richtig": {
+      "ru": "На стол.",
+      "de": "Auf den Tisch."
+     },
+     "falsch": [
+      {
+       "ru": "На крова́ть.",
+       "de": "Aufs Bett.",
+       "hinweis": "Anna bittet um den Tisch."
+      },
+      {
+       "ru": "На пол.",
+       "de": "Auf den Boden.",
+       "hinweis": "Lies den neunten Satz."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    7,
+    9,
+    12
+   ]
+  },
+  {
+   "id": "extra",
+   "ru": "Разбуди́те меня́!",
+   "de": "Wecken Sie mich!",
+   "zeichen": "⏰",
+   "thema": "Extrawünsche: Weckruf, Handtücher, Bügeleisen",
+   "szenen": [
+    {
+     "ru": "За́втра А́нна встаёт о́чень ра́но.",
+     "de": "Morgen steht Anna sehr früh auf.",
+     "blick": "krovat",
+     "licht": "abend",
+     "figuren": {
+      "anna": {
+       "x": 3.0,
+       "z": -3.0,
+       "ry": 1.5707963267948966,
+       "weg": false
+      },
+      "ofitsiant": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Она́ звони́т администра́тору.",
+     "de": "Sie ruft an der Rezeption an.",
+     "blick": "telefon",
+     "figuren": {
+      "anna": {
+       "x": 1.7,
+       "z": -4.0,
+       "ry": -1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Разбуди́те меня́, пожа́луйста, в семь утра́.",
+     "de": "Wecken Sie mich bitte um sieben Uhr morgens.",
+     "wer": "anna"
+    },
+    {
+     "ru": "И принеси́те ещё одну́ поду́шку.",
+     "de": "Und bringen Sie noch ein Kissen.",
+     "wer": "anna",
+     "blick": "podushka"
+    },
+    {
+     "ru": "Го́рничная несёт поду́шку и чи́стые полоте́нца.",
+     "de": "Das Zimmermädchen bringt das Kissen und saubere Handtücher.",
+     "blick": "polotentse",
+     "figuren": {
+      "gornichnaya": {
+       "x": 1.1,
+       "z": -1.0,
+       "ry": 3.141592653589793,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Вам ну́жен утю́г?",
+     "de": "Brauchen Sie ein Bügeleisen?",
+     "wer": "gornichnaya",
+     "blick": "utyug"
+    },
+    {
+     "ru": "Да, и глади́льная доска́.",
+     "de": "Ja, und ein Bügelbrett.",
+     "wer": "anna",
+     "blick": "gladilnaya_doska"
+    },
+    {
+     "ru": "Они́ уже́ стоя́т у окна́.",
+     "de": "Die stehen schon am Fenster.",
+     "wer": "gornichnaya",
+     "blick": "gladilnaya_doska"
+    },
+    {
+     "ru": "А́нна гла́дит пла́тье и ждёт звонка́.",
+     "de": "Anna bügelt ihr Kleid und wartet auf den Anruf.",
+     "blick": "utyug",
+     "figuren": {
+      "anna": {
+       "x": 1.4,
+       "z": -4.9,
+       "ry": 0,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "У́тром звони́т телефо́н: «Семь часо́в!»",
+     "de": "Am Morgen klingelt das Telefon: „Sieben Uhr!“",
+     "blick": "telefon",
+     "licht": "morgen",
+     "figuren": {
+      "anna": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Спаси́бо! Я уже́ давно́ не сплю.",
+     "de": "Danke! Ich bin schon lange wach.",
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 1.7,
+       "z": -4.0,
+       "ry": -1.5707963267948966,
+       "weg": false
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Во ско́лько А́нну ну́жно разбуди́ть?",
+     "de": "Um wie viel Uhr soll Anna geweckt werden?",
+     "richtig": {
+      "ru": "В семь утра́.",
+      "de": "Um sieben morgens."
+     },
+     "falsch": [
+      {
+       "ru": "В де́вять утра́.",
+       "de": "Um neun.",
+       "hinweis": "Lies den dritten Satz."
+      },
+      {
+       "ru": "В семь ве́чера.",
+       "de": "Um sieben abends.",
+       "hinweis": "утра́ heißt morgens."
+      }
+     ]
+    },
+    {
+     "ru": "Что го́рничная несёт?",
+     "de": "Was bringt das Zimmermädchen?",
+     "richtig": {
+      "ru": "Поду́шку и полоте́нца.",
+      "de": "Kissen und Handtücher."
+     },
+     "falsch": [
+      {
+       "ru": "Одея́ло и чай.",
+       "de": "Decke und Tee.",
+       "hinweis": "Lies den fünften Satz."
+      },
+      {
+       "ru": "Чемода́н и ключ.",
+       "de": "Koffer und Schlüssel.",
+       "hinweis": "Das passt zum Gepäckträger, nicht zu ihr."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лает А́нна с утюго́м?",
+     "de": "Was macht Anna mit dem Bügeleisen?",
+     "richtig": {
+      "ru": "Она́ гла́дит пла́тье.",
+      "de": "Sie bügelt ihr Kleid."
+     },
+     "falsch": [
+      {
+       "ru": "Она́ ста́вит его́ в сейф.",
+       "de": "Sie stellt es in den Safe.",
+       "hinweis": "Lies den neunten Satz."
+      },
+      {
+       "ru": "Она́ гото́вит за́втрак.",
+       "de": "Sie macht Frühstück.",
+       "hinweis": "Frühstück gibt es unten im Saal."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    3,
+    5,
+    7,
+    10
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-krovat": {
+    "ru": "крова́ть",
+    "de": "das Bett"
+   },
+   "ziel-u-shkaf": {
+    "ru": "шкаф",
+    "de": "der Schrank"
+   },
+   "ziel-u-seyf": {
+    "ru": "сейф",
+    "de": "der Safe"
+   },
+   "ziel-u-minibar": {
+    "ru": "ми́ни-ба́р",
+    "de": "die Minibar"
+   },
+   "ziel-u-televizor": {
+    "ru": "телеви́зор",
+    "de": "der Fernseher"
+   },
+   "ziel-u-pult": {
+    "ru": "пульт",
+    "de": "die Fernbedienung"
+   },
+   "ziel-u-konditsioner": {
+    "ru": "кондиционе́р",
+    "de": "die Klimaanlage"
+   },
+   "ziel-u-halat": {
+    "ru": "хала́т",
+    "de": "der Bademantel"
+   },
+   "ziel-u-tapochki": {
+    "ru": "та́почки",
+    "de": "die Hausschuhe"
+   },
+   "ziel-u-polotentse": {
+    "ru": "полоте́нце",
+    "de": "das Handtuch"
+   },
+   "ziel-u-dush": {
+    "ru": "душ",
+    "de": "die Dusche"
+   },
+   "ziel-u-tablichka": {
+    "ru": "табли́чка «Не беспоко́ить!»",
+    "de": "das Bitte-nicht-stören-Schild"
+   },
+   "ziel-u-telefon": {
+    "ru": "телефо́н",
+    "de": "das Telefon"
+   },
+   "ziel-u-utyug": {
+    "ru": "утю́г",
+    "de": "das Bügeleisen"
+   },
+   "ziel-u-okno": {
+    "ru": "окно́",
+    "de": "das Fenster"
+   },
+   "ziel-u-shtory": {
+    "ru": "што́ры",
+    "de": "die Vorhänge"
+   },
+   "ziel-u-kreml": {
+    "ru": "Кремль",
+    "de": "der Kreml"
+   },
+   "ziel-u-kartina": {
+    "ru": "карти́на",
+    "de": "das Bild"
+   },
+   "ziel-u-stul": {
+    "ru": "стул",
+    "de": "der Stuhl"
+   },
+   "ziel-u-kreslo": {
+    "ru": "кре́сло",
+    "de": "der Sessel"
+   },
+   "ziel-u-stakan": {
+    "ru": "стака́н",
+    "de": "das Glas"
+   },
+   "ziel-u-tsennik": {
+    "ru": "це́нник",
+    "de": "die Preisliste"
+   },
+   "ziel-u-butylka": {
+    "ru": "буты́лка",
+    "de": "die Flasche"
+   },
+   "ziel-u-chemodan": {
+    "ru": "чемода́н",
+    "de": "der Koffer"
+   },
+   "ziel-u-taburet": {
+    "ru": "подста́вка для чемода́на",
+    "de": "die Kofferablage"
+   },
+   "ziel-u-pled": {
+    "ru": "плед",
+    "de": "die Wolldecke"
+   },
+   "ziel-u-gladilnaya_doska": {
+    "ru": "глади́льная доска́",
+    "de": "das Bügelbrett"
+   },
+   "ziel-u-batareya": {
+    "ru": "батаре́я",
+    "de": "die Heizung"
+   },
+   "ziel-u-karniz": {
+    "ru": "карни́з",
+    "de": "die Gardinenstange"
+   },
+   "ziel-u-rakovina": {
+    "ru": "ра́ковина",
+    "de": "das Waschbecken"
+   },
+   "ziel-u-zerkalo": {
+    "ru": "зе́ркало",
+    "de": "der Spiegel"
+   },
+   "ziel-u-kovrik": {
+    "ru": "ко́врик",
+    "de": "die Badematte"
+   },
+   "ziel-u-nomer": {
+    "ru": "номеро́к на двери́",
+    "de": "das Türschild"
+   }
+  },
+  "zadaniya": {
+   "titel": "Im Zimmer",
+   "text": "Du kommst ins Zimmer. Hör zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "nomer01",
+     "ru": "Ля́гте на крова́ть.",
+     "de": "Legen Sie sich aufs Bett.",
+     "ziel": "ziel-u-krovat",
+     "hinweis": "Das große Bett links.",
+     "falsch": {
+      "ziel-u-pled": "Das ist die Wolldecke auf dem Bett.",
+      "ziel-u-kreslo": "Das ist der Sessel."
+     },
+     "danach": {
+      "ru": "Ах, как мя́гко!",
+      "de": "Ach, wie weich!"
+     }
+    },
+    {
+     "id": "nomer02",
+     "ru": "Положи́те па́спорт в сейф.",
+     "de": "Legen Sie den Pass in den Safe.",
+     "ziel": "ziel-u-seyf",
+     "hinweis": "Im offenen Schrank unten.",
+     "falsch": {
+      "ziel-u-shkaf": "Das ist der Schrank. Der Safe ist der kleine Kasten darin.",
+      "ziel-u-minibar": "Das ist die Minibar."
+     },
+     "danach": {
+      "ru": "Сейф закры́т.",
+      "de": "Der Safe ist zu."
+     }
+    },
+    {
+     "id": "nomer03",
+     "ru": "Вы́ключите кондиционе́р.",
+     "de": "Schalten Sie die Klimaanlage aus.",
+     "ziel": "ziel-u-konditsioner",
+     "hinweis": "Der weiße Kasten oben an der Wand.",
+     "falsch": {
+      "ziel-u-batareya": "Das ist die Heizung.",
+      "ziel-u-televizor": "Das ist der Fernseher."
+     },
+     "danach": {
+      "ru": "Ста́ло ти́ше.",
+      "de": "Es ist leiser geworden."
+     }
+    },
+    {
+     "id": "nomer04",
+     "ru": "Возьми́те пульт от телеви́зора.",
+     "de": "Nehmen Sie die Fernbedienung.",
+     "ziel": "ziel-u-pult",
+     "hinweis": "Das schmale Gerät auf dem Schreibtisch.",
+     "falsch": {
+      "ziel-u-telefon": "Das ist das Telefon."
+     },
+     "danach": {
+      "ru": "Пе́рвый кана́л!",
+      "de": "Erster Kanal!"
+     }
+    },
+    {
+     "id": "nomer05",
+     "ru": "Пове́сьте табли́чку на ру́чку две́ри.",
+     "de": "Hängen Sie das Schild an den Türgriff.",
+     "ziel": "ziel-u-tablichka",
+     "hinweis": "Ein rotes Schild an der Tür.",
+     "falsch": {
+      "ziel-u-nomer": "Das ist die Zimmernummer an der Tür."
+     },
+     "danach": {
+      "ru": "Тепе́рь никто́ не войдёт.",
+      "de": "Jetzt kommt niemand herein."
+     }
+    },
+    {
+     "id": "nomer06",
+     "ru": "Возьми́те буты́лку воды́ из ми́ни-ба́ра.",
+     "de": "Nehmen Sie eine Flasche Wasser aus der Minibar.",
+     "ziel": "ziel-u-butylka",
+     "hinweis": "Flaschen stehen unten in der Minibar.",
+     "falsch": {
+      "ziel-u-stakan": "Das ist das Glas.",
+      "ziel-u-tsennik": "Das ist die Preisliste."
+     },
+     "danach": {
+      "ru": "Э́то сто пятьдеся́т рубле́й.",
+      "de": "Das macht 150 Rubel."
+     }
+    },
+    {
+     "id": "nomer07",
+     "ru": "Наде́ньте хала́т.",
+     "de": "Ziehen Sie den Bademantel an.",
+     "ziel": "ziel-u-halat",
+     "hinweis": "Er hängt an der Wand neben dem Bad.",
+     "falsch": {
+      "ziel-u-polotentse": "Das ist ein Handtuch.",
+      "ziel-u-tapochki": "Das sind die Hausschuhe."
+     },
+     "danach": {
+      "ru": "Как на куро́рте!",
+      "de": "Wie im Kurort!"
+     }
+    },
+    {
+     "id": "nomer08",
+     "ru": "Наде́ньте та́почки.",
+     "de": "Ziehen Sie die Hausschuhe an.",
+     "ziel": "ziel-u-tapochki",
+     "hinweis": "Sie stehen vor dem Bett.",
+     "falsch": {
+      "ziel-u-kovrik": "Das ist die Badematte."
+     },
+     "danach": {
+      "ru": "Нога́м тепло́.",
+      "de": "Die Füße haben es warm."
+     }
+    },
+    {
+     "id": "nomer09",
+     "ru": "Прими́те душ.",
+     "de": "Duschen Sie.",
+     "ziel": "ziel-u-dush",
+     "hinweis": "Hinten im Bad, mit Vorhang.",
+     "falsch": {
+      "ziel-u-rakovina": "Das ist das Waschbecken."
+     },
+     "danach": {
+      "ru": "Вода́ горя́чая!",
+      "de": "Das Wasser ist heiß!"
+     }
+    },
+    {
+     "id": "nomer10",
+     "ru": "Посмотри́те в зе́ркало.",
+     "de": "Schauen Sie in den Spiegel.",
+     "ziel": "ziel-u-zerkalo",
+     "hinweis": "Über dem Waschbecken.",
+     "falsch": {
+      "ziel-u-okno": "Das ist das Fenster.",
+      "ziel-u-kartina": "Das ist das Bild über dem Bett."
+     },
+     "danach": {
+      "ru": "Всё хорошо́.",
+      "de": "Alles gut."
+     }
+    },
+    {
+     "id": "nomer11",
+     "ru": "Посмотри́те на Кремль.",
+     "de": "Schauen Sie auf den Kreml.",
+     "ziel": "ziel-u-kreml",
+     "hinweis": "Draußen vor dem Fenster.",
+     "falsch": {
+      "ziel-u-okno": "Das ist der Fensterrahmen. Der Kreml ist draußen.",
+      "ziel-u-kartina": "Das ist das Bild an der Wand."
+     },
+     "danach": {
+      "ru": "Краси́во!",
+      "de": "Schön!"
+     }
+    },
+    {
+     "id": "nomer12",
+     "ru": "Закро́йте што́ры.",
+     "de": "Ziehen Sie die Vorhänge zu.",
+     "ziel": "ziel-u-shtory",
+     "hinweis": "Die roten Stoffe neben dem Fenster.",
+     "falsch": {
+      "ziel-u-karniz": "Das ist die Stange."
+     },
+     "danach": {
+      "ru": "Ти́хо и темно́.",
+      "de": "Still und dunkel."
+     }
+    },
+    {
+     "id": "nomer13",
+     "ru": "Поста́вьте чемода́н на подста́вку.",
+     "de": "Stellen Sie den Koffer auf die Ablage.",
+     "ziel": "ziel-u-taburet",
+     "hinweis": "Das Gestell mit den roten Gurten.",
+     "falsch": {
+      "ziel-u-chemodan": "Das ist der Koffer. Gesucht ist das Gestell darunter.",
+      "ziel-u-stul": "Das ist der Stuhl."
+     },
+     "danach": {
+      "ru": "Удо́бно!",
+      "de": "Praktisch!"
+     }
+    },
+    {
+     "id": "nomer14",
+     "ru": "Возьми́те утю́г.",
+     "de": "Nehmen Sie das Bügeleisen.",
+     "ziel": "ziel-u-utyug",
+     "hinweis": "Auf dem Bügelbrett beim Fenster.",
+     "falsch": {
+      "ziel-u-gladilnaya_doska": "Das ist das Brett. Gesucht ist das Eisen."
+     },
+     "danach": {
+      "ru": "Осторо́жно, горячо́!",
+      "de": "Vorsicht, heiß!"
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "net",
+   "titel": "Was fehlt?",
+   "zeichen": "🔧",
+   "art": "luecke",
+   "runde": 8,
+   "regel": "<p><b>Нет</b> verlangt den <b>Genitiv</b>: нет <b>горя́чей</b> <b>воды́</b>, нет <b>мы́ла</b>, нет <b>полоте́нца</b>.</p><p>Mit <b>есть</b> (es gibt) steht der Nominativ: есть горя́чая вода́.</p>",
+   "aufgaben": [
+    {
+     "text": "В но́мере нет …!",
+     "de": "Im Zimmer gibt es kein heißes Wasser!",
+     "richtig": {
+      "text": "горя́чей воды́",
+      "erkl": "нет + Genitiv.",
+      "de": "Im Zimmer gibt es kein heißes Wasser!"
+     },
+     "falsch": [
+      {
+       "text": "горя́чая вода́",
+       "de": "heißes Wasser",
+       "hinweis": "Nach нет steht der Genitiv."
+      },
+      {
+       "text": "горя́чую во́ду",
+       "de": "heißes Wasser (Akk.)",
+       "hinweis": "Nach нет steht der Genitiv, nicht der Akkusativ."
+      }
+     ],
+     "blick": "dush"
+    },
+    {
+     "text": "Здесь нет ….",
+     "de": "Hier gibt es keine Seife.",
+     "richtig": {
+      "text": "мы́ла",
+      "erkl": "мы́ло → мы́ла (Genitiv).",
+      "de": "Hier gibt es keine Seife."
+     },
+     "falsch": [
+      {
+       "text": "мы́ло",
+       "de": "die Seife",
+       "hinweis": "Nach нет steht der Genitiv."
+      },
+      {
+       "text": "мы́лом",
+       "de": "mit Seife",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ],
+     "blick": "mylo"
+    },
+    {
+     "text": "У меня́ нет ….",
+     "de": "Ich habe keinen Föhn.",
+     "richtig": {
+      "text": "фе́на",
+      "erkl": "Nach нет steht der Genitiv: фен → фе́на.",
+      "de": "Ich habe keinen Föhn."
+     },
+     "falsch": [
+      {
+       "text": "фен",
+       "de": "der Föhn",
+       "hinweis": "Nach нет steht der Genitiv."
+      },
+      {
+       "text": "фе́ном",
+       "de": "mit dem Föhn",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ],
+     "blick": "fen"
+    },
+    {
+     "text": "В ва́нной нет ….",
+     "de": "Im Bad ist kein Toilettenpapier.",
+     "richtig": {
+      "text": "туале́тной бума́ги",
+      "erkl": "Adjektiv und Nomen im Genitiv: -ой, -и.",
+      "de": "Im Bad ist kein Toilettenpapier."
+     },
+     "falsch": [
+      {
+       "text": "туале́тная бума́га",
+       "de": "Toilettenpapier",
+       "hinweis": "Nach нет steht der Genitiv."
+      },
+      {
+       "text": "туале́тную бума́гу",
+       "de": "das Papier (Akk.)",
+       "hinweis": "Genitiv, nicht Akkusativ."
+      }
+     ],
+     "blick": "bumaga"
+    },
+    {
+     "text": "В ми́ни-ба́ре … вода́.",
+     "de": "In der Minibar ist Wasser.",
+     "richtig": {
+      "text": "есть",
+      "erkl": "есть + Nominativ: es gibt.",
+      "de": "In der Minibar ist Wasser."
+     },
+     "falsch": [
+      {
+       "text": "нет",
+       "de": "kein",
+       "hinweis": "Nach нет stünde der Genitiv воды́."
+      },
+      {
+       "text": "был",
+       "de": "war",
+       "hinweis": "Das passt nicht zu weiblich вода́."
+      }
+     ],
+     "blick": "minibar"
+    },
+    {
+     "text": "Телеви́зор не ….",
+     "de": "Der Fernseher funktioniert nicht.",
+     "richtig": {
+      "text": "рабо́тает",
+      "erkl": "Er funktioniert nicht: телеви́зор → он, also -ет.",
+      "de": "Der Fernseher funktioniert nicht."
+     },
+     "falsch": [
+      {
+       "text": "рабо́таю",
+       "de": "ich arbeite",
+       "hinweis": "1. Person passt nicht."
+      },
+      {
+       "text": "рабо́тают",
+       "de": "sie funktionieren",
+       "hinweis": "Телеви́зор ist Einzahl."
+      }
+     ],
+     "blick": "televizor"
+    },
+    {
+     "text": "Здесь о́чень …, откро́йте окно́.",
+     "de": "Hier ist es sehr heiß, öffnen Sie das Fenster.",
+     "richtig": {
+      "text": "жа́рко",
+      "erkl": "жа́рко: unpersönlich.",
+      "de": "Hier ist es sehr heiß, öffnen Sie das Fenster."
+     },
+     "falsch": [
+      {
+       "text": "жа́ркий",
+       "de": "heiß (Adjektiv)",
+       "hinweis": "Ohne Nomen steht das Adverb."
+      },
+      {
+       "text": "жа́ра",
+       "de": "die Hitze",
+       "hinweis": "Nach о́чень steht hier das Adverb."
+      }
+     ],
+     "blick": "konditsioner"
+    },
+    {
+     "text": "Мне … одея́ло.",
+     "de": "Ich brauche eine Decke.",
+     "richtig": {
+      "text": "ну́жно",
+      "erkl": "одея́ло ist sächlich: ну́жно.",
+      "de": "Ich brauche eine Decke."
+     },
+     "falsch": [
+      {
+       "text": "ну́жен",
+       "de": "nötig (männlich)",
+       "hinweis": "одея́ло ist sächlich."
+      },
+      {
+       "text": "нужна́",
+       "de": "nötig (weiblich)",
+       "hinweis": "Passt zu weiblichen Wörtern."
+      }
+     ],
+     "blick": "odeyalo"
+    },
+    {
+     "text": "Мне … утю́г.",
+     "de": "Ich brauche ein Bügeleisen.",
+     "richtig": {
+      "text": "ну́жен",
+      "erkl": "утю́г ist männlich: ну́жен.",
+      "de": "Ich brauche ein Bügeleisen."
+     },
+     "falsch": [
+      {
+       "text": "ну́жно",
+       "de": "nötig (sächlich)",
+       "hinweis": "утю́г ist männlich."
+      },
+      {
+       "text": "нужны́",
+       "de": "nötig (Mehrzahl)",
+       "hinweis": "Nur ein Eisen."
+      }
+     ],
+     "blick": "utyug"
+    }
+   ]
+  },
+  {
+   "id": "komu",
+   "titel": "Wem was bringen?",
+   "zeichen": "🛎️",
+   "art": "luecke",
+   "runde": 8,
+   "regel": "<p><b>Wem?</b> Dativ: мне, тебе́, ему́, ей, нам, вам, им; го́стю, А́нне. <b>Was?</b> Akkusativ: поду́шку, чай.</p><p>Мне <b>ну́жен</b> утю́г, мне <b>нужна́</b> поду́шка, мне нужны́ полоте́нца: <b>ну́жен</b> passt zur Sache, nicht zur Person.</p>",
+   "aufgaben": [
+    {
+     "text": "Принеси́те … чай.",
+     "de": "Bringen Sie mir Tee.",
+     "richtig": {
+      "text": "мне",
+      "erkl": "wem? Dativ: мне.",
+      "de": "Bringen Sie mir Tee."
+     },
+     "falsch": [
+      {
+       "text": "меня́",
+       "de": "mich",
+       "hinweis": "меня́ ist Akkusativ/Genitiv. Wem? мне."
+      },
+      {
+       "text": "я",
+       "de": "ich",
+       "hinweis": "я ist der Nominativ."
+      }
+     ],
+     "blick": "chashka"
+    },
+    {
+     "text": "Отнеси́те поду́шку ….",
+     "de": "Bringen Sie das Kissen dem Gast.",
+     "richtig": {
+      "text": "го́стю",
+      "erkl": "Dativ männlich -ю (гость → го́стю).",
+      "de": "Bringen Sie das Kissen dem Gast."
+     },
+     "falsch": [
+      {
+       "text": "гость",
+       "de": "der Gast",
+       "hinweis": "Wem? Dativ."
+      },
+      {
+       "text": "го́стя",
+       "de": "den Gast",
+       "hinweis": "Das ist Akkusativ/Genitiv."
+      }
+     ],
+     "blick": "podushka"
+    },
+    {
+     "text": "Официа́нт несёт блины́ ….",
+     "de": "Der Kellner bringt Anna Pfannkuchen.",
+     "richtig": {
+      "text": "А́нне",
+      "erkl": "А́нна → А́нне (Dativ).",
+      "de": "Der Kellner bringt Anna Pfannkuchen."
+     },
+     "falsch": [
+      {
+       "text": "А́нна",
+       "de": "Anna",
+       "hinweis": "Wem? Dativ."
+      },
+      {
+       "text": "А́нну",
+       "de": "Anna (Akk.)",
+       "hinweis": "Wem, nicht wen."
+      }
+     ],
+     "blick": "chaynik"
+    },
+    {
+     "text": "… ну́жен фен.",
+     "de": "Er braucht einen Föhn.",
+     "richtig": {
+      "text": "Ему́",
+      "erkl": "ну́жен mit Dativ: ему́.",
+      "de": "Er braucht einen Föhn."
+     },
+     "falsch": [
+      {
+       "text": "Его́",
+       "de": "ihn",
+       "hinweis": "Mit ну́жен steht der Dativ."
+      },
+      {
+       "text": "Он",
+       "de": "er",
+       "hinweis": "Mit ну́жен steht der Dativ."
+      }
+     ],
+     "blick": "fen"
+    },
+    {
+     "text": "… нужны́ полоте́нца?",
+     "de": "Brauchen Sie Handtücher?",
+     "richtig": {
+      "text": "Вам",
+      "erkl": "Вам ist der Dativ von вы.",
+      "de": "Brauchen Sie Handtücher?"
+     },
+     "falsch": [
+      {
+       "text": "Вы",
+       "de": "Sie",
+       "hinweis": "Mit ну́жен braucht man den Dativ."
+      },
+      {
+       "text": "Вас",
+       "de": "Sie (Akk.)",
+       "hinweis": "Dativ: вам."
+      }
+     ],
+     "blick": "polotentse"
+    },
+    {
+     "text": "Принеси́те нам ….",
+     "de": "Bringen Sie uns zwei Flaschen Wasser.",
+     "richtig": {
+      "text": "две буты́лки воды́",
+      "erkl": "nach две: Genitiv Einzahl.",
+      "de": "Bringen Sie uns zwei Flaschen Wasser."
+     },
+     "falsch": [
+      {
+       "text": "два буты́лки воды́",
+       "de": "zwei Flaschen (falsches Geschlecht)",
+       "hinweis": "буты́лка ist weiblich: две."
+      },
+      {
+       "text": "две буты́лок воды́",
+       "de": "zwei Flaschen (falsche Form)",
+       "hinweis": "буты́лок steht erst ab 5."
+      }
+     ],
+     "blick": "butylka"
+    },
+    {
+     "text": "Дава́йте я покажу́ … но́мер.",
+     "de": "Ich zeige Ihnen das Zimmer.",
+     "richtig": {
+      "text": "вам",
+      "erkl": "Dativ (wem zeigen?): показа́ть кому́? вам.",
+      "de": "Ich zeige Ihnen das Zimmer."
+     },
+     "falsch": [
+      {
+       "text": "вас",
+       "de": "Sie (Akk.)",
+       "hinweis": "Wem zeigt man? Dativ."
+      },
+      {
+       "text": "вы",
+       "de": "Sie",
+       "hinweis": "Nominativ passt nicht."
+      }
+     ],
+     "blick": "nomer"
+    },
+    {
+     "text": "Позвони́те администра́тору: он помо́жет ….",
+     "de": "Rufen Sie an: Er hilft uns.",
+     "richtig": {
+      "text": "нам",
+      "erkl": "помо́чь кому́? Dativ.",
+      "de": "Rufen Sie an: Er hilft uns."
+     },
+     "falsch": [
+      {
+       "text": "нас",
+       "de": "uns (Akk.)",
+       "hinweis": "помо́чь verlangt den Dativ."
+      },
+      {
+       "text": "мы",
+       "de": "wir",
+       "hinweis": "Nominativ passt nicht."
+      }
+     ],
+     "blick": "telefon"
+    }
+   ]
+  },
+  {
+   "id": "vezh",
+   "titel": "Höflich bitten",
+   "zeichen": "🙏",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p><b>Bitten</b> mit Imperativ (vollendet): <b>принеси́те</b>, <b>разбуди́те</b>, <b>поста́вьте</b>. Was man bringen soll, steht im <b>Akkusativ</b>: принеси́те <b>поду́шку</b>.</p><p>Sehr höflich: <b>Не могли́ бы вы</b> принести́ …? oder <b>Мо́жно</b> мне …?</p>",
+   "aufgaben": [
+    {
+     "ru": "Принеси́те, пожа́луйста, чи́стое полоте́нце.",
+     "de": "Bringen Sie bitte ein sauberes Handtuch.",
+     "dazu": [
+      "чи́стая"
+     ],
+     "erkl": "полоте́нце ist sächlich: чи́стое."
+    },
+    {
+     "ru": "Не могли́ бы вы разбуди́ть меня́ в семь?",
+     "de": "Könnten Sie mich um sieben wecken?",
+     "dazu": [
+      "мне"
+     ],
+     "erkl": "Sehr höflich: не могли́ бы вы …?"
+    },
+    {
+     "ru": "Мо́жно ещё одну́ поду́шку?",
+     "de": "Noch ein Kissen, bitte?",
+     "dazu": [
+      "оди́н"
+     ],
+     "erkl": "одну́ поду́шку – Akkusativ weiblich."
+    },
+    {
+     "ru": "Поста́вьте подно́с на стол, пожа́луйста.",
+     "de": "Stellen Sie das Tablett bitte auf den Tisch.",
+     "dazu": [
+      "на столе́"
+     ],
+     "erkl": "на стол – wohin?"
+    },
+    {
+     "ru": "Запиши́те, пожа́луйста, на мой но́мер.",
+     "de": "Schreiben Sie es bitte aufs Zimmer.",
+     "dazu": [
+      "моём"
+     ],
+     "erkl": "на + Akkusativ: мой но́мер."
+    },
+    {
+     "ru": "Вы́зовите ма́стера, кран ка́пает.",
+     "de": "Holen Sie den Handwerker, der Hahn tropft.",
+     "dazu": [
+      "ма́стер"
+     ],
+     "erkl": "ма́стера – Akkusativ belebt = Genitiv."
+    },
+    {
+     "ru": "Скажи́те, где мо́жно погла́дить пла́тье?",
+     "de": "Sagen Sie, wo kann man das Kleid bügeln?",
+     "dazu": [
+      "куда́"
+     ],
+     "erkl": "где – wo?"
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Wörter im Zimmer",
+   "zeichen": "🛏️",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Die Wörter rund ums Zimmer. Tippe links ein russisches und rechts das passende deutsche Wort an.</p>",
+   "aufgaben": [
+    {
+     "titel": "Schlafen",
+     "paare": [
+      [
+       "крова́ть",
+       "das Bett"
+      ],
+      [
+       "поду́шка",
+       "das Kissen"
+      ],
+      [
+       "одея́ло",
+       "die Decke"
+      ],
+      [
+       "ту́мбочка",
+       "der Nachttisch"
+      ],
+      [
+       "та́почки",
+       "die Hausschuhe"
+      ]
+     ]
+    },
+    {
+     "titel": "Bad",
+     "paare": [
+      [
+       "душ",
+       "die Dusche"
+      ],
+      [
+       "кран",
+       "der Hahn"
+      ],
+      [
+       "мы́ло",
+       "die Seife"
+      ],
+      [
+       "хала́т",
+       "der Bademantel"
+      ],
+      [
+       "полоте́нце",
+       "das Handtuch"
+      ]
+     ]
+    },
+    {
+     "titel": "Technik",
+     "paare": [
+      [
+       "телеви́зор",
+       "der Fernseher"
+      ],
+      [
+       "пульт",
+       "die Fernbedienung"
+      ],
+      [
+       "кондиционе́р",
+       "die Klimaanlage"
+      ],
+      [
+       "сейф",
+       "der Safe"
+      ],
+      [
+       "утю́г",
+       "das Bügeleisen"
+      ]
+     ]
+    },
+    {
+     "titel": "Bitten",
+     "paare": [
+      [
+       "принести́",
+       "bringen"
+      ],
+      [
+       "разбуди́ть",
+       "wecken"
+      ],
+      [
+       "пове́сить",
+       "aufhängen"
+      ],
+      [
+       "вы́ключить",
+       "ausschalten"
+      ],
+      [
+       "позвони́ть",
+       "anrufen"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

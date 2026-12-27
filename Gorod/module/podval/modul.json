@@ -1,0 +1,58 @@
+{
+  "titel": {
+    "ru": "Подва́л",
+    "de": "Keller"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в подва́л.",
+  "satz_hin_de": "Ich gehe in den Keller.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Vorräte holen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🫙",
+      "text": "Das Licht im Keller geht an …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "dom",
+      "zeichen": "🏠",
+      "ru": "В дом",
+      "de": "alle Zimmer"
+    },
+    {
+      "id": "sauna",
+      "zeichen": "🧖",
+      "ru": "В са́уну",
+      "de": "Sauna"
+    },
+    {
+      "id": "prikhozhaya",
+      "zeichen": "🧥",
+      "ru": "В прихо́жую",
+      "de": "Flur"
+    },
+    {
+      "id": "garazh",
+      "zeichen": "🚗",
+      "ru": "В гара́ж",
+      "de": "Garage und Hof"
+    }
+  ],
+  "farbe": "#8a5a44",
+  "breite": 250
+}

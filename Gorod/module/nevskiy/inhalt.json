@@ -1,0 +1,3334 @@
+{
+ "entdecken_hinweis": "Eine weiße Nacht in St. Petersburg: Vom Moskauer Bahnhof führt der Newski-Prospekt nach Westen bis zur Admiralität. Tippe alles an: Jedes Ding hat einen Namen. Die Straße ist stark verdichtet – in Wirklichkeit ist sie viereinhalb Kilometer lang.",
+ "woerter": [
+  {
+   "id": "prospekt",
+   "ru": "проспе́кт",
+   "de": "der Prospekt, die Prachtstraße",
+   "genus": "m",
+   "hotspot": "hs-prospekt",
+   "satz": "Э́то Не́вский проспе́кт.",
+   "satz_de": "Das ist der Newski-Prospekt.",
+   "hinweis": "на проспе́кте – Präpositiv, denn wo? Man sagt на, nicht в."
+  },
+  {
+   "id": "vokzal",
+   "ru": "вокза́л",
+   "de": "der Bahnhof",
+   "genus": "m",
+   "hotspot": "hs-vokzal",
+   "satz": "По́езд прихо́дит на Моско́вский вокза́л.",
+   "satz_de": "Der Zug kommt am Moskauer Bahnhof an.",
+   "hinweis": "на вокза́л – Akkusativ, denn wohin? Bei вокза́л steht на. Der Bahnhof in Petersburg heißt Moskauer Bahnhof, weil die Züge nach Moskau fahren."
+  },
+  {
+   "id": "most",
+   "ru": "мост",
+   "de": "die Brücke",
+   "genus": "m",
+   "hotspot": "hs-most",
+   "satz": "Мы стои́м на мосту́.",
+   "satz_de": "Wir stehen auf der Brücke.",
+   "hinweis": "на мосту́ – Präpositiv mit der Endung -у́, denn wo? Ebenso: в саду́, на берегу́."
+  },
+  {
+   "id": "kon",
+   "ru": "конь",
+   "de": "das Pferd, das Ross",
+   "genus": "m",
+   "hotspot": "hs-kon",
+   "satz": "На мосту́ четы́ре коня́.",
+   "satz_de": "Auf der Brücke sind vier Pferde.",
+   "hinweis": "четы́ре коня́ – nach 2, 3, 4 steht der Genitiv Einzahl. Конь ist das edle Pferd; im Alltag sagt man ло́шадь."
+  },
+  {
+   "id": "kanal",
+   "ru": "кана́л",
+   "de": "der Kanal",
+   "genus": "m",
+   "hotspot": "hs-kanal",
+   "satz": "Кана́л Грибое́дова у́зкий.",
+   "satz_de": "Der Gribojedow-Kanal ist schmal.",
+   "hinweis": "кана́л Грибое́дова – Genitiv, denn wessen Kanal? Er ist nach dem Dichter Gribojedow benannt."
+  },
+  {
+   "id": "reka",
+   "ru": "река́",
+   "de": "der Fluss",
+   "genus": "f",
+   "hotspot": "hs-reka",
+   "satz": "Фонта́нка – река́.",
+   "satz_de": "Die Fontanka ist ein Fluss.",
+   "hinweis": "Mehrzahl: ре́ки – die Betonung wandert."
+  },
+  {
+   "id": "sobor",
+   "ru": "собо́р",
+   "de": "die Kathedrale",
+   "genus": "m",
+   "hotspot": "hs-sobor",
+   "satz": "Пе́ред собо́ром стои́т па́мятник.",
+   "satz_de": "Vor der Kathedrale steht ein Denkmal.",
+   "hinweis": "пе́ред собо́ром – Instrumental, denn пе́ред (vor, wo?) verlangt ihn. Es ist die Kasaner Kathedrale: Каза́нский собо́р."
+  },
+  {
+   "id": "kolonna",
+   "ru": "коло́нна",
+   "de": "die Säule",
+   "genus": "f",
+   "hotspot": "hs-kolonna",
+   "satz": "У собо́ра мно́го коло́нн.",
+   "satz_de": "Die Kathedrale hat viele Säulen.",
+   "hinweis": "мно́го коло́нн – Genitiv Mehrzahl nach мно́го; die Endung fällt weg."
+  },
+  {
+   "id": "kupol",
+   "ru": "ку́пол",
+   "de": "die Kuppel",
+   "genus": "m",
+   "hotspot": "hs-kupol",
+   "satz": "Ку́пол собо́ра высо́кий.",
+   "satz_de": "Die Kuppel der Kathedrale ist hoch.",
+   "hinweis": "собо́ра – Genitiv, denn wessen Kuppel?"
+  },
+  {
+   "id": "pamyatnik",
+   "ru": "па́мятник",
+   "de": "das Denkmal",
+   "genus": "m",
+   "hotspot": "hs-pamyatnik",
+   "satz": "Э́то па́мятник Куту́зову.",
+   "satz_de": "Das ist das Denkmal für Kutusow.",
+   "hinweis": "Куту́зову – Dativ, denn für wen? Ein Denkmal „für jemanden“ steht im Russischen im Dativ."
+  },
+  {
+   "id": "dom_knigi",
+   "ru": "Дом кни́ги",
+   "de": "das Haus des Buches (Singer-Haus)",
+   "genus": "m",
+   "hotspot": "hs-dom_knigi",
+   "satz": "Э́то знамени́тый Дом кни́ги.",
+   "satz_de": "Das ist das berühmte Haus des Buches.",
+   "hinweis": "кни́ги – Genitiv, denn wessen Haus? Die Petersburger nennen es auch дом Зи́нгера."
+  },
+  {
+   "id": "shar",
+   "ru": "шар",
+   "de": "die Kugel",
+   "genus": "m",
+   "hotspot": "hs-shar",
+   "satz": "На кры́ше стекля́нный шар.",
+   "satz_de": "Auf dem Dach ist eine Glaskugel.",
+   "hinweis": "на кры́ше – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "dvor",
+   "ru": "Гости́ный двор",
+   "de": "das Gostiny Dwor (Kaufhaus)",
+   "genus": "m",
+   "hotspot": "hs-dvor",
+   "satz": "Мы идём в Гости́ный двор.",
+   "satz_de": "Wir gehen ins Gostiny Dwor.",
+   "hinweis": "в Гости́ный двор – Akkusativ, denn wohin? Wörtlich: Hof der Kaufleute (гость hieß einst Fernhändler)."
+  },
+  {
+   "id": "kafe",
+   "ru": "кафе́",
+   "de": "das Café",
+   "genus": "n",
+   "hotspot": "hs-kafe",
+   "satz": "Мы сиди́м в кафе́.",
+   "satz_de": "Wir sitzen im Café.",
+   "hinweis": "кафе́ ist sächlich und wird nie verändert: в кафе́, из кафе́."
+  },
+  {
+   "id": "admiralteystvo",
+   "ru": "Адмиралте́йство",
+   "de": "die Admiralität",
+   "genus": "n",
+   "hotspot": "hs-admiralteystvo",
+   "satz": "Проспе́кт идёт до Адмиралте́йства.",
+   "satz_de": "Der Prospekt führt bis zur Admiralität.",
+   "hinweis": "до Адмиралте́йства – Genitiv, denn до (bis) verlangt ihn. Endung -о → -а."
+  },
+  {
+   "id": "shpil",
+   "ru": "шпиль",
+   "de": "die Turmspitze",
+   "genus": "m",
+   "hotspot": "hs-shpil",
+   "satz": "Золото́й шпиль ви́дно издалека́.",
+   "satz_de": "Die goldene Spitze sieht man von Weitem.",
+   "hinweis": "шпиль ist männlich, obwohl es auf -ь endet. ви́дно = man sieht."
+  },
+  {
+   "id": "korablik",
+   "ru": "кора́блик",
+   "de": "das Schiffchen",
+   "genus": "m",
+   "hotspot": "hs-korablik",
+   "satz": "На шпи́ле кора́блик.",
+   "satz_de": "Auf der Spitze ist ein Schiffchen.",
+   "hinweis": "кора́блик ist die Verkleinerung von кора́бль (Schiff). Es ist ein Wahrzeichen der Stadt."
+  },
+  {
+   "id": "fonar",
+   "ru": "фона́рь",
+   "de": "die Laterne",
+   "genus": "m",
+   "hotspot": "hs-fonar",
+   "satz": "Фона́рь гори́т.",
+   "satz_de": "Die Laterne brennt.",
+   "hinweis": "фона́рь ist männlich: два фонаря́. In den weißen Nächten braucht man sie kaum."
+  },
+  {
+   "id": "trolleybus",
+   "ru": "тролле́йбус",
+   "de": "der Obus",
+   "genus": "m",
+   "hotspot": "hs-trolleybus",
+   "satz": "Мы е́дем на тролле́йбусе.",
+   "satz_de": "Wir fahren mit dem Obus.",
+   "hinweis": "на тролле́йбусе – на + Präpositiv, denn womit fahren? Man sagt auch тролле́йбусом (Instrumental)."
+  },
+  {
+   "id": "perekhod",
+   "ru": "перехо́д",
+   "de": "der Zebrastreifen, Übergang",
+   "genus": "m",
+   "hotspot": "hs-perekhod",
+   "satz": "Перехо́д там.",
+   "satz_de": "Der Übergang ist dort.",
+   "hinweis": "перейти́ у́лицу по перехо́ду – по + Dativ: über den Übergang gehen."
+  },
+  {
+   "id": "metro",
+   "ru": "метро́",
+   "de": "die Metro",
+   "genus": "n",
+   "hotspot": "hs-metro",
+   "satz": "Где вход в метро́?",
+   "satz_de": "Wo ist der Eingang zur Metro?",
+   "hinweis": "метро́ ist sächlich und unveränderlich: на метро́ – mit der Metro."
+  },
+  {
+   "id": "kater",
+   "ru": "ка́тер",
+   "de": "das Ausflugsboot",
+   "genus": "m",
+   "hotspot": "hs-kater",
+   "satz": "Ка́тер плывёт по Фонта́нке.",
+   "satz_de": "Das Boot fährt auf der Fontanka.",
+   "hinweis": "по Фонта́нке – по + Dativ, denn die Fontanka entlang. плыть – schwimmen, mit dem Schiff fahren."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "dom",
+   "ru": "дом",
+   "de": "das Haus",
+   "genus": "m",
+   "satz": "Дом ста́рый и краси́вый.",
+   "satz_de": "Das Haus ist alt und schön.",
+   "hinweis": "Mehrzahl: дома́ – mit betontem -а́."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "В окне́ гори́т свет.",
+   "satz_de": "Im Fenster brennt Licht.",
+   "hinweis": "в окне́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Дверь откры́та.",
+   "satz_de": "Die Tür ist offen.",
+   "hinweis": "дверь ist weiblich: откры́та."
+  },
+  {
+   "id": "krysha",
+   "ru": "кры́ша",
+   "de": "das Dach",
+   "genus": "f",
+   "satz": "Кры́ша се́рая.",
+   "satz_de": "Das Dach ist grau.",
+   "hinweis": "на кры́ше – auf dem Dach."
+  },
+  {
+   "id": "bashnya",
+   "ru": "ба́шня",
+   "de": "der Turm",
+   "genus": "f",
+   "satz": "На ба́шне часы́.",
+   "satz_de": "Am Turm ist eine Uhr.",
+   "hinweis": "на ба́шне – Präpositiv, Endung -я → -е."
+  },
+  {
+   "id": "vitrina",
+   "ru": "витри́на",
+   "de": "das Schaufenster",
+   "genus": "f",
+   "satz": "В витри́не кни́ги.",
+   "satz_de": "Im Schaufenster sind Bücher.",
+   "hinweis": "в витри́не – Präpositiv, denn wo?"
+  },
+  {
+   "id": "vyveska",
+   "ru": "вы́веска",
+   "de": "das Ladenschild",
+   "genus": "f",
+   "satz": "Я чита́ю вы́веску.",
+   "satz_de": "Ich lese das Schild.",
+   "hinweis": "вы́веску – Akkusativ, denn was? Endung -а → -у."
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "satz": "Часы́ на вокза́ле спеша́т.",
+   "satz_de": "Die Uhr am Bahnhof geht vor.",
+   "hinweis": "часы́ gibt es nur in der Mehrzahl: спеша́т."
+  },
+  {
+   "id": "krest",
+   "ru": "крест",
+   "de": "das Kreuz",
+   "genus": "m",
+   "satz": "На ку́поле крест.",
+   "satz_de": "Auf der Kuppel ist ein Kreuz.",
+   "hinweis": "на ку́поле – Präpositiv, denn wo?"
+  },
+  {
+   "id": "postament",
+   "ru": "постаме́нт",
+   "de": "der Sockel",
+   "genus": "m",
+   "satz": "Конь стои́т на постаме́нте.",
+   "satz_de": "Das Pferd steht auf dem Sockel.",
+   "hinweis": "на постаме́нте – Präpositiv."
+  },
+  {
+   "id": "yunosha",
+   "ru": "ю́ноша",
+   "de": "der junge Mann (Figur)",
+   "genus": "m",
+   "satz": "Ю́ноша де́ржит коня́.",
+   "satz_de": "Der junge Mann hält das Pferd.",
+   "hinweis": "ю́ноша ist männlich, obwohl es auf -а endet. коня́ – Akkusativ wie Genitiv, denn ein Lebewesen."
+  },
+  {
+   "id": "stolik",
+   "ru": "сто́лик",
+   "de": "das Tischchen",
+   "genus": "m",
+   "satz": "Сто́лик свобо́ден.",
+   "satz_de": "Das Tischchen ist frei.",
+   "hinweis": "Verkleinerung von стол; im Café sagt man сто́лик."
+  },
+  {
+   "id": "stul",
+   "ru": "стул",
+   "de": "der Stuhl",
+   "genus": "m",
+   "satz": "Мо́жно взять э́тот стул?",
+   "satz_de": "Darf ich diesen Stuhl nehmen?",
+   "hinweis": "Mehrzahl: сту́лья."
+  },
+  {
+   "id": "chashka",
+   "ru": "ча́шка",
+   "de": "die Tasse",
+   "genus": "f",
+   "satz": "Ча́шка ча́я, пожа́луйста.",
+   "satz_de": "Eine Tasse Tee, bitte.",
+   "hinweis": "ча́я – Genitiv, denn eine Tasse wovon?"
+  },
+  {
+   "id": "perila",
+   "ru": "пери́ла",
+   "de": "das Geländer",
+   "genus": "pl",
+   "satz": "Не сади́тесь на пери́ла!",
+   "satz_de": "Setzt euch nicht auf das Geländer!",
+   "hinweis": "пери́ла gibt es nur in der Mehrzahl."
+  },
+  {
+   "id": "naberezhnaya",
+   "ru": "на́бережная",
+   "de": "die Uferstraße, der Kai",
+   "genus": "f",
+   "satz": "Мы гуля́ем по на́бережной.",
+   "satz_de": "Wir spazieren am Ufer entlang.",
+   "hinweis": "по на́бережной – по + Dativ. на́бережная wird wie ein Adjektiv gebeugt."
+  },
+  {
+   "id": "trotuar",
+   "ru": "тротуа́р",
+   "de": "der Gehweg",
+   "genus": "m",
+   "satz": "Иди́ по тротуа́ру!",
+   "satz_de": "Geh auf dem Gehweg!",
+   "hinweis": "по тротуа́ру – по + Dativ, denn entlang."
+  },
+  {
+   "id": "doroga",
+   "ru": "доро́га",
+   "de": "die Fahrbahn, der Weg",
+   "genus": "f",
+   "satz": "Осторо́жно на доро́ге!",
+   "satz_de": "Vorsicht auf der Straße!",
+   "hinweis": "на доро́ге – Präpositiv."
+  },
+  {
+   "id": "mashina",
+   "ru": "маши́на",
+   "de": "das Auto",
+   "genus": "f",
+   "satz": "Маши́на кра́сная.",
+   "satz_de": "Das Auto ist rot.",
+   "hinweis": "на маши́не – mit dem Auto."
+  },
+  {
+   "id": "koleso",
+   "ru": "колесо́",
+   "de": "das Rad",
+   "genus": "n",
+   "satz": "У тролле́йбуса шесть колёс.",
+   "satz_de": "Der Obus hat sechs Räder.",
+   "hinweis": "шесть колёс – nach 5 und mehr Genitiv Mehrzahl."
+  },
+  {
+   "id": "svetofor",
+   "ru": "светофо́р",
+   "de": "die Ampel",
+   "genus": "m",
+   "satz": "Светофо́р зелёный.",
+   "satz_de": "Die Ampel ist grün.",
+   "hinweis": "на зелёный свет – bei Grün."
+  },
+  {
+   "id": "velosiped",
+   "ru": "велосипе́д",
+   "de": "das Fahrrad",
+   "genus": "m",
+   "satz": "Велосипе́д стои́т у стены́.",
+   "satz_de": "Das Fahrrad steht an der Wand.",
+   "hinweis": "у стены́ – Genitiv, denn у verlangt ihn."
+  },
+  {
+   "id": "skameyka",
+   "ru": "скаме́йка",
+   "de": "die Bank",
+   "genus": "f",
+   "satz": "Дава́йте посиди́м на скаме́йке.",
+   "satz_de": "Setzen wir uns ein bisschen auf die Bank.",
+   "hinweis": "на скаме́йке – Präpositiv."
+  },
+  {
+   "id": "urna",
+   "ru": "у́рна",
+   "de": "der Abfalleimer",
+   "genus": "f",
+   "satz": "Брось биле́т в у́рну.",
+   "satz_de": "Wirf die Karte in den Abfalleimer.",
+   "hinweis": "в у́рну – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "kiosk",
+   "ru": "кио́ск",
+   "de": "der Kiosk",
+   "genus": "m",
+   "satz": "В кио́ске продаю́т моро́женое.",
+   "satz_de": "Am Kiosk verkauft man Eis.",
+   "hinweis": "в кио́ске – Präpositiv."
+  },
+  {
+   "id": "morozhenoe",
+   "ru": "моро́женое",
+   "de": "das Speiseeis",
+   "genus": "n",
+   "satz": "Два моро́женых, пожа́луйста.",
+   "satz_de": "Zwei Eis, bitte.",
+   "hinweis": "моро́женое wird wie ein Adjektiv gebeugt. Russen essen Eis auch im Winter."
+  },
+  {
+   "id": "ostanovka",
+   "ru": "остано́вка",
+   "de": "die Haltestelle",
+   "genus": "f",
+   "satz": "Мы ждём на остано́вке.",
+   "satz_de": "Wir warten an der Haltestelle.",
+   "hinweis": "на остано́вке – Präpositiv."
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка",
+   "de": "das Hinweisschild",
+   "genus": "f",
+   "satz": "На табли́чке: Ани́чков мост.",
+   "satz_de": "Auf dem Schild steht: Anitschkow-Brücke.",
+   "hinweis": "на табли́чке – Präpositiv."
+  },
+  {
+   "id": "karta",
+   "ru": "ка́рта",
+   "de": "der Stadtplan",
+   "genus": "f",
+   "satz": "Посмотри́ на ка́рту.",
+   "satz_de": "Schau auf den Plan.",
+   "hinweis": "на ка́рту – Akkusativ, denn wohin schaut man?"
+  },
+  {
+   "id": "ukazatel",
+   "ru": "указа́тель",
+   "de": "der Wegweiser",
+   "genus": "m",
+   "satz": "Указа́тель пока́зывает, куда́ идти́.",
+   "satz_de": "Der Wegweiser zeigt, wohin man gehen muss.",
+   "hinweis": "указа́тель ist männlich; куда́ – wohin."
+  },
+  {
+   "id": "kassa",
+   "ru": "ка́сса",
+   "de": "die Kasse",
+   "genus": "f",
+   "satz": "Биле́ты на ка́тер – в ка́ссе.",
+   "satz_de": "Karten für das Boot gibt es an der Kasse.",
+   "hinweis": "в ка́ссе – Präpositiv."
+  },
+  {
+   "id": "chemodan",
+   "ru": "чемода́н",
+   "de": "der Koffer",
+   "genus": "m",
+   "satz": "Мой чемода́н тяжёлый.",
+   "satz_de": "Mein Koffer ist schwer.",
+   "hinweis": "Mehrzahl: чемода́ны."
+  },
+  {
+   "id": "yashchik",
+   "ru": "почто́вый я́щик",
+   "de": "der Briefkasten",
+   "genus": "m",
+   "satz": "Брось откры́тку в почто́вый я́щик.",
+   "satz_de": "Wirf die Postkarte in den Briefkasten.",
+   "hinweis": "в я́щик – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "tsvety",
+   "ru": "цветы́",
+   "de": "die Blumen",
+   "genus": "pl",
+   "satz": "Ско́лько стоя́т цветы́?",
+   "satz_de": "Was kosten die Blumen?",
+   "hinweis": "Einzahl: цвето́к."
+  },
+  {
+   "id": "derevo",
+   "ru": "де́рево",
+   "de": "der Baum",
+   "genus": "n",
+   "satz": "Де́рево в ка́дке.",
+   "satz_de": "Ein Baum im Kübel.",
+   "hinweis": "Mehrzahl: дере́вья."
+  },
+  {
+   "id": "golub",
+   "ru": "го́лубь",
+   "de": "die Taube",
+   "genus": "m",
+   "satz": "Го́лубь ест хлеб.",
+   "satz_de": "Die Taube frisst Brot.",
+   "hinweis": "го́лубь ist männlich."
+  },
+  {
+   "id": "flag",
+   "ru": "флаг",
+   "de": "die Fahne",
+   "genus": "m",
+   "satz": "На ба́шне флаг.",
+   "satz_de": "Am Turm ist eine Fahne.",
+   "hinweis": "на ба́шне – Präpositiv."
+  },
+  {
+   "id": "balkon",
+   "ru": "балко́н",
+   "de": "der Balkon",
+   "genus": "m",
+   "satz": "На балко́не никого́ нет.",
+   "satz_de": "Auf dem Balkon ist niemand.",
+   "hinweis": "никого́ нет – Genitiv bei Verneinung."
+  },
+  {
+   "id": "nebo",
+   "ru": "не́бо",
+   "de": "der Himmel",
+   "genus": "n",
+   "satz": "Но́чью не́бо све́тлое.",
+   "satz_de": "In der Nacht ist der Himmel hell.",
+   "hinweis": "но́чью – in der Nacht (Instrumental)."
+  },
+  {
+   "id": "gid",
+   "ru": "экскурсово́д",
+   "de": "die Stadtführerin",
+   "genus": "m",
+   "satz": "Экскурсово́д расска́зывает о го́роде.",
+   "satz_de": "Die Stadtführerin erzählt von der Stadt.",
+   "hinweis": "о го́роде – о + Präpositiv, denn worüber? экскурсово́д ist auch für Frauen männlich."
+  },
+  {
+   "id": "prohozhiy",
+   "ru": "прохо́жий",
+   "de": "der Passant",
+   "genus": "m",
+   "satz": "Спроси́ прохо́жего.",
+   "satz_de": "Frag einen Passanten.",
+   "hinweis": "прохо́жего – Akkusativ wie Genitiv, denn ein Mensch."
+  },
+  {
+   "id": "prodavets",
+   "ru": "продавщи́ца",
+   "de": "die Verkäuferin",
+   "genus": "f",
+   "satz": "Продавщи́ца даёт моро́женое.",
+   "satz_de": "Die Verkäuferin reicht das Eis.",
+   "hinweis": "Männlich: продаве́ц."
+  }
+ ],
+ "raum": {
+  "start": {
+   "x": 65.5,
+   "z": -15.0,
+   "dreh": 1.5707963267948966,
+   "neig": 0.06
+  },
+  "boden": "doroga",
+  "himmel": "weit",
+  "himmelArt": "weisse_nacht",
+  "helligkeit": 1.5,
+  "raster": 3.6,
+  "boeden": [
+   [
+    "trotuar",
+    -2,
+    -32,
+    78,
+    -23
+   ],
+   [
+    "trotuar",
+    -2,
+    -9,
+    78,
+    1
+   ]
+  ],
+  "grenzen": [
+   5.6,
+   -26.5,
+   71.5,
+   -5.5
+  ],
+  "orte": [
+   {
+    "x": 65.5,
+    "z": -15.0,
+    "dreh": 1.5707963267948966,
+    "neig": 0.06,
+    "ru": "Не́вский проспе́кт",
+    "de": "ganze Straße"
+   },
+   {
+    "x": 60.0,
+    "z": -16.0,
+    "dreh": -1.5707963267948966,
+    "neig": 0.14,
+    "ru": "Вокза́л",
+    "de": "Moskauer Bahnhof"
+   },
+   {
+    "x": 64.0,
+    "z": -16.0,
+    "dreh": 1.25,
+    "neig": 0.05,
+    "ru": "Ани́чков мост",
+    "de": "Brücke mit den Pferden"
+   },
+   {
+    "x": 40.0,
+    "z": -17.0,
+    "dreh": 3.141592653589793,
+    "neig": 0.12,
+    "ru": "Гости́ный двор",
+    "de": "Arkaden, Metro"
+   },
+   {
+    "x": 21.0,
+    "z": -13.0,
+    "dreh": 0.0,
+    "neig": 0.3,
+    "ru": "Дом кни́ги",
+    "de": "Singer-Haus"
+   },
+   {
+    "x": 16.5,
+    "z": -17.0,
+    "dreh": 3.141592653589793,
+    "neig": 0.22,
+    "ru": "Каза́нский собо́р",
+    "de": "Säulen und Kuppel"
+   },
+   {
+    "x": 9.5,
+    "z": -20.5,
+    "dreh": 0.0,
+    "neig": 0.04,
+    "ru": "Кафе́",
+    "de": "Literaturcafé"
+   },
+   {
+    "x": 20.0,
+    "z": -16.0,
+    "dreh": 1.5707963267948966,
+    "neig": 0.3,
+    "ru": "Адмиралте́йство",
+    "de": "goldene Spitze"
+   },
+   {
+    "x": 57.0,
+    "z": -11.6,
+    "dreh": 3.141592653589793,
+    "neig": 0.04,
+    "ru": "Указа́тель",
+    "de": "Wohin weiter?"
+   }
+  ],
+  "spiegel": [
+   38.0,
+   2.0,
+   -16.0
+  ],
+  "ansicht": {
+   "kanal": {
+    "x": 27.5,
+    "z": -26.4,
+    "auf": {
+     "x": 27.5,
+     "y": -0.7,
+     "z": -29.0
+    }
+   },
+   "reka": {
+    "x": 53.7,
+    "z": -26.4,
+    "auf": {
+     "x": 54.0,
+     "y": -0.7,
+     "z": -28.8
+    }
+   },
+   "kater": {
+    "x": 59.3,
+    "z": -26.4,
+    "auf": {
+     "x": 56.8,
+     "y": 0.2,
+     "z": -29.3
+    }
+   },
+   "naberezhnaya": {
+    "x": 26.2,
+    "z": -26.4,
+    "auf": {
+     "x": 25.0,
+     "y": 0.1,
+     "z": -28.0
+    }
+   },
+   "prospekt": {
+    "x": 67.5,
+    "z": -13.6,
+    "auf": {
+     "x": 67.5,
+     "y": 1.6,
+     "z": -9.3
+    }
+   },
+   "vokzal": {
+    "x": 61.0,
+    "z": -16.0,
+    "auf": {
+     "x": 73.0,
+     "y": 3.5,
+     "z": -16.0
+    }
+   },
+   "admiralteystvo": {
+    "x": 19.0,
+    "z": -16.0,
+    "auf": {
+     "x": 3.0,
+     "y": 5.0,
+     "z": -16.0
+    }
+   },
+   "trolleybus": {
+    "x": 36.0,
+    "z": -11.0,
+    "auf": {
+     "x": 35.7,
+     "y": 2.4,
+     "z": -20.4
+    }
+   },
+   "kolonna": {
+    "x": 16.5,
+    "z": -18.0,
+    "auf": {
+     "x": 16.5,
+     "y": 2.8,
+     "z": -4.5
+    }
+   }
+  },
+  "figuren": {
+   "gid": {
+    "name": "Со́фья Алексе́евна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#7a4a2a",
+    "oben": "#2f5f8f",
+    "hose": "#3a3a46",
+    "wort": "gid",
+    "x": 62.0,
+    "z": -11.5,
+    "ry": 1.5707963267948966
+   },
+   "prohozhiy": {
+    "name": "Пётр Ива́нович",
+    "stimme": "maennlich",
+    "haar": "#c9c4bc",
+    "oben": "#6a6a52",
+    "hose": "#3f3a34",
+    "x": 24.0,
+    "z": -7.6,
+    "ry": 3.141592653589793
+   },
+   "prodavets": {
+    "name": "Ни́на",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#b88a4a",
+    "oben": "#e8b7c2",
+    "hose": "#4a5f68",
+    "x": 34.3,
+    "z": -26.15,
+    "ry": 0.0
+   },
+   "andrey": {
+    "name": "Андре́й",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#7d93ab",
+    "hose": "#3a3f4a",
+    "x": 60.0,
+    "z": -14.0,
+    "ry": 1.5707963267948966,
+    "weg": true
+   },
+   "mama": {
+    "name": "Ве́ра",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#6b4226",
+    "oben": "#d9a7a0",
+    "hose": "#4a4f66",
+    "x": 60.0,
+    "z": -16.0,
+    "ry": 1.5707963267948966,
+    "weg": true
+   },
+   "masha": {
+    "name": "Ма́ша",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a5a30",
+    "oben": "#d8a23f",
+    "hose": "#4f6f8f",
+    "gross": 0.78,
+    "x": 60.0,
+    "z": -15.0,
+    "ry": 1.5707963267948966,
+    "weg": true
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "priyezd",
+   "ru": "Прие́хали!",
+   "de": "Angekommen!",
+   "zeichen": "🚆",
+   "thema": "Ankunft und nach dem Weg fragen",
+   "quellen": [
+    [
+     "ru.wikipedia.org: Невский проспект",
+     "https://ru.wikipedia.org/wiki/Невский_проспект"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "У́тром по́езд из Москвы́ пришёл в Петербу́рг.",
+     "de": "Am Morgen ist der Zug aus Moskau in Petersburg angekommen.",
+     "ort": {
+      "x": 60.0,
+      "z": -16.0,
+      "auf": {
+       "x": 72.0,
+       "y": 5.0,
+       "z": -16.0
+      }
+     }
+    },
+    {
+     "ru": "Андре́й, Ве́ра и Ма́ша выхо́дят из вокза́ла.",
+     "de": "Andrej, Vera und Mascha kommen aus dem Bahnhof.",
+     "figuren": {
+      "andrey": {
+       "x": 59.6,
+       "z": -12.6,
+       "ry": -1.5707963267948966,
+       "weg": false
+      },
+      "mama": {
+       "x": 59.6,
+       "z": -14.0,
+       "ry": -1.5707963267948966,
+       "weg": false
+      },
+      "masha": {
+       "x": 59.6,
+       "z": -15.2,
+       "ry": -1.5707963267948966,
+       "weg": false
+      },
+      "gid": {
+       "x": 58.8,
+       "z": -11.2,
+       "ry": -2.0
+      }
+     },
+     "ort": {
+      "x": 55.0,
+      "z": -14.0,
+      "auf": {
+       "x": 62.0,
+       "y": 1.3,
+       "z": -13.6
+      }
+     }
+    },
+    {
+     "ru": "Извини́те, где Не́вский проспе́кт?",
+     "de": "Entschuldigen Sie, wo ist der Newski-Prospekt?",
+     "wer": "andrey",
+     "ort": {
+      "x": 55.0,
+      "z": -14.0,
+      "auf": {
+       "x": 62.0,
+       "y": 1.3,
+       "z": -13.6
+      }
+     }
+    },
+    {
+     "ru": "Вы уже́ на нём! Э́то и есть Не́вский.",
+     "de": "Sie sind schon drauf! Das ist der Newski.",
+     "wer": "gid",
+     "ort": {
+      "x": 55.0,
+      "z": -14.0,
+      "auf": {
+       "x": 62.0,
+       "y": 1.3,
+       "z": -13.6
+      }
+     }
+    },
+    {
+     "ru": "Как пройти́ к Эрмита́жу?",
+     "de": "Wie kommt man zur Eremitage?",
+     "wer": "mama",
+     "ort": {
+      "x": 55.0,
+      "z": -14.0,
+      "auf": {
+       "x": 62.0,
+       "y": 1.3,
+       "z": -13.6
+      }
+     }
+    },
+    {
+     "ru": "Иди́те пря́мо, до Адмиралте́йства.",
+     "de": "Gehen Sie geradeaus bis zur Admiralität.",
+     "wer": "gid",
+     "ort": {
+      "x": 48.0,
+      "z": -16.0,
+      "auf": {
+       "x": 2.0,
+       "y": 7.0,
+       "z": -16.0
+      }
+     }
+    },
+    {
+     "ru": "Пото́м поверни́те напра́во.",
+     "de": "Dann biegen Sie rechts ab.",
+     "wer": "gid",
+     "ort": {
+      "x": 18.0,
+      "z": -16.0,
+      "auf": {
+       "x": 2.0,
+       "y": 7.0,
+       "z": -16.0
+      }
+     }
+    },
+    {
+     "ru": "Э́то далеко́?",
+     "de": "Ist das weit?",
+     "wer": "masha",
+     "ort": {
+      "x": 55.0,
+      "z": -14.0,
+      "auf": {
+       "x": 62.0,
+       "y": 1.3,
+       "z": -13.6
+      }
+     }
+    },
+    {
+     "ru": "Четы́ре киломе́тра. Мо́жно на тролле́йбусе.",
+     "de": "Vier Kilometer. Man kann mit dem Obus fahren.",
+     "wer": "gid",
+     "ort": {
+      "x": 43.0,
+      "z": -14.0,
+      "auf": {
+       "x": 36.0,
+       "y": 1.6,
+       "z": -20.4
+      }
+     }
+    },
+    {
+     "ru": "Нет, мы пойдём пешко́м!",
+     "de": "Nein, wir gehen zu Fuß!",
+     "wer": "masha",
+     "ort": {
+      "x": 55.0,
+      "z": -14.0,
+      "auf": {
+       "x": 62.0,
+       "y": 1.3,
+       "z": -13.6
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Отку́да прие́хал по́езд?",
+     "de": "Woher ist der Zug gekommen?",
+     "richtig": {
+      "ru": "Из Москвы́.",
+      "de": "Aus Moskau."
+     },
+     "falsch": [
+      {
+       "ru": "Из Казани́.",
+       "de": "Aus Kasan.",
+       "hinweis": "Der erste Satz nennt die Stadt."
+      },
+      {
+       "ru": "Из Петербу́рга.",
+       "de": "Aus Petersburg.",
+       "hinweis": "Dorthin ist der Zug gefahren."
+      }
+     ]
+    },
+    {
+     "ru": "Куда́ хо́чет ма́ма?",
+     "de": "Wohin möchte Mama?",
+     "richtig": {
+      "ru": "В Эрмита́ж.",
+      "de": "In die Eremitage."
+     },
+     "falsch": [
+      {
+       "ru": "В метро́.",
+       "de": "In die Metro.",
+       "hinweis": "Sie fragt nach einem Museum."
+      },
+      {
+       "ru": "В кафе́.",
+       "de": "Ins Café.",
+       "hinweis": "Davon ist keine Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Где поверну́ть напра́во?",
+     "de": "Wo biegt man rechts ab?",
+     "richtig": {
+      "ru": "У Адмиралте́йства.",
+      "de": "Bei der Admiralität."
+     },
+     "falsch": [
+      {
+       "ru": "У вокза́ла.",
+       "de": "Beim Bahnhof.",
+       "hinweis": "Dort beginnt der Weg erst."
+      },
+      {
+       "ru": "На мосту́.",
+       "de": "Auf der Brücke.",
+       "hinweis": "Die Stadtführerin nennt ein anderes Ziel."
+      }
+     ]
+    },
+    {
+     "ru": "Как пойду́т го́сти?",
+     "de": "Wie machen sich die Gäste auf den Weg?",
+     "richtig": {
+      "ru": "Пешко́м.",
+      "de": "Zu Fuß."
+     },
+     "falsch": [
+      {
+       "ru": "На тролле́йбусе.",
+       "de": "Mit dem Obus.",
+       "hinweis": "Das schlägt die Stadtführerin nur vor."
+      },
+      {
+       "ru": "На ка́тере.",
+       "de": "Mit dem Boot.",
+       "hinweis": "Von einem Boot spricht niemand."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    4,
+    6,
+    10
+   ]
+  },
+  {
+   "id": "pyotr",
+   "ru": "Го́род Петра́",
+   "de": "Die Stadt Peters",
+   "zeichen": "⚓",
+   "thema": "Peter gründet die Stadt",
+   "quellen": [
+    [
+     "ru.wikipedia.org: Петропавловская крепость",
+     "https://ru.wikipedia.org/wiki/Петропавловская_крепость"
+    ],
+    [
+     "ru.wikipedia.org: Санкт-Петербург",
+     "https://ru.wikipedia.org/wiki/Санкт-Петербург"
+    ],
+    [
+     "ru.wikipedia.org: Невский проспект",
+     "https://ru.wikipedia.org/wiki/Невский_проспект"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Четы́реста лет наза́д э́того го́рода не́ было.",
+     "de": "Vor vierhundert Jahren gab es diese Stadt noch nicht.",
+     "wer": "gid",
+     "figuren": {
+      "gid": {
+       "x": 20.0,
+       "z": -13.0,
+       "ry": 1.5707963267948966
+      },
+      "masha": {
+       "x": 20.0,
+       "z": -15.0,
+       "ry": 1.5707963267948966,
+       "weg": false
+      }
+     },
+     "ort": {
+      "x": 25.0,
+      "z": -14.0,
+      "auf": {
+       "x": 20.0,
+       "y": 1.3,
+       "z": -14.0
+      }
+     }
+    },
+    {
+     "ru": "Царь Пётр Пе́рвый хоте́л го́род у мо́ря.",
+     "de": "Zar Peter der Erste wollte eine Stadt am Meer.",
+     "wer": "gid",
+     "ort": {
+      "x": 25.0,
+      "z": -14.0,
+      "auf": {
+       "x": 20.0,
+       "y": 1.3,
+       "z": -14.0
+      }
+     }
+    },
+    {
+     "ru": "В ты́сяча семьсо́т тре́тьем году́ он основа́л кре́пость.",
+     "de": "Im Jahr 1703 gründete er eine Festung.",
+     "wer": "gid",
+     "ort": {
+      "x": 25.0,
+      "z": -14.0,
+      "auf": {
+       "x": 20.0,
+       "y": 1.3,
+       "z": -14.0
+      }
+     }
+    },
+    {
+     "ru": "Так начался́ Санкт-Петербу́рг.",
+     "de": "So begann Sankt Petersburg.",
+     "wer": "gid",
+     "ort": {
+      "x": 24.0,
+      "z": -16.0,
+      "auf": {
+       "x": 2.0,
+       "y": 8.0,
+       "z": -16.0
+      }
+     }
+    },
+    {
+     "ru": "Пётр люби́л корабли́.",
+     "de": "Peter liebte Schiffe.",
+     "ort": {
+      "x": 14.0,
+      "z": -16.0,
+      "auf": {
+       "x": 2.0,
+       "y": 27.0,
+       "z": -16.0
+      }
+     }
+    },
+    {
+     "ru": "А на шпи́ле Адмиралте́йства – кора́блик.",
+     "de": "Und auf der Spitze der Admiralität ist ein Schiffchen.",
+     "ort": {
+      "x": 14.0,
+      "z": -16.0,
+      "auf": {
+       "x": 2.0,
+       "y": 27.0,
+       "z": -16.0
+      }
+     }
+    },
+    {
+     "ru": "Пото́м го́род стал столи́цей Росси́и.",
+     "de": "Dann wurde die Stadt die Hauptstadt Russlands.",
+     "wer": "gid",
+     "ort": {
+      "x": 25.0,
+      "z": -14.0,
+      "auf": {
+       "x": 20.0,
+       "y": 1.3,
+       "z": -14.0
+      }
+     }
+    },
+    {
+     "ru": "А кто тако́й Алекса́ндр Не́вский?",
+     "de": "Und wer ist Alexander Newski?",
+     "wer": "masha",
+     "ort": {
+      "x": 25.0,
+      "z": -14.0,
+      "auf": {
+       "x": 20.0,
+       "y": 1.2,
+       "z": -14.5
+      }
+     }
+    },
+    {
+     "ru": "Князь. Проспе́кт ведёт к его́ монастырю́.",
+     "de": "Ein Fürst. Der Prospekt führt zu seinem Kloster.",
+     "wer": "gid",
+     "ort": {
+      "x": 25.0,
+      "z": -14.0,
+      "auf": {
+       "x": 20.0,
+       "y": 1.3,
+       "z": -14.0
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что основа́л Пётр снача́ла?",
+     "de": "Was gründete Peter zuerst?",
+     "richtig": {
+      "ru": "Кре́пость.",
+      "de": "Eine Festung."
+     },
+     "falsch": [
+      {
+       "ru": "Вокза́л.",
+       "de": "Einen Bahnhof.",
+       "hinweis": "Züge gab es damals noch nicht."
+      },
+      {
+       "ru": "Кафе́.",
+       "de": "Ein Café.",
+       "hinweis": "Er brauchte Schutz am Meer."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ Пётр основа́л кре́пость?",
+     "de": "Wann gründete Peter die Festung?",
+     "richtig": {
+      "ru": "В ты́сяча семьсо́т тре́тьем году́.",
+      "de": "1703."
+     },
+     "falsch": [
+      {
+       "ru": "В ты́сяча восемьсо́т тре́тьем году́.",
+       "de": "1803.",
+       "hinweis": "Hör auf das Jahrhundert."
+      },
+      {
+       "ru": "В ты́сяча семьсо́т тридца́том году́.",
+       "de": "1730.",
+       "hinweis": "Die letzte Zahl ist eine andere."
+      }
+     ]
+    },
+    {
+     "ru": "Что на шпи́ле?",
+     "de": "Was ist auf der Spitze?",
+     "richtig": {
+      "ru": "Кора́блик.",
+      "de": "Ein Schiffchen."
+     },
+     "falsch": [
+      {
+       "ru": "Звезда́.",
+       "de": "Ein Stern.",
+       "hinweis": "Sterne sind in Moskau."
+      },
+      {
+       "ru": "Пету́х.",
+       "de": "Ein Hahn.",
+       "hinweis": "Peter liebte etwas anderes."
+      }
+     ]
+    },
+    {
+     "ru": "Куда́ ведёт проспе́кт?",
+     "de": "Wohin führt der Prospekt?",
+     "richtig": {
+      "ru": "К монастырю́.",
+      "de": "Zum Kloster."
+     },
+     "falsch": [
+      {
+       "ru": "К вокза́лу в Москве́.",
+       "de": "Zum Bahnhof in Moskau.",
+       "hinweis": "So weit reicht keine Straße der Stadt."
+      },
+      {
+       "ru": "К цирку́.",
+       "de": "Zum Zirkus.",
+       "hinweis": "Es geht um Alexander Newski."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    4,
+    7
+   ]
+  },
+  {
+   "id": "nochi",
+   "ru": "Бе́лые но́чи",
+   "de": "Weiße Nächte",
+   "zeichen": "🌅",
+   "thema": "Helle Nächte und hochgeklappte Brücken",
+   "quellen": [
+    [
+     "ru.wikipedia.org: Белые ночи",
+     "https://ru.wikipedia.org/wiki/Белые_ночи"
+    ],
+    [
+     "ru.wikipedia.org: Санкт-петербургский автобус",
+     "https://ru.wikipedia.org/wiki/Санкт-петербургский_автобус"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Уже́ по́лночь, а на у́лице светло́.",
+     "de": "Es ist schon Mitternacht, und draußen ist es hell.",
+     "wer": "mama",
+     "figuren": {
+      "andrey": {
+       "x": 45.0,
+       "z": -24.4,
+       "ry": 0,
+       "weg": false
+      },
+      "mama": {
+       "x": 46.6,
+       "z": -24.4,
+       "ry": 0,
+       "weg": false
+      },
+      "masha": {
+       "x": 45.8,
+       "z": -23.9,
+       "ry": 0,
+       "weg": false
+      },
+      "gid": {
+       "x": 43.6,
+       "z": -24.0,
+       "ry": 0.4
+      }
+     },
+     "ort": {
+      "x": 45.5,
+      "z": -18.5,
+      "auf": {
+       "x": 45.3,
+       "y": 1.4,
+       "z": -24.4
+      }
+     }
+    },
+    {
+     "ru": "Почему́ со́лнце не спит?",
+     "de": "Warum schläft die Sonne nicht?",
+     "wer": "masha",
+     "ort": {
+      "x": 45.5,
+      "z": -18.5,
+      "auf": {
+       "x": 45.3,
+       "y": 1.4,
+       "z": -24.4
+      }
+     }
+    },
+    {
+     "ru": "Петербу́рг стои́т далеко́ на се́вере.",
+     "de": "Petersburg liegt weit im Norden.",
+     "wer": "gid",
+     "ort": {
+      "x": 45.5,
+      "z": -18.5,
+      "auf": {
+       "x": 45.3,
+       "y": 1.4,
+       "z": -24.4
+      }
+     }
+    },
+    {
+     "ru": "Ле́том со́лнце захо́дит ненадо́лго.",
+     "de": "Im Sommer geht die Sonne nur kurz unter.",
+     "wer": "gid",
+     "ort": {
+      "x": 40.0,
+      "z": -14.0,
+      "auf": {
+       "x": 10.0,
+       "y": 14.0,
+       "z": -20.0
+      }
+     }
+    },
+    {
+     "ru": "Э́то бе́лые но́чи.",
+     "de": "Das sind die weißen Nächte.",
+     "wer": "gid",
+     "ort": {
+      "x": 40.0,
+      "z": -14.0,
+      "auf": {
+       "x": 10.0,
+       "y": 14.0,
+       "z": -20.0
+      }
+     }
+    },
+    {
+     "ru": "Но́чью на Неве́ разво́дят мосты́.",
+     "de": "Nachts werden auf der Newa die Brücken geöffnet.",
+     "wer": "gid",
+     "ort": {
+      "x": 45.5,
+      "z": -18.5,
+      "auf": {
+       "x": 45.3,
+       "y": 1.4,
+       "z": -24.4
+      }
+     }
+    },
+    {
+     "ru": "Тогда́ по реке́ плыву́т больши́е корабли́.",
+     "de": "Dann fahren große Schiffe auf dem Fluss.",
+     "ort": {
+      "x": 59.4,
+      "z": -26.3,
+      "auf": {
+       "x": 56.6,
+       "y": 0.0,
+       "z": -30.0
+      }
+     }
+    },
+    {
+     "ru": "А е́сли мы на друго́м берегу́?",
+     "de": "Und wenn wir am anderen Ufer sind?",
+     "wer": "andrey",
+     "ort": {
+      "x": 45.5,
+      "z": -18.5,
+      "auf": {
+       "x": 45.3,
+       "y": 1.4,
+       "z": -24.4
+      }
+     }
+    },
+    {
+     "ru": "Тогда́ на́до подожда́ть.",
+     "de": "Dann muss man warten.",
+     "wer": "gid",
+     "ort": {
+      "x": 45.5,
+      "z": -18.5,
+      "auf": {
+       "x": 45.3,
+       "y": 1.4,
+       "z": -24.4
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Когда́ быва́ют бе́лые но́чи?",
+     "de": "Wann gibt es weiße Nächte?",
+     "richtig": {
+      "ru": "Ле́том.",
+      "de": "Im Sommer."
+     },
+     "falsch": [
+      {
+       "ru": "Зимо́й.",
+       "de": "Im Winter.",
+       "hinweis": "Die Stadtführerin nennt die helle Jahreszeit."
+      },
+      {
+       "ru": "Весь год.",
+       "de": "Das ganze Jahr.",
+       "hinweis": "Sie nennt nur eine Jahreszeit."
+      }
+     ]
+    },
+    {
+     "ru": "Где стои́т Петербу́рг?",
+     "de": "Wo liegt Petersburg?",
+     "richtig": {
+      "ru": "На се́вере.",
+      "de": "Im Norden."
+     },
+     "falsch": [
+      {
+       "ru": "На ю́ге.",
+       "de": "Im Süden.",
+       "hinweis": "Im Süden sind die Nächte dunkel."
+      },
+      {
+       "ru": "В Сиби́ри.",
+       "de": "In Sibirien.",
+       "hinweis": "Die Stadt liegt am Meer im Westen Russlands."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лают с моста́ми но́чью?",
+     "de": "Was macht man nachts mit den Brücken?",
+     "richtig": {
+      "ru": "Их разво́дят.",
+      "de": "Man öffnet sie."
+     },
+     "falsch": [
+      {
+       "ru": "Их кра́сят.",
+       "de": "Man streicht sie.",
+       "hinweis": "Es geht darum, Schiffe durchzulassen."
+      },
+      {
+       "ru": "Их мо́ют.",
+       "de": "Man wäscht sie.",
+       "hinweis": "Die Schiffe müssen hindurch."
+      }
+     ]
+    },
+    {
+     "ru": "Что на́до де́лать на друго́м берегу́?",
+     "de": "Was muss man am anderen Ufer tun?",
+     "richtig": {
+      "ru": "Подожда́ть.",
+      "de": "Ein wenig warten."
+     },
+     "falsch": [
+      {
+       "ru": "Пры́гнуть.",
+       "de": "Springen.",
+       "hinweis": "Die Stadtführerin rät zur Geduld."
+      },
+      {
+       "ru": "Поплы́ть.",
+       "de": "Losschwimmen.",
+       "hinweis": "Niemand soll ins Wasser."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    5,
+    6,
+    9
+   ]
+  },
+  {
+   "id": "koni",
+   "ru": "Ко́ни Кло́дта",
+   "de": "Die Pferde von Klodt",
+   "zeichen": "🐎",
+   "thema": "Die Anitschkow-Brücke",
+   "quellen": [
+    [
+     "ru.wikipedia.org: Аничков мост",
+     "https://ru.wikipedia.org/wiki/Аничков_мост"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Ани́чков мост идёт че́рез Фонта́нку.",
+     "de": "Die Anitschkow-Brücke führt über die Fontanka.",
+     "figuren": {
+      "masha": {
+       "x": 56.6,
+       "z": -22.8,
+       "ry": 0,
+       "weg": false
+      },
+      "gid": {
+       "x": 58.4,
+       "z": -22.8,
+       "ry": -0.3
+      },
+      "andrey": {
+       "weg": true
+      },
+      "mama": {
+       "weg": true
+      }
+     },
+     "ort": {
+      "x": 56.5,
+      "z": -13.0,
+      "auf": {
+       "x": 56.5,
+       "y": 1.8,
+       "z": -26.0
+      }
+     }
+    },
+    {
+     "ru": "Здесь четы́ре бро́нзовых коня́.",
+     "de": "Hier sind vier bronzene Pferde.",
+     "wer": "gid",
+     "ort": {
+      "x": 66.0,
+      "z": -16.0,
+      "auf": {
+       "x": 54.0,
+       "y": 2.5,
+       "z": -16.0
+      }
+     }
+    },
+    {
+     "ru": "Их сде́лал ску́льптор Пётр Клодт.",
+     "de": "Der Bildhauer Pjotr Klodt hat sie geschaffen.",
+     "wer": "gid",
+     "ort": {
+      "x": 56.6,
+      "z": -18.0,
+      "auf": {
+       "x": 52.8,
+       "y": 3.2,
+       "z": -25.6
+      }
+     }
+    },
+    {
+     "ru": "Ка́ждый конь не тако́й, как други́е.",
+     "de": "Jedes Pferd ist anders als die anderen.",
+     "wer": "gid",
+     "ort": {
+      "x": 56.6,
+      "z": -18.0,
+      "auf": {
+       "x": 60.2,
+       "y": 3.2,
+       "z": -25.6
+      }
+     }
+    },
+    {
+     "ru": "Челове́к де́ржит коня́ и усмиря́ет его́.",
+     "de": "Ein Mensch hält das Pferd und bändigt es.",
+     "ort": {
+      "x": 56.6,
+      "z": -18.0,
+      "auf": {
+       "x": 52.8,
+       "y": 3.2,
+       "z": -25.6
+      }
+     }
+    },
+    {
+     "ru": "Во вре́мя войны́ коне́й спря́тали в саду́.",
+     "de": "Während des Krieges versteckte man die Pferde in einem Garten.",
+     "wer": "gid",
+     "ort": {
+      "x": 56.6,
+      "z": -18.0,
+      "auf": {
+       "x": 58.0,
+       "y": 1.5,
+       "z": -24.0
+      }
+     }
+    },
+    {
+     "ru": "Их закопа́ли в зе́млю.",
+     "de": "Man vergrub sie in der Erde.",
+     "wer": "gid",
+     "ort": {
+      "x": 56.6,
+      "z": -18.0,
+      "auf": {
+       "x": 58.0,
+       "y": 1.5,
+       "z": -24.0
+      }
+     }
+    },
+    {
+     "ru": "По́сле войны́ ко́ни верну́лись на мост.",
+     "de": "Nach dem Krieg kehrten die Pferde auf die Brücke zurück.",
+     "wer": "gid",
+     "ort": {
+      "x": 66.0,
+      "z": -16.0,
+      "auf": {
+       "x": 54.0,
+       "y": 2.5,
+       "z": -16.0
+      }
+     }
+    },
+    {
+     "ru": "Они́ спа́ли под землёй, как медве́ди!",
+     "de": "Sie haben unter der Erde geschlafen, wie Bären!",
+     "wer": "masha",
+     "ort": {
+      "x": 56.6,
+      "z": -18.0,
+      "auf": {
+       "x": 56.6,
+       "y": 1.2,
+       "z": -22.8
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Ско́лько коне́й на мосту́?",
+     "de": "Wie viele Pferde sind auf der Brücke?",
+     "richtig": {
+      "ru": "Четы́ре.",
+      "de": "Vier."
+     },
+     "falsch": [
+      {
+       "ru": "Два.",
+       "de": "Zwei.",
+       "hinweis": "An jeder Ecke steht eines."
+      },
+      {
+       "ru": "Шесть.",
+       "de": "Sechs.",
+       "hinweis": "Eine Brücke hat so viele Ecken nicht."
+      }
+     ]
+    },
+    {
+     "ru": "Кто сде́лал коне́й?",
+     "de": "Wer hat die Pferde geschaffen?",
+     "richtig": {
+      "ru": "Клодт.",
+      "de": "Klodt."
+     },
+     "falsch": [
+      {
+       "ru": "Пу́шкин.",
+       "de": "Puschkin.",
+       "hinweis": "Er war Dichter."
+      },
+      {
+       "ru": "Пётр Пе́рвый.",
+       "de": "Peter der Erste.",
+       "hinweis": "Der Bildhauer heißt auch Pjotr, hat aber einen anderen Nachnamen."
+      }
+     ]
+    },
+    {
+     "ru": "Где бы́ли ко́ни во вре́мя войны́?",
+     "de": "Wo waren die Pferde im Krieg?",
+     "richtig": {
+      "ru": "В земле́, в саду́.",
+      "de": "In der Erde, in einem Garten."
+     },
+     "falsch": [
+      {
+       "ru": "В музе́е.",
+       "de": "Im Museum.",
+       "hinweis": "Sie waren nicht zu sehen."
+      },
+      {
+       "ru": "В Москве́.",
+       "de": "In Moskau.",
+       "hinweis": "Sie blieben in der Stadt."
+      }
+     ]
+    },
+    {
+     "ru": "С кем Ма́ша сра́внивает коне́й?",
+     "de": "Womit vergleicht Mascha die Pferde?",
+     "richtig": {
+      "ru": "С медве́дями.",
+      "de": "Mit Bären."
+     },
+     "falsch": [
+      {
+       "ru": "С ко́шками.",
+       "de": "Mit Katzen.",
+       "hinweis": "Es sind Tiere, die den Winter verschlafen."
+      },
+      {
+       "ru": "С голубя́ми.",
+       "de": "Mit Tauben.",
+       "hinweis": "Tauben schlafen nicht unter der Erde."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    3,
+    6,
+    8
+   ]
+  },
+  {
+   "id": "knigi",
+   "ru": "Дом с ша́ром",
+   "de": "Das Haus mit der Kugel",
+   "zeichen": "📚",
+   "thema": "Singer-Haus und Kasaner Kathedrale",
+   "quellen": [
+    [
+     "ru.wikipedia.org: Дом компании «Зингер»",
+     "https://ru.wikipedia.org/wiki/Дом_компании_«Зингер»"
+    ],
+    [
+     "ru.wikipedia.org: Казанский собор",
+     "https://ru.wikipedia.org/wiki/Казанский_собор_(Санкт-Петербург)"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Па́па, смотри́, на кры́ше большо́й шар!",
+     "de": "Papa, schau, auf dem Dach ist eine große Kugel!",
+     "wer": "masha",
+     "figuren": {
+      "masha": {
+       "x": 19.6,
+       "z": -22.2,
+       "ry": 0,
+       "weg": false
+      },
+      "andrey": {
+       "x": 21.4,
+       "z": -22.2,
+       "ry": -0.4,
+       "weg": false
+      },
+      "mama": {
+       "weg": true
+      },
+      "gid": {
+       "x": 17.8,
+       "z": -22.0,
+       "ry": 0.4
+      }
+     },
+     "ort": {
+      "x": 20.0,
+      "z": -10.5,
+      "auf": {
+       "x": 22.6,
+       "y": 12.0,
+       "z": -28.0
+      }
+     }
+    },
+    {
+     "ru": "Ра́ньше э́тот дом принадлежа́л фи́рме «Зи́нгер».",
+     "de": "Früher gehörte dieses Haus der Firma Singer.",
+     "wer": "gid",
+     "ort": {
+      "x": 20.0,
+      "z": -16.0,
+      "auf": {
+       "x": 19.6,
+       "y": 1.6,
+       "z": -22.2
+      }
+     }
+    },
+    {
+     "ru": "Э́та фи́рма продава́ла шве́йные маши́ны.",
+     "de": "Diese Firma verkaufte Nähmaschinen.",
+     "wer": "gid",
+     "ort": {
+      "x": 20.0,
+      "z": -16.0,
+      "auf": {
+       "x": 19.6,
+       "y": 1.6,
+       "z": -22.2
+      }
+     }
+    },
+    {
+     "ru": "Петербу́ржцы зову́т его́ «Дом кни́ги».",
+     "de": "Die Petersburger nennen es „Haus des Buches“.",
+     "wer": "gid",
+     "ort": {
+      "x": 21.0,
+      "z": -13.0,
+      "auf": {
+       "x": 21.0,
+       "y": 4.0,
+       "z": -27.0
+      }
+     }
+    },
+    {
+     "ru": "Ско́лько тут книг!",
+     "de": "So viele Bücher hier!",
+     "wer": "andrey",
+     "ort": {
+      "x": 20.0,
+      "z": -18.0,
+      "auf": {
+       "x": 21.0,
+       "y": 2.0,
+       "z": -27.0
+      }
+     }
+    },
+    {
+     "ru": "Напро́тив стои́т Каза́нский собо́р.",
+     "de": "Gegenüber steht die Kasaner Kathedrale.",
+     "wer": "gid",
+     "ort": {
+      "x": 16.5,
+      "z": -20.0,
+      "auf": {
+       "x": 16.5,
+       "y": 6.0,
+       "z": -4.0
+      }
+     }
+    },
+    {
+     "ru": "У него́ мно́го коло́нн.",
+     "de": "Sie hat viele Säulen.",
+     "wer": "masha",
+     "figuren": {
+      "masha": {
+       "x": 14.0,
+       "z": -10.0,
+       "ry": 3.141592653589793,
+       "weg": false
+      },
+      "gid": {
+       "x": 19.0,
+       "z": -10.0,
+       "ry": 3.141592653589793
+      },
+      "andrey": {
+       "x": 12.6,
+       "z": -10.0,
+       "ry": 3.141592653589793,
+       "weg": false
+      }
+     },
+     "ort": {
+      "x": 16.0,
+      "z": -20.0,
+      "auf": {
+       "x": 16.0,
+       "y": 4.0,
+       "z": -4.5
+      }
+     }
+    },
+    {
+     "ru": "В собо́ре похоро́нен Куту́зов.",
+     "de": "In der Kathedrale ist Kutusow begraben.",
+     "wer": "gid",
+     "ort": {
+      "x": 14.0,
+      "z": -12.0,
+      "auf": {
+       "x": 10.0,
+       "y": 2.6,
+       "z": -6.4
+      }
+     }
+    },
+    {
+     "ru": "А снару́жи стои́т его́ па́мятник.",
+     "de": "Und draußen steht sein Denkmal.",
+     "wer": "gid",
+     "ort": {
+      "x": 14.0,
+      "z": -12.0,
+      "auf": {
+       "x": 10.0,
+       "y": 2.6,
+       "z": -6.4
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что на кры́ше?",
+     "de": "Was ist auf dem Dach?",
+     "richtig": {
+      "ru": "Шар.",
+      "de": "Eine Kugel."
+     },
+     "falsch": [
+      {
+       "ru": "Конь.",
+       "de": "Ein Pferd.",
+       "hinweis": "Mascha sieht etwas Rundes."
+      },
+      {
+       "ru": "Кора́блик.",
+       "de": "Ein Schiffchen.",
+       "hinweis": "Das ist auf der Admiralität."
+      }
+     ]
+    },
+    {
+     "ru": "Что продава́ла фи́рма «Зи́нгер»?",
+     "de": "Was verkaufte die Firma Singer?",
+     "richtig": {
+      "ru": "Шве́йные маши́ны.",
+      "de": "Nähmaschinen."
+     },
+     "falsch": [
+      {
+       "ru": "Кни́ги.",
+       "de": "Bücher.",
+       "hinweis": "Bücher gibt es dort erst heute."
+      },
+      {
+       "ru": "Тролле́йбусы.",
+       "de": "Obusse.",
+       "hinweis": "Es geht ums Nähen."
+      }
+     ]
+    },
+    {
+     "ru": "Где стои́т собо́р?",
+     "de": "Wo steht die Kathedrale?",
+     "richtig": {
+      "ru": "Напро́тив До́ма кни́ги.",
+      "de": "Gegenüber dem Haus des Buches."
+     },
+     "falsch": [
+      {
+       "ru": "За вокза́лом.",
+       "de": "Hinter dem Bahnhof.",
+       "hinweis": "Sie ist von der Buchhandlung aus zu sehen."
+      },
+      {
+       "ru": "На мосту́.",
+       "de": "Auf der Brücke.",
+       "hinweis": "Eine Kathedrale steht nicht auf einer Brücke."
+      }
+     ]
+    },
+    {
+     "ru": "Чей па́мятник стои́т у собо́ра?",
+     "de": "Wessen Denkmal steht an der Kathedrale?",
+     "richtig": {
+      "ru": "Куту́зова.",
+      "de": "Das von Kutusow."
+     },
+     "falsch": [
+      {
+       "ru": "Петра́ Пе́рвого.",
+       "de": "Das von Peter dem Ersten.",
+       "hinweis": "Die Stadtführerin nennt den Feldherrn, der darin begraben ist."
+      },
+      {
+       "ru": "Кло́дта.",
+       "de": "Das von Klodt.",
+       "hinweis": "Klodt schuf die Pferde."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    2,
+    4,
+    6,
+    8
+   ]
+  },
+  {
+   "id": "gogol",
+   "ru": "Го́голь: «Не́вский проспе́кт»",
+   "de": "Gogol: „Der Newski-Prospekt“",
+   "zeichen": "🕯️",
+   "thema": "Einfache Nacherzählung der Erzählung von 1835",
+   "quellen": [
+    [
+     "ru.wikipedia.org: Невский проспект (повесть)",
+     "https://ru.wikipedia.org/wiki/Невский_проспект_(повесть)"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Го́голь писа́л о Не́вском проспе́кте.",
+     "de": "Gogol schrieb über den Newski-Prospekt.",
+     "wer": "prohozhiy",
+     "figuren": {
+      "prohozhiy": {
+       "x": 24.0,
+       "z": -7.6,
+       "ry": 3.141592653589793
+      },
+      "andrey": {
+       "weg": true
+      },
+      "mama": {
+       "weg": true
+      },
+      "masha": {
+       "weg": true
+      }
+     },
+     "ort": {
+      "x": 22.0,
+      "z": -12.0,
+      "auf": {
+       "x": 24.0,
+       "y": 1.4,
+       "z": -7.6
+      }
+     }
+    },
+    {
+     "ru": "Ве́чером здесь гуля́ют два дру́га.",
+     "de": "Am Abend spazieren hier zwei Freunde.",
+     "wer": "prohozhiy",
+     "ort": {
+      "x": 22.0,
+      "z": -12.0,
+      "auf": {
+       "x": 24.0,
+       "y": 1.4,
+       "z": -7.6
+      }
+     }
+    },
+    {
+     "ru": "Пискарёв – бе́дный и скро́мный худо́жник.",
+     "de": "Piskarjow ist ein armer, bescheidener Maler.",
+     "wer": "prohozhiy",
+     "ort": {
+      "x": 22.0,
+      "z": -12.0,
+      "auf": {
+       "x": 24.0,
+       "y": 1.4,
+       "z": -7.6
+      }
+     }
+    },
+    {
+     "ru": "Пирого́в – весёлый пору́чик.",
+     "de": "Pirogow ist ein fröhlicher Leutnant.",
+     "wer": "prohozhiy",
+     "ort": {
+      "x": 22.0,
+      "z": -12.0,
+      "auf": {
+       "x": 24.0,
+       "y": 1.4,
+       "z": -7.6
+      }
+     }
+    },
+    {
+     "ru": "Ка́ждый идёт за краса́вицей.",
+     "de": "Jeder geht einer schönen Frau nach.",
+     "ort": {
+      "x": 18.0,
+      "z": -16.0,
+      "auf": {
+       "x": 2.0,
+       "y": 6.0,
+       "z": -16.0
+      }
+     }
+    },
+    {
+     "ru": "Худо́жник мечта́ет, но мечта́ разбива́ется.",
+     "de": "Der Maler träumt, doch der Traum zerbricht.",
+     "ort": {
+      "x": 14.0,
+      "z": -18.0,
+      "auf": {
+       "x": 10.0,
+       "y": 3.0,
+       "z": -27.0
+      }
+     }
+    },
+    {
+     "ru": "Пору́чик получа́ет уро́к и всё забыва́ет.",
+     "de": "Der Leutnant bekommt eine Lektion und vergisst alles.",
+     "ort": {
+      "x": 34.0,
+      "z": -18.0,
+      "auf": {
+       "x": 36.0,
+       "y": 3.0,
+       "z": -5.0
+      }
+     }
+    },
+    {
+     "ru": "Фонари́ горя́т, и всё ка́жется други́м.",
+     "de": "Die Laternen brennen, und alles scheint anders zu sein.",
+     "ort": {
+      "x": 45.0,
+      "z": -16.0,
+      "auf": {
+       "x": 24.0,
+       "y": 3.5,
+       "z": -16.0
+      }
+     }
+    },
+    {
+     "ru": "Го́голь сове́тует: не ве́рьте Не́вскому проспе́кту!",
+     "de": "Gogol rät: Trauen Sie dem Newski-Prospekt nicht!",
+     "wer": "prohozhiy",
+     "ort": {
+      "x": 22.0,
+      "z": -12.0,
+      "auf": {
+       "x": 24.0,
+       "y": 1.4,
+       "z": -7.6
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кто тако́й Пискарёв?",
+     "de": "Wer ist Piskarjow?",
+     "richtig": {
+      "ru": "Худо́жник.",
+      "de": "Ein Maler."
+     },
+     "falsch": [
+      {
+       "ru": "Пору́чик.",
+       "de": "Ein Leutnant.",
+       "hinweis": "Das ist sein Freund."
+      },
+      {
+       "ru": "Купе́ц.",
+       "de": "Ein Kaufmann.",
+       "hinweis": "Er ist arm und malt."
+      }
+     ]
+    },
+    {
+     "ru": "За кем иду́т друзья́?",
+     "de": "Wem folgen die Freunde?",
+     "richtig": {
+      "ru": "За краса́вицами.",
+      "de": "Schönen Frauen."
+     },
+     "falsch": [
+      {
+       "ru": "За конём.",
+       "de": "Einem Pferd.",
+       "hinweis": "Die Pferde stehen still auf der Brücke."
+      },
+      {
+       "ru": "За экскурсово́дом.",
+       "de": "Der Stadtführerin.",
+       "hinweis": "Sie kommt in der Erzählung nicht vor."
+      }
+     ]
+    },
+    {
+     "ru": "Что происхо́дит с мечто́й худо́жника?",
+     "de": "Was geschieht mit dem Traum des Malers?",
+     "richtig": {
+      "ru": "Она́ разбива́ется.",
+      "de": "Er zerbricht."
+     },
+     "falsch": [
+      {
+       "ru": "Она́ сбыва́ется.",
+       "de": "Er erfüllt sich.",
+       "hinweis": "Nach но kommt das Gegenteil."
+      },
+      {
+       "ru": "Он её продаёт.",
+       "de": "Er verkauft ihn.",
+       "hinweis": "Verkauft wird nichts."
+      }
+     ]
+    },
+    {
+     "ru": "Чему́ не на́до ве́рить?",
+     "de": "Wem soll man nicht trauen?",
+     "richtig": {
+      "ru": "Не́вскому проспе́кту.",
+      "de": "Dem Newski-Prospekt."
+     },
+     "falsch": [
+      {
+       "ru": "Го́голю.",
+       "de": "Gogol.",
+       "hinweis": "Er ist es, der den Rat gibt."
+      },
+      {
+       "ru": "Фонаря́м в Москве́.",
+       "de": "Den Laternen in Moskau.",
+       "hinweis": "Die Erzählung spielt in Petersburg."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    3,
+    5,
+    9
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-vokzal": {
+    "ru": "вокза́л",
+    "de": "der Bahnhof"
+   },
+   "ziel-u-most": {
+    "ru": "мост",
+    "de": "die Brücke"
+   },
+   "ziel-u-kon": {
+    "ru": "конь",
+    "de": "das Pferd, das Ross"
+   },
+   "ziel-u-pamyatnik": {
+    "ru": "па́мятник",
+    "de": "das Denkmal"
+   },
+   "ziel-u-dom_knigi": {
+    "ru": "Дом кни́ги",
+    "de": "das Haus des Buches (Singer-Haus)"
+   },
+   "ziel-u-dvor": {
+    "ru": "Гости́ный двор",
+    "de": "das Gostiny Dwor (Kaufhaus)"
+   },
+   "ziel-u-admiralteystvo": {
+    "ru": "Адмиралте́йство",
+    "de": "die Admiralität"
+   },
+   "ziel-u-shpil": {
+    "ru": "шпиль",
+    "de": "die Turmspitze"
+   },
+   "ziel-u-korablik": {
+    "ru": "кора́блик",
+    "de": "das Schiffchen"
+   },
+   "ziel-u-trolleybus": {
+    "ru": "тролле́йбус",
+    "de": "der Obus"
+   },
+   "ziel-u-perekhod": {
+    "ru": "перехо́д",
+    "de": "der Zebrastreifen, Übergang"
+   },
+   "ziel-u-metro": {
+    "ru": "метро́",
+    "de": "die Metro"
+   },
+   "ziel-u-kater": {
+    "ru": "ка́тер",
+    "de": "das Ausflugsboot"
+   },
+   "ziel-u-dom": {
+    "ru": "дом",
+    "de": "das Haus"
+   },
+   "ziel-u-bashnya": {
+    "ru": "ба́шня",
+    "de": "der Turm"
+   },
+   "ziel-u-chasy": {
+    "ru": "часы́",
+    "de": "die Uhr"
+   },
+   "ziel-u-yunosha": {
+    "ru": "ю́ноша",
+    "de": "der junge Mann (Figur)"
+   },
+   "ziel-u-stul": {
+    "ru": "стул",
+    "de": "der Stuhl"
+   },
+   "ziel-u-doroga": {
+    "ru": "доро́га",
+    "de": "die Fahrbahn, der Weg"
+   },
+   "ziel-u-svetofor": {
+    "ru": "светофо́р",
+    "de": "die Ampel"
+   },
+   "ziel-u-skameyka": {
+    "ru": "скаме́йка",
+    "de": "die Bank"
+   },
+   "ziel-u-urna": {
+    "ru": "у́рна",
+    "de": "der Abfalleimer"
+   },
+   "ziel-u-kiosk": {
+    "ru": "кио́ск",
+    "de": "der Kiosk"
+   },
+   "ziel-u-morozhenoe": {
+    "ru": "моро́женое",
+    "de": "das Speiseeis"
+   },
+   "ziel-u-ostanovka": {
+    "ru": "остано́вка",
+    "de": "die Haltestelle"
+   },
+   "ziel-u-tablichka": {
+    "ru": "табли́чка",
+    "de": "das Hinweisschild"
+   },
+   "ziel-u-karta": {
+    "ru": "ка́рта",
+    "de": "der Stadtplan"
+   },
+   "ziel-u-kassa": {
+    "ru": "ка́сса",
+    "de": "die Kasse"
+   },
+   "ziel-u-yashchik": {
+    "ru": "почто́вый я́щик",
+    "de": "der Briefkasten"
+   },
+   "ziel-u-tsvety": {
+    "ru": "цветы́",
+    "de": "die Blumen"
+   },
+   "ziel-u-gid": {
+    "ru": "экскурсово́д",
+    "de": "die Stadtführerin"
+   },
+   "ziel-u-prohozhiy": {
+    "ru": "прохо́жий",
+    "de": "der Passant"
+   }
+  },
+  "zadaniya": {
+   "titel": "Stadtführung",
+   "text": "Die Stadtführerin schickt dich los. Hör genau zu und tippe das Richtige an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "nevskiy01",
+     "ru": "Найди́те вокза́л!",
+     "de": "Finden Sie den Bahnhof!",
+     "ziel": "ziel-u-vokzal",
+     "hinweis": "Am östlichen Ende der Straße.",
+     "falsch": {
+      "ziel-u-admiralteystvo": "Das ist die Admiralität am anderen Ende."
+     },
+     "danach": {
+      "ru": "Отсю́да по́езд идёт в Москву́.",
+      "de": "Von hier fährt der Zug nach Moskau."
+     }
+    },
+    {
+     "id": "nevskiy02",
+     "ru": "Покажи́те коня́ на мосту́.",
+     "de": "Zeigen Sie ein Pferd auf der Brücke.",
+     "ziel": "ziel-u-kon",
+     "hinweis": "коня́ – Akkusativ wie Genitiv, denn ein Lebewesen.",
+     "falsch": {
+      "ziel-u-yunosha": "Das ist der junge Mann, der das Pferd hält."
+     },
+     "danach": {
+      "ru": "Како́й краси́вый конь!",
+      "de": "Was für ein schönes Pferd!"
+     }
+    },
+    {
+     "id": "nevskiy03",
+     "ru": "Купи́те моро́женое.",
+     "de": "Kaufen Sie ein Eis.",
+     "ziel": "ziel-u-morozhenoe",
+     "hinweis": "Am Kiosk mit dem roten Dach.",
+     "falsch": {
+      "ziel-u-tsvety": "Das sind Blumen."
+     },
+     "danach": {
+      "ru": "Прия́тного аппети́та!",
+      "de": "Guten Appetit!"
+     }
+    },
+    {
+     "id": "nevskiy04",
+     "ru": "Посмотри́те на кора́блик!",
+     "de": "Schauen Sie auf das Schiffchen!",
+     "ziel": "ziel-u-korablik",
+     "hinweis": "Ganz oben auf der goldenen Spitze.",
+     "falsch": {
+      "ziel-u-shpil": "Das ist die Spitze. Das Schiffchen sitzt obenauf.",
+      "ziel-u-kater": "Das ist das Boot auf dem Fluss."
+     },
+     "danach": {
+      "ru": "Э́то си́мвол го́рода.",
+      "de": "Das ist ein Wahrzeichen der Stadt."
+     }
+    },
+    {
+     "id": "nevskiy05",
+     "ru": "Иди́те в метро́.",
+     "de": "Gehen Sie in die Metro.",
+     "ziel": "ziel-u-metro",
+     "hinweis": "Beim Gostiny Dwor, das blaue М.",
+     "falsch": {
+      "ziel-u-ostanovka": "Das ist die Haltestelle des Obusses."
+     },
+     "danach": {
+      "ru": "Ста́нция «Не́вский проспе́кт».",
+      "de": "Station „Newski-Prospekt“."
+     }
+    },
+    {
+     "id": "nevskiy06",
+     "ru": "Жди́те тролле́йбус на остано́вке.",
+     "de": "Warten Sie an der Haltestelle auf den Obus.",
+     "ziel": "ziel-u-ostanovka",
+     "hinweis": "на остано́вке – an der Haltestelle.",
+     "falsch": {
+      "ziel-u-svetofor": "Das ist die Ampel.",
+      "ziel-u-trolleybus": "Das ist der Obus selbst. Warten sollst du an der Haltestelle."
+     },
+     "danach": {
+      "ru": "Вот он идёт!",
+      "de": "Da kommt er!"
+     }
+    },
+    {
+     "id": "nevskiy07",
+     "ru": "Перейди́те у́лицу по перехо́ду.",
+     "de": "Überqueren Sie die Straße auf dem Zebrastreifen.",
+     "ziel": "ziel-u-perekhod",
+     "hinweis": "Weiße Streifen auf der Fahrbahn.",
+     "falsch": {
+      "ziel-u-doroga": "Das ist die Fahrbahn ohne Übergang.",
+      "ziel-u-most": "Das ist die Brücke."
+     },
+     "danach": {
+      "ru": "Молоде́ц!",
+      "de": "Gut gemacht!"
+     }
+    },
+    {
+     "id": "nevskiy08",
+     "ru": "Бро́сьте откры́тку в почто́вый я́щик.",
+     "de": "Werfen Sie die Postkarte in den Briefkasten.",
+     "ziel": "ziel-u-yashchik",
+     "hinweis": "Ein blauer Kasten beim Café.",
+     "falsch": {
+      "ziel-u-urna": "Das ist der Abfalleimer! Die Karte soll ankommen."
+     },
+     "danach": {
+      "ru": "Она́ полети́т в Москву́.",
+      "de": "Sie fliegt nach Moskau."
+     }
+    },
+    {
+     "id": "nevskiy09",
+     "ru": "Ся́дьте на скаме́йку.",
+     "de": "Setzen Sie sich auf die Bank.",
+     "ziel": "ziel-u-skameyka",
+     "hinweis": "на скаме́йку – Akkusativ, denn wohin?",
+     "falsch": {
+      "ziel-u-stul": "Das ist ein Stuhl vor dem Café."
+     },
+     "danach": {
+      "ru": "Отдохни́те немно́го.",
+      "de": "Ruhen Sie sich ein wenig aus."
+     }
+    },
+    {
+     "id": "nevskiy10",
+     "ru": "Найди́те Дом кни́ги.",
+     "de": "Finden Sie das Haus des Buches.",
+     "ziel": "ziel-u-dom_knigi",
+     "hinweis": "Graugrün, mit der Glaskugel.",
+     "falsch": {
+      "ziel-u-dvor": "Das ist das Kaufhaus Gostiny Dwor.",
+      "ziel-u-dom": "Das ist ein gewöhnliches Haus."
+     },
+     "danach": {
+      "ru": "Здесь мно́го книг.",
+      "de": "Hier gibt es viele Bücher."
+     }
+    },
+    {
+     "id": "nevskiy11",
+     "ru": "Посмотри́те на часы́: кото́рый час?",
+     "de": "Schauen Sie auf die Uhr: Wie spät ist es?",
+     "ziel": "ziel-u-chasy",
+     "hinweis": "Am Turm des Bahnhofs.",
+     "falsch": {
+      "ziel-u-bashnya": "Das ist der Turm. Die Uhr hängt daran."
+     },
+     "danach": {
+      "ru": "По́чти по́лночь, а светло́!",
+      "de": "Fast Mitternacht, und es ist hell!"
+     }
+    },
+    {
+     "id": "nevskiy12",
+     "ru": "Купи́те биле́ты на ка́тер.",
+     "de": "Kaufen Sie Karten für das Boot.",
+     "ziel": "ziel-u-kassa",
+     "hinweis": "Karten gibt es an der Kasse bei der Fontanka.",
+     "falsch": {
+      "ziel-u-kater": "Das ist das Boot. Die Karten gibt es an der Kasse.",
+      "ziel-u-kiosk": "Am Kiosk gibt es nur Eis."
+     },
+     "danach": {
+      "ru": "Два биле́та, пожа́луйста.",
+      "de": "Zwei Karten, bitte."
+     }
+    },
+    {
+     "id": "nevskiy13",
+     "ru": "Спроси́те доро́гу у прохо́жего.",
+     "de": "Fragen Sie den Passanten nach dem Weg.",
+     "ziel": "ziel-u-prohozhiy",
+     "hinweis": "Ein älterer Herr am Gehweg.",
+     "falsch": {
+      "ziel-u-gid": "Das ist die Stadtführerin selbst.",
+      "ziel-u-pamyatnik": "Ein Denkmal antwortet nicht."
+     },
+     "danach": {
+      "ru": "Иди́те пря́мо!",
+      "de": "Gehen Sie geradeaus!"
+     }
+    },
+    {
+     "id": "nevskiy14",
+     "ru": "Посмотри́те на ка́рту.",
+     "de": "Schauen Sie auf den Stadtplan.",
+     "ziel": "ziel-u-karta",
+     "hinweis": "Eine Tafel in der Nähe des Bahnhofs.",
+     "falsch": {
+      "ziel-u-tablichka": "Das ist das Schild an der Brücke."
+     },
+     "danach": {
+      "ru": "Вы здесь.",
+      "de": "Sie sind hier."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "doroga",
+   "titel": "Wie komme ich …?",
+   "zeichen": "🧭",
+   "art": "luecke",
+   "runde": 7,
+   "regel": "<p><b>Как пройти́ …?</b> So fragt man nach dem Weg.</p><p><b>к</b> + <b>Dativ</b> (zu), <b>до</b> + <b>Genitiv</b> (bis), <b>в / на</b> + <b>Akkusativ</b> (wohin?), <b>по</b> + <b>Dativ</b> (entlang).</p>",
+   "aufgaben": [
+    {
+     "text": "Как пройти́ к …? (вокза́л)",
+     "de": "Wie kommt man zum Bahnhof?",
+     "richtig": {
+      "text": "вокза́лу",
+      "erkl": "к verlangt den Dativ: вокза́л → вокза́лу.",
+      "de": "Wie kommt man zum Bahnhof?"
+     },
+     "falsch": [
+      {
+       "text": "вокза́ла",
+       "de": "des Bahnhofs",
+       "hinweis": "Nach к steht der Dativ, nicht der Genitiv."
+      },
+      {
+       "text": "вокза́ле",
+       "de": "im Bahnhof",
+       "hinweis": "Das ist der Präpositiv."
+      }
+     ],
+     "blick": "vokzal"
+    },
+    {
+     "text": "Иди́те до …. (мост)",
+     "de": "Gehen Sie bis zur Brücke.",
+     "richtig": {
+      "text": "моста́",
+      "erkl": "до verlangt den Genitiv: мост → моста́, die Betonung wandert.",
+      "de": "Gehen Sie bis zur Brücke."
+     },
+     "falsch": [
+      {
+       "text": "мо́сту",
+       "de": "zur Brücke",
+       "hinweis": "Dativ; до braucht den Genitiv."
+      },
+      {
+       "text": "мост",
+       "de": "die Brücke",
+       "hinweis": "Nach до steht nicht die Grundform."
+      }
+     ],
+     "blick": "most"
+    },
+    {
+     "text": "Иди́те по …. (проспе́кт)",
+     "de": "Gehen Sie den Prospekt entlang.",
+     "richtig": {
+      "text": "проспе́кту",
+      "erkl": "по + Dativ: entlang.",
+      "de": "Gehen Sie den Prospekt entlang."
+     },
+     "falsch": [
+      {
+       "text": "проспе́кте",
+       "de": "auf dem Prospekt",
+       "hinweis": "Nach по steht hier der Dativ, nicht der Präpositiv."
+      },
+      {
+       "text": "проспе́кта",
+       "de": "des Prospekts",
+       "hinweis": "Das ist der Genitiv."
+      }
+     ],
+     "blick": "prospekt"
+    },
+    {
+     "text": "Мы идём в …. (метро́)",
+     "de": "Wir gehen in die Metro.",
+     "richtig": {
+      "text": "метро́",
+      "erkl": "метро́ wird nie verändert.",
+      "de": "Wir gehen in die Metro."
+     },
+     "falsch": [
+      {
+       "text": "ме́тру",
+       "de": "dem Meter",
+       "hinweis": "Das ist der Dativ von метр (Meter). метро́ wird nie verändert."
+      },
+      {
+       "text": "ме́тра",
+       "de": "des Meters",
+       "hinweis": "Auch das gehört zu метр."
+      }
+     ],
+     "blick": "metro"
+    },
+    {
+     "text": "Как пройти́ к …? (Адмиралте́йство)",
+     "de": "Wie kommt man zur Admiralität?",
+     "richtig": {
+      "text": "Адмиралте́йству",
+      "erkl": "к + Dativ: -о → -у.",
+      "de": "Wie kommt man zur Admiralität?"
+     },
+     "falsch": [
+      {
+       "text": "Адмиралте́йства",
+       "de": "der Admiralität",
+       "hinweis": "Genitiv; к braucht den Dativ."
+      },
+      {
+       "text": "Адмиралте́йстве",
+       "de": "in der Admiralität",
+       "hinweis": "Präpositiv passt nicht nach к."
+      }
+     ],
+     "blick": "admiralteystvo"
+    },
+    {
+     "text": "Поверни́те напра́во у …. (кафе́)",
+     "de": "Biegen Sie beim Café rechts ab.",
+     "richtig": {
+      "text": "кафе́",
+      "erkl": "кафе́ bleibt unverändert, auch nach у.",
+      "de": "Biegen Sie beim Café rechts ab."
+     },
+     "falsch": [
+      {
+       "text": "кафа́",
+       "de": "(diese Form gibt es nicht)",
+       "hinweis": "кафе́ wird nie gebeugt."
+      },
+      {
+       "text": "кафу́",
+       "de": "(diese Form gibt es nicht)",
+       "hinweis": "кафе́ wird nie gebeugt."
+      }
+     ],
+     "blick": "kafe"
+    },
+    {
+     "text": "Иди́те на …. (остано́вка)",
+     "de": "Gehen Sie zur Haltestelle.",
+     "richtig": {
+      "text": "остано́вку",
+      "erkl": "на + Akkusativ, denn wohin? -а → -у.",
+      "de": "Gehen Sie zur Haltestelle."
+     },
+     "falsch": [
+      {
+       "text": "остано́вке",
+       "de": "an der Haltestelle",
+       "hinweis": "Das ist „wo?“, gefragt ist „wohin?“."
+      },
+      {
+       "text": "остано́вка",
+       "de": "die Haltestelle",
+       "hinweis": "Nach на steht der Akkusativ."
+      }
+     ],
+     "blick": "ostanovka"
+    }
+   ]
+  },
+  {
+   "id": "dvizhenie",
+   "titel": "Gehen und fahren",
+   "zeichen": "🚶",
+   "art": "luecke",
+   "runde": 7,
+   "regel": "<p><b>идти́</b> (zu Fuß, jetzt, in eine Richtung) · <b>ходи́ть</b> (oft, hin und her) · <b>е́хать</b> / <b>е́здить</b> (fahren) · <b>плыть</b> (mit dem Boot) · <b>перейти́</b> (überqueren).</p>",
+   "aufgaben": [
+    {
+     "text": "Сейча́с мы … в Эрмита́ж пешко́м.",
+     "de": "Jetzt gehen wir zu Fuß in die Eremitage.",
+     "richtig": {
+      "text": "идём",
+      "erkl": "Jetzt, in eine Richtung, zu Fuß: идти́.",
+      "de": "Jetzt gehen wir zu Fuß in die Eremitage."
+     },
+     "falsch": [
+      {
+       "text": "е́дем",
+       "de": "wir fahren",
+       "hinweis": "пешко́м heißt zu Fuß."
+      },
+      {
+       "text": "хо́дим",
+       "de": "wir gehen (öfter)",
+       "hinweis": "„Jetzt, dorthin“ verlangt идти́."
+      }
+     ],
+     "blick": "trotuar"
+    },
+    {
+     "text": "Ка́ждый день он … по Не́вскому.",
+     "de": "Jeden Tag geht er über den Newski.",
+     "richtig": {
+      "text": "хо́дит",
+      "erkl": "Jeden Tag – Gewohnheit: ходи́ть.",
+      "de": "Jeden Tag geht er über den Newski."
+     },
+     "falsch": [
+      {
+       "text": "идёт",
+       "de": "er geht (gerade)",
+       "hinweis": "ка́ждый день verlangt ходи́ть."
+      },
+      {
+       "text": "пойдёт",
+       "de": "er wird losgehen",
+       "hinweis": "Das wäre einmal in der Zukunft."
+      }
+     ],
+     "blick": "prohozhiy"
+    },
+    {
+     "text": "Мы … на тролле́йбусе.",
+     "de": "Wir fahren mit dem Obus.",
+     "richtig": {
+      "text": "е́дем",
+      "erkl": "Mit einem Fahrzeug: е́хать.",
+      "de": "Wir fahren mit dem Obus."
+     },
+     "falsch": [
+      {
+       "text": "идём",
+       "de": "wir gehen",
+       "hinweis": "идти́ ist zu Fuß."
+      },
+      {
+       "text": "плывём",
+       "de": "wir fahren (per Boot)",
+       "hinweis": "Ein Obus schwimmt nicht."
+      }
+     ],
+     "blick": "trolleybus"
+    },
+    {
+     "text": "Ка́тер … по кана́лу.",
+     "de": "Das Boot fährt auf dem Kanal.",
+     "richtig": {
+      "text": "плывёт",
+      "erkl": "Auf dem Wasser: плыть.",
+      "de": "Das Boot fährt auf dem Kanal."
+     },
+     "falsch": [
+      {
+       "text": "идёт пешко́м",
+       "de": "geht zu Fuß",
+       "hinweis": "Ein Boot geht nicht zu Fuß."
+      },
+      {
+       "text": "е́здит пешко́м",
+       "de": "fährt zu Fuß",
+       "hinweis": "Das passt nicht zusammen."
+      }
+     ],
+     "blick": "kater"
+    },
+    {
+     "text": "Осторо́жно … у́лицу!",
+     "de": "Geh vorsichtig über die Straße!",
+     "richtig": {
+      "text": "перейди́",
+      "erkl": "пере- heißt hinüber: перейти́ у́лицу (Akkusativ).",
+      "de": "Geh vorsichtig über die Straße!"
+     },
+     "falsch": [
+      {
+       "text": "приди́",
+       "de": "komm an",
+       "hinweis": "при- heißt ankommen."
+      },
+      {
+       "text": "уйди́",
+       "de": "geh weg",
+       "hinweis": "у- heißt weggehen."
+      }
+     ],
+     "blick": "perekhod"
+    },
+    {
+     "text": "Ве́чером по́езд … из Петербу́рга.",
+     "de": "Am Abend fährt der Zug aus Petersburg ab.",
+     "richtig": {
+      "text": "ухо́дит",
+      "erkl": "у- heißt weg: ухо́дить – abfahren.",
+      "de": "Am Abend fährt der Zug aus Petersburg ab."
+     },
+     "falsch": [
+      {
+       "text": "прихо́дит",
+       "de": "kommt an",
+       "hinweis": "из … heißt: Er fährt weg."
+      },
+      {
+       "text": "перехо́дит",
+       "de": "geht hinüber",
+       "hinweis": "пере- heißt hinüber."
+      }
+     ],
+     "blick": "vokzal"
+    },
+    {
+     "text": "Ле́том мы ча́сто … в Петербу́рг.",
+     "de": "Im Sommer fahren wir oft nach Petersburg.",
+     "richtig": {
+      "text": "е́здим",
+      "erkl": "Oft, mit dem Zug: е́здить.",
+      "de": "Im Sommer fahren wir oft nach Petersburg."
+     },
+     "falsch": [
+      {
+       "text": "е́дем",
+       "de": "wir fahren (gerade)",
+       "hinweis": "ча́сто verlangt е́здить."
+      },
+      {
+       "text": "пое́дем",
+       "de": "wir werden fahren",
+       "hinweis": "Das ist einmal in der Zukunft."
+      }
+     ],
+     "blick": "chemodan"
+    }
+   ]
+  },
+  {
+   "id": "gde",
+   "titel": "Wo ist was?",
+   "zeichen": "📍",
+   "art": "luecke",
+   "runde": 7,
+   "regel": "<p><b>пе́ред</b>, <b>за</b>, <b>над</b>, <b>ря́дом с</b> + <b>Instrumental</b> · <b>напро́тив</b>, <b>у</b> + <b>Genitiv</b> · <b>на</b>, <b>в</b> + <b>Präpositiv</b> (wo?).</p>",
+   "aufgaben": [
+    {
+     "text": "Па́мятник стои́т пе́ред …. (собо́р)",
+     "de": "Das Denkmal steht vor der Kathedrale.",
+     "richtig": {
+      "text": "собо́ром",
+      "erkl": "пе́ред + Instrumental: -ом.",
+      "de": "Das Denkmal steht vor der Kathedrale."
+     },
+     "falsch": [
+      {
+       "text": "собо́ра",
+       "de": "der Kathedrale",
+       "hinweis": "Genitiv; пе́ред braucht den Instrumental."
+      },
+      {
+       "text": "собо́ре",
+       "de": "in der Kathedrale",
+       "hinweis": "Präpositiv passt nach пе́ред nicht."
+      }
+     ],
+     "blick": "pamyatnik"
+    },
+    {
+     "text": "Дом кни́ги напро́тив …. (собо́р)",
+     "de": "Das Haus des Buches ist gegenüber der Kathedrale.",
+     "richtig": {
+      "text": "собо́ра",
+      "erkl": "напро́тив + Genitiv.",
+      "de": "Das Haus des Buches ist gegenüber der Kathedrale."
+     },
+     "falsch": [
+      {
+       "text": "собо́ром",
+       "de": "mit der Kathedrale",
+       "hinweis": "напро́тив verlangt den Genitiv."
+      },
+      {
+       "text": "собо́ру",
+       "de": "der Kathedrale (Dativ)",
+       "hinweis": "Dativ passt hier nicht."
+      }
+     ],
+     "blick": "dom_knigi"
+    },
+    {
+     "text": "Кора́блик на …. (шпиль)",
+     "de": "Das Schiffchen ist auf der Spitze.",
+     "richtig": {
+      "text": "шпи́ле",
+      "erkl": "Wo? на + Präpositiv: -е.",
+      "de": "Das Schiffchen ist auf der Spitze."
+     },
+     "falsch": [
+      {
+       "text": "шпиль",
+       "de": "die Spitze",
+       "hinweis": "Das wäre „wohin?“."
+      },
+      {
+       "text": "шпи́ля",
+       "de": "der Spitze",
+       "hinweis": "Genitiv passt nach на nicht."
+      }
+     ],
+     "blick": "korablik"
+    },
+    {
+     "text": "Ка́сса ря́дом с …. (мост)",
+     "de": "Die Kasse ist neben der Brücke.",
+     "richtig": {
+      "text": "мосто́м",
+      "erkl": "ря́дом с + Instrumental: мосто́м.",
+      "de": "Die Kasse ist neben der Brücke."
+     },
+     "falsch": [
+      {
+       "text": "моста́",
+       "de": "der Brücke",
+       "hinweis": "Nach ря́дом с steht der Instrumental."
+      },
+      {
+       "text": "мосту́",
+       "de": "auf der Brücke",
+       "hinweis": "Das ist der Präpositiv."
+      }
+     ],
+     "blick": "kassa"
+    },
+    {
+     "text": "Скаме́йка у …. (ка́сса)",
+     "de": "Die Bank ist bei der Kasse.",
+     "richtig": {
+      "text": "ка́ссы",
+      "erkl": "у + Genitiv: -а → -ы.",
+      "de": "Die Bank ist bei der Kasse."
+     },
+     "falsch": [
+      {
+       "text": "ка́ссе",
+       "de": "in der Kasse",
+       "hinweis": "у braucht den Genitiv."
+      },
+      {
+       "text": "ка́ссу",
+       "de": "in die Kasse",
+       "hinweis": "Akkusativ passt nach у nicht."
+      }
+     ],
+     "blick": "skameyka"
+    },
+    {
+     "text": "Ку́пол высоко́ над …. (коло́нны)",
+     "de": "Die Kuppel ist hoch über den Säulen.",
+     "richtig": {
+      "text": "коло́ннами",
+      "erkl": "над + Instrumental, Mehrzahl -ами.",
+      "de": "Die Kuppel ist hoch über den Säulen."
+     },
+     "falsch": [
+      {
+       "text": "коло́нн",
+       "de": "der Säulen",
+       "hinweis": "Genitiv; над braucht den Instrumental."
+      },
+      {
+       "text": "коло́ннах",
+       "de": "auf den Säulen",
+       "hinweis": "Das ist der Präpositiv."
+      }
+     ],
+     "blick": "kupol"
+    },
+    {
+     "text": "Ка́тер стои́т на …. (река́)",
+     "de": "Das Boot liegt auf dem Fluss.",
+     "richtig": {
+      "text": "реке́",
+      "erkl": "Wo? на + Präpositiv: -а́ → -е́.",
+      "de": "Das Boot liegt auf dem Fluss."
+     },
+     "falsch": [
+      {
+       "text": "ре́ку",
+       "de": "auf den Fluss",
+       "hinweis": "Das wäre „wohin?“."
+      },
+      {
+       "text": "реки́",
+       "de": "des Flusses",
+       "hinweis": "Genitiv passt nach на nicht."
+      }
+     ],
+     "blick": "reka"
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Paare: in der Stadt",
+   "zeichen": "🔗",
+   "art": "paare",
+   "regel": "<p>Wege, Wahrzeichen, Richtungen: Tippe links ein russisches und rechts das passende deutsche Wort oder den passenden Satz an.</p>",
+   "aufgaben": [
+    {
+     "titel": "Nach dem Weg fragen",
+     "paare": [
+      [
+       "Как пройти́ к вокза́лу?",
+       "Wie kommt man zum Bahnhof?"
+      ],
+      [
+       "Иди́те пря́мо.",
+       "Gehen Sie geradeaus."
+      ],
+      [
+       "Поверни́те нале́во.",
+       "Biegen Sie links ab."
+      ],
+      [
+       "Э́то недалеко́.",
+       "Das ist nicht weit."
+      ],
+      [
+       "Перейди́те че́рез мост.",
+       "Gehen Sie über die Brücke."
+      ]
+     ]
+    },
+    {
+     "titel": "Petersburg",
+     "paare": [
+      [
+       "бе́лые но́чи",
+       "weiße Nächte"
+      ],
+      [
+       "разводны́е мосты́",
+       "Klappbrücken"
+      ],
+      [
+       "золото́й шпиль",
+       "goldene Spitze"
+      ],
+      [
+       "бро́нзовый конь",
+       "bronzenes Pferd"
+      ],
+      [
+       "стекля́нный шар",
+       "Glaskugel"
+      ]
+     ]
+    },
+    {
+     "titel": "Richtungen",
+     "paare": [
+      [
+       "нале́во",
+       "nach links"
+      ],
+      [
+       "напра́во",
+       "nach rechts"
+      ],
+      [
+       "пря́мо",
+       "geradeaus"
+      ],
+      [
+       "наза́д",
+       "zurück"
+      ],
+      [
+       "ря́дом",
+       "nebenan"
+      ],
+      [
+       "далеко́",
+       "weit"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

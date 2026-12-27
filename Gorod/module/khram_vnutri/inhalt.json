@@ -1,0 +1,2064 @@
+{
+ "entdecken_hinweis": "Du bist in der zentralen Kirche der Basilius-Kathedrale. Tippe alles an: Jedes Ding hat einen Namen. Sprich leise.",
+ "woerter": [
+  {
+   "id": "ikonostas",
+   "ru": "иконоста́с",
+   "de": "die Ikonostase (Ikonenwand)",
+   "genus": "m",
+   "hotspot": "hs-ikonostas",
+   "satz": "За иконоста́сом нахо́дится алта́рь.",
+   "satz_de": "Hinter der Ikonostase ist der Altarraum.",
+   "hinweis": "за иконоста́сом – Instrumental, denn за (hinter) bei „wo?“ verlangt ihn. Endung -ом."
+  },
+  {
+   "id": "tsarskie_vrata",
+   "ru": "Ца́рские врата́",
+   "de": "die Königstür",
+   "genus": "pl",
+   "hotspot": "hs-tsarskie_vrata",
+   "satz": "Пе́ред Ца́рскими врата́ми стои́т свяще́нник.",
+   "satz_de": "Vor der Königstür steht der Priester.",
+   "hinweis": "врата́ gibt es nur in der Mehrzahl. пе́ред Ца́рскими врата́ми – Instrumental, denn пе́ред (vor) bei „wo?“. Endung -ами."
+  },
+  {
+   "id": "spas",
+   "ru": "Спаси́тель",
+   "de": "der Erlöser (Christus)",
+   "genus": "m",
+   "hotspot": "hs-spas",
+   "satz": "Спра́ва от врат – ико́на Спаси́теля.",
+   "satz_de": "Rechts von der Tür ist die Ikone des Erlösers.",
+   "hinweis": "ико́на Спаси́теля – Genitiv, denn wessen Bild? Endung -я."
+  },
+  {
+   "id": "bogomater",
+   "ru": "Богоро́дица",
+   "de": "die Gottesmutter",
+   "genus": "f",
+   "hotspot": "hs-bogomater",
+   "satz": "Богоро́дица де́ржит на рука́х младе́нца.",
+   "satz_de": "Die Gottesmutter hält das Kind auf dem Arm.",
+   "hinweis": "младе́нца – Akkusativ, denn wen? Lebewesen: wie im Genitiv. на рука́х – Präpositiv Mehrzahl."
+  },
+  {
+   "id": "ikona",
+   "ru": "ико́на",
+   "de": "die Ikone",
+   "genus": "f",
+   "hotspot": "hs-ikona",
+   "satz": "Ба́бушка стои́т пе́ред ико́ной.",
+   "satz_de": "Die Großmutter steht vor der Ikone.",
+   "hinweis": "пе́ред ико́ной – Instrumental, denn пе́ред (vor) bei „wo?“. Endung -а → -ой."
+  },
+  {
+   "id": "svecha",
+   "ru": "свеча́",
+   "de": "die Kerze",
+   "genus": "f",
+   "hotspot": "hs-svecha",
+   "satz": "Ма́ша идёт со свечо́й.",
+   "satz_de": "Mascha geht mit einer Kerze.",
+   "hinweis": "со свечо́й – Instrumental, denn с (mit). Vor св sagt man со."
+  },
+  {
+   "id": "podsvechnik",
+   "ru": "подсве́чник",
+   "de": "der Kerzenständer",
+   "genus": "m",
+   "hotspot": "hs-podsvechnik",
+   "satz": "Свеча́ стои́т в подсве́чнике.",
+   "satz_de": "Die Kerze steht im Ständer.",
+   "hinweis": "в подсве́чнике – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "lampada",
+   "ru": "лампа́да",
+   "de": "das Öllämpchen",
+   "genus": "f",
+   "hotspot": "hs-lampada",
+   "satz": "Пе́ред ико́ной гори́т лампа́да.",
+   "satz_de": "Vor der Ikone brennt ein Öllämpchen.",
+   "hinweis": "пе́ред ико́ной – Instrumental, denn пе́ред. лампа́да ist Subjekt: Nominativ."
+  },
+  {
+   "id": "panikadilo",
+   "ru": "паникади́ло",
+   "de": "der Kronleuchter (in der Kirche)",
+   "genus": "n",
+   "hotspot": "hs-panikadilo",
+   "satz": "Паникади́ло виси́т под ку́полом.",
+   "satz_de": "Der Kronleuchter hängt unter der Kuppel.",
+   "hinweis": "под ку́полом – Instrumental, denn под (unter) bei „wo?“. Endung -ом."
+  },
+  {
+   "id": "analoy",
+   "ru": "анало́й",
+   "de": "das Lesepult für die Ikone",
+   "genus": "m",
+   "hotspot": "hs-analoy",
+   "satz": "Ико́на лежи́т на анало́е.",
+   "satz_de": "Die Ikone liegt auf dem Pult.",
+   "hinweis": "на анало́е – Präpositiv, denn wo? -й wird zu -е."
+  },
+  {
+   "id": "kanun",
+   "ru": "кану́н",
+   "de": "der Totentisch (Tisch für Gedenkkerzen)",
+   "genus": "m",
+   "hotspot": "hs-kanun",
+   "satz": "Ря́дом с кану́ном гори́т мно́го свече́й.",
+   "satz_de": "Neben dem Gedenktisch brennen viele Kerzen.",
+   "hinweis": "ря́дом с кану́ном – Instrumental, denn ря́дом с (neben). мно́го свече́й – Genitiv Mehrzahl nach мно́го."
+  },
+  {
+   "id": "kadilo",
+   "ru": "кади́ло",
+   "de": "das Weihrauchfass",
+   "genus": "n",
+   "hotspot": "hs-kadilo",
+   "satz": "Свяще́нник кади́т кади́лом.",
+   "satz_de": "Der Priester schwenkt das Weihrauchfass.",
+   "hinweis": "кади́лом – Instrumental ohne Präposition: womit? (das Werkzeug). Endung -ом."
+  },
+  {
+   "id": "krest",
+   "ru": "крест",
+   "de": "das Kreuz",
+   "genus": "m",
+   "hotspot": "hs-krest",
+   "satz": "Иконоста́с венча́ется кресто́м.",
+   "satz_de": "Die Ikonostase ist oben mit einem Kreuz gekrönt.",
+   "hinweis": "кресто́м – Instrumental ohne Präposition: womit? Betonung wandert auf die Endung."
+  },
+  {
+   "id": "kniga",
+   "ru": "кни́га",
+   "de": "das Buch",
+   "genus": "f",
+   "hotspot": "hs-kniga",
+   "satz": "Дья́кон чита́ет по кни́ге.",
+   "satz_de": "Der Diakon liest aus dem Buch vor.",
+   "hinweis": "по кни́ге – Dativ, denn по (nach, aus … lesen) verlangt ihn. Endung -а → -е."
+  },
+  {
+   "id": "platok",
+   "ru": "плато́к",
+   "de": "das Kopftuch",
+   "genus": "m",
+   "hotspot": "hs-platok",
+   "satz": "Же́нщина покрыва́ет го́лову платко́м.",
+   "satz_de": "Die Frau bedeckt den Kopf mit einem Tuch.",
+   "hinweis": "платко́м – Instrumental ohne Präposition: womit? Das о fällt weg: плато́к → платко́м."
+  },
+  {
+   "id": "kupol",
+   "ru": "ку́пол",
+   "de": "die Kuppel",
+   "genus": "m",
+   "hotspot": "hs-kupol",
+   "satz": "Под ку́полом горя́т све́тлые о́кна.",
+   "satz_de": "Unter der Kuppel leuchten helle Fenster.",
+   "hinweis": "под ку́полом – Instrumental, denn под bei „wo?“."
+  },
+  {
+   "id": "svod",
+   "ru": "свод",
+   "de": "das Gewölbe",
+   "genus": "m",
+   "hotspot": "hs-svod",
+   "satz": "Обхо́д с ни́зким сво́дом о́чень у́зкий.",
+   "satz_de": "Der Umgang mit dem niedrigen Gewölbe ist sehr schmal.",
+   "hinweis": "с ни́зким сво́дом – Instrumental, denn с (mit). Adjektiv: -им, Substantiv: -ом."
+  },
+  {
+   "id": "lestnitsa",
+   "ru": "ле́стница",
+   "de": "die Treppe",
+   "genus": "f",
+   "hotspot": "hs-lestnitsa",
+   "satz": "По ле́стнице поднима́ются наве́рх.",
+   "satz_de": "Über die Treppe geht man nach oben.",
+   "hinweis": "по ле́стнице – Dativ, denn по (entlang, über). Endung -а → -е."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "Сте́ны покры́ты ро́списью.",
+   "satz_de": "Die Wände sind mit Malerei bedeckt.",
+   "hinweis": "ро́списью – Instrumental ohne Präposition: womit? Weiblich auf -ь: -ью."
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Fußboden",
+   "genus": "m",
+   "satz": "На полу́ лежи́т ковёр.",
+   "satz_de": "Auf dem Boden liegt ein Teppich.",
+   "hinweis": "на полу́ – Präpositiv, denn wo? Sonderendung -у́."
+  },
+  {
+   "id": "shatyor",
+   "ru": "шатёр",
+   "de": "das Zeltdach",
+   "genus": "m",
+   "satz": "Над на́ми высо́кий шатёр.",
+   "satz_de": "Über uns ist ein hohes Zeltdach.",
+   "hinweis": "над на́ми – Instrumental, denn над (über). мы → на́ми."
+  },
+  {
+   "id": "kokoshnik",
+   "ru": "коко́шник",
+   "de": "der Schmuckbogen",
+   "genus": "m",
+   "satz": "Коко́шник укра́шен бе́лым ка́мнем.",
+   "satz_de": "Der Schmuckbogen ist mit weißem Stein verziert.",
+   "hinweis": "бе́лым ка́мнем – Instrumental: womit? ка́мень → ка́мнем."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "Свет идёт из у́зкого окна́.",
+   "satz_de": "Das Licht kommt aus dem schmalen Fenster.",
+   "hinweis": "из окна́ – Genitiv, denn из (aus). Endung -а."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Ти́хо закро́йте дверь.",
+   "satz_de": "Schließen Sie leise die Tür.",
+   "hinweis": "дверь – Akkusativ, denn was? Weiblich auf -ь: unverändert."
+  },
+  {
+   "id": "portal",
+   "ru": "порта́л",
+   "de": "das verzierte Portal",
+   "genus": "m",
+   "satz": "Над порта́лом виси́т крест.",
+   "satz_de": "Über dem Portal hängt ein Kreuz.",
+   "hinweis": "над порта́лом – Instrumental, denn над (über)."
+  },
+  {
+   "id": "arka",
+   "ru": "а́рка",
+   "de": "der Bogen (Durchgang)",
+   "genus": "f",
+   "satz": "За а́ркой начина́ется обхо́д.",
+   "satz_de": "Hinter dem Bogen beginnt der Umgang.",
+   "hinweis": "за а́ркой – Instrumental, denn за (hinter) bei „wo?“. Endung -а → -ой."
+  },
+  {
+   "id": "soleya",
+   "ru": "солея́",
+   "de": "die Stufe vor der Ikonostase",
+   "genus": "f",
+   "satz": "Свяще́нник стои́т на солее́.",
+   "satz_de": "Der Priester steht auf der Stufe vor der Ikonenwand.",
+   "hinweis": "на солее́ – Präpositiv, denn wo? Endung -я → -е."
+  },
+  {
+   "id": "amvon",
+   "ru": "амво́н",
+   "de": "der Vorsprung vor der Königstür",
+   "genus": "m",
+   "satz": "Пе́ред амво́ном стоя́т лю́ди.",
+   "satz_de": "Vor dem Ambon stehen die Leute.",
+   "hinweis": "пе́ред амво́ном – Instrumental, denn пе́ред."
+  },
+  {
+   "id": "kovyor",
+   "ru": "ковёр",
+   "de": "der Teppich",
+   "genus": "m",
+   "satz": "Ма́ша идёт по ковру́.",
+   "satz_de": "Mascha geht über den Teppich.",
+   "hinweis": "по ковру́ – Dativ, denn по. Das ё fällt weg: ковёр → ковру́."
+  },
+  {
+   "id": "deisus",
+   "ru": "деи́сус",
+   "de": "die Deesis-Reihe (Fürbitte)",
+   "genus": "m",
+   "satz": "В деи́сусе все обраща́ются к Христу́.",
+   "satz_de": "In der Deesis-Reihe wenden sich alle an Christus.",
+   "hinweis": "в деи́сусе – Präpositiv, denn wo? к Христу́ – Dativ, denn к (zu)."
+  },
+  {
+   "id": "kiot",
+   "ru": "кио́т",
+   "de": "der Ikonenkasten",
+   "genus": "m",
+   "satz": "Ико́на стои́т в кио́те.",
+   "satz_de": "Die Ikone steht im Kasten.",
+   "hinweis": "в кио́те – Präpositiv, denn wo?"
+  },
+  {
+   "id": "polotentse",
+   "ru": "полоте́нце",
+   "de": "das gestickte Tuch",
+   "genus": "n",
+   "satz": "Ико́ну украша́ют полоте́нцем.",
+   "satz_de": "Die Ikone schmückt man mit einem Tuch.",
+   "hinweis": "полоте́нцем – Instrumental: womit? Endung -ем nach ц."
+  },
+  {
+   "id": "rospis",
+   "ru": "ро́спись",
+   "de": "die Wandmalerei",
+   "genus": "f",
+   "satz": "На ро́списи цветы́ и ли́стья.",
+   "satz_de": "Auf der Malerei sind Blumen und Blätter.",
+   "hinweis": "на ро́списи – Präpositiv, denn wo? Weiblich auf -ь: -и."
+  },
+  {
+   "id": "skameyka",
+   "ru": "скаме́йка",
+   "de": "die Bank",
+   "genus": "f",
+   "satz": "Ста́рый челове́к сиди́т на скаме́йке.",
+   "satz_de": "Ein alter Mensch sitzt auf der Bank.",
+   "hinweis": "на скаме́йке – Präpositiv, denn wo? In der Kirche steht man sonst."
+  },
+  {
+   "id": "stolik",
+   "ru": "сто́лик",
+   "de": "der Verkaufstisch",
+   "genus": "m",
+   "satz": "Све́чи покупа́ют за э́тим сто́ликом.",
+   "satz_de": "Die Kerzen kauft man an diesem Tisch.",
+   "hinweis": "за сто́ликом – Instrumental, denn за (am, hinter) bei „wo?“."
+  },
+  {
+   "id": "monety",
+   "ru": "моне́ты",
+   "de": "die Münzen",
+   "genus": "pl",
+   "satz": "Ба́бушка пла́тит моне́тами.",
+   "satz_de": "Die Großmutter bezahlt mit Münzen.",
+   "hinweis": "моне́тами – Instrumental Mehrzahl: womit? Endung -ами."
+  },
+  {
+   "id": "zapiska",
+   "ru": "запи́ска",
+   "de": "der Gedenkzettel",
+   "genus": "f",
+   "satz": "На запи́ске пи́шут имена́.",
+   "satz_de": "Auf den Zettel schreibt man Namen.",
+   "hinweis": "на запи́ске – Präpositiv, denn wo? имена́ – Mehrzahl von и́мя."
+  },
+  {
+   "id": "yashchik",
+   "ru": "я́щик",
+   "de": "der Spendenkasten",
+   "genus": "m",
+   "satz": "Моне́ту кладу́т в я́щик.",
+   "satz_de": "Die Münze legt man in den Kasten.",
+   "hinweis": "в я́щик – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка",
+   "de": "das Schild",
+   "genus": "f",
+   "satz": "На табли́чке напи́сано: «Све́чи».",
+   "satz_de": "Auf dem Schild steht: „Kerzen“.",
+   "hinweis": "на табли́чке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "korzina",
+   "ru": "корзи́на",
+   "de": "der Korb",
+   "genus": "f",
+   "satz": "Платки́ лежа́т в корзи́не.",
+   "satz_de": "Die Tücher liegen im Korb.",
+   "hinweis": "в корзи́не – Präpositiv, denn wo?"
+  },
+  {
+   "id": "tsep",
+   "ru": "цепь",
+   "de": "die Kette",
+   "genus": "f",
+   "satz": "Паникади́ло виси́т на цепи́.",
+   "satz_de": "Der Kronleuchter hängt an der Kette.",
+   "hinweis": "на цепи́ – Präpositiv, denn wo? Weiblich auf -ь: -и́."
+  },
+  {
+   "id": "vaza",
+   "ru": "ва́за",
+   "de": "die Vase",
+   "genus": "f",
+   "satz": "Цветы́ стоя́т в ва́зе пе́ред ико́ной.",
+   "satz_de": "Die Blumen stehen in der Vase vor der Ikone.",
+   "hinweis": "в ва́зе – Präpositiv; пе́ред ико́ной – Instrumental."
+  },
+  {
+   "id": "tsvety",
+   "ru": "цветы́",
+   "de": "die Blumen",
+   "genus": "pl",
+   "satz": "Ико́ну украша́ют цвета́ми.",
+   "satz_de": "Die Ikone schmückt man mit Blumen.",
+   "hinweis": "цвета́ми – Instrumental Mehrzahl: womit? Einzahl: цвето́к."
+  },
+  {
+   "id": "perila",
+   "ru": "пери́ла",
+   "de": "das Geländer",
+   "genus": "pl",
+   "satz": "Держи́тесь за пери́ла!",
+   "satz_de": "Halten Sie sich am Geländer fest!",
+   "hinweis": "пери́ла gibt es nur in der Mehrzahl. держа́ться за + Akkusativ: woran? за пери́ла."
+  },
+  {
+   "id": "sunduk",
+   "ru": "сунду́к",
+   "de": "die Truhe",
+   "genus": "m",
+   "satz": "Ста́рый сунду́к стои́т под сво́дом.",
+   "satz_de": "Die alte Truhe steht unter dem Gewölbe.",
+   "hinweis": "под сво́дом – Instrumental, denn под bei „wo?“."
+  },
+  {
+   "id": "podstavka",
+   "ru": "подста́вка",
+   "de": "der Ständer",
+   "genus": "f",
+   "satz": "Кни́га лежи́т на подста́вке.",
+   "satz_de": "Das Buch liegt auf dem Ständer.",
+   "hinweis": "на подста́вке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "svyashchennik",
+   "ru": "свяще́нник",
+   "de": "der Priester",
+   "genus": "m",
+   "satz": "Свяще́нника зову́т оте́ц Алексе́й.",
+   "satz_de": "Der Priester heißt Vater Alexej.",
+   "hinweis": "свяще́нника – Akkusativ, denn wen (nennt man so)? Lebewesen: wie im Genitiv."
+  },
+  {
+   "id": "ekskursovod",
+   "ru": "экскурсово́д",
+   "de": "die Museumsführerin",
+   "genus": "m",
+   "satz": "Я разгова́риваю с экскурсово́дом.",
+   "satz_de": "Ich spreche mit der Führerin.",
+   "hinweis": "с экскурсово́дом – Instrumental, denn с. Das Wort ist grammatisch männlich, auch bei einer Frau."
+  },
+  {
+   "id": "babushka",
+   "ru": "ба́бушка",
+   "de": "die Großmutter",
+   "genus": "f",
+   "satz": "Ма́ша пришла́ с ба́бушкой.",
+   "satz_de": "Mascha ist mit der Großmutter gekommen.",
+   "hinweis": "с ба́бушкой – Instrumental, denn с (mit)."
+  },
+  {
+   "id": "devochka",
+   "ru": "де́вочка",
+   "de": "das Mädchen",
+   "genus": "f",
+   "satz": "Ба́бушка стои́т ря́дом с де́вочкой.",
+   "satz_de": "Die Großmutter steht neben dem Mädchen.",
+   "hinweis": "с де́вочкой – Instrumental, denn ря́дом с (neben)."
+  }
+ ],
+ "raum": {
+  "helligkeit": 1.6,
+  "start": {
+   "x": 7.1,
+   "z": -0.8,
+   "dreh": 0.0,
+   "neig": 0.1
+  },
+  "grenzen": [
+   0.4,
+   -7.6,
+   11.1,
+   -0.45
+  ],
+  "orte": [
+   {
+    "x": 7.1,
+    "z": -0.8,
+    "dreh": 0.0,
+    "neig": 0.1,
+    "ru": "Вся це́рковь",
+    "de": "ganze Kirche"
+   },
+   {
+    "x": 7.1,
+    "z": -3.6,
+    "dreh": 0,
+    "neig": 0.16,
+    "ru": "Иконоста́с",
+    "de": "Ikonenwand"
+   },
+   {
+    "x": 7.1,
+    "z": -1.4,
+    "dreh": 0,
+    "neig": 0.95,
+    "ru": "Шатёр",
+    "de": "Zeltdach"
+   },
+   {
+    "x": 9.6,
+    "z": -3.0,
+    "dreh": 3.141592653589793,
+    "neig": -0.3,
+    "ru": "Свечи́ и сто́лик",
+    "de": "Kerzenverkauf"
+   },
+   {
+    "x": 4.6,
+    "z": -5.6,
+    "dreh": 1.0,
+    "neig": -0.25,
+    "ru": "Кану́н",
+    "de": "Gedenktisch"
+   },
+   {
+    "x": 8.2,
+    "z": -4.4,
+    "dreh": -1.5707963267948966,
+    "neig": -0.05,
+    "ru": "Восто́чная стена́",
+    "de": "rechte Wand"
+   },
+   {
+    "x": 1.1,
+    "z": -1.6,
+    "dreh": 0,
+    "neig": -0.05,
+    "ru": "Обхо́д",
+    "de": "Umgang"
+   }
+  ],
+  "wegpunkte": [
+   [
+    2.4,
+    -4.5
+   ],
+   [
+    1.1,
+    -4.5
+   ]
+  ],
+  "spiegel": [
+   7.1,
+   1.6,
+   -4.5
+  ],
+  "figuren": {
+   "svyashchennik": {
+    "name": "Оте́ц Алексе́й",
+    "stimme": "maennlich",
+    "haar": "#4a3a2c",
+    "oben": "#2a2a30",
+    "hose": "#2a2a30",
+    "wort": "svyashchennik",
+    "x": 9.7,
+    "z": -4.6,
+    "ry": -0.6
+   },
+   "ekskursovod": {
+    "name": "Еле́на Серге́евна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#7a4a2c",
+    "oben": "#2f4a6b",
+    "hose": "#2c3038",
+    "tuch": "#c9b48c",
+    "wort": "ekskursovod",
+    "x": 3.3,
+    "z": -3.1,
+    "ry": 1.0
+   },
+   "babushka": {
+    "name": "Ни́на Петро́вна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#c9c4bc",
+    "oben": "#8a6f9a",
+    "hose": "#5a4a58",
+    "tuch": "#b0674a",
+    "x": 3.3,
+    "z": -2.1,
+    "ry": 1.1
+   },
+   "masha": {
+    "name": "Ма́ша",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a5a30",
+    "oben": "#d8a23f",
+    "hose": "#4f6f8f",
+    "gross": 0.78,
+    "tuch": "#e8e2d0",
+    "wort": "devochka",
+    "x": 3.4,
+    "z": -1.3,
+    "ry": 1.2
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "svecha",
+   "ru": "Пе́рвая свеча́",
+   "de": "Die erste Kerze",
+   "zeichen": "🕯️",
+   "thema": "Eine Kerze kaufen und aufstellen",
+   "szenen": [
+    {
+     "ru": "Ма́ша и ба́бушка вхо́дят в собо́р.",
+     "de": "Mascha und Oma betreten die Kathedrale.",
+     "ort": {
+      "x": 7.2,
+      "z": -3.9,
+      "dreh": 3.141592653589793,
+      "neig": -0.15
+     },
+     "figuren": {
+      "masha": {
+       "x": 6.9,
+       "z": -1.4,
+       "ry": 3.141592653589793
+      },
+      "babushka": {
+       "x": 7.6,
+       "z": -1.4,
+       "ry": 3.141592653589793
+      }
+     }
+    },
+    {
+     "ru": "Ба́бушка, мо́жно мне свечу́?",
+     "de": "Oma, darf ich eine Kerze?",
+     "wer": "masha",
+     "figuren": {
+      "masha": {
+       "x": 7.0,
+       "z": -2.0,
+       "ry": 0.8
+      },
+      "babushka": {
+       "x": 7.8,
+       "z": -2.0,
+       "ry": -0.8
+      }
+     }
+    },
+    {
+     "ru": "Мо́жно. Снача́ла ку́пим её.",
+     "de": "Ja. Zuerst kaufen wir sie.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "Они́ подхо́дят к сто́лику со свеча́ми.",
+     "de": "Sie gehen zum Tisch mit den Kerzen.",
+     "ort": {
+      "x": 7.7,
+      "z": -3.9,
+      "dreh": -2.4,
+      "neig": -0.22
+     },
+     "figuren": {
+      "masha": {
+       "x": 9.3,
+       "z": -2.1,
+       "ry": 0.1
+      },
+      "babushka": {
+       "x": 10.2,
+       "z": -2.2,
+       "ry": -0.1
+      }
+     }
+    },
+    {
+     "ru": "Каку́ю свечу́ ты хо́чешь?",
+     "de": "Welche Kerze möchtest du?",
+     "wer": "babushka"
+    },
+    {
+     "ru": "Са́мую дли́нную! Её Бог лу́чше уви́дит.",
+     "de": "Die längste! Die sieht Gott besser.",
+     "wer": "masha"
+    },
+    {
+     "ru": "Гла́вное не длина́, а до́брое се́рдце.",
+     "de": "Wichtig ist nicht die Länge, sondern ein gutes Herz.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "Пото́м они́ иду́т к подсве́чнику у ико́ны.",
+     "de": "Dann gehen sie zum Kerzenständer bei der Ikone.",
+     "ort": {
+      "x": 7.5,
+      "z": -3.9,
+      "dreh": -0.55,
+      "neig": -0.2
+     },
+     "figuren": {
+      "masha": {
+       "x": 8.35,
+       "z": -6.7,
+       "ry": 2.0
+      },
+      "babushka": {
+       "x": 10.15,
+       "z": -6.6,
+       "ry": -2.0
+      },
+      "svyashchennik": {
+       "x": 10.8,
+       "z": -3.9,
+       "ry": -0.8
+      }
+     }
+    },
+    {
+     "ru": "Зажги́ свою́ свечу́ от друго́й.",
+     "de": "Zünde deine Kerze an einer anderen an.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "Ма́ша осторо́жно ста́вит свечу́ в песо́к.",
+     "de": "Mascha stellt die Kerze vorsichtig in den Sand.",
+     "ort": {
+      "x": 7.9,
+      "z": -4.6,
+      "dreh": -0.45,
+      "neig": -0.25
+     }
+    },
+    {
+     "ru": "А там, у кану́на, за кого́ ста́вят?",
+     "de": "Und dort am Gedenktisch, für wen stellt man sie?",
+     "ort": {
+      "x": 4.4,
+      "z": -3.6,
+      "dreh": 0.12,
+      "neig": -0.2
+     },
+     "wer": "masha",
+     "figuren": {
+      "masha": {
+       "x": 4.3,
+       "z": -5.7,
+       "ry": 0.3
+      },
+      "babushka": {
+       "x": 5.1,
+       "z": -5.6,
+       "ry": -0.3
+      }
+     }
+    },
+    {
+     "ru": "За тех, кого́ уже́ нет с на́ми.",
+     "de": "Für die, die nicht mehr bei uns sind.",
+     "ort": {
+      "x": 4.4,
+      "z": -3.6,
+      "dreh": 0.12,
+      "neig": -0.2
+     },
+     "wer": "babushka"
+    },
+    {
+     "ru": "Тогда́ моя́ свеча́ – за здоро́вье де́душки. Он жив и ждёт пирожки́!",
+     "de": "Dann ist meine Kerze für Opas Gesundheit. Er lebt ja und wartet auf Piroggen!",
+     "wer": "masha",
+     "figuren": {
+      "masha": {
+       "x": 8.35,
+       "z": -6.7,
+       "ry": 0.3
+      },
+      "babushka": {
+       "x": 10.15,
+       "z": -6.6,
+       "ry": -0.3
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что хо́чет Ма́ша?",
+     "de": "Was möchte Mascha?",
+     "richtig": {
+      "ru": "Она́ хо́чет поста́вить свечу́.",
+      "de": "Sie möchte eine Kerze aufstellen."
+     },
+     "falsch": [
+      {
+       "ru": "Она́ хо́чет купи́ть ико́ну.",
+       "de": "Sie möchte eine Ikone kaufen.",
+       "hinweis": "Am Tisch geht es um etwas, das brennt. Denk an die zweite Zeile."
+      },
+      {
+       "ru": "Она́ хо́чет уйти́ домо́й.",
+       "de": "Sie möchte nach Hause gehen.",
+       "hinweis": "Sie ist gerade erst gekommen und fragt etwas."
+      }
+     ]
+    },
+    {
+     "ru": "Каку́ю свечу́ выбира́ет Ма́ша?",
+     "de": "Welche Kerze wählt Mascha?",
+     "richtig": {
+      "ru": "Са́мую дли́нную.",
+      "de": "Die längste."
+     },
+     "falsch": [
+      {
+       "ru": "Са́мую ма́ленькую.",
+       "de": "Die kleinste.",
+       "hinweis": "Sie glaubt, man sieht sie dann gut – also groß oder klein?"
+      },
+      {
+       "ru": "Кра́сную.",
+       "de": "Die rote.",
+       "hinweis": "Von einer Farbe ist keine Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Отку́да Ма́ша зажига́ет свечу́?",
+     "de": "Woran zündet Mascha die Kerze an?",
+     "richtig": {
+      "ru": "От друго́й свечи́.",
+      "de": "An einer anderen Kerze."
+     },
+     "falsch": [
+      {
+       "ru": "От спи́чки.",
+       "de": "An einem Streichholz.",
+       "hinweis": "Streichhölzer kommen nicht vor. Hör auf die Großmutter."
+      },
+      {
+       "ru": "От лампа́ды.",
+       "de": "Am Öllämpchen.",
+       "hinweis": "Die Großmutter sagt „von einer anderen …“ – eine Lampe meint sie nicht."
+      }
+     ]
+    },
+    {
+     "ru": "За кого́ ста́вят све́чи у кану́на?",
+     "de": "Für wen stellt man Kerzen am Gedenktisch auf?",
+     "richtig": {
+      "ru": "За тех, кого́ уже́ нет.",
+      "de": "Für die Verstorbenen."
+     },
+     "falsch": [
+      {
+       "ru": "За живы́х и здоро́вых.",
+       "de": "Für die Lebenden und Gesunden.",
+       "hinweis": "Dafür stehen die Kerzen bei den Ikonen. Am Gedenktisch ist es anders."
+      },
+      {
+       "ru": "За дете́й.",
+       "de": "Für die Kinder.",
+       "hinweis": "Die Großmutter spricht von Menschen, die nicht mehr da sind."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    4,
+    8,
+    10
+   ]
+  },
+  {
+   "id": "povedenie",
+   "ru": "Как вести́ себя́ в хра́ме",
+   "de": "Wie man sich in der Kirche benimmt",
+   "zeichen": "🤫",
+   "thema": "Was man darf und muss: freundliche Regeln",
+   "szenen": [
+    {
+     "ru": "Пе́ред вхо́дом ба́бушка надева́ет плато́к.",
+     "de": "Vor dem Eingang bindet die Oma ein Kopftuch um.",
+     "blick": "babushka",
+     "figuren": {
+      "babushka": {
+       "x": 6.3,
+       "z": -1.2,
+       "ry": 1.5707963267948966
+      },
+      "masha": {
+       "x": 5.9,
+       "z": -1.7,
+       "ry": 1.5707963267948966
+      },
+      "ekskursovod": {
+       "x": 5.0,
+       "z": -3.6,
+       "ry": 0.8
+      }
+     }
+    },
+    {
+     "ru": "Ма́ша то́же берёт плато́к из корзи́ны.",
+     "de": "Auch Mascha nimmt ein Tuch aus dem Korb.",
+     "ort": {
+      "x": 6.7,
+      "z": -3.0,
+      "dreh": 2.65,
+      "neig": -0.3
+     },
+     "figuren": {
+      "masha": {
+       "x": 5.5,
+       "z": -1.3,
+       "ry": 0.2
+      }
+     }
+    },
+    {
+     "ru": "А де́душка то́же до́лжен носи́ть плато́к?",
+     "de": "Muss Opa auch ein Kopftuch tragen?",
+     "wer": "masha",
+     "figuren": {
+      "masha": {
+       "x": 6.6,
+       "z": -2.3,
+       "ry": 0.7
+      },
+      "babushka": {
+       "x": 7.4,
+       "z": -2.3,
+       "ry": -0.7
+      }
+     }
+    },
+    {
+     "ru": "Нет, мужчи́ны, наоборо́т, снима́ют ша́пку.",
+     "de": "Nein, Männer nehmen im Gegenteil die Mütze ab.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "В хра́ме говоря́т ти́хо и не бе́гают.",
+     "de": "In der Kirche spricht man leise und rennt nicht.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "А стоя́ть мо́жно как уго́дно?",
+     "de": "Und darf man stehen, wie man will?",
+     "wer": "masha"
+    },
+    {
+     "ru": "Я всегда́ стою́ лицо́м к иконоста́су.",
+     "de": "Ich stehe immer mit dem Gesicht zur Ikonenwand.",
+     "ort": {
+      "x": 8.3,
+      "z": -0.8,
+      "dreh": 0.34,
+      "neig": -0.05
+     },
+     "wer": "babushka",
+     "figuren": {
+      "babushka": {
+       "x": 7.4,
+       "z": -2.5,
+       "ry": 3.141592653589793
+      },
+      "masha": {
+       "x": 6.6,
+       "z": -2.4,
+       "ry": 3.141592653589793
+      }
+     }
+    },
+    {
+     "ru": "И не отвлека́й тех, кто мо́лится.",
+     "de": "Und lenk die nicht ab, die beten.",
+     "ort": {
+      "x": 8.3,
+      "z": -0.8,
+      "dreh": 0.34,
+      "neig": -0.05
+     },
+     "wer": "babushka",
+     "figuren": {
+      "ekskursovod": {
+       "x": 5.9,
+       "z": -3.0,
+       "ry": 0.8
+      }
+     }
+    },
+    {
+     "ru": "Люде́й, кото́рые мо́лятся, лу́чше не фотографи́ровать.",
+     "de": "Menschen, die beten, fotografiert man besser nicht.",
+     "wer": "ekskursovod"
+    },
+    {
+     "ru": "Вдруг о́чень гро́мко звони́т телефо́н.",
+     "de": "Plötzlich klingelt sehr laut ein Telefon.",
+     "ort": {
+      "x": 7.0,
+      "z": -4.6,
+      "dreh": 3.141592653589793,
+      "neig": -0.15
+     }
+    },
+    {
+     "ru": "Ба́бушка, э́то твой!",
+     "de": "Oma, das ist deins!",
+     "wer": "masha"
+    },
+    {
+     "ru": "Ой, прости́те! Бу́ду ти́ше воды́, ни́же травы́.",
+     "de": "Oh, Verzeihung! Ich werde mucksmäuschenstill sein.",
+     "wer": "babushka"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что надева́ет ба́бушка?",
+     "de": "Was bindet die Oma um?",
+     "richtig": {
+      "ru": "Плато́к.",
+      "de": "Ein Kopftuch."
+     },
+     "falsch": [
+      {
+       "ru": "Ша́пку.",
+       "de": "Eine Mütze.",
+       "hinweis": "Die Mütze nehmen Männer ab. Die Großmutter trägt etwas anderes."
+      },
+      {
+       "ru": "Пальто́.",
+       "de": "Einen Mantel.",
+       "hinweis": "Von einem Mantel ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лают мужчи́ны в хра́ме?",
+     "de": "Was tun Männer in der Kirche?",
+     "richtig": {
+      "ru": "Снима́ют ша́пку.",
+      "de": "Sie nehmen die Mütze ab."
+     },
+     "falsch": [
+      {
+       "ru": "Надева́ют плато́к.",
+       "de": "Sie binden ein Tuch um.",
+       "hinweis": "Das tun Frauen. Bei Männern ist es „наоборо́т“ – umgekehrt."
+      },
+      {
+       "ru": "Сидя́т на скаме́йке.",
+       "de": "Sie sitzen auf der Bank.",
+       "hinweis": "Die Bank ist für Ältere. Die Großmutter spricht vom Kopf."
+      }
+     ]
+    },
+    {
+     "ru": "Как всегда́ стои́т ба́бушка?",
+     "de": "Wie steht die Großmutter immer?",
+     "richtig": {
+      "ru": "Лицо́м к иконоста́су.",
+      "de": "Mit dem Gesicht zur Ikonenwand."
+     },
+     "falsch": [
+      {
+       "ru": "Спино́й к иконоста́су.",
+       "de": "Mit dem Rücken zur Ikonenwand.",
+       "hinweis": "Gerade andersherum: Sie sagt „лицо́м“ – mit dem Gesicht."
+      },
+      {
+       "ru": "Бо́ком к иконоста́су.",
+       "de": "Seitlich zur Ikonenwand.",
+       "hinweis": "Sie sagt „лицо́м“ – mit dem Gesicht, nicht mit der Seite (бо́ком)."
+      }
+     ]
+    },
+    {
+     "ru": "Чей телефо́н звони́т?",
+     "de": "Wessen Telefon klingelt?",
+     "richtig": {
+      "ru": "Телефо́н ба́бушки.",
+      "de": "Das Telefon der Großmutter."
+     },
+     "falsch": [
+      {
+       "ru": "Телефо́н Ма́ши.",
+       "de": "Maschas Telefon.",
+       "hinweis": "Mascha sagt „э́то твой“ – zu wem spricht sie?"
+      },
+      {
+       "ru": "Телефо́н экскурсово́да.",
+       "de": "Das Telefon der Führerin.",
+       "hinweis": "Die Führerin steht dabei, aber Mascha redet mit ihrer Oma."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    7,
+    10,
+    12
+   ]
+  },
+  {
+   "id": "ikonostas_lekcia",
+   "ru": "Еле́на объясня́ет иконоста́с",
+   "de": "Elena erklärt die Ikonostase",
+   "zeichen": "🖼️",
+   "thema": "Die Reihen der Ikonenwand und das „Fenster zum Himmel“",
+   "szenen": [
+    {
+     "ru": "Еле́на Серге́евна пока́зывает на иконоста́с.",
+     "de": "Jelena Sergejewna zeigt auf die Ikonenwand.",
+     "ort": {
+      "x": 6.6,
+      "z": -2.6,
+      "dreh": 0.05,
+      "neig": 0.08
+     },
+     "figuren": {
+      "ekskursovod": {
+       "x": 5.6,
+       "z": -5.6,
+       "ry": 0.3
+      },
+      "masha": {
+       "x": 7.0,
+       "z": -4.6,
+       "ry": 3.141592653589793
+      },
+      "babushka": {
+       "x": 8.3,
+       "z": -4.4,
+       "ry": 3.141592653589793
+      }
+     }
+    },
+    {
+     "ru": "Посереди́не – Ца́рские врата́.",
+     "de": "In der Mitte ist die Königstür.",
+     "ort": {
+      "x": 7.0,
+      "z": -2.8,
+      "dreh": 0.1,
+      "neig": 0.02
+     },
+     "wer": "ekskursovod"
+    },
+    {
+     "ru": "Спра́ва от них – Спаси́тель, сле́ва – Богоро́дица.",
+     "de": "Rechts davon der Erlöser, links die Gottesmutter.",
+     "ort": {
+      "x": 7.0,
+      "z": -2.8,
+      "dreh": 0.1,
+      "neig": 0.02
+     },
+     "wer": "ekskursovod"
+    },
+    {
+     "ru": "Э́то ни́жний, ме́стный ряд.",
+     "de": "Das ist die untere, die lokale Reihe.",
+     "ort": {
+      "x": 7.0,
+      "z": -2.8,
+      "dreh": 0.1,
+      "neig": 0.0
+     },
+     "wer": "ekskursovod"
+    },
+    {
+     "ru": "Вы́ше – деи́сус: все мо́лятся Христу́.",
+     "de": "Darüber die Deesis: Alle beten zu Christus.",
+     "ort": {
+      "x": 7.0,
+      "z": -2.6,
+      "dreh": 0.08,
+      "neig": 0.24
+     },
+     "wer": "ekskursovod"
+    },
+    {
+     "ru": "Ещё вы́ше – пра́здники и проро́ки.",
+     "de": "Noch höher sind die Feste und die Propheten.",
+     "ort": {
+      "x": 7.0,
+      "z": -2.4,
+      "dreh": 0.08,
+      "neig": 0.36
+     },
+     "wer": "ekskursovod"
+    },
+    {
+     "ru": "А кто хо́дит че́рез Ца́рские врата́?",
+     "de": "Und wer geht durch die Königstür?",
+     "ort": {
+      "x": 7.4,
+      "z": -2.4,
+      "dreh": 0.05,
+      "neig": 0.02
+     },
+     "wer": "masha"
+    },
+    {
+     "ru": "Свяще́нники и диа́коны, и то́лько во вре́мя слу́жбы.",
+     "de": "Priester und Diakone, und nur während des Gottesdienstes.",
+     "ort": {
+      "x": 7.0,
+      "z": -2.8,
+      "dreh": 0.1,
+      "neig": 0.02
+     },
+     "wer": "ekskursovod"
+    },
+    {
+     "ru": "Почему́ ико́ну называ́ют окно́м в Не́бо?",
+     "de": "Warum nennt man die Ikone ein Fenster zum Himmel?",
+     "ort": {
+      "x": 7.4,
+      "z": -2.4,
+      "dreh": 0.05,
+      "neig": 0.06
+     },
+     "wer": "masha"
+    },
+    {
+     "ru": "Ве́рующий смо́трит не то́лько на кра́ски.",
+     "de": "Wer glaubt, schaut nicht nur auf die Farben.",
+     "ort": {
+      "x": 7.0,
+      "z": -2.8,
+      "dreh": 0.1,
+      "neig": 0.08
+     },
+     "wer": "ekskursovod"
+    },
+    {
+     "ru": "Че́рез ико́ну он обраща́ется к тому́, кто на ней.",
+     "de": "Durch die Ikone wendet er sich an den, der darauf ist.",
+     "ort": {
+      "x": 7.0,
+      "z": -2.8,
+      "dreh": 0.1,
+      "neig": 0.08
+     },
+     "wer": "ekskursovod"
+    },
+    {
+     "ru": "Ма́ша смо́трит на ико́ны, пото́м на о́кна.",
+     "de": "Mascha schaut auf die Ikonen, dann auf die Fenster.",
+     "ort": {
+      "x": 7.8,
+      "z": -1.6,
+      "dreh": 0.15,
+      "neig": 0.3
+     }
+    },
+    {
+     "ru": "Зна́чит, здесь о́чень мно́го о́кон!",
+     "de": "Dann gibt es hier aber sehr viele Fenster!",
+     "ort": {
+      "x": 7.8,
+      "z": -1.6,
+      "dreh": 0.15,
+      "neig": 0.3
+     },
+     "wer": "masha"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что нахо́дится посереди́не иконоста́са?",
+     "de": "Was ist in der Mitte der Ikonenwand?",
+     "richtig": {
+      "ru": "Ца́рские врата́.",
+      "de": "Die Königstür."
+     },
+     "falsch": [
+      {
+       "ru": "Окно́.",
+       "de": "Ein Fenster.",
+       "hinweis": "Mit dem Fenster ist später ein Bild gemeint. In der Mitte kann man hindurchgehen."
+      },
+      {
+       "ru": "Паникади́ло.",
+       "de": "Der Kronleuchter.",
+       "hinweis": "Der hängt an der Decke, nicht in der Wand."
+      }
+     ]
+    },
+    {
+     "ru": "Кто спра́ва от Ца́рских врат?",
+     "de": "Wer ist rechts von der Königstür?",
+     "richtig": {
+      "ru": "Спаси́тель.",
+      "de": "Der Erlöser."
+     },
+     "falsch": [
+      {
+       "ru": "Богоро́дица.",
+       "de": "Die Gottesmutter.",
+       "hinweis": "Sie ist auf der anderen Seite: сле́ва."
+      },
+      {
+       "ru": "Проро́ки.",
+       "de": "Die Propheten.",
+       "hinweis": "Die stehen viel höher."
+      }
+     ]
+    },
+    {
+     "ru": "Кто прохо́дит че́рез Ца́рские врата́?",
+     "de": "Wer geht durch die Königstür?",
+     "richtig": {
+      "ru": "Свяще́нники и диа́коны.",
+      "de": "Priester und Diakone."
+     },
+     "falsch": [
+      {
+       "ru": "Все тури́сты.",
+       "de": "Alle Touristen.",
+       "hinweis": "Die Tür ist nicht für alle. Hör noch einmal die Antwort der Führerin."
+      },
+      {
+       "ru": "То́лько де́ти.",
+       "de": "Nur Kinder.",
+       "hinweis": "Kinder sind nicht gemeint."
+      }
+     ]
+    },
+    {
+     "ru": "Как называ́ют ико́ну?",
+     "de": "Wie nennt man die Ikone?",
+     "richtig": {
+      "ru": "Окно́м в Не́бо.",
+      "de": "Ein Fenster zum Himmel."
+     },
+     "falsch": [
+      {
+       "ru": "Зе́ркалом.",
+       "de": "Einen Spiegel.",
+       "hinweis": "Mascha nennt ein Ding mit Glas, durch das man hinausschaut."
+      },
+      {
+       "ru": "Две́рью в дом.",
+       "de": "Eine Tür ins Haus.",
+       "hinweis": "Die Frage nennt ein anderes Bild."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    5,
+    7,
+    9,
+    13
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-tsarskie_vrata": {
+    "ru": "Ца́рские врата́",
+    "de": "die Königstür"
+   },
+   "ziel-u-spas": {
+    "ru": "Спаси́тель",
+    "de": "der Erlöser (Christus)"
+   },
+   "ziel-u-bogomater": {
+    "ru": "Богоро́дица",
+    "de": "die Gottesmutter"
+   },
+   "ziel-u-svecha": {
+    "ru": "свеча́",
+    "de": "die Kerze"
+   },
+   "ziel-u-podsvechnik": {
+    "ru": "подсве́чник",
+    "de": "der Kerzenständer"
+   },
+   "ziel-u-lampada": {
+    "ru": "лампа́да",
+    "de": "das Öllämpchen"
+   },
+   "ziel-u-panikadilo": {
+    "ru": "паникади́ло",
+    "de": "der Kronleuchter (in der Kirche)"
+   },
+   "ziel-u-analoy": {
+    "ru": "анало́й",
+    "de": "das Lesepult für die Ikone"
+   },
+   "ziel-u-kanun": {
+    "ru": "кану́н",
+    "de": "der Totentisch (Tisch für Gedenkkerzen)"
+   },
+   "ziel-u-kadilo": {
+    "ru": "кади́ло",
+    "de": "das Weihrauchfass"
+   },
+   "ziel-u-kniga": {
+    "ru": "кни́га",
+    "de": "das Buch"
+   },
+   "ziel-u-platok": {
+    "ru": "плато́к",
+    "de": "das Kopftuch"
+   },
+   "ziel-u-dver": {
+    "ru": "дверь",
+    "de": "die Tür"
+   },
+   "ziel-u-soleya": {
+    "ru": "солея́",
+    "de": "die Stufe vor der Ikonostase"
+   },
+   "ziel-u-polotentse": {
+    "ru": "полоте́нце",
+    "de": "das gestickte Tuch"
+   },
+   "ziel-u-skameyka": {
+    "ru": "скаме́йка",
+    "de": "die Bank"
+   },
+   "ziel-u-stolik": {
+    "ru": "сто́лик",
+    "de": "der Verkaufstisch"
+   },
+   "ziel-u-zapiska": {
+    "ru": "запи́ска",
+    "de": "der Gedenkzettel"
+   },
+   "ziel-u-yashchik": {
+    "ru": "я́щик",
+    "de": "der Spendenkasten"
+   },
+   "ziel-u-tablichka": {
+    "ru": "табли́чка",
+    "de": "das Schild"
+   },
+   "ziel-u-korzina": {
+    "ru": "корзи́на",
+    "de": "der Korb"
+   },
+   "ziel-u-sunduk": {
+    "ru": "сунду́к",
+    "de": "die Truhe"
+   }
+  },
+  "zadaniya": {
+   "titel": "In der Kirche helfen",
+   "text": "Hör zu und tippe das richtige Ding an. Geh dabei leise.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "khram_vnutri01",
+     "ru": "Покажи́, где Спаси́тель.",
+     "de": "Zeig mir, wo der Erlöser ist.",
+     "ziel": "ziel-u-spas",
+     "hinweis": "Er ist rechts von der Königstür.",
+     "falsch": {
+      "ziel-u-bogomater": "Das ist die Gottesmutter mit dem Kind, links von der Tür."
+     },
+     "danach": {
+      "ru": "Да, э́то о́браз Спаси́теля.",
+      "de": "Ja, das ist das Bild des Erlösers."
+     }
+    },
+    {
+     "id": "khram_vnutri02",
+     "ru": "А где Богоро́дица?",
+     "de": "Und wo ist die Gottesmutter?",
+     "ziel": "ziel-u-bogomater",
+     "hinweis": "Sie ist links von der Königstür und trägt das Kind.",
+     "falsch": {
+      "ziel-u-spas": "Das ist der Erlöser. Die Gottesmutter ist auf der anderen Seite."
+     },
+     "danach": {
+      "ru": "Пра́вильно, она́ с младе́нцем.",
+      "de": "Richtig, sie hat das Kind bei sich."
+     }
+    },
+    {
+     "id": "khram_vnutri03",
+     "ru": "Где продаю́т све́чи?",
+     "de": "Wo werden Kerzen verkauft?",
+     "ziel": "ziel-u-stolik",
+     "hinweis": "Der Tisch mit dem Schild steht rechts vom Eingang.",
+     "falsch": {
+      "ziel-u-podsvechnik": "Am Ständer stellt man Kerzen auf, man kauft sie dort nicht."
+     },
+     "danach": {
+      "ru": "Здесь мо́жно купи́ть свечу́.",
+      "de": "Hier kann man eine Kerze kaufen."
+     }
+    },
+    {
+     "id": "khram_vnutri04",
+     "ru": "Возьми́ свечу́!",
+     "de": "Nimm eine Kerze!",
+     "ziel": "ziel-u-svecha",
+     "hinweis": "Sie ist dünn und gelb.",
+     "falsch": {
+      "ziel-u-kadilo": "Das ist das Weihrauchfass, das benutzt nur der Priester."
+     },
+     "danach": {
+      "ru": "Спаси́бо. Держи́ осторо́жно.",
+      "de": "Danke. Halte sie vorsichtig."
+     }
+    },
+    {
+     "id": "khram_vnutri05",
+     "ru": "Положи́ моне́ту в я́щик.",
+     "de": "Leg eine Münze in den Spendenkasten.",
+     "ziel": "ziel-u-yashchik",
+     "hinweis": "Der Kasten mit dem Schlitz steht auf dem Kerzentisch.",
+     "falsch": {
+      "ziel-u-korzina": "In den Korb kommen die Tücher, kein Geld.",
+      "ziel-u-sunduk": "Die Truhe steht im Umgang. Der Kasten steht beim Verkauf."
+     },
+     "danach": {
+      "ru": "Да вознагради́т вас Бог.",
+      "de": "Vergelt's Gott."
+     }
+    },
+    {
+     "id": "khram_vnutri06",
+     "ru": "Напиши́ имена́ на запи́ске.",
+     "de": "Schreib die Namen auf den Zettel.",
+     "ziel": "ziel-u-zapiska",
+     "hinweis": "Er liegt auf dem Kerzentisch.",
+     "falsch": {
+      "ziel-u-kniga": "Das ist ein Kirchenbuch, darin schreibt man nicht.",
+      "ziel-u-tablichka": "Das ist ein Schild."
+     },
+     "danach": {
+      "ru": "Мы помо́лимся за них.",
+      "de": "Wir werden für sie beten."
+     }
+    },
+    {
+     "id": "khram_vnutri07",
+     "ru": "Возьми́ плато́к.",
+     "de": "Nimm ein Kopftuch.",
+     "ziel": "ziel-u-platok",
+     "hinweis": "Die Tücher liegen im Korb neben der Tür.",
+     "falsch": {
+      "ziel-u-polotentse": "Das ist ein gesticktes Tuch zum Schmuck der Ikone, kein Kopftuch.",
+      "ziel-u-korzina": "Fast! Das ist der Korb. Darin liegen die Tücher."
+     },
+     "danach": {
+      "ru": "Тебе́ идёт!",
+      "de": "Das steht dir!"
+     }
+    },
+    {
+     "id": "khram_vnutri08",
+     "ru": "Поста́вь свечу́ за упоко́й.",
+     "de": "Stell die Kerze für die Verstorbenen auf.",
+     "ziel": "ziel-u-kanun",
+     "hinweis": "Der Tisch mit dem Kreuz steht links.",
+     "falsch": {
+      "ziel-u-podsvechnik": "Bei den Ikonen stellt man Kerzen für die Gesundheit auf."
+     },
+     "danach": {
+      "ru": "Здесь вспомина́ют уме́рших.",
+      "de": "Hier gedenkt man der Verstorbenen."
+     }
+    },
+    {
+     "id": "khram_vnutri09",
+     "ru": "Поста́вь свечу́ за здра́вие.",
+     "de": "Stell die Kerze für die Gesundheit auf.",
+     "ziel": "ziel-u-podsvechnik",
+     "hinweis": "Der runde Ständer steht vor den Ikonen.",
+     "falsch": {
+      "ziel-u-kanun": "Am кану́н gedenkt man der Verstorbenen."
+     },
+     "danach": {
+      "ru": "Дай Бог здоро́вья!",
+      "de": "Gott gebe Gesundheit!"
+     }
+    },
+    {
+     "id": "khram_vnutri10",
+     "ru": "Покажи́ кни́гу дья́кона.",
+     "de": "Zeig mir das Buch des Diakons.",
+     "ziel": "ziel-u-kniga",
+     "hinweis": "Es liegt aufgeschlagen auf einem Ständer.",
+     "falsch": {
+      "ziel-u-zapiska": "Das ist nur ein Zettel.",
+      "ziel-u-analoy": "Auf dem Pult in der Mitte liegt eine Ikone, kein Buch."
+     },
+     "danach": {
+      "ru": "По э́той кни́ге чита́ют.",
+      "de": "Aus diesem Buch wird vorgelesen."
+     }
+    },
+    {
+     "id": "khram_vnutri11",
+     "ru": "Где мо́жно посиде́ть?",
+     "de": "Wo kann man sich setzen?",
+     "ziel": "ziel-u-skameyka",
+     "hinweis": "Sie steht an der rechten Wand.",
+     "falsch": {
+      "ziel-u-sunduk": "Die Truhe ist kein Sitz. Gesucht ist die Bank.",
+      "ziel-u-soleya": "Auf der Stufe vor der Ikonenwand setzt man sich nicht."
+     },
+     "danach": {
+      "ru": "Отдохни́те, пожа́луйста.",
+      "de": "Ruhen Sie sich bitte aus."
+     }
+    },
+    {
+     "id": "khram_vnutri12",
+     "ru": "Посмотри́ наве́рх, на паникади́ло.",
+     "de": "Schau nach oben, auf den Kronleuchter.",
+     "ziel": "ziel-u-panikadilo",
+     "hinweis": "Er hängt an einer langen Kette.",
+     "falsch": {
+      "ziel-u-lampada": "Das ist das kleine Öllämpchen. Gesucht ist der große Leuchter in der Mitte."
+     },
+     "danach": {
+      "ru": "Како́й краси́вый свет!",
+      "de": "Was für ein schönes Licht!"
+     }
+    },
+    {
+     "id": "khram_vnutri13",
+     "ru": "Где табли́чка про телефо́н?",
+     "de": "Wo ist das Schild zum Telefon?",
+     "ziel": "ziel-u-tablichka",
+     "hinweis": "Es hängt neben der Eingangstür.",
+     "falsch": {
+      "ziel-u-dver": "Das ist die Tür. Das Schild hängt daneben."
+     },
+     "danach": {
+      "ru": "Спаси́бо, что вы́ключили телефо́н.",
+      "de": "Danke, dass Sie das Telefon ausgeschaltet haben."
+     }
+    },
+    {
+     "id": "khram_vnutri14",
+     "ru": "Подойди́ к Ца́рским врата́м.",
+     "de": "Geh zur Königstür.",
+     "ziel": "ziel-u-tsarskie_vrata",
+     "hinweis": "Sie ist in der Mitte der Ikonenwand. Nur anschauen!",
+     "falsch": {
+      "ziel-u-dver": "Das ist die Eingangstür."
+     },
+     "danach": {
+      "ru": "Да́льше нельзя́: там алта́рь.",
+      "de": "Weiter darf man nicht: Dort ist der Altar."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "instr",
+   "titel": "Vor, hinter, unter, mit",
+   "zeichen": "🕯️",
+   "art": "luecke",
+   "regel": "<p><b>Instrumental</b> – der Fall für <b>womit?</b> (кади́лом, моне́тами) und nach <b>пе́ред, за, под, над, ря́дом с, с</b>.</p><table><tr><th>Grundform</th><th>Instrumental</th></tr><tr><td>ку́пол (m)</td><td><b>ку́полом</b></td></tr><tr><td>окно́ (n)</td><td><b>окно́м</b></td></tr><tr><td>ико́на (f)</td><td><b>ико́ной</b></td></tr><tr><td>свеча́ (f)</td><td><b>свечо́й</b></td></tr><tr><td>врата́ (pl)</td><td><b>врата́ми</b></td></tr></table><p>Vor zwei Konsonanten heißt „mit“ oft <b>со</b>: со свечо́й.</p>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "Ба́бушка стои́т пе́ред ….",
+     "de": "Die Großmutter steht vor der Ikone.",
+     "richtig": {
+      "text": "ико́ной",
+      "erkl": "пе́ред + Instrumental, denn wo? ико́на → ико́ной.",
+      "de": "Die Großmutter steht vor der Ikone."
+     },
+     "falsch": [
+      {
+       "text": "ико́на",
+       "de": "die Ikone",
+       "hinweis": "Das ist die Grundform. Nach пе́ред braucht man den Instrumental."
+      },
+      {
+       "text": "ико́ну",
+       "de": "die Ikone (wen/was)",
+       "hinweis": "Das ist Akkusativ. пе́ред bei „wo?“ verlangt den Instrumental."
+      }
+     ],
+     "blick": "ikona"
+    },
+    {
+     "text": "Алта́рь нахо́дится за ….",
+     "de": "Der Altarraum ist hinter der Ikonenwand.",
+     "richtig": {
+      "text": "иконоста́сом",
+      "erkl": "за + Instrumental, denn wo? Endung -ом.",
+      "de": "Der Altarraum ist hinter der Ikonenwand."
+     },
+     "falsch": [
+      {
+       "text": "иконоста́с",
+       "de": "die Ikonenwand",
+       "hinweis": "Das ist die Grundform. за bei „wo?“ verlangt den Instrumental."
+      },
+      {
+       "text": "иконоста́са",
+       "de": "der Ikonenwand (wessen)",
+       "hinweis": "Das ist Genitiv. за verlangt hier den Instrumental."
+      }
+     ],
+     "blick": "ikonostas"
+    },
+    {
+     "text": "Паникади́ло виси́т под ….",
+     "de": "Der Kronleuchter hängt unter der Kuppel.",
+     "richtig": {
+      "text": "ку́полом",
+      "erkl": "под + Instrumental, denn wo? ку́пол → ку́полом.",
+      "de": "Der Kronleuchter hängt unter der Kuppel."
+     },
+     "falsch": [
+      {
+       "text": "ку́пол",
+       "de": "die Kuppel",
+       "hinweis": "Das ist die Grundform."
+      },
+      {
+       "text": "ку́поле",
+       "de": "in der Kuppel (wo)",
+       "hinweis": "Das ist Präpositiv, nach в oder на. под verlangt den Instrumental."
+      }
+     ],
+     "blick": "kupol"
+    },
+    {
+     "text": "Ма́ша идёт со ….",
+     "de": "Mascha geht mit einer Kerze.",
+     "richtig": {
+      "text": "свечо́й",
+      "erkl": "с (со) + Instrumental, denn womit? свеча́ → свечо́й.",
+      "de": "Mascha geht mit einer Kerze."
+     },
+     "falsch": [
+      {
+       "text": "свечу́",
+       "de": "die Kerze (wen/was)",
+       "hinweis": "Das ist Akkusativ. Nach с (mit) steht der Instrumental."
+      },
+      {
+       "text": "свечи́",
+       "de": "der Kerze (wessen)",
+       "hinweis": "Das ist Genitiv. Nach с (mit) steht der Instrumental."
+      }
+     ],
+     "blick": "svecha"
+    },
+    {
+     "text": "Свяще́нник стои́т пе́ред Ца́рскими ….",
+     "de": "Der Priester steht vor der Königstür.",
+     "richtig": {
+      "text": "врата́ми",
+      "erkl": "пе́ред + Instrumental. врата́ ist Mehrzahl: -ами.",
+      "de": "Der Priester steht vor der Königstür."
+     },
+     "falsch": [
+      {
+       "text": "врата́",
+       "de": "die Tür (Mehrzahl)",
+       "hinweis": "Das ist die Grundform. пе́ред verlangt den Instrumental."
+      },
+      {
+       "text": "врат",
+       "de": "der Tür (wessen)",
+       "hinweis": "Das ist der Genitiv Mehrzahl, nach от. пе́ред braucht den Instrumental."
+      }
+     ],
+     "blick": "tsarskie_vrata"
+    },
+    {
+     "text": "Ря́дом с … гори́т мно́го свече́й.",
+     "de": "Neben dem Gedenktisch brennen viele Kerzen.",
+     "richtig": {
+      "text": "кану́ном",
+      "erkl": "ря́дом с + Instrumental. кану́н → кану́ном.",
+      "de": "Neben dem Gedenktisch brennen viele Kerzen."
+     },
+     "falsch": [
+      {
+       "text": "кану́на",
+       "de": "des Gedenktisches",
+       "hinweis": "Das ist Genitiv. ря́дом с verlangt den Instrumental."
+      },
+      {
+       "text": "кану́не",
+       "de": "am Gedenktisch (wo)",
+       "hinweis": "Das ist Präpositiv, nach на. с verlangt den Instrumental."
+      }
+     ],
+     "blick": "kanun"
+    },
+    {
+     "text": "Свяще́нник кади́т ….",
+     "de": "Der Priester schwenkt das Weihrauchfass.",
+     "richtig": {
+      "text": "кади́лом",
+      "erkl": "Ohne Präposition: womit? – Instrumental.",
+      "de": "Der Priester schwenkt das Weihrauchfass."
+     },
+     "falsch": [
+      {
+       "text": "кади́ло",
+       "de": "das Weihrauchfass",
+       "hinweis": "Das ist die Grundform. Gefragt ist „womit?“."
+      },
+      {
+       "text": "кади́ла",
+       "de": "des Weihrauchfasses",
+       "hinweis": "Das ist Genitiv. Gefragt ist „womit?“."
+      }
+     ],
+     "blick": "kadilo"
+    },
+    {
+     "text": "Же́нщина покрыва́ет го́лову ….",
+     "de": "Die Frau bedeckt den Kopf mit einem Tuch.",
+     "richtig": {
+      "text": "платко́м",
+      "erkl": "Womit? – Instrumental ohne Präposition. плато́к → платко́м.",
+      "de": "Die Frau bedeckt den Kopf mit einem Tuch."
+     },
+     "falsch": [
+      {
+       "text": "плато́к",
+       "de": "das Kopftuch",
+       "hinweis": "Das ist die Grundform. Womit bedeckt sie den Kopf?"
+      },
+      {
+       "text": "платка́",
+       "de": "des Kopftuchs",
+       "hinweis": "Das ist Genitiv. Womit? braucht den Instrumental."
+      }
+     ],
+     "blick": "platok"
+    },
+    {
+     "text": "Ико́ну называ́ют ….",
+     "de": "Die Ikone nennt man ein Fenster.",
+     "richtig": {
+      "text": "окно́м",
+      "erkl": "называ́ть + Instrumental: man nennt etwas „wie“? окно́ → окно́м.",
+      "de": "Die Ikone nennt man ein Fenster."
+     },
+     "falsch": [
+      {
+       "text": "окно́",
+       "de": "Fenster",
+       "hinweis": "Nach называ́ть steht der Name im Instrumental."
+      },
+      {
+       "text": "окна́",
+       "de": "des Fensters",
+       "hinweis": "Das ist Genitiv. Nach называ́ть steht der Instrumental."
+      }
+     ],
+     "blick": "okno"
+    }
+   ]
+  },
+  {
+   "id": "mozhno",
+   "titel": "Darf man? Muss man?",
+   "zeichen": "🤫",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p><b>мо́жно</b> – man darf, man kann; <b>нельзя́</b> – man darf nicht; <b>ну́жно</b> – man muss. Danach steht der <b>Infinitiv</b> (-ть): <b>Здесь ну́жно говори́ть ти́хо.</b></p><p>Mit <b>мне, тебе́, вам</b> (Dativ: wem?) sagt man, für wen es gilt: <b>Мне мо́жно?</b></p>",
+   "aufgaben": [
+    {
+     "ru": "В хра́ме ну́жно говори́ть ти́хо.",
+     "de": "In der Kirche muss man leise sprechen.",
+     "dazu": [
+      "говоря́т"
+     ],
+     "auch": [
+      "Ти́хо говори́ть ну́жно в хра́ме.",
+      "Ну́жно говори́ть ти́хо в хра́ме.",
+      "Говори́ть в хра́ме ну́жно ти́хо."
+     ],
+     "erkl": "ну́жно + Infinitiv говори́ть. в хра́ме – Präpositiv, denn wo?"
+    },
+    {
+     "ru": "Здесь нельзя́ бе́гать.",
+     "de": "Hier darf man nicht rennen.",
+     "dazu": [
+      "бе́гают"
+     ],
+     "auch": [
+      "Бе́гать здесь нельзя́.",
+      "Нельзя́ здесь бе́гать."
+     ],
+     "erkl": "нельзя́ + Infinitiv бе́гать."
+    },
+    {
+     "ru": "Мо́жно мне поста́вить свечу́?",
+     "de": "Darf ich eine Kerze aufstellen?",
+     "dazu": [
+      "поста́вил"
+     ],
+     "auch": [
+      "Мне мо́жно поста́вить свечу́?"
+     ],
+     "erkl": "мне – Dativ, denn wem? свечу́ – Akkusativ, denn was?"
+    },
+    {
+     "ru": "Мужчи́нам ну́жно снять ша́пку.",
+     "de": "Männer müssen die Mütze abnehmen.",
+     "dazu": [
+      "мужчи́ны"
+     ],
+     "auch": [
+      "Ну́жно мужчи́нам снять ша́пку."
+     ],
+     "erkl": "мужчи́нам – Dativ Mehrzahl, denn wem? (wer muss)."
+    },
+    {
+     "ru": "Я всегда́ стою́ лицо́м к иконоста́су.",
+     "de": "Ich stehe immer mit dem Gesicht zur Ikonenwand.",
+     "dazu": [
+      "лицо́"
+     ],
+     "auch": [
+      "Я всегда́ стою́ к иконоста́су лицо́м.",
+      "К иконоста́су я всегда́ стою́ лицо́м."
+     ],
+     "erkl": "лицо́м – Instrumental: womit ist man ihr zugewandt? к иконоста́су – Dativ, denn к."
+    },
+    {
+     "ru": "Телефо́н ну́жно вы́ключить.",
+     "de": "Das Telefon muss man ausschalten.",
+     "dazu": [
+      "вы́ключил"
+     ],
+     "auch": [
+      "Ну́жно вы́ключить телефо́н.",
+      "Вы́ключить телефо́н ну́жно."
+     ],
+     "erkl": "вы́ключить – vollendeter Infinitiv: einmal, fertig."
+    },
+    {
+     "ru": "Мо́жно здесь фотографи́ровать?",
+     "de": "Darf man hier fotografieren?",
+     "dazu": [
+      "фо́то"
+     ],
+     "auch": [
+      "Здесь мо́жно фотографи́ровать?",
+      "Фотографи́ровать здесь мо́жно?"
+     ],
+     "erkl": "мо́жно + Infinitiv фотографи́ровать – so fragt man um Erlaubnis."
+    }
+   ]
+  },
+  {
+   "id": "slova",
+   "titel": "Kirchenwörter",
+   "zeichen": "🧩",
+   "art": "paare",
+   "regel": "<p>Ordne die russischen Wörter den deutschen zu. Die Wörter findest du auch in der Kirche.</p>",
+   "aufgaben": [
+    {
+     "paare": [
+      [
+       "ико́на",
+       "die Ikone"
+      ],
+      [
+       "свеча́",
+       "die Kerze"
+      ],
+      [
+       "ку́пол",
+       "die Kuppel"
+      ],
+      [
+       "крест",
+       "das Kreuz"
+      ],
+      [
+       "плато́к",
+       "das Kopftuch"
+      ]
+     ]
+    },
+    {
+     "paare": [
+      [
+       "лампа́да",
+       "das Öllämpchen"
+      ],
+      [
+       "кади́ло",
+       "das Weihrauchfass"
+      ],
+      [
+       "паникади́ло",
+       "der Kronleuchter"
+      ],
+      [
+       "подсве́чник",
+       "der Kerzenständer"
+      ],
+      [
+       "анало́й",
+       "das Lesepult"
+      ]
+     ]
+    },
+    {
+     "paare": [
+      [
+       "свяще́нник",
+       "der Priester"
+      ],
+      [
+       "алта́рь",
+       "der Altarraum"
+      ],
+      [
+       "иконоста́с",
+       "die Ikonenwand"
+      ],
+      [
+       "моли́тва",
+       "das Gebet"
+      ],
+      [
+       "слу́жба",
+       "der Gottesdienst"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -33,7 +33,7 @@ ADJP2 = rf"(?:{ADJ}\s+){{0,2}}"     # bis zu zwei Adjektive: на Большо́
 # Adverbien sind kein Nomen („в мавзоле́й мо́жно“)
 # Vergangenheitsformen, die nie ein Nomen sind („Александр Невский победил“)
 VERBEN_NIE_NOMEN = ("победил|победила|победили|построил|построила|построили|стоял|стояла|стояли|собрали|умерли|погибли|работали|"
-                     "воевали|стреляли|писали|жили|потеряли|проиграли|получили|освободили|сожгли|росли|шли|плыли|вытрет|вытрут")
+                     "воевали|стреляли|писали|жили|потеряли|проиграли|получили|освободили|сожгли|росли|шли|плыли|вытрет|вытрут|помогает|помогают")
 KEIN_NOMEN_ADV = r"(?!(?:можно|нельзя|надо|нужно|тоже|очень|уже|еще|сейчас|здесь|там|тут|мало|много|он|она|оно|они|и|или|но|не|висит|висят|лежит|лежат|стоит|стоят|сидит|сидят|взяли|взял|взяла|был|была|было|были|ушла|ушли|ушёл|пришёл|пришли|пришла|стал|стала|стали|спустили|идет|идут|" + VERBEN_NIE_NOMEN + r")(?![\p{L}]))"
 
 
@@ -336,7 +336,7 @@ regel("na_zdorove", r"на\s+здоровье", "на здоро́вье – Woh
       ueb="Gern geschehen – viel Freude damit")
 
 # Kleidung, zweiter Teil (Dezember 2026: Wer ist das? / Einkleiden / Umtausch / Maßatelier) – vor den allgemeinen Präpositionsregeln
-regel("na_ney_nom", r"на\s+(?:(?<ney>ней)|(?<nem>нем)|(?<mne>мне)|(?<andere>тебе|нас|вас|них))",
+regel("na_ney_nom", r"на\s+(?:(?<ney>ней)|(?<nem>нем)|(?<mne>мне)|(?<andere>тебе|нас|вас|них))(?=\s+(?:[\p{L}]+(?:ый|ий|ой|ая|яя|ое|ее|ые|ие)|пальто|брюки|платье|шапка|куртка|костюм|шарф|юбка|очки)(?![\p{L}]))",
       "На ней / на нём / на мне = sie / er / ich trägt",
       "Bei Kleidung heißt „на + Person“: die Person hat es an. Das Kleidungsstück steht danach im Nominativ: На ней си́нее пальто́ = Sie trägt einen blauen Mantel (wörtlich: an ihr ist ein blauer Mantel).\n"
       "?ney: ней = „sie“ nach на (она́ bekommt nach einer Präposition ein н-: на ней, у неё, с ней).\n"
@@ -374,10 +374,10 @@ regel("na_mass", r"(?:(?<komp>короче|длиннее|шире|теплее)
       "на + Akkusativ nennt den Unterschied, „um wie viel?“: коро́че на пять сантиме́тров = um fünf Zentimeter kürzer; опа́здывает на пять мину́т = hat fünf Minuten Verspätung. Das ist keine Bewegung („wohin?“).\n"
       "?komp: {komp} ist ein Komparativ (kürzer, länger, breiter, wärmer): Er ändert sich nie, egal ob das Ding männlich, weiblich, sächlich oder Plural ist.\n"
       "Das Maß nach der Zahl richtet sich nach der Zahl: 1 сантиме́тр, 2–4 сантиме́тра, ab 5 сантиме́тров (на два́дцать оди́н сантиме́тр, на два́дцать два сантиме́тра).")
-regel("komparativ", wahl("короче", "длиннее", "шире", "теплее", "холоднее"), "Komparativ: … -er",
-      "коро́че = kürzer, длинне́е = länger, ши́ре = breiter, тепле́е = wärmer, холодне́е = kälter. Der Komparativ ändert sich nie – kein Geschlecht, kein Fall, kein Plural: Рукава́ коро́че, ю́бка коро́че, брю́ки коро́че.\n"
-      "Wie viel kürzer? на + Zahl + Maß: коро́че на два сантиме́тра. Vergleich mit „als“: коро́че, чем …",
-      ueb="{de.0}", de={"0": {"короче": "kürzer", "длиннее": "länger", "шире": "breiter", "теплее": "wärmer", "холоднее": "kälter"}})
+regel("komparativ", wahl("короче", "длиннее", "шире", "теплее", "холоднее", "полезнее", "калорийнее", "важнее"), "Komparativ: … -er",
+      "коро́че = kürzer, длинне́е = länger, ши́ре = breiter, тепле́е = wärmer, холодне́е = kälter, поле́знее = gesünder, важне́е = wichtiger. Der Komparativ ändert sich nie – kein Geschlecht, kein Fall, kein Plural: Рукава́ коро́че, ю́бка коро́че, брю́ки коро́че.\n"
+      "Wie viel kürzer? на + Zahl + Maß: коро́че на два сантиме́тра. Vergleich mit „als“: коро́че, чем … (Компо́т холодне́е, чем чай) oder ohne чем mit dem Genitiv: холодне́е зимы́ = kälter als der Winter.",
+      ueb="{de.0}", de={"0": {"короче": "kürzer", "длиннее": "länger", "шире": "breiter, weiter", "теплее": "wärmer", "холоднее": "kälter", "полезнее": "gesünder", "калорийнее": "kalorienreicher", "важнее": "wichtiger"}})
 regel("na_wochentag", rf"на\s+(?<np>{WOCHENTAG})", "на + Wochentag = für (nicht „am“)",
       "на + Akkusativ plant einen Tag ein, „für Freitag“: Запиши́те меня́ на пя́тницу = Schreiben Sie mich für Freitag ein. Auch: Билет на пя́тницу.\n"
       "Wenn etwas an dem Tag geschieht („wann?“), sagt man в + Akkusativ ohne на: в пя́тницу = am Freitag. Darum: Я приду́ в пя́тницу (nicht на пя́тницу).",
@@ -499,7 +499,7 @@ regel("uhrzeit", rf"(?:в|во)\s+(?<hh>(?:двадцать\s+(?:один|два
                  **{f"ноль {w}": f"0{n}" for n in range(1, 10) for w in kard_formen(n)}}})
 regel("dauer", rf"(?<prae>(?<na>на)|(?<cherez>через))\s+(?<zahl>(?<eins>{ZAHL1}|1(?!\d))(?=\s+(?:минуту|минуты|минут|час|часа|часов|день|дня|дней|неделю|недели|недель|месяц|месяца|месяцев))|{ZAHLEN}{ZAHL})\s+(?<e>(?<em>(?<e1>минуту|час)|минуты|минут|часа|часов)|(?<ed>(?<d1>день|неделю|месяц)|дня|дней|недели|недель|месяца|месяцев))",
       "на / че́рез + Zeitspanne (Akkusativ)",
-      "?na: на + Zahl: um/für diese Zeit – опа́здывает на два́дцать мину́т = hat 20 Minuten Verspätung, рейс заде́рживается на два часа́ = der Flug hat zwei Stunden Verspätung. Eine Uhrzeit dagegen steht mit в: в два часа́ = um zwei Uhr.\n"
+      "?na: на + Zahl: um/für diese Zeit – опа́здывает на два́дцать мину́т = hat 20 Minuten Verspätung, рейс заде́рживается на два часа́ = der Flug hat zwei Stunden Verspätung. Eine Uhrzeit dagegen steht mit в: в два часа́ = um zwei Uhr. Bei Terminzetteln und Karten heißt на „für“: тало́н на де́сять часо́в = Termin für zehn Uhr.\n"
       "?cherez: че́рез + Zahl: in dieser Zeit – че́рез шесть дней = in sechs Tagen.\n"
       "Nach der Zahl gilt die Zahlregel: 1 мину́ту / день, 2–4 мину́ты / дня, 5–20 мину́т / дней (21 мину́ту, 22 мину́ты, 25 мину́т).",
       ueb="?na:?eins:?e1:um 1 {de.e1}\n?na:!eins:?em:um {de.zahl} {de.e}\n?cherez:?eins:?e1:in 1 {de.e1}\n"
@@ -563,7 +563,7 @@ regel("na_tu_bedu", r"на\s+ту\s+беду", "На ту беду́ – zum Ung
 regel("na_klyuch", r"на\s+ключ", "закры́т на ключ – abgeschlossen",
       "на ключ = mit dem Schlüssel (abgeschlossen): Дверь закры́та на ключ. Feste Wendung mit на + Akkusativ.",
       ueb="mit dem Schlüssel")
-regel("na_stranice", rf"на\s+(?<zahl>(?:{ZAHL}\s+)+)?[\p{{L}}]+(?:ой|ей)(?:\s+странице|(?=\s*[.!?,]))",
+regel("na_stranice", rf"на\s+(?<zahl>(?:{ZAHL}\s+)+)?(?!(?:ней|мной|тобой|собой)(?![\p{{L}}]))[\p{{L}}]+(?:ой|ей)(?:\s+странице|(?=\s*[.!?,]))",
       "на + Seite (Präpositiv)",
       "Auf welcher Seite? на + Präpositiv: на како́й страни́це?, на два́дцать пя́той (страни́це) = auf Seite 25. страни́ца ist weiblich, darum -ой.\n"
       "?zahl: Nur die letzte Zahl ist eine Ordnungszahl, davor stehen Grundzahlen. Das Wort страни́ца darf wegfallen.",
@@ -614,6 +614,10 @@ regel("praep_u", rf"(?<prae>в|во|на)\s+(?<np>{ADJP2}{LOC2})", "Präpositiv 
                 "в аэропорту": "am Flughafen", "на мосту": "auf der Brücke", "в краю": "im Land", "в углу": "in der Ecke",
                 "на берегу": "am Ufer", "в снегу": "im Schnee", "в порту": "im Hafen", "на краю": "am Rand",
                 "на носу": "auf der Nase", "в рту": "im Mund", "в ряду": "in der Reihe", "в первом ряду": "in der ersten Reihe"}})
+regel("na_hodu", r"на\s+ходу", "на ходу́ = während der Fahrt, im Gehen",
+      "Feste Wendung von ход (Gang, Fahrt): на ходу́ = während der Fahrt oder im Gehen: пры́гать на ходу́ (während der Fahrt abspringen).\n"
+      "Das betonte -у́ ist hier eine Form des Präpositivs – kein Akkusativ und kein „wohin?“.",
+      ueb="während der Fahrt, im Gehen")
 regel("subst_adj", rf"(?<prae>в|во|на)\s+(?<np>{ADJP}{SUBST_ADJ})", "Nomen wie ein Adjektiv",
       "ва́нная, гости́ная, столо́вая, прихо́жая, де́тская, приме́рочная (Umkleidekabine), на́бережная (Uferstraße) sind eigentlich Adjektive (ко́мната, Zimmer, bzw. у́лица, Straße, ist mitgedacht). "
       "Darum Präpositiv wie bei Adjektiven: в ва́нной, в гости́ной, на на́бережной (wo?).\nHier: {L}",
@@ -635,6 +639,18 @@ regel("na_endung", r"на\s+мягкий\s+знак", "на + Akkusativ: „auf 
 regel("pohozh_na", rf"(?:похож|похожа|похоже|похожи)\s+на\s+(?<np>{ADJP}{W})", "похо́ж на + Akkusativ",
       "похо́ж / похо́жа / похо́же / похо́жи на heißt „ähnlich sein, aussehen wie“; danach steht на mit dem Akkusativ: похо́ж на па́пу = sieht dem Papa ähnlich.\n"
       "Das ist keine Bewegung: на + Akkusativ fragt hier „wem ähnlich?“, nicht „wohin?“. Weibliche Wörter: -у/-ю, männliche Sachen wie im Nominativ.\nHier: {L}")
+# feste Verbindungen mit на + Akkusativ (аллергия, ответ, надеяться, жаловаться, право): kein „wohin?“ – vor akk_pl und на_akk_*
+NA_KOPF = (r"(?:аллерги[яию]|ответ(?:ы|а|у|ом)?|отвечать|отвечаю|отвечает|отвечают|отвечал|отвечала|отвечали|ответь|ответьте|ответил|ответила"
+           r"|надеяться|надеюсь|надеется|надеемся|надеются|жалуетесь|жалуется|жалуюсь|жаловаться|право)")
+regel("na_fest", rf"(?:{NA_KOPF}\s+на\s+(?<np>{ADJP}[\p{{L}}-]+(?<![ая]х))"
+      r"|на\s+что(?=\s+(?:жалуетесь|жалуется|у\s+[\p{L}]+\s+(?:есть\s+)?аллергия))"
+      r"|на\s+пчел(?:\s+и\s+(?:на\s+)?клубнику)?|^на\s+молоко(?=\.))",
+      "feste Verbindung: на + Akkusativ",
+      "Manche Wörter verlangen на mit dem Akkusativ, ohne dass sich etwas bewegt. Die Frage heißt на кого́? на что?, nicht „wohin?“: "
+      "аллерги́я на что? (Allergie gegen), отве́т на что? (Antwort auf), жа́ловаться на что? (klagen über), наде́яться на кого́? (hoffen auf, sich verlassen auf), пра́во на что? (Recht auf). "
+      "Im Deutschen steht dafür oft ein anderes Vorwort, darum lernt man Wort und на zusammen.\n"
+      "Sachen sehen im Akkusativ männlich, sächlich und in der Mehrzahl aus wie im Nominativ (на вопро́с, на молоко́, на оре́хи); weibliche Wörter enden auf -у/-ю (на клубни́ку). "
+      "Bei Lebewesen in der Mehrzahl ist der Akkusativ wie der Genitiv: пчёлы → на пчёл.\nHier: {L}")
 # мо́жно + Infinitiv
 regel("mozhno_inf", r"можно\s+(?<inf>[\p{L}]+(?:ть|ти|чь)(?:ся)?)(?![\p{L}])", "мо́жно + Infinitiv = man kann / man darf",
       "мо́жно steht ohne Subjekt und ohne „sein“: мо́жно снять де́ньги = man kann Geld abheben. Danach folgt immer der Infinitiv.\n"
@@ -650,6 +666,32 @@ regel("v_podarok", r"в\s+подарок", "в пода́рок = als Geschenk",
       "в mit dem Akkusativ sagt hier, als was man etwas gibt oder bekommt – nicht „wohin?“: тре́тий йо́гурт в пода́рок = der dritte Joghurt ist geschenkt.\n"
       "пода́рок ist männlich und eine Sache: Der Akkusativ sieht aus wie der Nominativ.",
       ueb="als Geschenk")
+# в дождь, в моро́з: kein „wohin?“, sondern „bei welchem Wetter“
+regel("v_pogodu", r"в\s+(?:такой\s+)?(?:дождь|мороз|жару|снегопад|метель)(?![\p{L}])", "в дождь, в моро́з: bei welchem Wetter",
+      "Bei Wetter steht в mit dem Akkusativ und antwortet auf „wann?“: в дождь = bei Regen, в моро́з = bei Frost, в жару́ = bei Hitze. Es ist keine Richtung.\n"
+      "Männliche Wörter sehen aus wie im Nominativ; weibliche enden auf -у: жара́ → в жару́.\nHier: {L}")
+# Hotel: Fälle, die в_akk_m / на_akk_m / за_akk falsch erklären würden
+regel("v_chyom", r"в\s+чем(?![\p{L}-])", "в чём? = worin? in was?",
+      "чём ist der Präpositiv von что (was). в чём? fragt „worin?“: В чём мно́го белка́? = Worin steckt viel Eiweiß? Bei Kleidung: В чём он? = Was hat er an?")
+regel("v_nyom", r"(?:в|на)\s+нем(?![\p{L}-])", "в нём / на нём = in ihm, auf ihm (wo?)",
+      "нём ist der Präpositiv von он und оно́ nach в, на, о: в нём = darin, in ihm; на нём = darauf, auf ihm. Das н- kommt nach einem Vorwort dazu.")
+regel("v_pron_praep", r"(?:в|на)\s+(?:ней|которой)(?![\p{L}-])", "в ней / в кото́рой = in ihr, in der (wo?)",
+      "Nach в und на auf die Frage „wo?“ steht der Präpositiv. Weibliche Pronomen enden auf -ой/-ей: в ней = in ihr, в кото́рой = in der, in welcher. Das н- in ней kommt nach einem Vorwort dazu.")
+regel("v_srednem", r"в\s+среднем(?![\p{L}-])", "в сре́днем = im Durchschnitt",
+      "Feste Wendung: в сре́днем = im Schnitt, durchschnittlich. сре́днее = der Mittelwert; nach в steht hier der Präpositiv auf -ем.")
+regel("v_kazhdom", r"в\s+каждом(?![\p{L}-])", "в ка́ждом = in jedem (wo?)",
+      "Nach в auf die Frage „wo?“ steht der Präpositiv: ка́ждый → в ка́ждом. Das Hauptwort dahinter steht im selben Fall: в ка́ждом во́зрасте = in jedem Alter.")
+regel("v_na_ellipse", r"(?:(?:на|в)\s+(?:первом|втором|третьем|четвертом|пятом|шестом|седьмом)(?=\s*[.?!]|\s*$)|в\s+большом(?=\s+сегодня))", "в / на + Präpositiv: Hauptwort weggelassen",
+      "Das Hauptwort fehlt, weil klar ist, was gemeint ist: на тре́тьем (этаже́) = im dritten (Stock), в Большо́м (теа́тре) = im Bolschoi. Die Frage ist „wo?“, darum Präpositiv auf -ом/-ем.\nHier: {L}")
+# в чёрном: Kleidung, Farbe im Präpositiv – vor в_akk_m
+regel("v_tsvet", r"(?:в|во)\s+(?:черном|белом|красном|синем|голубом|зеленом|желтом)(?=\s*(?:[.,!?;:]|$))", "в + Präpositiv: in welcher Farbe gekleidet",
+      "Wer etwas Bestimmtes anhat, ist „in“ der Farbe: в чёрном = in Schwarz, в бе́лом = in Weiß. Es ist der Präpositiv (Endung -ом/-ем), das Kleidungsstück ist weggelassen; keine Richtung.\nHier: {L}")
+regel("na_malaya_sadovaya", r"на\s+малой\s+садовой", "на + Präpositiv: in einer Straße (wo?)",
+      "Bei Straßen steht на mit dem Präpositiv: на Ма́лой Садо́вой = in der Malaja-Sadowaja-Straße (wo?). Weibliche Adjektive enden im Präpositiv auf -ой.\nHier: {L}")
+regel("na_chai", r"(?<=вам\s)на\s+чай", "на чай = als Trinkgeld",
+      "Feste Wendung: дать на чай = Trinkgeld geben, wörtlich „für den Tee“. на + Akkusativ sagt hier „wofür“, nicht „wohin?“.")
+regel("za_noch", r"(?<=рублей\s)за\s+(?:ночь|сутки)", "за ночь = pro Nacht",
+      "за mit dem Akkusativ nennt, wofür man zahlt: пятьсо́т рубле́й за ночь = 500 Rubel pro Nacht. ночь ist weiblich auf -ь, der Akkusativ sieht aus wie der Nominativ.")
 # Fragewörter nach Präposition (Literatur): sonst erklären в_akk_m / на_akk_m sie wie ein Nomen („wie der Nominativ“)
 regel("v_kogo_chto", r"(?:(?<ni>ни)\s+)?(?:в|(?<vo>во))\s+(?:(?<kogo>кого)|что|всё)", "в + Akkusativ: woran? in wen?",
       "в + Akkusativ: ве́рить во что? = woran glauben?, влюбля́ться в кого́? = sich in wen verlieben?\n"
@@ -686,7 +728,9 @@ regel("na_sluchai", r"на\s+всякий\s+случай", "на вся́кий 
 regel("na_zimu", r"на\s+зиму", "на + Akkusativ: für welche Zeit?",
       "на + Akkusativ nennt hier die geplante Zeit: на́ зиму / на зи́му = für den Winter. Weiblich: -а wird zu -у (зима́ → зи́му).",
       ueb="für den Winter")
-regel("pod_akk", r"под\s+" + np(r"(?:[бвгджзклнпрстфхцчшщ]|м(?<!ом|ем)|й(?<!ой|ей)|ь|о|у|ю)"), "под + Akkusativ (wohin?)",
+# „под потолко́м“, „под стекля́нным колпако́м“, „под его́ руково́дством“ sind Instrumental, kein „wohin?“
+KEIN_INSTR = r"(?!(?:(?:его|ее|их)\s+)?(?:[\p{L}]{3,}(?:ом|ем|ым|им|ой|ей)|[\p{L}]{4,}ью)(?![\p{L}]))"
+regel("pod_akk", r"под\s+" + KEIN_INSTR + np(r"(?:[бвгджзклнпрстфхцчшщ]|м(?<!ом|ем)|й(?<!ой|ей)|ь|о|у|ю)"), "под + Akkusativ (wohin?)",
       "под = unter. Auf die Frage „wohin?“ steht под mit dem Akkusativ: положи́ть под стол, броса́ться под по́езд.\n"
       "Zum Vergleich „wo?“ – под + Instrumental: под столо́м, под по́ездом.\nHier: {L}")
 
@@ -715,11 +759,18 @@ regel("v_muster", rf"в\s+{wahl('клетку', 'полоску', 'гороше�
       "Ein Muster steht mit в + Akkusativ – hier geht es nicht um „wohin?“: в кле́тку (kariert), в поло́ску (gestreift), в горо́шек (gepunktet), в цвето́чек (geblümt).\n"
       "Es steht nach dem Nomen und bleibt in allen Fällen gleich: пол в кле́тку, руба́шка в поло́ску.",
       ueb="{de.0}", de={"0": {"в клетку": "kariert", "в полоску": "gestreift", "в горошек": "gepunktet", "в цветочек": "geblümt"}})
+regel("v_abk", r"в\s+(?<np>ссср|оон)", "в + Abkürzung",
+      "Abkürzungen wie СССР oder ОО́Н ändern ihre Form nie. Den Fall zeigt nur die Frage: wo? → Präpositiv (в СССР = in der Sowjetunion), wohin? → Akkusativ (прие́хать в СССР).")
+PL_AKK = r"(?:рубли|орехи|ноги|камни|краски|праздники|прятки|машинки|деревни|греки)"
+regel("akk_pl", rf"(?:в|на)\s+{PL_AKK}", "в / на + Akkusativ (Mehrzahl)",
+      "Hier steht der Akkusativ der Mehrzahl; bei Sachen sieht er aus wie der Nominativ.\n"
+      "Er nennt ein Ziel (на́ ноги, на ка́мни, в дере́вни), ein Spiel (игра́ть в пря́тки), das, wofür man tauscht (на рубли́), worauf man schaut (на кра́ски) oder eine Zeit (на пра́здники).\n"
+      "Zum Vergleich „wo?“ (Präpositiv): на нога́х, в дере́внях.")
 for p, b in PRAEP.items():
     alt = "(?:в|(?<vo>во))" if p == "в" else "на"
     zusatz = VO if p == "в" else ""
     # -ие ist nie Präpositiv (das wäre -ии): в име́ние = wohin? → akk_m
-    regel(f"{p}_praep", rf"{alt}\s+{np('(?:е(?<!ие)|и|ах|ях)')}", f"{p} + Präpositiv (wo?)",
+    regel(f"{p}_praep", rf"{alt}\s+(?!(?:три|{PL_AKK})(?![\p{{L}}])){np('(?:е(?<!ие)(?<![а-я]{3}(?:ное|вое|мое|гое|рое|дое|кое))(?<![а-я]{2}(?:нее|тое))(?<!третье)|и|ах|ях)')}", f"{p} + Präpositiv (wo?)",
           f"{p} = {b['de']}. Auf die Frage „wo?“ (где?) steht {p} mit dem Präpositiv.\n"
           + b["praep"] + "\n"
           + ("на statt в bei Flächen, Plätzen und Veranstaltungen (на вокза́ле, на платфо́рме, на уро́ке) und bei einigen Wörtern, die man lernen muss (на ку́хне, на по́чте, на рабо́те).\n" if p == "на" else "")
@@ -727,7 +778,7 @@ for p, b in PRAEP.items():
     regel(f"{p}_akk_f", rf"{alt}\s+{np('(?:у|ю)')}", f"{p} + Akkusativ (wohin?)",
           f"Auf die Frage „wohin?“ (куда́?) steht {p} mit dem Akkusativ.\n"
           f"Weibliche Wörter auf -а/-я bekommen -у/-ю: {b['akk_f']}\nHier: {{L}}" + zusatz)
-    regel(f"{p}_akk_m", rf"{alt}\s+{np('(?:[бвгджзклмнпрстфхцчшщ]|ь|й|о|ие)(?<!каком|котором|этом|том|одном)')}", f"{p} + Akkusativ (wohin?)",
+    regel(f"{p}_akk_m", rf"{alt}\s+{'(?!(?:них|ней)(?![\\p{L}]))' if p == 'на' else ''}(?!(?:ней|которой|среднем|каждом)(?![\\p{{L}}]))(?!(?:какой-то\s+(?:[\p{{L}}]+ей|книге)|второй\s+тоже)(?![\p{{L}}])){np('(?:[бвгджзклмнпрстфхцчшщ]|ь|й|о|ие)(?<!каком|котором|этом|том|одном|бологом)')}", f"{p} + Akkusativ (wohin?)",
           f"Auf die Frage „wohin?“ (куда́?) steht {p} mit dem Akkusativ.\n"
           f"Bei männlichen Sachen (und sächlichen Wörtern auf -о/-е oder weiblichen auf -ь) sieht der Akkusativ aus wie der Nominativ: {b['akk_m']}."
           + f"\nZum Vergleich „wo?“: {b['wo']}." + zusatz)
@@ -747,7 +798,7 @@ regel("s_instr", rf"(?:с|(?<so>со))\s+{np('(?:ом|ем|ой|ей|ью|ами
       "с mit dem Instrumental heißt „mit, zusammen mit“: чай с лимо́ном, с бра́том.\n"
       "Endungen: männlich/sächlich -ом/-ем, weiblich -ой/-ей (auf -ь: -ью), Plural -ами/-ями. Männliche Wörter auf -а/-я gehen wie weibliche: с па́пой, с дя́дей.\nHier: {L}"
       "\n?so: со statt с vor schwer sprechbaren Anfängen (со второ́го, со мной).")
-regel("s_gen", rf"(?:с|(?<so>со))\s+{np('(?:а|я|ы|и|ого|его)')}", "с + Genitiv = von … (weg)",
+regel("s_gen", rf"(?:с|(?<so>со))\s+(?!(?:двумя|тремя|четырьмя)(?![\p{{L}}])){np('(?:а|я|ы|и|ого|его)')}", "с + Genitiv = von … (weg)",
       "с mit dem Genitiv heißt „von … (herab/weg), ab“: с рабо́ты (von der Arbeit), с ка́ссы.\n"
       "Gegenstück zu на: на рабо́ту (hin) → с рабо́ты (zurück).\nHier: {L}"
       "\n?so: со statt с vor schwer sprechbaren Anfängen (со второ́го, со стола́).")
@@ -791,16 +842,20 @@ regel("po_dat", rf"по\s+{np()}", "по + Dativ",
 regel("k_dat", rf"(?:к|ко)\s+{np()}", "к + Dativ = zu",
       "к mit dem Dativ = zu (jemandem), hin zu: к ма́ме, к врачу́, к две́ри; auf Durchsagen: пройди́те к вы́ходу (gehen Sie zum Gate), подойти́ к сто́йке (zum Schalter kommen).\n"
       "Nicht verwechseln: в + Akkusativ = hinein (в зал), к + Dativ = auf etwas / jemanden zu.\nHier: {L}")
-regel("za_instr", rf"за\s+(?:(?<pron>ним|ними)|{np('(?:ом|ем|ой|ей|ью|ами|ями)')})", "за + Instrumental (wo?)",
+regel("chto_za", r"что\s+(?:(?:это|сегодня|же|там)\s+)?за\s+(?!(?:ним|ними|ней|ней)(?![\p{L}]))(?<np>[\p{L}-]+)", "что за … = was für ein …",
+      "Feste Wendung: Что э́то за кни́га? = Was für ein Buch ist das? Что за пра́здник? = Was für ein Fest ist das?\n"
+      "за heißt hier nicht „für“ oder „hinter“ und bestimmt keinen Fall: Das Nomen steht im Nominativ.\nHier: {L}")
+regel("za_instr", rf"за\s+(?!(?:детей|упокой)(?![\p{{L}}]))(?:(?<pron>ним|ними)|(?:[\p{{L}}]+(?:ым|им)\s+(?:его|ее|их)\s+)?{np('(?:ом|ем|ой|ей|ью|ами|ями)')})", "за + Instrumental (wo?)",
       "за mit dem Instrumental = hinter / an (wo?): за стекло́м (hinter der Scheibe), за жёлтой ли́нией (hinter der gelben Linie), за па́ртой (am Pult), за окно́м (draußen vor dem Fenster), за ка́ссой (an der Kasse).\n"
-      "?pron: Bei Bewegung heißt за + Instrumental „hinter … her“: Со́ня е́дет за ним = Sonja fährt ihm nach. ним ist der Instrumental von он.\n"
+      "?pron: Bei Bewegung heißt за + Instrumental „hinter … her“: Со́ня е́дет за ним = Sonja fährt ihm nach. Es kann auch „um abzuholen“ heißen: Ма́ша придёт за ним = Mascha kommt ihn abholen. ним ist der Instrumental von он.\n"
       "Wohin? → за + Akkusativ: сесть за па́рту.\nHier: {L}")
-regel("za_akk", rf"за\s+{np()}", "за + Akkusativ",
+regel("za_akk", rf"за\s+(?![\p{{L}}]+(?:ами|ями|ыми|ими|ым|им)(?![\p{{L}}])){np()}", "за + Akkusativ",
       "за mit dem Akkusativ: „für“ (спаси́бо за поку́пку) oder „an … (fassen)“: де́дка за ре́пку = der Großvater (packt) die Rübe. Mit einer Zeitangabe bedeutet за „so lange vorher“: за час до Каза́ни = eine Stunde vor Kasan.\n"
       "Auf die Frage „wohin?“ auch „hinter etwas / über eine Grenze“: за жёлтую ли́нию (über die gelbe Linie hinaus), сесть за па́рту (sich an das Pult setzen).\n"
       "Wörter auf -а/-я bekommen -у/-ю – auch männliche wie де́дка: ре́пка → за ре́пку, ба́бка → за ба́бку, де́дка → за де́дку. Sachen in der Mehrzahl bleiben, wie sie sind: держа́ться за пери́ла (sich am Geländer festhalten).\nHier: {L}")
+INSTR_ENDUNG = r"(?:ом|ем|ой|ей|ью|ами|ями|ыми|ими|ым|им|ым-то|мной|мною|тобой|собой)(?![\p{L}])"
 for p, de in (("под", "unter"), ("над", "über"), ("пе́ред", "vor"), ("ме́жду", "zwischen")):
-    regel(f"{flach(p)}_instr", rf"{flach(p)}\s+{np()}", f"{p} + Instrumental (wo?)",
+    regel(f"{flach(p)}_instr", rf"{flach(p)}\s+(?:(?:его|ее|их)\s+)?{np(INSTR_ENDUNG)}", f"{p} + Instrumental (wo?)",
           f"{p} = {de}. Auf die Frage „wo?“ steht der Instrumental: -ом/-ем (m, n), -ой/-ей (f, auf -ь: -ью), Plural -ами/-ями.\n"
           + ("Wohin? → под + Akkusativ: положи́ть под стол.\n" if p == "под" else "")
           + ("Beide Dinge nach ме́жду stehen im Instrumental: ме́жду сы́ром и ветчино́й (zwischen Käse und Schinken), ме́жду вхо́дом и вы́ходом.\n" if p == "ме́жду" else "")
@@ -980,12 +1035,12 @@ regel("idti", wahl("иду", "идёшь", "идёт", "идём", "идёте",
       ueb="{de.0}",
       de={"0": {"иду": "ich gehe", "идёшь": "du gehst", "идёт": "geht / läuft", "идём": "wir gehen", "идёте": "ihr geht / Sie gehen",
                 "идут": "gehen", "идти": "gehen"}})
-regel("ekhat", wahl("еду", "едешь", "едет", "едем", "едете", "едут", "ехать"), "е́хать – fahren (in eine Richtung)",
+regel("ekhat", r"(?!еду\u0301)(?:е\u0301?ду|е\u0301?дешь|е\u0301?дет|е\u0301?дем|е\u0301?дете|е\u0301?дут|е\u0301?хать)", "е́хать – fahren (in eine Richtung)",
       "е́хать = fahren, gerade unterwegs in eine Richtung: я е́ду, ты е́дешь, он е́дет, они́ е́дут. Wohin? → в/на + Akkusativ.\n"
       "Regelmäßig oder hin und zurück: е́здить.",
       ueb="{de.0}",
       de={"0": {"еду": "ich fahre", "едешь": "du fährst", "едет": "er/sie/es fährt", "едем": "wir fahren",
-                "едете": "ihr fahrt / Sie fahren", "едут": "sie fahren", "ехать": "fahren"}})
+                "едете": "ihr fahrt / Sie fahren", "едут": "sie fahren", "ехать": "fahren"}}, betont=True)
 regel("hodit", wahl("хожу", "ходишь", "ходит", "ходим", "ходите", "ходят", "ходить", "езжу", "ездишь", "ездит", "ездим", "ездите", "ездят", "ездить"),
       "ходи́ть / е́здить – regelmäßig, hin und her",
       "ходи́ть (zu Fuß) und е́здить (fahren) beschreiben Bewegung, die sich wiederholt oder keine feste Richtung hat:\n"
@@ -1055,7 +1110,7 @@ regel("hotet", "(?<w>" + wahl("хочу", "хочешь", "хочет", "хот�
                   "поменять": "tauschen", "позвонить": "anrufen", "сделать": "machen", "сесть": "sich setzen",
                   "пойти": "gehen", "поехать": "fahren", "есть": "essen", "пить": "trinken", "ехать": "fahren",
                   "идти": "gehen", "отдохнуть": "sich erholen", "увидеть": "sehen"}})
-regel("ostalos", wahl("осталось", "остался", "осталась", "остались"), "оста́ться = übrig bleiben",
+regel("ostalos", wahl("осталось", "остался", "осталась", "остались") + r"(?!\s+(?:лежать|стоять|висеть|сидеть)(?![\p{L}]))", "оста́ться = übrig bleiben",
       "Bei ско́лько und Mengenangaben steht das Verb sächlich im Singular: ско́лько оста́лось? – оста́лось пять.")
 regel("ne_zakhodit", r"не\s+заходите(?=\s+за\s)", "не + Befehlsform (Verbot)",
       "Не заходи́те за … = Treten Sie nicht über … (hinaus). не vor der Befehlsform ist ein Verbot. заходи́ть heißt sonst „hineingehen, vorbeikommen“, mit за „hinter etwas treten“.",
@@ -1095,7 +1150,7 @@ regel("imeni", r"имени\s+[\p{L}-]+", "и́мени + Genitiv = benannt nach
       "и́мени … = „namens …“, benannt nach einer Person: МГУ и́мени Ломоно́сова = Moskauer Universität, benannt nach Lomonossow.\n"
       "Der Name steht im Genitiv: Ломоно́сов → Ломоно́сова, Пу́шкин → Пу́шкина.")
 # Раско́льникова / Карама́зова stehen in der Literatur als Genitiv/Akkusativ eines Mannes
-regel("familienname_f", r"(?!(?:Раскольникова|Карамазова|Ломоносова|Менделеева)(?![\p{L}]))[А-Я][\p{L}]{2,}(?:ова|ева)", "Familienname, weiblich",
+regel("familienname_f", r"(?<!(?:романе|роман|романа|рассказ|рассказы|пьеса|пьесы|гражданина|пассажира|музей|музее)\s)(?!(?:Раскольникова|Карамазова|Ломоносова|Менделеева|Голова)(?![\p{L}]))[А-Я][\p{L}]{2,}(?:ова|ева)", "Familienname, weiblich",
       "Frauen tragen die weibliche Form des Familiennamens: Во́лков → Во́лкова, Петро́в → Петро́ва, Кузнецо́в → Кузнецо́ва.",
       gross=True)
 KEINWORT = r"(?!(?:и|или|а|но|в|во|на|с|со|по|из|до|у|к|за|о|не|это|как|что|мало|много|нет|тоже|очень|можно|нельзя|надо|нужно)(?![\p{L}]))"
@@ -1112,9 +1167,9 @@ regel("demonstrativ", rf"(?<dem>этот|эта|эти|этого|этой|эт�
       "Steht э́то allein am Satzanfang, heißt es dagegen „das (ist)“: Э́то мой брат.")
 ADJ_M_TEXT = ("Das Adjektiv richtet sich nach dem Nomen. Männliche Endung: -ый/-ий (betont -о́й) – sie passt nur zu männlichen Nomen: кра́сный чемода́н, си́ний рюкза́к, большо́й паке́т.\n"
               "Weiblich: -ая/-яя, sächlich: -ое/-ее, Plural: -ые/-ие.\n" + GESCHLECHT)
-regel("adj_m", r"(?:(?!(?:дмитрий|василий|геннадий|евгений|григорий|аркадий|анатолий|виталий|юрий)(?![\p{L}]))[\p{L}]+(?:ый|ий)\s+)+" + KEINWORT + KEIN_KURZ + r"[\p{L}-]{2,}",
+regel("adj_m", r"(?:(?!(?:дмитрий|василий|геннадий|евгений|григорий|аркадий|анатолий|виталий|юрий)(?![\p{L}]))[\p{L}]+(?:ый|ий)\s+)+(?!(?:привез|собрал|собирал)(?![\p{L}]))" + KEINWORT + KEIN_KURZ + r"[\p{L}-]{2,}",
       "Adjektiv: männliche Endung", ADJ_M_TEXT)
-regel("adj_m_oj", r"(?:(?!(?:зимо\u0301й|весно\u0301й|закро\u0301й|откро\u0301й|накро\u0301й|промо\u0301й)(?![\p{L}\u0301]))[\p{L}\u0301]+о\u0301й\s+)+(?!(?:и|или|а|но|в|на|с|не|о\u0301чень|то\u0301же|уже\u0301|ещё|так|совсе\u0301м|победи\u0301л|победи\u0301ли|постро\u0301ил|постро\u0301или)(?![\p{L}\u0301]))[\p{L}\u0301-]{2,}", "Adjektiv: männliche Endung", ADJ_M_TEXT, betont=True)
+regel("adj_m_oj", r"(?:(?!(?:зимо\u0301й|весно\u0301й|закро\u0301й|откро\u0301й|накро\u0301й|промо\u0301й|геро\u0301й|отбо\u0301й|помо\u0301й|страно\u0301й|часово\u0301й(?!\s+по\u0301яс))(?![\p{L}\u0301]))[\p{L}\u0301]+о\u0301й\s+)+(?!(?:и|или|а|но|в|на|с|не|о\u0301чень|то\u0301же|уже\u0301|ещё|так|совсе\u0301м|победи\u0301л|победи\u0301ли|постро\u0301ил|постро\u0301или)(?![\p{L}\u0301]))(?![\p{L}\u0301-]*[ыи]\u0301?(?![\p{L}\u0301-]))[\p{L}\u0301-]{2,}", "Adjektiv: männliche Endung", ADJ_M_TEXT, betont=True)
 regel("adj_f", r"(?:[\p{L}]+(?:ая|яя)\s+)+" + KEINWORT + KEIN_KURZ + r"[\p{L}-]{2,}", "Adjektiv: weibliche Endung",
       "Das Adjektiv richtet sich nach dem Nomen. Weibliche Endung: -ая/-яя – sie passt nur zu weiblichen Nomen: больша́я су́мка, си́няя ку́ртка.\n"
       "Männlich: -ый/-ий/-о́й, sächlich: -ое/-ее, Plural: -ые/-ие. Als Objekt (Akkusativ) wird -ая zu -ую: Я ищу́ чёрную ю́бку.\n" + GESCHLECHT)
@@ -1124,7 +1179,7 @@ regel("adj_akk_f", r"(?:[\p{L}]+(?:ую|юю)\s+)+" + KEINWORT + r"[\p{L}-]{2,}"
 regel("adj_n", r"(?:(?!(?:вкуснее|удобнее|быстрее|интереснее|теплее|умнее|важнее|труднее|красивее|сильнее|холоднее|длиннее)(?![\p{L}]))[\p{L}]+(?:ое|ее)\s+)+" + KEINWORT + KEIN_KURZ + r"[\p{L}-]{2,}", "Adjektiv: sächliche Endung",
       "Das Adjektiv richtet sich nach dem Nomen. Sächliche Endung: -ое/-ее – sie passt nur zu sächlichen Nomen: большо́е окно́, голубо́е мо́ре, кра́сное пла́тье.\n"
       "Männlich: -ый/-ий/-о́й, weiblich: -ая/-яя, Plural: -ые/-ие.\n" + GESCHLECHT)
-regel("adj_pl", r"(?:[\p{L}]+(?:ые|[кгхжшчщ]ие)\s+)+" + KEINWORT + KEIN_KURZ + r"[\p{L}-]{2,}", "Adjektiv + Nomen (Plural)",
+regel("adj_pl", r"(?:(?!впервые)[\p{L}]+(?:ые|[кгхжшчщ]ие)\s+)+(?!(?:говорят|спрашивали|накрывает|написали|умнее|фонендоскопом)(?![\p{L}]))" + KEINWORT + KEIN_KURZ + r"[\p{L}-]{2,}", "Adjektiv + Nomen (Plural)",
       "Im Plural enden Adjektive auf -ые/-ие – für alle Geschlechter gleich: почто́вые я́щики, но́вые уче́бники.")
 regel("eto", r"это", "Э́то = das (ist)",
       "Э́то … = Das ist …: Im Präsens fällt „ist“ weg. э́то bleibt immer gleich, egal ob danach ein Mann, eine Frau oder ein Ding kommt.",
@@ -1168,9 +1223,9 @@ regel("kurzform", wahl("открыт", "открыта", "открыто", "от
                 "свободен": "frei", "свободна": "frei", "свободно": "frei", "свободны": "frei",
                 "занят": "besetzt", "занята": "besetzt", "занято": "besetzt", "заняты": "besetzt",
                 "рад": "froh", "рада": "froh", "рады": "froh"}})
-regel("instr_mittel", wahl("наличными", "картой"), "Instrumental: womit?",
-      "Das Mittel steht im Instrumental, ohne Präposition: нали́чными (bar, wörtlich „mit Bargeld“), ка́ртой (mit Karte).",
-      ueb="{de.0}", de={"0": {"наличными": "bar", "картой": "mit Karte"}})
+regel("instr_mittel", r"(?<!(?<![\p{L}])(?:с|со|за|под|над|перед|между)\s+(?:[\p{L}]+(?:ой|ей)\s+)*)" + wahl("наличными", "картой", "ручкой", "линейкой", "лопатой", "пилой", "отвёрткой", "салфеткой"), "Instrumental: womit?",
+      "Das Mittel steht im Instrumental, ohne Präposition: нали́чными (bar, wörtlich „mit Bargeld“), ка́ртой (mit Karte), ру́чкой (mit dem Stift), лопа́той (mit der Schaufel).",
+      ueb="{de.0}", de={"0": {"наличными": "bar", "картой": "mit Karte", "ручкой": "mit dem Stift", "линейкой": "mit dem Lineal", "лопатой": "mit der Schaufel", "пилой": "mit der Säge", flach("отвёрткой"): "mit dem Schraubenzieher", "салфеткой": "mit der Serviette"}})
 regel("instr_zeit", wahl("днём", "ночью", "утром", "вечером", "летом", "зимой", "весной", "осенью"), "Instrumental: wann?",
       "Tageszeiten und Jahreszeiten stehen im Instrumental ohne Präposition: у́тром (morgens), днём (tagsüber), ве́чером, но́чью; ле́том, зимо́й, весно́й, о́сенью.",
       ueb="{de.0}",
@@ -1196,6 +1251,11 @@ regel("pomogat", wahl("помогает", "помогают", "помогать"
       "Wem hilft man? Im Russischen steht die Person im Dativ: помога́ет пассажи́рам (den Fahrgästen), помоги́те мне.",
       ueb="{de.0}",
       de={"0": {"помогает": "hilft", "помогают": "helfen", "помогать": "helfen", "помогите": "Helfen Sie", "помоги": "Hilf"}})
+regel("zhdat_gen", r"(?:ждет|ждут|жду|ждать|ждем)(?=\s+(?:письма|мира|ответа|чуда|весны|лета)(?![\p{L}]))|(?<=(?:мира|письма|чуда)\s)(?:ждет|ждут|жду|ждем)",
+      "ждать + Genitiv: auf etwas Unbestimmtes warten",
+      "ждать steht ohne Präposition. Wartet man auf etwas, das noch nicht greifbar ist (Frieden, ein Brief, ein Wunder), steht der Genitiv: ждать ми́ра (auf Frieden warten), ждать письма́ (auf einen Brief warten).\n"
+      "Bei etwas Bestimmtem oder bei Personen steht der Akkusativ: ждёт бага́ж, ждать ма́му.",
+      ueb="{de.0}", de={"0": {"ждёт": "wartet auf", "ждут": "warten auf", "жду": "ich warte auf", "ждать": "warten auf", "ждём": "wir warten auf"}})
 regel("zhdat", wahl("ждёт", "ждут", "жду", "ждать", "ждём"), "ждать + Akkusativ",
       "ждать (warten auf) steht ohne Präposition: ждёт бага́ж = wartet auf das Gepäck. Bei Unbestimmtem auch Genitiv: ждать по́езда.\n"
       "Bei Personen steht der Akkusativ: ждать пассажи́ра. Weibliche auf -а/-я bekommen -у/-ю: ма́ма → ждать ма́му. Männliche belebte Wörter sehen dann wie der Genitiv aus (пассажи́р → пассажи́ра, Ивано́в → Ивано́ва). Вас ждут = man erwartet Sie.",
@@ -1277,7 +1337,14 @@ regel("unbestimmt_pers", wahl("просят", "продают"), "„man“ = 3.
       ueb="{de.0}", de={"0": {"просят": "man bittet", "продают": "man verkauft"}})
 
 
-regel("praedikativ", r"(?<np>" + KEINWORT + r"(?!(?:очень|тоже|так|совсем|мне|тебе|вам|ему|ей|нам|им)(?![\p{L}]))(?![\p{L}-]*(?:ой|ую|юю|ого|его|ому|ему|ыми|ими|ых|их)(?![\p{L}]))[\p{L}-]{2,})\s+(?:(?<wem>мне|тебе|вам|ему|ей|нам|им)\s+)?(?:очень\s+)?(?!(?:дмитрий|василий|геннадий|евгений|григорий|аркадий|анатолий|виталий|юрий|покой|невский|донской|достоевский|толстой|грозный|мудрый|великая|великий|первый|принцессой|ложкой|скалкой|лопаткой|вилкой|тряпкой|губкой|крышкой|ножкой|щёткой|щеткой|мышкой|[\p{L}]*(?:ани|яни|ени|ти)е|[\p{L}]*ций)(?![\p{L}]))(?<adj>[\p{L}]+(?:ый|ий|ой|ая|яя|ое|ее|ые|ие))(?=\s*[.!?]|$)", "Adjektiv als Aussage",
+# Beinamen und Titel: kein „Nomen ist …“ – vor praedikativ
+regel("beiname", r"(?:иван|петр|василий|николай|александр|павел|федор|алексей)\s+(?:первый|второй|третий|четвертый|пятый|великий|грозный|блаженный)(?![\p{L}])", "Beiname und Herrscherzahl",
+      "Die Ordnungszahl oder der Beiname steht hinter dem Namen: Ива́н Тре́тий = Iwan der Dritte, Пётр Пе́рвый = Peter der Erste, Васи́лий Блаже́нный = Wassili der Selige. "
+      "Es ist kein Satz mit „ist“. Beide Wörter werden gebeugt: при Ива́не Тре́тьем = unter Iwan dem Dritten.")
+regel("papa_rimskij", r"папа\s+римский", "па́па ри́мский = der Papst",
+      "Feste Bezeichnung, wörtlich „römischer Papa“: па́па ри́мский = der Papst. Das Adjektiv steht hier hinter dem Nomen. па́па ist männlich, obwohl es auf -а endet.",
+      ueb="der Papst")
+regel("praedikativ", r"(?<np>" + KEINWORT + r"(?!(?:написал|написала|дает|моют|бывает|выбирает|думают|ловят|работал|руководили|управлять|развил|свечу|чем|считает|владычицей|быть|стать|насыпь|насыпьте|насыпают|называют|говорят|говорит|выбирают|звонили|послушаем|любит|люблю|покорми|двигайте|значит|номер|номера|очень|тоже|так|совсем|мне|тебе|вам|ему|ей|нам|им|же|только|потом|спасибо|колонны|поезда)(?![\p{L}]))(?![\p{L}-]*(?:ой|ую|юю|ого|его|ому|ему|ыми|ими|ых|их)(?![\p{L}]))[\p{L}-]{2,})\s+(?:(?<wem>мне|тебе|вам|ему|ей|нам|им)\s+)?(?:очень\s+)?(?!(?:детская|столовая|прихожая|мастерская|гостиная|ванная|кладовая|больничный|гравий|попугая|чая|заранее|полезнее|калорийнее|важнее|ручкой|отвёрткой|отверткой|пилой|лопатой|салфеткой|водой|рукой|линейкой|парой|скорой|думой|дмитрий|василий|геннадий|евгений|григорий|аркадий|анатолий|виталий|юрий|покой|невский|донской|достоевский|толстой|грозный|стравинский|нижинский|мусоргский|чайковский|бессмертный|священная|быстрее|пирожное|метлой|действие|мудрый|великая|великий|первый|принцессой|спичкой|собой|гораздо|отношений|ложкой|скалкой|лопаткой|вилкой|тряпкой|губкой|крышкой|ножкой|щёткой|щеткой|мышкой|[\p{L}]*(?:ани|яни|ени|ти)е|[\p{L}]*ций)(?![\p{L}]))(?<adj>[\p{L}]+(?:ый|ий|ой|ая|яя|ое|ее|ые|ие))(?=\s*[.!?]|$)", "Adjektiv als Aussage",
       "Nomen + Adjektiv ohne „ist“: Стол кру́глый = Der Tisch ist rund. Im Präsens fällt „sein“ weg.\n"
       "Das Adjektiv richtet sich trotzdem nach dem Nomen: стол кру́глый (m), ку́ртка тёплая (f), окно́ большо́е (n), бана́ны жёлтые (Pl).\n"
       "?wem: {wem} (Dativ) = für mich/dich …: Он мне большо́й = Er ist mir (zu) groß. Genauer sagt man mit der Kurzform: Он мне вели́к.\n"

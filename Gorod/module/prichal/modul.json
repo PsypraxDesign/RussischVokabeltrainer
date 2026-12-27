@@ -1,0 +1,91 @@
+{
+  "titel": {
+    "ru": "Прича́л",
+    "de": "Pier"
+  },
+  "praeposition": "на",
+  "satz_hin": "Я иду́ на прича́л.",
+  "satz_hin_de": "Ich gehe zum Pier.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Am Steg"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "⚓",
+      "text": "Die Laternen am Pier werden angezündet …"
+    },
+    "klang": {
+      "titel": "Polarnacht",
+      "spuren": [
+        {
+          "datei": "/module/kpp/klang/wind.ogg",
+          "laut": 0.34
+        },
+        {
+          "datei": "/module/kpp/klang/schritte.ogg",
+          "schritte": 12,
+          "laut": 0.5,
+          "bereich": {
+            "z_ab": -12.4,
+            "sonst": 0
+          }
+        },
+        {
+          "datei": "klang/holz.ogg",
+          "schritte": 10,
+          "laut": 0.55,
+          "bereich": {
+            "z_bis": -12.4,
+            "sonst": 0
+          }
+        },
+        {
+          "datei": "/module/kpp/klang/hubschrauber.ogg",
+          "laut": 0.5,
+          "erstmals": 25,
+          "pause": [
+            100,
+            200
+          ]
+        },
+        {
+          "datei": "/module/podlodka/klang/horn.ogg",
+          "laut": 0.3,
+          "erstmals": 60,
+          "pause": [
+            150,
+            260
+          ]
+        }
+      ]
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "kpp",
+      "zeichen": "🚧",
+      "ru": "К пропускно́му пу́нкту",
+      "de": "Kontrollposten bei Murmansk"
+    },
+    {
+      "id": "podlodka",
+      "zeichen": "🌊",
+      "ru": "На подво́дную ло́дку",
+      "de": "U-Boot"
+    }
+  ],
+  "farbe": "#24406e",
+  "breite": 250
+}

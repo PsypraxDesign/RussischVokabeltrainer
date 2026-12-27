@@ -1,0 +1,41 @@
+{
+  "titel": {
+    "ru": "Киносту́дия",
+    "de": "Filmatelier: Potemkin und Eisenstein"
+  },
+  "praeposition": "на",
+  "satz_hin": "Я иду́ на киносту́дию.",
+  "satz_hin_de": "Ich gehe ins Filmatelier.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Dreharbeiten",
+    "istoriya": "Lektionen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🎬",
+      "text": "Licht, Kamera …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "nevskiy",
+      "zeichen": "🌉",
+      "ru": "На Не́вский проспе́кт",
+      "de": "Newski-Prospekt"
+    }
+  ],
+  "farbe": "#8a3a32",
+  "breite": 250
+}

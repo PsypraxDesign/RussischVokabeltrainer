@@ -1,0 +1,41 @@
+{
+  "titel": {
+    "ru": "Большо́й теа́тр",
+    "de": "Bolschoi-Theater"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в Большо́й теа́тр.",
+  "satz_hin_de": "Ich gehe ins Bolschoi-Theater.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Vor der Vorstellung",
+    "istoriya": "Lektionen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🎭",
+      "text": "Die Garderobe wird geöffnet …"
+    }
+  },
+  "in_stadt": true,
+  "im_haus": false,
+  "nebenan": [
+    {
+      "id": "bolshoi_zal",
+      "zeichen": "🩰",
+      "ru": "В зри́тельный зал",
+      "de": "Zuschauerraum und Bühne"
+    }
+  ],
+  "farbe": "#8a1c26",
+  "breite": 250
+}

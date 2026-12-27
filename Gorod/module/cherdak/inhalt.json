@@ -1,0 +1,1942 @@
+{
+ "entdecken_hinweis": "Schau dich auf dem Dachboden um. Tippe alles an: Jedes Ding hat einen Namen.",
+ "woerter": [
+  {
+   "id": "sunduk",
+   "ru": "сунду́к",
+   "de": "die Truhe",
+   "genus": "m",
+   "hotspot": "hs-sunduk",
+   "satz": "Пла́тье лежи́т в сундуке́.",
+   "satz_de": "Das Kleid liegt in der Truhe.",
+   "hinweis": "в сундуке́ – Präpositiv, denn wo? Die Betonung wandert ans Ende: сунду́к → сундуке́."
+  },
+  {
+   "id": "chemodan",
+   "ru": "чемода́н",
+   "de": "der Koffer",
+   "genus": "m",
+   "hotspot": "hs-chemodan",
+   "satz": "Чемода́н о́чень ста́рый.",
+   "satz_de": "Der Koffer ist sehr alt.",
+   "hinweis": "ста́рый – männlich, denn чемода́н ist männlich."
+  },
+  {
+   "id": "grammofon",
+   "ru": "граммофо́н",
+   "de": "das Grammofon",
+   "genus": "m",
+   "hotspot": "hs-grammofon",
+   "satz": "Граммофо́н игра́ет вальс.",
+   "satz_de": "Das Grammofon spielt einen Walzer.",
+   "hinweis": "вальс – Akkusativ, denn was spielt es? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "loshadka",
+   "ru": "лоша́дка",
+   "de": "das Schaukelpferd",
+   "genus": "f",
+   "hotspot": "hs-loshadka",
+   "satz": "Ма́льчик сиди́т на лоша́дке.",
+   "satz_de": "Der Junge sitzt auf dem Schaukelpferd.",
+   "hinweis": "на лоша́дке – Präpositiv, denn wo? Endung -а → -е. Verkleinerung von ло́шадь (Pferd)."
+  },
+  {
+   "id": "pautina",
+   "ru": "паути́на",
+   "de": "das Spinnennetz",
+   "genus": "f",
+   "hotspot": "hs-pautina",
+   "satz": "В углу́ виси́т паути́на.",
+   "satz_de": "In der Ecke hängt ein Spinnennetz.",
+   "hinweis": "в углу́ – Präpositiv, denn wo? Sonderendung -у́."
+  },
+  {
+   "id": "pismo",
+   "ru": "письмо́",
+   "de": "der Brief",
+   "genus": "n",
+   "hotspot": "hs-pismo",
+   "satz": "Ба́бушка чита́ет письмо́.",
+   "satz_de": "Oma liest einen Brief.",
+   "hinweis": "письмо́ – Akkusativ, denn was liest sie? Sächlich: wie im Nominativ. Mehrzahl: пи́сьма."
+  },
+  {
+   "id": "fotografiya",
+   "ru": "фотогра́фия",
+   "de": "das Foto",
+   "genus": "f",
+   "hotspot": "hs-fotografiya",
+   "satz": "На фотогра́фии жени́х и неве́ста.",
+   "satz_de": "Auf dem Foto sind Bräutigam und Braut.",
+   "hinweis": "на фотогра́фии – Präpositiv, denn wo? Wörter auf -ия bekommen -ии."
+  },
+  {
+   "id": "mundir",
+   "ru": "мунди́р",
+   "de": "die Uniformjacke",
+   "genus": "m",
+   "hotspot": "hs-mundir",
+   "satz": "Э́то мунди́р де́душки.",
+   "satz_de": "Das ist die Uniformjacke des Opas.",
+   "hinweis": "де́душки – Genitiv, denn wessen? Endung -а → -и (nach к)."
+  },
+  {
+   "id": "shveyka",
+   "ru": "шве́йная маши́нка",
+   "de": "die Nähmaschine",
+   "genus": "f",
+   "hotspot": "hs-shveyka",
+   "satz": "Ба́бушка ши́ла на шве́йной маши́нке.",
+   "satz_de": "Oma hat auf der Nähmaschine genäht.",
+   "hinweis": "на маши́нке – Präpositiv, denn womit (auf welcher)? Adjektiv auf -ой."
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr (Standuhr)",
+   "genus": "pl",
+   "hotspot": "hs-chasy",
+   "satz": "Ста́рые часы́ не иду́т.",
+   "satz_de": "Die alte Uhr geht nicht.",
+   "hinweis": "часы́ gibt es nur in der Mehrzahl: ста́рые, иду́т."
+  },
+  {
+   "id": "kletka",
+   "ru": "кле́тка",
+   "de": "der Vogelkäfig",
+   "genus": "f",
+   "hotspot": "hs-kletka",
+   "satz": "В кле́тке жи́ла канаре́йка.",
+   "satz_de": "Im Käfig lebte ein Kanarienvogel.",
+   "hinweis": "в кле́тке – Präpositiv, denn wo? жи́ла – Vergangenheit, weiblich."
+  },
+  {
+   "id": "plastinka",
+   "ru": "пласти́нка",
+   "de": "die Schallplatte",
+   "genus": "f",
+   "hotspot": "hs-plastinka",
+   "satz": "Де́душка слу́шает пласти́нку.",
+   "satz_de": "Opa hört eine Schallplatte.",
+   "hinweis": "пласти́нку – Akkusativ, denn was hört er? Endung -а → -у."
+  },
+  {
+   "id": "samovar",
+   "ru": "самова́р",
+   "de": "der Samowar",
+   "genus": "m",
+   "hotspot": "hs-samovar",
+   "satz": "Ра́ньше пи́ли чай из самова́ра.",
+   "satz_de": "Früher trank man Tee aus dem Samowar.",
+   "hinweis": "из самова́ра – Genitiv, denn из (aus) verlangt ihn."
+  },
+  {
+   "id": "kukla",
+   "ru": "ку́кла",
+   "de": "die Puppe",
+   "genus": "f",
+   "hotspot": "hs-kukla",
+   "satz": "У ма́мы была́ э́та ку́кла.",
+   "satz_de": "Diese Puppe gehörte Mama.",
+   "hinweis": "была́ – weiblich, denn ку́кла. у ма́мы – Genitiv: „bei Mama war“ = Mama hatte."
+  },
+  {
+   "id": "balka",
+   "ru": "ба́лка",
+   "de": "der Balken",
+   "genus": "f",
+   "hotspot": "hs-balka",
+   "satz": "На ба́лке сиди́т пау́к.",
+   "satz_de": "Auf dem Balken sitzt eine Spinne.",
+   "hinweis": "на ба́лке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "karta",
+   "ru": "ка́рта",
+   "de": "die Karte (Schatzkarte)",
+   "genus": "f",
+   "hotspot": "hs-karta",
+   "satz": "Де́ти нашли́ ста́рую ка́рту.",
+   "satz_de": "Die Kinder haben eine alte Karte gefunden.",
+   "hinweis": "ка́рту – Akkusativ, denn was? Endung -а → -у."
+  },
+  {
+   "id": "svecha",
+   "ru": "свеча́",
+   "de": "die Kerze",
+   "genus": "f",
+   "hotspot": "hs-svecha",
+   "satz": "Свеча́ гори́т.",
+   "satz_de": "Die Kerze brennt.",
+   "hinweis": "свеча́ – weiblich, Betonung auf dem Ende. Mehrzahl: све́чи."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "krysha",
+   "ru": "кры́ша",
+   "de": "das Dach",
+   "genus": "f",
+   "satz": "Дождь стучи́т по кры́ше.",
+   "satz_de": "Der Regen trommelt aufs Dach.",
+   "hinweis": "по кры́ше – Dativ, denn по (über … hin) verlangt ihn."
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "На стене́ фотогра́фии.",
+   "satz_de": "An der Wand sind Fotos.",
+   "hinweis": "на стене́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Fußboden",
+   "genus": "m",
+   "satz": "Пол скрипи́т.",
+   "satz_de": "Der Boden knarrt.",
+   "hinweis": "пол – Nominativ: Er ist es, der knarrt."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Дверь тяжёлая и ста́рая.",
+   "satz_de": "Die Tür ist schwer und alt.",
+   "hinweis": "дверь ist weiblich: тяжёлая, ста́рая."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "В окно́ све́тит со́лнце.",
+   "satz_de": "Die Sonne scheint durchs Fenster.",
+   "hinweis": "в окно́ – Akkusativ, denn wohin scheint sie?"
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "Подоко́нник пы́льный.",
+   "satz_de": "Die Fensterbank ist staubig.",
+   "hinweis": "пы́льный – männlich, von пыль (Staub)."
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель у две́ри.",
+   "satz_de": "Der Lichtschalter ist an der Tür.",
+   "hinweis": "у две́ри – Genitiv, denn у verlangt ihn."
+  },
+  {
+   "id": "rozetka",
+   "ru": "розе́тка",
+   "de": "die Steckdose",
+   "genus": "f",
+   "satz": "Розе́тка на стене́.",
+   "satz_de": "Die Steckdose ist an der Wand.",
+   "hinweis": "на стене́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "yashchik",
+   "ru": "я́щик",
+   "de": "die Kiste",
+   "genus": "m",
+   "satz": "Пи́сьма лежа́т на я́щике.",
+   "satz_de": "Die Briefe liegen auf der Kiste.",
+   "hinweis": "на я́щике – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "platye",
+   "ru": "пла́тье",
+   "de": "das Kleid",
+   "genus": "n",
+   "satz": "Пла́тье ро́зовое.",
+   "satz_de": "Das Kleid ist rosa.",
+   "hinweis": "ро́зовое – sächlich, denn пла́тье."
+  },
+  {
+   "id": "mishka",
+   "ru": "ми́шка",
+   "de": "der Teddybär",
+   "genus": "m",
+   "satz": "Ми́шка сиди́т в сундуке́.",
+   "satz_de": "Der Teddy sitzt in der Truhe.",
+   "hinweis": "в сундуке́ – Präpositiv, denn wo? ми́шка endet auf -а, ist aber männlich."
+  },
+  {
+   "id": "shlyapa",
+   "ru": "шля́па",
+   "de": "der Hut",
+   "genus": "f",
+   "satz": "Шля́па лежи́т на чемода́не.",
+   "satz_de": "Der Hut liegt auf dem Koffer.",
+   "hinweis": "на чемода́не – Präpositiv, denn wo?"
+  },
+  {
+   "id": "klyuch",
+   "ru": "ключ",
+   "de": "der Schlüssel",
+   "genus": "m",
+   "satz": "Ключ виси́т на гвозде́.",
+   "satz_de": "Der Schlüssel hängt am Nagel.",
+   "hinweis": "на гвозде́ – Präpositiv, denn wo? гвоздь → гвозде́."
+  },
+  {
+   "id": "plakat",
+   "ru": "плака́т",
+   "de": "das Plakat",
+   "genus": "m",
+   "satz": "На плака́те цирк.",
+   "satz_de": "Auf dem Plakat ist ein Zirkus.",
+   "hinweis": "на плака́те – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "stolik",
+   "ru": "сто́лик",
+   "de": "das Tischchen",
+   "genus": "m",
+   "satz": "Граммофо́н стои́т на сто́лике.",
+   "satz_de": "Das Grammofon steht auf dem Tischchen.",
+   "hinweis": "на сто́лике – Präpositiv, denn wo?"
+  },
+  {
+   "id": "tkan",
+   "ru": "ткань",
+   "de": "der Stoff",
+   "genus": "f",
+   "satz": "Ткань си́няя и мя́гкая.",
+   "satz_de": "Der Stoff ist blau und weich.",
+   "hinweis": "ткань ist weiblich: си́няя, мя́гкая."
+  },
+  {
+   "id": "zerkalo",
+   "ru": "зе́ркало",
+   "de": "der Spiegel",
+   "genus": "n",
+   "satz": "Зе́ркало ста́рое и пы́льное.",
+   "satz_de": "Der Spiegel ist alt und staubig.",
+   "hinweis": "зе́ркало ist sächlich: ста́рое."
+  },
+  {
+   "id": "korobka",
+   "ru": "коро́бка",
+   "de": "die Schachtel, der Karton",
+   "genus": "f",
+   "satz": "Ку́кла сиди́т на коро́бке.",
+   "satz_de": "Die Puppe sitzt auf dem Karton.",
+   "hinweis": "на коро́бке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "lyzhi",
+   "ru": "лы́жи",
+   "de": "die Skier",
+   "genus": "pl",
+   "satz": "Лы́жи стоя́т в углу́.",
+   "satz_de": "Die Skier stehen in der Ecke.",
+   "hinweis": "в углу́ – Präpositiv, denn wo? Sonderendung -у́."
+  },
+  {
+   "id": "kovyor",
+   "ru": "ковёр",
+   "de": "der Teppich",
+   "genus": "m",
+   "satz": "Ковёр лежи́т на полу́.",
+   "satz_de": "Der Teppich liegt auf dem Boden.",
+   "hinweis": "на полу́ – Präpositiv, denn wo? In den anderen Fällen verliert ковёр sein ё: ковра́."
+  },
+  {
+   "id": "globus",
+   "ru": "гло́бус",
+   "de": "der Globus",
+   "genus": "m",
+   "satz": "Де́ти кру́тят гло́бус.",
+   "satz_de": "Die Kinder drehen den Globus.",
+   "hinweis": "гло́бус – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "pauk",
+   "ru": "пау́к",
+   "de": "die Spinne",
+   "genus": "m",
+   "satz": "Пау́к сиди́т в паути́не.",
+   "satz_de": "Die Spinne sitzt im Netz.",
+   "hinweis": "в паути́не – Präpositiv, denn wo? пау́к ist im Russischen männlich."
+  },
+  {
+   "id": "gazety",
+   "ru": "газе́ты",
+   "de": "die Zeitungen",
+   "genus": "pl",
+   "satz": "Здесь лежа́т ста́рые газе́ты.",
+   "satz_de": "Hier liegen alte Zeitungen.",
+   "hinweis": "ста́рые – Mehrzahl. Einzahl: газе́та."
+  },
+  {
+   "id": "knigi",
+   "ru": "кни́ги",
+   "de": "die Bücher",
+   "genus": "pl",
+   "satz": "Кни́ги лежа́т на полу́.",
+   "satz_de": "Die Bücher liegen auf dem Boden.",
+   "hinweis": "на полу́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "sanki",
+   "ru": "са́нки",
+   "de": "der Schlitten",
+   "genus": "pl",
+   "satz": "Зимо́й де́ти ката́ются на са́нках.",
+   "satz_de": "Im Winter fahren die Kinder Schlitten.",
+   "hinweis": "са́нки gibt es nur in der Mehrzahl. на са́нках – Präpositiv Mehrzahl."
+  },
+  {
+   "id": "lampochka",
+   "ru": "ла́мпочка",
+   "de": "die Glühbirne",
+   "genus": "f",
+   "satz": "Ла́мпочка гори́т на потолке́.",
+   "satz_de": "Die Glühbirne brennt an der Decke.",
+   "hinweis": "на потолке́ – Präpositiv, denn wo? потоло́к → потолке́."
+  },
+  {
+   "id": "devochka",
+   "ru": "де́вочка",
+   "de": "das Mädchen",
+   "genus": "f",
+   "satz": "Де́вочка и́щет клад.",
+   "satz_de": "Das Mädchen sucht einen Schatz.",
+   "hinweis": "клад – Akkusativ, denn was sucht sie? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "malchik",
+   "ru": "ма́льчик",
+   "de": "der Junge",
+   "genus": "m",
+   "satz": "Ма́льчик смо́трит на лоша́дку.",
+   "satz_de": "Der Junge schaut auf das Schaukelpferd.",
+   "hinweis": "на лоша́дку – Akkusativ, denn wohin schaut er? Endung -а → -у."
+  }
+ ],
+ "raum": {
+  "helligkeit": 2.4,
+  "start": {
+   "x": 2.8,
+   "z": -0.45,
+   "dreh": 0.0,
+   "neig": -0.14
+  },
+  "grenzen": [
+   1.25,
+   -4.0,
+   4.35,
+   -0.35
+  ],
+  "orte": [
+   {
+    "x": 2.8,
+    "z": -0.45,
+    "dreh": 0.0,
+    "neig": -0.14,
+    "ru": "Весь черда́к",
+    "de": "ganzer Dachboden"
+   },
+   {
+    "x": 2.1,
+    "z": -2.3,
+    "dreh": 1.45,
+    "neig": -0.38,
+    "ru": "Сунду́к",
+    "de": "Truhe"
+   },
+   {
+    "x": 2.7,
+    "z": -2.4,
+    "dreh": 0.05,
+    "neig": -0.08,
+    "ru": "Окно́ и часы́",
+    "de": "Fenster und Uhr"
+   },
+   {
+    "x": 3.1,
+    "z": -2.7,
+    "dreh": -1.1,
+    "neig": -0.18,
+    "ru": "Граммофо́н",
+    "de": "Grammofon"
+   },
+   {
+    "x": 3.3,
+    "z": -1.6,
+    "dreh": -2.0,
+    "neig": -0.28,
+    "ru": "Коро́бки и самова́р",
+    "de": "Kisten und Samowar"
+   },
+   {
+    "x": 2.1,
+    "z": -1.2,
+    "dreh": 1.75,
+    "neig": -0.35,
+    "ru": "Чемода́ны",
+    "de": "Koffer"
+   }
+  ],
+  "spiegel": [
+   2.8,
+   1.4,
+   -2.2
+  ],
+  "figuren": {
+   "masha": {
+    "wort": "devochka",
+    "name": "Ма́ша",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a5a30",
+    "oben": "#d8a23f",
+    "hose": "#4f6f8f",
+    "gross": 0.78,
+    "x": 1.85,
+    "z": -1.65,
+    "ry": -2.3
+   },
+   "kolya": {
+    "wort": "malchik",
+    "name": "Ко́ля",
+    "stimme": "weiblich",
+    "haar": "#a8743e",
+    "oben": "#5f9a6a",
+    "hose": "#4a6a94",
+    "gross": 0.68,
+    "x": 3.35,
+    "z": -2.55,
+    "ry": -2.5
+   },
+   "babushka": {
+    "name": "Ни́на Петро́вна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#c9c4bc",
+    "oben": "#8a6f9a",
+    "hose": "#5a4a58",
+    "x": 1.95,
+    "z": -2.35,
+    "ry": -1.5707963267948966,
+    "weg": true
+   },
+   "dedushka": {
+    "name": "Ива́н Ильи́ч",
+    "stimme": "maennlich",
+    "haar": "#d8d5ce",
+    "oben": "#7a6a4a",
+    "hose": "#4a4238",
+    "x": 3.45,
+    "z": -3.0,
+    "ry": 2.0,
+    "weg": true
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "pisma",
+   "ru": "Ба́бушкины пи́сьма",
+   "de": "Omas Briefe",
+   "zeichen": "💌",
+   "thema": "Vergangenheit: служи́л, жи́ли, писа́л",
+   "szenen": [
+    {
+     "ru": "Ба́бушка пришла́ на черда́к.",
+     "de": "Oma ist auf den Dachboden gekommen.",
+     "ort": {
+      "x": 3.3,
+      "z": -1.1,
+      "dreh": 0.8,
+      "neig": -0.14
+     },
+     "licht": "abend",
+     "figuren": {
+      "babushka": {
+       "x": 2.05,
+       "z": -3.05,
+       "ry": -1.5707963267948966,
+       "weg": false
+      },
+      "kolya": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "В сундуке́ лежа́ли ста́рые пи́сьма.",
+     "de": "In der Truhe lagen alte Briefe.",
+     "ort": 1
+    },
+    {
+     "ru": "Что э́то, ба́бушка?",
+     "de": "Was ist das, Oma?",
+     "wer": "masha",
+     "figuren": {
+      "masha": {
+       "x": 1.9,
+       "z": -1.45,
+       "ry": -2.5
+      }
+     }
+    },
+    {
+     "ru": "Э́то пи́сьма де́душки. Он тогда́ служи́л в а́рмии.",
+     "de": "Das sind Briefe von Opa. Er war damals in der Armee.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "Ра́ньше мы жи́ли о́чень далеко́ друг от дру́га.",
+     "de": "Früher lebten wir sehr weit voneinander entfernt.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "Он писа́л мне ка́ждую неде́лю.",
+     "de": "Er hat mir jede Woche geschrieben.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "А что он писа́л?",
+     "de": "Und was hat er geschrieben?",
+     "wer": "masha"
+    },
+    {
+     "ru": "«Дорога́я Ни́на, я о тебе́ ду́маю».",
+     "de": "„Liebe Nina, ich denke an dich.“",
+     "wer": "babushka"
+    },
+    {
+     "ru": "Тут в дверь вхо́дит де́душка.",
+     "de": "Da kommt Opa zur Tür herein.",
+     "blick": "dver",
+     "figuren": {
+      "dedushka": {
+       "x": 3.55,
+       "z": -0.9,
+       "ry": -2.4,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "А ещё я писа́л про твои́ пирожки́!",
+     "de": "Und außerdem habe ich über deine Piroggen geschrieben!",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "Все смею́тся, а ба́бушка красне́ет.",
+     "de": "Alle lachen, und Oma wird rot.",
+     "ort": 1
+    },
+    {
+     "ru": "Она́ пря́чет пи́сьма обра́тно в сунду́к.",
+     "de": "Sie legt die Briefe zurück in die Truhe.",
+     "ort": 1
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Где лежа́ли пи́сьма?",
+     "de": "Wo lagen die Briefe?",
+     "richtig": {
+      "ru": "В сундуке́.",
+      "de": "In der Truhe."
+     },
+     "falsch": [
+      {
+       "ru": "В чемода́не.",
+       "de": "Im Koffer.",
+       "hinweis": "Die Briefe waren in einem großen Möbel mit Deckel, nicht im Koffer."
+      },
+      {
+       "ru": "На столе́.",
+       "de": "Auf dem Tisch.",
+       "hinweis": "Denk an den zweiten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Кто писа́л пи́сьма?",
+     "de": "Wer hat die Briefe geschrieben?",
+     "richtig": {
+      "ru": "Де́душка.",
+      "de": "Opa."
+     },
+     "falsch": [
+      {
+       "ru": "Ба́бушка.",
+       "de": "Oma.",
+       "hinweis": "Die Oma hat die Briefe bekommen."
+      },
+      {
+       "ru": "Ма́ша.",
+       "de": "Mascha.",
+       "hinweis": "Mascha fragt nur nach den Briefen."
+      }
+     ]
+    },
+    {
+     "ru": "Как ча́сто писа́л де́душка?",
+     "de": "Wie oft schrieb Opa?",
+     "richtig": {
+      "ru": "Ка́ждую неде́лю.",
+      "de": "Jede Woche."
+     },
+     "falsch": [
+      {
+       "ru": "Ка́ждый день.",
+       "de": "Jeden Tag.",
+       "hinweis": "Nicht ganz so oft. Denk an den Satz mit „писа́л мне“."
+      },
+      {
+       "ru": "Раз в год.",
+       "de": "Einmal im Jahr.",
+       "hinweis": "Viel öfter."
+      }
+     ]
+    },
+    {
+     "ru": "О чём ещё писа́л де́душка?",
+     "de": "Worüber hat Opa noch geschrieben?",
+     "richtig": {
+      "ru": "О пирожка́х.",
+      "de": "Über Piroggen."
+     },
+     "falsch": [
+      {
+       "ru": "О пого́де.",
+       "de": "Über das Wetter.",
+       "hinweis": "Vom Wetter ist nicht die Rede. Es geht ums Essen."
+      },
+      {
+       "ru": "О коте́.",
+       "de": "Über den Kater.",
+       "hinweis": "Der Kater kommt nicht vor."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    2,
+    6,
+    9,
+    12
+   ]
+  },
+  {
+   "id": "klad",
+   "ru": "Клад на черда́ке",
+   "de": "Der Schatz auf dem Dachboden",
+   "zeichen": "🗺️",
+   "thema": "Vergangenheit: нашли́, откры́ли, лежа́ло",
+   "szenen": [
+    {
+     "ru": "Ма́ша и Ко́ля нашли́ ста́рую ка́рту.",
+     "de": "Mascha und Kolja haben eine alte Karte gefunden.",
+     "blick": "karta",
+     "licht": "morgen"
+    },
+    {
+     "ru": "Смотри́, здесь крест! Э́то клад!",
+     "de": "Schau, hier ist ein Kreuz! Das ist ein Schatz!",
+     "wer": "masha",
+     "figuren": {
+      "masha": {
+       "x": 2.4,
+       "z": -1.25,
+       "ry": 2.6
+      }
+     }
+    },
+    {
+     "ru": "Де́ти до́лго иска́ли по всему́ чердаку́.",
+     "de": "Die Kinder suchten lange auf dem ganzen Dachboden.",
+     "ort": 0
+    },
+    {
+     "ru": "Они́ откры́ли чемода́н, а там то́лько газе́ты.",
+     "de": "Sie öffneten den Koffer, aber dort waren nur Zeitungen.",
+     "blick": "chemodan",
+     "figuren": {
+      "masha": {
+       "x": 1.6,
+       "z": -1.3,
+       "ry": -1.5
+      },
+      "kolya": {
+       "x": 2.1,
+       "z": -1.0,
+       "ry": -1.7
+      }
+     }
+    },
+    {
+     "ru": "Пото́м они́ откры́ли сунду́к.",
+     "de": "Dann öffneten sie die Truhe.",
+     "blick": "sunduk",
+     "figuren": {
+      "masha": {
+       "x": 1.9,
+       "z": -2.6,
+       "ry": -1.6
+      },
+      "kolya": {
+       "x": 2.0,
+       "z": -1.75,
+       "ry": -2.3
+      }
+     }
+    },
+    {
+     "ru": "Там лежа́ла жестяна́я коро́бочка.",
+     "de": "Dort lag eine kleine Blechdose.",
+     "blick": "sunduk"
+    },
+    {
+     "ru": "Ура́! Э́то зо́лото?",
+     "de": "Hurra! Ist das Gold?",
+     "wer": "kolya"
+    },
+    {
+     "ru": "В коро́бочке бы́ли пу́говицы и ма́ленькое фо́то.",
+     "de": "In der Dose waren Knöpfe und ein kleines Foto."
+    },
+    {
+     "ru": "На фо́то стоя́л ма́льчик в коро́тких штана́х.",
+     "de": "Auf dem Foto stand ein Junge in kurzen Hosen.",
+     "blick": "fotografiya"
+    },
+    {
+     "ru": "Э́то же де́душка!",
+     "de": "Das ist ja Opa!",
+     "wer": "masha"
+    },
+    {
+     "ru": "Де́душка, ты был ма́леньким?",
+     "de": "Opa, warst du mal klein?",
+     "wer": "kolya",
+     "figuren": {
+      "dedushka": {
+       "x": 3.55,
+       "z": -1.1,
+       "ry": -2.2,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Коне́чно! Когда́-то все бы́ли ма́ленькими.",
+     "de": "Natürlich! Irgendwann waren alle mal klein.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "Ко́ля по́нял: э́то настоя́щий клад.",
+     "de": "Kolja hat verstanden: Das ist ein echter Schatz.",
+     "blick": "malchik"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что нашли́ де́ти снача́ла?",
+     "de": "Was haben die Kinder zuerst gefunden?",
+     "richtig": {
+      "ru": "Ста́рую ка́рту.",
+      "de": "Eine alte Karte."
+     },
+     "falsch": [
+      {
+       "ru": "Ста́рый ключ.",
+       "de": "Einen alten Schlüssel.",
+       "hinweis": "Ein Schlüssel kommt nicht vor. Denk an das Kreuz."
+      },
+      {
+       "ru": "Ста́рый мунди́р.",
+       "de": "Eine alte Uniformjacke.",
+       "hinweis": "Die Uniformjacke hängt im Raum, in der Geschichte spielt sie keine Rolle."
+      }
+     ]
+    },
+    {
+     "ru": "Что бы́ло в чемода́не?",
+     "de": "Was war im Koffer?",
+     "richtig": {
+      "ru": "Газе́ты.",
+      "de": "Zeitungen."
+     },
+     "falsch": [
+      {
+       "ru": "Зо́лото.",
+       "de": "Gold.",
+       "hinweis": "Gold hat Kolja sich nur gewünscht."
+      },
+      {
+       "ru": "Пу́говицы.",
+       "de": "Knöpfe.",
+       "hinweis": "Die Knöpfe lagen in der Blechdose."
+      }
+     ]
+    },
+    {
+     "ru": "Что лежа́ло в коро́бочке?",
+     "de": "Was lag in der Dose?",
+     "richtig": {
+      "ru": "Пу́говицы и фо́то.",
+      "de": "Knöpfe und ein Foto."
+     },
+     "falsch": [
+      {
+       "ru": "Зо́лото и пи́сьма.",
+       "de": "Gold und Briefe.",
+       "hinweis": "Gold ist es nicht. Was fand Mascha in der Dose?"
+      },
+      {
+       "ru": "Ка́рта и ключ.",
+       "de": "Eine Karte und ein Schlüssel.",
+       "hinweis": "Die Karte hatten sie schon vorher."
+      }
+     ]
+    },
+    {
+     "ru": "Кто на фо́то?",
+     "de": "Wer ist auf dem Foto?",
+     "richtig": {
+      "ru": "Де́душка.",
+      "de": "Opa."
+     },
+     "falsch": [
+      {
+       "ru": "Ко́ля.",
+       "de": "Kolja.",
+       "hinweis": "Er sieht vielleicht ähnlich aus, aber Mascha erkennt jemand anderen."
+      },
+      {
+       "ru": "Па́па.",
+       "de": "Papa.",
+       "hinweis": "Mascha nennt jemand Älteren."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    4,
+    5,
+    9,
+    11
+   ]
+  },
+  {
+   "id": "vals",
+   "ru": "Граммофо́н сно́ва игра́ет",
+   "de": "Das Grammofon spielt wieder",
+   "zeichen": "🎶",
+   "thema": "Früher und jetzt: танцева́ли, танцу́ем",
+   "szenen": [
+    {
+     "ru": "Ве́чером де́душка нашёл граммофо́н.",
+     "de": "Am Abend hat Opa das Grammofon gefunden.",
+     "ort": {
+      "x": 3.1,
+      "z": -2.7,
+      "dreh": -1.1,
+      "neig": -0.42
+     },
+     "licht": "abend",
+     "figuren": {
+      "dedushka": {
+       "x": 4.05,
+       "z": -2.45,
+       "ry": 2.0,
+       "weg": false
+      },
+      "masha": {
+       "weg": true
+      },
+      "kolya": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Граммофо́н до́лго стоя́л здесь в пыли́.",
+     "de": "Das Grammofon hat lange hier im Staub gestanden.",
+     "ort": {
+      "x": 3.1,
+      "z": -2.7,
+      "dreh": -1.1,
+      "neig": -0.42
+     }
+    },
+    {
+     "ru": "Де́душка ти́хо сдул пыль с пласти́нки.",
+     "de": "Opa blies leise den Staub von der Schallplatte.",
+     "ort": {
+      "x": 3.1,
+      "z": -2.7,
+      "dreh": -1.1,
+      "neig": -0.42
+     }
+    },
+    {
+     "ru": "Ни́на, иди́ сюда́!",
+     "de": "Nina, komm her!",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "Пласти́нка зашипе́ла, и зазвуча́л вальс.",
+     "de": "Die Platte knisterte, und ein Walzer erklang.",
+     "ort": {
+      "x": 3.1,
+      "z": -2.7,
+      "dreh": -1.1,
+      "neig": -0.42
+     }
+    },
+    {
+     "ru": "Ты по́мнишь э́ту му́зыку?",
+     "de": "Erinnerst du dich an diese Musik?",
+     "wer": "dedushka",
+     "figuren": {
+      "babushka": {
+       "x": 3.3,
+       "z": -1.7,
+       "ry": 0.2,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Коне́чно! Ра́ньше мы танцева́ли ка́ждую суббо́ту.",
+     "de": "Natürlich! Früher haben wir jeden Samstag getanzt.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "А сейча́с?",
+     "de": "Und jetzt?",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "Сейча́с у меня́ боля́т но́ги.",
+     "de": "Jetzt tun mir die Beine weh.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "Но че́рез мину́ту она́ уже́ танцева́ла.",
+     "de": "Aber eine Minute später tanzte sie schon.",
+     "ort": 0,
+     "figuren": {
+      "babushka": {
+       "x": 2.75,
+       "z": -2.0,
+       "ry": 1.9,
+       "weg": false
+      },
+      "dedushka": {
+       "x": 3.25,
+       "z": -2.15,
+       "ry": -1.2,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Де́ти смотре́ли на них с удивле́нием.",
+     "de": "Die Kinder schauten ihnen staunend zu.",
+     "blick": "devochka",
+     "figuren": {
+      "masha": {
+       "x": 2.1,
+       "z": -1.05,
+       "ry": 2.3,
+       "weg": false
+      },
+      "kolya": {
+       "x": 1.6,
+       "z": -1.3,
+       "ry": 2.2,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Ба́бушка танцева́ла, как в восемна́дцать лет.",
+     "de": "Oma tanzte wie mit achtzehn.",
+     "ort": 0
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что нашёл де́душка?",
+     "de": "Was hat Opa gefunden?",
+     "richtig": {
+      "ru": "Граммофо́н.",
+      "de": "Das Grammofon."
+     },
+     "falsch": [
+      {
+       "ru": "Самова́р.",
+       "de": "Den Samowar.",
+       "hinweis": "Der Samowar steht im Raum, in der Geschichte spielt er keine Rolle."
+      },
+      {
+       "ru": "Часы́.",
+       "de": "Die Uhr.",
+       "hinweis": "Es geht um Musik."
+      }
+     ]
+    },
+    {
+     "ru": "Что зазвуча́ло?",
+     "de": "Was erklang?",
+     "richtig": {
+      "ru": "Вальс.",
+      "de": "Ein Walzer."
+     },
+     "falsch": [
+      {
+       "ru": "Марш.",
+       "de": "Ein Marsch.",
+       "hinweis": "Ein Marsch ist nicht dabei. Es ist ein Tanz im Dreivierteltakt."
+      },
+      {
+       "ru": "Пе́сня.",
+       "de": "Ein Lied.",
+       "hinweis": "Es ist kein Lied, sondern ein Tanz."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ они́ ра́ньше танцева́ли?",
+     "de": "Wann haben sie früher getanzt?",
+     "richtig": {
+      "ru": "Ка́ждую суббо́ту.",
+      "de": "Jeden Samstag."
+     },
+     "falsch": [
+      {
+       "ru": "Ка́ждое воскресе́нье.",
+       "de": "Jeden Sonntag.",
+       "hinweis": "Das Wochenende stimmt, aber nicht der Tag."
+      },
+      {
+       "ru": "Ка́ждый ве́чер.",
+       "de": "Jeden Abend.",
+       "hinweis": "Nicht ganz so oft. Oma nennt einen Wochentag."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ ба́бушка снача́ла не танцу́ет?",
+     "de": "Warum tanzt Oma zuerst nicht?",
+     "richtig": {
+      "ru": "У неё боля́т но́ги.",
+      "de": "Ihr tun die Beine weh."
+     },
+     "falsch": [
+      {
+       "ru": "Она́ не уме́ет танцева́ть.",
+       "de": "Sie kann nicht tanzen.",
+       "hinweis": "Sie hat früher jede Woche getanzt."
+      },
+      {
+       "ru": "Нет му́зыки.",
+       "de": "Es gibt keine Musik.",
+       "hinweis": "Die Musik spielt schon."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    5,
+    9,
+    10
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-sunduk": {
+    "ru": "сунду́к",
+    "de": "die Truhe"
+   },
+   "ziel-u-chemodan": {
+    "ru": "чемода́н",
+    "de": "der Koffer"
+   },
+   "ziel-u-grammofon": {
+    "ru": "граммофо́н",
+    "de": "das Grammofon"
+   },
+   "ziel-u-loshadka": {
+    "ru": "лоша́дка",
+    "de": "das Schaukelpferd"
+   },
+   "ziel-u-pautina": {
+    "ru": "паути́на",
+    "de": "das Spinnennetz"
+   },
+   "ziel-u-pismo": {
+    "ru": "письмо́",
+    "de": "der Brief"
+   },
+   "ziel-u-fotografiya": {
+    "ru": "фотогра́фия",
+    "de": "das Foto"
+   },
+   "ziel-u-mundir": {
+    "ru": "мунди́р",
+    "de": "die Uniformjacke"
+   },
+   "ziel-u-chasy": {
+    "ru": "часы́",
+    "de": "die Uhr (Standuhr)"
+   },
+   "ziel-u-kletka": {
+    "ru": "кле́тка",
+    "de": "der Vogelkäfig"
+   },
+   "ziel-u-plastinka": {
+    "ru": "пласти́нка",
+    "de": "die Schallplatte"
+   },
+   "ziel-u-samovar": {
+    "ru": "самова́р",
+    "de": "der Samowar"
+   },
+   "ziel-u-kukla": {
+    "ru": "ку́кла",
+    "de": "die Puppe"
+   },
+   "ziel-u-karta": {
+    "ru": "ка́рта",
+    "de": "die Karte (Schatzkarte)"
+   },
+   "ziel-u-svecha": {
+    "ru": "свеча́",
+    "de": "die Kerze"
+   },
+   "ziel-u-vyklyuchatel": {
+    "ru": "выключа́тель",
+    "de": "der Lichtschalter"
+   },
+   "ziel-u-yashchik": {
+    "ru": "я́щик",
+    "de": "die Kiste"
+   },
+   "ziel-u-platye": {
+    "ru": "пла́тье",
+    "de": "das Kleid"
+   },
+   "ziel-u-mishka": {
+    "ru": "ми́шка",
+    "de": "der Teddybär"
+   },
+   "ziel-u-klyuch": {
+    "ru": "ключ",
+    "de": "der Schlüssel"
+   },
+   "ziel-u-plakat": {
+    "ru": "плака́т",
+    "de": "das Plakat"
+   },
+   "ziel-u-korobka": {
+    "ru": "коро́бка",
+    "de": "die Schachtel, der Karton"
+   },
+   "ziel-u-pauk": {
+    "ru": "пау́к",
+    "de": "die Spinne"
+   },
+   "ziel-u-gazety": {
+    "ru": "газе́ты",
+    "de": "die Zeitungen"
+   },
+   "ziel-u-sanki": {
+    "ru": "са́нки",
+    "de": "der Schlitten"
+   },
+   "ziel-u-lampochka": {
+    "ru": "ла́мпочка",
+    "de": "die Glühbirne"
+   }
+  },
+  "zadaniya": {
+   "titel": "Auf dem Dachboden suchen",
+   "text": "Oben liegt alles durcheinander. Hör zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "cherdak01",
+     "ru": "Покажи́, где сунду́к!",
+     "de": "Zeig, wo die Truhe ist!",
+     "ziel": "ziel-u-sunduk",
+     "hinweis": "Sie steht links und ihr Deckel ist offen.",
+     "falsch": {
+      "ziel-u-yashchik": "я́щик ist die kleine Kiste. сунду́к hat einen Deckel und Beschläge.",
+      "ziel-u-chemodan": "чемода́н ist der Koffer. Gesucht ist die Truhe."
+     },
+     "danach": {
+      "ru": "Вот он! Как мно́го веще́й!",
+      "de": "Da ist sie! So viele Sachen!"
+     }
+    },
+    {
+     "id": "cherdak02",
+     "ru": "Принеси́ ста́рый чемода́н.",
+     "de": "Bring den alten Koffer.",
+     "ziel": "ziel-u-chemodan",
+     "hinweis": "Drei davon stehen übereinander.",
+     "falsch": {
+      "ziel-u-sunduk": "сунду́к ist die Truhe. Der Koffer hat einen Griff."
+     },
+     "danach": {
+      "ru": "Спаси́бо! Он тяжёлый.",
+      "de": "Danke! Er ist schwer."
+     }
+    },
+    {
+     "id": "cherdak03",
+     "ru": "Заведи́ граммофо́н!",
+     "de": "Zieh das Grammofon auf!",
+     "ziel": "ziel-u-grammofon",
+     "hinweis": "Es hat einen großen goldenen Trichter.",
+     "falsch": {
+      "ziel-u-samovar": "самова́р ist für Tee. Gesucht ist das Gerät mit dem Trichter.",
+      "ziel-u-plastinka": "пласти́нка ist die Schallplatte. Gesucht ist das ganze Gerät."
+     },
+     "danach": {
+      "ru": "Игра́ет му́зыка!",
+      "de": "Die Musik spielt!"
+     }
+    },
+    {
+     "id": "cherdak04",
+     "ru": "Поста́вь другу́ю пласти́нку.",
+     "de": "Leg eine andere Platte auf.",
+     "ziel": "ziel-u-plastinka",
+     "hinweis": "Die Platten lehnen am Tischchen.",
+     "falsch": {
+      "ziel-u-grammofon": "Das ist das Gerät. Die Platte ist die schwarze Scheibe."
+     },
+     "danach": {
+      "ru": "Ой, како́й краси́вый вальс!",
+      "de": "Oh, was für ein schöner Walzer!"
+     }
+    },
+    {
+     "id": "cherdak05",
+     "ru": "Покача́йся на лоша́дке!",
+     "de": "Schaukle auf dem Pferd!",
+     "ziel": "ziel-u-loshadka",
+     "hinweis": "Sie steht unter dem Fenster.",
+     "falsch": {
+      "ziel-u-sanki": "са́нки ist der Schlitten. Gesucht ist das Pferd."
+     },
+     "danach": {
+      "ru": "Но-о!",
+      "de": "Hü!"
+     }
+    },
+    {
+     "id": "cherdak06",
+     "ru": "Убери́ паути́ну!",
+     "de": "Mach das Spinnennetz weg!",
+     "ziel": "ziel-u-pautina",
+     "hinweis": "Sie hängt in der Ecke.",
+     "falsch": {
+      "ziel-u-pauk": "пау́к ist die Spinne selbst. Gesucht ist das Netz."
+     },
+     "danach": {
+      "ru": "Тепе́рь чи́сто.",
+      "de": "Jetzt ist es sauber."
+     }
+    },
+    {
+     "id": "cherdak07",
+     "ru": "Прочита́й письмо́.",
+     "de": "Lies den Brief.",
+     "ziel": "ziel-u-pismo",
+     "hinweis": "Die Briefe liegen auf der kleinen Kiste.",
+     "falsch": {
+      "ziel-u-gazety": "газе́ты sind die Zeitungen. Gesucht sind die Briefe.",
+      "ziel-u-karta": "ка́рта ist die Schatzkarte."
+     },
+     "danach": {
+      "ru": "«Дорога́я Ни́на…»",
+      "de": "„Liebe Nina …“"
+     }
+    },
+    {
+     "id": "cherdak08",
+     "ru": "Посмотри́ на ста́рые фотогра́фии.",
+     "de": "Schau dir die alten Fotos an.",
+     "ziel": "ziel-u-fotografiya",
+     "hinweis": "Sie hängen an der Wand neben dem Fenster.",
+     "falsch": {
+      "ziel-u-plakat": "плака́т ist das Plakat mit dem Zirkus."
+     },
+     "danach": {
+      "ru": "Кто э́то? Ба́бушка!",
+      "de": "Wer ist das? Oma!"
+     }
+    },
+    {
+     "id": "cherdak09",
+     "ru": "Принеси́ мунди́р де́душки.",
+     "de": "Bring Opas Uniformjacke.",
+     "ziel": "ziel-u-mundir",
+     "hinweis": "Sie hängt auf einem Bügel.",
+     "falsch": {
+      "ziel-u-platye": "пла́тье ist das Kleid. Gesucht ist die grüne Jacke."
+     },
+     "danach": {
+      "ru": "Како́й он краси́вый!",
+      "de": "Wie schön sie ist!"
+     }
+    },
+    {
+     "id": "cherdak10",
+     "ru": "Заведи́ часы́.",
+     "de": "Zieh die Uhr auf.",
+     "ziel": "ziel-u-chasy",
+     "hinweis": "Die große Standuhr neben dem Fenster.",
+     "falsch": {
+      "ziel-u-grammofon": "Das Grammofon zieht man auch auf, aber gesucht ist die Uhr."
+     },
+     "danach": {
+      "ru": "Тик-так. Они́ сно́ва иду́т!",
+      "de": "Ticktack. Sie geht wieder!"
+     }
+    },
+    {
+     "id": "cherdak11",
+     "ru": "Почи́сти самова́р!",
+     "de": "Putz den Samowar!",
+     "ziel": "ziel-u-samovar",
+     "hinweis": "Er glänzt golden auf einem Karton.",
+     "falsch": {
+      "ziel-u-grammofon": "Der goldene Trichter gehört zum Grammofon.",
+      "ziel-u-korobka": "Der Karton steht darunter. Gesucht ist, was darauf steht."
+     },
+     "danach": {
+      "ru": "Как он блести́т!",
+      "de": "Wie er glänzt!"
+     }
+    },
+    {
+     "id": "cherdak12",
+     "ru": "Где кле́тка? Покажи́.",
+     "de": "Wo ist der Käfig? Zeig ihn.",
+     "ziel": "ziel-u-kletka",
+     "hinweis": "Er ist aus Messing und steht links in der Ecke bei der Tür.",
+     "falsch": {
+      "ziel-u-korobka": "коро́бка ist ein Karton. Der Käfig hat Gitterstäbe."
+     },
+     "danach": {
+      "ru": "Здесь жи́ла канаре́йка.",
+      "de": "Hier lebte ein Kanarienvogel."
+     }
+    },
+    {
+     "id": "cherdak13",
+     "ru": "Зажги́ свечу́!",
+     "de": "Zünde die Kerze an!",
+     "ziel": "ziel-u-svecha",
+     "hinweis": "Sie steht auf der kleinen Kiste.",
+     "falsch": {
+      "ziel-u-lampochka": "ла́мпочка ist die Glühbirne. Die Kerze hat eine Flamme."
+     },
+     "danach": {
+      "ru": "Как ую́тно!",
+      "de": "Wie gemütlich!"
+     }
+    },
+    {
+     "id": "cherdak14",
+     "ru": "Возьми́ ключ!",
+     "de": "Nimm den Schlüssel!",
+     "ziel": "ziel-u-klyuch",
+     "hinweis": "Er hängt an der Wand neben dem Fenster.",
+     "falsch": {
+      "ziel-u-vyklyuchatel": "Das ist der Lichtschalter. Ключ ist der Schlüssel."
+     },
+     "danach": {
+      "ru": "От чего́ э́тот ключ?",
+      "de": "Wozu gehört dieser Schlüssel?"
+     }
+    },
+    {
+     "id": "cherdak15",
+     "ru": "Найди́ ку́клу.",
+     "de": "Finde die Puppe.",
+     "ziel": "ziel-u-kukla",
+     "hinweis": "Sie sitzt auf den Kartons.",
+     "falsch": {
+      "ziel-u-mishka": "ми́шка ist der Teddy. Gesucht ist die Puppe."
+     },
+     "danach": {
+      "ru": "Вот она́, ма́мина ку́кла.",
+      "de": "Da ist sie, Mamas Puppe."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "proshloe",
+   "titel": "Was war früher?",
+   "zeichen": "⏳",
+   "art": "luecke",
+   "regel": "<p><b>Die Vergangenheit</b> richtet sich nach dem Subjekt: <b>он</b> был, жил · <b>она́</b> была́, жила́ · <b>оно́</b> бы́ло · <b>они́</b> бы́ли, жи́ли.</p><p>Die Endung: <b>-л</b> (er), <b>-ла</b> (sie), <b>-ло</b> (es), <b>-ли</b> (alle). Die Person (ich/du/er) ändert nichts: я был, ты был, он был (Mann).</p><p>найти́ (finden) ist unregelmäßig: нашёл, нашла́, нашли́.</p><p><b>ра́ньше</b> = früher, <b>сейча́с</b> = jetzt.</p>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "Ра́ньше здесь … ста́рый шкаф.",
+     "de": "Früher war hier ein alter Schrank.",
+     "richtig": {
+      "text": "был",
+      "erkl": "шкаф ist männlich: был.",
+      "de": "Früher war hier ein alter Schrank."
+     },
+     "falsch": [
+      {
+       "text": "была́",
+       "de": "war (sie)",
+       "hinweis": "шкаф ist männlich."
+      },
+      {
+       "text": "бы́ли",
+       "de": "waren",
+       "hinweis": "Es ist nur ein Schrank."
+      }
+     ],
+     "blick": "balka"
+    },
+    {
+     "text": "В сундуке́ … ста́рое пла́тье.",
+     "de": "In der Truhe war ein altes Kleid.",
+     "richtig": {
+      "text": "бы́ло",
+      "erkl": "пла́тье ist sächlich: бы́ло.",
+      "de": "In der Truhe war ein altes Kleid."
+     },
+     "falsch": [
+      {
+       "text": "был",
+       "de": "war (er)",
+       "hinweis": "пла́тье endet auf -е, es ist sächlich."
+      },
+      {
+       "text": "была́",
+       "de": "war (sie)",
+       "hinweis": "пла́тье ist im Russischen sächlich."
+      }
+     ],
+     "blick": "platye"
+    },
+    {
+     "text": "Ба́бушка тогда́ … молода́я.",
+     "de": "Oma war damals jung.",
+     "richtig": {
+      "text": "была́",
+      "erkl": "ба́бушка ist weiblich: была́.",
+      "de": "Oma war damals jung."
+     },
+     "falsch": [
+      {
+       "text": "был",
+       "de": "war (er)",
+       "hinweis": "ба́бушка ist eine Frau."
+      },
+      {
+       "text": "бы́ли",
+       "de": "waren",
+       "hinweis": "ба́бушка ist eine Person."
+      }
+     ],
+     "blick": "fotografiya"
+    },
+    {
+     "text": "Де́ти … клад!",
+     "de": "Die Kinder haben einen Schatz gefunden!",
+     "richtig": {
+      "text": "нашли́",
+      "erkl": "де́ти ist Mehrzahl: нашли́.",
+      "de": "Die Kinder haben einen Schatz gefunden!"
+     },
+     "falsch": [
+      {
+       "text": "нашёл",
+       "de": "hat gefunden (er)",
+       "hinweis": "де́ти sind mehrere."
+      },
+      {
+       "text": "нашла́",
+       "de": "hat gefunden (sie, eine Frau)",
+       "hinweis": "де́ти ist Mehrzahl."
+      }
+     ],
+     "blick": "karta"
+    },
+    {
+     "text": "Де́душка и ба́бушка … вальс.",
+     "de": "Opa und Oma haben Walzer getanzt.",
+     "richtig": {
+      "text": "танцева́ли",
+      "erkl": "Zwei Personen: Mehrzahl -ли.",
+      "de": "Opa und Oma haben Walzer getanzt."
+     },
+     "falsch": [
+      {
+       "text": "танцева́л",
+       "de": "tanzte (er)",
+       "hinweis": "Hier sind es zwei: Opa und Oma."
+      },
+      {
+       "text": "танцева́ла",
+       "de": "tanzte (sie)",
+       "hinweis": "Hier sind es zwei: Opa und Oma."
+      }
+     ],
+     "blick": "grammofon"
+    },
+    {
+     "text": "Ра́ньше де́душка … в дере́вне.",
+     "de": "Früher hat Opa im Dorf gelebt.",
+     "richtig": {
+      "text": "жил",
+      "erkl": "де́душка ist ein Mann: жил (obwohl das Wort auf -а endet).",
+      "de": "Früher hat Opa im Dorf gelebt."
+     },
+     "falsch": [
+      {
+       "text": "жила́",
+       "de": "lebte (sie)",
+       "hinweis": "де́душка ist ein Mann."
+      },
+      {
+       "text": "жи́ли",
+       "de": "lebten",
+       "hinweis": "де́душка ist eine Person."
+      }
+     ]
+    },
+    {
+     "text": "Вчера́ Ма́ша … паути́ну.",
+     "de": "Gestern hat Mascha ein Spinnennetz gesehen.",
+     "richtig": {
+      "text": "уви́дела",
+      "erkl": "Ма́ша ist ein Mädchen: -ла.",
+      "de": "Gestern hat Mascha ein Spinnennetz gesehen."
+     },
+     "falsch": [
+      {
+       "text": "уви́дел",
+       "de": "sah (er)",
+       "hinweis": "Ма́ша ist ein Mädchen."
+      },
+      {
+       "text": "уви́дели",
+       "de": "sahen",
+       "hinweis": "Ма́ша ist eine Person."
+      }
+     ],
+     "blick": "pautina"
+    },
+    {
+     "text": "Ра́ньше мы здесь ча́сто …",
+     "de": "Früher haben wir hier oft gespielt.",
+     "richtig": {
+      "text": "игра́ли",
+      "erkl": "мы ist Mehrzahl: -ли.",
+      "de": "Früher haben wir hier oft gespielt."
+     },
+     "falsch": [
+      {
+       "text": "игра́л",
+       "de": "spielte (er)",
+       "hinweis": "мы sind mehrere."
+      },
+      {
+       "text": "игра́ет",
+       "de": "spielt (er, sie, jetzt)",
+       "hinweis": "Das ist Gegenwart, ра́ньше verlangt die Vergangenheit."
+      }
+     ],
+     "blick": "loshadka"
+    },
+    {
+     "text": "Граммофо́н … в углу́.",
+     "de": "Das Grammofon stand in der Ecke.",
+     "richtig": {
+      "text": "стоя́л",
+      "erkl": "граммофо́н ist männlich: стоя́л.",
+      "de": "Das Grammofon stand in der Ecke."
+     },
+     "falsch": [
+      {
+       "text": "стоя́ла",
+       "de": "stand (sie)",
+       "hinweis": "граммофо́н ist männlich."
+      },
+      {
+       "text": "стоя́ли",
+       "de": "standen",
+       "hinweis": "Es ist nur ein Grammofon."
+      }
+     ],
+     "blick": "grammofon"
+    },
+    {
+     "text": "Под кры́шей … мно́го пы́ли.",
+     "de": "Unter dem Dach war viel Staub.",
+     "richtig": {
+      "text": "бы́ло",
+      "erkl": "мно́го + Genitiv (пы́ли): das Verb steht in der sächlichen Form бы́ло.",
+      "de": "Unter dem Dach war viel Staub."
+     },
+     "falsch": [
+      {
+       "text": "был",
+       "de": "war (er)",
+       "hinweis": "Nach мно́го steht die sächliche Form."
+      },
+      {
+       "text": "была́",
+       "de": "war (sie)",
+       "hinweis": "Nach мно́го steht die sächliche Form, auch wenn пыль weiblich ist."
+      }
+     ],
+     "blick": "krysha"
+    }
+   ]
+  },
+  {
+   "id": "ranshe",
+   "titel": "Früher und heute",
+   "zeichen": "🧩",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p><b>ра́ньше</b> (früher) + Vergangenheit, <b>сейча́с</b> (jetzt) + Gegenwart. In der Gegenwart steht im Russischen kein „ist“: <b>Сейча́с он пенсионе́р.</b></p>",
+   "aufgaben": [
+    {
+     "ru": "Ра́ньше де́душка был солда́том.",
+     "de": "Früher war Opa Soldat.",
+     "dazu": [
+      "была́"
+     ],
+     "auch": [
+      "Де́душка ра́ньше был солда́том."
+     ],
+     "erkl": "был солда́том – nach был steht bei Berufen der Instrumental: -ом."
+    },
+    {
+     "ru": "Сейча́с он пенсионе́р.",
+     "de": "Jetzt ist er Rentner.",
+     "dazu": [
+      "был"
+     ],
+     "auch": [
+      "Он сейча́с пенсионе́р.",
+      "Он пенсионе́р сейча́с."
+     ],
+     "erkl": "In der Gegenwart ohne „ist“. пенсионе́р – Nominativ."
+    },
+    {
+     "ru": "Ра́ньше ба́бушка танцева́ла вальс.",
+     "de": "Früher hat Oma Walzer getanzt.",
+     "dazu": [
+      "танцева́л"
+     ],
+     "auch": [
+      "Ба́бушка ра́ньше танцева́ла вальс."
+     ],
+     "erkl": "танцева́ла – weiblich, denn ба́бушка."
+    },
+    {
+     "ru": "Де́ти нашли́ ста́рую ка́рту.",
+     "de": "Die Kinder haben eine alte Karte gefunden.",
+     "dazu": [
+      "нашёл"
+     ],
+     "auch": [
+      "Ста́рую ка́рту нашли́ де́ти."
+     ],
+     "erkl": "ка́рту – Akkusativ, denn was? нашли́ – Mehrzahl."
+    },
+    {
+     "ru": "В сундуке́ лежа́ли ста́рые пи́сьма.",
+     "de": "In der Truhe lagen alte Briefe.",
+     "dazu": [
+      "лежа́ло"
+     ],
+     "auch": [
+      "Ста́рые пи́сьма лежа́ли в сундуке́."
+     ],
+     "erkl": "пи́сьма – Mehrzahl: лежа́ли."
+    },
+    {
+     "ru": "Ра́ньше здесь жи́ли го́луби.",
+     "de": "Früher wohnten hier Tauben.",
+     "dazu": [
+      "жил"
+     ],
+     "auch": [
+      "Здесь ра́ньше жи́ли го́луби."
+     ],
+     "erkl": "го́луби – Mehrzahl von го́лубь: жи́ли."
+    },
+    {
+     "ru": "Сего́дня на чердаке́ о́чень тепло́.",
+     "de": "Heute ist es auf dem Dachboden sehr warm.",
+     "dazu": [
+      "тёплый"
+     ],
+     "auch": [
+      "На чердаке́ сего́дня о́чень тепло́."
+     ],
+     "erkl": "на чердаке́ – Präpositiv, denn wo? тепло́ – Zustand, ohne „ist“."
+    },
+    {
+     "ru": "У ба́бушки был краси́вый самова́р.",
+     "de": "Oma hatte einen schönen Samowar.",
+     "dazu": [
+      "была́"
+     ],
+     "auch": [
+      "Краси́вый самова́р был у ба́бушки."
+     ],
+     "erkl": "у ба́бушки был – „bei Oma war“ = Oma hatte. был richtet sich nach самова́р (männlich)."
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Früher, jetzt, damals",
+   "zeichen": "🕰️",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Zeitwörter und Vergangenheitsformen. Tippe links ein russisches und rechts das passende deutsche Wort an.</p>",
+   "aufgaben": [
+    {
+     "titel": "Wann?",
+     "paare": [
+      [
+       "ра́ньше",
+       "früher"
+      ],
+      [
+       "сейча́с",
+       "jetzt"
+      ],
+      [
+       "тогда́",
+       "damals"
+      ],
+      [
+       "вчера́",
+       "gestern"
+      ],
+      [
+       "давно́",
+       "vor langer Zeit"
+      ],
+      [
+       "никогда́",
+       "nie"
+      ]
+     ]
+    },
+    {
+     "titel": "Das Verb „sein“",
+     "paare": [
+      [
+       "он был",
+       "er war"
+      ],
+      [
+       "она́ была́",
+       "sie war"
+      ],
+      [
+       "оно́ бы́ло",
+       "es war"
+      ],
+      [
+       "они́ бы́ли",
+       "sie waren"
+      ]
+     ]
+    },
+    {
+     "titel": "Was war?",
+     "paare": [
+      [
+       "он нашёл",
+       "er fand"
+      ],
+      [
+       "она́ писа́ла",
+       "sie schrieb"
+      ],
+      [
+       "они́ жи́ли",
+       "sie wohnten"
+      ],
+      [
+       "она́ танцева́ла",
+       "sie tanzte"
+      ],
+      [
+       "мы откры́ли",
+       "wir öffneten"
+      ]
+     ]
+    },
+    {
+     "titel": "Auf dem Dachboden",
+     "paare": [
+      [
+       "сунду́к",
+       "Truhe"
+      ],
+      [
+       "паути́на",
+       "Spinnennetz"
+      ],
+      [
+       "клад",
+       "Schatz"
+      ],
+      [
+       "пыль",
+       "Staub"
+      ],
+      [
+       "черда́к",
+       "Dachboden"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

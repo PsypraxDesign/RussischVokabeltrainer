@@ -32,6 +32,8 @@ def texte():
             yield x
         elif isinstance(x, dict):
             for k, v in x.items():
+                if k == "quellen":                                       # Fundstellen: Seitentitel und Adressen, nicht antippbar
+                    continue
                 if k == "erkl" and set(x) == {"ru", "de", "erkl"}:      # Satzstück im Fernsehen: Erklärtext, nicht antippbar
                     continue
                 yield from lauf(v)
@@ -43,7 +45,7 @@ def texte():
     js = sorted(glob.glob(os.path.join(WURZEL, "static", "*.js")) + glob.glob(os.path.join(WURZEL, "static", "bausteine", "*.js")))
     for p in js:
         for zeile in open(p, encoding="utf-8"):
-            if re.search("[А-Яа-яЁё]", zeile) and "А-Я" not in zeile:      # Regex-Zeichenklassen sind keine Wörter
+            if re.search("[А-Яа-яЁё]", zeile) and "А-Я" not in zeile and "а-я" not in zeile:      # Regex-Zeichenklassen sind keine Wörter
                 yield zeile.strip().replace("\\u0301", "\u0301")      # Betonung im Code als Escape geschrieben
 
 

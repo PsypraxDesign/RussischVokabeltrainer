@@ -1,0 +1,47 @@
+{
+  "titel": {
+    "ru": "Бороди́нское по́ле",
+    "de": "Das Schlachtfeld von Borodino"
+  },
+  "praeposition": "на",
+  "satz_hin": "Я е́ду на Бороди́нское по́ле.",
+  "satz_hin_de": "Ich fahre zum Schlachtfeld von Borodino.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Spurensuche mit der Führerin",
+    "istoriya": "Lektionen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🥁",
+      "text": "Die Elektritschka hält in Borodino …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "borodino_muzey",
+      "zeichen": "🎖️",
+      "ru": "В музе́й Бородина́",
+      "de": "Museum von Borodino"
+    },
+    {
+      "id": "vokzal",
+      "zeichen": "🚉",
+      "ru": "На вокза́л",
+      "de": "zum Bahnhof"
+    }
+  ],
+  "farbe": "#7d8a4a",
+  "breite": 250
+}

@@ -71,11 +71,16 @@ def dreh_bild(feld, profil, x, y, z, seg=20, blick=0.0, mat='w_glasur'):
 def schlauch(mat, punkte, seg=12, flach=1.0, **kw):
     """Weicher Schlauch durch [(x, y, z, r) …]; flach staucht die Höhe des Querschnitts."""
     bm = bmesh.new()
-    ringe = []
+    ringe, vor = [], None
     pts = [Vector(p[:3]) for p in punkte]
     for i, p in enumerate(pts):
         t = (pts[min(i + 1, len(pts) - 1)] - pts[max(i - 1, 0)]).normalized()
         seite = t.cross(Vector((0, 1, 0))).normalized() if abs(t.y) < 0.95 else Vector((1, 0, 0))
+        if vor is not None:                                      # springt der Querschnitt (fast senkrechter Verlauf), den vorigen mitführen
+            mit = vor - t * vor.dot(t)
+            if mit.length > 0.1 and seite.dot(mit.normalized()) < 0.5:
+                seite = mit.normalized()
+        vor = seite
         hoch = seite.cross(t).normalized()
         r = punkte[i][3]
         ringe.append([bm.verts.new(p + seite * math.cos(2 * math.pi * k / seg) * r + hoch * math.sin(2 * math.pi * k / seg) * r * flach) for k in range(seg)])

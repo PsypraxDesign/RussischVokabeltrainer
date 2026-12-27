@@ -1,0 +1,47 @@
+{
+  "titel": {
+    "ru": "Лаборато́рия",
+    "de": "Psychologisches Labor"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в лаборато́рию.",
+  "satz_hin_de": "Ich gehe ins Labor.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Im Labor helfen",
+    "istoriya": "Lektionen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🔬",
+      "text": "Das Metronom wird aufgezogen …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "psikhfak",
+      "zeichen": "🧠",
+      "ru": "На психологи́ческий факульте́т",
+      "de": "Psychologische Fakultät: Galerie und Bibliothek"
+    },
+    {
+      "id": "psikhkab",
+      "zeichen": "🛋️",
+      "ru": "В кабине́т консульта́ции",
+      "de": "Beratungszimmer"
+    }
+  ],
+  "farbe": "#4f8a78",
+  "breite": 250
+}

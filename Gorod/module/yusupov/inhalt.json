@@ -1,0 +1,2825 @@
+{
+ "entdecken_hinweis": "Das Palais an der Moika im Dezember 1916: links der Salon, rechts hinter dem Bogen das Kellerzimmer. Die Lektionen trennen, was belegt ist, was Fürst Jussupow in seinen Erinnerungen schreibt und was nur erzählt wird. Tippe alles an: Jedes Ding hat einen Namen.",
+ "woerter": [
+  {
+   "id": "portret",
+   "ru": "портре́т",
+   "de": "das Porträt",
+   "genus": "m",
+   "hotspot": "hs-portret",
+   "satz": "Э́то портре́т Распу́тина.",
+   "satz_de": "Das ist ein Porträt Rasputins.",
+   "hinweis": "Распу́тина – Genitiv, denn wessen Porträt?"
+  },
+  {
+   "id": "svecha",
+   "ru": "свеча́",
+   "de": "die Kerze",
+   "genus": "f",
+   "hotspot": "hs-svecha",
+   "satz": "Свеча́ гори́т на ками́не.",
+   "satz_de": "Die Kerze brennt auf dem Kamin.",
+   "hinweis": "на ками́не – Präpositiv, denn wo?"
+  },
+  {
+   "id": "samovar",
+   "ru": "самова́р",
+   "de": "der Samowar",
+   "genus": "m",
+   "hotspot": "hs-samovar",
+   "satz": "Самова́р стои́т на столе́.",
+   "satz_de": "Der Samowar steht auf dem Tisch.",
+   "hinweis": "на столе́ – Präpositiv."
+  },
+  {
+   "id": "pirozhnoe",
+   "ru": "пиро́жное",
+   "de": "das Törtchen, das Gebäck",
+   "genus": "n",
+   "hotspot": "hs-pirozhnoe",
+   "satz": "На таре́лке лежа́т пиро́жные.",
+   "satz_de": "Auf dem Teller liegen Törtchen.",
+   "hinweis": "пиро́жное wird wie ein Adjektiv gebeugt."
+  },
+  {
+   "id": "butylka",
+   "ru": "буты́лка",
+   "de": "die Flasche",
+   "genus": "f",
+   "hotspot": "hs-butylka",
+   "satz": "Буты́лка стои́т у самова́ра.",
+   "satz_de": "Die Flasche steht beim Samowar.",
+   "hinweis": "у самова́ра – Genitiv nach у."
+  },
+  {
+   "id": "bokal",
+   "ru": "бока́л",
+   "de": "das Weinglas",
+   "genus": "m",
+   "hotspot": "hs-bokal",
+   "satz": "В бока́ле вино́.",
+   "satz_de": "Im Glas ist Wein.",
+   "hinweis": "в бока́ле – Präpositiv."
+  },
+  {
+   "id": "kamin",
+   "ru": "ками́н",
+   "de": "der Kamin",
+   "genus": "m",
+   "hotspot": "hs-kamin",
+   "satz": "В ками́не гори́т ого́нь.",
+   "satz_de": "Im Kamin brennt Feuer.",
+   "hinweis": "в ками́не – Präpositiv."
+  },
+  {
+   "id": "ogon",
+   "ru": "ого́нь",
+   "de": "das Feuer",
+   "genus": "m",
+   "hotspot": "hs-ogon",
+   "satz": "Ого́нь тёплый.",
+   "satz_de": "Das Feuer ist warm.",
+   "hinweis": "ого́нь ist männlich, obwohl es auf -ь endet."
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "hotspot": "hs-chasy",
+   "satz": "Часы́ пока́зывают три часа́.",
+   "satz_de": "Die Uhr zeigt drei Uhr.",
+   "hinweis": "часы́ gibt es nur in der Mehrzahl: пока́зывают."
+  },
+  {
+   "id": "shkura",
+   "ru": "медве́жья шку́ра",
+   "de": "das Bärenfell",
+   "genus": "f",
+   "hotspot": "hs-shkura",
+   "satz": "На полу́ лежи́т медве́жья шку́ра.",
+   "satz_de": "Auf dem Boden liegt ein Bärenfell.",
+   "hinweis": "на полу́ – auf dem Boden, mit betontem -у́."
+  },
+  {
+   "id": "raspyatie",
+   "ru": "распя́тие",
+   "de": "das Kruzifix",
+   "genus": "n",
+   "hotspot": "hs-raspyatie",
+   "satz": "Распя́тие стои́т на шка́фу.",
+   "satz_de": "Das Kruzifix steht auf dem Schrank.",
+   "hinweis": "на шка́фу – Präpositiv mit -у́."
+  },
+  {
+   "id": "shuba",
+   "ru": "шу́ба",
+   "de": "der Pelzmantel",
+   "genus": "f",
+   "hotspot": "hs-shuba",
+   "satz": "Шу́ба виси́т на ве́шалке.",
+   "satz_de": "Der Pelzmantel hängt am Ständer.",
+   "hinweis": "на ве́шалке – Präpositiv."
+  },
+  {
+   "id": "galosha",
+   "ru": "гало́ша",
+   "de": "der Überschuh (Galosche)",
+   "genus": "f",
+   "hotspot": "hs-galosha",
+   "satz": "Гало́шу нашли́ на льду.",
+   "satz_de": "Den Überschuh fand man auf dem Eis.",
+   "hinweis": "на льду – Präpositiv von лёд, mit betontem -у́."
+  },
+  {
+   "id": "protokol",
+   "ru": "протоко́л",
+   "de": "das Protokoll",
+   "genus": "m",
+   "hotspot": "hs-protokol",
+   "satz": "Протоко́л вскры́тия поте́рян.",
+   "satz_de": "Das Obduktionsprotokoll ist verloren.",
+   "hinweis": "вскры́тия – Genitiv, denn wessen Protokoll?"
+  },
+  {
+   "id": "pismo",
+   "ru": "письмо́",
+   "de": "der Brief",
+   "genus": "n",
+   "hotspot": "hs-pismo",
+   "satz": "Письмо́ лежи́т в витри́не.",
+   "satz_de": "Der Brief liegt in der Vitrine.",
+   "hinweis": "в витри́не – Präpositiv."
+  },
+  {
+   "id": "gazeta",
+   "ru": "газе́та",
+   "de": "die Zeitung",
+   "genus": "f",
+   "hotspot": "hs-gazeta",
+   "satz": "Газе́та пи́шет о Распу́тине.",
+   "satz_de": "Die Zeitung schreibt über Rasputin.",
+   "hinweis": "о Распу́тине – о + Präpositiv."
+  },
+  {
+   "id": "royal",
+   "ru": "роя́ль",
+   "de": "der Flügel (Klavier)",
+   "genus": "m",
+   "hotspot": "hs-royal",
+   "satz": "Роя́ль стои́т у окна́.",
+   "satz_de": "Der Flügel steht am Fenster.",
+   "hinweis": "роя́ль ist männlich: у окна́ – Genitiv nach у."
+  },
+  {
+   "id": "grammofon",
+   "ru": "граммофо́н",
+   "de": "das Grammofon",
+   "genus": "m",
+   "hotspot": "hs-grammofon",
+   "satz": "Граммофо́н игра́ет му́зыку.",
+   "satz_de": "Das Grammofon spielt Musik.",
+   "hinweis": "му́зыку – Akkusativ, denn was spielt es?"
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "stol",
+   "ru": "стол",
+   "de": "der Tisch",
+   "genus": "m",
+   "satz": "Стол накры́т.",
+   "satz_de": "Der Tisch ist gedeckt.",
+   "hinweis": "накры́т – Kurzform, männlich wie стол."
+  },
+  {
+   "id": "stolik",
+   "ru": "сто́лик",
+   "de": "das Tischchen",
+   "genus": "m",
+   "satz": "На сто́лике лежи́т газе́та.",
+   "satz_de": "Auf dem Tischchen liegt eine Zeitung.",
+   "hinweis": "на сто́лике – Präpositiv."
+  },
+  {
+   "id": "stul",
+   "ru": "стул",
+   "de": "der Stuhl",
+   "genus": "m",
+   "satz": "Стул стои́т у стола́.",
+   "satz_de": "Der Stuhl steht am Tisch.",
+   "hinweis": "у стола́ – Genitiv nach у."
+  },
+  {
+   "id": "divan",
+   "ru": "дива́н",
+   "de": "das Sofa",
+   "genus": "m",
+   "satz": "Дива́н мя́гкий.",
+   "satz_de": "Das Sofa ist weich.",
+   "hinweis": "на дива́не – auf dem Sofa."
+  },
+  {
+   "id": "podushka",
+   "ru": "поду́шка",
+   "de": "das Kissen",
+   "genus": "f",
+   "satz": "Поду́шка кра́сная.",
+   "satz_de": "Das Kissen ist rot.",
+   "hinweis": "на поду́шке – Präpositiv."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "За окно́м Мо́йка.",
+   "satz_de": "Hinter dem Fenster ist die Moika.",
+   "hinweis": "за окно́м – Instrumental, denn wo? за."
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "На подоко́ннике нет цвето́в.",
+   "satz_de": "Auf der Fensterbank sind keine Blumen.",
+   "hinweis": "нет цвето́в – Genitiv Mehrzahl nach нет."
+  },
+  {
+   "id": "shtory",
+   "ru": "што́ры",
+   "de": "die Vorhänge",
+   "genus": "pl",
+   "satz": "Што́ры откры́ты.",
+   "satz_de": "Die Vorhänge sind offen.",
+   "hinweis": "што́ры ist Mehrzahl: откры́ты."
+  },
+  {
+   "id": "karniz",
+   "ru": "карни́з",
+   "de": "die Vorhangstange",
+   "genus": "m",
+   "satz": "Што́ры вися́т на карни́зе.",
+   "satz_de": "Die Vorhänge hängen an der Stange.",
+   "hinweis": "на карни́зе – Präpositiv."
+  },
+  {
+   "id": "zerkalo",
+   "ru": "зе́ркало",
+   "de": "der Spiegel",
+   "genus": "n",
+   "satz": "Зе́ркало в золото́й ра́ме.",
+   "satz_de": "Der Spiegel hat einen goldenen Rahmen.",
+   "hinweis": "в ра́ме – Präpositiv."
+  },
+  {
+   "id": "lyustra",
+   "ru": "лю́стра",
+   "de": "der Kronleuchter",
+   "genus": "f",
+   "satz": "Лю́стра виси́т на потолке́.",
+   "satz_de": "Der Kronleuchter hängt an der Decke.",
+   "hinweis": "на потолке́ – an der Decke."
+  },
+  {
+   "id": "kovyor",
+   "ru": "ковёр",
+   "de": "der Teppich",
+   "genus": "m",
+   "satz": "Ковёр лежи́т на полу́.",
+   "satz_de": "Der Teppich liegt auf dem Boden.",
+   "hinweis": "Genitiv: ковра́ – das ё verschwindet."
+  },
+  {
+   "id": "tsvetok",
+   "ru": "цвето́к",
+   "de": "die Pflanze, Blume",
+   "genus": "m",
+   "satz": "Цвето́к стои́т в углу́.",
+   "satz_de": "Die Pflanze steht in der Ecke.",
+   "hinweis": "в углу́ – Präpositiv mit -у́."
+  },
+  {
+   "id": "arka",
+   "ru": "а́рка",
+   "de": "der Bogen",
+   "genus": "f",
+   "satz": "За а́ркой ко́мната.",
+   "satz_de": "Hinter dem Bogen ist ein Zimmer.",
+   "hinweis": "за а́ркой – Instrumental, denn wo? за."
+  },
+  {
+   "id": "klavishi",
+   "ru": "кла́виши",
+   "de": "die Tasten",
+   "genus": "pl",
+   "satz": "Кла́виши бе́лые и чёрные.",
+   "satz_de": "Die Tasten sind weiß und schwarz.",
+   "hinweis": "Einzahl: кла́виша."
+  },
+  {
+   "id": "skatert",
+   "ru": "ска́терть",
+   "de": "die Tischdecke",
+   "genus": "f",
+   "satz": "На столе́ бе́лая ска́терть.",
+   "satz_de": "Auf dem Tisch ist eine weiße Decke.",
+   "hinweis": "ска́терть ist weiblich: бе́лая."
+  },
+  {
+   "id": "tarelka",
+   "ru": "таре́лка",
+   "de": "der Teller",
+   "genus": "f",
+   "satz": "Таре́лка пуста́я.",
+   "satz_de": "Der Teller ist leer.",
+   "hinweis": "на таре́лке – auf dem Teller."
+  },
+  {
+   "id": "shkaf",
+   "ru": "шкаф",
+   "de": "der Schrank",
+   "genus": "m",
+   "satz": "Шкаф из чёрного де́рева.",
+   "satz_de": "Der Schrank ist aus Ebenholz.",
+   "hinweis": "из чёрного де́рева – Genitiv nach из."
+  },
+  {
+   "id": "vitrina",
+   "ru": "витри́на",
+   "de": "die Vitrine",
+   "genus": "f",
+   "satz": "В витри́не протоко́л.",
+   "satz_de": "In der Vitrine ist das Protokoll.",
+   "hinweis": "в витри́не – Präpositiv."
+  },
+  {
+   "id": "lestnitsa",
+   "ru": "ле́стница",
+   "de": "die Treppe",
+   "genus": "f",
+   "satz": "Ле́стница ведёт вверх.",
+   "satz_de": "Die Treppe führt nach oben.",
+   "hinweis": "по ле́стнице – die Treppe hinauf."
+  },
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die Lampe",
+   "genus": "f",
+   "satz": "Ла́мпа гори́т.",
+   "satz_de": "Die Lampe brennt.",
+   "hinweis": "Die Lampe im Keller hängt über dem Tisch."
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Fußboden",
+   "genus": "m",
+   "satz": "Пол деревя́нный.",
+   "satz_de": "Der Fußboden ist aus Holz.",
+   "hinweis": "на полу́ – auf dem Boden."
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "На стене́ портре́т.",
+   "satz_de": "An der Wand ist ein Porträt.",
+   "hinweis": "на стене́ – Präpositiv."
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (im Raum)",
+   "genus": "m",
+   "satz": "Потоло́к высо́кий.",
+   "satz_de": "Die Decke ist hoch.",
+   "hinweis": "на потолке́ – an der Decke."
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Пли́нтус бе́лый.",
+   "satz_de": "Die Fußleiste ist weiß.",
+   "hinweis": "Mehrzahl: пли́нтусы."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Дверь закры́та.",
+   "satz_de": "Die Tür ist zu.",
+   "hinweis": "дверь ist weiblich: закры́та."
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель у две́ри.",
+   "satz_de": "Der Schalter ist bei der Tür.",
+   "hinweis": "у две́ри – Genitiv."
+  },
+  {
+   "id": "rozetka",
+   "ru": "розе́тка",
+   "de": "die Steckdose",
+   "genus": "f",
+   "satz": "Розе́тка внизу́.",
+   "satz_de": "Die Steckdose ist unten.",
+   "hinweis": "внизу́ – unten."
+  },
+  {
+   "id": "gid",
+   "ru": "экскурсово́д",
+   "de": "die Museumsführerin",
+   "genus": "m",
+   "satz": "Экскурсово́д расска́зывает.",
+   "satz_de": "Die Führerin erzählt.",
+   "hinweis": "экскурсово́д ist grammatisch männlich, auch für eine Frau."
+  },
+  {
+   "id": "devochka",
+   "ru": "де́вочка",
+   "de": "das Mädchen",
+   "genus": "f",
+   "satz": "Де́вочка слу́шает.",
+   "satz_de": "Das Mädchen hört zu.",
+   "hinweis": "де́вочка – weiblich."
+  },
+  {
+   "id": "muzhchina",
+   "ru": "мужчи́на",
+   "de": "der Mann",
+   "genus": "m",
+   "satz": "Мужчи́на спра́шивает.",
+   "satz_de": "Der Mann fragt.",
+   "hinweis": "мужчи́на ist männlich, obwohl es auf -а endet."
+  }
+ ],
+ "raum": {
+  "helligkeit": 1.5,
+  "start": {
+   "x": 4.9,
+   "z": -0.7,
+   "dreh": 0.25,
+   "neig": 0.0
+  },
+  "orte": [
+   {
+    "x": 4.9,
+    "z": -0.7,
+    "dreh": 0.25,
+    "neig": 0.0,
+    "ru": "Дворе́ц",
+    "de": "Salon und Keller"
+   },
+   {
+    "x": 3.0,
+    "z": -2.6,
+    "dreh": 0.1,
+    "neig": 0.0,
+    "ru": "Сало́н",
+    "de": "Salon mit Flügel und Fenster"
+   },
+   {
+    "x": 3.4,
+    "z": -4.4,
+    "dreh": 0.0,
+    "neig": 0.05,
+    "ru": "Окно́ на Мо́йку",
+    "de": "Fenster zur Moika"
+   },
+   {
+    "x": 6.4,
+    "z": -2.0,
+    "dreh": -1.0,
+    "neig": -0.12,
+    "ru": "Подва́л",
+    "de": "Kellerzimmer mit Tisch"
+   },
+   {
+    "x": 8.4,
+    "z": -2.6,
+    "dreh": -1.5707963267948966,
+    "neig": 0.0,
+    "ru": "Ками́н",
+    "de": "Kamin und Uhr"
+   },
+   {
+    "x": 9.6,
+    "z": -4.6,
+    "dreh": 0.0,
+    "neig": -0.35,
+    "ru": "Витри́на",
+    "de": "Protokoll und Brief"
+   }
+  ],
+  "spiegel": [
+   3.0,
+   2.0,
+   -3.5
+  ],
+  "figuren": {
+   "gid": {
+    "name": "Ли́дия Па́вловна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a8378",
+    "oben": "#4a3b5e",
+    "hose": "#2f2b38",
+    "wort": "gid",
+    "x": 6.7,
+    "z": -4.7,
+    "ry": 0.5
+   },
+   "andrey": {
+    "name": "Андре́й",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#7d93ab",
+    "hose": "#3a3f4a",
+    "wort": "muzhchina",
+    "x": 3.9,
+    "z": -1.6,
+    "ry": 1.6
+   },
+   "masha": {
+    "name": "Ма́ша",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a5a30",
+    "oben": "#d8a23f",
+    "hose": "#4f6f8f",
+    "gross": 0.78,
+    "wort": "devochka",
+    "x": 4.3,
+    "z": -2.5,
+    "ry": 1.6
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "kto",
+   "ru": "Кто тако́й Распу́тин?",
+   "de": "Wer war Rasputin?",
+   "zeichen": "🧔",
+   "thema": "Der Mann aus Sibirien",
+   "quellen": [
+    [
+     "ru.wikipedia.org: Распутин, Григорий Ефимович",
+     "https://ru.wikipedia.org/wiki/Распутин,_Григорий_Ефимович"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Э́то портре́т Григо́рия Распу́тина.",
+     "de": "Das ist ein Porträt Grigori Rasputins.",
+     "ort": {
+      "x": 3.4,
+      "z": -3.6,
+      "dreh": 1.5707963267948966,
+      "neig": 0.04
+     },
+     "figuren": {
+      "gid": {
+       "x": 0.8,
+       "z": -4.4,
+       "ry": 1.5707963267948966,
+       "weg": false
+      },
+      "andrey": {
+       "x": 0.9,
+       "z": -3.05,
+       "ry": 1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Он роди́лся в ты́сяча восемьсо́т шестьдеся́т девя́том году́.",
+     "de": "Er wurde 1869 geboren.",
+     "wer": "gid",
+     "ort": {
+      "x": 3.4,
+      "z": -3.6,
+      "dreh": 1.5707963267948966,
+      "neig": 0.04
+     },
+     "figuren": {
+      "gid": {
+       "x": 0.8,
+       "z": -4.4,
+       "ry": 1.5707963267948966,
+       "weg": false
+      },
+      "andrey": {
+       "x": 0.9,
+       "z": -3.05,
+       "ry": 1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Его́ дере́вня – Покро́вское в Сиби́ри.",
+     "de": "Sein Dorf war Pokrowskoje in Sibirien.",
+     "wer": "gid",
+     "ort": {
+      "x": 3.4,
+      "z": -3.6,
+      "dreh": 1.5707963267948966,
+      "neig": 0.04
+     },
+     "figuren": {
+      "gid": {
+       "x": 0.8,
+       "z": -4.4,
+       "ry": 1.5707963267948966,
+       "weg": false
+      },
+      "andrey": {
+       "x": 0.9,
+       "z": -3.05,
+       "ry": 1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Пото́м он прие́хал в Петербу́рг.",
+     "de": "Dann kam er nach Petersburg.",
+     "ort": {
+      "x": 3.4,
+      "z": -3.6,
+      "dreh": 1.5707963267948966,
+      "neig": 0.04
+     },
+     "figuren": {
+      "gid": {
+       "x": 0.8,
+       "z": -4.4,
+       "ry": 1.5707963267948966,
+       "weg": false
+      },
+      "andrey": {
+       "x": 0.9,
+       "z": -3.05,
+       "ry": 1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "В ты́сяча девятьсо́т пя́том году́ он познако́мился с царём.",
+     "de": "1905 lernte er den Zaren kennen.",
+     "wer": "gid",
+     "ort": {
+      "x": 3.4,
+      "z": -3.6,
+      "dreh": 1.5707963267948966,
+      "neig": 0.04
+     },
+     "figuren": {
+      "gid": {
+       "x": 0.8,
+       "z": -4.4,
+       "ry": 1.5707963267948966,
+       "weg": false
+      },
+      "andrey": {
+       "x": 0.9,
+       "z": -3.05,
+       "ry": 1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Цари́ца ему́ ве́рила.",
+     "de": "Die Zarin glaubte ihm.",
+     "wer": "gid",
+     "ort": {
+      "x": 3.4,
+      "z": -3.6,
+      "dreh": 1.5707963267948966,
+      "neig": 0.04
+     },
+     "figuren": {
+      "gid": {
+       "x": 0.8,
+       "z": -4.4,
+       "ry": 1.5707963267948966,
+       "weg": false
+      },
+      "andrey": {
+       "x": 0.9,
+       "z": -3.05,
+       "ry": 1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Мно́гие лю́ди его́ не люби́ли.",
+     "de": "Viele Menschen mochten ihn nicht.",
+     "wer": "andrey",
+     "ort": {
+      "x": 3.4,
+      "z": -3.6,
+      "dreh": 1.5707963267948966,
+      "neig": 0.04
+     },
+     "figuren": {
+      "gid": {
+       "x": 0.8,
+       "z": -4.4,
+       "ry": 1.5707963267948966,
+       "weg": false
+      },
+      "andrey": {
+       "x": 0.9,
+       "z": -3.05,
+       "ry": 1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "В ты́сяча девятьсо́т четы́рнадцатом году́ же́нщина ра́нила его́ ножо́м.",
+     "de": "1914 verwundete ihn eine Frau mit einem Messer.",
+     "wer": "gid",
+     "ort": {
+      "x": 3.4,
+      "z": -3.6,
+      "dreh": 1.5707963267948966,
+      "neig": 0.04
+     },
+     "figuren": {
+      "gid": {
+       "x": 0.8,
+       "z": -4.4,
+       "ry": 1.5707963267948966,
+       "weg": false
+      },
+      "andrey": {
+       "x": 0.9,
+       "z": -3.05,
+       "ry": 1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Он вы́жил.",
+     "de": "Er überlebte.",
+     "wer": "gid",
+     "ort": {
+      "x": 3.4,
+      "z": -3.6,
+      "dreh": 1.5707963267948966,
+      "neig": 0.04
+     },
+     "figuren": {
+      "gid": {
+       "x": 0.8,
+       "z": -4.4,
+       "ry": 1.5707963267948966,
+       "weg": false
+      },
+      "andrey": {
+       "x": 0.9,
+       "z": -3.05,
+       "ry": 1.5707963267948966,
+       "weg": false
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Отку́да Распу́тин?",
+     "de": "Woher kommt Rasputin?",
+     "richtig": {
+      "ru": "Из Сиби́ри.",
+      "de": "Aus Sibirien."
+     },
+     "falsch": [
+      {
+       "ru": "Из Петербу́рга.",
+       "de": "Aus Petersburg.",
+       "hinweis": "Dorthin zog er erst später."
+      },
+      {
+       "ru": "Из Москвы́.",
+       "de": "Aus Moskau.",
+       "hinweis": "Der dritte Satz nennt die Gegend."
+      }
+     ]
+    },
+    {
+     "ru": "С кем он познако́мился в пя́том году́?",
+     "de": "Wen lernte er 1905 kennen?",
+     "richtig": {
+      "ru": "С царём.",
+      "de": "Den Zaren."
+     },
+     "falsch": [
+      {
+       "ru": "С матро́сом.",
+       "de": "Einen Matrosen.",
+       "hinweis": "Im Satz steht с царём."
+      },
+      {
+       "ru": "С врачо́м.",
+       "de": "Einen Arzt.",
+       "hinweis": "Siehe den fünften Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Кто ему́ ве́рил?",
+     "de": "Wer glaubte ihm?",
+     "richtig": {
+      "ru": "Цари́ца.",
+      "de": "Die Zarin."
+     },
+     "falsch": [
+      {
+       "ru": "Мно́гие лю́ди.",
+       "de": "Viele Menschen.",
+       "hinweis": "Die mochten ihn nicht."
+      },
+      {
+       "ru": "Никто́.",
+       "de": "Niemand.",
+       "hinweis": "Die Zarin glaubte ihm."
+      }
+     ]
+    },
+    {
+     "ru": "Что бы́ло в четы́рнадцатом году́?",
+     "de": "Was war 1914?",
+     "richtig": {
+      "ru": "Его́ ра́нили.",
+      "de": "Man verwundete ihn."
+     },
+     "falsch": [
+      {
+       "ru": "Он у́мер.",
+       "de": "Er starb.",
+       "hinweis": "Er überlebte."
+      },
+      {
+       "ru": "Он стал царём.",
+       "de": "Er wurde Zar.",
+       "hinweis": "Das stimmt nicht."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    3,
+    4,
+    5,
+    8
+   ]
+  },
+  {
+   "id": "bolezn",
+   "ru": "Больно́й насле́дник",
+   "de": "Der kranke Thronfolger",
+   "zeichen": "🩺",
+   "thema": "Die Krankheit von Alexej",
+   "quellen": [
+    [
+     "ru.wikipedia.org: Распутин, Григорий Ефимович",
+     "https://ru.wikipedia.org/wiki/Распутин,_Григорий_Ефимович"
+    ],
+    [
+     "spbu.ru: 100 лет со дня убийства Распутина",
+     "https://spbu.ru/news-events/universitet-v-smi/100-let-so-dnya-ubiystva-rasputina"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Э́то насле́дник Алексе́й, сын царя́.",
+     "de": "Das ist der Thronfolger Alexej, der Sohn des Zaren.",
+     "ort": {
+      "x": 2.0,
+      "z": -3.8,
+      "dreh": 0.15,
+      "neig": 0.03
+     },
+     "figuren": {
+      "gid": {
+       "x": 2.2,
+       "z": -5.75,
+       "ry": 0.0,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "У ма́льчика была́ гемофили́я.",
+     "de": "Der Junge hatte Hämophilie.",
+     "wer": "gid",
+     "ort": {
+      "x": 2.0,
+      "z": -3.8,
+      "dreh": 0.15,
+      "neig": 0.03
+     },
+     "figuren": {
+      "gid": {
+       "x": 2.2,
+       "z": -5.75,
+       "ry": 0.0,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "При э́той боле́зни кровь пло́хо свёртывается.",
+     "de": "Bei dieser Krankheit gerinnt das Blut schlecht.",
+     "wer": "gid",
+     "ort": {
+      "x": 2.0,
+      "z": -3.8,
+      "dreh": 0.15,
+      "neig": 0.03
+     },
+     "figuren": {
+      "gid": {
+       "x": 2.2,
+       "z": -5.75,
+       "ry": 0.0,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Мать о́чень боя́лась за сы́на.",
+     "de": "Die Mutter hatte große Angst um den Sohn.",
+     "wer": "gid",
+     "ort": {
+      "x": 2.0,
+      "z": -3.8,
+      "dreh": 0.15,
+      "neig": 0.03
+     },
+     "figuren": {
+      "gid": {
+       "x": 2.2,
+       "z": -5.75,
+       "ry": 0.0,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Она́ ду́мала, что Распу́тин мо́жет помо́чь.",
+     "de": "Sie glaubte, Rasputin könne helfen.",
+     "wer": "gid",
+     "ort": {
+      "x": 3.4,
+      "z": -3.6,
+      "dreh": 1.5707963267948966,
+      "neig": 0.04
+     },
+     "figuren": {
+      "gid": {
+       "x": 0.8,
+       "z": -4.4,
+       "ry": 1.5707963267948966,
+       "weg": false
+      },
+      "andrey": {
+       "x": 0.9,
+       "z": -3.05,
+       "ry": 1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Поэ́тому он ча́сто быва́л у царско́й семьи́.",
+     "de": "Deshalb war er oft bei der Zarenfamilie.",
+     "wer": "andrey",
+     "ort": {
+      "x": 3.4,
+      "z": -3.6,
+      "dreh": 1.5707963267948966,
+      "neig": 0.04
+     },
+     "figuren": {
+      "gid": {
+       "x": 0.8,
+       "z": -4.4,
+       "ry": 1.5707963267948966,
+       "weg": false
+      },
+      "andrey": {
+       "x": 0.9,
+       "z": -3.05,
+       "ry": 1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Как он помога́л, то́чно никто́ не зна́ет.",
+     "de": "Wie er half, weiß niemand genau.",
+     "wer": "gid",
+     "ort": {
+      "x": 3.4,
+      "z": -3.6,
+      "dreh": 1.5707963267948966,
+      "neig": 0.04
+     },
+     "figuren": {
+      "gid": {
+       "x": 0.8,
+       "z": -4.4,
+       "ry": 1.5707963267948966,
+       "weg": false
+      },
+      "andrey": {
+       "x": 0.9,
+       "z": -3.05,
+       "ry": 1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Ста́ли говори́ть: «Распу́тин пра́вит страно́й».",
+     "de": "Man begann zu sagen: „Rasputin regiert das Land.“",
+     "ort": {
+      "x": 3.4,
+      "z": -3.6,
+      "dreh": 1.5707963267948966,
+      "neig": 0.04
+     },
+     "figuren": {
+      "gid": {
+       "x": 0.8,
+       "z": -4.4,
+       "ry": 1.5707963267948966,
+       "weg": false
+      },
+      "andrey": {
+       "x": 0.9,
+       "z": -3.05,
+       "ry": 1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Э́то вре́дило царю́.",
+     "de": "Das schadete dem Zaren.",
+     "wer": "gid",
+     "ort": {
+      "x": 3.4,
+      "z": -3.6,
+      "dreh": 1.5707963267948966,
+      "neig": 0.04
+     },
+     "figuren": {
+      "gid": {
+       "x": 0.8,
+       "z": -4.4,
+       "ry": 1.5707963267948966,
+       "weg": false
+      },
+      "andrey": {
+       "x": 0.9,
+       "z": -3.05,
+       "ry": 1.5707963267948966,
+       "weg": false
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что бы́ло у Алексе́я?",
+     "de": "Was hatte Alexej?",
+     "richtig": {
+      "ru": "Гемофили́я.",
+      "de": "Hämophilie."
+     },
+     "falsch": [
+      {
+       "ru": "Грипп.",
+       "de": "Grippe.",
+       "hinweis": "Es war eine Krankheit des Blutes."
+      },
+      {
+       "ru": "Ничего́.",
+       "de": "Nichts.",
+       "hinweis": "Der zweite Satz nennt die Krankheit."
+      }
+     ]
+    },
+    {
+     "ru": "За кого́ боя́лась мать?",
+     "de": "Um wen hatte die Mutter Angst?",
+     "richtig": {
+      "ru": "За сы́на.",
+      "de": "Um den Sohn."
+     },
+     "falsch": [
+      {
+       "ru": "За Распу́тина.",
+       "de": "Um Rasputin.",
+       "hinweis": "Sie hoffte auf seine Hilfe."
+      },
+      {
+       "ru": "За царя́.",
+       "de": "Um den Zaren.",
+       "hinweis": "Die Angst galt dem Kind."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ Распу́тин быва́л у семьи́?",
+     "de": "Warum war Rasputin bei der Familie?",
+     "richtig": {
+      "ru": "Она́ ве́рила, что он помо́жет.",
+      "de": "Sie glaubte, er werde helfen."
+     },
+     "falsch": [
+      {
+       "ru": "Он был врачо́м.",
+       "de": "Er war Arzt.",
+       "hinweis": "Er war kein Arzt."
+      },
+      {
+       "ru": "Он был сы́ном.",
+       "de": "Er war der Sohn.",
+       "hinweis": "Der Sohn war Alexej."
+      }
+     ]
+    },
+    {
+     "ru": "Что говори́ли лю́ди?",
+     "de": "Was sagten die Leute?",
+     "richtig": {
+      "ru": "Он пра́вит страно́й.",
+      "de": "Er regiert das Land."
+     },
+     "falsch": [
+      {
+       "ru": "Он у́чит дете́й.",
+       "de": "Er unterrichtet Kinder.",
+       "hinweis": "Siehe den achten Satz."
+      },
+      {
+       "ru": "Он лю́бит мо́ре.",
+       "de": "Er liebt das Meer.",
+       "hinweis": "Siehe den achten Satz."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    2,
+    5,
+    6,
+    8
+   ]
+  },
+  {
+   "id": "noch",
+   "ru": "Ночь на Мо́йке",
+   "de": "Die Nacht an der Moika",
+   "zeichen": "🌙",
+   "thema": "Was in der Nacht zum 17. Dezember 1916 geschah",
+   "quellen": [
+    [
+     "ru.wikipedia.org: Убийство Григория Распутина",
+     "https://ru.wikipedia.org/wiki/Убийство_Григория_Распутина"
+    ],
+    [
+     "spbu.ru: 100 лет со дня убийства Распутина",
+     "https://spbu.ru/news-events/universitet-v-smi/100-let-so-dnya-ubiystva-rasputina"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Э́то была́ ночь на семна́дцатое декабря́ ты́сяча девятьсо́т шестна́дцатого го́да.",
+     "de": "Es war die Nacht zum 17. Dezember 1916 (alter Kalender).",
+     "wer": "gid",
+     "ort": {
+      "x": 6.4,
+      "z": -2.0,
+      "dreh": -1.0,
+      "neig": -0.1
+     },
+     "figuren": {
+      "gid": {
+       "x": 8.9,
+       "z": -4.7,
+       "ry": -0.8,
+       "weg": false
+      },
+      "andrey": {
+       "x": 7.7,
+       "z": -4.7,
+       "ry": -0.5,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Князь Фе́ликс Юсу́пов пригласи́л Распу́тина в свой дворе́ц.",
+     "de": "Fürst Felix Jussupow lud Rasputin in sein Palais ein.",
+     "ort": {
+      "x": 3.4,
+      "z": -3.6,
+      "dreh": 1.5707963267948966,
+      "neig": 0.04
+     },
+     "figuren": {
+      "gid": {
+       "x": 0.8,
+       "z": -4.4,
+       "ry": 1.5707963267948966,
+       "weg": false
+      },
+      "andrey": {
+       "x": 0.9,
+       "z": -3.05,
+       "ry": 1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "В де́ле уча́ствовали Юсу́пов, Пуришке́вич, вели́кий князь Дми́трий, Сухо́тин и до́ктор Лазове́рт.",
+     "de": "Beteiligt waren Jussupow, Purischkewitsch, Großfürst Dmitri, Suchotin und Doktor Lasowert.",
+     "wer": "gid",
+     "ort": {
+      "x": 6.4,
+      "z": -2.0,
+      "dreh": -1.0,
+      "neig": -0.1
+     },
+     "figuren": {
+      "gid": {
+       "x": 8.9,
+       "z": -4.7,
+       "ry": -0.8,
+       "weg": false
+      },
+      "andrey": {
+       "x": 7.7,
+       "z": -4.7,
+       "ry": -0.5,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Его́ привели́ в подва́льную ко́мнату.",
+     "de": "Man führte ihn in ein Kellerzimmer.",
+     "ort": {
+      "x": 6.4,
+      "z": -2.0,
+      "dreh": -1.0,
+      "neig": -0.1
+     },
+     "figuren": {
+      "gid": {
+       "x": 8.9,
+       "z": -4.7,
+       "ry": -0.8,
+       "weg": false
+      },
+      "andrey": {
+       "x": 7.7,
+       "z": -4.7,
+       "ry": -0.5,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Юсу́пов пи́шет, что там бы́ли пиро́жные с я́дом.",
+     "de": "Jussupow schreibt, dort habe es vergiftete Törtchen gegeben.",
+     "ort": {
+      "x": 6.4,
+      "z": -2.0,
+      "dreh": -1.0,
+      "neig": -0.1
+     },
+     "figuren": {
+      "gid": {
+       "x": 8.9,
+       "z": -4.7,
+       "ry": -0.8,
+       "weg": false
+      },
+      "andrey": {
+       "x": 7.7,
+       "z": -4.7,
+       "ry": -0.5,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Пото́м Распу́тина застрели́ли.",
+     "de": "Dann wurde Rasputin erschossen.",
+     "wer": "gid",
+     "ort": {
+      "x": 6.4,
+      "z": -2.0,
+      "dreh": -1.0,
+      "neig": -0.1
+     },
+     "figuren": {
+      "gid": {
+       "x": 8.9,
+       "z": -4.7,
+       "ry": -0.8,
+       "weg": false
+      },
+      "andrey": {
+       "x": 7.7,
+       "z": -4.7,
+       "ry": -0.5,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Те́ло увезли́ и бро́сили в ре́ку с моста́.",
+     "de": "Die Leiche fuhr man weg und warf sie von einer Brücke in den Fluss.",
+     "ort": {
+      "x": 3.4,
+      "z": -3.4,
+      "dreh": 0.0,
+      "neig": 0.03
+     },
+     "figuren": {
+      "gid": {
+       "x": 4.8,
+       "z": -5.6,
+       "ry": -0.4,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Э́то был Большо́й Петро́вский мост над Ма́лой Не́вкой.",
+     "de": "Es war die Große Petrowski-Brücke über die Kleine Newka.",
+     "wer": "gid",
+     "ort": {
+      "x": 3.4,
+      "z": -3.4,
+      "dreh": 0.0,
+      "neig": 0.03
+     },
+     "figuren": {
+      "gid": {
+       "x": 4.8,
+       "z": -5.6,
+       "ry": -0.4,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Семна́дцатого декабря́ по ста́рому сти́лю – э́то тридца́тое по но́вому.",
+     "de": "Der 17. Dezember nach altem Stil ist der 30. nach neuem.",
+     "wer": "andrey",
+     "ort": {
+      "x": 6.4,
+      "z": -2.0,
+      "dreh": -1.0,
+      "neig": -0.1
+     },
+     "figuren": {
+      "gid": {
+       "x": 8.9,
+       "z": -4.7,
+       "ry": -0.8,
+       "weg": false
+      },
+      "andrey": {
+       "x": 7.7,
+       "z": -4.7,
+       "ry": -0.5,
+       "weg": false
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кто пригласи́л Распу́тина?",
+     "de": "Wer lud Rasputin ein?",
+     "richtig": {
+      "ru": "Юсу́пов.",
+      "de": "Jussupow."
+     },
+     "falsch": [
+      {
+       "ru": "Царь.",
+       "de": "Der Zar.",
+       "hinweis": "Der zweite Satz nennt den Fürsten."
+      },
+      {
+       "ru": "Экскурсово́д.",
+       "de": "Die Führerin.",
+       "hinweis": "Die Führerin erzählt nur."
+      }
+     ]
+    },
+    {
+     "ru": "Где они́ бы́ли?",
+     "de": "Wo waren sie?",
+     "richtig": {
+      "ru": "В подва́ле.",
+      "de": "Im Keller."
+     },
+     "falsch": [
+      {
+       "ru": "На ле́стнице.",
+       "de": "Auf der Treppe.",
+       "hinweis": "Siehe den vierten Satz."
+      },
+      {
+       "ru": "В метро́.",
+       "de": "In der Metro.",
+       "hinweis": "1916 gab es in Petersburg keine Metro."
+      }
+     ]
+    },
+    {
+     "ru": "Отку́да мы зна́ем о пиро́жных?",
+     "de": "Woher wissen wir von den Törtchen?",
+     "richtig": {
+      "ru": "Из воспомина́ний Юсу́пова.",
+      "de": "Aus Jussupows Erinnerungen."
+     },
+     "falsch": [
+      {
+       "ru": "Из протоко́ла вскры́тия.",
+       "de": "Aus dem Obduktionsprotokoll.",
+       "hinweis": "Jussupow schreibt es; das Protokoll fand kein Gift."
+      },
+      {
+       "ru": "Из телегра́ммы царя́.",
+       "de": "Aus einem Telegramm des Zaren.",
+       "hinweis": "Davon ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Куда́ бро́сили те́ло?",
+     "de": "Wohin warf man die Leiche?",
+     "richtig": {
+      "ru": "В ре́ку.",
+      "de": "In den Fluss."
+     },
+     "falsch": [
+      {
+       "ru": "В ками́н.",
+       "de": "In den Kamin.",
+       "hinweis": "Siehe den siebten Satz."
+      },
+      {
+       "ru": "В подва́л.",
+       "de": "In den Keller.",
+       "hinweis": "Sie wurde weggefahren."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "legenda",
+   "ru": "Леге́нда и факт",
+   "de": "Legende und Befund",
+   "zeichen": "🔍",
+   "thema": "Was die Untersuchung wirklich ergab",
+   "quellen": [
+    [
+     "ru.wikipedia.org: Убийство Григория Распутина",
+     "https://ru.wikipedia.org/wiki/Убийство_Григория_Распутина"
+    ],
+    [
+     "spbu.ru: 100 лет со дня убийства Распутина",
+     "https://spbu.ru/news-events/universitet-v-smi/100-let-so-dnya-ubiystva-rasputina"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Об э́той но́чи мно́го расска́зывают.",
+     "de": "Über diese Nacht wird viel erzählt.",
+     "wer": "gid",
+     "ort": {
+      "x": 6.4,
+      "z": -2.0,
+      "dreh": -1.0,
+      "neig": -0.1
+     },
+     "figuren": {
+      "gid": {
+       "x": 8.9,
+       "z": -4.7,
+       "ry": -0.8,
+       "weg": false
+      },
+      "andrey": {
+       "x": 7.7,
+       "z": -4.7,
+       "ry": -0.5,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Говоря́т, что яд на него́ не поде́йствовал.",
+     "de": "Man sagt, das Gift habe nicht gewirkt.",
+     "ort": {
+      "x": 6.4,
+      "z": -2.0,
+      "dreh": -1.0,
+      "neig": -0.1
+     },
+     "figuren": {
+      "gid": {
+       "x": 8.9,
+       "z": -4.7,
+       "ry": -0.8,
+       "weg": false
+      },
+      "andrey": {
+       "x": 7.7,
+       "z": -4.7,
+       "ry": -0.5,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Говоря́т, что он утону́л в реке́.",
+     "de": "Man sagt, er sei im Fluss ertrunken.",
+     "ort": {
+      "x": 6.4,
+      "z": -2.0,
+      "dreh": -1.0,
+      "neig": -0.1
+     },
+     "figuren": {
+      "gid": {
+       "x": 8.9,
+       "z": -4.7,
+       "ry": -0.8,
+       "weg": false
+      },
+      "andrey": {
+       "x": 7.7,
+       "z": -4.7,
+       "ry": -0.5,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Э́то расска́зы уча́стников, а не докуме́нты.",
+     "de": "Das sind Erzählungen der Beteiligten, keine Dokumente.",
+     "wer": "gid",
+     "ort": {
+      "x": 9.6,
+      "z": -3.9,
+      "dreh": 0.05,
+      "neig": -0.22
+     },
+     "figuren": {
+      "gid": {
+       "x": 9.0,
+       "z": -6.2,
+       "ry": 0.3,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Профе́ссор Косоро́тов сде́лал вскры́тие.",
+     "de": "Professor Kossorotow führte die Obduktion durch.",
+     "ort": {
+      "x": 9.6,
+      "z": -3.9,
+      "dreh": 0.05,
+      "neig": -0.22
+     },
+     "figuren": {
+      "gid": {
+       "x": 9.0,
+       "z": -6.2,
+       "ry": 0.3,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Он сказа́л: сме́рть наступи́ла от поте́ри кро́ви по́сле вы́стрела.",
+     "de": "Er sagte: Der Tod trat durch Blutverlust nach einem Schuss ein.",
+     "wer": "gid",
+     "ort": {
+      "x": 9.6,
+      "z": -3.9,
+      "dreh": 0.05,
+      "neig": -0.22
+     },
+     "figuren": {
+      "gid": {
+       "x": 9.0,
+       "z": -6.2,
+       "ry": 0.3,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Яд не подтверди́лся.",
+     "de": "Gift ließ sich nicht nachweisen.",
+     "ort": {
+      "x": 9.6,
+      "z": -3.9,
+      "dreh": 0.05,
+      "neig": -0.22
+     },
+     "figuren": {
+      "gid": {
+       "x": 9.0,
+       "z": -6.2,
+       "ry": 0.3,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Призна́ков утопле́ния не нашли́.",
+     "de": "Zeichen des Ertrinkens fand man nicht.",
+     "ort": {
+      "x": 9.6,
+      "z": -3.9,
+      "dreh": 0.05,
+      "neig": -0.22
+     },
+     "figuren": {
+      "gid": {
+       "x": 9.0,
+       "z": -6.2,
+       "ry": 0.3,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Сам протоко́л пото́м поте́ряли.",
+     "de": "Das Protokoll selbst ging später verloren.",
+     "ort": {
+      "x": 9.6,
+      "z": -3.9,
+      "dreh": 0.05,
+      "neig": -0.22
+     },
+     "figuren": {
+      "gid": {
+       "x": 9.0,
+       "z": -6.2,
+       "ry": 0.3,
+       "weg": false
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кто сде́лал вскры́тие?",
+     "de": "Wer führte die Obduktion durch?",
+     "richtig": {
+      "ru": "Профе́ссор Косоро́тов.",
+      "de": "Professor Kossorotow."
+     },
+     "falsch": [
+      {
+       "ru": "До́ктор Лазове́рт.",
+       "de": "Doktor Lasowert.",
+       "hinweis": "Er gehörte zu den Beteiligten."
+      },
+      {
+       "ru": "Юсу́пов.",
+       "de": "Jussupow.",
+       "hinweis": "Er war Fürst, kein Gerichtsmediziner."
+      }
+     ]
+    },
+    {
+     "ru": "От чего́ наступи́ла сме́рть?",
+     "de": "Woran trat der Tod ein?",
+     "richtig": {
+      "ru": "От поте́ри кро́ви.",
+      "de": "Durch Blutverlust."
+     },
+     "falsch": [
+      {
+       "ru": "От я́да.",
+       "de": "Durch Gift.",
+       "hinweis": "Gift ließ sich nicht nachweisen."
+      },
+      {
+       "ru": "От воды́.",
+       "de": "Durch Wasser.",
+       "hinweis": "Zeichen des Ertrinkens fehlten."
+      }
+     ]
+    },
+    {
+     "ru": "Что тако́е расска́зы уча́стников?",
+     "de": "Was sind Erzählungen der Beteiligten?",
+     "richtig": {
+      "ru": "Не докуме́нты.",
+      "de": "Keine Dokumente."
+     },
+     "falsch": [
+      {
+       "ru": "Протоко́лы.",
+       "de": "Protokolle.",
+       "hinweis": "Siehe den vierten Satz."
+      },
+      {
+       "ru": "Фа́кты суда́.",
+       "de": "Gerichtliche Tatsachen.",
+       "hinweis": "Ein Gericht hat das nicht entschieden."
+      }
+     ]
+    },
+    {
+     "ru": "Что пото́м случи́лось с протоко́лом?",
+     "de": "Was geschah später mit dem Protokoll?",
+     "richtig": {
+      "ru": "Его́ поте́ряли.",
+      "de": "Es ging verloren."
+     },
+     "falsch": [
+      {
+       "ru": "Его́ напеча́тали.",
+       "de": "Man druckte es.",
+       "hinweis": "Siehe den letzten Satz."
+      },
+      {
+       "ru": "Его́ подари́ли музе́ю.",
+       "de": "Man schenkte es dem Museum.",
+       "hinweis": "Siehe den letzten Satz."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    2,
+    5,
+    6,
+    9
+   ]
+  },
+  {
+   "id": "potom",
+   "ru": "Что бы́ло пото́м?",
+   "de": "Was danach kam",
+   "zeichen": "📜",
+   "thema": "Folgen: Verbannung, Grab, Revolution",
+   "quellen": [
+    [
+     "ru.wikipedia.org: Убийство Григория Распутина",
+     "https://ru.wikipedia.org/wiki/Убийство_Григория_Распутина"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Девятна́дцатого декабря́ те́ло нашли́ подо льдом.",
+     "de": "Am 19. Dezember fand man die Leiche unter dem Eis.",
+     "ort": {
+      "x": 3.4,
+      "z": -3.4,
+      "dreh": 0.0,
+      "neig": 0.03
+     },
+     "figuren": {
+      "gid": {
+       "x": 4.8,
+       "z": -5.6,
+       "ry": -0.4,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Гало́шу нашли́ на льду.",
+     "de": "Einen Überschuh fand man auf dem Eis.",
+     "ort": {
+      "x": 6.9,
+      "z": -2.7,
+      "dreh": 3.041592653589793,
+      "neig": -0.3
+     },
+     "figuren": {
+      "gid": {
+       "x": 7.5,
+       "z": -0.8,
+       "ry": 3.141592653589793,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Вели́кого кня́зя Дми́трия отпра́вили в Пе́рсию.",
+     "de": "Großfürst Dmitri schickte man nach Persien.",
+     "wer": "gid",
+     "ort": {
+      "x": 6.4,
+      "z": -2.0,
+      "dreh": -1.0,
+      "neig": -0.1
+     },
+     "figuren": {
+      "gid": {
+       "x": 8.9,
+       "z": -4.7,
+       "ry": -0.8,
+       "weg": false
+      },
+      "andrey": {
+       "x": 7.7,
+       "z": -4.7,
+       "ry": -0.5,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Юсу́пова отпра́вили в дере́вню Раки́тное.",
+     "de": "Jussupow schickte man auf das Gut Rakitnoje.",
+     "wer": "gid",
+     "ort": {
+      "x": 6.4,
+      "z": -2.0,
+      "dreh": -1.0,
+      "neig": -0.1
+     },
+     "figuren": {
+      "gid": {
+       "x": 8.9,
+       "z": -4.7,
+       "ry": -0.8,
+       "weg": false
+      },
+      "andrey": {
+       "x": 7.7,
+       "z": -4.7,
+       "ry": -0.5,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Пуришке́вич оста́лся на свобо́де.",
+     "de": "Purischkewitsch blieb in Freiheit.",
+     "wer": "gid",
+     "ort": {
+      "x": 6.4,
+      "z": -2.0,
+      "dreh": -1.0,
+      "neig": -0.1
+     },
+     "figuren": {
+      "gid": {
+       "x": 8.9,
+       "z": -4.7,
+       "ry": -0.8,
+       "weg": false
+      },
+      "andrey": {
+       "x": 7.7,
+       "z": -4.7,
+       "ry": -0.5,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Распу́тина похорони́ли в Ца́рском Селе́.",
+     "de": "Rasputin wurde in Zarskoje Selo beerdigt.",
+     "wer": "andrey",
+     "ort": {
+      "x": 3.4,
+      "z": -3.6,
+      "dreh": 1.5707963267948966,
+      "neig": 0.04
+     },
+     "figuren": {
+      "gid": {
+       "x": 0.8,
+       "z": -4.4,
+       "ry": 1.5707963267948966,
+       "weg": false
+      },
+      "andrey": {
+       "x": 0.9,
+       "z": -3.05,
+       "ry": 1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "В ма́рте семна́дцатого го́да те́ло вы́копали и сожгли́.",
+     "de": "Im März 1917 grub man die Leiche aus und verbrannte sie.",
+     "wer": "gid",
+     "ort": {
+      "x": 3.4,
+      "z": -3.6,
+      "dreh": 1.5707963267948966,
+      "neig": 0.04
+     },
+     "figuren": {
+      "gid": {
+       "x": 0.8,
+       "z": -4.4,
+       "ry": 1.5707963267948966,
+       "weg": false
+      },
+      "andrey": {
+       "x": 0.9,
+       "z": -3.05,
+       "ry": 1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "В э́то вре́мя царя́ уже́ не́ было на тро́не.",
+     "de": "Zu dieser Zeit saß der Zar nicht mehr auf dem Thron.",
+     "wer": "gid",
+     "ort": {
+      "x": 6.4,
+      "z": -2.0,
+      "dreh": -1.0,
+      "neig": -0.1
+     },
+     "figuren": {
+      "gid": {
+       "x": 8.9,
+       "z": -4.7,
+       "ry": -0.8,
+       "weg": false
+      },
+      "andrey": {
+       "x": 7.7,
+       "z": -4.7,
+       "ry": -0.5,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Сего́дня в Юсу́повском дворце́ музе́й.",
+     "de": "Heute ist im Jussupow-Palais ein Museum.",
+     "wer": "masha",
+     "ort": 0,
+     "figuren": null
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Где нашли́ те́ло?",
+     "de": "Wo fand man die Leiche?",
+     "richtig": {
+      "ru": "Подо льдом.",
+      "de": "Unter dem Eis."
+     },
+     "falsch": [
+      {
+       "ru": "В ками́не.",
+       "de": "Im Kamin.",
+       "hinweis": "Siehe den ersten Satz."
+      },
+      {
+       "ru": "В саду́.",
+       "de": "Im Garten.",
+       "hinweis": "Siehe den ersten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Куда́ отпра́вили Дми́трия?",
+     "de": "Wohin schickte man Dmitri?",
+     "richtig": {
+      "ru": "В Пе́рсию.",
+      "de": "Nach Persien."
+     },
+     "falsch": [
+      {
+       "ru": "В Сиби́рь.",
+       "de": "Nach Sibirien.",
+       "hinweis": "Siehe den dritten Satz."
+      },
+      {
+       "ru": "В Раки́тное.",
+       "de": "Nach Rakitnoje.",
+       "hinweis": "Dorthin kam Jussupow."
+      }
+     ]
+    },
+    {
+     "ru": "Кто оста́лся на свобо́де?",
+     "de": "Wer blieb in Freiheit?",
+     "richtig": {
+      "ru": "Пуришке́вич.",
+      "de": "Purischkewitsch."
+     },
+     "falsch": [
+      {
+       "ru": "Юсу́пов.",
+       "de": "Jussupow.",
+       "hinweis": "Er wurde aufs Gut geschickt."
+      },
+      {
+       "ru": "Дми́трий.",
+       "de": "Dmitri.",
+       "hinweis": "Er kam nach Persien."
+      }
+     ]
+    },
+    {
+     "ru": "Что сего́дня во дворце́?",
+     "de": "Was ist heute im Palais?",
+     "richtig": {
+      "ru": "Музе́й.",
+      "de": "Ein Museum."
+     },
+     "falsch": [
+      {
+       "ru": "Вокза́л.",
+       "de": "Ein Bahnhof.",
+       "hinweis": "Siehe den letzten Satz."
+      },
+      {
+       "ru": "Шко́ла.",
+       "de": "Eine Schule.",
+       "hinweis": "Siehe den letzten Satz."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    6,
+    7,
+    9
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-portret": {
+    "ru": "портре́т",
+    "de": "das Porträt"
+   },
+   "ziel-u-svecha": {
+    "ru": "свеча́",
+    "de": "die Kerze"
+   },
+   "ziel-u-samovar": {
+    "ru": "самова́р",
+    "de": "der Samowar"
+   },
+   "ziel-u-pirozhnoe": {
+    "ru": "пиро́жное",
+    "de": "das Törtchen, das Gebäck"
+   },
+   "ziel-u-butylka": {
+    "ru": "буты́лка",
+    "de": "die Flasche"
+   },
+   "ziel-u-bokal": {
+    "ru": "бока́л",
+    "de": "das Weinglas"
+   },
+   "ziel-u-kamin": {
+    "ru": "ками́н",
+    "de": "der Kamin"
+   },
+   "ziel-u-chasy": {
+    "ru": "часы́",
+    "de": "die Uhr"
+   },
+   "ziel-u-shkura": {
+    "ru": "медве́жья шку́ра",
+    "de": "das Bärenfell"
+   },
+   "ziel-u-raspyatie": {
+    "ru": "распя́тие",
+    "de": "das Kruzifix"
+   },
+   "ziel-u-shuba": {
+    "ru": "шу́ба",
+    "de": "der Pelzmantel"
+   },
+   "ziel-u-galosha": {
+    "ru": "гало́ша",
+    "de": "der Überschuh (Galosche)"
+   },
+   "ziel-u-protokol": {
+    "ru": "протоко́л",
+    "de": "das Protokoll"
+   },
+   "ziel-u-pismo": {
+    "ru": "письмо́",
+    "de": "der Brief"
+   },
+   "ziel-u-gazeta": {
+    "ru": "газе́та",
+    "de": "die Zeitung"
+   },
+   "ziel-u-royal": {
+    "ru": "роя́ль",
+    "de": "der Flügel (Klavier)"
+   },
+   "ziel-u-grammofon": {
+    "ru": "граммофо́н",
+    "de": "das Grammofon"
+   },
+   "ziel-u-divan": {
+    "ru": "дива́н",
+    "de": "das Sofa"
+   },
+   "ziel-u-okno": {
+    "ru": "окно́",
+    "de": "das Fenster"
+   },
+   "ziel-u-zerkalo": {
+    "ru": "зе́ркало",
+    "de": "der Spiegel"
+   },
+   "ziel-u-lyustra": {
+    "ru": "лю́стра",
+    "de": "der Kronleuchter"
+   },
+   "ziel-u-skatert": {
+    "ru": "ска́терть",
+    "de": "die Tischdecke"
+   },
+   "ziel-u-shkaf": {
+    "ru": "шкаф",
+    "de": "der Schrank"
+   },
+   "ziel-u-vitrina": {
+    "ru": "витри́на",
+    "de": "die Vitrine"
+   },
+   "ziel-u-lestnitsa": {
+    "ru": "ле́стница",
+    "de": "die Treppe"
+   }
+  },
+  "zadaniya": {
+   "titel": "Spurensuche",
+   "text": "Die Führerin schickt dich auf Spurensuche. Hör genau zu und tippe das Richtige an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "yusupov01",
+     "ru": "Найди́те портре́т Распу́тина.",
+     "de": "Finden Sie das Porträt Rasputins.",
+     "ziel": "ziel-u-portret",
+     "hinweis": "An der linken Wand im Salon.",
+     "danach": {
+      "ru": "Вот он.",
+      "de": "Da ist er."
+     }
+    },
+    {
+     "id": "yusupov02",
+     "ru": "Зажги́те свечу́.",
+     "de": "Zünden Sie die Kerze an.",
+     "ziel": "ziel-u-svecha",
+     "hinweis": "свечу́ – Akkusativ, denn was zünden Sie an?",
+     "danach": {
+      "ru": "Стано́вится светле́е.",
+      "de": "Es wird heller."
+     }
+    },
+    {
+     "id": "yusupov03",
+     "ru": "Нале́йте чай из самова́ра.",
+     "de": "Schenken Sie Tee aus dem Samowar ein.",
+     "ziel": "ziel-u-samovar",
+     "hinweis": "из самова́ра – Genitiv nach из.",
+     "falsch": {
+      "ziel-u-butylka": "Das ist die Weinflasche."
+     },
+     "danach": {
+      "ru": "Осторо́жно, горячо́!",
+      "de": "Vorsicht, heiß!"
+     }
+    },
+    {
+     "id": "yusupov04",
+     "ru": "Посмотри́те на пиро́жные.",
+     "de": "Schauen Sie auf die Törtchen.",
+     "ziel": "ziel-u-pirozhnoe",
+     "hinweis": "Auf dem hohen Teller.",
+     "danach": {
+      "ru": "Их мо́жно есть то́лько гла́зами.",
+      "de": "Die darf man nur mit den Augen essen."
+     }
+    },
+    {
+     "id": "yusupov05",
+     "ru": "Покажи́те ками́н.",
+     "de": "Zeigen Sie den Kamin.",
+     "ziel": "ziel-u-kamin",
+     "hinweis": "An der rechten Wand.",
+     "falsch": {
+      "ziel-u-shkaf": "Das ist der Schrank."
+     },
+     "danach": {
+      "ru": "Здесь тепло́.",
+      "de": "Hier ist es warm."
+     }
+    },
+    {
+     "id": "yusupov06",
+     "ru": "Ско́лько вре́мени? Посмотри́те на часы́.",
+     "de": "Wie spät ist es? Schauen Sie auf die Uhr.",
+     "ziel": "ziel-u-chasy",
+     "hinweis": "Auf dem Kamin.",
+     "danach": {
+      "ru": "Три часа́ но́чи.",
+      "de": "Drei Uhr nachts."
+     }
+    },
+    {
+     "id": "yusupov07",
+     "ru": "Найди́те гало́шу.",
+     "de": "Finden Sie den Überschuh.",
+     "ziel": "ziel-u-galosha",
+     "hinweis": "Beim Pelzmantel.",
+     "danach": {
+      "ru": "Ва́жная ули́ка!",
+      "de": "Ein wichtiges Indiz!"
+     }
+    },
+    {
+     "id": "yusupov08",
+     "ru": "Прочита́йте протоко́л.",
+     "de": "Lesen Sie das Protokoll.",
+     "ziel": "ziel-u-protokol",
+     "hinweis": "In der Vitrine.",
+     "falsch": {
+      "ziel-u-pismo": "Das ist der Brief.",
+      "ziel-u-gazeta": "Das ist die Zeitung."
+     },
+     "danach": {
+      "ru": "Здесь фа́кты.",
+      "de": "Hier stehen die Tatsachen."
+     }
+    },
+    {
+     "id": "yusupov09",
+     "ru": "Возьми́те газе́ту.",
+     "de": "Nehmen Sie die Zeitung.",
+     "ziel": "ziel-u-gazeta",
+     "hinweis": "Auf dem Tischchen.",
+     "danach": {
+      "ru": "Ста́рая газе́та.",
+      "de": "Eine alte Zeitung."
+     }
+    },
+    {
+     "id": "yusupov10",
+     "ru": "Откро́йте окно́ на Мо́йку.",
+     "de": "Öffnen Sie das Fenster zur Moika.",
+     "ziel": "ziel-u-okno",
+     "hinweis": "на Мо́йку – Akkusativ, denn wohin?",
+     "danach": {
+      "ru": "Идёт снег.",
+      "de": "Es schneit."
+     }
+    },
+    {
+     "id": "yusupov11",
+     "ru": "Ся́дьте на дива́н.",
+     "de": "Setzen Sie sich auf das Sofa.",
+     "ziel": "ziel-u-divan",
+     "hinweis": "на дива́н – Akkusativ, denn wohin?",
+     "danach": {
+      "ru": "Отдохни́те.",
+      "de": "Ruhen Sie sich aus."
+     }
+    },
+    {
+     "id": "yusupov12",
+     "ru": "Включи́те граммофо́н.",
+     "de": "Schalten Sie das Grammofon ein.",
+     "ziel": "ziel-u-grammofon",
+     "hinweis": "Mit dem goldenen Trichter.",
+     "falsch": {
+      "ziel-u-royal": "Das ist der Flügel, er braucht einen Spieler."
+     },
+     "danach": {
+      "ru": "Игра́ет му́зыка.",
+      "de": "Musik spielt."
+     }
+    },
+    {
+     "id": "yusupov13",
+     "ru": "Наде́ньте шу́бу.",
+     "de": "Ziehen Sie den Pelzmantel an.",
+     "ziel": "ziel-u-shuba",
+     "hinweis": "Am Ständer neben der Tür.",
+     "danach": {
+      "ru": "Тепе́рь не хо́лодно.",
+      "de": "Jetzt ist es nicht kalt."
+     }
+    },
+    {
+     "id": "yusupov14",
+     "ru": "Поигра́йте на роя́ле.",
+     "de": "Spielen Sie auf dem Flügel.",
+     "ziel": "ziel-u-royal",
+     "hinweis": "на роя́ле – на + Präpositiv: ein Instrument spielen.",
+     "danach": {
+      "ru": "Краси́во!",
+      "de": "Schön!"
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "istochnik",
+   "titel": "Wer sagt das?",
+   "zeichen": "🔍",
+   "art": "luecke",
+   "runde": 6,
+   "regel": "<p><b>По докуме́нтам</b> (laut Akten) · <b>Юсу́пов пи́шет</b> (Jussupow schreibt) · <b>Говоря́т</b> (man sagt, unbelegt)</p>",
+   "aufgaben": [
+    {
+     "text": "Сме́рть от поте́ри кро́ви: …",
+     "de": "Tod durch Blutverlust: …",
+     "richtig": {
+      "text": "по докуме́нтам",
+      "erkl": "Das stammt aus der Obduktion.",
+      "de": "Tod durch Blutverlust: …"
+     },
+     "falsch": [
+      {
+       "text": "говоря́т",
+       "de": "man sagt",
+       "hinweis": "Das ist der Befund der Obduktion."
+      },
+      {
+       "text": "Юсу́пов пи́шет",
+       "de": "Jussupow schreibt",
+       "hinweis": "Die Erklärung kommt vom Arzt."
+      }
+     ]
+    },
+    {
+     "text": "Пиро́жные с я́дом: …",
+     "de": "Vergiftete Törtchen: …",
+     "richtig": {
+      "text": "Юсу́пов пи́шет",
+      "erkl": "Jussupow erzählt es in seinen Erinnerungen.",
+      "de": "Vergiftete Törtchen: …"
+     },
+     "falsch": [
+      {
+       "text": "по докуме́нтам",
+       "de": "laut Akten",
+       "hinweis": "Gift wurde nicht nachgewiesen."
+      },
+      {
+       "text": "так сказа́л врач",
+       "de": "so sagte der Arzt",
+       "hinweis": "Der Arzt fand kein Gift."
+      }
+     ]
+    },
+    {
+     "text": "Он утону́л: …",
+     "de": "Er ist ertrunken: …",
+     "richtig": {
+      "text": "говоря́т",
+      "erkl": "Das wird erzählt, die Obduktion fand keine Zeichen.",
+      "de": "Er ist ertrunken: …"
+     },
+     "falsch": [
+      {
+       "text": "по докуме́нтам",
+       "de": "laut Akten",
+       "hinweis": "Die Obduktion fand keine Zeichen des Ertrinkens."
+      },
+      {
+       "text": "Косоро́тов пи́шет",
+       "de": "Kossorotow schreibt",
+       "hinweis": "Er sagte das Gegenteil."
+      }
+     ]
+    },
+    {
+     "text": "Гало́шу нашли́ на льду: …",
+     "de": "Ein Überschuh lag auf dem Eis: …",
+     "richtig": {
+      "text": "по докуме́нтам",
+      "erkl": "Das ist ein Fundstück der Ermittlung.",
+      "de": "Ein Überschuh lag auf dem Eis: …"
+     },
+     "falsch": [
+      {
+       "text": "говоря́т, что нет",
+       "de": "man sagt: nein",
+       "hinweis": "Der Fund ist belegt."
+      },
+      {
+       "text": "ника́к нет",
+       "de": "keineswegs",
+       "hinweis": "Das ist keine Antwort auf die Frage."
+      }
+     ]
+    },
+    {
+     "text": "Яд не поде́йствовал: …",
+     "de": "Das Gift wirkte nicht: …",
+     "richtig": {
+      "text": "говоря́т",
+      "erkl": "Das ist die berühmte Legende.",
+      "de": "Das Gift wirkte nicht: …"
+     },
+     "falsch": [
+      {
+       "text": "по докуме́нтам",
+       "de": "laut Akten",
+       "hinweis": "Gift wurde gar nicht nachgewiesen."
+      },
+      {
+       "text": "врач ви́дел э́то",
+       "de": "der Arzt sah das",
+       "hinweis": "Der Arzt war nicht dabei."
+      }
+     ]
+    },
+    {
+     "text": "Дми́трия отпра́вили в Пе́рсию: …",
+     "de": "Dmitri kam nach Persien: …",
+     "richtig": {
+      "text": "по докуме́нтам",
+      "erkl": "Die Verbannung ist belegt.",
+      "de": "Dmitri kam nach Persien: …"
+     },
+     "falsch": [
+      {
+       "text": "говоря́т",
+       "de": "man sagt",
+       "hinweis": "Das ist kein Gerücht."
+      },
+      {
+       "text": "яд не поде́йствовал",
+       "de": "das Gift wirkte nicht",
+       "hinweis": "Das passt nicht zur Frage."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "proshloe",
+   "titel": "Er kam, sie kam",
+   "zeichen": "🕰️",
+   "art": "luecke",
+   "runde": 7,
+   "regel": "<p>In der Vergangenheit richtet sich das Verb nach dem Geschlecht: <b>он прие́хал</b>, <b>она́ прие́хала</b>, <b>оно́ бы́ло</b>, <b>они́ прие́хали</b>.</p>",
+   "aufgaben": [
+    {
+     "text": "Распу́тин … в Петербу́рг.",
+     "de": "Rasputin kam nach Petersburg.",
+     "richtig": {
+      "text": "прие́хал",
+      "erkl": "он – männlich: -л.",
+      "de": "Rasputin kam nach Petersburg."
+     },
+     "falsch": [
+      {
+       "text": "прие́хала",
+       "de": "kam (weiblich)",
+       "hinweis": "Распу́тин ist ein Mann."
+      },
+      {
+       "text": "прие́хали",
+       "de": "kamen",
+       "hinweis": "Mehrzahl; hier eine Person."
+      }
+     ]
+    },
+    {
+     "text": "Цари́ца ему́ … .",
+     "de": "Die Zarin glaubte ihm.",
+     "richtig": {
+      "text": "ве́рила",
+      "erkl": "она́ – weiblich: -ла.",
+      "de": "Die Zarin glaubte ihm."
+     },
+     "falsch": [
+      {
+       "text": "ве́рил",
+       "de": "glaubte (männlich)",
+       "hinweis": "Цари́ца ist weiblich."
+      },
+      {
+       "text": "ве́рили",
+       "de": "glaubten",
+       "hinweis": "Mehrzahl; hier eine Frau."
+      }
+     ]
+    },
+    {
+     "text": "Сын … о́чень бо́лен.",
+     "de": "Der Sohn war sehr krank.",
+     "richtig": {
+      "text": "был",
+      "erkl": "он ist männlich: был.",
+      "de": "Der Sohn war sehr krank."
+     },
+     "falsch": [
+      {
+       "text": "была́",
+       "de": "war (weiblich)",
+       "hinweis": "Сын ist männlich."
+      },
+      {
+       "text": "бы́ло",
+       "de": "war (sächlich)",
+       "hinweis": "Сын ist männlich."
+      }
+     ]
+    },
+    {
+     "text": "Те́ло … подо льдом.",
+     "de": "Die Leiche war unter dem Eis.",
+     "richtig": {
+      "text": "бы́ло",
+      "erkl": "те́ло ist sächlich: -ло.",
+      "de": "Die Leiche war unter dem Eis."
+     },
+     "falsch": [
+      {
+       "text": "был",
+       "de": "war (männlich)",
+       "hinweis": "те́ло ist sächlich."
+      },
+      {
+       "text": "была́",
+       "de": "war (weiblich)",
+       "hinweis": "те́ло ist sächlich."
+      }
+     ]
+    },
+    {
+     "text": "Они́ … в подва́ле.",
+     "de": "Sie waren im Keller.",
+     "richtig": {
+      "text": "бы́ли",
+      "erkl": "они́ – Mehrzahl: -ли.",
+      "de": "Sie waren im Keller."
+     },
+     "falsch": [
+      {
+       "text": "был",
+       "de": "war",
+       "hinweis": "Они́ ist Mehrzahl."
+      },
+      {
+       "text": "была́",
+       "de": "war (weiblich)",
+       "hinweis": "Они́ ist Mehrzahl."
+      }
+     ]
+    },
+    {
+     "text": "Ночь … холо́дная.",
+     "de": "Die Nacht war kalt.",
+     "richtig": {
+      "text": "была́",
+      "erkl": "ночь ist weiblich: была́.",
+      "de": "Die Nacht war kalt."
+     },
+     "falsch": [
+      {
+       "text": "был",
+       "de": "war (männlich)",
+       "hinweis": "ночь ist weiblich, obwohl sie auf -ь endet."
+      },
+      {
+       "text": "бы́ли",
+       "de": "waren",
+       "hinweis": "Eine Nacht, keine Mehrzahl."
+      }
+     ]
+    },
+    {
+     "text": "Андре́й … газе́ту.",
+     "de": "Andrei brachte eine Zeitung.",
+     "richtig": {
+      "text": "принёс",
+      "erkl": "он – принёс, ohne -л.",
+      "de": "Andrei brachte eine Zeitung."
+     },
+     "falsch": [
+      {
+       "text": "принесла́",
+       "de": "brachte (weiblich)",
+       "hinweis": "Андре́й ist ein Mann."
+      },
+      {
+       "text": "принесли́",
+       "de": "brachten",
+       "hinweis": "Mehrzahl."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "govoryat",
+   "titel": "Man sagt, dass …",
+   "zeichen": "🗣️",
+   "art": "bauen",
+   "runde": 6,
+   "regel": "<p><b>Говоря́т, что …</b> = man sagt, dass … (unbelegt). <b>По слова́м</b> + Genitiv = nach den Worten von …</p>",
+   "aufgaben": [
+    {
+     "ru": "Говоря́т, что яд не поде́йствовал.",
+     "de": "Man sagt, das Gift habe nicht gewirkt.",
+     "dazu": [
+      "врач"
+     ],
+     "erkl": "что leitet den Nebensatz ein: Komma davor."
+    },
+    {
+     "ru": "Говоря́т, что он утону́л в реке́.",
+     "de": "Man sagt, er sei im Fluss ertrunken.",
+     "dazu": [
+      "в реку́"
+     ],
+     "erkl": "в реке́ – Präpositiv, denn wo?"
+    },
+    {
+     "ru": "Юсу́пов пи́шет, что бы́ли пиро́жные.",
+     "de": "Jussupow schreibt, es habe Törtchen gegeben.",
+     "dazu": [
+      "был"
+     ],
+     "erkl": "пиро́жные – Mehrzahl: бы́ли."
+    },
+    {
+     "ru": "По слова́м врача́, сме́рть наступи́ла от поте́ри кро́ви.",
+     "de": "Nach den Worten des Arztes trat der Tod durch Blutverlust ein.",
+     "dazu": [
+      "врач"
+     ],
+     "erkl": "по слова́м + Genitiv: врач → врача́."
+    },
+    {
+     "ru": "Никто́ то́чно не зна́ет, как он помога́л.",
+     "de": "Niemand weiß genau, wie er half.",
+     "dazu": [
+      "что"
+     ],
+     "erkl": "никто́ … не: doppelte Verneinung ist richtig."
+    },
+    {
+     "ru": "Мно́гие ду́мали, что он пра́вит страно́й.",
+     "de": "Viele glaubten, er regiere das Land.",
+     "dazu": [
+      "страна́"
+     ],
+     "erkl": "пра́вить + Instrumental: страно́й."
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Paare: im Palais",
+   "zeichen": "🔗",
+   "art": "paare",
+   "regel": "<p>Möbel, Geschirr, Personen: Tippe links ein russisches Wort und rechts das deutsche an.</p>",
+   "aufgaben": [
+    {
+     "titel": "Im Salon",
+     "paare": [
+      [
+       "роя́ль",
+       "Flügel"
+      ],
+      [
+       "дива́н",
+       "Sofa"
+      ],
+      [
+       "поду́шка",
+       "Kissen"
+      ],
+      [
+       "зе́ркало",
+       "Spiegel"
+      ],
+      [
+       "граммофо́н",
+       "Grammofon"
+      ]
+     ]
+    },
+    {
+     "titel": "Am Tisch",
+     "paare": [
+      [
+       "самова́р",
+       "Samowar"
+      ],
+      [
+       "бока́л",
+       "Weinglas"
+      ],
+      [
+       "пиро́жное",
+       "Törtchen"
+      ],
+      [
+       "ска́терть",
+       "Tischdecke"
+      ],
+      [
+       "свеча́",
+       "Kerze"
+      ]
+     ]
+    },
+    {
+     "titel": "Menschen",
+     "paare": [
+      [
+       "царь",
+       "Zar"
+      ],
+      [
+       "цари́ца",
+       "Zarin"
+      ],
+      [
+       "насле́дник",
+       "Thronfolger"
+      ],
+      [
+       "князь",
+       "Fürst"
+      ],
+      [
+       "врач",
+       "Arzt"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

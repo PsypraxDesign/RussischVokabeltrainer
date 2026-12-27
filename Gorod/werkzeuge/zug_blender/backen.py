@@ -5,6 +5,7 @@
   <wagen> = 5 … 9 (lädt wagen<nr>.py und ruft bau() auf) – oder ein Name: dann kommt der Bauplan aus werkzeuge/bahnhof_blender/<name>.py
             und das Ergebnis nach module/vokzal/modell/<name>.zug (Küche: werkzeuge/kueche_blender/ → module/kukhnya/modell/)
   --bilder <datei.png> "x,y,z>x,y,z" …   nur ansehen: rendert je Standpunkt (Auge > Ziel, App-Koordinaten) ein Bild, schreibt kein Modell
+  --schnell     mit --bilder: kleinere, körnigere Bilder in rund einem Viertel der Zeit
   --entwurf     kleines, körniges Licht, ohne Aussortieren (rund 10 s) – zum Ausprobieren
   --ohne-licht  nur die Formen prüfen und schreiben, altes Lichtbild bleibt
 
@@ -30,7 +31,7 @@ args = sys.argv[sys.argv.index('--') + 1:]
 NR = args[0]
 BAHNHOF = not NR.isdigit()                                      # Name statt Nummer: Bahnhof oder Küche
 WERKSTAETTEN = {'kueche_blender': 'kukhnya', 'bad_blender': 'vannaya', 'wohnzimmer_blender': 'gostinaya', 'cafe_blender': 'cafe', 'markt_blender': 'supermarket', 'schule_blender': 'shkola', 'bahnhof_blender': 'vokzal',
-                'metro_blender': 'metro', 'uni_blender': 'vysotka', 'mode_blender': 'zhenskaya' if NR.startswith('damen') else 'muzhskaya'}   # Ordner der Pläne → Modul
+                'metro_blender': 'metro', 'haus_blender': 'dom', 'uni_blender': 'vysotka', 'mode_blender': 'zhenskaya' if NR.startswith('damen') else 'muzhskaya'}   # Ordner der Pläne → Modul
 # Teile gleichen Namens (t_huelle in Küche und Bad): Ordner mit WERKSTATT=bad_blender fest wählen, sonst der erste mit <NR>.py
 ORDNER = (os.environ.get('WERKSTATT') or next((o for o in WERKSTAETTEN if (HIER.parent / o / f'{NR}.py').exists()), 'bahnhof_blender')) if BAHNHOF else None
 MODELL = HIER.parents[1] / 'module' / (WERKSTAETTEN[ORDNER] if BAHNHOF else 'poezd') / 'modell'
@@ -49,6 +50,10 @@ GROESSE, PROBEN = (1024, 24) if ENTWURF else (2048, 224)
 HELL = 0.8
 LICHT_MAX = 2.0                                                 # hellster darstellbarer Wert des Lichtbilds
 t0 = time.time()
+FERTIG = ZIEL / f'{NAME}_licht.webp'                              # Schutz: ein Entwurf überschreibt kein endgültiges Licht (27.12.2026)
+if ENTWURF and '--trotzdem' not in args and FERTIG.exists():
+    if bpy.data.images.load(str(FERTIG)).size[0] >= 2048:
+        sys.exit(f'ABBRUCH: {NAME} hat schon endgültiges Licht. Nur Klickflächen: --nur-flaechen · Vorschau: --ziel <ordner> · bewusst ersetzen: --trotzdem (danach haus_backen.js)')
 
 
 def sag(*a):
@@ -80,7 +85,12 @@ if BAHNHOF:
 plan = importlib.import_module(NAME)
 plan.bau()
 sag(f'{len(w.TEILE)} Teile gebaut')
+FLAECHEN_FERTIG = plan.FLAECHEN() if hasattr(plan, 'FLAECHEN') else None      # vor dem Zusammenfügen messen
+if '--nur-flaechen' in args:                                    # nur die Klickflächen neu (Modell und Licht bleiben): kein Backen
+    (ZIEL / f'{NAME}.json').write_text(json.dumps(FLAECHEN_FERTIG, ensure_ascii=False), encoding='utf-8')
+    sag('nur Klickflächen geschrieben'); sys.exit(0)
 if not ENTWURF:
+    PROBEN = getattr(plan, 'PROBEN', 100 if ORDNER == 'haus_blender' else PROBEN)      # Haus-Zimmer: halbe Zeit, nach dem Entrauschen kein Unterschied
     GROESSE = getattr(plan, 'GROESSE', GROESSE)              # kleine, wiederholte Teile (Metro: ein Joch) brauchen kein 2048er Lichtbild
 
 # ------------------------------------------------------------------ Materialien (zum Backen genügt die reine Farbe)
@@ -185,10 +195,17 @@ def bilder_machen():
             mix.inputs[0].default_value = 0.7 * b['glanz'] if b['metall'] else 0.07 * b['glanz']
             li.new(matt.outputs[0], mix.inputs[1]); li.new(g.outputs[0], mix.inputs[2]); li.new(mix.outputs[0], aus.inputs[0])
         m.use_backface_culling = True
+        if not b.get('doppel'):                                 # wie in der App: von hinten gesehen ist die Fläche weg
+            ein = aus.inputs[0].links[0].from_socket
+            geo, klar, wahl = n.new('ShaderNodeNewGeometry'), n.new('ShaderNodeBsdfTransparent'), n.new('ShaderNodeMixShader')
+            li.new(geo.outputs['Backfacing'], wahl.inputs[0]); li.new(ein, wahl.inputs[1]); li.new(klar.outputs[0], wahl.inputs[2]); li.new(wahl.outputs[0], aus.inputs[0])
     r, c = szene.render, szene.cycles
     r.engine = 'CYCLES'; c.device = 'CPU'; c.samples = 40; c.use_denoising = True; c.max_bounces = 4
     r.threads_mode = 'FIXED'; r.threads = 5
-    r.resolution_x, r.resolution_y = 960, 600; r.image_settings.file_format = 'PNG'
+    r.resolution_x, r.resolution_y = 960, 600
+    if '--schnell' in args:                                     # Zwischenstand: rund ein Viertel der Zeit
+        c.samples = 16; r.resolution_x, r.resolution_y = 720, 450
+    r.image_settings.file_format = 'PNG'
     welt = bpy.data.worlds.new('schau'); szene.world = welt; welt.use_nodes = True
     welt.node_tree.nodes['Background'].inputs[0].default_value = (0.85, 0.92, 1, 1)
     welt.node_tree.nodes['Background'].inputs[1].default_value = 0.8
@@ -215,6 +232,35 @@ def bilder_machen():
         sag('Bild', r.filepath)
 
 
+# ------------------------------------------------------------------ Falsch herum gebaute Flächen: in der App unsichtbar (Loch)
+def suche_rueckseiten():
+    """Blickstrahlen von den Standpunkten: Trifft einer zuerst eine Rückseite, sieht man dort in der App hindurch."""
+    from mathutils import Vector
+    from mathutils.bvhtree import BVHTree
+    m = wagen.data
+    baum = BVHTree.FromPolygons([v.co[:] for v in m.vertices], [p.vertices[:] for p in m.polygons])
+    zweiseitig = {i for i, q in enumerate(m.materials) if w.MAT[q.name.split('.')[0]]['doppel']}
+    treffer, strahlen = {}, 0
+    for x1, z1, x2, z2 in plan.AUGEN:
+        for i in range(3):
+            for j in range(3):
+                auge = Vector((x1 + (x2 - x1) * (0.05 + 0.45 * i), -(z1 + (z2 - z1) * (0.05 + 0.45 * j)), 1.62))
+                hier, davor = {}, strahlen
+                for q in range(2500):                           # gleichmäßig über die Kugel (Goldener Winkel)
+                    h = 1 - 2 * (q + 0.5) / 2500; r = math.sqrt(1 - h * h); a = q * 2.399963
+                    ort_, n, nr, _ = baum.ray_cast(auge, Vector((r * math.cos(a), r * math.sin(a), h)))
+                    strahlen += 1
+                    if nr is not None and m.polygons[nr].normal.dot(Vector((r * math.cos(a), r * math.sin(a), h))) > 1e-4 and m.polygons[nr].material_index not in zweiseitig:
+                        hier.setdefault(m.materials[m.polygons[nr].material_index].name, []).append((round(ort_.x, 1), round(ort_.z, 1), round(-ort_.y, 1)))
+                if sum(map(len, hier.values())) < 0.4 * (strahlen - davor):   # sonst steckt der Standpunkt in einem Möbel
+                    for name, orte in hier.items():
+                        treffer.setdefault(name, []).extend(orte)
+    for name, orte in sorted(treffer.items(), key=lambda t: -len(t[1])):
+        if len(orte) > 2:
+            sag('LOCH', f'{name}: {len(orte)} von {strahlen} Blicken treffen eine Rückseite, z. B. x/y/z', orte[::max(1, len(orte) // 4)][:4])
+
+
+suche_rueckseiten()
 if wert('--bilder'):
     zahl = {}
     for t in me.loop_triangles:
@@ -471,6 +517,8 @@ def schreibe():
 
 ZIEL.mkdir(parents=True, exist_ok=True)
 schreibe()
+if hasattr(plan, 'FLAECHEN'):                                   # Wohnhaus: Klickflächen und Hindernisse aus dem Modell (haus_blender/kit.py)
+    (ZIEL / f'{NAME}.json').write_text(json.dumps(FLAECHEN_FERTIG, ensure_ascii=False), encoding='utf-8')
 if wert('--blend'):
     bpy.ops.wm.save_as_mainfile(filepath=str(Path(wert('--blend')).resolve()))
 if not OHNE:

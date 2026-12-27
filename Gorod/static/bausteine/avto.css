@@ -1,0 +1,24 @@
+/* Fahr-Baustein (avto.js): Fahreransicht über dem Bild, Richtungsknöpfe in der Tafel */
+.av-buehne { position: absolute; inset: 0; z-index: 6; background: #1d2026; border-radius: inherit; overflow: hidden; }
+.av-buehne canvas { width: 100%; height: 100%; display: block; cursor: pointer; }
+.av-schild { position: absolute; display: flex; flex-direction: column; align-items: center; min-width: 160px; padding: 6px 12px; border-radius: 10px;
+    background: #fffaf0; box-shadow: 0 6px 18px rgba(0, 0, 0, .3); font-size: 14px; pointer-events: none; }
+.av-schild[hidden] { display: none; }
+.av-schild .ru { font-size: 20px; font-weight: 700; }
+.av-los { font-size: 20px; }
+.av-karte.faehrt { opacity: .45; }
+.av-richtungen { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.av-richtungen button { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 10px 2px; border: 2px solid #d8cdbb; border-radius: 12px; background: #fff; cursor: pointer; }
+.av-richtungen button.richtig { border-color: #3a8f5a; background: #e6f3ea; }
+.av-richtungen button:not(:disabled):hover { border-color: #1f5f9e; background: #eef5fb; }
+.av-richtungen button.falsch { border-color: #c9857a; background: #f8e9e6; opacity: .7; }
+.av-richtungen .de { font-size: 13px; }
+.av-so { margin: 8px 0 0; }
+.av-auftrag { margin: 0 0 10px; }
+.av-richtungen .av-pf { font-size: 34px; line-height: 1; }
+.av-wort { margin-top: 10px; padding: 10px 12px; border-radius: 12px; background: #fff6e2; display: flex; flex-direction: column; gap: 4px; }
+.av-wort[hidden] { display: none; }
+.av-wort-de { display: flex; gap: 10px; align-items: baseline; font-size: 18px; }
+.av-raumknopf { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); z-index: 4; font-size: 17px; pointer-events: auto; }
+.av-ton { position: absolute; right: 12px; top: 12px; padding: 5px 12px; border: 0; border-radius: 999px; background: rgba(255,253,247,.9); color: #1f4e47; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+.av-ton:hover { background: #fff; }

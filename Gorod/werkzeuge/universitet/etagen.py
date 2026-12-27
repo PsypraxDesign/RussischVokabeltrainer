@@ -12,9 +12,12 @@ E = [
  (10, "Географи́ческий факульте́т", "🌍", "#2f6f5a", "Географи́ческий факульте́т", "Die Geografische Fakultät"),
  (11, "Декана́т", "🗂️", "#6a4a5a", "Декана́т", "Das Dekanat"),
  (12, "Музе́й", "🏛️", "#8c6a1e", "Музе́й университе́та", "Das Universitätsmuseum"),
+ (13, "Психологи́ческий факульте́т", "🧠", "#7a2f6a", "Психологи́ческий факульте́т", "Die Psychologische Fakultät"),
 ]
+# Stockwerke mit eigenem Modul: dort hält der Aufzug und man kann aussteigen. (Spielwelt – wo die echte Fakultät sitzt, sagt die App nicht.)
+MODULE = {13: "psikhfak"}
 BLOCK = dict(
-    haus="МГУ", stockwerke=12, verb="нахо́дится", verb_de="ist",
-    ziele=[dict(n=n, schild=s.replace("\u0301", ""), schild_de=de, zeichen=z, farbe=f, ru=ru, de=de) for n, s, z, f, ru, de in E],
+    haus="МГУ", stockwerke=13, verb="нахо́дится", verb_de="ist",
+    ziele=[dict(n=n, schild=s.replace("\u0301", ""), schild_de=de, zeichen=z, farbe=f, ru=ru, de=de, **({"modul": MODULE[n]} if n in MODULE else {})) for n, s, z, f, ru, de in E],
     falle=dict(frage="Professor {name} arbeitet {ort}.", loesung="Он рабо́тает", loesung_de="Er arbeitet"),
 )

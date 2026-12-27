@@ -1,0 +1,4002 @@
+{
+ "entdecken_hinweis": "Schau dich im Saal um. Tippe alles an: Jedes Ding hat einen Namen. Die Stücke laufen in der Stufe „Aufführung“.",
+ "woerter": [
+  {
+   "id": "stsena",
+   "ru": "сце́на",
+   "de": "die Bühne",
+   "genus": "f",
+   "hotspot": "hs-stsena",
+   "satz": "Бале́т идёт на сце́не.",
+   "satz_de": "Das Ballett läuft auf der Bühne.",
+   "hinweis": "на сце́не – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "zanaves",
+   "ru": "за́навес",
+   "de": "der Vorhang",
+   "genus": "m",
+   "hotspot": "hs-zanaves",
+   "satz": "За́навес поднима́ется.",
+   "satz_de": "Der Vorhang geht hoch.",
+   "hinweis": "за́навес ist männlich. поднима́ется – mit -ся: Er hebt sich."
+  },
+  {
+   "id": "kreslo",
+   "ru": "кре́сло",
+   "de": "der Theatersessel",
+   "genus": "n",
+   "hotspot": "hs-kreslo",
+   "satz": "Я сажу́сь в кре́сло.",
+   "satz_de": "Ich setze mich in den Sessel.",
+   "hinweis": "в кре́сло – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "ryad",
+   "ru": "ряд",
+   "de": "die Reihe",
+   "genus": "m",
+   "hotspot": "hs-ryad",
+   "satz": "Мы сиди́м в пя́том ряду́.",
+   "satz_de": "Wir sitzen in der fünften Reihe.",
+   "hinweis": "в пя́том ряду́ – wo? ряд hat den Lokativ auf -у́: в ряду́."
+  },
+  {
+   "id": "mesto",
+   "ru": "ме́сто",
+   "de": "der Platz",
+   "genus": "n",
+   "hotspot": "hs-mesto",
+   "satz": "Э́то ва́ше ме́сто?",
+   "satz_de": "Ist das Ihr Platz?",
+   "hinweis": "ме́сто ist sächlich: ва́ше ме́сто. Die goldene Nummer zeigt die Reihe."
+  },
+  {
+   "id": "lozha",
+   "ru": "ло́жа",
+   "de": "die Loge",
+   "genus": "f",
+   "hotspot": "hs-lozha",
+   "satz": "У них биле́ты в ло́жу.",
+   "satz_de": "Sie haben Karten für die Loge.",
+   "hinweis": "в ло́жу – Akkusativ: Karten „in“ die Loge. Wo man sitzt: в ло́же."
+  },
+  {
+   "id": "yarus",
+   "ru": "я́рус",
+   "de": "der Rang",
+   "genus": "m",
+   "hotspot": "hs-yarus",
+   "satz": "Наш балко́н на второ́м я́русе.",
+   "satz_de": "Unser Balkon ist im zweiten Rang.",
+   "hinweis": "на я́русе – Präpositiv, denn wo? второ́й → второ́м."
+  },
+  {
+   "id": "lyustra",
+   "ru": "лю́стра",
+   "de": "der Kronleuchter",
+   "genus": "f",
+   "hotspot": "hs-lyustra",
+   "satz": "Огро́мная лю́стра га́снет.",
+   "satz_de": "Der riesige Kronleuchter erlischt.",
+   "hinweis": "огро́мная passt zu weiblich лю́стра. Wenn das Licht ausgeht, beginnt es."
+  },
+  {
+   "id": "orkestr",
+   "ru": "орке́стр",
+   "de": "der Orchestergraben mit dem Orchester",
+   "genus": "m",
+   "hotspot": "hs-orkestr",
+   "satz": "Орке́стр игра́ет увертю́ру.",
+   "satz_de": "Das Orchester spielt die Ouvertüre.",
+   "hinweis": "увертю́ру – Akkusativ, denn was spielt es? Endung -а → -у. Der Graben heißt орке́стровая я́ма."
+  },
+  {
+   "id": "dirizher",
+   "ru": "дирижёр",
+   "de": "der Dirigent",
+   "genus": "m",
+   "hotspot": "hs-dirizher",
+   "satz": "Дирижёр поднима́ет па́лочку.",
+   "satz_de": "Der Dirigent hebt den Taktstock.",
+   "hinweis": "па́лочку – Akkusativ, denn was hebt er?"
+  },
+  {
+   "id": "skripka",
+   "ru": "скри́пка",
+   "de": "die Geige",
+   "genus": "f",
+   "hotspot": "hs-skripka",
+   "satz": "Он игра́ет на скри́пке.",
+   "satz_de": "Er spielt Geige.",
+   "hinweis": "игра́ть на + Präpositiv für ein Instrument: на скри́пке."
+  },
+  {
+   "id": "violonchel",
+   "ru": "виолонче́ль",
+   "de": "das Cello",
+   "genus": "f",
+   "hotspot": "hs-violonchel",
+   "satz": "Виолонче́ль звучи́т ни́зко.",
+   "satz_de": "Das Cello klingt tief.",
+   "hinweis": "виолонче́ль ist weiblich, obwohl sie auf -ь endet."
+  },
+  {
+   "id": "arfa",
+   "ru": "а́рфа",
+   "de": "die Harfe",
+   "genus": "f",
+   "hotspot": "hs-arfa",
+   "satz": "А́рфа стои́т сле́ва.",
+   "satz_de": "Die Harfe steht links.",
+   "hinweis": "сле́ва = links. Auf der Harfe spielen: игра́ть на а́рфе."
+  },
+  {
+   "id": "baraban",
+   "ru": "бараба́н",
+   "de": "die Trommel",
+   "genus": "m",
+   "hotspot": "hs-baraban",
+   "satz": "Бараба́н гро́мко бьёт.",
+   "satz_de": "Die Trommel schlägt laut.",
+   "hinweis": "гро́мко – Adverb, denn wie schlägt sie?"
+  },
+  {
+   "id": "truba",
+   "ru": "труба́",
+   "de": "die Trompete",
+   "genus": "f",
+   "hotspot": "hs-truba",
+   "satz": "Труба́ игра́ет гро́мче всех.",
+   "satz_de": "Die Trompete spielt am lautesten.",
+   "hinweis": "гро́мче всех – „lauter als alle“: Steigerung mit dem Genitiv."
+  },
+  {
+   "id": "binokl",
+   "ru": "бино́кль",
+   "de": "das Opernglas",
+   "genus": "m",
+   "hotspot": "hs-binokl",
+   "satz": "Возьми́те бино́кль.",
+   "satz_de": "Nehmen Sie das Opernglas.",
+   "hinweis": "бино́кль ist männlich; Akkusativ wie Nominativ, denn unbelebt."
+  },
+  {
+   "id": "programmka",
+   "ru": "програ́ммка",
+   "de": "das Programmheft",
+   "genus": "f",
+   "hotspot": "hs-programmka",
+   "satz": "В програ́ммке напи́сано, кто танцу́ет.",
+   "satz_de": "Im Programmheft steht, wer tanzt.",
+   "hinweis": "в програ́ммке – Präpositiv, denn wo steht es? Zwei м."
+  },
+  {
+   "id": "buket",
+   "ru": "буке́т",
+   "de": "der Blumenstrauß",
+   "genus": "m",
+   "hotspot": "hs-buket",
+   "satz": "Зри́тели да́рят балери́не буке́т.",
+   "satz_de": "Die Zuschauer schenken der Ballerina einen Strauß.",
+   "hinweis": "балери́не – Dativ, denn wem? буке́т – Akkusativ, denn was?"
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "parket",
+   "ru": "парке́т",
+   "de": "das Parkett (der Boden)",
+   "genus": "m",
+   "satz": "Парке́т блести́т.",
+   "satz_de": "Das Parkett glänzt.",
+   "hinweis": "Das Wort für die Sitzplätze unten ist парте́р; парке́т ist der Holzboden."
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "На стене́ гори́т ла́мпа.",
+   "satz_de": "An der Wand brennt eine Lampe.",
+   "hinweis": "на стене́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke",
+   "genus": "m",
+   "satz": "Потоло́к о́чень высо́кий.",
+   "satz_de": "Die Decke ist sehr hoch.",
+   "hinweis": "Betonung am Ende: потоло́к, потолка́."
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Пли́нтус идёт вдоль стены́.",
+   "satz_de": "Die Fußleiste läuft entlang der Wand.",
+   "hinweis": "вдоль verlangt den Genitiv: стены́."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Закро́йте дверь, спекта́кль начина́ется.",
+   "satz_de": "Schließen Sie die Tür, die Vorstellung beginnt.",
+   "hinweis": "дверь ist weiblich."
+  },
+  {
+   "id": "kovyor",
+   "ru": "ковро́вая доро́жка",
+   "de": "der Läufer im Gang",
+   "genus": "f",
+   "satz": "Иди́те по доро́жке.",
+   "satz_de": "Gehen Sie auf dem Läufer entlang.",
+   "hinweis": "по + Dativ: entlang, über eine Fläche."
+  },
+  {
+   "id": "tsarskaya_lozha",
+   "ru": "ца́рская ло́жа",
+   "de": "die Zarenloge",
+   "genus": "f",
+   "satz": "Ца́рская ло́жа нахо́дится напро́тив сце́ны.",
+   "satz_de": "Die Zarenloge liegt der Bühne gegenüber.",
+   "hinweis": "напро́тив verlangt den Genitiv: сце́ны."
+  },
+  {
+   "id": "balkon",
+   "ru": "балко́н",
+   "de": "der Balkon (hintere Ränge)",
+   "genus": "m",
+   "satz": "С балко́на ви́дно всю сце́ну.",
+   "satz_de": "Vom Balkon sieht man die ganze Bühne.",
+   "hinweis": "с балко́на – Genitiv, denn von wo? ви́дно всю сце́ну: Akkusativ, denn was sieht man?"
+  },
+  {
+   "id": "plafon",
+   "ru": "плафо́н",
+   "de": "das Deckengemälde",
+   "genus": "m",
+   "satz": "На плафо́не нарисо́ваны му́зы.",
+   "satz_de": "Auf dem Deckengemälde sind Musen gemalt.",
+   "hinweis": "на плафо́не – Präpositiv, denn wo?"
+  },
+  {
+   "id": "kolonna",
+   "ru": "коло́нна",
+   "de": "die Säule",
+   "genus": "f",
+   "satz": "У сце́ны стоя́т две коло́нны.",
+   "satz_de": "An der Bühne stehen zwei Säulen.",
+   "hinweis": "у сце́ны – Genitiv. Nach две steht der Genitiv Einzahl: коло́нны."
+  },
+  {
+   "id": "portal",
+   "ru": "порта́л",
+   "de": "der Bühnenrahmen",
+   "genus": "m",
+   "satz": "Порта́л сце́ны покры́т зо́лотом.",
+   "satz_de": "Der Bühnenrahmen ist mit Gold überzogen.",
+   "hinweis": "зо́лотом – Instrumental, denn womit überzogen?"
+  },
+  {
+   "id": "gerb",
+   "ru": "эмбле́ма",
+   "de": "das Zeichen mit der Lyra",
+   "genus": "f",
+   "satz": "На эмбле́ме нарисо́вана ли́ра.",
+   "satz_de": "Auf dem Zeichen ist eine Lyra gemalt.",
+   "hinweis": "на эмбле́ме – Präpositiv. нарисо́вана passt zu ли́ра."
+  },
+  {
+   "id": "vyveska",
+   "ru": "на́дпись",
+   "de": "die Aufschrift",
+   "genus": "f",
+   "satz": "Там на́дпись: «Большо́й теа́тр».",
+   "satz_de": "Dort ist eine Aufschrift: „Bolschoi-Theater“.",
+   "hinweis": "на́дпись ist weiblich, wie viele Wörter auf -ь."
+  },
+  {
+   "id": "lambreken",
+   "ru": "ламбреке́н",
+   "de": "der obere Vorhangschmuck",
+   "genus": "m",
+   "satz": "Ламбреке́н виси́т над за́навесом.",
+   "satz_de": "Der Schmuckbehang hängt über dem Vorhang.",
+   "hinweis": "над + Instrumental: за́навесом."
+  },
+  {
+   "id": "kist",
+   "ru": "кисть",
+   "de": "die Quaste",
+   "genus": "f",
+   "satz": "Кисть золота́я.",
+   "satz_de": "Die Quaste ist golden.",
+   "hinweis": "кисть ist weiblich; dasselbe Wort heißt auch „Pinsel“ und „Hand“."
+  },
+  {
+   "id": "rampa",
+   "ru": "ра́мпа",
+   "de": "das Rampenlicht",
+   "genus": "f",
+   "satz": "Ра́мпа освеща́ет арти́стов сни́зу.",
+   "satz_de": "Die Rampe beleuchtet die Künstler von unten.",
+   "hinweis": "арти́стов – Akkusativ = Genitiv, denn belebt."
+  },
+  {
+   "id": "barier",
+   "ru": "барье́р",
+   "de": "die Brüstung am Orchestergraben",
+   "genus": "m",
+   "satz": "Не клади́те су́мку на барье́р!",
+   "satz_de": "Legen Sie die Tasche nicht auf die Brüstung!",
+   "hinweis": "на барье́р – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "pult",
+   "ru": "дирижёрский пульт",
+   "de": "das Dirigentenpult",
+   "genus": "m",
+   "satz": "Но́ты лежа́т на дирижёрском пу́льте.",
+   "satz_de": "Die Noten liegen auf dem Dirigentenpult.",
+   "hinweis": "на пу́льте – Präpositiv, denn wo?"
+  },
+  {
+   "id": "pyupitr",
+   "ru": "пюпи́тр",
+   "de": "der Notenständer",
+   "genus": "m",
+   "satz": "Пе́ред музыка́нтом стои́т пюпи́тр.",
+   "satz_de": "Vor dem Musiker steht ein Notenständer.",
+   "hinweis": "пе́ред + Instrumental: музыка́нтом."
+  },
+  {
+   "id": "noty",
+   "ru": "но́ты",
+   "de": "die Noten",
+   "genus": "pl",
+   "satz": "Музыка́нты чита́ют но́ты.",
+   "satz_de": "Die Musiker lesen Noten.",
+   "hinweis": "но́ты ist Mehrzahl; eine Note: но́та."
+  },
+  {
+   "id": "palochka",
+   "ru": "па́лочка",
+   "de": "der Taktstock",
+   "genus": "f",
+   "satz": "Па́лочка лежи́т на пу́льте.",
+   "satz_de": "Der Taktstock liegt auf dem Pult.",
+   "hinweis": "Verkleinerung von па́лка (Stock)."
+  },
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die Pultlampe",
+   "genus": "f",
+   "satz": "Ла́мпа освеща́ет но́ты.",
+   "satz_de": "Die Lampe beleuchtet die Noten.",
+   "hinweis": "но́ты – Akkusativ, denn was beleuchtet sie?"
+  },
+  {
+   "id": "bra",
+   "ru": "бра",
+   "de": "die Wandleuchte",
+   "genus": "n",
+   "satz": "Бра горя́т в ка́ждой ло́же.",
+   "satz_de": "Wandleuchten brennen in jeder Loge.",
+   "hinweis": "бра ist unveränderlich (Fremdwort). в ка́ждой ло́же – Präpositiv."
+  },
+  {
+   "id": "smychok",
+   "ru": "смычо́к",
+   "de": "der Geigenbogen",
+   "genus": "m",
+   "satz": "Скрипа́ч берёт смычо́к.",
+   "satz_de": "Der Geiger nimmt den Bogen.",
+   "hinweis": "Das о fällt weg: смычо́к → смычка́."
+  },
+  {
+   "id": "kontrabas",
+   "ru": "контраба́с",
+   "de": "der Kontrabass",
+   "genus": "m",
+   "satz": "Контраба́с бо́льше виолонче́ли.",
+   "satz_de": "Der Kontrabass ist größer als das Cello.",
+   "hinweis": "бо́льше + Genitiv: größer als."
+  },
+  {
+   "id": "vykhod",
+   "ru": "табли́чка «Вы́ход»",
+   "de": "das Ausgangsschild",
+   "genus": "f",
+   "satz": "Табли́чка «Вы́ход» гори́т и в темноте́.",
+   "satz_de": "Das Ausgangsschild leuchtet auch im Dunkeln.",
+   "hinweis": "в темноте́ – Präpositiv."
+  },
+  {
+   "id": "ognetushitel",
+   "ru": "огнетуши́тель",
+   "de": "der Feuerlöscher",
+   "genus": "m",
+   "satz": "В теа́тре есть огнетуши́тель.",
+   "satz_de": "Im Theater gibt es einen Feuerlöscher.",
+   "hinweis": "огнетуши́тель ist männlich (-ь). Das Theater hat 1853 gebrannt."
+  },
+  {
+   "id": "stul",
+   "ru": "стул",
+   "de": "der Stuhl",
+   "genus": "m",
+   "satz": "Музыка́нт сиди́т на сту́ле.",
+   "satz_de": "Der Musiker sitzt auf dem Stuhl.",
+   "hinweis": "на сту́ле – Präpositiv, denn wo?"
+  },
+  {
+   "id": "lepnina",
+   "ru": "лепни́на",
+   "de": "der Stuck",
+   "genus": "f",
+   "satz": "Потоло́к украша́ет лепни́на.",
+   "satz_de": "Stuck schmückt die Decke.",
+   "hinweis": "Hier ist лепни́на das Subjekt, потоло́к steht im Akkusativ."
+  },
+  {
+   "id": "korona",
+   "ru": "коро́на",
+   "de": "die Krone",
+   "genus": "f",
+   "satz": "Над ло́жей виси́т коро́на.",
+   "satz_de": "Über der Loge hängt eine Krone.",
+   "hinweis": "над ло́жей – над + Instrumental."
+  },
+  {
+   "id": "podlokotnik",
+   "ru": "подлоко́тник",
+   "de": "die Armlehne",
+   "genus": "m",
+   "satz": "Ру́ка лежи́т на подлоко́тнике.",
+   "satz_de": "Die Hand liegt auf der Armlehne.",
+   "hinweis": "Von ло́коть (Ellbogen): „unter dem Ellbogen“."
+  },
+  {
+   "id": "kapeldiner",
+   "ru": "капельди́нер",
+   "de": "der Platzanweiser",
+   "genus": "m",
+   "satz": "Капельди́нер пока́зывает ме́сто.",
+   "satz_de": "Der Platzanweiser zeigt den Platz.",
+   "hinweis": "ме́сто – Akkusativ, denn was zeigt er? Sächlich: wie Nominativ."
+  },
+  {
+   "id": "zritel",
+   "ru": "зри́тель",
+   "de": "der Zuschauer",
+   "genus": "m",
+   "satz": "Зри́тель ждёт нача́ла.",
+   "satz_de": "Der Zuschauer wartet auf den Beginn.",
+   "hinweis": "ждать + Genitiv bei etwas Unbestimmtem: нача́ла."
+  }
+ ],
+ "raum": {
+  "ansicht": {
+   "vykhod": {
+    "x": 3.4,
+    "z": -1.4,
+    "auf": {
+     "x": 0.045,
+     "y": 2.45,
+     "z": -1.4
+    }
+   },
+   "stsena": {
+    "x": 7.5,
+    "z": -1.4,
+    "auf": {
+     "x": 7.5,
+     "y": 2.6,
+     "z": -13.0
+    }
+   },
+   "zanaves": {
+    "x": 7.5,
+    "z": -0.9,
+    "auf": {
+     "x": 7.5,
+     "y": 3.4,
+     "z": -13.0
+    }
+   },
+   "lozha": {
+    "x": 7.5,
+    "z": -3.0,
+    "auf": {
+     "x": 0.5,
+     "y": 3.0,
+     "z": -7.5
+    }
+   }
+  },
+  "helligkeit": 1.4,
+  "start": {
+   "x": 7.5,
+   "z": -1.4,
+   "dreh": 0,
+   "neig": 0.05
+  },
+  "boden": "parket",
+  "grenzen": [
+   0.4,
+   -10.6,
+   14.6,
+   -0.4
+  ],
+  "hindernisse": [
+   [
+    2.0,
+    -10.2,
+    6.45,
+    -2.95
+   ],
+   [
+    8.55,
+    -10.2,
+    13.0,
+    -2.95
+   ]
+  ],
+  "orte": [
+   {
+    "x": 7.5,
+    "z": -1.4,
+    "dreh": 0,
+    "neig": 0.05,
+    "ru": "Весь зал",
+    "de": "ganzer Saal"
+   },
+   {
+    "x": 7.5,
+    "z": -6.0,
+    "dreh": 0,
+    "neig": 0.24,
+    "ru": "Сце́на",
+    "de": "Bühne"
+   },
+   {
+    "x": 7.5,
+    "z": -10.55,
+    "dreh": 0,
+    "neig": -0.5,
+    "ru": "Орке́стр",
+    "de": "Orchestergraben"
+   },
+   {
+    "x": 7.5,
+    "z": -2.3,
+    "dreh": 0,
+    "neig": -0.3,
+    "ru": "Ряды́",
+    "de": "die Reihen"
+   },
+   {
+    "x": 7.5,
+    "z": -7.5,
+    "dreh": 3.141592653589793,
+    "neig": 0.2,
+    "ru": "Ца́рская ло́жа",
+    "de": "Zarenloge"
+   },
+   {
+    "x": 10.6,
+    "z": -10.55,
+    "dreh": 1.5707963267948966,
+    "neig": 0.3,
+    "ru": "Ло́жи",
+    "de": "die Logen"
+   }
+  ],
+  "figuren": {
+   "dirizher": {
+    "name": "Маэ́стро",
+    "stimme": "maennlich",
+    "haar": "#9a958e",
+    "oben": "#17171c",
+    "hose": "#17171c",
+    "x": 7.5,
+    "z": -11.55,
+    "ry": 3.141592653589793,
+    "arme": "vor",
+    "gross": 0.9
+   },
+   "kapeldiner": {
+    "name": "Ни́на Петро́вна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a8580",
+    "oben": "#6e0a16",
+    "hose": "#23232a",
+    "x": 6.75,
+    "z": -4.6,
+    "ry": 0.3
+   },
+   "zritel": {
+    "name": "Па́вел",
+    "stimme": "maennlich",
+    "haar": "#4a3424",
+    "oben": "#2c3e55",
+    "hose": "#23262d",
+    "x": 9.93,
+    "z": -6.1,
+    "ry": 3.141592653589793,
+    "sitzt": true
+   },
+   "anna": {
+    "name": "А́нна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#c9a35a",
+    "oben": "#2f6a62",
+    "hose": "#2a2a30",
+    "x": 7.3,
+    "z": -1.5,
+    "ry": 3.141592653589793,
+    "weg": true
+   },
+   "lena": {
+    "name": "Ле́на",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#3a2418",
+    "oben": "#b86a7a",
+    "hose": "#23232a",
+    "x": 7.9,
+    "z": -1.6,
+    "ry": 3.141592653589793,
+    "weg": true
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "mesto",
+   "ru": "Где на́ше ме́сто?",
+   "de": "Wo ist unser Platz?",
+   "zeichen": "🎟️",
+   "thema": "Reihe, Platz, Ordnungszahlen: в пя́том ряду́",
+   "szenen": [
+    {
+     "ru": "А́нна и Ле́на вхо́дят в зри́тельный зал.",
+     "de": "Anna und Lena betreten den Zuschauerraum.",
+     "ort": {
+      "x": 7.5,
+      "z": -1.4,
+      "dreh": 0,
+      "neig": -0.1
+     },
+     "figuren": {
+      "anna": {
+       "x": 7.15,
+       "z": -3.5,
+       "ry": 0,
+       "weg": false
+      },
+      "lena": {
+       "x": 7.95,
+       "z": -3.6,
+       "ry": 0,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Капельди́нер смо́трит на биле́ты.",
+     "de": "Die Platzanweiserin schaut auf die Karten.",
+     "blick": "kapeldiner"
+    },
+    {
+     "ru": "Ваш ряд пя́тый, ме́ста тре́тье и четвёртое.",
+     "de": "Ihre Reihe ist die fünfte, die Plätze drei und vier.",
+     "wer": "kapeldiner",
+     "blick": "ryad"
+    },
+    {
+     "ru": "Иди́те пря́мо по прохо́ду.",
+     "de": "Gehen Sie geradeaus durch den Gang.",
+     "wer": "kapeldiner",
+     "blick": "kovyor"
+    },
+    {
+     "ru": "Ме́сто тре́тье — вот оно́!",
+     "de": "Platz drei – da ist er!",
+     "wer": "anna",
+     "blick": "mesto",
+     "figuren": {
+      "anna": {
+       "x": 7.5,
+       "z": -5.5,
+       "ry": 1.9,
+       "weg": false
+      },
+      "lena": {
+       "x": 8.35,
+       "z": -6.0,
+       "ry": 1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Извини́те, вы сиди́те на моём ме́сте.",
+     "de": "Entschuldigung, Sie sitzen auf meinem Platz.",
+     "wer": "lena",
+     "ort": {
+      "x": 7.55,
+      "z": -4.1,
+      "dreh": -0.8,
+      "neig": -0.22
+     }
+    },
+    {
+     "ru": "Ой, прости́те! Я перепу́тал ряд.",
+     "de": "Oh, Verzeihung! Ich habe die Reihe verwechselt.",
+     "wer": "zritel",
+     "ort": {
+      "x": 7.55,
+      "z": -4.1,
+      "dreh": -0.8,
+      "neig": -0.22
+     }
+    },
+    {
+     "ru": "Ничего́ стра́шного.",
+     "de": "Nicht schlimm.",
+     "wer": "lena",
+     "ort": {
+      "x": 7.55,
+      "z": -4.1,
+      "dreh": -0.8,
+      "neig": -0.22
+     }
+    },
+    {
+     "ru": "Отсю́да хорошо́ ви́дно сце́ну?",
+     "de": "Sieht man von hier die Bühne gut?",
+     "wer": "anna",
+     "blick": "stsena"
+    },
+    {
+     "ru": "Да, а бино́кль всё равно́ пригоди́тся.",
+     "de": "Ja, aber das Opernglas wird trotzdem nützlich sein.",
+     "wer": "lena",
+     "blick": "binokl"
+    },
+    {
+     "ru": "Лю́стра га́снет, и зал замолка́ет.",
+     "de": "Der Kronleuchter erlischt, und der Saal verstummt.",
+     "blick": "lyustra"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "В како́м ряду́ сидя́т А́нна и Ле́на?",
+     "de": "In welcher Reihe sitzen Anna und Lena?",
+     "richtig": {
+      "ru": "В пя́том.",
+      "de": "In der fünften."
+     },
+     "falsch": [
+      {
+       "ru": "В тре́тьем.",
+       "de": "In der dritten.",
+       "hinweis": "Drei ist die Nummer eines Platzes, nicht der Reihe."
+      },
+      {
+       "ru": "В пе́рвом.",
+       "de": "In der ersten.",
+       "hinweis": "Lies den dritten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Кто сиди́т на ме́сте Ле́ны?",
+     "de": "Wer sitzt auf Lenas Platz?",
+     "richtig": {
+      "ru": "Зри́тель.",
+      "de": "Ein Zuschauer."
+     },
+     "falsch": [
+      {
+       "ru": "Капельди́нер.",
+       "de": "Die Platzanweiserin.",
+       "hinweis": "Sie steht am Eingang und zeigt den Weg."
+      },
+      {
+       "ru": "Дирижёр.",
+       "de": "Der Dirigent.",
+       "hinweis": "Der Dirigent steht vorne im Graben."
+      }
+     ]
+    },
+    {
+     "ru": "Что пригоди́тся в за́ле?",
+     "de": "Was wird im Saal nützlich sein?",
+     "richtig": {
+      "ru": "Бино́кль.",
+      "de": "Das Opernglas."
+     },
+     "falsch": [
+      {
+       "ru": "Зонт.",
+       "de": "Der Schirm.",
+       "hinweis": "Im Saal regnet es nicht."
+      },
+      {
+       "ru": "Фона́рик.",
+       "de": "Die Taschenlampe.",
+       "hinweis": "Davon ist nicht die Rede."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    6,
+    9,
+    11
+   ]
+  },
+  {
+   "id": "provalilos",
+   "ru": "«Лебеди́ное о́зеро» провали́лось",
+   "de": "„Schwanensee“ fiel durch",
+   "zeichen": "🦢",
+   "thema": "Warum ein berühmtes Ballett zuerst kein Erfolg war",
+   "szenen": [
+    {
+     "ru": "Ле́на у́чится танцева́ть.",
+     "de": "Lena lernt tanzen.",
+     "ort": {
+      "x": 7.5,
+      "z": -6.2,
+      "dreh": 0,
+      "neig": -0.08
+     },
+     "figuren": {
+      "lena": {
+       "x": 7.1,
+       "z": -8.6,
+       "ry": 0,
+       "weg": false
+      },
+      "anna": {
+       "x": 7.95,
+       "z": -8.4,
+       "ry": 0,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Ты зна́ешь, где впервы́е пока́зывали «Лебеди́ное о́зеро»?",
+     "de": "Weißt du, wo man „Schwanensee“ zum ersten Mal gezeigt hat?",
+     "wer": "anna"
+    },
+    {
+     "ru": "Здесь, в Большо́м теа́тре, в ты́сяча восемьсо́т се́мьдесят седьмо́м году́.",
+     "de": "Hier, im Bolschoi-Theater, im Jahr 1877.",
+     "wer": "lena",
+     "blick": "stsena"
+    },
+    {
+     "ru": "Му́зыку написа́л Чайко́вский.",
+     "de": "Die Musik hat Tschaikowski geschrieben.",
+     "wer": "lena",
+     "blick": "orkestr"
+    },
+    {
+     "ru": "Наве́рное, все бы́ли в восто́рге?",
+     "de": "Wahrscheinlich waren alle begeistert?",
+     "wer": "anna"
+    },
+    {
+     "ru": "Нет! Премье́ра провали́лась.",
+     "de": "Nein! Die Premiere fiel durch.",
+     "wer": "lena"
+    },
+    {
+     "ru": "Пу́блике спекта́кль не понра́вился.",
+     "de": "Dem Publikum gefiel die Vorstellung nicht.",
+     "wer": "lena",
+     "blick": "kreslo"
+    },
+    {
+     "ru": "Успе́х пришёл по́зже, в Петербу́рге, в ты́сяча восемьсо́т девяно́сто пя́том году́.",
+     "de": "Der Erfolg kam später, in Petersburg, im Jahr 1895.",
+     "wer": "lena"
+    },
+    {
+     "ru": "А Чайко́вский?",
+     "de": "Und Tschaikowski?",
+     "wer": "anna"
+    },
+    {
+     "ru": "Он не дожи́л: он у́мер в девяно́сто тре́тьем.",
+     "de": "Er hat es nicht erlebt: Er starb 1893.",
+     "wer": "lena"
+    },
+    {
+     "ru": "Жаль. Сего́дня э́то са́мый изве́стный бале́т.",
+     "de": "Schade. Heute ist es das bekannteste Ballett.",
+     "wer": "anna",
+     "blick": "zanaves"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Где была́ премье́ра «Лебеди́ного о́зера»?",
+     "de": "Wo war die Premiere von „Schwanensee“?",
+     "richtig": {
+      "ru": "В Большо́м теа́тре.",
+      "de": "Im Bolschoi-Theater."
+     },
+     "falsch": [
+      {
+       "ru": "В Петербу́рге.",
+       "de": "In Petersburg.",
+       "hinweis": "Dort kam erst später der Erfolg."
+      },
+      {
+       "ru": "В Пари́же.",
+       "de": "In Paris.",
+       "hinweis": "Paris kommt in diesem Gespräch nicht vor."
+      }
+     ]
+    },
+    {
+     "ru": "Как прошла́ премье́ра?",
+     "de": "Wie verlief die Premiere?",
+     "richtig": {
+      "ru": "Она́ провали́лась.",
+      "de": "Sie fiel durch."
+     },
+     "falsch": [
+      {
+       "ru": "Все бы́ли в восто́рге.",
+       "de": "Alle waren begeistert.",
+       "hinweis": "Das vermutet Anna nur, Lena widerspricht."
+      },
+      {
+       "ru": "Её отмени́ли.",
+       "de": "Man sagte sie ab.",
+       "hinweis": "Sie hat stattgefunden."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ пришёл успе́х?",
+     "de": "Wann kam der Erfolg?",
+     "richtig": {
+      "ru": "В ты́сяча восемьсо́т девяно́сто пя́том году́.",
+      "de": "Im Jahr 1895."
+     },
+     "falsch": [
+      {
+       "ru": "В ты́сяча восемьсо́т се́мьдесят седьмо́м году́.",
+       "de": "Im Jahr 1877.",
+       "hinweis": "Das ist das Jahr der Premiere."
+      },
+      {
+       "ru": "При жи́зни Чайко́вского.",
+       "de": "Zu Tschaikowskis Lebzeiten.",
+       "hinweis": "Er starb 1893, vorher."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    3,
+    6,
+    8,
+    10
+   ]
+  },
+  {
+   "id": "proba",
+   "ru": "Пе́рвая репети́ция Ле́ны",
+   "de": "Lenas erste Probe",
+   "zeichen": "🩰",
+   "thema": "Auf der Bühne: Befehle und Körper – ле́вая нога́, пра́вая рука́",
+   "szenen": [
+    {
+     "ru": "Сего́дня у Ле́ны пе́рвая репети́ция на большо́й сце́не.",
+     "de": "Heute hat Lena die erste Probe auf der großen Bühne.",
+     "ort": {
+      "x": 7.5,
+      "z": -7.7,
+      "dreh": 0,
+      "neig": 0.16
+     },
+     "figuren": {
+      "lena": {
+       "x": 7.5,
+       "z": -12.45,
+       "ry": 0,
+       "podest": 1.3,
+       "weg": false
+      },
+      "anna": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Она́ о́чень волну́ется.",
+     "de": "Sie ist sehr aufgeregt.",
+     "ort": {
+      "x": 7.5,
+      "z": -7.7,
+      "dreh": 0,
+      "neig": 0.16
+     }
+    },
+    {
+     "ru": "Дирижёр смо́трит на неё из орке́стра.",
+     "de": "Der Dirigent schaut aus dem Orchester zu ihr.",
+     "blick": "dirizher",
+     "ort": 2
+    },
+    {
+     "ru": "Не бо́йся! Начнём с са́мого нача́ла.",
+     "de": "Hab keine Angst! Wir fangen ganz von vorne an.",
+     "wer": "dirizher"
+    },
+    {
+     "ru": "Подними́ пра́вую ру́ку и встань на носки́.",
+     "de": "Heb den rechten Arm und stell dich auf die Zehenspitzen.",
+     "wer": "dirizher",
+     "ort": {
+      "x": 7.5,
+      "z": -7.7,
+      "dreh": 0,
+      "neig": 0.16
+     }
+    },
+    {
+     "ru": "Я стара́юсь, но нога́ дрожи́т.",
+     "de": "Ich gebe mir Mühe, aber das Bein zittert.",
+     "wer": "lena",
+     "ort": {
+      "x": 7.5,
+      "z": -7.7,
+      "dreh": 0,
+      "neig": 0.16
+     }
+    },
+    {
+     "ru": "Э́то норма́льно. Слу́шай му́зыку.",
+     "de": "Das ist normal. Hör auf die Musik.",
+     "wer": "dirizher",
+     "blick": "orkestr"
+    },
+    {
+     "ru": "Звучи́т а́рфа, и Ле́на начина́ет танцева́ть.",
+     "de": "Die Harfe erklingt, und Lena beginnt zu tanzen.",
+     "blick": "arfa",
+     "ort": 2
+    },
+    {
+     "ru": "Она́ кру́жится всё быстре́е.",
+     "de": "Sie dreht sich immer schneller.",
+     "ort": {
+      "x": 7.5,
+      "z": -7.7,
+      "dreh": 0,
+      "neig": 0.16
+     }
+    },
+    {
+     "ru": "Молоде́ц! Для пе́рвого ра́за о́чень хорошо́.",
+     "de": "Gut gemacht! Für das erste Mal sehr gut.",
+     "wer": "dirizher",
+     "ort": 2
+    },
+    {
+     "ru": "По́сле репети́ции Ле́не несу́т буке́т.",
+     "de": "Nach der Probe bringt man Lena einen Strauß.",
+     "blick": "buket",
+     "ort": {
+      "x": 7.5,
+      "z": -7.7,
+      "dreh": 0,
+      "neig": 0.16
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Почему́ Ле́на волну́ется?",
+     "de": "Warum ist Lena aufgeregt?",
+     "richtig": {
+      "ru": "У неё пе́рвая репети́ция на большо́й сце́не.",
+      "de": "Sie hat ihre erste Probe auf der großen Bühne."
+     },
+     "falsch": [
+      {
+       "ru": "Она́ опозда́ла.",
+       "de": "Sie ist zu spät gekommen.",
+       "hinweis": "Davon steht nichts da."
+      },
+      {
+       "ru": "Она́ забы́ла но́ты.",
+       "de": "Sie hat die Noten vergessen.",
+       "hinweis": "Lena tanzt, sie spielt nicht."
+      }
+     ]
+    },
+    {
+     "ru": "Что дрожи́т у Ле́ны?",
+     "de": "Was zittert bei Lena?",
+     "richtig": {
+      "ru": "Нога́.",
+      "de": "Das Bein."
+     },
+     "falsch": [
+      {
+       "ru": "Рука́.",
+       "de": "Der Arm.",
+       "hinweis": "Den Arm soll sie heben; zittern tut etwas anderes."
+      },
+      {
+       "ru": "Го́лос.",
+       "de": "Die Stimme.",
+       "hinweis": "Lena sagt, was zittert: нога́."
+      }
+     ]
+    },
+    {
+     "ru": "Что она́ получа́ет по́сле репети́ции?",
+     "de": "Was bekommt sie nach der Probe?",
+     "richtig": {
+      "ru": "Буке́т.",
+      "de": "Einen Strauß."
+     },
+     "falsch": [
+      {
+       "ru": "Бино́кль.",
+       "de": "Ein Opernglas.",
+       "hinweis": "Das gehört ins Publikum."
+      },
+      {
+       "ru": "Биле́т.",
+       "de": "Eine Karte.",
+       "hinweis": "Lies den letzten Satz."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    5,
+    8,
+    11
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-zanaves": {
+    "ru": "за́навес",
+    "de": "der Vorhang"
+   },
+   "ziel-u-kreslo": {
+    "ru": "кре́сло",
+    "de": "der Theatersessel"
+   },
+   "ziel-u-ryad": {
+    "ru": "ряд",
+    "de": "die Reihe"
+   },
+   "ziel-u-mesto": {
+    "ru": "ме́сто",
+    "de": "der Platz"
+   },
+   "ziel-u-lozha": {
+    "ru": "ло́жа",
+    "de": "die Loge"
+   },
+   "ziel-u-lyustra": {
+    "ru": "лю́стра",
+    "de": "der Kronleuchter"
+   },
+   "ziel-u-dirizher": {
+    "ru": "дирижёр",
+    "de": "der Dirigent"
+   },
+   "ziel-u-skripka": {
+    "ru": "скри́пка",
+    "de": "die Geige"
+   },
+   "ziel-u-violonchel": {
+    "ru": "виолонче́ль",
+    "de": "das Cello"
+   },
+   "ziel-u-arfa": {
+    "ru": "а́рфа",
+    "de": "die Harfe"
+   },
+   "ziel-u-binokl": {
+    "ru": "бино́кль",
+    "de": "das Opernglas"
+   },
+   "ziel-u-programmka": {
+    "ru": "програ́ммка",
+    "de": "das Programmheft"
+   },
+   "ziel-u-buket": {
+    "ru": "буке́т",
+    "de": "der Blumenstrauß"
+   },
+   "ziel-u-dver": {
+    "ru": "дверь",
+    "de": "die Tür"
+   },
+   "ziel-u-tsarskaya_lozha": {
+    "ru": "ца́рская ло́жа",
+    "de": "die Zarenloge"
+   },
+   "ziel-u-plafon": {
+    "ru": "плафо́н",
+    "de": "das Deckengemälde"
+   },
+   "ziel-u-lambreken": {
+    "ru": "ламбреке́н",
+    "de": "der obere Vorhangschmuck"
+   },
+   "ziel-u-pult": {
+    "ru": "дирижёрский пульт",
+    "de": "das Dirigentenpult"
+   },
+   "ziel-u-noty": {
+    "ru": "но́ты",
+    "de": "die Noten"
+   },
+   "ziel-u-bra": {
+    "ru": "бра",
+    "de": "die Wandleuchte"
+   },
+   "ziel-u-kontrabas": {
+    "ru": "контраба́с",
+    "de": "der Kontrabass"
+   },
+   "ziel-u-vykhod": {
+    "ru": "табли́чка «Вы́ход»",
+    "de": "das Ausgangsschild"
+   },
+   "ziel-u-stul": {
+    "ru": "стул",
+    "de": "der Stuhl"
+   }
+  },
+  "zadaniya": {
+   "titel": "Vor der Vorstellung",
+   "text": "Die Platzanweiserin Nina Petrowna braucht Hilfe. Hör zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "bolshoi_zal01",
+     "ru": "Покажи́те мне ва́ше ме́сто.",
+     "de": "Zeigen Sie mir Ihren Platz.",
+     "ziel": "ziel-u-mesto",
+     "hinweis": "Das goldene Schildchen an der Rückenlehne.",
+     "falsch": {
+      "ziel-u-ryad": "Das ist die Tafel mit der Reihennummer."
+     },
+     "danach": {
+      "ru": "Пя́тый ряд. Пра́вильно!",
+      "de": "Fünfte Reihe. Richtig!"
+     }
+    },
+    {
+     "id": "bolshoi_zal02",
+     "ru": "Найди́те но́мер ря́да.",
+     "de": "Finden Sie die Nummer der Reihe.",
+     "ziel": "ziel-u-ryad",
+     "hinweis": "Die Tafeln am Gang, an den Reihenenden.",
+     "falsch": {
+      "ziel-u-mesto": "Das ist das Schildchen am Sitz."
+     },
+     "danach": {
+      "ru": "Э́то ваш ряд.",
+      "de": "Das ist Ihre Reihe."
+     }
+    },
+    {
+     "id": "bolshoi_zal03",
+     "ru": "Сади́тесь в кре́сло.",
+     "de": "Setzen Sie sich in den Sessel.",
+     "ziel": "ziel-u-kreslo",
+     "hinweis": "Die roten Sitze im Parterre.",
+     "falsch": {
+      "ziel-u-stul": "Das ist ein Stuhl, kein Sessel."
+     },
+     "danach": {
+      "ru": "Удо́бно? Прекра́сно.",
+      "de": "Bequem? Wunderbar."
+     }
+    },
+    {
+     "id": "bolshoi_zal04",
+     "ru": "Посмотри́те на за́навес.",
+     "de": "Schauen Sie auf den Vorhang.",
+     "ziel": "ziel-u-zanaves",
+     "hinweis": "Der große rote Stoff vor der Bühne.",
+     "falsch": {
+      "ziel-u-lambreken": "Das ist nur der Schmuck oben."
+     },
+     "danach": {
+      "ru": "Он ско́ро подни́мется.",
+      "de": "Er geht gleich hoch."
+     }
+    },
+    {
+     "id": "bolshoi_zal05",
+     "ru": "Где дирижёр? Покажи́те его́!",
+     "de": "Wo ist der Dirigent? Zeigen Sie ihn!",
+     "ziel": "ziel-u-dirizher",
+     "hinweis": "Ganz vorne im Graben, mit dem Rücken zu Ihnen.",
+     "falsch": {
+      "ziel-u-pult": "Das ist sein Pult."
+     },
+     "danach": {
+      "ru": "Ти́ше, он начина́ет.",
+      "de": "Leise, er beginnt."
+     }
+    },
+    {
+     "id": "bolshoi_zal06",
+     "ru": "Возьми́те бино́кль.",
+     "de": "Nehmen Sie das Opernglas.",
+     "ziel": "ziel-u-binokl",
+     "hinweis": "Es liegt auf einem Sitz im rechten Block.",
+     "falsch": {
+      "ziel-u-programmka": "Das ist das Programmheft."
+     },
+     "danach": {
+      "ru": "Тепе́рь всё ви́дно!",
+      "de": "Jetzt sieht man alles!"
+     }
+    },
+    {
+     "id": "bolshoi_zal07",
+     "ru": "Прочита́йте програ́ммку.",
+     "de": "Lesen Sie das Programmheft.",
+     "ziel": "ziel-u-programmka",
+     "hinweis": "Es liegt auf einem Sitz im linken Block.",
+     "falsch": {
+      "ziel-u-noty": "Das sind Noten für die Musiker."
+     },
+     "danach": {
+      "ru": "Сего́дня «Лебеди́ное о́зеро».",
+      "de": "Heute ist „Schwanensee“."
+     }
+    },
+    {
+     "id": "bolshoi_zal08",
+     "ru": "Где скри́пка?",
+     "de": "Wo ist die Geige?",
+     "ziel": "ziel-u-skripka",
+     "hinweis": "Unten im Orchestergraben.",
+     "falsch": {
+      "ziel-u-violonchel": "Das ist das Cello, es ist größer.",
+      "ziel-u-kontrabas": "Das ist der Kontrabass."
+     },
+     "danach": {
+      "ru": "Скри́пки уже́ настра́ивают.",
+      "de": "Die Geigen werden schon gestimmt."
+     }
+    },
+    {
+     "id": "bolshoi_zal09",
+     "ru": "Найди́те а́рфу.",
+     "de": "Finden Sie die Harfe.",
+     "ziel": "ziel-u-arfa",
+     "hinweis": "Ganz links im Graben, golden.",
+     "falsch": {
+      "ziel-u-skripka": "Das ist die Geige."
+     },
+     "danach": {
+      "ru": "Како́й краси́вый звук!",
+      "de": "Was für ein schöner Klang!"
+     }
+    },
+    {
+     "id": "bolshoi_zal10",
+     "ru": "Посмотри́те наве́рх: где лю́стра?",
+     "de": "Schauen Sie nach oben: Wo ist der Kronleuchter?",
+     "ziel": "ziel-u-lyustra",
+     "hinweis": "Mitten unter der Decke.",
+     "falsch": {
+      "ziel-u-bra": "Das sind Wandleuchten.",
+      "ziel-u-plafon": "Das ist das Deckengemälde."
+     },
+     "danach": {
+      "ru": "Она́ сейча́с пога́снет.",
+      "de": "Er erlischt gleich."
+     }
+    },
+    {
+     "id": "bolshoi_zal11",
+     "ru": "Покажи́те ца́рскую ло́жу.",
+     "de": "Zeigen Sie die Zarenloge.",
+     "ziel": "ziel-u-tsarskaya_lozha",
+     "hinweis": "Hinten in der Mitte, der Bühne gegenüber.",
+     "falsch": {
+      "ziel-u-lozha": "Das ist eine gewöhnliche Loge an der Seite."
+     },
+     "danach": {
+      "ru": "Там сидя́т почётные го́сти.",
+      "de": "Dort sitzen Ehrengäste."
+     }
+    },
+    {
+     "id": "bolshoi_zal12",
+     "ru": "Положи́те цветы́ к сце́не.",
+     "de": "Legen Sie die Blumen an die Bühne.",
+     "ziel": "ziel-u-buket",
+     "hinweis": "Der Strauß auf der Vorbühne.",
+     "danach": {
+      "ru": "Арти́сты бу́дут ра́ды.",
+      "de": "Die Künstler werden sich freuen."
+     }
+    },
+    {
+     "id": "bolshoi_zal13",
+     "ru": "Где вы́ход?",
+     "de": "Wo ist der Ausgang?",
+     "ziel": "ziel-u-vykhod",
+     "hinweis": "Die grünen Schilder über den Türen.",
+     "falsch": {
+      "ziel-u-dver": "Das ist die Tür selbst; gefragt ist das Schild."
+     },
+     "danach": {
+      "ru": "В антра́кте туда́ иду́т все.",
+      "de": "In der Pause gehen alle dorthin."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "ryad",
+   "titel": "Reihe und Platz",
+   "zeichen": "🎟️",
+   "art": "luecke",
+   "runde": 8,
+   "regel": "<p><b>Wo sitzt man?</b> <b>в</b> + Präpositiv: в пе́рвом, тре́тьем, пя́том <b>ряду́</b> (bei ряд betont auf -у́); <b>на</b> пя́том <b>ме́сте</b>; <b>в ло́же</b>, <b>на балко́не</b>.</p><p><b>Wohin?</b> Akkusativ: в пя́тый ряд, на тре́тье ме́сто, в ло́жу.</p>",
+   "aufgaben": [
+    {
+     "text": "Мы сиди́м в … ряду́.",
+     "de": "Wir sitzen in der fünften Reihe.",
+     "richtig": {
+      "text": "пя́том",
+      "erkl": "Präpositiv (wo?): пя́тый → в пя́том.",
+      "de": "Wir sitzen in der fünften Reihe."
+     },
+     "falsch": [
+      {
+       "text": "пя́тый",
+       "de": "der fünfte",
+       "hinweis": "Das ist der Nominativ. Nach в (wo?) steht der Präpositiv."
+      },
+      {
+       "text": "пя́тую",
+       "de": "die fünfte",
+       "hinweis": "ряд ist männlich, und gefragt ist „wo?“."
+      }
+     ],
+     "blick": "ryad"
+    },
+    {
+     "text": "Ва́ше ме́сто в … ряду́.",
+     "de": "Ihr Platz ist in der ersten Reihe.",
+     "richtig": {
+      "text": "пе́рвом",
+      "erkl": "Präpositiv: пе́рвый → в пе́рвом.",
+      "de": "Ihr Platz ist in der ersten Reihe."
+     },
+     "falsch": [
+      {
+       "text": "пе́рвое",
+       "de": "das erste",
+       "hinweis": "пе́рвое gehört zu einem sächlichen Wort; ряд ist männlich."
+      },
+      {
+       "text": "одно́м",
+       "de": "in einem",
+       "hinweis": "одно́м heißt „in einem“; gesucht ist die Ordnungszahl."
+      }
+     ]
+    },
+    {
+     "text": "Я сажу́сь на … ме́сто.",
+     "de": "Ich setze mich auf den dritten Platz.",
+     "richtig": {
+      "text": "тре́тье",
+      "erkl": "Wohin? Akkusativ sächlich: тре́тье ме́сто.",
+      "de": "Ich setze mich auf den dritten Platz."
+     },
+     "falsch": [
+      {
+       "text": "тре́тьем",
+       "de": "auf dem dritten",
+       "hinweis": "Präpositiv wäre „wo?“; hier: wohin?"
+      },
+      {
+       "text": "тре́тий",
+       "de": "der dritte",
+       "hinweis": "ме́сто ist sächlich, nicht männlich."
+      }
+     ],
+     "blick": "mesto"
+    },
+    {
+     "text": "Она́ сиди́т на … ме́сте.",
+     "de": "Sie sitzt auf dem vierten Platz.",
+     "richtig": {
+      "text": "четвёртом",
+      "erkl": "Wo? Präpositiv: четвёртое → на четвёртом.",
+      "de": "Sie sitzt auf dem vierten Platz."
+     },
+     "falsch": [
+      {
+       "text": "четвёртое",
+       "de": "den vierten",
+       "hinweis": "Das wäre „wohin?“; sie sitzt schon."
+      },
+      {
+       "text": "четы́ре",
+       "de": "vier",
+       "hinweis": "четы́ре ist die Zahl; gesucht ist „der vierte“."
+      }
+     ]
+    },
+    {
+     "text": "У них биле́ты в ….",
+     "de": "Sie haben Karten für die Loge.",
+     "richtig": {
+      "text": "ло́жу",
+      "erkl": "в + Akkusativ: Karten „in“ die Loge. ло́жа → ло́жу.",
+      "de": "Sie haben Karten für die Loge."
+     },
+     "falsch": [
+      {
+       "text": "ло́же",
+       "de": "in der Loge",
+       "hinweis": "в ло́же sagt man, wo jemand sitzt."
+      },
+      {
+       "text": "ло́жа",
+       "de": "die Loge",
+       "hinweis": "Nach в braucht man einen Fall: Akkusativ."
+      }
+     ],
+     "blick": "lozha"
+    },
+    {
+     "text": "Ле́на стои́т на ….",
+     "de": "Lena steht auf der Bühne.",
+     "richtig": {
+      "text": "сце́не",
+      "erkl": "Wo? на + Präpositiv: на сце́не.",
+      "de": "Lena steht auf der Bühne."
+     },
+     "falsch": [
+      {
+       "text": "сце́ну",
+       "de": "auf die Bühne (wohin)",
+       "hinweis": "Akkusativ wäre „wohin?“; sie steht schon dort."
+      },
+      {
+       "text": "сце́ны",
+       "de": "der Bühne",
+       "hinweis": "Das ist der Genitiv."
+      }
+     ],
+     "blick": "stsena"
+    },
+    {
+     "text": "Орке́стр сиди́т пе́ред ….",
+     "de": "Das Orchester sitzt vor der Bühne.",
+     "richtig": {
+      "text": "сце́ной",
+      "erkl": "пе́ред + Instrumental: сце́ной.",
+      "de": "Das Orchester sitzt vor der Bühne."
+     },
+     "falsch": [
+      {
+       "text": "сце́ну",
+       "de": "die Bühne (Akk.)",
+       "hinweis": "пе́ред verlangt den Instrumental."
+      },
+      {
+       "text": "сце́не",
+       "de": "auf der Bühne",
+       "hinweis": "на сце́не wäre „auf“; пе́ред heißt „vor“."
+      }
+     ],
+     "blick": "orkestr"
+    },
+    {
+     "text": "В … ряду́ пло́хо ви́дно.",
+     "de": "In der letzten Reihe sieht man schlecht.",
+     "richtig": {
+      "text": "после́днем",
+      "erkl": "Präpositiv: после́дний → в после́днем (weiche Endung -ем).",
+      "de": "In der letzten Reihe sieht man schlecht."
+     },
+     "falsch": [
+      {
+       "text": "после́дним",
+       "de": "mit dem letzten",
+       "hinweis": "Das ist der Instrumental."
+      },
+      {
+       "text": "после́дний",
+       "de": "der letzte",
+       "hinweis": "Nominativ passt nach в (wo?) nicht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mnenie",
+   "titel": "Wie hat es dir gefallen?",
+   "zeichen": "💬",
+   "art": "bauen",
+   "runde": 6,
+   "regel": "<p><b>Gefallen:</b> Wem gefällt es? <b>Dativ</b> + <b>понра́вился / понра́вилась / понра́вилось</b>. Die Form richtet sich nach dem, was gefällt: спекта́кль понра́вил<b>ся</b>, му́зыка понра́вила<b>сь</b>.</p>",
+   "aufgaben": [
+    {
+     "ru": "Мне о́чень понра́вился спекта́кль.",
+     "de": "Die Vorstellung hat mir sehr gefallen.",
+     "dazu": [
+      "понра́вилась"
+     ],
+     "auch": [
+      "Спекта́кль мне о́чень понра́вился."
+     ],
+     "erkl": "спекта́кль ist männlich: понра́вился. Wem? мне (Dativ)."
+    },
+    {
+     "ru": "Ле́не понра́вилась му́зыка.",
+     "de": "Lena hat die Musik gefallen.",
+     "dazu": [
+      "Ле́на"
+     ],
+     "auch": [
+      "Му́зыка понра́вилась Ле́не."
+     ],
+     "erkl": "му́зыка ist weiblich: понра́вилась. Wem? Ле́не (Dativ)."
+    },
+    {
+     "ru": "Нам не понра́вился коне́ц.",
+     "de": "Uns hat das Ende nicht gefallen.",
+     "dazu": [
+      "Мы"
+     ],
+     "erkl": "нам – Dativ von мы; коне́ц ist männlich."
+    },
+    {
+     "ru": "По-мо́ему, дирижёр великоле́пный.",
+     "de": "Meiner Meinung nach ist der Dirigent großartig.",
+     "dazu": [
+      "великоле́пно"
+     ],
+     "erkl": "по-мо́ему = meiner Meinung nach; das Adjektiv passt zu дирижёр."
+    },
+    {
+     "ru": "Како́е краси́вое пла́тье у балери́ны!",
+     "de": "Was für ein schönes Kleid die Ballerina hat!",
+     "dazu": [
+      "краси́вая"
+     ],
+     "erkl": "пла́тье ist sächlich: како́е краси́вое."
+    },
+    {
+     "ru": "Я хочу́ посмотре́ть э́тот бале́т ещё раз.",
+     "de": "Ich will dieses Ballett noch einmal sehen.",
+     "dazu": [
+      "э́та"
+     ],
+     "erkl": "бале́т – Akkusativ, unbelebt wie Nominativ: э́тот."
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Wörter im Saal",
+   "zeichen": "🎻",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Die Wörter rund um den Saal. Tippe links ein russisches und rechts das passende deutsche Wort an.</p>",
+   "aufgaben": [
+    {
+     "titel": "Im Saal",
+     "paare": [
+      [
+       "ряд",
+       "die Reihe"
+      ],
+      [
+       "ме́сто",
+       "der Platz"
+      ],
+      [
+       "ло́жа",
+       "die Loge"
+      ],
+      [
+       "я́рус",
+       "der Rang"
+      ],
+      [
+       "парте́р",
+       "das Parterre"
+      ]
+     ]
+    },
+    {
+     "titel": "Orchester",
+     "paare": [
+      [
+       "скри́пка",
+       "die Geige"
+      ],
+      [
+       "а́рфа",
+       "die Harfe"
+      ],
+      [
+       "бараба́н",
+       "die Trommel"
+      ],
+      [
+       "труба́",
+       "die Trompete"
+      ],
+      [
+       "дирижёр",
+       "der Dirigent"
+      ]
+     ]
+    },
+    {
+     "titel": "Auf der Bühne",
+     "paare": [
+      [
+       "за́навес",
+       "der Vorhang"
+      ],
+      [
+       "бале́т",
+       "das Ballett"
+      ],
+      [
+       "декора́ция",
+       "das Bühnenbild"
+      ],
+      [
+       "антра́кт",
+       "die Pause"
+      ],
+      [
+       "репети́ция",
+       "die Probe"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "kino": {
+  "art": "teatr",
+  "titel": "Спекта́кль",
+  "titel_de": "Die Aufführung",
+  "text": "Der Vorhang geht auf: Die Stücke des Bolschoi, gemalt auf der Bühne. Wähle eins und schau zu.",
+  "filme": [
+   {
+    "id": "ozero",
+    "jahr": "1877",
+    "ru": "Лебеди́ное о́зеро",
+    "de": "Schwanensee",
+    "farbe": "#1d3a66",
+    "musik": "klang/ozero.ogg",
+    "szenen": [
+     {
+      "id": "prazdnik",
+      "ru": "У при́нца Зи́гфрида день рожде́ния.",
+      "de": "Prinz Siegfried hat Geburtstag.",
+      "teile": [
+       {
+        "ru": "У при́нца Зи́гфрида",
+        "de": "Prinz Siegfried hat",
+        "erkl": "у + Genitiv = „bei …“, also „jemand hat“: принц → при́нца, Зи́гфрид → Зи́гфрида"
+       },
+       {
+        "ru": "день рожде́ния",
+        "de": "Geburtstag",
+        "erkl": "wörtlich „Tag der Geburt“: рожде́ния ist Genitiv von рожде́ние"
+       }
+      ],
+      "info": "Das Ballett beginnt mit einem Fest im Park. Die Handlung ist hier vereinfacht."
+     },
+     {
+      "id": "mat",
+      "ru": "За́втра ты вы́берешь неве́сту!",
+      "de": "Morgen wählst du eine Braut!",
+      "wer": {
+       "ru": "Короле́ва",
+       "de": "Königin"
+      },
+      "stimme": "weiblich",
+      "teile": [
+       {
+        "ru": "За́втра",
+        "de": "morgen",
+        "erkl": "Zeitangabe"
+       },
+       {
+        "ru": "ты вы́берешь",
+        "de": "du wählst aus",
+        "erkl": "Zukunft des vollendeten Verbs вы́брать, 2. Person"
+       },
+       {
+        "ru": "неве́сту",
+        "de": "eine Braut",
+        "erkl": "Akkusativ, denn wen wählt er? Endung -а → -у"
+       }
+      ]
+     },
+     {
+      "id": "lebedi",
+      "ru": "Но́чью принц ви́дит в не́бе бе́лых лебеде́й.",
+      "de": "Nachts sieht der Prinz weiße Schwäne am Himmel.",
+      "teile": [
+       {
+        "ru": "Но́чью",
+        "de": "nachts",
+        "erkl": "Instrumental von ночь als Zeitangabe"
+       },
+       {
+        "ru": "принц ви́дит",
+        "de": "der Prinz sieht",
+        "erkl": "ви́деть, 3. Person Einzahl"
+       },
+       {
+        "ru": "в не́бе",
+        "de": "am Himmel",
+        "erkl": "Präpositiv, denn wo?: не́бо → в не́бе"
+       },
+       {
+        "ru": "бе́лых лебеде́й",
+        "de": "weiße Schwäne",
+        "erkl": "Genitiv = Akkusativ bei Lebewesen in der Mehrzahl: ле́бедь → лебеде́й, бе́лый → бе́лых"
+       }
+      ]
+     },
+     {
+      "id": "ozero",
+      "ru": "Он идёт за ни́ми к лесно́му о́зеру.",
+      "de": "Er folgt ihnen zum See im Wald.",
+      "teile": [
+       {
+        "ru": "Он идёт",
+        "de": "er geht",
+        "erkl": "идти́, 3. Person"
+       },
+       {
+        "ru": "за ни́ми",
+        "de": "ihnen nach",
+        "erkl": "за + Instrumental, denn man folgt „hinter“ jemandem: они́ → ни́ми"
+       },
+       {
+        "ru": "к лесно́му о́зеру",
+        "de": "zum Waldsee",
+        "erkl": "к + Dativ, denn wohin (zu etwas hin)?: лесно́е о́зеро → лесно́му о́зеру"
+       }
+      ]
+     },
+     {
+      "id": "odetta",
+      "ru": "Одна́ лебёдка превраща́ется в де́вушку.",
+      "de": "Eine Schwänin verwandelt sich in ein Mädchen.",
+      "teile": [
+       {
+        "ru": "Одна́ лебёдка",
+        "de": "eine Schwänin",
+        "erkl": "Nominativ, weiblich: darum одна́"
+       },
+       {
+        "ru": "превраща́ется",
+        "de": "verwandelt sich",
+        "erkl": "mit -ся: an sich selbst"
+       },
+       {
+        "ru": "в де́вушку",
+        "de": "in ein Mädchen",
+        "erkl": "в + Akkusativ, denn wozu (wohin) wird sie?: де́вушка → де́вушку"
+       }
+      ],
+      "info": "Üblich heißt der Schwan ле́бедь (männlich); für ein weibliches Tier sagt man auch лебёдка."
+     },
+     {
+      "id": "zaklyatye",
+      "ru": "Злой колду́н заколдова́л меня́. Но́чью я де́вушка, а днём — ле́бедь.",
+      "de": "Ein böser Zauberer hat mich verwunschen. Nachts bin ich ein Mädchen und tagsüber ein Schwan.",
+      "wer": {
+       "ru": "Оде́тта",
+       "de": "Odette"
+      },
+      "stimme": "weiblich",
+      "bild": "odetta",
+      "teile": [
+       {
+        "ru": "Злой колду́н",
+        "de": "ein böser Zauberer",
+        "erkl": "Nominativ: Er ist der Täter"
+       },
+       {
+        "ru": "заколдова́л меня́",
+        "de": "hat mich verwunschen",
+        "erkl": "Vergangenheit; меня́ ist Akkusativ von я (wen?)"
+       },
+       {
+        "ru": "Но́чью",
+        "de": "nachts",
+        "erkl": "Instrumental als Zeitangabe"
+       },
+       {
+        "ru": "я де́вушка",
+        "de": "bin ich ein Mädchen",
+        "erkl": "in der Gegenwart steht kein „bin“"
+       },
+       {
+        "ru": "а днём",
+        "de": "und tagsüber",
+        "erkl": "а stellt gegenüber; днём ist Instrumental von день"
+       },
+       {
+        "ru": "ле́бедь",
+        "de": "ein Schwan",
+        "erkl": "männlich, auch wenn ein Mädchen gemeint ist"
+       }
+      ]
+     },
+     {
+      "id": "klyatva",
+      "ru": "Я бу́ду люби́ть то́лько тебя́!",
+      "de": "Ich werde nur dich lieben!",
+      "wer": {
+       "ru": "Зи́гфрид",
+       "de": "Siegfried"
+      },
+      "stimme": "maennlich",
+      "teile": [
+       {
+        "ru": "Я бу́ду люби́ть",
+        "de": "ich werde lieben",
+        "erkl": "zusammengesetzte Zukunft: бу́ду + unvollendetes Verb"
+       },
+       {
+        "ru": "то́лько тебя́",
+        "de": "nur dich",
+        "erkl": "тебя́ ist Akkusativ von ты (wen?)"
+       }
+      ]
+     },
+     {
+      "id": "bal",
+      "ru": "На балу́ колду́н приво́дит дочь. Она́ в чёрном, но похо́жа на Оде́тту.",
+      "de": "Auf dem Ball bringt der Zauberer seine Tochter. Sie ist in Schwarz, aber sie sieht aus wie Odette.",
+      "teile": [
+       {
+        "ru": "На балу́",
+        "de": "auf dem Ball",
+        "erkl": "wo?: на + Lokativ, bei бал betont auf -у́"
+       },
+       {
+        "ru": "колду́н приво́дит",
+        "de": "der Zauberer bringt mit",
+        "erkl": "приводи́ть = jemanden zu Fuß herbringen"
+       },
+       {
+        "ru": "дочь",
+        "de": "seine Tochter",
+        "erkl": "Akkusativ, denn wen?; bei дочь gleich dem Nominativ"
+       },
+       {
+        "ru": "Она́",
+        "de": "sie",
+        "erkl": "Nominativ"
+       },
+       {
+        "ru": "в чёрном",
+        "de": "in Schwarz",
+        "erkl": "в + Präpositiv, denn worin (gekleidet)?: чёрное → чёрном"
+       },
+       {
+        "ru": "но",
+        "de": "aber",
+        "erkl": "Gegensatz"
+       },
+       {
+        "ru": "похо́жа на Оде́тту",
+        "de": "sieht Odette ähnlich",
+        "erkl": "похо́жий на + Akkusativ: Оде́тта → Оде́тту"
+       }
+      ]
+     },
+     {
+      "id": "obman",
+      "ru": "Принц кляне́тся ей в любви́. А в окне́ пла́чет настоя́щая Оде́тта.",
+      "de": "Der Prinz schwört ihr Liebe. Und am Fenster weint die echte Odette.",
+      "teile": [
+       {
+        "ru": "Принц кляне́тся ей",
+        "de": "der Prinz schwört ihr",
+        "erkl": "кля́сться + Dativ (wem?): она́ → ей"
+       },
+       {
+        "ru": "в любви́",
+        "de": "Liebe",
+        "erkl": "в + Präpositiv nach кля́сться: любо́вь → в любви́"
+       },
+       {
+        "ru": "А в окне́",
+        "de": "und am Fenster",
+        "erkl": "wo?: окно́ → в окне́"
+       },
+       {
+        "ru": "пла́чет",
+        "de": "weint",
+        "erkl": "пла́кать, к → ч"
+       },
+       {
+        "ru": "настоя́щая Оде́тта",
+        "de": "die echte Odette",
+        "erkl": "Nominativ, weiblich: -ая"
+       }
+      ]
+     },
+     {
+      "id": "prosti",
+      "ru": "Зи́гфрид бежи́т к о́зеру и про́сит проще́ния.",
+      "de": "Siegfried läuft zum See und bittet um Verzeihung.",
+      "teile": [
+       {
+        "ru": "Зи́гфрид бежи́т",
+        "de": "Siegfried läuft",
+        "erkl": "бежа́ть = rennen, in eine Richtung"
+       },
+       {
+        "ru": "к о́зеру",
+        "de": "zum See",
+        "erkl": "к + Dativ, denn wohin (zu etwas hin)?"
+       },
+       {
+        "ru": "и про́сит проще́ния",
+        "de": "und bittet um Verzeihung",
+        "erkl": "проси́ть + Genitiv für etwas Abstraktes: проще́ние → проще́ния"
+       }
+      ]
+     },
+     {
+      "id": "final",
+      "ru": "Фина́л в ра́зных теа́трах ра́зный. У нас любо́вь побежда́ет колдуна́.",
+      "de": "Das Ende ist in verschiedenen Theatern verschieden. Bei uns besiegt die Liebe den Zauberer.",
+      "teile": [
+       {
+        "ru": "Фина́л",
+        "de": "das Ende",
+        "erkl": "Nominativ"
+       },
+       {
+        "ru": "в ра́зных теа́трах",
+        "de": "in verschiedenen Theatern",
+        "erkl": "wo?: Präpositiv Mehrzahl auf -ах, Adjektiv -ых"
+       },
+       {
+        "ru": "ра́зный",
+        "de": "ist verschieden",
+        "erkl": "passt zu фина́л (männlich)"
+       },
+       {
+        "ru": "У нас",
+        "de": "bei uns",
+        "erkl": "у + Genitiv: мы → нас"
+       },
+       {
+        "ru": "любо́вь побежда́ет",
+        "de": "die Liebe besiegt",
+        "erkl": "любо́вь ist weiblich und hier Subjekt"
+       },
+       {
+        "ru": "колдуна́",
+        "de": "den Zauberer",
+        "erkl": "Akkusativ = Genitiv bei männlichen Lebewesen: колду́н → колдуна́"
+       }
+      ],
+      "info": "Am Bolschoi fiel „Schwanensee“ 1877 bei der Uraufführung durch; berühmt wurde das Ballett 1895 in Sankt Petersburg."
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Что у при́нца сего́дня?",
+      "de": "Was hat der Prinz heute?",
+      "richtig": {
+       "text": "День рожде́ния.",
+       "de": "Geburtstag."
+      },
+      "falsch": [
+       {
+        "text": "Экза́мен.",
+        "de": "Eine Prüfung.",
+        "hinweis": "Davon wird nicht erzählt. Am Anfang feiern alle."
+       },
+       {
+        "text": "Сва́дьба.",
+        "de": "Eine Hochzeit.",
+        "hinweis": "Heiraten soll er erst noch: Morgen wählt er eine Braut."
+       }
+      ]
+     },
+     {
+      "text": "Когда́ Оде́тта быва́ет де́вушкой?",
+      "de": "Wann ist Odette ein Mädchen?",
+      "richtig": {
+       "text": "Но́чью.",
+       "de": "Nachts."
+      },
+      "falsch": [
+       {
+        "text": "Днём.",
+        "de": "Tagsüber.",
+        "hinweis": "Tagsüber ist sie ein Schwan."
+       },
+       {
+        "text": "То́лько на балу́.",
+        "de": "Nur auf dem Ball.",
+        "hinweis": "Auf dem Ball ist die Tochter des Zauberers, nicht Odette."
+       }
+      ]
+     },
+     {
+      "text": "Кто приво́дит на бал де́вушку в чёрном?",
+      "de": "Wer bringt das Mädchen in Schwarz auf den Ball?",
+      "richtig": {
+       "text": "Злой колду́н.",
+       "de": "Der böse Zauberer."
+      },
+      "falsch": [
+       {
+        "text": "Короле́ва.",
+        "de": "Die Königin.",
+        "hinweis": "Die Königin verlangt nur, dass er eine Braut wählt."
+       },
+       {
+        "text": "Оде́тта.",
+        "de": "Odette.",
+        "hinweis": "Odette steht am Fenster und weint."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "nuss",
+    "jahr": "1892",
+    "ru": "Щелку́нчик",
+    "de": "Der Nussknacker",
+    "farbe": "#3d1f4e",
+    "musik": "klang/nuss.ogg",
+    "szenen": [
+     {
+      "id": "elka",
+      "ru": "Наступи́л кану́н Рождества́.",
+      "de": "Der Heiligabend ist gekommen.",
+      "teile": [
+       {
+        "ru": "Наступи́л",
+        "de": "ist gekommen",
+        "erkl": "наступи́ть: eine Zeit beginnt; Vergangenheit, männlich"
+       },
+       {
+        "ru": "кану́н",
+        "de": "der Vorabend",
+        "erkl": "Nominativ: Er ist es, der „kommt“"
+       },
+       {
+        "ru": "Рождества́",
+        "de": "von Weihnachten",
+        "erkl": "Genitiv, denn der Vorabend wovon?: Рождество́ → Рождества́"
+       }
+      ],
+      "info": "Nach E. T. A. Hoffmann; das Mädchen heißt je nach Fassung Мари́ oder Ма́ша. In Russland gehört das Ballett zu Neujahr."
+     },
+     {
+      "id": "podarok",
+      "ru": "Кре́стный да́рит Ма́ше щелку́нчика.",
+      "de": "Der Patenonkel schenkt Mascha einen Nussknacker.",
+      "teile": [
+       {
+        "ru": "Кре́стный",
+        "de": "der Patenonkel",
+        "erkl": "Nominativ: Er handelt"
+       },
+       {
+        "ru": "да́рит",
+        "de": "schenkt",
+        "erkl": "дари́ть, 3. Person Einzahl"
+       },
+       {
+        "ru": "Ма́ше",
+        "de": "Mascha",
+        "erkl": "Dativ, denn wem?: Ма́ша → Ма́ше"
+       },
+       {
+        "ru": "щелку́нчика",
+        "de": "einen Nussknacker",
+        "erkl": "Akkusativ = Genitiv: Er zählt wie ein Lebewesen"
+       }
+      ]
+     },
+     {
+      "id": "brat",
+      "ru": "Брат лома́ет игру́шку, и де́вочка пла́чет.",
+      "de": "Der Bruder macht das Spielzeug kaputt, und das Mädchen weint.",
+      "teile": [
+       {
+        "ru": "Брат лома́ет",
+        "de": "der Bruder macht kaputt",
+        "erkl": "лома́ть, 3. Person"
+       },
+       {
+        "ru": "игру́шку",
+        "de": "das Spielzeug",
+        "erkl": "Akkusativ, denn was?: -а → -у"
+       },
+       {
+        "ru": "и де́вочка пла́чет",
+        "de": "und das Mädchen weint",
+        "erkl": "пла́кать: к → ч"
+       }
+      ]
+     },
+     {
+      "id": "noch",
+      "ru": "Уже́ по́лночь, а мне не спи́тся.",
+      "de": "Es ist schon Mitternacht, und ich kann nicht schlafen.",
+      "wer": {
+       "ru": "Ма́ша",
+       "de": "Mascha"
+      },
+      "stimme": "weiblich",
+      "teile": [
+       {
+        "ru": "Уже́ по́лночь",
+        "de": "es ist schon Mitternacht",
+        "erkl": "ohne „ist“ in der Gegenwart"
+       },
+       {
+        "ru": "а мне не спи́тся",
+        "de": "und ich kann nicht schlafen",
+        "erkl": "unpersönlich: мне (Dativ) не спи́тся – „mir schläft es sich nicht“"
+       }
+      ]
+     },
+     {
+      "id": "myshi",
+      "ru": "Из всех угло́в выхо́дят мы́ши во главе́ с мыши́ным королём.",
+      "de": "Aus allen Ecken kommen Mäuse, angeführt vom Mäusekönig.",
+      "teile": [
+       {
+        "ru": "Из всех угло́в",
+        "de": "aus allen Ecken",
+        "erkl": "из + Genitiv Mehrzahl: уго́л → угло́в"
+       },
+       {
+        "ru": "выхо́дят мы́ши",
+        "de": "kommen Mäuse hervor",
+        "erkl": "Mäuse sind das Subjekt: Nominativ Mehrzahl"
+       },
+       {
+        "ru": "во главе́ с мыши́ным королём",
+        "de": "angeführt vom Mäusekönig",
+        "erkl": "feste Wendung во главе́ с + Instrumental: коро́ль → королём"
+       }
+      ]
+     },
+     {
+      "id": "boy",
+      "ru": "Щелку́нчик ожива́ет и ведёт солда́тиков в бой.",
+      "de": "Der Nussknacker wird lebendig und führt die Zinnsoldaten in den Kampf.",
+      "teile": [
+       {
+        "ru": "Щелку́нчик ожива́ет",
+        "de": "der Nussknacker wird lebendig",
+        "erkl": "ожива́ть – lebendig werden"
+       },
+       {
+        "ru": "и ведёт солда́тиков",
+        "de": "und führt die Soldaten",
+        "erkl": "Akkusativ = Genitiv, weil sie jetzt leben"
+       },
+       {
+        "ru": "в бой",
+        "de": "in den Kampf",
+        "erkl": "в + Akkusativ, denn wohin?"
+       }
+      ]
+     },
+     {
+      "id": "tufelka",
+      "ru": "Ма́ша броса́ет ту́фельку в мыши́ного короля́.",
+      "de": "Mascha wirft ihr Schühchen nach dem Mäusekönig.",
+      "teile": [
+       {
+        "ru": "Ма́ша броса́ет",
+        "de": "Mascha wirft",
+        "erkl": "броса́ть, 3. Person"
+       },
+       {
+        "ru": "ту́фельку",
+        "de": "das Schühchen",
+        "erkl": "Akkusativ, denn was wirft sie?"
+       },
+       {
+        "ru": "в мыши́ного короля́",
+        "de": "nach dem Mäusekönig",
+        "erkl": "в + Akkusativ (Ziel); Lebewesen: Akkusativ = Genitiv"
+       }
+      ]
+     },
+     {
+      "id": "prints",
+      "ru": "Щелку́нчик превраща́ется в прекра́сного при́нца.",
+      "de": "Der Nussknacker verwandelt sich in einen schönen Prinzen.",
+      "teile": [
+       {
+        "ru": "Щелку́нчик превраща́ется",
+        "de": "der Nussknacker verwandelt sich",
+        "erkl": "-ся: an sich selbst"
+       },
+       {
+        "ru": "в прекра́сного при́нца",
+        "de": "in einen schönen Prinzen",
+        "erkl": "в + Akkusativ; Person: Akkusativ = Genitiv"
+       }
+      ]
+     },
+     {
+      "id": "sneg",
+      "ru": "Они́ летя́т сквозь засне́женный лес.",
+      "de": "Sie fliegen durch den verschneiten Wald.",
+      "teile": [
+       {
+        "ru": "Они́ летя́т",
+        "de": "sie fliegen",
+        "erkl": "лете́ть, 3. Person Mehrzahl"
+       },
+       {
+        "ru": "сквозь засне́женный лес",
+        "de": "durch den verschneiten Wald",
+        "erkl": "сквозь + Akkusativ; unbelebt: wie Nominativ"
+       }
+      ]
+     },
+     {
+      "id": "slasti",
+      "ru": "В ца́рстве сла́достей танцу́ет фе́я Драже́.",
+      "de": "Im Reich der Süßigkeiten tanzt die Zuckerfee.",
+      "teile": [
+       {
+        "ru": "В ца́рстве сла́достей",
+        "de": "im Reich der Süßigkeiten",
+        "erkl": "в + Präpositiv (wo?); сла́достей: Genitiv Mehrzahl"
+       },
+       {
+        "ru": "танцу́ет фе́я Драже́",
+        "de": "tanzt die Fee Dragée",
+        "erkl": "фе́я ist Subjekt; Драже́ ist unveränderlich"
+       }
+      ]
+     },
+     {
+      "id": "utro",
+      "ru": "У́тром Ма́ша просыпа́ется под ёлкой со щелку́нчиком в рука́х.",
+      "de": "Am Morgen wacht Mascha unter dem Tannenbaum auf, den Nussknacker in den Händen.",
+      "teile": [
+       {
+        "ru": "У́тром",
+        "de": "am Morgen",
+        "erkl": "Instrumental als Zeitangabe"
+       },
+       {
+        "ru": "Ма́ша просыпа́ется",
+        "de": "Mascha wacht auf",
+        "erkl": "просыпа́ться"
+       },
+       {
+        "ru": "под ёлкой",
+        "de": "unter dem Tannenbaum",
+        "erkl": "под + Instrumental bei „wo?“"
+       },
+       {
+        "ru": "со щелку́нчиком",
+        "de": "mit dem Nussknacker",
+        "erkl": "с/со + Instrumental"
+       },
+       {
+        "ru": "в рука́х",
+        "de": "in den Händen",
+        "erkl": "Präpositiv Mehrzahl"
+       }
+      ]
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Кто да́рит Ма́ше щелку́нчика?",
+      "de": "Wer schenkt Mascha den Nussknacker?",
+      "richtig": {
+       "text": "Кре́стный.",
+       "de": "Der Patenonkel."
+      },
+      "falsch": [
+       {
+        "text": "Брат.",
+        "de": "Der Bruder.",
+        "hinweis": "Der Bruder macht ihn kaputt."
+       },
+       {
+        "text": "Мыши́ный коро́ль.",
+        "de": "Der Mäusekönig.",
+        "hinweis": "Er ist der Feind."
+       }
+      ]
+     },
+     {
+      "text": "Что Ма́ша броса́ет в короля́?",
+      "de": "Was wirft Mascha nach dem König?",
+      "richtig": {
+       "text": "Ту́фельку.",
+       "de": "Ein Schühchen."
+      },
+      "falsch": [
+       {
+        "text": "Оре́х.",
+        "de": "Eine Nuss.",
+        "hinweis": "Lies den Satz mit броса́ет."
+       },
+       {
+        "text": "Поду́шку.",
+        "de": "Ein Kissen.",
+        "hinweis": "Es war ein Schuh."
+       }
+      ]
+     },
+     {
+      "text": "Где танцу́ет фе́я Драже́?",
+      "de": "Wo tanzt die Zuckerfee?",
+      "richtig": {
+       "text": "В ца́рстве сла́достей.",
+       "de": "Im Reich der Süßigkeiten."
+      },
+      "falsch": [
+       {
+        "text": "В засне́женном лесу́.",
+        "de": "Im verschneiten Wald.",
+        "hinweis": "Dort fliegen sie nur hindurch."
+       },
+       {
+        "text": "Под ёлкой.",
+        "de": "Unter dem Tannenbaum.",
+        "hinweis": "Dort wacht Mascha am Ende auf."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "boris",
+    "jahr": "1874",
+    "ru": "Бори́с Годуно́в",
+    "de": "Boris Godunow",
+    "farbe": "#5e1a14",
+    "musik": "klang/boris.ogg",
+    "szenen": [
+     {
+      "id": "narod",
+      "ru": "Наро́д стои́т на пло́щади и про́сит Бори́са стать царём.",
+      "de": "Das Volk steht auf dem Platz und bittet Boris, Zar zu werden.",
+      "teile": [
+       {
+        "ru": "Наро́д стои́т",
+        "de": "das Volk steht",
+        "erkl": "наро́д ist Einzahl"
+       },
+       {
+        "ru": "на пло́щади",
+        "de": "auf dem Platz",
+        "erkl": "wo?: на + Präpositiv: пло́щадь → на пло́щади"
+       },
+       {
+        "ru": "и про́сит Бори́са",
+        "de": "und bittet Boris",
+        "erkl": "проси́ть + Akkusativ (Person) = Genitiv"
+       },
+       {
+        "ru": "стать царём",
+        "de": "Zar zu werden",
+        "erkl": "стать + Instrumental: царь → царём"
+       }
+      ]
+     },
+     {
+      "id": "koronatsiya",
+      "ru": "Под звон колоколо́в Бори́са венча́ют на ца́рство.",
+      "de": "Unter Glockengeläut wird Boris zum Zaren gekrönt.",
+      "teile": [
+       {
+        "ru": "Под звон колоколо́в",
+        "de": "unter Glockengeläut",
+        "erkl": "под + Akkusativ: begleitet von; колоколо́в: Genitiv Mehrzahl"
+       },
+       {
+        "ru": "Бори́са венча́ют на ца́рство",
+        "de": "man krönt Boris zum Zaren",
+        "erkl": "unbestimmt „sie“; венча́ть на ца́рство = krönen"
+       }
+      ]
+     },
+     {
+      "id": "toska",
+      "ru": "Душа́ скорби́т, и мне стра́шно.",
+      "de": "Die Seele trauert, und mir ist bange.",
+      "wer": {
+       "ru": "Бори́с",
+       "de": "Boris"
+      },
+      "stimme": "maennlich",
+      "teile": [
+       {
+        "ru": "Душа́ скорби́т",
+        "de": "die Seele trauert",
+        "erkl": "скорбе́ть: ein gehobenes Wort"
+       },
+       {
+        "ru": "и мне стра́шно",
+        "de": "und mir ist bange",
+        "erkl": "мне (Dativ) + стра́шно: unpersönlich"
+       }
+      ]
+     },
+     {
+      "id": "pimen",
+      "ru": "В ти́хой ке́лье ста́рый мона́х Пи́мен пи́шет ле́топись.",
+      "de": "In seiner stillen Zelle schreibt der alte Mönch Pimen eine Chronik.",
+      "teile": [
+       {
+        "ru": "В ти́хой ке́лье",
+        "de": "in der stillen Zelle",
+        "erkl": "wo?: в + Präpositiv"
+       },
+       {
+        "ru": "ста́рый мона́х Пи́мен",
+        "de": "der alte Mönch Pimen",
+        "erkl": "Nominativ: Er schreibt"
+       },
+       {
+        "ru": "пи́шет ле́топись",
+        "de": "schreibt eine Chronik",
+        "erkl": "ле́топись ist weiblich; Akkusativ gleich Nominativ"
+       }
+      ]
+     },
+     {
+      "id": "sluh",
+      "ru": "Говоря́т, что царе́вича Дми́трия уби́ли по прика́зу Бори́са.",
+      "de": "Man sagt, der Zarensohn Dmitri sei auf Befehl Boris' getötet worden.",
+      "wer": {
+       "ru": "Пи́мен",
+       "de": "Pimen"
+      },
+      "stimme": "maennlich",
+      "teile": [
+       {
+        "ru": "Говоря́т, что",
+        "de": "man sagt, dass",
+        "erkl": "Gerücht, kein Beweis"
+       },
+       {
+        "ru": "царе́вича Дми́трия уби́ли",
+        "de": "man hat den Zarensohn Dmitri getötet",
+        "erkl": "Akkusativ = Genitiv; unbestimmte 3. Person"
+       },
+       {
+        "ru": "по прика́зу Бори́са",
+        "de": "auf Befehl Boris'",
+        "erkl": "по + Dativ: прика́з → прика́зу; Бори́са: Genitiv"
+       }
+      ],
+      "info": "Ob Boris Godunow den Tod des Zarensohns (1591) befohlen hat, ist historisch nicht bewiesen. Puschkin und Mussorgski folgen der Überlieferung."
+     },
+     {
+      "id": "samozvanets",
+      "ru": "Молодо́й мона́х Григо́рий бежи́т в Литву́ и называ́ет себя́ Дми́трием.",
+      "de": "Der junge Mönch Grigori flieht nach Litauen und nennt sich Dmitri.",
+      "teile": [
+       {
+        "ru": "Молодо́й мона́х Григо́рий",
+        "de": "der junge Mönch Grigori",
+        "erkl": "Nominativ"
+       },
+       {
+        "ru": "бежи́т в Литву́",
+        "de": "flieht nach Litauen",
+        "erkl": "wohin?: в + Akkusativ"
+       },
+       {
+        "ru": "и называ́ет себя́ Дми́трием",
+        "de": "und nennt sich Dmitri",
+        "erkl": "называ́ть кого́ (себя́) кем (Instrumental)"
+       }
+      ]
+     },
+     {
+      "id": "sovest",
+      "ru": "Мне ка́жется, я ви́жу окрова́вленного ма́льчика!",
+      "de": "Mir ist, als sähe ich ein blutüberströmtes Kind!",
+      "wer": {
+       "ru": "Бори́с",
+       "de": "Boris"
+      },
+      "stimme": "maennlich",
+      "teile": [
+       {
+        "ru": "Мне ка́жется",
+        "de": "mir scheint",
+        "erkl": "unpersönlich mit Dativ"
+       },
+       {
+        "ru": "я ви́жу",
+        "de": "ich sehe",
+        "erkl": "ви́деть: д → ж"
+       },
+       {
+        "ru": "окрова́вленного ма́льчика",
+        "de": "den blutigen Knaben",
+        "erkl": "Lebewesen: Akkusativ = Genitiv"
+       }
+      ]
+     },
+     {
+      "id": "yurodivyy",
+      "ru": "Нельзя́ моли́ться за царя́ И́рода!",
+      "de": "Für den Zaren Herodes darf man nicht beten!",
+      "wer": {
+       "ru": "Юро́дивый",
+       "de": "Gottesnarr"
+      },
+      "stimme": "maennlich",
+      "teile": [
+       {
+        "ru": "Нельзя́ моли́ться",
+        "de": "man darf nicht beten",
+        "erkl": "нельзя́ + Infinitiv"
+       },
+       {
+        "ru": "за царя́ И́рода",
+        "de": "für den Zaren Herodes",
+        "erkl": "за + Akkusativ: für; der Narr vergleicht Boris mit dem Kindermörder Herodes"
+       }
+      ]
+     },
+     {
+      "id": "smert",
+      "ru": "Бори́с проща́ется с сы́ном и умира́ет.",
+      "de": "Boris nimmt Abschied von seinem Sohn und stirbt.",
+      "teile": [
+       {
+        "ru": "Бори́с проща́ется с сы́ном",
+        "de": "Boris verabschiedet sich vom Sohn",
+        "erkl": "проща́ться с + Instrumental"
+       },
+       {
+        "ru": "и умира́ет",
+        "de": "und stirbt",
+        "erkl": "умира́ть"
+       }
+      ]
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Кем стано́вится Бори́с?",
+      "de": "Was wird Boris?",
+      "richtig": {
+       "text": "Царём.",
+       "de": "Zar."
+      },
+      "falsch": [
+       {
+        "text": "Мона́хом.",
+        "de": "Mönch.",
+        "hinweis": "Mönche sind Pimen und Grigori."
+       },
+       {
+        "text": "Патриа́рхом.",
+        "de": "Patriarch.",
+        "hinweis": "Er wird auf den Thron gekrönt."
+       }
+      ]
+     },
+     {
+      "text": "Кто пи́шет ле́топись?",
+      "de": "Wer schreibt die Chronik?",
+      "richtig": {
+       "text": "Пи́мен.",
+       "de": "Pimen."
+      },
+      "falsch": [
+       {
+        "text": "Григо́рий.",
+        "de": "Grigori.",
+        "hinweis": "Grigori flieht."
+       },
+       {
+        "text": "Юро́дивый.",
+        "de": "Der Gottesnarr.",
+        "hinweis": "Er spricht auf dem Platz die Wahrheit aus."
+       }
+      ]
+     },
+     {
+      "text": "Кем называ́ет себя́ Григо́рий?",
+      "de": "Als wen gibt sich Grigori aus?",
+      "richtig": {
+       "text": "Дми́трием.",
+       "de": "Als Dmitri."
+      },
+      "falsch": [
+       {
+        "text": "Бори́сом.",
+        "de": "Als Boris.",
+        "hinweis": "Boris ist der Zar."
+       },
+       {
+        "text": "Пи́меном.",
+        "de": "Als Pimen.",
+        "hinweis": "Pimen ist der alte Mönch."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "kartinki",
+    "jahr": "1874",
+    "ru": "Карти́нки с вы́ставки",
+    "de": "Bilder einer Ausstellung",
+    "farbe": "#24463a",
+    "musik": "klang/kartinki.ogg",
+    "szenen": [
+     {
+      "id": "pamyat",
+      "ru": "Му́соргский написа́л э́ту му́зыку в па́мять о дру́ге.",
+      "de": "Mussorgski schrieb diese Musik im Gedenken an einen Freund.",
+      "teile": [
+       {
+        "ru": "Му́соргский написа́л",
+        "de": "Mussorgski schrieb",
+        "erkl": "vollendete Vergangenheit"
+       },
+       {
+        "ru": "э́ту му́зыку",
+        "de": "diese Musik",
+        "erkl": "Akkusativ: -а → -у"
+       },
+       {
+        "ru": "в па́мять о дру́ге",
+        "de": "zum Gedenken an den Freund",
+        "erkl": "в па́мять о + Präpositiv: друг → о дру́ге"
+       }
+      ],
+      "info": "Die Bilder hier sind für diese App gemalt; sie zeigen nicht die Werke Hartmanns, von denen viele verschollen sind."
+     },
+     {
+      "id": "gartman",
+      "ru": "Худо́жник Ви́ктор Га́ртман у́мер, и его́ друзья́ устро́или вы́ставку.",
+      "de": "Der Maler Viktor Hartmann war gestorben, und seine Freunde richteten eine Ausstellung ein.",
+      "teile": [
+       {
+        "ru": "Худо́жник Ви́ктор Га́ртман у́мер",
+        "de": "der Maler Viktor Hartmann starb",
+        "erkl": "умере́ть, Vergangenheit: у́мер"
+       },
+       {
+        "ru": "и его́ друзья́",
+        "de": "und seine Freunde",
+        "erkl": "друг → Mehrzahl друзья́"
+       },
+       {
+        "ru": "устро́или вы́ставку",
+        "de": "veranstalteten eine Ausstellung",
+        "erkl": "Akkusativ: вы́ставка → вы́ставку"
+       }
+      ]
+     },
+     {
+      "id": "progulka",
+      "ru": "Мы хо́дим по за́лу от карти́ны к карти́не: э́то «Прогу́лка».",
+      "de": "Wir gehen durch den Saal von Bild zu Bild: Das ist die „Promenade“.",
+      "teile": [
+       {
+        "ru": "Мы хо́дим по за́лу",
+        "de": "wir gehen im Saal umher",
+        "erkl": "ходи́ть: ohne festes Ziel; по + Dativ"
+       },
+       {
+        "ru": "от карти́ны к карти́не",
+        "de": "von Bild zu Bild",
+        "erkl": "от + Genitiv, к + Dativ"
+       },
+       {
+        "ru": "э́то «Прогу́лка»",
+        "de": "das ist die Promenade",
+        "erkl": "ohne „ist“"
+       }
+      ]
+     },
+     {
+      "id": "gnom",
+      "ru": "Вот гном: он хрома́ет и пры́гает на кри́вых но́жках.",
+      "de": "Da ist der Gnom: Er hinkt und hüpft auf krummen Beinchen.",
+      "teile": [
+       {
+        "ru": "Вот гном",
+        "de": "da ist der Gnom",
+        "erkl": "вот zeigt auf etwas"
+       },
+       {
+        "ru": "он хрома́ет и пры́гает",
+        "de": "er hinkt und springt",
+        "erkl": "zwei Verben, 3. Person"
+       },
+       {
+        "ru": "на кри́вых но́жках",
+        "de": "auf krummen Beinchen",
+        "erkl": "на + Präpositiv Mehrzahl"
+       }
+      ]
+     },
+     {
+      "id": "zamok",
+      "ru": "У ста́рого за́мка трубаду́р поёт гру́стную пе́сню.",
+      "de": "Vor dem alten Schloss singt ein Troubadour ein trauriges Lied.",
+      "teile": [
+       {
+        "ru": "У ста́рого за́мка",
+        "de": "beim alten Schloss",
+        "erkl": "у + Genitiv"
+       },
+       {
+        "ru": "трубаду́р поёт",
+        "de": "ein Troubadour singt",
+        "erkl": "петь → поёт"
+       },
+       {
+        "ru": "гру́стную пе́сню",
+        "de": "ein trauriges Lied",
+        "erkl": "Akkusativ weiblich: -ую, -ю"
+       }
+      ]
+     },
+     {
+      "id": "izba",
+      "ru": "Изба́ на ку́рьих но́жках: в ней живёт Ба́ба-Яга́.",
+      "de": "Die Hütte auf Hühnerbeinen: Darin wohnt die Baba-Jaga.",
+      "teile": [
+       {
+        "ru": "Изба́ на ку́рьих но́жках",
+        "de": "die Hütte auf Hühnerbeinchen",
+        "erkl": "feste Wendung aus dem Märchen; ку́рий → на ку́рьих"
+       },
+       {
+        "ru": "в ней живёт",
+        "de": "darin wohnt",
+        "erkl": "она́ → в ней (Präpositiv)"
+       },
+       {
+        "ru": "Ба́ба-Яга́",
+        "de": "die Hexe Baba-Jaga",
+        "erkl": "Nominativ: Sie ist das Subjekt"
+       }
+      ]
+     },
+     {
+      "id": "stupa",
+      "ru": "Но́чью она́ лети́т в сту́пе и замета́ет след метло́й.",
+      "de": "Nachts fliegt sie im Mörser und verwischt ihre Spur mit dem Besen.",
+      "teile": [
+       {
+        "ru": "Но́чью она́ лети́т",
+        "de": "nachts fliegt sie",
+        "erkl": "Instrumental als Zeit"
+       },
+       {
+        "ru": "в сту́пе",
+        "de": "im Mörser",
+        "erkl": "wo?: в + Präpositiv"
+       },
+       {
+        "ru": "и замета́ет след",
+        "de": "und verwischt die Spur",
+        "erkl": "Akkusativ wie Nominativ"
+       },
+       {
+        "ru": "метло́й",
+        "de": "mit dem Besen",
+        "erkl": "Instrumental, denn womit?"
+       }
+      ]
+     },
+     {
+      "id": "vorota",
+      "ru": "В конце́ открыва́ются Богаты́рские воро́та, и звоня́т колокола́.",
+      "de": "Am Ende öffnet sich das große Heldentor, und die Glocken läuten.",
+      "teile": [
+       {
+        "ru": "В конце́",
+        "de": "am Ende",
+        "erkl": "коне́ц → в конце́"
+       },
+       {
+        "ru": "открыва́ются Богаты́рские воро́та",
+        "de": "öffnet sich das Heldentor",
+        "erkl": "воро́та gibt es nur in der Mehrzahl"
+       },
+       {
+        "ru": "и звоня́т колокола́",
+        "de": "und die Glocken läuten",
+        "erkl": "ко́локол → колокола́"
+       }
+      ]
+     },
+     {
+      "id": "ravel",
+      "ru": "Для орке́стра э́ти пье́сы пото́м перерабо́тал францу́з Мори́с Раве́ль.",
+      "de": "Für Orchester hat diese Stücke später der Franzose Maurice Ravel bearbeitet.",
+      "teile": [
+       {
+        "ru": "Для орке́стра",
+        "de": "für Orchester",
+        "erkl": "для + Genitiv"
+       },
+       {
+        "ru": "э́ти пье́сы",
+        "de": "diese Stücke",
+        "erkl": "Akkusativ Mehrzahl"
+       },
+       {
+        "ru": "пото́м перерабо́тал",
+        "de": "später bearbeitet",
+        "erkl": "vollendet"
+       },
+       {
+        "ru": "францу́з Мори́с Раве́ль",
+        "de": "der Franzose Maurice Ravel",
+        "erkl": "Subjekt steht am Ende, weil es die Neuigkeit ist"
+       }
+      ]
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Почему́ Му́соргский написа́л э́ту му́зыку?",
+      "de": "Warum schrieb Mussorgski diese Musik?",
+      "richtig": {
+       "text": "В па́мять о дру́ге.",
+       "de": "Im Gedenken an einen Freund."
+      },
+      "falsch": [
+       {
+        "text": "Для корона́ции царя́.",
+        "de": "Für eine Krönung.",
+        "hinweis": "Lies den ersten Satz."
+       },
+       {
+        "text": "Для бале́та.",
+        "de": "Für ein Ballett.",
+        "hinweis": "Es ist ein Klavierzyklus."
+       }
+      ]
+     },
+     {
+      "text": "Кто живёт в избе́ на ку́рьих но́жках?",
+      "de": "Wer wohnt in der Hütte auf Hühnerbeinen?",
+      "richtig": {
+       "text": "Ба́ба-Яга́.",
+       "de": "Die Baba-Jaga."
+      },
+      "falsch": [
+       {
+        "text": "Гном.",
+        "de": "Der Gnom.",
+        "hinweis": "Der Gnom ist ein eigenes Bild."
+       },
+       {
+        "text": "Трубаду́р.",
+        "de": "Der Troubadour.",
+        "hinweis": "Er singt am Schloss."
+       }
+      ]
+     },
+     {
+      "text": "Кто перерабо́тал пье́сы для орке́стра?",
+      "de": "Wer hat die Stücke für Orchester bearbeitet?",
+      "richtig": {
+       "text": "Мори́с Раве́ль.",
+       "de": "Maurice Ravel."
+      },
+      "falsch": [
+       {
+        "text": "Ви́ктор Га́ртман.",
+        "de": "Viktor Hartmann.",
+        "hinweis": "Hartmann war der Maler."
+       },
+       {
+        "text": "Пётр Чайко́вский.",
+        "de": "Pjotr Tschaikowski.",
+        "hinweis": "Er schrieb die Ballette."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "zharptitsa",
+    "jahr": "1910",
+    "ru": "Жар-пти́ца",
+    "de": "Der Feuervogel · ohne Musik",
+    "farbe": "#7a2e10",
+    "video": {
+     "id": "LqMWsD5nQhU",
+     "titel": "Strawinsky: Der Feuervogel, Ballettmusik (1910), Andrés Orozco-Estrada",
+     "kanal": "hr-Sinfonieorchester"
+    },
+    "szenen": [
+     {
+      "id": "sad",
+      "ru": "Но́чью Ива́н-царе́вич захо́дит в сад Коще́я.",
+      "de": "Nachts geht Iwan-Zarewitsch in den Garten Koschtschejs.",
+      "teile": [
+       {
+        "ru": "Но́чью",
+        "de": "nachts",
+        "erkl": "Instrumental als Zeitangabe"
+       },
+       {
+        "ru": "Ива́н-царе́вич захо́дит",
+        "de": "Iwan-Zarewitsch geht hinein",
+        "erkl": "заходи́ть: (kurz) hineingehen"
+       },
+       {
+        "ru": "в сад Коще́я",
+        "de": "in den Garten Koschtschejs",
+        "erkl": "в + Akkusativ (wohin?); Коще́я: Genitiv, wessen Garten?"
+       }
+      ],
+      "info": "Ohne Musik: Strawinskys Werk ist noch geschützt (bis Ende 2041). Am Bolschoi läuft der „Feuervogel“ seit 1964."
+     },
+     {
+      "id": "pero",
+      "ru": "Он ло́вит Жар-пти́цу, а она́ про́сит отпусти́ть её.",
+      "de": "Er fängt den Feuervogel, und dieser bittet, ihn freizulassen.",
+      "teile": [
+       {
+        "ru": "Он ло́вит Жар-пти́цу",
+        "de": "er fängt den Feuervogel",
+        "erkl": "Akkusativ, denn wen?: Жар-пти́ца → Жар-пти́цу"
+       },
+       {
+        "ru": "а она́ про́сит",
+        "de": "und er (der Vogel) bittet",
+        "erkl": "пти́ца ist weiblich: она́"
+       },
+       {
+        "ru": "отпусти́ть её",
+        "de": "ihn freizulassen",
+        "erkl": "Infinitiv; её: Akkusativ"
+       }
+      ]
+     },
+     {
+      "id": "dar",
+      "ru": "Возьми́ моё перо́: оно́ тебе́ помо́жет.",
+      "de": "Nimm meine Feder: Sie wird dir helfen.",
+      "wer": {
+       "ru": "Жар-пти́ца",
+       "de": "Feuervogel"
+      },
+      "stimme": "weiblich",
+      "teile": [
+       {
+        "ru": "Возьми́ моё перо́",
+        "de": "nimm meine Feder",
+        "erkl": "Befehlsform von взять; перо́ ist sächlich"
+       },
+       {
+        "ru": "оно́ тебе́ помо́жет",
+        "de": "sie wird dir helfen",
+        "erkl": "помо́чь + Dativ (wem?): тебе́"
+       }
+      ]
+     },
+     {
+      "id": "tsarevny",
+      "ru": "В саду́ танцу́ют заколдо́ванные царе́вны.",
+      "de": "Im Garten tanzen verzauberte Zarentöchter.",
+      "teile": [
+       {
+        "ru": "В саду́",
+        "de": "im Garten",
+        "erkl": "Lokativ auf -у́"
+       },
+       {
+        "ru": "танцу́ют",
+        "de": "tanzen",
+        "erkl": "3. Person Mehrzahl"
+       },
+       {
+        "ru": "заколдо́ванные царе́вны",
+        "de": "verzauberte Zarentöchter",
+        "erkl": "Nominativ Mehrzahl"
+       }
+      ]
+     },
+     {
+      "id": "koshchey",
+      "ru": "Появля́ется злой Коще́й Бессме́ртный со свое́й сви́той.",
+      "de": "Der böse Koschtschej der Unsterbliche erscheint mit seinem Gefolge.",
+      "teile": [
+       {
+        "ru": "Появля́ется",
+        "de": "es erscheint",
+        "erkl": "Verb steht vor dem Subjekt: etwas Neues"
+       },
+       {
+        "ru": "злой Коще́й Бессме́ртный",
+        "de": "der böse Koschtschej der Unsterbliche",
+        "erkl": "Nominativ"
+       },
+       {
+        "ru": "со свое́й сви́той",
+        "de": "mit seinem Gefolge",
+        "erkl": "с + Instrumental; свой = sein eigenes"
+       }
+      ]
+     },
+     {
+      "id": "plyaska",
+      "ru": "Жар-пти́ца заставля́ет чудо́вищ пляса́ть, пока́ они́ не усну́т.",
+      "de": "Der Feuervogel zwingt die Ungeheuer zu tanzen, bis sie einschlafen.",
+      "teile": [
+       {
+        "ru": "Жар-пти́ца заставля́ет",
+        "de": "der Feuervogel zwingt",
+        "erkl": "заставля́ть кого́ + Infinitiv"
+       },
+       {
+        "ru": "чудо́вищ пляса́ть",
+        "de": "die Ungeheuer zu tanzen",
+        "erkl": "Akkusativ = Genitiv (Lebewesen)"
+       },
+       {
+        "ru": "пока́ они́ не усну́т",
+        "de": "bis sie einschlafen",
+        "erkl": "пока́ … не = bis"
+       }
+      ]
+     },
+     {
+      "id": "yaytso",
+      "ru": "Царе́вич разбива́ет яйцо́, в кото́ром спря́тана смерть Коще́я.",
+      "de": "Der Zarensohn zerschlägt das Ei, in dem Koschtschejs Tod verborgen ist.",
+      "teile": [
+       {
+        "ru": "Царе́вич разбива́ет яйцо́",
+        "de": "der Zarensohn zerschlägt das Ei",
+        "erkl": "Akkusativ sächlich wie Nominativ"
+       },
+       {
+        "ru": "в кото́ром",
+        "de": "in dem",
+        "erkl": "кото́рый im Präpositiv"
+       },
+       {
+        "ru": "спря́тана смерть Коще́я",
+        "de": "Koschtschejs Tod versteckt ist",
+        "erkl": "Kurzform; Коще́я: Genitiv"
+       }
+      ]
+     },
+     {
+      "id": "svadba",
+      "ru": "Ча́ры исчеза́ют, и Ива́н же́нится на царе́вне.",
+      "de": "Der Zauber schwindet, und Iwan heiratet die Zarentochter.",
+      "teile": [
+       {
+        "ru": "Ча́ры исчеза́ют",
+        "de": "der Zauber verschwindet",
+        "erkl": "ча́ры gibt es nur in der Mehrzahl"
+       },
+       {
+        "ru": "и Ива́н же́нится на царе́вне",
+        "de": "und Iwan heiratet die Zarentochter",
+        "erkl": "Mann: жени́ться на + Präpositiv"
+       }
+      ]
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Что Жар-пти́ца даёт царе́вичу?",
+      "de": "Was gibt der Feuervogel dem Zarensohn?",
+      "richtig": {
+       "text": "Перо́.",
+       "de": "Eine Feder."
+      },
+      "falsch": [
+       {
+        "text": "Кольцо́.",
+        "de": "Einen Ring.",
+        "hinweis": "Lies den dritten Satz."
+       },
+       {
+        "text": "Меч.",
+        "de": "Ein Schwert.",
+        "hinweis": "Vom Schwert ist nicht die Rede."
+       }
+      ]
+     },
+     {
+      "text": "Где спря́тана смерть Коще́я?",
+      "de": "Wo ist Koschtschejs Tod versteckt?",
+      "richtig": {
+       "text": "В яйце́.",
+       "de": "In einem Ei."
+      },
+      "falsch": [
+       {
+        "text": "В пере́.",
+        "de": "In der Feder.",
+        "hinweis": "Die Feder ruft den Vogel zu Hilfe."
+       },
+       {
+        "text": "В саду́.",
+        "de": "Im Garten.",
+        "hinweis": "Nicht irgendwo im Garten: in etwas Kleinem."
+       }
+      ]
+     },
+     {
+      "text": "Что де́лают чудо́вища?",
+      "de": "Was tun die Ungeheuer?",
+      "richtig": {
+       "text": "Пля́шут и засыпа́ют.",
+       "de": "Sie tanzen und schlafen ein."
+      },
+      "falsch": [
+       {
+        "text": "Пою́т пе́сни.",
+        "de": "Sie singen Lieder.",
+        "hinweis": "Gesungen wird im Ballett nicht."
+       },
+       {
+        "text": "Бегу́т к о́зеру.",
+        "de": "Sie laufen zum See.",
+        "hinweis": "Das war Schwanensee."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "petrushka",
+    "jahr": "1911",
+    "ru": "Петру́шка",
+    "de": "Petruschka · ohne Musik",
+    "farbe": "#1f4a6a",
+    "video": {
+     "id": "Fzp89DVuUlI",
+     "titel": "Strawinsky: Petruschka (Fassung 1947), Andrés Orozco-Estrada",
+     "kanal": "hr-Sinfonieorchester"
+    },
+    "szenen": [
+     {
+      "id": "maslenitsa",
+      "ru": "В Петербу́рге шу́мно пра́зднуют Ма́сленицу.",
+      "de": "In Petersburg wird laut die Butterwoche gefeiert.",
+      "teile": [
+       {
+        "ru": "В Петербу́рге",
+        "de": "in Petersburg",
+        "erkl": "Präpositiv"
+       },
+       {
+        "ru": "шу́мно пра́зднуют",
+        "de": "man feiert laut",
+        "erkl": "unbestimmte 3. Person Mehrzahl"
+       },
+       {
+        "ru": "Ма́сленицу",
+        "de": "die Butterwoche",
+        "erkl": "Akkusativ: -а → -у"
+       }
+      ],
+      "info": "Ohne Musik: Strawinskys Werk ist noch geschützt (bis Ende 2041). Ма́сленица ist das Fest vor der großen Fastenzeit."
+     },
+     {
+      "id": "fokusnik",
+      "ru": "Ста́рый фо́кусник оживля́ет трёх ку́кол.",
+      "de": "Ein alter Gaukler erweckt drei Puppen zum Leben.",
+      "teile": [
+       {
+        "ru": "Ста́рый фо́кусник",
+        "de": "ein alter Gaukler",
+        "erkl": "Nominativ"
+       },
+       {
+        "ru": "оживля́ет",
+        "de": "erweckt zum Leben",
+        "erkl": "оживля́ть кого́"
+       },
+       {
+        "ru": "трёх ку́кол",
+        "de": "drei Puppen",
+        "erkl": "Puppen leben jetzt: Akkusativ = Genitiv"
+       }
+      ]
+     },
+     {
+      "id": "lyubit",
+      "ru": "Петру́шка лю́бит Балери́ну, но она́ смо́трит то́лько на Ара́па.",
+      "de": "Petruschka liebt die Ballerina, aber sie sieht nur den Arap an.",
+      "teile": [
+       {
+        "ru": "Петру́шка лю́бит Балери́ну",
+        "de": "Petruschka liebt die Ballerina",
+        "erkl": "Akkusativ, denn wen?"
+       },
+       {
+        "ru": "но она́ смо́трит то́лько на Ара́па",
+        "de": "aber sie schaut nur auf den Arap",
+        "erkl": "на + Akkusativ; Ара́п: historischer Rollenname, heute kritisch gesehen"
+       }
+      ],
+      "info": "Der „Arap“ ist ein historischer Rollenname dieser Puppe (eine dunkelhäutige Bühnenfigur); Name und Darstellung werden heute kritisch gesehen."
+     },
+     {
+      "id": "komnata",
+      "ru": "Почему́ я то́лько ку́кла в чужи́х рука́х?",
+      "de": "Warum bin ich nur eine Puppe in fremden Händen?",
+      "wer": {
+       "ru": "Петру́шка",
+       "de": "Petruschka"
+      },
+      "stimme": "maennlich",
+      "teile": [
+       {
+        "ru": "Почему́ я",
+        "de": "warum (bin) ich",
+        "erkl": "ohne „bin“"
+       },
+       {
+        "ru": "то́лько ку́кла",
+        "de": "nur eine Puppe",
+        "erkl": "Nominativ"
+       },
+       {
+        "ru": "в чужи́х рука́х",
+        "de": "in fremden Händen",
+        "erkl": "Präpositiv Mehrzahl"
+       }
+      ]
+     },
+     {
+      "id": "ssora",
+      "ru": "Петру́шка врыва́ется к ним, и Ара́п прогоня́ет его́.",
+      "de": "Petruschka stürmt zu ihnen herein, und der Arap jagt ihn fort.",
+      "teile": [
+       {
+        "ru": "Петру́шка врыва́ется к ним",
+        "de": "Petruschka stürmt zu ihnen",
+        "erkl": "к + Dativ: ним"
+       },
+       {
+        "ru": "и Ара́п прогоня́ет его́",
+        "de": "und der Arap jagt ihn fort",
+        "erkl": "его́: Akkusativ"
+       }
+      ]
+     },
+     {
+      "id": "udar",
+      "ru": "На глаза́х у толпы́ Ара́п убива́ет Петру́шку.",
+      "de": "Vor den Augen der Menge erschlägt der Arap Petruschka.",
+      "teile": [
+       {
+        "ru": "На глаза́х у толпы́",
+        "de": "vor den Augen der Menge",
+        "erkl": "feste Wendung; у + Genitiv"
+       },
+       {
+        "ru": "Ара́п убива́ет Петру́шку",
+        "de": "der Arap tötet Petruschka",
+        "erkl": "Akkusativ: -а → -у"
+       }
+      ]
+     },
+     {
+      "id": "opilki",
+      "ru": "Фо́кусник пока́зывает: э́то всего́ лишь ку́кла с опи́лками.",
+      "de": "Der Gaukler zeigt: Das ist nur eine Puppe mit Sägespänen.",
+      "teile": [
+       {
+        "ru": "Фо́кусник пока́зывает",
+        "de": "der Gaukler zeigt",
+        "erkl": "3. Person"
+       },
+       {
+        "ru": "э́то всего́ лишь ку́кла",
+        "de": "das ist bloß eine Puppe",
+        "erkl": "всего́ лишь = nichts weiter als"
+       },
+       {
+        "ru": "с опи́лками",
+        "de": "mit Sägespänen",
+        "erkl": "с + Instrumental Mehrzahl"
+       }
+      ]
+     },
+     {
+      "id": "dukh",
+      "ru": "Но над балага́ном появля́ется дух Петру́шки и гро́зит фо́куснику.",
+      "de": "Doch über der Bude erscheint Petruschkas Geist und droht dem Gaukler.",
+      "teile": [
+       {
+        "ru": "Но над балага́ном",
+        "de": "doch über der Jahrmarktsbude",
+        "erkl": "над + Instrumental"
+       },
+       {
+        "ru": "появля́ется дух Петру́шки",
+        "de": "erscheint Petruschkas Geist",
+        "erkl": "Петру́шки: Genitiv, wessen Geist?"
+       },
+       {
+        "ru": "и гро́зит фо́куснику",
+        "de": "und droht dem Gaukler",
+        "erkl": "грози́ть + Dativ (wem?): фо́кусник → фо́куснику"
+       }
+      ]
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Кто оживля́ет ку́кол?",
+      "de": "Wer erweckt die Puppen?",
+      "richtig": {
+       "text": "Фо́кусник.",
+       "de": "Der Gaukler."
+      },
+      "falsch": [
+       {
+        "text": "Балери́на.",
+        "de": "Die Ballerina.",
+        "hinweis": "Sie ist selbst eine Puppe."
+       },
+       {
+        "text": "Толпа́.",
+        "de": "Die Menge.",
+        "hinweis": "Sie schaut nur zu."
+       }
+      ]
+     },
+     {
+      "text": "Кого́ лю́бит Петру́шка?",
+      "de": "Wen liebt Petruschka?",
+      "richtig": {
+       "text": "Балери́ну.",
+       "de": "Die Ballerina."
+      },
+      "falsch": [
+       {
+        "text": "Фо́кусника.",
+        "de": "Den Gaukler.",
+        "hinweis": "Der hält ihn gefangen."
+       },
+       {
+        "text": "Ара́па.",
+        "de": "Den Arap.",
+        "hinweis": "Er ist sein Rivale."
+       }
+      ]
+     },
+     {
+      "text": "Что пра́зднуют?",
+      "de": "Was wird gefeiert?",
+      "richtig": {
+       "text": "Ма́сленицу.",
+       "de": "Die Butterwoche."
+      },
+      "falsch": [
+       {
+        "text": "Рождество́.",
+        "de": "Weihnachten.",
+        "hinweis": "Weihnachten ist im Nussknacker."
+       },
+       {
+        "text": "Па́сху.",
+        "de": "Ostern.",
+        "hinweis": "Gefeiert wird vor der Fastenzeit."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "vesna",
+    "jahr": "1913",
+    "ru": "Весна́ свяще́нная",
+    "de": "Das Frühlingsopfer · ohne Musik",
+    "farbe": "#5a6a20",
+    "video": {
+     "id": "U_4K4XhzIbM",
+     "titel": "Strawinsky: Le sacre du printemps, Alain Altinoglu",
+     "kanal": "hr-Sinfonieorchester"
+    },
+    "szenen": [
+     {
+      "id": "zemlya",
+      "ru": "Весно́й пле́мя выхо́дит встреча́ть тепло́.",
+      "de": "Im Frühling zieht der Stamm hinaus, um die Wärme zu begrüßen.",
+      "teile": [
+       {
+        "ru": "Весно́й",
+        "de": "im Frühling",
+        "erkl": "Instrumental als Zeitangabe"
+       },
+       {
+        "ru": "пле́мя выхо́дит",
+        "de": "der Stamm zieht hinaus",
+        "erkl": "пле́мя ist sächlich"
+       },
+       {
+        "ru": "встреча́ть тепло́",
+        "de": "die Wärme begrüßen",
+        "erkl": "Infinitiv des Zwecks; Akkusativ"
+       }
+      ],
+      "info": "Ohne Musik: Strawinskys Werk ist noch geschützt (bis Ende 2041). Die Riten sind für das Ballett erdacht, keine belegte Geschichte."
+     },
+     {
+      "id": "starets",
+      "ru": "Мудре́ц целу́ет зе́млю, что́бы она́ просну́лась.",
+      "de": "Der Weise küsst die Erde, damit sie erwacht.",
+      "teile": [
+       {
+        "ru": "Мудре́ц целу́ет зе́млю",
+        "de": "der Weise küsst die Erde",
+        "erkl": "Akkusativ: земля́ → зе́млю"
+       },
+       {
+        "ru": "что́бы она́ просну́лась",
+        "de": "damit sie erwacht",
+        "erkl": "что́бы + Vergangenheitsform"
+       }
+      ]
+     },
+     {
+      "id": "khorovod",
+      "ru": "Де́вушки во́дят хорово́д.",
+      "de": "Die Mädchen tanzen den Reigen.",
+      "teile": [
+       {
+        "ru": "Де́вушки",
+        "de": "die Mädchen",
+        "erkl": "Nominativ Mehrzahl"
+       },
+       {
+        "ru": "во́дят хорово́д",
+        "de": "tanzen den Reigen",
+        "erkl": "feste Wendung води́ть хорово́д"
+       }
+      ]
+     },
+     {
+      "id": "vybor",
+      "ru": "Одну́ из них выбира́ют для же́ртвы.",
+      "de": "Eine von ihnen wird für das Opfer ausgewählt.",
+      "teile": [
+       {
+        "ru": "Одну́ из них",
+        "de": "eine von ihnen",
+        "erkl": "Akkusativ; из + Genitiv: них"
+       },
+       {
+        "ru": "выбира́ют",
+        "de": "man wählt",
+        "erkl": "unbestimmte 3. Person"
+       },
+       {
+        "ru": "для же́ртвы",
+        "de": "für das Opfer",
+        "erkl": "для + Genitiv"
+       }
+      ]
+     },
+     {
+      "id": "predki",
+      "ru": "Старе́йшины в медве́жьих шку́рах смо́трят мо́лча.",
+      "de": "Die Ältesten in Bärenfellen schauen schweigend zu.",
+      "teile": [
+       {
+        "ru": "Старе́йшины",
+        "de": "die Ältesten",
+        "erkl": "Nominativ Mehrzahl"
+       },
+       {
+        "ru": "в медве́жьих шку́рах",
+        "de": "in Bärenfellen",
+        "erkl": "Präpositiv Mehrzahl"
+       },
+       {
+        "ru": "смо́трят мо́лча",
+        "de": "schauen schweigend",
+        "erkl": "мо́лча = ohne ein Wort"
+       }
+      ]
+     },
+     {
+      "id": "tanets",
+      "ru": "Избра́нница танцу́ет, пока́ не па́дает без сил.",
+      "de": "Die Auserwählte tanzt, bis sie kraftlos zusammenbricht.",
+      "teile": [
+       {
+        "ru": "Избра́нница танцу́ет",
+        "de": "die Auserwählte tanzt",
+        "erkl": "Nominativ"
+       },
+       {
+        "ru": "пока́ не па́дает",
+        "de": "bis sie fällt",
+        "erkl": "пока́ не = bis"
+       },
+       {
+        "ru": "без сил",
+        "de": "ohne Kraft",
+        "erkl": "без + Genitiv Mehrzahl"
+       }
+      ]
+     },
+     {
+      "id": "skandal",
+      "ru": "В Пари́же пу́блика устро́ила сканда́л пря́мо в за́ле.",
+      "de": "In Paris machte das Publikum mitten im Saal einen Skandal.",
+      "teile": [
+       {
+        "ru": "В Пари́же",
+        "de": "in Paris",
+        "erkl": "Präpositiv"
+       },
+       {
+        "ru": "пу́блика устро́ила сканда́л",
+        "de": "das Publikum machte einen Skandal",
+        "erkl": "устро́ить + Akkusativ"
+       },
+       {
+        "ru": "пря́мо в за́ле",
+        "de": "direkt im Saal",
+        "erkl": "wo?: Präpositiv"
+       }
+      ]
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Когда́ происхо́дит де́йствие?",
+      "de": "Wann spielt das Stück?",
+      "richtig": {
+       "text": "Весно́й.",
+       "de": "Im Frühling."
+      },
+      "falsch": [
+       {
+        "text": "Зимо́й.",
+        "de": "Im Winter.",
+        "hinweis": "Der Titel sagt es: Весна́."
+       },
+       {
+        "text": "О́сенью.",
+        "de": "Im Herbst.",
+        "hinweis": "Lies den ersten Satz."
+       }
+      ]
+     },
+     {
+      "text": "Что де́лают де́вушки?",
+      "de": "Was tun die Mädchen?",
+      "richtig": {
+       "text": "Во́дят хорово́д.",
+       "de": "Sie tanzen den Reigen."
+      },
+      "falsch": [
+       {
+        "text": "Пеку́т блины́.",
+        "de": "Sie backen Pfannkuchen.",
+        "hinweis": "Davon ist nicht die Rede."
+       },
+       {
+        "text": "Шьют пла́тья.",
+        "de": "Sie nähen Kleider.",
+        "hinweis": "Sie tanzen."
+       }
+      ]
+     },
+     {
+      "text": "Где случи́лся сканда́л?",
+      "de": "Wo gab es den Skandal?",
+      "richtig": {
+       "text": "В Пари́же.",
+       "de": "In Paris."
+      },
+      "falsch": [
+       {
+        "text": "В Москве́.",
+        "de": "In Moskau.",
+        "hinweis": "Die Uraufführung war nicht in Moskau."
+       },
+       {
+        "text": "В Ло́ндоне.",
+        "de": "In London.",
+        "hinweis": "Lies den letzten Satz."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "ledi",
+    "jahr": "1934",
+    "ru": "Ле́ди Ма́кбет Мце́нского уе́зда",
+    "de": "Lady Macbeth von Mzensk · ohne Musik",
+    "farbe": "#3a3a44",
+    "video": {
+     "id": "Xw8OiHBSIpI",
+     "titel": "Ausschnitt: Lady Macbeth von Mzensk",
+     "kanal": "Bayerische Staatsoper"
+    },
+    "szenen": [
+     {
+      "id": "dom",
+      "ru": "Молода́я купчи́ха Катери́на скуча́ет в бога́том до́ме.",
+      "de": "Die junge Kaufmannsfrau Katerina langweilt sich in einem reichen Haus.",
+      "teile": [
+       {
+        "ru": "Молода́я купчи́ха Катери́на",
+        "de": "die junge Kaufmannsfrau Katerina",
+        "erkl": "Nominativ"
+       },
+       {
+        "ru": "скуча́ет",
+        "de": "langweilt sich",
+        "erkl": "3. Person"
+       },
+       {
+        "ru": "в бога́том до́ме",
+        "de": "in einem reichen Haus",
+        "erkl": "Präpositiv"
+       }
+      ],
+      "info": "Ohne Musik: Schostakowitschs Werk ist noch geschützt (bis Ende 2045). Zur Geschichte der Oper 1936: Lektion „Chaos statt Musik“ im Foyer."
+     },
+     {
+      "id": "svyokor",
+      "ru": "Свёкор следи́т за ка́ждым её ша́гом.",
+      "de": "Der Schwiegervater überwacht jeden ihrer Schritte.",
+      "teile": [
+       {
+        "ru": "Свёкор",
+        "de": "der Schwiegervater (Vater des Mannes)",
+        "erkl": "Nominativ"
+       },
+       {
+        "ru": "следи́т за ка́ждым её ша́гом",
+        "de": "überwacht jeden ihrer Schritte",
+        "erkl": "следи́ть за + Instrumental"
+       }
+      ]
+     },
+     {
+      "id": "sergey",
+      "ru": "Она́ влюбля́ется в рабо́тника Серге́я.",
+      "de": "Sie verliebt sich in den Arbeiter Sergei.",
+      "teile": [
+       {
+        "ru": "Она́ влюбля́ется",
+        "de": "sie verliebt sich",
+        "erkl": "-ся"
+       },
+       {
+        "ru": "в рабо́тника Серге́я",
+        "de": "in den Arbeiter Sergei",
+        "erkl": "в + Akkusativ (in wen?); Person: wie Genitiv"
+       }
+      ]
+     },
+     {
+      "id": "prestuplenie",
+      "ru": "Ра́ди э́той любви́ она́ идёт на преступле́ние.",
+      "de": "Für diese Liebe begeht sie ein Verbrechen.",
+      "teile": [
+       {
+        "ru": "Ра́ди э́той любви́",
+        "de": "um dieser Liebe willen",
+        "erkl": "ра́ди + Genitiv"
+       },
+       {
+        "ru": "она́ идёт на преступле́ние",
+        "de": "begeht sie ein Verbrechen",
+        "erkl": "идти́ на + Akkusativ: sich zu etwas entschließen"
+       }
+      ]
+     },
+     {
+      "id": "svadba",
+      "ru": "На сва́дьбе поли́ция раскрыва́ет та́йну.",
+      "de": "Auf der Hochzeit deckt die Polizei das Geheimnis auf.",
+      "teile": [
+       {
+        "ru": "На сва́дьбе",
+        "de": "auf der Hochzeit",
+        "erkl": "на + Präpositiv"
+       },
+       {
+        "ru": "поли́ция раскрыва́ет та́йну",
+        "de": "die Polizei deckt das Geheimnis auf",
+        "erkl": "Akkusativ: -а → -у"
+       }
+      ]
+     },
+     {
+      "id": "sibir",
+      "ru": "Катери́ну и Серге́я отправля́ют в Сиби́рь.",
+      "de": "Katerina und Sergei werden nach Sibirien geschickt.",
+      "teile": [
+       {
+        "ru": "Катери́ну и Серге́я",
+        "de": "Katerina und Sergei (Akk.)",
+        "erkl": "wen schickt man?"
+       },
+       {
+        "ru": "отправля́ют",
+        "de": "man schickt",
+        "erkl": "unbestimmte 3. Person"
+       },
+       {
+        "ru": "в Сиби́рь",
+        "de": "nach Sibirien",
+        "erkl": "в + Akkusativ"
+       }
+      ]
+     },
+     {
+      "id": "konets",
+      "ru": "Пре́данная Серге́ем, она́ ги́бнет в холо́дной реке́.",
+      "de": "Von Sergei verraten, kommt sie in einem kalten Fluss um.",
+      "teile": [
+       {
+        "ru": "Пре́данная Серге́ем",
+        "de": "von Sergei verraten",
+        "erkl": "Partizip; durch wen?: Instrumental"
+       },
+       {
+        "ru": "она́ ги́бнет",
+        "de": "sie kommt um",
+        "erkl": "ги́бнуть"
+       },
+       {
+        "ru": "в холо́дной реке́",
+        "de": "im kalten Fluss",
+        "erkl": "Präpositiv"
+       }
+      ]
+     }
+    ],
+    "fragen": [
+     {
+      "text": "Кем была́ Катери́на?",
+      "de": "Wer war Katerina?",
+      "richtig": {
+       "text": "Купчи́хой.",
+       "de": "Eine Kaufmannsfrau."
+      },
+      "falsch": [
+       {
+        "text": "Балери́ной.",
+        "de": "Eine Ballerina.",
+        "hinweis": "Lies den ersten Satz."
+       },
+       {
+        "text": "Учи́тельницей.",
+        "de": "Eine Lehrerin.",
+        "hinweis": "Davon ist nicht die Rede."
+       }
+      ]
+     },
+     {
+      "text": "Кто следи́т за ней?",
+      "de": "Wer überwacht sie?",
+      "richtig": {
+       "text": "Свёкор.",
+       "de": "Der Schwiegervater."
+      },
+      "falsch": [
+       {
+        "text": "Серге́й.",
+        "de": "Sergei.",
+        "hinweis": "Sergei ist der Geliebte."
+       },
+       {
+        "text": "Поли́ция.",
+        "de": "Die Polizei.",
+        "hinweis": "Die Polizei kommt erst später."
+       }
+      ]
+     },
+     {
+      "text": "Куда́ отправля́ют Катери́ну?",
+      "de": "Wohin schickt man Katerina?",
+      "richtig": {
+       "text": "В Сиби́рь.",
+       "de": "Nach Sibirien."
+      },
+      "falsch": [
+       {
+        "text": "В Пари́ж.",
+        "de": "Nach Paris.",
+        "hinweis": "Lies den sechsten Satz."
+       },
+       {
+        "text": "В Петербу́рг.",
+        "de": "Nach Petersburg.",
+        "hinweis": "Sie wird verbannt."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

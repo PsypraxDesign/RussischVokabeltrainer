@@ -38,16 +38,27 @@
     const PLAETZE = {
         cafe: { x: 36.5, z: -60, blick: 'w' }, supermarket: { x: 36.5, z: 24, blick: 'w' },   // im GUM
         zhenskaya: { x: 36.5, z: -86, blick: 'w' }, muzhskaya: { x: 36.5, z: 50, blick: 'w' }, // Mode im GUM
+        knizhny: { x: 36.5, z: -41, blick: 'w' }, zoomagazin: { x: 36.5, z: 3, blick: 'w' },   // Buchhandlung und Zoogeschäft im GUM
+        bank: { x: 56, z: 63.5, blick: 's' },                                                  // Bankfiliale an der Südseite des GUM
         dom: { x: 6, z: 230, blick: 'o' }, shkola: { x: 64, z: 230, blick: 'w' },             // Samoskworetschje
+        politsiya: { x: 122, z: -70, blick: 'w' }, poliklinika: { x: 122, z: 0, blick: 'w' }, // Kitai-Gorod, hinter dem GUM
+        bolshoi: { x: 70, z: -178, blick: 's' },                                               // Theaterplatz, neben der Metro «Охо́тный Ряд»
+        gostinitsa: { x: 122, z: 90, blick: 'w' },                                             // Hotel, ebenda
         vysotka: { x: 34, z: 318, blick: 'n' },                                                // Universität
     };
-    const FREIE_PLAETZE = [{ x: 122, z: -70, blick: 'w' }, { x: 122, z: 0, blick: 'w' }, { x: 122, z: 90, blick: 'w' },
-        { x: 70, z: -178, blick: 's' }, { x: -80, z: -178, blick: 's' }];
+    const FREIE_PLAETZE = [
+        { x: -80, z: -178, blick: 's' }];
     // Bahnhof und Flughafen liegen nicht in der Altstadt: hin geht es mit der Metro
     const METRO = { x: 0, z: -178, blick: 's' };
+    const METRO_UNI = { x: -2, z: 272, blick: 's' };             // zweiter Eingang vor der Universität (Fahrt zum Bolschoi)
     const METRO_ZIELE = { vokzal: true, aeroport: true };       // stehen nicht in der Stadt – die Fahrt ist das Modul „metro“
     // Lenin-Mausoleum vor der Kremlmauer (unter dem Senatsturm): Eingang zum Modul „mavzoley“ (innen Kino der Geschichte)
     const MAUSOLEUM = { x: -27, z: -5, blick: 'o' };
+    // Eingänge an Bauten, die schon in der Stadt stehen: nur Schwelle, Ring und Schild (Kreml durch den Erlöserturm, Basilius von Norden)
+    const PFORTEN = {
+        kreml: { x: -31.2, z: 88, blick: 'o', titel: { ru: 'вход в Кремль', de: 'Kreml · Kathedralenplatz, Palast, Pressesaal' }, farbe: '#a63d32' },
+        khram: { x: 9.5, z: 105.4, blick: 'n', titel: { ru: 'храм Васи́лия Блаже́нного', de: 'Basilius-Kathedrale · Kirche und Staat' }, farbe: '#3f7a55' },
+    };
     const GRENZE = { x: [-150, 160], z: [-205, 352] };
     const DREH = { s: 0, n: Math.PI, o: Math.PI / 2, w: -Math.PI / 2 };
     const KREML = { ost: -38, nord: -130, sued: 144, west: -240 };
@@ -559,6 +570,9 @@
         supermarket: () => P.portal('СУПЕРМАРКЕТ', '#3f8f5f', false),
         zhenskaya: (m) => P.portal('ЖЕНСКАЯ ОДЕЖДА', m.farbe || '#9b3d6b', false, { art: 'kleid', farben: [0xc8302a, 0x2b5fa8] }),
         muzhskaya: (m) => P.portal('МУЖСКАЯ ОДЕЖДА', m.farbe || '#2b4a6b', false, { art: 'anzug', farben: [0x4a4f57, 0x2b3f63] }),
+        knizhny: (m) => P.portal('КНИГИ', m.farbe || '#7a3b2e', false, null, 'buch'),
+        zoomagazin: (m) => P.portal('ЗООМАГАЗИН', m.farbe || '#2f7f86', false, null, 'zoo'),
+        bank: (m) => P.portal('БАНК', m.farbe || '#2f6b4f', false, null, 'bank'),
         dom() {
             const g = new THREE.Group();
             g.add(wandKiste(22, 12, 16, fassade(5, 3, '#efe4cf', '#9fcde3', true), fassade(4, 3, '#efe4cf'), '#3e4855'));
@@ -586,6 +600,104 @@
             const s = schild('ШКОЛА', 9, 1.8, '#1f4e47', '#e8c879'); s.position.set(0, 10.5, 7.02); g.add(s);
             for (let i = -1; i <= 1; i += 2) g.add(kiste(14, 1.2, 0.2, mat(0x3f8f5f), i * 13, 0, 12));   // Zaun
             return { g, breite: 40, tiefe: 14, hoehe: 23 };
+        },
+        politsiya() {    // gelbes Amtshaus mit weißen Pilastern, blaues Schild, Wappentafel, Streifenwagen
+            const g = new THREE.Group(), weiss = mat(0xf6f1e4), blau = mat(0x1f4f8f);
+            g.add(wandKiste(26, 12, 14, fassade(7, 2, '#ecc873', '#8fb6cc', true, '#f6f1e4'), fassade(4, 2, '#ecc873', '#8fb6cc', false, '#f6f1e4'), '#55616b'));
+            [-12.4, -5.6, 5.6, 12.4].forEach(x => g.add(kiste(0.9, 12, 0.4, weiss, x, 0, 7.1)));
+            g.add(kiste(27, 0.7, 15, weiss, 0, 11.8, 0), kiste(5.4, 0.35, 2.6, blau, 0, 4.7, 8.2));
+            const s = schild('ПОЛИЦИЯ', 9, 1.7, '#1f4f8f', '#ffffff'); s.position.set(0, 6.6, 7.34); g.add(s); strahlt(s.material, 0.85);
+            const auto = new THREE.Group();                                             // Streifenwagen: weiß mit blauem Streifen
+            auto.add(kiste(2, 0.75, 4.6, weiss, 0, 0.4, 0), kiste(1.8, 0.65, 2.3, mat(0x33424f), 0, 1.15, -0.2), kiste(2.04, 0.22, 4.62, blau, 0, 0.72, 0), kiste(1.1, 0.18, 0.35, blau, 0, 1.8, -0.2));
+            [[-0.9, 1.45], [0.9, 1.45], [-0.9, -1.45], [0.9, -1.45]].forEach(([x, z]) => { const r = zylinder(0.38, 0.24, 14, mat(0x23262a)); r.rotation.z = Math.PI / 2; r.position.set(x, 0.38, z); auto.add(r); });
+            auto.position.set(8.6, 0, 11); auto.rotation.y = Math.PI / 2; g.add(auto);
+            return { g, breite: 26, tiefe: 14, hoehe: 12.5, extra: [{ x: 8.6, z: 11, w: 4.8, d: 2.4 }] };
+        },
+        poliklinika() {  // heller Bau mit grünem Band und Kreuz, Vordach, Rettungswagen
+            const g = new THREE.Group(), weiss = mat(0xf7f7f2), gruen = mat(0x2f8f7a), rot = mat(0xc8302a);
+            g.add(wandKiste(30, 13, 14, fassade(8, 3, '#e6eeea', '#9fcde3', true, '#ffffff'), fassade(4, 3, '#e6eeea', '#9fcde3', false, '#ffffff'), '#5f7772'));
+            g.add(kiste(30.3, 0.8, 14.3, gruen, 0, 12.4, 0), kiste(8, 0.35, 3, gruen, 0, 4.4, 8.4), kiste(0.3, 4.4, 0.3, weiss, -3.7, 0, 9.6), kiste(0.3, 4.4, 0.3, weiss, 3.7, 0, 9.6));
+            const s = schild('ПОЛИКЛИНИКА', 11, 1.7, '#2f8f7a', '#ffffff'); s.position.set(0, 6.1, 7.1); g.add(s); strahlt(s.material, 0.85);
+            g.add(kiste(0.9, 2.8, 0.3, gruen, -11.5, 8.4, 7.15), kiste(2.8, 0.9, 0.3, gruen, -11.5, 9.35, 7.15));
+            const auto = new THREE.Group();                                             // Rettungswagen
+            auto.add(kiste(2.2, 2, 4.2, weiss, 0, 0.45, -0.6), kiste(2.1, 1.1, 1.3, weiss, 0, 0.45, 2.1), kiste(1.9, 0.7, 0.9, mat(0x33424f), 0, 1.5, 1.7), kiste(2.24, 0.28, 5.4, rot, 0, 1.0, 0.03), kiste(1.2, 0.2, 0.35, mat(0x2b5fc8), 0, 2.45, 1.1));
+            [[-1, 1.8], [1, 1.8], [-1, -1.7], [1, -1.7]].forEach(([x, z]) => { const r = zylinder(0.42, 0.26, 14, mat(0x23262a)); r.rotation.z = Math.PI / 2; r.position.set(x, 0.42, z); auto.add(r); });
+            auto.position.set(10, 0, 11.4); auto.rotation.y = Math.PI / 2; g.add(auto);
+            return { g, breite: 30, tiefe: 14, hoehe: 13.5, extra: [{ x: 10, z: 11.4, w: 5.8, d: 2.6 }] };
+        },
+        gostinitsa() {   // Hotel „Снежная сова“: taubenblaues Altmoskauer Haus, rotes Vordach mit Läufer, Eule im Rundschild, Taxi
+            const g = new THREE.Group(), weiss = mat(0xf6f1e4), rot = mat(0x9c2f36), gruen = mat(0x3f6b57), schwarz = mat(0x23262a);
+            g.add(wandKiste(28, 16, 14, fassade(8, 4, '#a9c0cf', '#dbe9ee', true, '#ffffff'), fassade(4, 4, '#a9c0cf', '#dbe9ee', false, '#ffffff'), '#4a5a66'));
+            [-13.4, -7, 7, 13.4].forEach(x => g.add(kiste(0.9, 16, 0.4, weiss, x, 0, 7.1)));
+            g.add(kiste(28.4, 0.35, 14.5, weiss, 0, 4.0, 0), kiste(29.2, 0.8, 15.2, weiss, 0, 15.8, 0), kiste(25, 1.8, 11, mat(0x4a5a66), 0, 16.6, 0));
+            g.add(kiste(7.6, 0.4, 4, rot, 0, 4.4, 9), kiste(7.8, 0.14, 4.2, gold(), 0, 4.3, 9), kiste(3.2, 0.06, 6, rot, 0, 0.02, 10));          // Vordach, Läufer
+            [-3.4, 3.4].forEach(x => {
+                g.add(zylinder(0.13, 4.3, 10, gold(), x, 0, 10.6), zylinder(0.55, 0.8, 12, weiss, x * 1.5, 0, 8.6, 0.65), kegel(0.75, 2.6, 10, gruen, x * 1.5, 0.8, 8.6));
+            });
+            const s = schild('СНЕЖНАЯ СОВА', 12, 1.8, '#24384a', '#f5e3b0'); s.position.set(0, 6.3, 7.34); g.add(s);
+            const s2 = schild('ГОСТИНИЦА', 7, 1.1, '#9c2f36', '#ffffff'); s2.position.set(0, 4.95, 11.2); g.add(s2);
+            const eule = new THREE.Mesh(new THREE.CircleGeometry(1.7, 28), mat(0xffffff, { map: leinwand(128, 128, (c, w, h) => {
+                c.fillStyle = '#24384a'; c.fillRect(0, 0, w, h);
+                c.strokeStyle = '#d9a93a'; c.lineWidth = 6; c.beginPath(); c.arc(64, 64, 59, 0, 7); c.stroke();
+                c.fillStyle = '#f7f7f2'; c.beginPath(); c.ellipse(64, 76, 28, 36, 0, 0, 7); c.fill(); c.beginPath(); c.arc(64, 46, 27, 0, 7); c.fill();
+                c.fillStyle = '#c3ccd2'; for (let r = 0; r < 4; r++) for (let i = -2; i <= 2; i++) c.fillRect(62 + i * 9 + (r % 2) * 4, 76 + r * 8, 4, 3);
+                [52, 76].forEach(x => { c.fillStyle = '#f2b632'; c.beginPath(); c.arc(x, 45, 8, 0, 7); c.fill(); c.fillStyle = '#1b1d21'; c.beginPath(); c.arc(x, 45, 4, 0, 7); c.fill(); });
+                c.fillStyle = '#3a3f45'; c.beginPath(); c.moveTo(60, 52); c.lineTo(68, 52); c.lineTo(64, 61); c.fill();
+            }) }));
+            eule.position.set(0, 9.6, 7.4); g.add(eule);
+            [s, s2, eule].forEach(x => strahlt(x.material, 0.85));      // abends beleuchtet
+            const auto = new THREE.Group(), gelb = mat(0xf2c230);                       // Taxi
+            auto.add(kiste(2, 0.75, 4.6, gelb, 0, 0.4, 0), kiste(1.8, 0.65, 2.3, mat(0x33424f), 0, 1.15, -0.2), kiste(1.84, 0.1, 2.34, gelb, 0, 1.78, -0.2), kiste(0.9, 0.26, 0.35, weiss, 0, 1.88, -0.2));
+            [[-0.9, 1.45], [0.9, 1.45], [-0.9, -1.45], [0.9, -1.45]].forEach(([x, z]) => { const r = zylinder(0.38, 0.24, 14, schwarz); r.rotation.z = Math.PI / 2; r.position.set(x, 0.38, z); auto.add(r); });
+            auto.position.set(9.4, 0, 11.4); auto.rotation.y = Math.PI / 2; g.add(auto);
+            return { g, breite: 28, tiefe: 14, hoehe: 18.4, extra: [{ x: 9.4, z: 11.4, w: 4.8, d: 2.4 }] };
+        },
+        bolshoi() {      // Bolschoi-Theater: heller Säulenbau, acht Säulen, Giebel mit der Quadriga Apolls
+            const g = new THREE.Group(), weiss = mat(0xf7f2e4), stein = mat(0xd8ceb8), bronze = mat(0x4a5a48);
+            const creme = '#ecd9b0';
+            g.add(wandKiste(34, 17, 14, fassade(7, 4, creme, '#8aa9bd', true, '#ffffff'), fassade(4, 4, creme, '#8aa9bd', false, '#ffffff'), '#7a7468'));
+            g.add(kiste(34.6, 0.8, 14.6, weiss, 0, 16.7, 0), kiste(22, 5, 12, mat(0xecd9b0), 0, 17.5, -0.5), kiste(22.8, 0.7, 12.8, weiss, 0, 22.3, -0.5));
+            [[1.0, 0, 13.6], [0.5, 0.35, 12.4], [0.1, 0.65, 11.2]].forEach(([, y, z]) => g.add(kiste(27, 0.36, 2.2, stein, 0, y, z - 1.6)));  // Freitreppe
+            for (let i = 0; i < 8; i++) {                                                   // acht Säulen
+                const x = -10.5 + i * 3;
+                g.add(zylinder(0.72, 11.2, 14, weiss, x, 1.0, 9.4, 0.62), kiste(1.8, 0.45, 1.8, stein, x, 0.9, 9.4), kiste(1.7, 0.6, 1.7, stein, x, 12.2, 9.4));
+            }
+            g.add(kiste(25, 1.7, 4.2, weiss, 0, 12.8, 8.6));                              // Gebälk
+            const giebel = (breite, hoch, tief, material, y, z) => {
+                const f = new THREE.Shape(); f.moveTo(-breite / 2, 0); f.lineTo(breite / 2, 0); f.lineTo(0, hoch); f.closePath();
+                const m = new THREE.Mesh(new THREE.ExtrudeGeometry(f, { depth: tief, bevelEnabled: false }), material);
+                m.position.set(0, y, z - tief / 2); m.castShadow = true; return m;
+            };
+            g.add(giebel(25.6, 4.4, 4.4, weiss, 14.5, 8.6), giebel(21, 3.1, 0.2, stein, 14.85, 10.86));
+            // Quadriga: vier Pferde vor dem Wagen, darin Apoll mit der Lyra
+            const q = new THREE.Group();
+            q.add(kiste(9.6, 0.8, 2.6, stein, 0, 0, -0.2));
+            const rund = (r, x, y, z, sx = 1, sy = 1, sz = 1) => {
+                const m = new THREE.Mesh(new THREE.SphereGeometry(r, 10, 8), bronze);
+                m.position.set(x, y, z); m.scale.set(sx, sy, sz); m.castShadow = true; return m;
+            };
+            [-3.45, -1.25, 1.25, 3.45].forEach(x => {
+                const p = new THREE.Group();                                   // ein steigendes Pferd
+                p.add(rund(0.62, 0, 2.4, 0.3, 1, 1.05, 1.65));                  // Leib
+                p.add(rund(0.52, 0, 2.6, 1.0, 1, 1.15, 1));                     // Brust
+                const hals = zylinder(0.36, 1.5, 8, bronze, 0, 2.7, 1.1, 0.22); hals.rotation.x = 0.4; p.add(hals);
+                p.add(rund(0.3, 0, 4.25, 1.85, 0.95, 1, 1.7));                  // Kopf
+                [-0.14, 0.14].forEach(d => p.add(kegel(0.09, 0.4, 5, bronze, d, 4.45, 1.6)));
+                [-0.3, 0.3].forEach(d => {
+                    p.add(zylinder(0.11, 1.6, 6, bronze, d, 0.8, -0.4, 0.17));
+                    const vorn = zylinder(0.09, 1.35, 6, bronze, d, 1.3 + (d > 0) * 0.5, 1.55 + (d > 0) * 0.2, 0.15);
+                    vorn.rotation.x = -0.6 - (d > 0) * 0.5; p.add(vorn);
+                });
+                p.position.x = x; p.rotation.y = x * 0.11; q.add(p);              // die äußeren wenden sich nach außen
+            });
+            q.add(kiste(2.6, 1.3, 0.9, bronze, 0, 1.6, -1.2), zylinder(0.55, 2.4, 10, bronze, 0, 2.6, -1.3, 0.26), rund(0.38, 0, 5.4, -1.3));
+            const lyra = new THREE.Mesh(new THREE.TorusGeometry(0.5, 0.11, 8, 16, Math.PI), gold()); lyra.rotation.z = Math.PI; lyra.position.set(0.95, 4.9, -1.0); q.add(lyra);
+            [-1.25, 1.25].forEach(x => { const r = new THREE.Mesh(new THREE.TorusGeometry(0.75, 0.13, 8, 20), bronze); r.rotation.y = Math.PI / 2; r.position.set(x, 1.55, -1.2); q.add(r); });
+            q.position.set(0, 19.0, 9.2); g.add(q);
+            g.add(kiste(10, 1.2, 3, weiss, 0, 17.9, 9.0));
+            const s = schild('БОЛЬШОЙ ТЕАТР', 15, 1.5, '#f7f2e4', '#6e1a20'); s.position.set(0, 13.65, 10.75); g.add(s); strahlt(s.material, 0.9);
+            [-9, -3, 3, 9].forEach(x => g.add(kiste(2.2, 3.6, 0.2, mat(0x5e3920), x, 1.0, 7.1)));   // Türen
+            return { g, breite: 34, tiefe: 14, hoehe: 24.5, schildY: 31.5, extra: [{ x: 0, z: 10.4, w: 27, d: 5 }] };
         },
         vysotka() {      // Hauptgebäude der Lomonossow-Universität: gestuft, Spitze mit Stern
             const g = new THREE.Group();
@@ -884,9 +996,9 @@
         const bas = P.basilius(); bas.position.set(14, 0, 122); szene.add(bas);
         hindernisse.push({ x: 14, z: 122, w: 32, d: 32 }, { x: -3.6, z: 115, w: 5, d: 5 }, { x: 31.6, z: 127, w: 5, d: 5 });
         hindernisse.push({ x: KREML.ost + 5, z: 88, w: 9.4, d: 13.8 }, { x: KREML.ost + 4, z: -95, w: 7.6, d: 10.8 }, { x: KREML.ost + 2, z: -5, w: 6, d: 9.6 }, { x: KREML.ost, z: KREML.nord, w: 14.4, d: 14.4 }, { x: KREML.ost, z: KREML.sued, w: 14.4, d: 14.4 });      // Türme ragen aus der Mauer
-        const kaufhaus = P.gum(gumTextur(18), gumTextur(4), ['cafe', 'supermarket', 'zhenskaya', 'muzhskaya'].map(id => PLAETZE[id].z + 19)); kaufhaus.position.set(54, 0, -19); szene.add(kaufhaus);
+        const kaufhaus = P.gum(gumTextur(18), gumTextur(4), ['cafe', 'supermarket', 'zhenskaya', 'muzhskaya', 'knizhny', 'zoomagazin'].map(id => PLAETZE[id].z + 19)); kaufhaus.position.set(54, 0, -19); szene.add(kaufhaus);
         hindernisse.push({ x: 54, z: -19, w: 32, d: 162 }, { x: 37, z: -19, w: 4, d: 16 });
-        const gumName = namensschild('ГУМ', 'Kaufhaus · Café, Supermarkt, Mode', '#3f6b4a', 17);
+        const gumName = namensschild('ГУМ', 'Kaufhaus · Café, Supermarkt, Mode, Bücher, Tiere, Bank', '#3f6b4a', 17);
         gumName.position.set(34, 47, -19); szene.add(gumName);
         const mus = P.museum(); mus.position.set(-13, 0, -140); szene.add(mus);
         hindernisse.push({ x: -13, z: -140, w: 40, d: 26 });
@@ -1004,7 +1116,14 @@
         });
         const metro = G.module.find(m => m.id === 'metro');
         if (metro) stelle(METRO, metroEingang(), { metro: true, m: metro, titel: { ru: 'метро́', de: 'Metro · Bahnhöfe & Flughafen' }, farbe: '#d52b1e' });
+        if (metro) stelle(METRO_UNI, metroEingang(), { metro: true, m: metro, von: 'universitet', titel: { ru: 'метро́ «Университе́т»', de: 'Metro · zum Bolschoi-Theater' }, farbe: '#d52b1e' });
         stelle(MAUSOLEUM, P.mausoleum(), { m: G.module.find(m => m.id === 'mavzoley'), titel: { ru: 'мавзоле́й Ле́нина', de: 'Lenin-Mausoleum · Kino der Geschichte' }, farbe: '#7a2620' });
+        Object.entries(PFORTEN).forEach(([id, o]) => {
+            const m = G.module.find(x => x.id === id);
+            if (!m) return;
+            const g = new THREE.Group(); g.add(kiste(2.6, 0.12, 0.7, mat(0x8d8780)));
+            stelle(o, { g, breite: 0.1, tiefe: 0.7, hoehe: 0, schildY: 6.2, schildVorn: true, schildBreite: 7.5 }, { m, titel: o.titel, farbe: o.farbe });
+        });
 
         // Brunnen vor der Universität
         szene.add(kiste(30, 0.8, 10, granit, 34, 0, 281));
@@ -1040,6 +1159,7 @@
                 if (imKreml && z > -124 && z < 140 && [[-80, -10, 32, 12], [-115, 60, 9, 9], [-90, 95, 15, 13], [-138, 92, 13, 12], [-78, 58, 10, 10], [-175, 118, 39, 15]]
                     .some(([bx, bz, hw, hd]) => Math.abs(x - bx) < hw && Math.abs(z - bz) < hd)) continue;
                 if (z > 262 && z < 340 && x > -44 && x < 112) continue;      // Universität mit Vorplatz frei
+                if (x > 76 && x < 122 && [-70, 0, 90].some(q => Math.abs(z - q) < 16)) continue;   // Blick auf Polizei, Poliklinik, Hotel frei
                 if (x > 18 && x < 50 && z > 200 && z < 300) continue;        // Ordynka frei
                 k++; baum(x, z, 0.8 + zufall() * 0.7, zufall() < 0.4);
             }
@@ -1058,7 +1178,7 @@
             l.position.set(x, 0, z); szene.add(l); zone('fonar', x, z, 1.7, 0.1, 9);
             lampenOrte.push([x, z, 20]);
         }
-        [-112, -73, -40, 3, 37, 63].forEach(z => { if (istFrei(31, z, 1)) kandelaber(31, z); });           // vor dem GUM
+        [-112, -73, -50.5, 11, 37, 63].forEach(z => { if (istFrei(31, z, 1)) kandelaber(31, z); });           // vor dem GUM
         [-112, -78, -46, 36, 64, 112, 128].forEach(z => kandelaber(-29.5, z));                                // vor der Kremlmauer
         // Blautannen an der Kremlmauer (Nekropole), mit Lücken für Mausoleum, Türme und Tafeln
         for (let z = -82; z <= 78; z += 7.5) {
@@ -1350,7 +1470,7 @@
             tritt = true;
             speichern();
             buehne.classList.add('blende');
-            setTimeout(() => G.oeffneModul(h.m.id), 450);
+            setTimeout(() => { if (h.metro) G.metroStart = h.von || null; G.oeffneModul(h.m.id); }, 450);
         }
         const tuerBox = document.getElementById('s3-tuer');
         tuerBox.addEventListener('click', () => eintreten());

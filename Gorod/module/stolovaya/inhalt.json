@@ -1,0 +1,2014 @@
+{
+ "entdecken_hinweis": "Schau dich im Esszimmer um. Tippe alles an: Jedes Ding hat einen Namen.",
+ "woerter": [
+  {
+   "id": "stol_obedenny",
+   "ru": "обе́денный стол",
+   "de": "der Esstisch",
+   "genus": "m",
+   "hotspot": "hs-stol_obedenny",
+   "satz": "Вся семья́ сиди́т за обе́денным столо́м.",
+   "satz_de": "Die ganze Familie sitzt am Esstisch.",
+   "hinweis": "за обе́денным столо́м – Instrumental, denn за bei „wo?“ (am Tisch) verlangt ihn. стол → столо́м."
+  },
+  {
+   "id": "stulya",
+   "ru": "сту́лья",
+   "de": "die Stühle",
+   "genus": "pl",
+   "hotspot": "hs-stulya",
+   "satz": "Вокру́г стола́ стоя́т сту́лья.",
+   "satz_de": "Um den Tisch stehen Stühle.",
+   "hinweis": "вокру́г стола́ – Genitiv, denn вокру́г (um … herum) verlangt ihn. Einzahl: стул, Mehrzahl mit -ья."
+  },
+  {
+   "id": "lyustra",
+   "ru": "лю́стра",
+   "de": "der Kronleuchter",
+   "genus": "f",
+   "hotspot": "hs-lyustra",
+   "satz": "Над столо́м виси́т лю́стра.",
+   "satz_de": "Über dem Tisch hängt der Kronleuchter.",
+   "hinweis": "над столо́м – Instrumental, denn над (über) bei „wo?“."
+  },
+  {
+   "id": "servant",
+   "ru": "серва́нт",
+   "de": "das Büfett",
+   "genus": "m",
+   "hotspot": "hs-servant",
+   "satz": "Посу́да стои́т в серва́нте.",
+   "satz_de": "Das Geschirr steht im Büfett.",
+   "hinweis": "в серва́нте – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "frukty",
+   "ru": "фру́кты",
+   "de": "das Obst",
+   "genus": "pl",
+   "hotspot": "hs-frukty",
+   "satz": "Фру́кты лежа́т в ва́зе.",
+   "satz_de": "Das Obst liegt in der Schale.",
+   "hinweis": "в ва́зе – Präpositiv, denn wo? фру́кты ist meist Mehrzahl."
+  },
+  {
+   "id": "samovar",
+   "ru": "самова́р",
+   "de": "der Samowar",
+   "genus": "m",
+   "hotspot": "hs-samovar",
+   "satz": "Мы пьём чай из самова́ра.",
+   "satz_de": "Wir trinken Tee aus dem Samowar.",
+   "hinweis": "из самова́ра – Genitiv, denn из (aus) verlangt ihn. Endung -а."
+  },
+  {
+   "id": "tort",
+   "ru": "торт",
+   "de": "die Torte",
+   "genus": "m",
+   "hotspot": "hs-tort",
+   "satz": "Ма́ма ре́жет торт.",
+   "satz_de": "Mama schneidet die Torte an.",
+   "hinweis": "торт – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "svecha",
+   "ru": "свеча́",
+   "de": "die Kerze",
+   "genus": "f",
+   "hotspot": "hs-svecha",
+   "satz": "Ба́бушка зажига́ет свечу́.",
+   "satz_de": "Oma zündet die Kerze an.",
+   "hinweis": "свечу́ – Akkusativ, denn was? Endung -а́ → -у́."
+  },
+  {
+   "id": "tarelka",
+   "ru": "таре́лка",
+   "de": "der Teller",
+   "genus": "f",
+   "hotspot": "hs-tarelka",
+   "satz": "На таре́лке лежи́т кусо́к то́рта.",
+   "satz_de": "Auf dem Teller liegt ein Stück Torte.",
+   "hinweis": "на таре́лке – Präpositiv, denn wo? кусо́к то́рта – Genitiv, denn ein Stück wovon?"
+  },
+  {
+   "id": "vilka",
+   "ru": "ви́лка",
+   "de": "die Gabel",
+   "genus": "f",
+   "hotspot": "hs-vilka",
+   "satz": "Ви́лка лежи́т сле́ва от таре́лки.",
+   "satz_de": "Die Gabel liegt links vom Teller.",
+   "hinweis": "сле́ва от таре́лки – Genitiv, denn от (von) verlangt ihn. Endung -а → -и."
+  },
+  {
+   "id": "nozh",
+   "ru": "нож",
+   "de": "das Messer",
+   "genus": "m",
+   "hotspot": "hs-nozh",
+   "satz": "Я ре́жу мя́со ножо́м.",
+   "satz_de": "Ich schneide das Fleisch mit dem Messer.",
+   "hinweis": "ножо́м – Instrumental, denn womit? Nach ж unter Betonung -о́м."
+  },
+  {
+   "id": "lozhka",
+   "ru": "ло́жка",
+   "de": "der Löffel",
+   "genus": "f",
+   "hotspot": "hs-lozhka",
+   "satz": "Суп едя́т ло́жкой.",
+   "satz_de": "Suppe isst man mit dem Löffel.",
+   "hinweis": "ло́жкой – Instrumental, denn womit? Endung -а → -ой."
+  },
+  {
+   "id": "bokal",
+   "ru": "бока́л",
+   "de": "das Weinglas",
+   "genus": "m",
+   "hotspot": "hs-bokal",
+   "satz": "Де́душка поднима́ет бока́л.",
+   "satz_de": "Opa hebt sein Glas.",
+   "hinweis": "бока́л – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "chashka",
+   "ru": "ча́шка",
+   "de": "die Tasse",
+   "genus": "f",
+   "hotspot": "hs-chashka",
+   "satz": "Вот ча́шка ча́ю.",
+   "satz_de": "Hier ist eine Tasse Tee.",
+   "hinweis": "ча́ю (auch ча́я) – Genitiv, denn eine Tasse wovon?"
+  },
+  {
+   "id": "salfetka",
+   "ru": "салфе́тка",
+   "de": "die Serviette",
+   "genus": "f",
+   "hotspot": "hs-salfetka",
+   "satz": "Вы́три рот салфе́ткой.",
+   "satz_de": "Wisch dir den Mund mit der Serviette ab.",
+   "hinweis": "салфе́ткой – Instrumental, denn womit? Endung -а → -ой."
+  },
+  {
+   "id": "skatert",
+   "ru": "ска́терть",
+   "de": "die Tischdecke",
+   "genus": "f",
+   "hotspot": "hs-skatert",
+   "satz": "Ма́ма сте́лет ска́терть.",
+   "satz_de": "Mama legt die Tischdecke auf.",
+   "hinweis": "ска́терть – Akkusativ, denn was? Weiblich auf -ь: unverändert."
+  },
+  {
+   "id": "limon",
+   "ru": "лимо́н",
+   "de": "die Zitrone",
+   "genus": "m",
+   "hotspot": "hs-limon",
+   "satz": "Я люблю́ чай с лимо́ном.",
+   "satz_de": "Ich mag Tee mit Zitrone.",
+   "hinweis": "с лимо́ном – Instrumental, denn с (mit) verlangt ihn. Endung -ом."
+  },
+  {
+   "id": "sakharnitsa",
+   "ru": "са́харница",
+   "de": "die Zuckerdose",
+   "genus": "f",
+   "hotspot": "hs-sakharnitsa",
+   "satz": "В са́харнице ещё есть са́хар.",
+   "satz_de": "In der Zuckerdose ist noch Zucker.",
+   "hinweis": "в са́харнице – Präpositiv, denn wo? Endung -а → -е."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "На стене́ виси́т карти́на.",
+   "satz_de": "An der Wand hängt ein Bild.",
+   "hinweis": "на стене́ – Präpositiv, denn wo? Endung -а́ → -е́."
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (oben)",
+   "genus": "m",
+   "satz": "Лю́стра виси́т под потолко́м.",
+   "satz_de": "Der Kronleuchter hängt unter der Decke.",
+   "hinweis": "под потолко́м – Instrumental, denn под bei „wo?“."
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Fußboden",
+   "genus": "m",
+   "satz": "На полу́ лежи́т ковёр.",
+   "satz_de": "Auf dem Boden liegt ein Teppich.",
+   "hinweis": "на полу́ – Präpositiv, denn wo? Sonderendung -у́."
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Пли́нтус бе́лый.",
+   "satz_de": "Die Fußleiste ist weiß.",
+   "hinweis": "пли́нтус ist männlich: бе́лый."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "Откро́й окно́, тут жа́рко.",
+   "satz_de": "Mach das Fenster auf, es ist heiß hier.",
+   "hinweis": "окно́ – Akkusativ, denn was? Sächlich: wie im Nominativ."
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "Цветы́ стоя́т на подоко́ннике.",
+   "satz_de": "Die Blumen stehen auf der Fensterbank.",
+   "hinweis": "на подоко́ннике – Präpositiv, denn wo?"
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Закро́й дверь на ку́хню.",
+   "satz_de": "Mach die Tür zur Küche zu.",
+   "hinweis": "на ку́хню – Akkusativ, denn wohin führt sie? ку́хня steht mit на."
+  },
+  {
+   "id": "shtory",
+   "ru": "што́ры",
+   "de": "die Vorhänge",
+   "genus": "pl",
+   "satz": "Ве́чером мы закрыва́ем што́ры.",
+   "satz_de": "Abends ziehen wir die Vorhänge zu.",
+   "hinweis": "што́ры – Akkusativ Mehrzahl, denn was?"
+  },
+  {
+   "id": "karniz",
+   "ru": "карни́з",
+   "de": "die Gardinenstange",
+   "genus": "m",
+   "satz": "Што́ры вися́т на карни́зе.",
+   "satz_de": "Die Vorhänge hängen an der Stange.",
+   "hinweis": "на карни́зе – Präpositiv, denn wo?"
+  },
+  {
+   "id": "batareya",
+   "ru": "батаре́я",
+   "de": "der Heizkörper",
+   "genus": "f",
+   "satz": "Зимо́й батаре́я горя́чая.",
+   "satz_de": "Im Winter ist der Heizkörper heiß.",
+   "hinweis": "зимо́й – Instrumental der Zeit, ohne Präposition."
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель у две́ри.",
+   "satz_de": "Der Lichtschalter ist an der Tür.",
+   "hinweis": "у две́ри – Genitiv, denn у (bei) verlangt ihn."
+  },
+  {
+   "id": "rozetka",
+   "ru": "розе́тка",
+   "de": "die Steckdose",
+   "genus": "f",
+   "satz": "Розе́тка под карти́ной.",
+   "satz_de": "Die Steckdose ist unter dem Bild.",
+   "hinweis": "под карти́ной – Instrumental, denn под bei „wo?“."
+  },
+  {
+   "id": "kovyor",
+   "ru": "ковёр",
+   "de": "der Teppich",
+   "genus": "m",
+   "satz": "Ковёр лежи́т под столо́м.",
+   "satz_de": "Der Teppich liegt unter dem Tisch.",
+   "hinweis": "под столо́м – Instrumental, denn под bei „wo?“."
+  },
+  {
+   "id": "kartina",
+   "ru": "карти́на",
+   "de": "das Bild",
+   "genus": "f",
+   "satz": "На карти́не цветы́ и фру́кты.",
+   "satz_de": "Auf dem Bild sind Blumen und Obst.",
+   "hinweis": "на карти́не – Präpositiv, denn wo?"
+  },
+  {
+   "id": "portret",
+   "ru": "портре́т",
+   "de": "das Porträt",
+   "genus": "m",
+   "satz": "На портре́те де́душка и ба́бушка.",
+   "satz_de": "Auf dem Porträt sind Opa und Oma.",
+   "hinweis": "на портре́те – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "satz": "Часы́ пока́зывают два часа́.",
+   "satz_de": "Die Uhr zeigt zwei Uhr.",
+   "hinweis": "часы́ – nur Mehrzahl. два часа́ – nach два steht der Genitiv Einzahl."
+  },
+  {
+   "id": "farfor",
+   "ru": "декорати́вные таре́лки",
+   "de": "die Wandteller",
+   "genus": "pl",
+   "satz": "Декорати́вные таре́лки вися́т на стене́.",
+   "satz_de": "Die Wandteller hängen an der Wand.",
+   "hinweis": "на стене́ – Präpositiv, denn wo? декорати́вные ist Mehrzahl."
+  },
+  {
+   "id": "tsvetok",
+   "ru": "цвето́к",
+   "de": "die Topfblume",
+   "genus": "m",
+   "satz": "Цвето́к лю́бит со́лнце.",
+   "satz_de": "Die Blume mag die Sonne.",
+   "hinweis": "со́лнце – Akkusativ, denn was? Sächlich: wie im Nominativ."
+  },
+  {
+   "id": "posuda",
+   "ru": "посу́да",
+   "de": "das Geschirr",
+   "genus": "f",
+   "satz": "Ба́бушкина посу́да о́чень краси́вая.",
+   "satz_de": "Omas Geschirr ist sehr schön.",
+   "hinweis": "посу́да steht nur in der Einzahl."
+  },
+  {
+   "id": "stolik",
+   "ru": "сто́лик",
+   "de": "das Beistelltischchen",
+   "genus": "m",
+   "satz": "Самова́р стои́т на сто́лике.",
+   "satz_de": "Der Samowar steht auf dem Beistelltisch.",
+   "hinweis": "на сто́лике – Präpositiv, denn wo? Verkleinerung von стол."
+  },
+  {
+   "id": "chaynik",
+   "ru": "зава́рочный ча́йник",
+   "de": "die Teekanne",
+   "genus": "m",
+   "satz": "В ча́йнике кре́пкий чай.",
+   "satz_de": "In der Kanne ist starker Tee.",
+   "hinweis": "в ча́йнике – Präpositiv, denn wo? Die Kanne steht oben auf dem Samowar."
+  },
+  {
+   "id": "varenye",
+   "ru": "варе́нье",
+   "de": "die Konfitüre",
+   "genus": "n",
+   "satz": "Чай с варе́ньем – э́то вку́сно.",
+   "satz_de": "Tee mit Konfitüre ist lecker.",
+   "hinweis": "с варе́ньем – Instrumental, denn с verlangt ihn: -ье → -ьем."
+  },
+  {
+   "id": "khleb",
+   "ru": "хлеб",
+   "de": "das Brot",
+   "genus": "m",
+   "satz": "Переда́йте, пожа́луйста, хлеб.",
+   "satz_de": "Reichen Sie mir bitte das Brot.",
+   "hinweis": "хлеб – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "salat",
+   "ru": "сала́т",
+   "de": "der Salat",
+   "genus": "m",
+   "satz": "Сала́т из помидо́ров и огурцо́в.",
+   "satz_de": "Salat aus Tomaten und Gurken.",
+   "hinweis": "из помидо́ров – Genitiv Mehrzahl, denn из verlangt ihn."
+  },
+  {
+   "id": "grafin",
+   "ru": "графи́н",
+   "de": "der Krug mit Kompott",
+   "genus": "m",
+   "satz": "В графи́не компо́т.",
+   "satz_de": "Im Krug ist Kompott.",
+   "hinweis": "в графи́не – Präpositiv, denn wo?"
+  },
+  {
+   "id": "mama",
+   "ru": "ма́ма",
+   "de": "die Mama",
+   "genus": "f",
+   "satz": "Ма́му зову́т Ве́ра.",
+   "satz_de": "Die Mama heißt Wera.",
+   "hinweis": "ма́му – Akkusativ, denn wen (nennt man so)?"
+  },
+  {
+   "id": "babushka",
+   "ru": "ба́бушка",
+   "de": "die Oma",
+   "genus": "f",
+   "satz": "Ба́бушку зову́т Ни́на Петро́вна.",
+   "satz_de": "Die Oma heißt Nina Petrowna.",
+   "hinweis": "ба́бушку – Akkusativ, denn wen? Endung -а → -у."
+  },
+  {
+   "id": "dedushka",
+   "ru": "де́душка",
+   "de": "der Opa",
+   "genus": "m",
+   "satz": "Де́душку зову́т Ива́н Ильи́ч.",
+   "satz_de": "Der Opa heißt Iwan Iljitsch.",
+   "hinweis": "де́душка endet auf -а, ist aber männlich: де́душка сказа́л."
+  },
+  {
+   "id": "kolya",
+   "ru": "ма́льчик",
+   "de": "der Junge",
+   "genus": "m",
+   "satz": "Э́того ма́льчика зову́т Ко́ля.",
+   "satz_de": "Dieser Junge heißt Kolja.",
+   "hinweis": "ма́льчика – Akkusativ, denn wen? Lebewesen männlich: wie im Genitiv."
+  }
+ ],
+ "raum": {
+  "start": {
+   "x": 0.8,
+   "z": -0.7,
+   "dreh": -0.75,
+   "neig": -0.3
+  },
+  "orte": [
+   {
+    "x": 0.8,
+    "z": -0.7,
+    "dreh": -0.75,
+    "neig": -0.3,
+    "ru": "Вся столо́вая",
+    "de": "ganzes Zimmer"
+   },
+   {
+    "x": 2.6,
+    "z": -0.7,
+    "dreh": 0,
+    "neig": -0.4,
+    "ru": "Стол",
+    "de": "Tisch"
+   },
+   {
+    "x": 1.5,
+    "z": -3.5,
+    "dreh": 0,
+    "neig": -0.1,
+    "ru": "Серва́нт",
+    "de": "Büfett"
+   },
+   {
+    "x": 3.6,
+    "z": -3.5,
+    "dreh": -0.8,
+    "neig": -0.2,
+    "ru": "Самова́р",
+    "de": "Samowar"
+   },
+   {
+    "x": 3.2,
+    "z": -1.0,
+    "dreh": -1.2,
+    "neig": -0.1,
+    "ru": "Окно́",
+    "de": "Fenster"
+   }
+  ],
+  "helligkeit": 1.7,
+  "spiegel": [
+   2.6,
+   1.4,
+   -2.35
+  ],
+  "figuren": {
+   "babushka": {
+    "name": "Ни́на Петро́вна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#c9c4bc",
+    "oben": "#8a6f9a",
+    "hose": "#5a4a58",
+    "x": 0.1,
+    "z": -0.75,
+    "ry": 1.5707963267948966
+   },
+   "dedushka": {
+    "name": "Ива́н Ильи́ч",
+    "stimme": "maennlich",
+    "haar": "#d8d5ce",
+    "oben": "#7a6a4a",
+    "hose": "#4a4238",
+    "x": 1.3,
+    "z": -0.1,
+    "ry": 3.141592653589793
+   },
+   "kolya": {
+    "name": "Ко́ля",
+    "stimme": "weiblich",
+    "haar": "#a8743e",
+    "oben": "#5f9a6a",
+    "hose": "#4a6a94",
+    "gross": 0.68,
+    "x": 0.1,
+    "z": -1.25,
+    "ry": 1.5707963267948966
+   },
+   "mama": {
+    "name": "Ве́ра",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#6b4226",
+    "oben": "#d9a7a0",
+    "hose": "#4a4f66",
+    "x": 0.75,
+    "z": -0.1,
+    "ry": 3.141592653589793
+   },
+   "papa": {
+    "name": "Андре́й",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#7d93ab",
+    "hose": "#3a3f4a",
+    "x": 1.0,
+    "z": -3.6,
+    "ry": 0.7,
+    "weg": true
+   },
+   "masha": {
+    "name": "Ма́ша",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a5a30",
+    "oben": "#d8a23f",
+    "hose": "#4f6f8f",
+    "gross": 0.78,
+    "x": 4.2,
+    "z": -1.9,
+    "ry": -1.5707963267948966,
+    "weg": true
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "yubiley",
+   "ru": "Ба́бушкин юбиле́й",
+   "de": "Omas Geburtstag",
+   "zeichen": "🎂",
+   "thema": "Feiern: за здоро́вье, ско́лько свече́й",
+   "szenen": [
+    {
+     "ru": "Сего́дня у ба́бушки юбиле́й.",
+     "de": "Heute hat Oma ihren runden Geburtstag.",
+     "licht": "abend",
+     "blick": "portret",
+     "figuren": {
+      "mama": {
+       "x": 3.3,
+       "z": -3.85,
+       "ry": -0.4
+      },
+      "babushka": {
+       "weg": true
+      },
+      "dedushka": {
+       "x": 1.27,
+       "z": -2.35,
+       "ry": 1.5707963267948966,
+       "sitzt": true,
+       "beine": true
+      },
+      "kolya": {
+       "x": 3.1,
+       "z": -1.5,
+       "ry": 3.141592653589793,
+       "sitzt": true,
+       "beine": true,
+       "podest": 0.08
+      }
+     }
+    },
+    {
+     "ru": "Ма́ма ста́вит на стол большо́й торт.",
+     "de": "Mama stellt eine große Torte auf den Tisch.",
+     "blick": "tort",
+     "figuren": {
+      "mama": {
+       "x": 1.0,
+       "z": -3.3,
+       "ry": 1.2
+      }
+     }
+    },
+    {
+     "ru": "Ма́ша, где све́чи?",
+     "de": "Mascha, wo sind die Kerzen?",
+     "wer": "mama",
+     "figuren": {
+      "masha": {
+       "x": 4.2,
+       "z": -2.0,
+       "ry": -1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Вот они́! Ско́лько ну́жно?",
+     "de": "Hier sind sie! Wie viele brauchen wir?",
+     "wer": "masha"
+    },
+    {
+     "ru": "Се́мьдесят!",
+     "de": "Siebzig!",
+     "wer": "kolya",
+     "ort": {
+      "x": 4.35,
+      "z": -3.3,
+      "dreh": 2.5,
+      "neig": -0.18
+     }
+    },
+    {
+     "ru": "Тогда́ то́рта не бу́дет ви́дно.",
+     "de": "Dann sieht man die Torte nicht mehr.",
+     "wer": "masha",
+     "blick": "tort"
+    },
+    {
+     "ru": "Поста́вим то́лько две свечи́.",
+     "de": "Stellen wir nur zwei Kerzen auf.",
+     "wer": "mama",
+     "blick": "svecha"
+    },
+    {
+     "ru": "Ба́бушка вхо́дит и сади́тся за стол.",
+     "de": "Oma kommt herein und setzt sich an den Tisch.",
+     "blick": "babushka",
+     "figuren": {
+      "babushka": {
+       "x": 2.15,
+       "z": -3.2,
+       "ry": 0,
+       "sitzt": true,
+       "beine": true,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Ма́ма, за твоё здоро́вье!",
+     "de": "Mama, auf deine Gesundheit!",
+     "wer": "mama"
+    },
+    {
+     "ru": "Ба́бушка задува́ет све́чи.",
+     "de": "Oma bläst die Kerzen aus.",
+     "blick": "babushka"
+    },
+    {
+     "ru": "А жела́ние?",
+     "de": "Und der Wunsch?",
+     "wer": "kolya"
+    },
+    {
+     "ru": "Оно́ уже́ сбыло́сь: вы все здесь.",
+     "de": "Er ist schon in Erfüllung gegangen: Ihr seid alle hier.",
+     "wer": "babushka",
+     "figuren": {
+      "babushka": {
+       "x": 2.15,
+       "z": -3.2,
+       "ry": 0,
+       "sitzt": true,
+       "beine": true
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что за пра́здник сего́дня?",
+     "de": "Was wird heute gefeiert?",
+     "richtig": {
+      "ru": "У ба́бушки юбиле́й.",
+      "de": "Oma hat einen runden Geburtstag."
+     },
+     "falsch": [
+      {
+       "ru": "Сего́дня Но́вый год.",
+       "de": "Heute ist Neujahr.",
+       "hinweis": "Von Neujahr steht nichts in der Geschichte. Hör den ersten Satz."
+      },
+      {
+       "ru": "У де́душки юбиле́й.",
+       "de": "Opa hat einen runden Geburtstag.",
+       "hinweis": "Wem gehören die Kerzen und der Wunsch?"
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько свече́й поста́вят?",
+     "de": "Wie viele Kerzen werden aufgestellt?",
+     "richtig": {
+      "ru": "Две свечи́.",
+      "de": "Zwei Kerzen."
+     },
+     "falsch": [
+      {
+       "ru": "Се́мьдесят свече́й.",
+       "de": "Siebzig Kerzen.",
+       "hinweis": "Das war Koljas Vorschlag, aber Mama sagt etwas anderes."
+      },
+      {
+       "ru": "Одну́ свечу́.",
+       "de": "Eine Kerze.",
+       "hinweis": "Mama nennt eine andere Zahl."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лает ба́бушка со свеча́ми?",
+     "de": "Was macht Oma mit den Kerzen?",
+     "richtig": {
+      "ru": "Она́ задува́ет све́чи.",
+      "de": "Sie bläst die Kerzen aus."
+     },
+     "falsch": [
+      {
+       "ru": "Она́ зажига́ет све́чи.",
+       "de": "Sie zündet die Kerzen an.",
+       "hinweis": "Bei einer Torte macht das Geburtstagskind das Gegenteil."
+      },
+      {
+       "ru": "Она́ пря́чет све́чи.",
+       "de": "Sie versteckt die Kerzen.",
+       "hinweis": "Davon ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Како́е жела́ние сбыло́сь?",
+     "de": "Welcher Wunsch ist in Erfüllung gegangen?",
+     "richtig": {
+      "ru": "Все здесь.",
+      "de": "Alle sind hier."
+     },
+     "falsch": [
+      {
+       "ru": "Торт о́чень вку́сный.",
+       "de": "Die Torte ist sehr lecker.",
+       "hinweis": "Die Torte hat noch niemand probiert. Was sagt Oma am Schluss?"
+      },
+      {
+       "ru": "Ей подари́ли самова́р.",
+       "de": "Sie hat einen Samowar bekommen.",
+       "hinweis": "Ein Geschenk wird nicht genannt."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    7,
+    8,
+    10
+   ]
+  },
+  {
+   "id": "chay",
+   "ru": "Чай без са́хара",
+   "de": "Tee ohne Zucker",
+   "zeichen": "🫖",
+   "thema": "Tee trinken: с лимо́ном, без са́хара",
+   "szenen": [
+    {
+     "ru": "Ве́чером все пьют чай.",
+     "de": "Am Abend trinken alle Tee.",
+     "licht": "abend",
+     "blick": "babushka",
+     "figuren": {
+      "mama": {
+       "x": 3.6,
+       "z": -3.7,
+       "ry": -1.0
+      },
+      "babushka": {
+       "x": 2.15,
+       "z": -3.2,
+       "ry": 0,
+       "sitzt": true,
+       "beine": true
+      },
+      "dedushka": {
+       "x": 1.27,
+       "z": -2.35,
+       "ry": 1.5707963267948966,
+       "sitzt": true,
+       "beine": true
+      },
+      "kolya": {
+       "x": 3.1,
+       "z": -1.5,
+       "ry": 3.141592653589793,
+       "sitzt": true,
+       "beine": true,
+       "podest": 0.08
+      }
+     }
+    },
+    {
+     "ru": "Самова́р ещё горя́чий.",
+     "de": "Der Samowar ist noch heiß.",
+     "blick": "samovar"
+    },
+    {
+     "ru": "Па́па, тебе́ с са́харом?",
+     "de": "Papa, für dich mit Zucker?",
+     "wer": "mama",
+     "blick": "sakharnitsa"
+    },
+    {
+     "ru": "Нет-нет, я на дие́те. Без са́хара!",
+     "de": "Nein, nein, ich mache Diät. Ohne Zucker!",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "А с лимо́ном?",
+     "de": "Und mit Zitrone?",
+     "wer": "mama",
+     "blick": "limon"
+    },
+    {
+     "ru": "С лимо́ном, пожа́луйста.",
+     "de": "Mit Zitrone, bitte.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "Ма́ма ста́вит пе́ред ним ча́шку ча́ю.",
+     "de": "Mama stellt ihm eine Tasse Tee hin.",
+     "figuren": {
+      "mama": {
+       "x": 0.8,
+       "z": -3.2,
+       "ry": 0.8
+      }
+     }
+    },
+    {
+     "ru": "Де́душка ти́хо берёт ло́жку варе́нья.",
+     "de": "Opa nimmt heimlich einen Löffel Konfitüre.",
+     "blick": "varenye",
+     "figuren": {
+      "dedushka": {
+       "x": 3.7,
+       "z": -3.8,
+       "ry": 0.9,
+       "sitzt": false,
+       "weg": false
+      },
+      "mama": {
+       "x": 0.8,
+       "z": -3.2,
+       "ry": 0.8
+      }
+     }
+    },
+    {
+     "ru": "Пото́м ещё одну́ ло́жку.",
+     "de": "Dann noch einen Löffel.",
+     "blick": "varenye"
+    },
+    {
+     "ru": "Де́душка! А дие́та?",
+     "de": "Opa! Und die Diät?",
+     "wer": "kolya",
+     "figuren": {
+      "kolya": {
+       "x": 3.1,
+       "z": -1.5,
+       "ry": 3.141592653589793,
+       "sitzt": true,
+       "beine": true,
+       "podest": 0.08
+      },
+      "dedushka": {
+       "x": 1.27,
+       "z": -2.35,
+       "ry": 1.5707963267948966,
+       "sitzt": true,
+       "beine": true
+      }
+     }
+    },
+    {
+     "ru": "Варе́нье – э́то не са́хар. Э́то фру́кты!",
+     "de": "Konfitüre ist kein Zucker. Das ist Obst!",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "Ох, хи́трый же ты!",
+     "de": "Ach, bist du gerissen!",
+     "wer": "babushka"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Како́й чай хо́чет де́душка?",
+     "de": "Wie möchte Opa seinen Tee?",
+     "richtig": {
+      "ru": "С лимо́ном и без са́хара.",
+      "de": "Mit Zitrone und ohne Zucker."
+     },
+     "falsch": [
+      {
+       "ru": "С са́харом и без лимо́на.",
+       "de": "Mit Zucker und ohne Zitrone.",
+       "hinweis": "Er sagt, er macht Diät. Was lässt er weg?"
+      },
+      {
+       "ru": "С молоко́м и с са́харом.",
+       "de": "Mit Milch und Zucker.",
+       "hinweis": "Milch kommt nicht vor. Hör Mamas Fragen."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ де́душка не берёт са́хар?",
+     "de": "Warum nimmt Opa keinen Zucker?",
+     "richtig": {
+      "ru": "Он на дие́те.",
+      "de": "Er macht Diät."
+     },
+     "falsch": [
+      {
+       "ru": "Са́хара нет.",
+       "de": "Es gibt keinen Zucker.",
+       "hinweis": "Die Zuckerdose steht auf dem Tisch. Was sagt Opa?"
+      },
+      {
+       "ru": "Он не лю́бит сла́дкое.",
+       "de": "Er mag nichts Süßes.",
+       "hinweis": "Die Konfitüre zeigt etwas anderes."
+      }
+     ]
+    },
+    {
+     "ru": "Что берёт де́душка ти́хо?",
+     "de": "Was nimmt Opa heimlich?",
+     "richtig": {
+      "ru": "Он берёт варе́нье.",
+      "de": "Er nimmt Konfitüre."
+     },
+     "falsch": [
+      {
+       "ru": "Он берёт торт.",
+       "de": "Er nimmt Torte.",
+       "hinweis": "Von Torte ist nicht die Rede. Schau auf den Satz mit ти́хо."
+      },
+      {
+       "ru": "Он берёт са́хар.",
+       "de": "Er nimmt Zucker.",
+       "hinweis": "Den Zucker lässt er stehen. Er nimmt etwas anderes."
+      }
+     ]
+    },
+    {
+     "ru": "Что говори́т де́душка о варе́нье?",
+     "de": "Was sagt Opa über die Konfitüre?",
+     "richtig": {
+      "ru": "Э́то фру́кты.",
+      "de": "Das ist Obst."
+     },
+     "falsch": [
+      {
+       "ru": "Э́то лека́рство.",
+       "de": "Das ist Medizin.",
+       "hinweis": "Er begründet es anders. Was steht im Satz?"
+      },
+      {
+       "ru": "Э́то не вку́сно.",
+       "de": "Das ist nicht lecker.",
+       "hinweis": "Er nimmt sogar noch einen Löffel."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    3,
+    6,
+    8,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "vilka",
+   "ru": "Ко́ля накрыва́ет на стол",
+   "de": "Kolja deckt den Tisch",
+   "zeichen": "🍴",
+   "thema": "Besteck: сле́ва, спра́ва",
+   "szenen": [
+    {
+     "ru": "Ко́ля впервы́е накрыва́ет на стол.",
+     "de": "Kolja deckt zum ersten Mal den Tisch.",
+     "blick": "stol_obedenny",
+     "figuren": {
+      "kolya": {
+       "x": 1.0,
+       "z": -3.3,
+       "ry": 1.0,
+       "sitzt": false
+      },
+      "mama": {
+       "x": 3.3,
+       "z": -3.85,
+       "ry": -0.4
+      },
+      "dedushka": {
+       "weg": true
+      },
+      "babushka": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Он ста́вит таре́лки на ска́терть.",
+     "de": "Er stellt die Teller auf die Tischdecke.",
+     "blick": "tarelka"
+    },
+    {
+     "ru": "Ря́дом кладёт салфе́тки и ло́жки.",
+     "de": "Daneben legt er Servietten und Löffel.",
+     "blick": "salfetka"
+    },
+    {
+     "ru": "Ма́ма, где лежи́т ви́лка?",
+     "de": "Mama, wo liegt die Gabel?",
+     "wer": "kolya"
+    },
+    {
+     "ru": "Ви́лка сле́ва, а нож спра́ва.",
+     "de": "Die Gabel links und das Messer rechts.",
+     "wer": "mama",
+     "blick": "vilka",
+     "ort": {
+      "x": 2.1,
+      "z": -0.95,
+      "dreh": 0,
+      "neig": -0.7,
+      "zeige": [
+       1.88,
+       0.77,
+       -2.13,
+       1.98,
+       0.8,
+       -1.87
+      ]
+     }
+    },
+    {
+     "ru": "Ко́ля до́лго ду́мает.",
+     "de": "Kolja denkt lange nach.",
+     "blick": "kolya"
+    },
+    {
+     "ru": "А где у меня́ сле́ва?",
+     "de": "Und wo ist bei mir links?",
+     "wer": "kolya"
+    },
+    {
+     "ru": "Там, где бьётся се́рдце.",
+     "de": "Da, wo das Herz schlägt.",
+     "wer": "mama"
+    },
+    {
+     "ru": "Пото́м все садя́тся за стол.",
+     "de": "Dann setzen sich alle an den Tisch.",
+     "blick": "babushka",
+     "figuren": {
+      "dedushka": {
+       "x": 1.27,
+       "z": -2.35,
+       "ry": 1.5707963267948966,
+       "sitzt": true,
+       "beine": true
+      },
+      "babushka": {
+       "x": 2.15,
+       "z": -3.2,
+       "ry": 0,
+       "sitzt": true,
+       "beine": true
+      },
+      "kolya": {
+       "x": 3.1,
+       "z": -1.5,
+       "ry": 3.141592653589793,
+       "sitzt": true,
+       "beine": true,
+       "podest": 0.08
+      }
+     }
+    },
+    {
+     "ru": "Пе́ред ка́ждым лежи́т то́лько ло́жка.",
+     "de": "Vor jedem liegt nur ein Löffel.",
+     "blick": "lozhka"
+    },
+    {
+     "ru": "А чем мне есть котле́ту?",
+     "de": "Und womit soll ich die Frikadelle essen?",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "Ло́жкой! Э́то но́вая мо́да.",
+     "de": "Mit dem Löffel! Das ist die neue Mode.",
+     "wer": "kolya"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что де́лает Ко́ля?",
+     "de": "Was macht Kolja?",
+     "richtig": {
+      "ru": "Он накрыва́ет на стол.",
+      "de": "Er deckt den Tisch."
+     },
+     "falsch": [
+      {
+       "ru": "Он мо́ет посу́ду.",
+       "de": "Er spült Geschirr.",
+       "hinweis": "Nichts wird gespült. Hör den ersten Satz."
+      },
+      {
+       "ru": "Он ест котле́ту.",
+       "de": "Er isst eine Frikadelle.",
+       "hinweis": "Die Frikadelle essen will jemand anderes."
+      }
+     ]
+    },
+    {
+     "ru": "Где должна́ быть ви́лка?",
+     "de": "Wo soll die Gabel liegen?",
+     "richtig": {
+      "ru": "Ви́лка сле́ва.",
+      "de": "Die Gabel links."
+     },
+     "falsch": [
+      {
+       "ru": "Ви́лка спра́ва.",
+       "de": "Die Gabel rechts.",
+       "hinweis": "Rechts liegt etwas anderes. Hör Mamas Satz genau."
+      },
+      {
+       "ru": "Ви́лка на таре́лке.",
+       "de": "Die Gabel auf dem Teller.",
+       "hinweis": "Mama nennt eine Seite."
+      }
+     ]
+    },
+    {
+     "ru": "Что лежи́т пе́ред ка́ждым?",
+     "de": "Was liegt vor jedem?",
+     "richtig": {
+      "ru": "Пе́ред ка́ждым лежи́т то́лько ло́жка.",
+      "de": "Vor jedem liegt nur ein Löffel."
+     },
+     "falsch": [
+      {
+       "ru": "Пе́ред ка́ждым лежи́т то́лько ви́лка.",
+       "de": "Vor jedem liegt nur eine Gabel.",
+       "hinweis": "Die Frage nach der Gabel kam, aber hingelegt hat er etwas anderes."
+      },
+      {
+       "ru": "Пе́ред ка́ждым лежи́т нож.",
+       "de": "Vor jedem liegt ein Messer.",
+       "hinweis": "Lies den Satz mit то́лько."
+      }
+     ]
+    },
+    {
+     "ru": "Чем де́душка бу́дет есть котле́ту?",
+     "de": "Womit wird Opa die Frikadelle essen?",
+     "richtig": {
+      "ru": "Ло́жкой.",
+      "de": "Mit dem Löffel."
+     },
+     "falsch": [
+      {
+       "ru": "Ви́лкой.",
+       "de": "Mit der Gabel.",
+       "hinweis": "Die gibt es am Tisch nicht. Was antwortet Kolja?"
+      },
+      {
+       "ru": "Рука́ми.",
+       "de": "Mit den Händen.",
+       "hinweis": "Kolja nennt ein Besteckteil."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    2,
+    5,
+    9,
+    11
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-stulya": {
+    "ru": "сту́лья",
+    "de": "die Stühle"
+   },
+   "ziel-u-lyustra": {
+    "ru": "лю́стра",
+    "de": "der Kronleuchter"
+   },
+   "ziel-u-servant": {
+    "ru": "серва́нт",
+    "de": "das Büfett"
+   },
+   "ziel-u-frukty": {
+    "ru": "фру́кты",
+    "de": "das Obst"
+   },
+   "ziel-u-samovar": {
+    "ru": "самова́р",
+    "de": "der Samowar"
+   },
+   "ziel-u-tort": {
+    "ru": "торт",
+    "de": "die Torte"
+   },
+   "ziel-u-svecha": {
+    "ru": "свеча́",
+    "de": "die Kerze"
+   },
+   "ziel-u-vilka": {
+    "ru": "ви́лка",
+    "de": "die Gabel"
+   },
+   "ziel-u-nozh": {
+    "ru": "нож",
+    "de": "das Messer"
+   },
+   "ziel-u-lozhka": {
+    "ru": "ло́жка",
+    "de": "der Löffel"
+   },
+   "ziel-u-bokal": {
+    "ru": "бока́л",
+    "de": "das Weinglas"
+   },
+   "ziel-u-chashka": {
+    "ru": "ча́шка",
+    "de": "die Tasse"
+   },
+   "ziel-u-salfetka": {
+    "ru": "салфе́тка",
+    "de": "die Serviette"
+   },
+   "ziel-u-skatert": {
+    "ru": "ска́терть",
+    "de": "die Tischdecke"
+   },
+   "ziel-u-limon": {
+    "ru": "лимо́н",
+    "de": "die Zitrone"
+   },
+   "ziel-u-sakharnitsa": {
+    "ru": "са́харница",
+    "de": "die Zuckerdose"
+   },
+   "ziel-u-okno": {
+    "ru": "окно́",
+    "de": "das Fenster"
+   },
+   "ziel-u-shtory": {
+    "ru": "што́ры",
+    "de": "die Vorhänge"
+   },
+   "ziel-u-kovyor": {
+    "ru": "ковёр",
+    "de": "der Teppich"
+   },
+   "ziel-u-chasy": {
+    "ru": "часы́",
+    "de": "die Uhr"
+   },
+   "ziel-u-farfor": {
+    "ru": "декорати́вные таре́лки",
+    "de": "die Wandteller"
+   },
+   "ziel-u-posuda": {
+    "ru": "посу́да",
+    "de": "das Geschirr"
+   },
+   "ziel-u-chaynik": {
+    "ru": "зава́рочный ча́йник",
+    "de": "die Teekanne"
+   },
+   "ziel-u-varenye": {
+    "ru": "варе́нье",
+    "de": "die Konfitüre"
+   },
+   "ziel-u-khleb": {
+    "ru": "хлеб",
+    "de": "das Brot"
+   },
+   "ziel-u-salat": {
+    "ru": "сала́т",
+    "de": "der Salat"
+   },
+   "ziel-u-grafin": {
+    "ru": "графи́н",
+    "de": "der Krug mit Kompott"
+   }
+  },
+  "zadaniya": {
+   "titel": "Zu Tisch!",
+   "text": "Die Familie isst. Hör zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "stolovaya01",
+     "ru": "Переда́й мне, пожа́луйста, хлеб.",
+     "de": "Reich mir bitte das Brot.",
+     "ziel": "ziel-u-khleb",
+     "hinweis": "Es liegt im Korb auf dem Tisch.",
+     "falsch": {
+      "ziel-u-tort": "Das ist die Torte. Brot liegt im Korb."
+     },
+     "danach": {
+      "ru": "Спаси́бо большо́е!",
+      "de": "Vielen Dank!"
+     }
+    },
+    {
+     "id": "stolovaya02",
+     "ru": "Нали́й чай из самова́ра.",
+     "de": "Schenk Tee aus dem Samowar ein.",
+     "ziel": "ziel-u-samovar",
+     "hinweis": "Er steht in der Ecke auf dem Tischchen.",
+     "falsch": {
+      "ziel-u-chaynik": "Das ist die Teekanne oben drauf. Gefragt ist der ganze Samowar.",
+      "ziel-u-grafin": "Im Krug ist Kompott, kein Tee."
+     },
+     "danach": {
+      "ru": "Как па́хнет ча́ем!",
+      "de": "Wie es nach Tee duftet!"
+     }
+    },
+    {
+     "id": "stolovaya03",
+     "ru": "Отре́жь мне кусо́к то́рта.",
+     "de": "Schneid mir ein Stück Torte ab.",
+     "ziel": "ziel-u-tort",
+     "hinweis": "Sie steht in der Mitte des Tisches.",
+     "falsch": {
+      "ziel-u-khleb": "Das ist das Brot."
+     },
+     "danach": {
+      "ru": "Како́й краси́вый кусо́к!",
+      "de": "Was für ein schönes Stück!"
+     }
+    },
+    {
+     "id": "stolovaya04",
+     "ru": "Зажги́ свечу́.",
+     "de": "Zünde eine Kerze an.",
+     "ziel": "ziel-u-svecha",
+     "hinweis": "Auf dem Tisch stehen zwei.",
+     "falsch": {
+      "ziel-u-lyustra": "лю́стра ist der Kronleuchter an der Decke. Gesucht ist die Kerze."
+     },
+     "danach": {
+      "ru": "Тепе́рь ую́тно.",
+      "de": "Jetzt ist es gemütlich."
+     }
+    },
+    {
+     "id": "stolovaya05",
+     "ru": "Возьми́ ви́лку.",
+     "de": "Nimm die Gabel.",
+     "ziel": "ziel-u-vilka",
+     "hinweis": "Sie liegt links neben dem Teller.",
+     "falsch": {
+      "ziel-u-nozh": "нож ist das Messer. Die Gabel hat Zinken.",
+      "ziel-u-lozhka": "ло́жка ist der Löffel."
+     },
+     "danach": {
+      "ru": "А тепе́рь мо́жно есть.",
+      "de": "Und jetzt kann man essen."
+     }
+    },
+    {
+     "id": "stolovaya06",
+     "ru": "Дай мне, пожа́луйста, нож.",
+     "de": "Gib mir bitte das Messer.",
+     "ziel": "ziel-u-nozh",
+     "hinweis": "Es liegt rechts neben dem Teller.",
+     "falsch": {
+      "ziel-u-vilka": "ви́лка ist die Gabel."
+     },
+     "danach": {
+      "ru": "Осторо́жно, о́стрый!",
+      "de": "Vorsicht, scharf!"
+     }
+    },
+    {
+     "id": "stolovaya07",
+     "ru": "Положи́ са́хар в чай. Где са́харница?",
+     "de": "Tu Zucker in den Tee. Wo ist die Zuckerdose?",
+     "ziel": "ziel-u-sakharnitsa",
+     "hinweis": "Ein weißer Topf mit zwei Henkeln.",
+     "falsch": {
+      "ziel-u-varenye": "Das ist die Konfitüre."
+     },
+     "danach": {
+      "ru": "Две ло́жки, пожа́луйста.",
+      "de": "Zwei Löffel, bitte."
+     }
+    },
+    {
+     "id": "stolovaya08",
+     "ru": "Поре́жь лимо́н.",
+     "de": "Schneid die Zitrone auf.",
+     "ziel": "ziel-u-limon",
+     "hinweis": "Sie liegt auf einem Tellerchen.",
+     "falsch": {
+      "ziel-u-frukty": "Das sind die anderen Früchte in der Schale."
+     },
+     "danach": {
+      "ru": "Чай с лимо́ном – кла́ссика!",
+      "de": "Tee mit Zitrone – ein Klassiker!"
+     }
+    },
+    {
+     "id": "stolovaya09",
+     "ru": "Возьми́ я́блоко из фрукто́вой ва́зы.",
+     "de": "Nimm einen Apfel aus der Obstschale.",
+     "ziel": "ziel-u-frukty",
+     "hinweis": "Die blaue Schale auf dem Tisch.",
+     "falsch": {
+      "ziel-u-salat": "Das ist der Salat."
+     },
+     "danach": {
+      "ru": "Прия́тного аппети́та!",
+      "de": "Guten Appetit!"
+     }
+    },
+    {
+     "id": "stolovaya10",
+     "ru": "Вы́три рот салфе́ткой.",
+     "de": "Wisch dir den Mund mit der Serviette ab.",
+     "ziel": "ziel-u-salfetka",
+     "hinweis": "Sie liegt links neben dem Teller.",
+     "falsch": {
+      "ziel-u-skatert": "Bloß nicht mit der Tischdecke!"
+     },
+     "danach": {
+      "ru": "Вот тепе́рь хорошо́.",
+      "de": "So ist es gut."
+     }
+    },
+    {
+     "id": "stolovaya11",
+     "ru": "Расстели́ ска́терть.",
+     "de": "Leg die Tischdecke auf.",
+     "ziel": "ziel-u-skatert",
+     "hinweis": "Sie liegt auf dem Tisch.",
+     "falsch": {
+      "ziel-u-salfetka": "Die Serviette ist klein. Gesucht ist die große Decke."
+     },
+     "danach": {
+      "ru": "Как наря́дно!",
+      "de": "Wie festlich!"
+     }
+    },
+    {
+     "id": "stolovaya12",
+     "ru": "Доста́нь ча́шки из серва́нта.",
+     "de": "Hol Tassen aus dem Büfett.",
+     "ziel": "ziel-u-servant",
+     "hinweis": "Der große Schrank mit den Tellern.",
+     "falsch": {
+      "ziel-u-posuda": "Das ist das Geschirr. Gefragt ist der Schrank, aus dem man es holt."
+     },
+     "danach": {
+      "ru": "Э́то ба́бушкин серви́з.",
+      "de": "Das ist Omas Service."
+     }
+    },
+    {
+     "id": "stolovaya13",
+     "ru": "Подними́ бока́л! За здоро́вье!",
+     "de": "Heb das Glas! Auf die Gesundheit!",
+     "ziel": "ziel-u-bokal",
+     "hinweis": "Ein Glas mit langem Stiel.",
+     "falsch": {
+      "ziel-u-chashka": "ча́шка ist die Tasse."
+     },
+     "danach": {
+      "ru": "Ура́!",
+      "de": "Hurra!"
+     }
+    },
+    {
+     "id": "stolovaya14",
+     "ru": "Сади́сь на стул.",
+     "de": "Setz dich auf den Stuhl.",
+     "ziel": "ziel-u-stulya",
+     "hinweis": "Ein freier Stuhl am Tisch.",
+     "falsch": {
+      "ziel-u-kovyor": "Auf dem Teppich sitzt man nicht beim Essen."
+     },
+     "danach": {
+      "ru": "Вот так, хорошо́!",
+      "de": "So, gut!"
+     }
+    },
+    {
+     "id": "stolovaya15",
+     "ru": "Откро́й окно́, пожа́луйста, тут жа́рко.",
+     "de": "Mach bitte das Fenster auf, es ist heiß hier.",
+     "ziel": "ziel-u-okno",
+     "hinweis": "Es ist an der rechten Wand.",
+     "falsch": {
+      "ziel-u-shtory": "Das sind die Vorhänge. Öffne das Fenster selbst."
+     },
+     "danach": {
+      "ru": "Све́жий во́здух!",
+      "de": "Frische Luft!"
+     }
+    },
+    {
+     "id": "stolovaya16",
+     "ru": "Ско́лько вре́мени? Посмотри́ на часы́.",
+     "de": "Wie spät ist es? Schau auf die Uhr.",
+     "ziel": "ziel-u-chasy",
+     "hinweis": "Sie hängt an der linken Wand.",
+     "falsch": {
+      "ziel-u-farfor": "Das sind die Wandteller."
+     },
+     "danach": {
+      "ru": "Уже́ два часа́.",
+      "de": "Es ist schon zwei Uhr."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "sbez",
+   "titel": "Mit oder ohne",
+   "zeichen": "☕",
+   "art": "luecke",
+   "regel": "<p><b>с</b> (mit) + <b>Instrumental</b>: чай <b>с</b> лимо́н<b>ом</b>. <b>без</b> (ohne) + <b>Genitiv</b>: чай <b>без</b> са́хар<b>а</b>.</p><table><tr><th>Grundform</th><th>с …</th><th>без …</th></tr><tr><td>лимо́н</td><td>с лимо́ном</td><td>без лимо́на</td></tr><tr><td>молоко́</td><td>с молоко́м</td><td>без молока́</td></tr><tr><td>соль</td><td>с со́лью</td><td>без со́ли</td></tr><tr><td>варе́нье</td><td>с варе́ньем</td><td>без варе́нья</td></tr><tr><td>я́блоки</td><td>с я́блоками</td><td>без я́блок</td></tr></table>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "Я пью чай с ….",
+     "de": "Ich trinke Tee mit Zitrone.",
+     "richtig": {
+      "text": "лимо́ном",
+      "erkl": "с + Instrumental: лимо́н → лимо́ном.",
+      "de": "Ich trinke Tee mit Zitrone."
+     },
+     "falsch": [
+      {
+       "text": "лимо́на",
+       "de": "der Zitrone",
+       "hinweis": "Das ist der Genitiv, der steht nach без. Nach с: Instrumental."
+      },
+      {
+       "text": "лимо́н",
+       "de": "die Zitrone",
+       "hinweis": "Nominativ. Nach с muss der Instrumental stehen."
+      }
+     ],
+     "blick": "limon"
+    },
+    {
+     "text": "Де́душка пьёт чай без ….",
+     "de": "Opa trinkt Tee ohne Zucker.",
+     "richtig": {
+      "text": "са́хара",
+      "erkl": "без + Genitiv: са́хар → са́хара.",
+      "de": "Opa trinkt Tee ohne Zucker."
+     },
+     "falsch": [
+      {
+       "text": "са́харом",
+       "de": "mit dem Zucker",
+       "hinweis": "Das ist der Instrumental, der steht nach с."
+      },
+      {
+       "text": "са́хар",
+       "de": "der Zucker",
+       "hinweis": "Nach без steht der Genitiv."
+      }
+     ],
+     "blick": "sakharnitsa"
+    },
+    {
+     "text": "Мы пьём чай с ….",
+     "de": "Wir trinken Tee mit Konfitüre.",
+     "richtig": {
+      "text": "варе́ньем",
+      "erkl": "с + Instrumental: варе́нье → варе́ньем.",
+      "de": "Wir trinken Tee mit Konfitüre."
+     },
+     "falsch": [
+      {
+       "text": "варе́нья",
+       "de": "der Konfitüre",
+       "hinweis": "Genitiv steht nach без."
+      },
+      {
+       "text": "варе́нье",
+       "de": "die Konfitüre",
+       "hinweis": "Nach с steht der Instrumental."
+      }
+     ],
+     "blick": "varenye"
+    },
+    {
+     "text": "Ба́бушка пьёт ко́фе с ….",
+     "de": "Oma trinkt Kaffee mit Milch.",
+     "richtig": {
+      "text": "молоко́м",
+      "erkl": "с + Instrumental: молоко́ → молоко́м.",
+      "de": "Oma trinkt Kaffee mit Milch."
+     },
+     "falsch": [
+      {
+       "text": "молока́",
+       "de": "der Milch",
+       "hinweis": "Genitiv steht nach без."
+      },
+      {
+       "text": "молоко́",
+       "de": "die Milch",
+       "hinweis": "Nach с steht der Instrumental."
+      }
+     ]
+    },
+    {
+     "text": "Суп без … невку́сный.",
+     "de": "Suppe ohne Salz schmeckt nicht.",
+     "richtig": {
+      "text": "со́ли",
+      "erkl": "без + Genitiv: соль ist weiblich → со́ли.",
+      "de": "Suppe ohne Salz schmeckt nicht."
+     },
+     "falsch": [
+      {
+       "text": "со́лью",
+       "de": "mit Salz",
+       "hinweis": "Das ist der Instrumental, der steht nach с."
+      },
+      {
+       "text": "соль",
+       "de": "das Salz",
+       "hinweis": "Nach без steht der Genitiv."
+      }
+     ]
+    },
+    {
+     "text": "Бутербро́д с ….",
+     "de": "Ein belegtes Brot mit Käse.",
+     "richtig": {
+      "text": "сы́ром",
+      "erkl": "с + Instrumental: сыр → сы́ром.",
+      "de": "Ein belegtes Brot mit Käse."
+     },
+     "falsch": [
+      {
+       "text": "сы́ра",
+       "de": "des Käses",
+       "hinweis": "Genitiv steht nach без."
+      },
+      {
+       "text": "сыр",
+       "de": "der Käse",
+       "hinweis": "Nach с steht der Instrumental."
+      }
+     ]
+    },
+    {
+     "text": "Пиро́г с ….",
+     "de": "Ein Kuchen mit Äpfeln.",
+     "richtig": {
+      "text": "я́блоками",
+      "erkl": "с + Instrumental Mehrzahl: я́блоки → я́блоками.",
+      "de": "Ein Kuchen mit Äpfeln."
+     },
+     "falsch": [
+      {
+       "text": "я́блок",
+       "de": "der Äpfel (ohne)",
+       "hinweis": "Genitiv Mehrzahl steht nach без."
+      },
+      {
+       "text": "я́блоки",
+       "de": "die Äpfel",
+       "hinweis": "Nach с steht der Instrumental: -ами."
+      }
+     ]
+    },
+    {
+     "text": "Мне, пожа́луйста, сала́т без ….",
+     "de": "Für mich bitte Salat ohne Zwiebel.",
+     "richtig": {
+      "text": "лу́ка",
+      "erkl": "без + Genitiv: лук → лу́ка.",
+      "de": "Für mich bitte Salat ohne Zwiebel."
+     },
+     "falsch": [
+      {
+       "text": "лу́ком",
+       "de": "mit Zwiebel",
+       "hinweis": "Das ist der Instrumental, der steht nach с."
+      },
+      {
+       "text": "лук",
+       "de": "die Zwiebel",
+       "hinweis": "Nach без steht der Genitiv."
+      }
+     ]
+    },
+    {
+     "text": "Торт без … для де́душки.",
+     "de": "Eine Torte ohne Nüsse für Opa.",
+     "richtig": {
+      "text": "оре́хов",
+      "erkl": "без + Genitiv Mehrzahl: оре́х → оре́хов.",
+      "de": "Eine Torte ohne Nüsse für Opa."
+     },
+     "falsch": [
+      {
+       "text": "оре́хами",
+       "de": "mit Nüssen",
+       "hinweis": "Das ist der Instrumental, der steht nach с."
+      },
+      {
+       "text": "оре́хи",
+       "de": "die Nüsse",
+       "hinweis": "Nach без steht der Genitiv: -ов."
+      }
+     ],
+     "blick": "tort"
+    },
+    {
+     "text": "Ко́ля ест ка́шу … варе́нья.",
+     "de": "Kolja isst den Brei ohne Konfitüre.",
+     "richtig": {
+      "text": "без",
+      "erkl": "Das Wort danach steht im Genitiv (варе́нья): без + Genitiv.",
+      "de": "Kolja isst den Brei ohne Konfitüre."
+     },
+     "falsch": [
+      {
+       "text": "с",
+       "de": "mit",
+       "hinweis": "с verlangt den Instrumental: с варе́ньем."
+      },
+      {
+       "text": "из",
+       "de": "aus",
+       "hinweis": "из heißt „aus“. Hier ist gemeint: ohne."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stol",
+   "titel": "Am Tisch",
+   "zeichen": "🧩",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p>Lege den Satz aus den Wörtern. Bei Tisch sagt man: <b>Прия́тного аппети́та!</b> (Guten Appetit!), <b>За ва́ше здоро́вье!</b> (Auf Ihr Wohl!)</p>",
+   "aufgaben": [
+    {
+     "ru": "За ва́ше здоро́вье, дороги́е го́сти!",
+     "de": "Auf Ihr Wohl, liebe Gäste!",
+     "dazu": [
+      "здоро́вья"
+     ],
+     "auch": [
+      "Дороги́е го́сти, за ва́ше здоро́вье!"
+     ],
+     "erkl": "за ва́ше здоро́вье – Akkusativ, denn за (auf etwas trinken) verlangt ihn."
+    },
+    {
+     "ru": "Мне чай с лимо́ном, пожа́луйста.",
+     "de": "Für mich bitte Tee mit Zitrone.",
+     "dazu": [
+      "лимо́на"
+     ],
+     "auch": [
+      "Пожа́луйста, мне чай с лимо́ном."
+     ],
+     "erkl": "с лимо́ном – Instrumental, denn с verlangt ihn. мне – Dativ, denn wem?"
+    },
+    {
+     "ru": "Мы пьём чай без са́хара.",
+     "de": "Wir trinken Tee ohne Zucker.",
+     "dazu": [
+      "са́харом"
+     ],
+     "auch": [
+      "Чай мы пьём без са́хара."
+     ],
+     "erkl": "без са́хара – Genitiv, denn без verlangt ihn."
+    },
+    {
+     "ru": "Переда́йте, пожа́луйста, соль.",
+     "de": "Reichen Sie mir bitte das Salz.",
+     "dazu": [
+      "со́ли"
+     ],
+     "auch": [
+      "Пожа́луйста, переда́йте соль."
+     ],
+     "erkl": "соль – Akkusativ, denn was? Weiblich auf -ь: unverändert."
+    },
+    {
+     "ru": "Прия́тного аппети́та!",
+     "de": "Guten Appetit!",
+     "dazu": [
+      "аппети́т"
+     ],
+     "erkl": "Genitiv, weil man „(ich wünsche) guten Appetit“ sagt."
+    },
+    {
+     "ru": "Спаси́бо, всё о́чень вку́сно!",
+     "de": "Danke, alles ist sehr lecker!",
+     "dazu": [
+      "вку́сный"
+     ],
+     "auch": [
+      "Всё о́чень вку́сно, спаси́бо!"
+     ],
+     "erkl": "вку́сно – Kurzform, sie passt zu всё (sächlich)."
+    },
+    {
+     "ru": "Дава́йте вы́пьем за ба́бушку!",
+     "de": "Lasst uns auf Oma anstoßen!",
+     "dazu": [
+      "ба́бушка"
+     ],
+     "erkl": "за ба́бушку – Akkusativ, denn за (auf jemanden trinken) verlangt ihn."
+    },
+    {
+     "ru": "Угоща́йтесь, пожа́луйста!",
+     "de": "Bitte greifen Sie zu!",
+     "dazu": [
+      "угоща́ю"
+     ],
+     "auch": [
+      "Пожа́луйста, угоща́йтесь!"
+     ],
+     "erkl": "угоща́йтесь – Befehlsform: „bedienen Sie sich“."
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Mit, ohne, für wen?",
+   "zeichen": "🥂",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Tippe links ein russisches und rechts das passende deutsche Wort an.</p>",
+   "aufgaben": [
+    {
+     "titel": "Zu Tisch",
+     "paare": [
+      [
+       "прия́тного аппети́та",
+       "guten Appetit"
+      ],
+      [
+       "за здоро́вье",
+       "auf die Gesundheit"
+      ],
+      [
+       "угоща́йтесь",
+       "greifen Sie zu"
+      ],
+      [
+       "на здоро́вье",
+       "gern geschehen (beim Essen)"
+      ],
+      [
+       "ещё ча́ю?",
+       "noch Tee?"
+      ]
+     ]
+    },
+    {
+     "titel": "Besteck und Geschirr",
+     "paare": [
+      [
+       "ви́лка",
+       "Gabel"
+      ],
+      [
+       "нож",
+       "Messer"
+      ],
+      [
+       "ло́жка",
+       "Löffel"
+      ],
+      [
+       "таре́лка",
+       "Teller"
+      ],
+      [
+       "ча́шка",
+       "Tasse"
+      ]
+     ]
+    },
+    {
+     "titel": "Mit oder ohne",
+     "paare": [
+      [
+       "с лимо́ном",
+       "mit Zitrone"
+      ],
+      [
+       "без са́хара",
+       "ohne Zucker"
+      ],
+      [
+       "с молоко́м",
+       "mit Milch"
+      ],
+      [
+       "без со́ли",
+       "ohne Salz"
+      ],
+      [
+       "с мёдом",
+       "mit Honig"
+      ]
+     ]
+    },
+    {
+     "titel": "Die Familie",
+     "paare": [
+      [
+       "ба́бушка",
+       "Oma"
+      ],
+      [
+       "де́душка",
+       "Opa"
+      ],
+      [
+       "го́сти",
+       "Gäste"
+      ],
+      [
+       "юбиле́й",
+       "runder Geburtstag"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

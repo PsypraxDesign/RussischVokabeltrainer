@@ -108,6 +108,7 @@
             function raumKarte(r) {
                 // Russisch zählt das Erdgeschoss mit: второ́й эта́ж = deutscher 1. Stock
                 const nr = r.etage_nr || (/второ́м/.test(r.etage || '') ? 2 : 0);
+                const drin = G.module.find(m => m.id === ({ dvor: 'garazh' }[r.id] || r.id) && m.grafik.raum3d);     // das Zimmer gibt es als begehbaren Raum
                 raumZeile.hidden = true;
                 karte.classList.remove('leer');
                 karte.innerHTML = `
@@ -121,7 +122,9 @@
                   ${r.hinweis ? `<div class="wk-hinweis">💡 ${G.esc(r.hinweis)}</div>` : ''}
                   ${nr >= 2 ? `<div class="wk-hinweis">💡 Russisch zählt das Erdgeschoss mit: ${Zahlwort.ordinal(nr)} эта́ж ist bei uns der ${nr - 1}. Stock.</div>` : ''}
                   ${nr === 1 ? '<div class="wk-hinweis">💡 пе́рвый эта́ж ist das Erdgeschoss – Russisch zählt es mit.</div>' : ''}
-                  <p class="klein">${woerter.some(w => w.raum === r.id) ? 'Tippe im Zimmer auf die Dinge.' : 'Hier gibt es nichts zu entdecken – nur das Wort selbst.'}</p>`;
+                  <p class="klein">${woerter.some(w => w.raum === r.id) ? 'Tippe im Zimmer auf die Dinge.' : 'Hier gibt es nichts zu entdecken – nur das Wort selbst.'}</p>
+                  ${drin ? '<div class="knopf-reihe"><button class="knopf-haupt" id="ins-zimmer">🚪 In 3D hineingehen <span>→</span></button></div>' : ''}`;
+                if (drin) karte.querySelector('#ins-zimmer').addEventListener('click', () => G.oeffneModul(drin.id));
                 einblenden();
                 sprechKnoepfe(karte);
             }

@@ -1,0 +1,61 @@
+"""Wörterbuch, Zimmer stolovaya (Esszimmer). ' nach dem Vokal = Betonung."""
+
+
+def _b(t):
+    return t.replace("'", "\u0301")
+
+
+_ROH = {
+    "аппетит": ("аппети'т", "der Appetit", "Nomen m, Nominativ/Akkusativ Sg."),
+    "бабушкин": ("ба'бушкин", "Omas", "Possessivadjektiv m"),
+    "бабушкина": ("ба'бушкин", "Omas", "Possessivadjektiv f"),
+    "бьется": ("би'ться", "schlagen (vom Herzen)", "Verb, он/она'/оно'"),
+    "декоративные": ("декорати'вный", "dekorativ, Zier-", "Adjektiv Pl."),
+    "диета": ("дие'та", "die Diät", "Nomen f, Nominativ Sg."),
+    "диете": ("дие'та", "die Diät", "Nomen f, Präpositiv Sg. – на дие'те = auf Diät"),
+    "должна": ("до'лжен", "müssen, sollen", "Kurzform f"),
+    "задувает": ("задува'ть", "ausblasen", "Verb, она'"),
+    "закрываем": ("закрыва'ть", "schließen, zuziehen", "Verb, мы"),
+    "каждым": ("ка'ждый", "jeder", "Pronomen m, Instrumental Sg."),
+    "картиной": ("карти'на", "das Bild", "Nomen f, Instrumental Sg."),
+    "классика": ("кла'ссика", "der Klassiker", "Nomen f, Nominativ Sg."),
+    "ложки": ("ло'жка", "der Löffel", "Nomen f, Nominativ/Akkusativ Pl. oder Genitiv Sg."),
+    "мода": ("мо'да", "die Mode", "Nomen f, Nominativ Sg."),
+    "моет": ("мыть", "waschen, spülen", "Verb, он"),
+    "накрывает": ("накрыва'ть", "decken (den Tisch)", "Verb, он/она' – накрыва'ть на стол = den Tisch decken"),
+    "налий": ("нали'ть", "eingießen", "Verb, Befehlsform"),
+    "нарядно": ("наря'дно", "festlich", "Adverb"),
+    "нет-нет": ("нет", "nein, nein", "Partikel, verdoppelt"),
+    "обеденным": ("обе'денный", "Ess- (обе'денный стол: Esstisch)", "Adjektiv m, Instrumental Sg."),
+    "ох": ("ох", "ach!", "Ausruf"),
+    "передайте": ("переда'ть", "reichen, weitergeben", "Verb, Befehlsform Pl./höflich"),
+    "подарили": ("подари'ть", "schenken", "Verb, Vergangenheit Pl."),
+    "портрете": ("портре'т", "das Porträt", "Nomen m, Präpositiv Sg."),
+    "поставим": ("поста'вить", "hinstellen", "Verb, мы (Zukunft)"),
+    "поставят": ("поста'вить", "hinstellen", "Verb, они' (Zukunft)"),
+    "праздник": ("пра'здник", "das Fest", "Nomen m, Nominativ Sg."),
+    "расстели": ("расстели'ть", "ausbreiten", "Verb, Befehlsform"),
+    "рот": ("рот", "der Mund", "Nomen m, Akkusativ Sg."),
+    "салфетки": ("салфе'тка", "die Serviette", "Nomen f, Akkusativ Pl."),
+    "салфеткой": ("салфе'тка", "die Serviette", "Nomen f, Instrumental Sg."),
+    "сбылось": ("сбы'ться", "in Erfüllung gehen", "Verb, Vergangenheit n"),
+    "свечами": ("свеча'", "die Kerze", "Nomen f, Instrumental Pl."),
+    "свечей": ("свеча'", "die Kerze", "Nomen f, Genitiv Pl."),
+    "серванта": ("серва'нт", "das Büfett", "Nomen m, Genitiv Sg."),
+    "серванте": ("серва'нт", "das Büfett", "Nomen m, Präpositiv Sg."),
+    "сердце": ("се'рдце", "das Herz", "Nomen n, Nominativ Sg."),
+    "ставит": ("ста'вить", "stellen", "Verb, он/она'"),
+    "стелет": ("стели'ть", "ausbreiten, auflegen", "Verb, она'"),
+    "столовую": ("столо'вая", "das Esszimmer", "Nomen f, Akkusativ Sg."),
+    "твое": ("твой", "dein", "Pronomen n, Nominativ/Akkusativ Sg."),
+    "угощайтесь": ("угоща'ться", "sich bedienen, zugreifen", "Verb, Befehlsform Pl./höflich"),
+    "угощаю": ("угоща'ть", "bewirten", "Verb, я"),
+    "фруктовой": ("фрукто'вый", "Obst-", "Adjektiv f, Genitiv Sg."),
+    "хитрый": ("хи'трый", "schlau, gerissen", "Adjektiv m, Nominativ Sg."),
+    "чайнике": ("ча'йник", "die Kanne", "Nomen m, Präpositiv Sg."),
+    "ьем": None,
+    "ья": None,
+    "юбилей": ("юбиле'й", "der runde Geburtstag", "Nomen m, Nominativ Sg."),
+}
+
+EINTRAEGE = {k: (tuple(_b(x) for x in v) if v else None) for k, v in _ROH.items()}

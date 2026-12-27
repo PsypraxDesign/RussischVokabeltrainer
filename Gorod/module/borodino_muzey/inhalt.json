@@ -1,0 +1,2345 @@
+{
+ "entdecken_hinweis": "Du bist im Museum am Schlachtfeld. Die Schaustücke sind nachgebaut und zeigen, wie solche Dinge aussahen, sie sind keine Originale. Tippe alles an: Jedes Ding hat einen Namen.",
+ "woerter": [
+  {
+   "id": "portret",
+   "ru": "портре́т",
+   "de": "das Porträt",
+   "genus": "m",
+   "hotspot": "hs-portret",
+   "satz": "Э́то портре́т генера́ла.",
+   "satz_de": "Das ist das Porträt eines Generals.",
+   "hinweis": "генера́ла – Genitiv, denn wessen Porträt?"
+  },
+  {
+   "id": "karta",
+   "ru": "ка́рта",
+   "de": "die Karte",
+   "genus": "f",
+   "hotspot": "hs-karta",
+   "satz": "Посмотри́ на ка́рту!",
+   "satz_de": "Schau auf die Karte!",
+   "hinweis": "на ка́рту – Akkusativ, denn wohin schaust du?"
+  },
+  {
+   "id": "stikhotvorenie",
+   "ru": "стихотворе́ние",
+   "de": "das Gedicht",
+   "genus": "n",
+   "hotspot": "hs-stikhotvorenie",
+   "satz": "Ма́ша чита́ет стихотворе́ние.",
+   "satz_de": "Mascha liest das Gedicht.",
+   "hinweis": "стихотворе́ние – Akkusativ, sächlich: wie im Nominativ."
+  },
+  {
+   "id": "maket",
+   "ru": "маке́т",
+   "de": "das Modell",
+   "genus": "m",
+   "hotspot": "hs-maket",
+   "satz": "На маке́те видна́ река́.",
+   "satz_de": "Auf dem Modell sieht man den Fluss.",
+   "hinweis": "на маке́те – Präpositiv, denn wo? видна́ – Kurzform, weiblich wie река́."
+  },
+  {
+   "id": "soldatik",
+   "ru": "солда́тики",
+   "de": "die Spielfiguren (Soldaten)",
+   "genus": "pl",
+   "hotspot": "hs-soldatik",
+   "satz": "Солда́тики стоя́т ряда́ми.",
+   "satz_de": "Die Figuren stehen in Reihen.",
+   "hinweis": "ряда́ми – in Reihen: Instrumental Mehrzahl."
+  },
+  {
+   "id": "flazhok",
+   "ru": "флажо́к",
+   "de": "das Fähnchen",
+   "genus": "m",
+   "hotspot": "hs-flazhok",
+   "satz": "Кра́сный флажо́к на холме́.",
+   "satz_de": "Ein rotes Fähnchen auf dem Hügel.",
+   "hinweis": "флажо́к ist die Verkleinerung von флаг."
+  },
+  {
+   "id": "mundir",
+   "ru": "мунди́р",
+   "de": "die Uniform",
+   "genus": "m",
+   "hotspot": "hs-mundir",
+   "satz": "Э́то ста́рый мунди́р.",
+   "satz_de": "Das ist eine alte Uniform.",
+   "hinweis": "мунди́р ist männlich, deshalb ста́рый."
+  },
+  {
+   "id": "kiver",
+   "ru": "ки́вер",
+   "de": "der Tschako (hoher Helm)",
+   "genus": "m",
+   "hotspot": "hs-kiver",
+   "satz": "Ки́вер о́чень высо́кий.",
+   "satz_de": "Der Tschako ist sehr hoch.",
+   "hinweis": "ки́вер ist männlich: высо́кий."
+  },
+  {
+   "id": "sablya",
+   "ru": "са́бля",
+   "de": "der Säbel",
+   "genus": "f",
+   "hotspot": "hs-sablya",
+   "satz": "Са́бля лежи́т в витри́не.",
+   "satz_de": "Der Säbel liegt in der Vitrine.",
+   "hinweis": "в витри́не – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "ruzhyo",
+   "ru": "ружьё",
+   "de": "das Gewehr",
+   "genus": "n",
+   "hotspot": "hs-ruzhyo",
+   "satz": "Ружьё дли́нное и тяжёлое.",
+   "satz_de": "Das Gewehr ist lang und schwer.",
+   "hinweis": "ружьё ist sächlich: дли́нное, тяжёлое."
+  },
+  {
+   "id": "pushka",
+   "ru": "пу́шка",
+   "de": "die Kanone",
+   "genus": "f",
+   "hotspot": "hs-pushka",
+   "satz": "Пу́шка стои́т в углу́.",
+   "satz_de": "Die Kanone steht in der Ecke.",
+   "hinweis": "в углу́ – Präpositiv mit Sonderendung -у́."
+  },
+  {
+   "id": "baraban",
+   "ru": "бараба́н",
+   "de": "die Trommel",
+   "genus": "m",
+   "hotspot": "hs-baraban",
+   "satz": "Бараба́н кра́сный.",
+   "satz_de": "Die Trommel ist rot.",
+   "hinweis": "бараба́н ist männlich: кра́сный."
+  },
+  {
+   "id": "znamya",
+   "ru": "зна́мя",
+   "de": "die Fahne (das Banner)",
+   "genus": "n",
+   "hotspot": "hs-znamya",
+   "satz": "Зна́мя виси́т на дре́вке.",
+   "satz_de": "Das Banner hängt an der Stange.",
+   "hinweis": "зна́мя ist sächlich, obwohl es auf -я endet. на дре́вке – Präpositiv."
+  },
+  {
+   "id": "kareta",
+   "ru": "каре́та",
+   "de": "die Kutsche",
+   "genus": "f",
+   "hotspot": "hs-kareta",
+   "satz": "В каре́те е́здил Куту́зов.",
+   "satz_de": "Mit der Kutsche fuhr Kutusow.",
+   "hinweis": "в каре́те – Präpositiv; е́здить – fahren (öfter)."
+  },
+  {
+   "id": "medal",
+   "ru": "меда́ль",
+   "de": "die Medaille",
+   "genus": "f",
+   "hotspot": "hs-medal",
+   "satz": "Меда́ль за хра́брость.",
+   "satz_de": "Eine Medaille für Tapferkeit.",
+   "hinweis": "за хра́брость – Akkusativ, denn wofür?"
+  },
+  {
+   "id": "vitrina",
+   "ru": "витри́на",
+   "de": "die Vitrine",
+   "genus": "f",
+   "hotspot": "hs-vitrina",
+   "satz": "Не тро́гай витри́ну!",
+   "satz_de": "Fass die Vitrine nicht an!",
+   "hinweis": "витри́ну – Akkusativ, denn was? Endung -а → -у."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "На стене́ портре́ты.",
+   "satz_de": "An der Wand hängen Porträts.",
+   "hinweis": "на стене́ – Präpositiv, denn wo? Endung -а́ → -е́."
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke",
+   "genus": "m",
+   "satz": "Потоло́к высо́кий.",
+   "satz_de": "Die Decke ist hoch.",
+   "hinweis": "потоло́к ist männlich: высо́кий."
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Fußboden",
+   "genus": "m",
+   "satz": "Пол скрипи́т.",
+   "satz_de": "Der Boden knarrt.",
+   "hinweis": "пол ist männlich."
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Пли́нтус тёмный.",
+   "satz_de": "Die Fußleiste ist dunkel.",
+   "hinweis": "тёмный – männlich wie пли́нтус."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "За окно́м по́ле.",
+   "satz_de": "Hinter dem Fenster ist das Feld.",
+   "hinweis": "за окно́м – Instrumental, denn wo? за (hinter)."
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "Не сади́сь на подоко́нник!",
+   "satz_de": "Setz dich nicht auf die Fensterbank!",
+   "hinweis": "на подоко́нник – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Дверь откры́та.",
+   "satz_de": "Die Tür ist offen.",
+   "hinweis": "дверь ist weiblich: откры́та."
+  },
+  {
+   "id": "shtory",
+   "ru": "што́ры",
+   "de": "die Vorhänge",
+   "genus": "pl",
+   "satz": "Што́ры закры́ты от со́лнца.",
+   "satz_de": "Die Vorhänge sind wegen der Sonne zugezogen.",
+   "hinweis": "от со́лнца – Genitiv, denn от (vor, von) verlangt ihn."
+  },
+  {
+   "id": "karniz",
+   "ru": "карни́з",
+   "de": "die Gardinenstange",
+   "genus": "m",
+   "satz": "Што́ры вися́т на карни́зе.",
+   "satz_de": "Die Vorhänge hängen an der Stange.",
+   "hinweis": "на карни́зе – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "batareya",
+   "ru": "батаре́я",
+   "de": "der Heizkörper",
+   "genus": "f",
+   "satz": "Батаре́я тёплая.",
+   "satz_de": "Der Heizkörper ist warm.",
+   "hinweis": "тёплая – weiblich wie батаре́я."
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель у две́ри.",
+   "satz_de": "Der Schalter ist an der Tür.",
+   "hinweis": "у две́ри – Genitiv, denn у (bei) verlangt ihn."
+  },
+  {
+   "id": "rozetka",
+   "ru": "розе́тка",
+   "de": "die Steckdose",
+   "genus": "f",
+   "satz": "Розе́тка в углу́.",
+   "satz_de": "Die Steckdose ist in der Ecke.",
+   "hinweis": "в углу́ – Präpositiv mit Sonderendung -у́."
+  },
+  {
+   "id": "lyustra",
+   "ru": "лю́стра",
+   "de": "der Kronleuchter",
+   "genus": "f",
+   "satz": "Лю́стра све́тит я́рко.",
+   "satz_de": "Der Leuchter scheint hell.",
+   "hinweis": "я́рко – hell (wie?)."
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка",
+   "de": "das Schildchen",
+   "genus": "f",
+   "satz": "Прочита́й табли́чку.",
+   "satz_de": "Lies das Schild.",
+   "hinweis": "табли́чку – Akkusativ, denn was?"
+  },
+  {
+   "id": "postament",
+   "ru": "постаме́нт",
+   "de": "das Podest",
+   "genus": "m",
+   "satz": "Мунди́ры стоя́т на постаме́нте.",
+   "satz_de": "Die Uniformen stehen auf einem Podest.",
+   "hinweis": "на постаме́нте – Präpositiv, denn wo?"
+  },
+  {
+   "id": "yadro",
+   "ru": "ядро́",
+   "de": "die Kanonenkugel",
+   "genus": "n",
+   "satz": "Тяжёлое ядро́.",
+   "satz_de": "Eine schwere Kugel.",
+   "hinweis": "тяжёлое – sächlich wie ядро́."
+  },
+  {
+   "id": "pistolet",
+   "ru": "пистоле́т",
+   "de": "die Pistole",
+   "genus": "m",
+   "satz": "Пистоле́т в витри́не.",
+   "satz_de": "Die Pistole liegt in der Vitrine.",
+   "hinweis": "в витри́не – Präpositiv, denn wo?"
+  },
+  {
+   "id": "koleso",
+   "ru": "колесо́",
+   "de": "das Rad",
+   "genus": "n",
+   "satz": "У каре́ты больши́е колёса.",
+   "satz_de": "Die Kutsche hat große Räder.",
+   "hinweis": "у каре́ты – Genitiv; Mehrzahl колёса mit ё."
+  },
+  {
+   "id": "kanat",
+   "ru": "кана́т",
+   "de": "die Absperrkordel",
+   "genus": "m",
+   "satz": "За кана́т нельзя́!",
+   "satz_de": "Hinter die Kordel darf man nicht!",
+   "hinweis": "за кана́т – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "kassa",
+   "ru": "ка́сса",
+   "de": "die Kasse",
+   "genus": "f",
+   "satz": "Биле́ты мо́жно купи́ть в ка́ссе.",
+   "satz_de": "Karten kann man an der Kasse kaufen.",
+   "hinweis": "в ка́ссе – Präpositiv, denn wo?"
+  },
+  {
+   "id": "bilet",
+   "ru": "биле́т",
+   "de": "die Eintrittskarte",
+   "genus": "m",
+   "satz": "Вот ваш биле́т.",
+   "satz_de": "Hier ist Ihre Karte.",
+   "hinweis": "биле́т ist männlich: ваш."
+  },
+  {
+   "id": "kniga",
+   "ru": "кни́га",
+   "de": "das Buch",
+   "genus": "f",
+   "satz": "Э́та кни́га о 1812 го́де.",
+   "satz_de": "Dieses Buch handelt vom Jahr 1812.",
+   "hinweis": "о го́де – Präpositiv, denn о (über) verlangt ihn."
+  },
+  {
+   "id": "obyavlenie",
+   "ru": "объявле́ние",
+   "de": "der Aushang",
+   "genus": "n",
+   "satz": "На объявле́нии напи́сано «Ти́хо».",
+   "satz_de": "Auf dem Aushang steht „Ruhe“.",
+   "hinweis": "на объявле́нии – Präpositiv; bei -ие endet er auf -ии."
+  },
+  {
+   "id": "skameyka",
+   "ru": "скаме́йка",
+   "de": "die Bank",
+   "genus": "f",
+   "satz": "Ся́дьте на скаме́йку.",
+   "satz_de": "Setzen Sie sich auf die Bank.",
+   "hinweis": "на скаме́йку – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "kovyor",
+   "ru": "ковёр",
+   "de": "der Teppich",
+   "genus": "m",
+   "satz": "Ковёр кра́сный.",
+   "satz_de": "Der Teppich ist rot.",
+   "hinweis": "ковёр → на ковре́: das ё fällt weg."
+  },
+  {
+   "id": "urna",
+   "ru": "у́рна",
+   "de": "der Abfalleimer",
+   "genus": "f",
+   "satz": "Брось биле́т в у́рну.",
+   "satz_de": "Wirf die Karte in den Abfalleimer.",
+   "hinweis": "в у́рну – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "tsvetok",
+   "ru": "цвето́к",
+   "de": "die Pflanze",
+   "genus": "m",
+   "satz": "Цвето́к стои́т у окна́.",
+   "satz_de": "Die Pflanze steht am Fenster.",
+   "hinweis": "у окна́ – Genitiv, denn у verlangt ihn."
+  },
+  {
+   "id": "gid",
+   "ru": "экскурсово́д",
+   "de": "die Führerin",
+   "genus": "m",
+   "satz": "Экскурсово́д жда́ла нас у две́ри.",
+   "satz_de": "Die Führerin wartete an der Tür auf uns.",
+   "hinweis": "экскурсово́д ist grammatisch männlich; bei einer Frau steht das Verb oft weiblich: жда́ла."
+  },
+  {
+   "id": "masha",
+   "ru": "Ма́ша",
+   "de": "Mascha",
+   "genus": "f",
+   "satz": "Ма́ша смо́трит на маке́т.",
+   "satz_de": "Mascha schaut auf das Modell.",
+   "hinweis": "на маке́т – Akkusativ, denn wohin schaut sie?"
+  },
+  {
+   "id": "papa",
+   "ru": "па́па",
+   "de": "Papa",
+   "genus": "m",
+   "satz": "Па́па покупа́ет биле́ты.",
+   "satz_de": "Papa kauft die Karten.",
+   "hinweis": "па́па ist männlich, obwohl es auf -а endet."
+  }
+ ],
+ "raum": {
+  "start": {
+   "x": 4.6,
+   "z": -0.7,
+   "dreh": 0.08,
+   "neig": -0.06
+  },
+  "boden": "pol",
+  "helligkeit": 1.4,
+  "raster": 1.0,
+  "grenzen": [
+   0.3,
+   -6.6,
+   8.7,
+   -0.3
+  ],
+  "orte": [
+   {
+    "x": 4.6,
+    "z": -0.7,
+    "dreh": 0.08,
+    "neig": -0.06,
+    "ru": "Весь зал",
+    "de": "ganzer Saal"
+   },
+   {
+    "x": 2.5,
+    "z": -4.7,
+    "dreh": 0,
+    "neig": 0.12,
+    "ru": "Портре́ты",
+    "de": "die Porträts"
+   },
+   {
+    "x": 4.5,
+    "z": -1.9,
+    "dreh": 0,
+    "neig": -0.34,
+    "ru": "Маке́т",
+    "de": "das Modell"
+   },
+   {
+    "x": 7.4,
+    "z": -4.9,
+    "dreh": 0,
+    "neig": -0.02,
+    "ru": "Мунди́ры",
+    "de": "die Uniformen"
+   },
+   {
+    "x": 5.8,
+    "z": -2.8,
+    "dreh": -1.5707963267948966,
+    "neig": -0.4,
+    "ru": "Витри́на",
+    "de": "die Vitrine"
+   },
+   {
+    "x": 4.2,
+    "z": -1.9,
+    "dreh": 0.08,
+    "neig": -0.06,
+    "ru": "Каре́та",
+    "de": "die Kutsche",
+    "auf": {
+     "x": 1.0,
+     "y": 0.9,
+     "z": -4.1
+    }
+   },
+   {
+    "x": 4.2,
+    "z": -2.6,
+    "dreh": 0.08,
+    "neig": -0.06,
+    "ru": "Ка́сса",
+    "de": "die Kasse",
+    "auf": {
+     "x": 4.1,
+     "y": 1.1,
+     "z": -0.7
+    }
+   }
+  ],
+  "spiegel": [
+   4.5,
+   3.2,
+   -3.5
+  ],
+  "figuren": {
+   "gid": {
+    "name": "А́нна Па́вловна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a6a4a",
+    "oben": "#3f6b4c",
+    "hose": "#3a3f4a",
+    "x": 2.7,
+    "z": -1.6,
+    "ry": 1.0
+   },
+   "masha": {
+    "name": "Ма́ша",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a5a30",
+    "oben": "#d8a23f",
+    "hose": "#4f6f8f",
+    "gross": 0.78,
+    "x": 3.6,
+    "z": -1.2,
+    "ry": 0.6
+   },
+   "papa": {
+    "name": "Андре́й",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#7d93ab",
+    "hose": "#3a3f4a",
+    "x": 5.1,
+    "z": -1.35,
+    "ry": -0.7
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "lyudi",
+   "ru": "Три генера́ла",
+   "de": "Drei Heerführer",
+   "zeichen": "🎖️",
+   "thema": "Kutusow, Bagration, Barclay de Tolly",
+   "quellen": [
+    [
+     "Кутузов (Википедия)",
+     "https://ru.wikipedia.org/wiki/Кутузов,_Михаил_Илларионович"
+    ],
+    [
+     "Багратион (Википедия)",
+     "https://ru.wikipedia.org/wiki/Багратион,_Пётр_Иванович"
+    ],
+    [
+     "Баркла́й де Толли (Знание.Вики)",
+     "https://znanierussia.ru/articles/Баркла́й_де_Толли,_Михаил_Богданович"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Кто на э́тих портре́тах?",
+     "de": "Wer ist auf diesen Porträts?",
+     "wer": "masha",
+     "ort": {
+      "x": 2.6,
+      "z": -2.9,
+      "auf": {
+       "x": 2.6,
+       "y": 1.75,
+       "z": -7.0
+      }
+     },
+     "figuren": {
+      "gid": {
+       "x": 1.2,
+       "z": -5.7,
+       "ry": 0.7
+      },
+      "masha": {
+       "x": 0.65,
+       "z": -6.0,
+       "ry": 0.9
+      },
+      "papa": {
+       "x": 4.3,
+       "z": -5.4,
+       "ry": -0.7
+      }
+     }
+    },
+    {
+     "ru": "Сле́ва – Михаи́л Куту́зов.",
+     "de": "Links ist Michail Kutusow.",
+     "wer": "gid",
+     "ort": {
+      "x": 2.6,
+      "z": -2.9,
+      "auf": {
+       "x": 2.6,
+       "y": 1.75,
+       "z": -7.0
+      }
+     }
+    },
+    {
+     "ru": "Он стал главнокома́ндующим в а́вгусте.",
+     "de": "Er wurde im August Oberbefehlshaber.",
+     "wer": "gid",
+     "ort": {
+      "x": 2.6,
+      "z": -2.9,
+      "auf": {
+       "x": 2.6,
+       "y": 1.75,
+       "z": -7.0
+      }
+     }
+    },
+    {
+     "ru": "Ему́ бы́ло мно́го лет.",
+     "de": "Er war schon alt.",
+     "wer": "papa",
+     "ort": {
+      "x": 2.6,
+      "z": -2.9,
+      "auf": {
+       "x": 2.6,
+       "y": 1.75,
+       "z": -7.0
+      }
+     }
+    },
+    {
+     "ru": "В 1813 году́ он у́мер.",
+     "de": "Er starb im Jahr 1813.",
+     "wer": "gid",
+     "ort": {
+      "x": 2.6,
+      "z": -2.9,
+      "auf": {
+       "x": 2.6,
+       "y": 1.75,
+       "z": -7.0
+      }
+     }
+    },
+    {
+     "ru": "В сере́дине – Пётр Багратио́н.",
+     "de": "In der Mitte ist Pjotr Bagration.",
+     "wer": "gid",
+     "ort": {
+      "x": 2.6,
+      "z": -2.9,
+      "auf": {
+       "x": 2.6,
+       "y": 1.75,
+       "z": -7.0
+      }
+     }
+    },
+    {
+     "ru": "Он кома́ндовал 2-й а́рмией.",
+     "de": "Er befehligte die zweite Armee.",
+     "wer": "gid",
+     "ort": {
+      "x": 2.6,
+      "z": -2.9,
+      "auf": {
+       "x": 2.6,
+       "y": 1.75,
+       "z": -7.0
+      }
+     }
+    },
+    {
+     "ru": "При Бородине́ его́ тяжело́ ра́нили.",
+     "de": "Bei Borodino wurde er schwer verwundet.",
+     "wer": "gid",
+     "blick": "karta",
+     "ort": {
+      "x": 2.6,
+      "z": -2.9,
+      "auf": {
+       "x": 2.6,
+       "y": 1.75,
+       "z": -7.0
+      }
+     }
+    },
+    {
+     "ru": "Че́рез не́сколько неде́ль он у́мер.",
+     "de": "Einige Wochen später starb er.",
+     "wer": "gid",
+     "ort": {
+      "x": 2.6,
+      "z": -2.9,
+      "auf": {
+       "x": 2.6,
+       "y": 1.75,
+       "z": -7.0
+      }
+     }
+    },
+    {
+     "ru": "Спра́ва – Баркла́й де То́лли.",
+     "de": "Rechts ist Barclay de Tolly.",
+     "wer": "gid",
+     "ort": {
+      "x": 2.6,
+      "z": -2.9,
+      "auf": {
+       "x": 2.6,
+       "y": 1.75,
+       "z": -7.0
+      }
+     }
+    },
+    {
+     "ru": "Он был вое́нным мини́стром.",
+     "de": "Er war Kriegsminister.",
+     "wer": "gid",
+     "ort": {
+      "x": 2.6,
+      "z": -2.9,
+      "auf": {
+       "x": 2.6,
+       "y": 1.75,
+       "z": -7.0
+      }
+     }
+    },
+    {
+     "ru": "И кома́ндовал 1-й а́рмией.",
+     "de": "Und er befehligte die erste Armee.",
+     "wer": "gid",
+     "ort": {
+      "x": 2.6,
+      "z": -2.9,
+      "auf": {
+       "x": 2.6,
+       "y": 1.75,
+       "z": -7.0
+      }
+     }
+    },
+    {
+     "ru": "Тепе́рь я их запо́мню.",
+     "de": "Jetzt werde ich sie mir merken.",
+     "wer": "masha",
+     "ort": {
+      "x": 2.6,
+      "z": -2.9,
+      "auf": {
+       "x": 2.6,
+       "y": 1.75,
+       "z": -7.0
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кто стал главнокома́ндующим?",
+     "de": "Wer wurde Oberbefehlshaber?",
+     "richtig": {
+      "ru": "Куту́зов.",
+      "de": "Kutusow."
+     },
+     "falsch": [
+      {
+       "ru": "Багратио́н.",
+       "de": "Bagration.",
+       "hinweis": "Er führte eine der beiden Armeen."
+      },
+      {
+       "ru": "Баркла́й.",
+       "de": "Barclay.",
+       "hinweis": "Er war früher Kriegsminister."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ у́мер Куту́зов?",
+     "de": "Wann starb Kutusow?",
+     "richtig": {
+      "ru": "В 1813 году́.",
+      "de": "Im Jahr 1813."
+     },
+     "falsch": [
+      {
+       "ru": "В 1812 году́.",
+       "de": "Im Jahr 1812.",
+       "hinweis": "Im Jahr der Schlacht starb ein anderer."
+      },
+      {
+       "ru": "В 1837 году́.",
+       "de": "Im Jahr 1837.",
+       "hinweis": "Das ist das Jahr des Gedichts."
+      }
+     ]
+    },
+    {
+     "ru": "Кто был вое́нным мини́стром?",
+     "de": "Wer war Kriegsminister?",
+     "richtig": {
+      "ru": "Баркла́й де То́лли.",
+      "de": "Barclay de Tolly."
+     },
+     "falsch": [
+      {
+       "ru": "Куту́зов.",
+       "de": "Kutusow.",
+       "hinweis": "Er war Oberbefehlshaber."
+      },
+      {
+       "ru": "Багратио́н.",
+       "de": "Bagration.",
+       "hinweis": "Er befehligte die zweite Armee."
+      }
+     ]
+    },
+    {
+     "ru": "Что случи́лось с Багратио́ном?",
+     "de": "Was geschah mit Bagration?",
+     "richtig": {
+      "ru": "Его́ ра́нили, и он у́мер.",
+      "de": "Er wurde verwundet und starb."
+     },
+     "falsch": [
+      {
+       "ru": "Он стал мини́стром.",
+       "de": "Er wurde Minister.",
+       "hinweis": "Minister war ein anderer."
+      },
+      {
+       "ru": "Он уе́хал в Пари́ж.",
+       "de": "Er fuhr nach Paris.",
+       "hinweis": "Davon ist nicht die Rede."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    3,
+    6,
+    10
+   ]
+  },
+  {
+   "id": "stikhi",
+   "ru": "Скажи́-ка, дя́дя",
+   "de": "Sag doch, Onkel",
+   "zeichen": "📜",
+   "thema": "Lermontows Gedicht „Borodino“ (1837)",
+   "quellen": [
+    [
+     "Лермонтов, «Бородино» (Викитека)",
+     "https://ru.wikisource.org/wiki/Бородино_(Лермонтов)"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Ма́ша, ты зна́ешь э́тот стих?",
+     "de": "Mascha, kennst du dieses Gedicht?",
+     "wer": "papa",
+     "ort": {
+      "x": 2.7,
+      "z": -1.7,
+      "auf": {
+       "x": 0.0,
+       "y": 1.85,
+       "z": -1.7
+      }
+     },
+     "figuren": {
+      "gid": {
+       "x": 0.55,
+       "z": -3.0,
+       "ry": 0.5
+      },
+      "masha": {
+       "x": 1.2,
+       "z": -2.65,
+       "ry": 0.9
+      },
+      "papa": {
+       "x": 0.9,
+       "z": -0.7,
+       "ry": 2.3
+      }
+     }
+    },
+    {
+     "ru": "Нет. Кто его́ написа́л?",
+     "de": "Nein. Wer hat es geschrieben?",
+     "wer": "masha",
+     "ort": {
+      "x": 2.7,
+      "z": -1.7,
+      "auf": {
+       "x": 0.0,
+       "y": 1.85,
+       "z": -1.7
+      }
+     }
+    },
+    {
+     "ru": "Ле́рмонтов, в 1837 году́.",
+     "de": "Lermontow, im Jahr 1837.",
+     "wer": "gid",
+     "ort": {
+      "x": 2.7,
+      "z": -1.7,
+      "auf": {
+       "x": 0.0,
+       "y": 1.85,
+       "z": -1.7
+      }
+     }
+    },
+    {
+     "ru": "Э́то разгово́р молодо́го челове́ка со ста́рым солда́том.",
+     "de": "Es ist das Gespräch eines jungen Mannes mit einem alten Soldaten.",
+     "wer": "gid",
+     "ort": {
+      "x": 2.7,
+      "z": -1.7,
+      "auf": {
+       "x": 0.0,
+       "y": 1.85,
+       "z": -1.7
+      }
+     }
+    },
+    {
+     "ru": "«Скажи́-ка, дя́дя, ведь не да́ром»,",
+     "de": "„Sag doch, Onkel, es war doch nicht umsonst,“",
+     "wer": "papa",
+     "ort": {
+      "x": 2.7,
+      "z": -1.7,
+      "auf": {
+       "x": 0.0,
+       "y": 1.85,
+       "z": -1.7
+      }
+     }
+    },
+    {
+     "ru": "«Москва́, спалённая пожа́ром,»",
+     "de": "„dass Moskau, vom Brand versengt,“",
+     "wer": "papa",
+     "ort": {
+      "x": 2.7,
+      "z": -1.7,
+      "auf": {
+       "x": 0.0,
+       "y": 1.85,
+       "z": -1.7
+      }
+     }
+    },
+    {
+     "ru": "«Францу́зу отдана́?»",
+     "de": "„dem Franzosen überlassen wurde?“",
+     "wer": "papa",
+     "ort": {
+      "x": 2.7,
+      "z": -1.7,
+      "auf": {
+       "x": 0.0,
+       "y": 1.85,
+       "z": -1.7
+      }
+     }
+    },
+    {
+     "ru": "«Ведь бы́ли ж схва́тки боевы́е,»",
+     "de": "„Es gab doch Kämpfe,“",
+     "wer": "gid",
+     "ort": {
+      "x": 2.7,
+      "z": -1.7,
+      "auf": {
+       "x": 0.0,
+       "y": 1.85,
+       "z": -1.7
+      }
+     }
+    },
+    {
+     "ru": "«Да, говоря́т, ещё каки́е!»",
+     "de": "„ja, man sagt, und was für welche!“",
+     "wer": "gid",
+     "ort": {
+      "x": 2.7,
+      "z": -1.7,
+      "auf": {
+       "x": 0.0,
+       "y": 1.85,
+       "z": -1.7
+      }
+     }
+    },
+    {
+     "ru": "«Неда́ром по́мнит вся Росси́я»",
+     "de": "„Nicht umsonst erinnert sich ganz Russland“",
+     "wer": "gid",
+     "ort": {
+      "x": 2.7,
+      "z": -1.7,
+      "auf": {
+       "x": 0.0,
+       "y": 1.85,
+       "z": -1.7
+      }
+     }
+    },
+    {
+     "ru": "«Про день Бородина́!»",
+     "de": "„an den Tag von Borodino!“",
+     "wer": "gid",
+     "ort": {
+      "x": 2.7,
+      "z": -1.7,
+      "auf": {
+       "x": 0.0,
+       "y": 1.85,
+       "z": -1.7
+      }
+     }
+    },
+    {
+     "ru": "Тепе́рь я зна́ю нача́ло наизу́сть.",
+     "de": "Jetzt kann ich den Anfang auswendig.",
+     "wer": "masha",
+     "ort": {
+      "x": 2.7,
+      "z": -1.7,
+      "auf": {
+       "x": 0.0,
+       "y": 1.85,
+       "z": -1.7
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кто написа́л «Бородино́»?",
+     "de": "Wer hat „Borodino“ geschrieben?",
+     "richtig": {
+      "ru": "Ле́рмонтов.",
+      "de": "Lermontow."
+     },
+     "falsch": [
+      {
+       "ru": "Толсто́й.",
+       "de": "Tolstoi.",
+       "hinweis": "Tolstoi hat einen Roman geschrieben."
+      },
+      {
+       "ru": "Куту́зов.",
+       "de": "Kutusow.",
+       "hinweis": "Er war Heerführer."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ э́то бы́ло напи́сано?",
+     "de": "Wann wurde es geschrieben?",
+     "richtig": {
+      "ru": "В 1837 году́.",
+      "de": "Im Jahr 1837."
+     },
+     "falsch": [
+      {
+       "ru": "В 1812 году́.",
+       "de": "Im Jahr 1812.",
+       "hinweis": "Da fand die Schlacht statt, das Gedicht kam später."
+      },
+      {
+       "ru": "В 1941 году́.",
+       "de": "Im Jahr 1941.",
+       "hinweis": "Das ist das Jahr des zweiten Krieges hier."
+      }
+     ]
+    },
+    {
+     "ru": "С кем говори́т молодо́й челове́к?",
+     "de": "Mit wem spricht der junge Mann?",
+     "richtig": {
+      "ru": "Со ста́рым солда́том.",
+      "de": "Mit einem alten Soldaten."
+     },
+     "falsch": [
+      {
+       "ru": "С Наполео́ном.",
+       "de": "Mit Napoleon.",
+       "hinweis": "Er spricht mit jemandem, der dabei war."
+      },
+      {
+       "ru": "С ма́мой.",
+       "de": "Mit der Mama.",
+       "hinweis": "Die Anrede ist дя́дя, Onkel."
+      }
+     ]
+    },
+    {
+     "ru": "Кому́ отдана́ Москва́?",
+     "de": "Wem wurde Moskau überlassen?",
+     "richtig": {
+      "ru": "Францу́зу.",
+      "de": "Dem Franzosen."
+     },
+     "falsch": [
+      {
+       "ru": "Англича́нам.",
+       "de": "Den Engländern.",
+       "hinweis": "Die Zeile nennt ein anderes Volk."
+      },
+      {
+       "ru": "Куту́зову.",
+       "de": "Kutusow.",
+       "hinweis": "Er gab die Stadt auf, er bekam sie nicht."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    5,
+    6,
+    7,
+    10
+   ]
+  },
+  {
+   "id": "tolstoy",
+   "ru": "Пьер на батаре́е",
+   "de": "Pierre auf der Batterie",
+   "zeichen": "📖",
+   "thema": "Tolstois „Krieg und Frieden“, stark vereinfacht",
+   "quellen": [
+    [
+     "«Война и мир» (Википедия)",
+     "https://ru.wikipedia.org/wiki/Война_и_мир"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "А Толсто́й то́же писа́л о Бородине́?",
+     "de": "Hat auch Tolstoi über Borodino geschrieben?",
+     "wer": "masha",
+     "blick": "kniga",
+     "ort": {
+      "x": 4.2,
+      "z": -2.6,
+      "auf": {
+       "x": 4.1,
+       "y": 1.1,
+       "z": -0.7
+      }
+     },
+     "figuren": {
+      "gid": {
+       "x": 3.0,
+       "z": -1.35,
+       "ry": 1.5
+      },
+      "masha": {
+       "x": 3.8,
+       "z": -1.15,
+       "ry": 3.0
+      },
+      "papa": {
+       "x": 5.0,
+       "z": -1.35,
+       "ry": -2.2
+      }
+     }
+    },
+    {
+     "ru": "Да, в рома́не «Война́ и мир».",
+     "de": "Ja, in dem Roman „Krieg und Frieden“.",
+     "wer": "gid",
+     "blick": "kniga",
+     "ort": {
+      "x": 4.2,
+      "z": -2.6,
+      "auf": {
+       "x": 4.1,
+       "y": 1.1,
+       "z": -0.7
+      }
+     }
+    },
+    {
+     "ru": "Там есть геро́й по и́мени Пьер.",
+     "de": "Dort gibt es einen Helden namens Pierre.",
+     "wer": "gid",
+     "blick": "kniga",
+     "ort": {
+      "x": 4.2,
+      "z": -2.6,
+      "auf": {
+       "x": 4.1,
+       "y": 1.1,
+       "z": -0.7
+      }
+     }
+    },
+    {
+     "ru": "Пьер не солда́т.",
+     "de": "Pierre ist kein Soldat.",
+     "wer": "papa",
+     "blick": "mundir",
+     "ort": 3
+    },
+    {
+     "ru": "Он прие́хал посмотре́ть на сраже́ние.",
+     "de": "Er kam, um die Schlacht anzusehen.",
+     "wer": "gid",
+     "blick": "maket",
+     "ort": 2,
+     "figuren": {
+      "gid": {
+       "x": 2.4,
+       "z": -3.4,
+       "ry": 1.4
+      },
+      "masha": {
+       "x": 3.6,
+       "z": -2.2,
+       "ry": 3.0
+      },
+      "papa": {
+       "x": 5.0,
+       "z": -2.2,
+       "ry": -2.9
+      }
+     }
+    },
+    {
+     "ru": "Он был в бе́лой шля́пе.",
+     "de": "Er trug einen weißen Hut.",
+     "wer": "gid",
+     "blick": "maket",
+     "ort": 2
+    },
+    {
+     "ru": "И пошёл на батаре́ю Рае́вского.",
+     "de": "Und er ging zur Rajewski-Batterie.",
+     "wer": "gid",
+     "blick": "maket",
+     "ort": 2
+    },
+    {
+     "ru": "Там он уви́дел настоя́щую войну́.",
+     "de": "Dort sah er den wirklichen Krieg.",
+     "wer": "gid",
+     "blick": "maket",
+     "ort": 2
+    },
+    {
+     "ru": "Ему́ ста́ло стра́шно.",
+     "de": "Er bekam Angst.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Толсто́й хоте́л показа́ть: война́ – не пара́д.",
+     "de": "Tolstoi wollte zeigen: Krieg ist keine Parade.",
+     "wer": "papa",
+     "blick": "kniga",
+     "ort": {
+      "x": 4.2,
+      "z": -2.6,
+      "auf": {
+       "x": 4.1,
+       "y": 1.1,
+       "z": -0.7
+      }
+     },
+     "figuren": {
+      "gid": {
+       "x": 3.0,
+       "z": -1.35,
+       "ry": 1.5
+      },
+      "masha": {
+       "x": 3.8,
+       "z": -1.15,
+       "ry": 3.0
+      },
+      "papa": {
+       "x": 5.0,
+       "z": -1.35,
+       "ry": -2.2
+      }
+     }
+    },
+    {
+     "ru": "Я хочу́ прочита́ть э́ту кни́гу.",
+     "de": "Ich möchte dieses Buch lesen.",
+     "wer": "masha",
+     "blick": "kniga",
+     "ort": {
+      "x": 4.2,
+      "z": -2.6,
+      "auf": {
+       "x": 4.1,
+       "y": 1.1,
+       "z": -0.7
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Как называ́ется рома́н?",
+     "de": "Wie heißt der Roman?",
+     "richtig": {
+      "ru": "«Война́ и мир».",
+      "de": "„Krieg und Frieden“."
+     },
+     "falsch": [
+      {
+       "ru": "«Бородино́».",
+       "de": "„Borodino“.",
+       "hinweis": "Das ist das Gedicht."
+      },
+      {
+       "ru": "«Мёртвые ду́ши».",
+       "de": "„Tote Seelen“.",
+       "hinweis": "Ein anderer Autor, ein anderes Thema."
+      }
+     ]
+    },
+    {
+     "ru": "Кто тако́й Пьер?",
+     "de": "Wer ist Pierre?",
+     "richtig": {
+      "ru": "Геро́й рома́на.",
+      "de": "Ein Held des Romans."
+     },
+     "falsch": [
+      {
+       "ru": "Францу́зский генера́л.",
+       "de": "Ein französischer General.",
+       "hinweis": "Er ist kein Soldat."
+      },
+      {
+       "ru": "Экскурсово́д.",
+       "de": "Der Führer.",
+       "hinweis": "Er lebt nur im Buch."
+      }
+     ]
+    },
+    {
+     "ru": "Куда́ он пошёл?",
+     "de": "Wohin ging er?",
+     "richtig": {
+      "ru": "На батаре́ю Рае́вского.",
+      "de": "Zur Rajewski-Batterie."
+     },
+     "falsch": [
+      {
+       "ru": "В монасты́рь.",
+       "de": "Ins Kloster.",
+       "hinweis": "Das Kloster gehört zu einer anderen Geschichte."
+      },
+      {
+       "ru": "В Пари́ж.",
+       "de": "Nach Paris.",
+       "hinweis": "Er blieb auf dem Feld."
+      }
+     ]
+    },
+    {
+     "ru": "Что он почу́вствовал?",
+     "de": "Was empfand er?",
+     "richtig": {
+      "ru": "Страх.",
+      "de": "Angst."
+     },
+     "falsch": [
+      {
+       "ru": "Ра́дость.",
+       "de": "Freude.",
+       "hinweis": "Er sah den wirklichen Krieg."
+      },
+      {
+       "ru": "Ску́ку.",
+       "de": "Langeweile.",
+       "hinweis": "Langweilig war es nicht."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    3,
+    5,
+    7,
+    9
+   ]
+  },
+  {
+   "id": "muzey",
+   "ru": "Пе́рвый раз в музе́е",
+   "de": "Zum ersten Mal im Museum",
+   "zeichen": "🎫",
+   "thema": "Eintrittskarten, Regeln, die Kutsche",
+   "quellen": [
+    [
+     "Бородинский музей-заповедник (Википедия)",
+     "https://ru.wikipedia.org/wiki/Бородинский_военно-исторический_музей-заповедник"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Здра́вствуйте! Ско́лько сто́ит биле́т?",
+     "de": "Guten Tag! Was kostet eine Karte?",
+     "wer": "papa",
+     "blick": "kassa",
+     "ort": {
+      "x": 4.2,
+      "z": -2.6,
+      "auf": {
+       "x": 4.1,
+       "y": 1.1,
+       "z": -0.7
+      }
+     },
+     "figuren": {
+      "gid": {
+       "x": 3.0,
+       "z": -1.35,
+       "ry": 1.5
+      },
+      "masha": {
+       "x": 3.8,
+       "z": -1.15,
+       "ry": 3.0
+      },
+      "papa": {
+       "x": 5.0,
+       "z": -1.35,
+       "ry": -2.2
+      }
+     }
+    },
+    {
+     "ru": "Оди́н взро́слый и оди́н де́тский?",
+     "de": "Eine für Erwachsene und eine für Kinder?",
+     "wer": "gid",
+     "blick": "bilet",
+     "ort": {
+      "x": 4.2,
+      "z": -2.6,
+      "auf": {
+       "x": 4.1,
+       "y": 1.1,
+       "z": -0.7
+      }
+     }
+    },
+    {
+     "ru": "Да, пожа́луйста.",
+     "de": "Ja, bitte.",
+     "wer": "papa",
+     "ort": {
+      "x": 4.2,
+      "z": -2.6,
+      "auf": {
+       "x": 4.1,
+       "y": 1.1,
+       "z": -0.7
+      }
+     }
+    },
+    {
+     "ru": "Ру́ками ничего́ не тро́гать!",
+     "de": "Nichts anfassen!",
+     "wer": "gid",
+     "blick": "obyavlenie",
+     "ort": {
+      "x": 4.2,
+      "z": -2.6,
+      "auf": {
+       "x": 4.1,
+       "y": 1.1,
+       "z": -0.7
+      }
+     }
+    },
+    {
+     "ru": "Кака́я краси́вая каре́та!",
+     "de": "Was für eine schöne Kutsche!",
+     "wer": "masha",
+     "blick": "kareta",
+     "ort": {
+      "x": 4.2,
+      "z": -1.9,
+      "auf": {
+       "x": 1.0,
+       "y": 0.9,
+       "z": -4.1
+      }
+     },
+     "figuren": {
+      "gid": {
+       "x": 2.6,
+       "z": -1.8,
+       "ry": 0.9
+      },
+      "masha": {
+       "x": 3.0,
+       "z": -3.35,
+       "ry": 0.4
+      },
+      "papa": {
+       "x": 5.0,
+       "z": -1.35,
+       "ry": -1.6
+      }
+     }
+    },
+    {
+     "ru": "В тако́й каре́те е́здил Куту́зов.",
+     "de": "In so einer Kutsche fuhr Kutusow.",
+     "wer": "gid",
+     "blick": "kareta",
+     "ort": {
+      "x": 4.2,
+      "z": -1.9,
+      "auf": {
+       "x": 1.0,
+       "y": 0.9,
+       "z": -4.1
+      }
+     }
+    },
+    {
+     "ru": "Настоя́щую мо́жно уви́деть в музе́е.",
+     "de": "Die echte kann man im Museum sehen.",
+     "wer": "gid",
+     "blick": "kareta",
+     "ort": {
+      "x": 4.2,
+      "z": -1.9,
+      "auf": {
+       "x": 1.0,
+       "y": 0.9,
+       "z": -4.1
+      }
+     }
+    },
+    {
+     "ru": "А э́то что за бараба́н?",
+     "de": "Und was ist das für eine Trommel?",
+     "wer": "masha",
+     "blick": "baraban"
+    },
+    {
+     "ru": "Бараба́нщики подава́ли сигна́лы.",
+     "de": "Die Trommler gaben Signale.",
+     "wer": "gid",
+     "blick": "baraban"
+    },
+    {
+     "ru": "Ма́ша, пойдём к маке́ту.",
+     "de": "Mascha, gehen wir zum Modell.",
+     "wer": "papa",
+     "blick": "maket",
+     "ort": 2
+    },
+    {
+     "ru": "Здесь видна́ вся би́тва.",
+     "de": "Hier sieht man die ganze Schlacht.",
+     "wer": "masha",
+     "blick": "maket",
+     "ort": 2,
+     "figuren": {
+      "gid": {
+       "x": 2.4,
+       "z": -3.4,
+       "ry": 1.4
+      },
+      "masha": {
+       "x": 3.6,
+       "z": -2.2,
+       "ry": 3.0
+      },
+      "papa": {
+       "x": 5.0,
+       "z": -2.2,
+       "ry": -2.9
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что покупа́ет па́па?",
+     "de": "Was kauft Papa?",
+     "richtig": {
+      "ru": "Биле́ты.",
+      "de": "Eintrittskarten."
+     },
+     "falsch": [
+      {
+       "ru": "Кни́гу.",
+       "de": "Ein Buch.",
+       "hinweis": "Er fragt nach dem Preis einer Karte."
+      },
+      {
+       "ru": "Бараба́н.",
+       "de": "Eine Trommel.",
+       "hinweis": "Die Trommel ist ein Ausstellungsstück."
+      }
+     ]
+    },
+    {
+     "ru": "Что нельзя́ де́лать?",
+     "de": "Was darf man nicht tun?",
+     "richtig": {
+      "ru": "Тро́гать ве́щи рука́ми.",
+      "de": "Die Sachen anfassen."
+     },
+     "falsch": [
+      {
+       "ru": "Смотре́ть на маке́т.",
+       "de": "Auf das Modell schauen.",
+       "hinweis": "Schauen ist erlaubt."
+      },
+      {
+       "ru": "Говори́ть с ги́дом.",
+       "de": "Mit der Führerin reden.",
+       "hinweis": "Fragen darf man."
+      }
+     ]
+    },
+    {
+     "ru": "Кто е́здил в тако́й каре́те?",
+     "de": "Wer fuhr in so einer Kutsche?",
+     "richtig": {
+      "ru": "Куту́зов.",
+      "de": "Kutusow."
+     },
+     "falsch": [
+      {
+       "ru": "Пьер.",
+       "de": "Pierre.",
+       "hinweis": "Er ist eine Romanfigur."
+      },
+      {
+       "ru": "Ле́рмонтов.",
+       "de": "Lermontow.",
+       "hinweis": "Er schrieb das Gedicht später."
+      }
+     ]
+    },
+    {
+     "ru": "Что пока́зывает маке́т?",
+     "de": "Was zeigt das Modell?",
+     "richtig": {
+      "ru": "Би́тву.",
+      "de": "Die Schlacht."
+     },
+     "falsch": [
+      {
+       "ru": "Москву́.",
+       "de": "Moskau.",
+       "hinweis": "Es zeigt Fluss, Hügel und Soldaten."
+      },
+      {
+       "ru": "Музе́й.",
+       "de": "Das Museum.",
+       "hinweis": "Das Modell zeigt das Feld."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    5,
+    8,
+    10
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-portret": {
+    "ru": "портре́т",
+    "de": "das Porträt"
+   },
+   "ziel-u-karta": {
+    "ru": "ка́рта",
+    "de": "die Karte"
+   },
+   "ziel-u-stikhotvorenie": {
+    "ru": "стихотворе́ние",
+    "de": "das Gedicht"
+   },
+   "ziel-u-maket": {
+    "ru": "маке́т",
+    "de": "das Modell"
+   },
+   "ziel-u-flazhok": {
+    "ru": "флажо́к",
+    "de": "das Fähnchen"
+   },
+   "ziel-u-mundir": {
+    "ru": "мунди́р",
+    "de": "die Uniform"
+   },
+   "ziel-u-kiver": {
+    "ru": "ки́вер",
+    "de": "der Tschako (hoher Helm)"
+   },
+   "ziel-u-sablya": {
+    "ru": "са́бля",
+    "de": "der Säbel"
+   },
+   "ziel-u-ruzhyo": {
+    "ru": "ружьё",
+    "de": "das Gewehr"
+   },
+   "ziel-u-baraban": {
+    "ru": "бараба́н",
+    "de": "die Trommel"
+   },
+   "ziel-u-znamya": {
+    "ru": "зна́мя",
+    "de": "die Fahne (das Banner)"
+   },
+   "ziel-u-kareta": {
+    "ru": "каре́та",
+    "de": "die Kutsche"
+   },
+   "ziel-u-medal": {
+    "ru": "меда́ль",
+    "de": "die Medaille"
+   },
+   "ziel-u-tablichka": {
+    "ru": "табли́чка",
+    "de": "das Schildchen"
+   },
+   "ziel-u-koleso": {
+    "ru": "колесо́",
+    "de": "das Rad"
+   },
+   "ziel-u-kassa": {
+    "ru": "ка́сса",
+    "de": "die Kasse"
+   },
+   "ziel-u-bilet": {
+    "ru": "биле́т",
+    "de": "die Eintrittskarte"
+   }
+  },
+  "zadaniya": {
+   "titel": "Rallye durchs Museum",
+   "text": "Anna Pawlowna stellt dir Aufgaben. Hör zu und tippe an, was sie meint.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "borodino_muzey01",
+     "ru": "Найди́ стихотворе́ние Ле́рмонтова.",
+     "de": "Finde Lermontows Gedicht.",
+     "ziel": "ziel-u-stikhotvorenie",
+     "hinweis": "Die große Tafel an der Westwand, bei der Tür.",
+     "falsch": {
+      "ziel-u-karta": "Das ist die Karte."
+     },
+     "danach": {
+      "ru": "Да, э́то «Бородино́».",
+      "de": "Ja, das ist „Borodino“."
+     }
+    },
+    {
+     "id": "borodino_muzey02",
+     "ru": "Где маке́т би́твы?",
+     "de": "Wo ist das Modell der Schlacht?",
+     "ziel": "ziel-u-maket",
+     "hinweis": "Der große Tisch mit grüner Platte in der Mitte.",
+     "falsch": {
+      "ziel-u-karta": "Die Karte hängt an der Wand, gesucht ist das Modell."
+     },
+     "danach": {
+      "ru": "Вот он, с реко́й и холма́ми.",
+      "de": "Da ist es, mit Fluss und Hügeln."
+     }
+    },
+    {
+     "id": "borodino_muzey03",
+     "ru": "Покажи́ флажо́к.",
+     "de": "Zeig ein Fähnchen.",
+     "ziel": "ziel-u-flazhok",
+     "hinweis": "Auf dem Modell, rot oder blau.",
+     "falsch": {
+      "ziel-u-znamya": "Das ist das große Banner."
+     },
+     "danach": {
+      "ru": "Флажки́ пока́зывают пози́ции.",
+      "de": "Die Fähnchen zeigen die Stellungen."
+     }
+    },
+    {
+     "id": "borodino_muzey04",
+     "ru": "Найди́ ки́вер.",
+     "de": "Finde einen Tschako.",
+     "ziel": "ziel-u-kiver",
+     "hinweis": "Die hohen schwarzen Helme auf den Uniformen.",
+     "falsch": {
+      "ziel-u-mundir": "Das ist die Uniform darunter."
+     },
+     "danach": {
+      "ru": "Высо́кий ки́вер!",
+      "de": "Ein hoher Tschako!"
+     }
+    },
+    {
+     "id": "borodino_muzey05",
+     "ru": "Где са́бля?",
+     "de": "Wo ist der Säbel?",
+     "ziel": "ziel-u-sablya",
+     "hinweis": "In der Vitrine, gebogen.",
+     "falsch": {
+      "ziel-u-ruzhyo": "Das ist das Gewehr."
+     },
+     "danach": {
+      "ru": "Да, в витри́не.",
+      "de": "Ja, in der Vitrine."
+     }
+    },
+    {
+     "id": "borodino_muzey06",
+     "ru": "Покажи́ бараба́н.",
+     "de": "Zeig die Trommel.",
+     "ziel": "ziel-u-baraban",
+     "hinweis": "Rot, auf drei Beinen.",
+     "danach": {
+      "ru": "Бум-бум!",
+      "de": "Bumm-bumm!"
+     }
+    },
+    {
+     "id": "borodino_muzey07",
+     "ru": "В чём е́здил Куту́зов?",
+     "de": "Womit fuhr Kutusow?",
+     "ziel": "ziel-u-kareta",
+     "hinweis": "Der große dunkle Wagen im Westen.",
+     "falsch": {
+      "ziel-u-koleso": "Das ist nur das Rad."
+     },
+     "danach": {
+      "ru": "Пра́вильно, в каре́те.",
+      "de": "Richtig, in der Kutsche."
+     }
+    },
+    {
+     "id": "borodino_muzey08",
+     "ru": "Где зна́мя?",
+     "de": "Wo ist die Fahne?",
+     "ziel": "ziel-u-znamya",
+     "hinweis": "An einer Stange in der Nordwestecke.",
+     "falsch": {
+      "ziel-u-flazhok": "Das ist nur ein Fähnchen."
+     },
+     "danach": {
+      "ru": "Зна́мя – си́мвол полка́.",
+      "de": "Die Fahne ist das Zeichen eines Regiments."
+     }
+    },
+    {
+     "id": "borodino_muzey09",
+     "ru": "Найди́ меда́ль.",
+     "de": "Finde eine Medaille.",
+     "ziel": "ziel-u-medal",
+     "hinweis": "In der Vitrine, mit rotem oder blauem Band.",
+     "danach": {
+      "ru": "Меда́ль за хра́брость.",
+      "de": "Eine Medaille für Tapferkeit."
+     }
+    },
+    {
+     "id": "borodino_muzey10",
+     "ru": "Где мо́жно купи́ть биле́т?",
+     "de": "Wo kann man eine Karte kaufen?",
+     "ziel": "ziel-u-kassa",
+     "hinweis": "Der Tresen neben der Tür.",
+     "falsch": {
+      "ziel-u-bilet": "Das ist schon die Karte."
+     },
+     "danach": {
+      "ru": "В ка́ссе.",
+      "de": "An der Kasse."
+     }
+    },
+    {
+     "id": "borodino_muzey11",
+     "ru": "Покажи́ портре́т.",
+     "de": "Zeig ein Porträt.",
+     "ziel": "ziel-u-portret",
+     "hinweis": "An der Nordwand, mit Goldrahmen.",
+     "falsch": {
+      "ziel-u-tablichka": "Das ist nur das Namensschild."
+     },
+     "danach": {
+      "ru": "Краси́вый портре́т.",
+      "de": "Ein schönes Porträt."
+     }
+    },
+    {
+     "id": "borodino_muzey12",
+     "ru": "Где мунди́р?",
+     "de": "Wo ist eine Uniform?",
+     "ziel": "ziel-u-mundir",
+     "hinweis": "Die drei Figuren auf dem Podest rechts.",
+     "danach": {
+      "ru": "Зелёный и си́ний.",
+      "de": "Grün und blau."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "kem",
+   "titel": "Wer war was?",
+   "zeichen": "🎖️",
+   "art": "luecke",
+   "regel": "<p>Nach <b>был</b>, <b>стал</b> steht der Beruf oder Rang im <b>Instrumental</b>.</p><table><tr><td>генера́л</td><td>был генера́л<b>ом</b></td></tr><tr><td>мини́стр</td><td>был мини́стр<b>ом</b></td></tr><tr><td>мона́хиня</td><td>ста́ла мона́хин<b>ей</b></td></tr></table>",
+   "runde": 7,
+   "aufgaben": [
+    {
+     "text": "Куту́зов был ….",
+     "de": "Kutusow war Oberbefehlshaber.",
+     "richtig": {
+      "text": "главнокома́ндующим",
+      "erkl": "Nach был steht der Instrumental.",
+      "de": "Kutusow war Oberbefehlshaber."
+     },
+     "falsch": [
+      {
+       "text": "главнокома́ндующий",
+       "de": "der Oberbefehlshaber",
+       "hinweis": "Das ist die Grundform."
+      },
+      {
+       "text": "главнокома́ндующего",
+       "de": "des Oberbefehlshabers",
+       "hinweis": "Genitiv passt nach был nicht."
+      }
+     ]
+    },
+    {
+     "text": "Баркла́й был мини́стр….",
+     "de": "Barclay war Minister.",
+     "richtig": {
+      "text": "ом",
+      "erkl": "Instrumental: мини́стр → мини́стром.",
+      "de": "Barclay war Minister."
+     },
+     "falsch": [
+      {
+       "text": "а",
+       "de": "-а (Genitiv)",
+       "hinweis": "Nach был steht der Instrumental."
+      },
+      {
+       "text": "у",
+       "de": "-у (Dativ)",
+       "hinweis": "Der Dativ passt nicht."
+      }
+     ]
+    },
+    {
+     "text": "Тучко́в был ….",
+     "de": "Tutschkow war General.",
+     "richtig": {
+      "text": "генера́лом",
+      "erkl": "Nach был steht der Instrumental.",
+      "de": "Tutschkow war General."
+     },
+     "falsch": [
+      {
+       "text": "генера́л",
+       "de": "der General",
+       "hinweis": "Die Grundform steht hier nicht nach был."
+      },
+      {
+       "text": "генера́лу",
+       "de": "dem General",
+       "hinweis": "Der Dativ passt nicht."
+      }
+     ]
+    },
+    {
+     "text": "Маргари́та ста́ла ….",
+     "de": "Margarita wurde Nonne.",
+     "richtig": {
+      "text": "мона́хиней",
+      "erkl": "стать + Instrumental: мона́хиня → мона́хиней.",
+      "de": "Margarita wurde Nonne."
+     },
+     "falsch": [
+      {
+       "text": "мона́хиню",
+       "de": "die Nonne (Akkusativ)",
+       "hinweis": "Nach стать steht der Instrumental."
+      },
+      {
+       "text": "мона́хиня",
+       "de": "die Nonne",
+       "hinweis": "Die Grundform passt nicht."
+      }
+     ]
+    },
+    {
+     "text": "Ле́рмонтов был ….",
+     "de": "Lermontow war Dichter.",
+     "richtig": {
+      "text": "поэ́том",
+      "erkl": "Instrumental nach был: поэ́т → поэ́том.",
+      "de": "Lermontow war Dichter."
+     },
+     "falsch": [
+      {
+       "text": "поэ́та",
+       "de": "des Dichters",
+       "hinweis": "Genitiv passt nicht."
+      },
+      {
+       "text": "поэ́ту",
+       "de": "dem Dichter",
+       "hinweis": "Dativ passt nicht."
+      }
+     ]
+    },
+    {
+     "text": "Пьер не был ….",
+     "de": "Pierre war kein Soldat.",
+     "richtig": {
+      "text": "солда́том",
+      "erkl": "Nach не был steht der Instrumental: солда́т → солда́том.",
+      "de": "Pierre war kein Soldat."
+     },
+     "falsch": [
+      {
+       "text": "солда́ты",
+       "de": "Soldaten",
+       "hinweis": "Er ist eine Person."
+      },
+      {
+       "text": "солда́ту",
+       "de": "dem Soldaten",
+       "hinweis": "Dativ passt nicht."
+      }
+     ]
+    },
+    {
+     "text": "Толсто́й стал вели́ким ….",
+     "de": "Tolstoi wurde ein großer Schriftsteller.",
+     "richtig": {
+      "text": "писа́телем",
+      "erkl": "стал + Instrumental: писа́тель → писа́телем.",
+      "de": "Tolstoi wurde ein großer Schriftsteller."
+     },
+     "falsch": [
+      {
+       "text": "писа́тель",
+       "de": "der Schriftsteller",
+       "hinweis": "Die Grundform passt nicht."
+      },
+      {
+       "text": "писа́теля",
+       "de": "des Schriftstellers",
+       "hinweis": "Genitiv passt nicht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chey",
+   "titel": "Wessen ist das?",
+   "zeichen": "🖼️",
+   "art": "luecke",
+   "regel": "<p><b>Wessen?</b> Das zweite Wort steht im <b>Genitiv</b>: портре́т генера́л<b>а</b> (das Porträt des Generals), музе́й Бороди́н<b>а́</b>.</p>",
+   "runde": 7,
+   "aufgaben": [
+    {
+     "text": "Э́то портре́т ….",
+     "de": "Das ist das Porträt eines Generals.",
+     "richtig": {
+      "text": "генера́ла",
+      "erkl": "Genitiv, denn wessen Porträt?",
+      "de": "Das ist das Porträt eines Generals."
+     },
+     "falsch": [
+      {
+       "text": "генера́л",
+       "de": "der General",
+       "hinweis": "Das ist die Grundform."
+      },
+      {
+       "text": "генера́лу",
+       "de": "dem General",
+       "hinweis": "Das ist der Dativ."
+      }
+     ]
+    },
+    {
+     "text": "Э́то мунди́р ….",
+     "de": "Das ist die Uniform eines Soldaten.",
+     "richtig": {
+      "text": "солда́та",
+      "erkl": "Genitiv: солда́т → солда́та.",
+      "de": "Das ist die Uniform eines Soldaten."
+     },
+     "falsch": [
+      {
+       "text": "солда́том",
+       "de": "mit dem Soldaten",
+       "hinweis": "Instrumental passt nicht."
+      },
+      {
+       "text": "солда́ту",
+       "de": "dem Soldaten",
+       "hinweis": "Dativ passt nicht."
+      }
+     ]
+    },
+    {
+     "text": "День … по́мнит вся Росси́я.",
+     "de": "Ganz Russland erinnert sich an den Tag von Borodino.",
+     "richtig": {
+      "text": "Бородина́",
+      "erkl": "Genitiv: Бородино́ → Бородина́.",
+      "de": "Ganz Russland erinnert sich an den Tag von Borodino."
+     },
+     "falsch": [
+      {
+       "text": "Бородино́",
+       "de": "Borodino",
+       "hinweis": "Nach день (wessen Tag?) steht der Genitiv."
+      },
+      {
+       "text": "Бородине́",
+       "de": "in Borodino",
+       "hinweis": "Das ist der Präpositiv."
+      }
+     ]
+    },
+    {
+     "text": "Колёса … больши́е.",
+     "de": "Die Räder der Kutsche sind groß.",
+     "richtig": {
+      "text": "каре́ты",
+      "erkl": "Genitiv: каре́та → каре́ты.",
+      "de": "Die Räder der Kutsche sind groß."
+     },
+     "falsch": [
+      {
+       "text": "каре́ту",
+       "de": "die Kutsche (Akkusativ)",
+       "hinweis": "Nach колёса (wessen?) steht der Genitiv."
+      },
+      {
+       "text": "каре́та",
+       "de": "die Kutsche",
+       "hinweis": "Das ist die Grundform."
+      }
+     ]
+    },
+    {
+     "text": "Музе́й стои́т недалеко́ от ….",
+     "de": "Das Museum steht unweit des Feldes.",
+     "richtig": {
+      "text": "по́ля",
+      "erkl": "от + Genitiv: по́ле → по́ля.",
+      "de": "Das Museum steht unweit des Feldes."
+     },
+     "falsch": [
+      {
+       "text": "по́ле",
+       "de": "das Feld",
+       "hinweis": "Nach от steht der Genitiv."
+      },
+      {
+       "text": "по́лю",
+       "de": "dem Feld",
+       "hinweis": "Dativ passt nicht."
+      }
+     ]
+    },
+    {
+     "text": "Э́то кни́га ….",
+     "de": "Das ist ein Buch von Tolstoi.",
+     "richtig": {
+      "text": "Толсто́го",
+      "erkl": "Толсто́й wird wie ein Adjektiv gebeugt: Genitiv Толсто́го.",
+      "de": "Das ist ein Buch von Tolstoi."
+     },
+     "falsch": [
+      {
+       "text": "Толсто́й",
+       "de": "Tolstoi",
+       "hinweis": "Das ist die Grundform."
+      },
+      {
+       "text": "Толсто́му",
+       "de": "an Tolstoi",
+       "hinweis": "Das ist der Dativ."
+      }
+     ]
+    },
+    {
+     "text": "Вот вход в музе́й ….",
+     "de": "Hier ist der Eingang ins Borodino-Museum.",
+     "richtig": {
+      "text": "Бородина́",
+      "erkl": "Genitiv: музе́й Бородина́.",
+      "de": "Hier ist der Eingang ins Borodino-Museum."
+     },
+     "falsch": [
+      {
+       "text": "Бородино́",
+       "de": "Borodino",
+       "hinweis": "Wessen Museum? Genitiv."
+      },
+      {
+       "text": "Бородино́м",
+       "de": "mit Borodino",
+       "hinweis": "Instrumental passt nicht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stih",
+   "titel": "Lermontow zum Zusammensetzen",
+   "zeichen": "📜",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p>Lege die Zeile aus den Wörtern, wie sie im Gedicht steht.</p>",
+   "aufgaben": [
+    {
+     "ru": "Скажи́-ка, дя́дя, ведь не да́ром.",
+     "de": "Sag doch, Onkel, es war doch nicht umsonst.",
+     "dazu": [
+      "тётя"
+     ],
+     "namen": [],
+     "auch": [],
+     "erkl": "скажи́-ка – freundliche Bitte: sag doch mal."
+    },
+    {
+     "ru": "Москва́, спалённая пожа́ром.",
+     "de": "Moskau, vom Brand versengt.",
+     "dazu": [
+      "пожа́р"
+     ],
+     "auch": [],
+     "erkl": "пожа́ром – Instrumental, denn wodurch?"
+    },
+    {
+     "ru": "Францу́зу отдана́?",
+     "de": "Dem Franzosen überlassen?",
+     "dazu": [
+      "Францу́з"
+     ],
+     "auch": [],
+     "erkl": "Францу́зу – Dativ, denn wem?"
+    },
+    {
+     "ru": "Ведь бы́ли ж схва́тки боевы́е.",
+     "de": "Es gab doch Kämpfe.",
+     "dazu": [
+      "была́"
+     ],
+     "auch": [],
+     "erkl": "бы́ли – Mehrzahl wie схва́тки."
+    },
+    {
+     "ru": "Да, говоря́т, ещё каки́е!",
+     "de": "Ja, man sagt, und was für welche!",
+     "dazu": [
+      "како́й"
+     ],
+     "auch": [],
+     "erkl": "каки́е – Mehrzahl."
+    },
+    {
+     "ru": "Неда́ром по́мнит вся Росси́я.",
+     "de": "Nicht umsonst erinnert sich ganz Russland.",
+     "dazu": [
+      "весь"
+     ],
+     "auch": [],
+     "erkl": "вся – weiblich wie Росси́я."
+    },
+    {
+     "ru": "Про день Бородина́!",
+     "de": "An den Tag von Borodino!",
+     "dazu": [
+      "Бородино́"
+     ],
+     "auch": [],
+     "erkl": "Бородина́ – Genitiv, denn wessen Tag?"
+    }
+   ]
+  }
+ ]
+}

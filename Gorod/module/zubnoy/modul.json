@@ -1,0 +1,40 @@
+{
+  "titel": {
+    "ru": "Стоматоло́гия",
+    "de": "Zahnarzt"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ к зубно́му врачу́.",
+  "satz_hin_de": "Ich gehe zum Zahnarzt.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "In der Praxis"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🦷",
+      "text": "Die Bohrer werden gezählt …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "poliklinika",
+      "zeichen": "🩺",
+      "ru": "В поликли́нику",
+      "de": "Anmeldung und Hausarzt"
+    }
+  ],
+  "farbe": "#5f8fb0",
+  "breite": 250
+}

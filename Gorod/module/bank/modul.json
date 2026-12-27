@@ -1,0 +1,33 @@
+{
+  "titel": {
+    "ru": "Банк",
+    "de": "Die Bankfiliale"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в банк.",
+  "satz_hin_de": "Ich gehe zur Bank.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "In der Bank helfen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🏦",
+      "text": "Die Kassiererin zählt die Scheine …"
+    }
+  },
+  "in_stadt": true,
+  "im_haus": false,
+  "nebenan": [],
+  "farbe": "#1d4466",
+  "breite": 250
+}

@@ -1,0 +1,2538 @@
+{
+ "entdecken_hinweis": "Du stehst vor der bekanntesten Kirche Russlands. Tippe alles an: Jedes Ding hat einen Namen. Geh auch links und rechts um die Kathedrale herum.",
+ "woerter": [
+  {
+   "id": "khram",
+   "ru": "храм",
+   "de": "die Kirche (das Gotteshaus)",
+   "genus": "m",
+   "hotspot": "hs-khram",
+   "satz": "Э́тот храм зна́ет весь мир.",
+   "satz_de": "Diese Kirche kennt die ganze Welt.",
+   "hinweis": "храм – Akkusativ, denn was kennt sie? весь мир – Nominativ, denn wer kennt sie? храм klingt feierlicher als це́рковь."
+  },
+  {
+   "id": "kupol",
+   "ru": "ку́пол",
+   "de": "die Kuppel",
+   "genus": "m",
+   "hotspot": "hs-kupol",
+   "satz": "Ка́ждый ку́пол друго́й.",
+   "satz_de": "Jede Kuppel ist anders.",
+   "hinweis": "ка́ждый, друго́й – männlich, denn ку́пол ist männlich. Mehrzahl: купола́."
+  },
+  {
+   "id": "krest",
+   "ru": "крест",
+   "de": "das Kreuz",
+   "genus": "m",
+   "hotspot": "hs-krest",
+   "satz": "На ку́поле золото́й крест.",
+   "satz_de": "Auf der Kuppel ist ein goldenes Kreuz.",
+   "hinweis": "на ку́поле – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "shatyor",
+   "ru": "шатёр",
+   "de": "das Zeltdach",
+   "genus": "m",
+   "hotspot": "hs-shatyor",
+   "satz": "В це́нтре высо́кий шатёр.",
+   "satz_de": "In der Mitte ist ein hohes Zeltdach.",
+   "hinweis": "в це́нтре – Präpositiv, denn wo? шатёр heißt auch das große Zelt. Mehrzahl: шатры́."
+  },
+  {
+   "id": "glavka",
+   "ru": "гла́вка",
+   "de": "die kleine Kuppel",
+   "genus": "f",
+   "hotspot": "hs-glavka",
+   "satz": "На шатре́ золота́я гла́вка.",
+   "satz_de": "Auf dem Zeltdach ist eine kleine goldene Kuppel.",
+   "hinweis": "на шатре́ – Präpositiv, denn wo? Das ё fällt aus: шатёр → на шатре́. гла́вка ist wörtlich „Köpfchen“."
+  },
+  {
+   "id": "kokoshnik",
+   "ru": "коко́шник",
+   "de": "der Zierbogen",
+   "genus": "m",
+   "hotspot": "hs-kokoshnik",
+   "satz": "Коко́шник похо́ж на же́нский головно́й убо́р.",
+   "satz_de": "Der Zierbogen ähnelt einem Frauenkopfschmuck.",
+   "hinweis": "похо́ж на – ähnlich wie, mit Akkusativ. коко́шник ist eigentlich ein russischer Kopfschmuck."
+  },
+  {
+   "id": "galereya",
+   "ru": "галере́я",
+   "de": "die Galerie (der Umgang)",
+   "genus": "f",
+   "hotspot": "hs-galereya",
+   "satz": "Галере́я идёт вокру́г хра́ма.",
+   "satz_de": "Die Galerie führt um die Kirche herum.",
+   "hinweis": "вокру́г хра́ма – Genitiv, denn вокру́г (um … herum) verlangt ihn. Endung -а."
+  },
+  {
+   "id": "pridel",
+   "ru": "приде́л",
+   "de": "die Seitenkapelle",
+   "genus": "m",
+   "hotspot": "hs-pridel",
+   "satz": "В э́том приде́ле моги́ла Васи́лия.",
+   "satz_de": "In dieser Kapelle ist das Grab von Wassili.",
+   "hinweis": "в э́том приде́ле – Präpositiv, denn wo? Васи́лия – Genitiv, denn wessen Grab?"
+  },
+  {
+   "id": "kolokolnya",
+   "ru": "колоко́льня",
+   "de": "der Glockenturm",
+   "genus": "f",
+   "hotspot": "hs-kolokolnya",
+   "satz": "Колоко́льня стои́т отде́льно.",
+   "satz_de": "Der Glockenturm steht für sich.",
+   "hinweis": "Im Russischen weiblich: э́та колоко́льня."
+  },
+  {
+   "id": "kryltso",
+   "ru": "крыльцо́",
+   "de": "der Treppenvorbau",
+   "genus": "n",
+   "hotspot": "hs-kryltso",
+   "satz": "Во вре́мя дождя́ мы стои́м на крыльце́.",
+   "satz_de": "Bei Regen stehen wir im Treppenvorbau.",
+   "hinweis": "на крыльце́ – Präpositiv, denn wo? во вре́мя дождя́ – Genitiv, denn во вре́мя (während) verlangt ihn."
+  },
+  {
+   "id": "pamyatnik",
+   "ru": "па́мятник",
+   "de": "das Denkmal",
+   "genus": "m",
+   "hotspot": "hs-pamyatnik",
+   "satz": "Э́то па́мятник Ми́нину и Пожа́рскому.",
+   "satz_de": "Das ist das Denkmal für Minin und Poscharski.",
+   "hinweis": "Ми́нину и Пожа́рскому – Dativ, denn wem gilt das Denkmal? Sie führten 1612 die Befreiung Moskaus an."
+  },
+  {
+   "id": "lobnoye",
+   "ru": "Ло́бное ме́сто",
+   "de": "die Steintribüne (Lobnoje Mesto)",
+   "genus": "n",
+   "hotspot": "hs-lobnoye",
+   "satz": "На Ло́бном ме́сте чита́ли ука́зы царя́.",
+   "satz_de": "Auf der Steintribüne verlas man die Erlasse des Zaren.",
+   "hinweis": "на Ло́бном ме́сте – Präpositiv, denn wo? чита́ли ohne они́ heißt „man las“."
+  },
+  {
+   "id": "kassa",
+   "ru": "ка́сса",
+   "de": "die Kasse",
+   "genus": "f",
+   "hotspot": "hs-kassa",
+   "satz": "Биле́ты продаю́т в ка́ссе.",
+   "satz_de": "Karten verkauft man an der Kasse.",
+   "hinweis": "в ка́ссе – Präpositiv, denn wo? продаю́т ohne они́ heißt „man verkauft“."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "hotspot": "hs-dver",
+   "satz": "За две́рью у́зкая ле́стница.",
+   "satz_de": "Hinter der Tür ist eine schmale Treppe.",
+   "hinweis": "за две́рью – Instrumental, denn за (hinter) bei „wo?“. Weiblich auf -ь: Endung -ью."
+  },
+  {
+   "id": "uzor",
+   "ru": "узо́р",
+   "de": "das Muster",
+   "genus": "m",
+   "hotspot": "hs-uzor",
+   "satz": "На сте́нах я́ркие узо́ры.",
+   "satz_de": "An den Wänden sind bunte Muster.",
+   "hinweis": "на сте́нах – Präpositiv Mehrzahl, denn wo? Endung -ах. Die bunten Muster kamen erst im 17. Jahrhundert dazu."
+  },
+  {
+   "id": "bashnya",
+   "ru": "ба́шня",
+   "de": "der Turm",
+   "genus": "f",
+   "hotspot": "hs-bashnya",
+   "satz": "Спра́ва стои́т Спа́сская ба́шня.",
+   "satz_de": "Rechts steht der Erlöserturm.",
+   "hinweis": "спра́ва – rechts, auf die Frage wo? ба́шня ist weiblich: Спа́сская."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "mostovaya",
+   "ru": "брусча́тка",
+   "de": "das Kopfsteinpflaster",
+   "genus": "f",
+   "satz": "По брусча́тке иду́т тури́сты.",
+   "satz_de": "Über das Pflaster gehen Touristen.",
+   "hinweis": "по брусча́тке – Dativ, denn по (über, entlang) verlangt ihn. Endung -а → -е."
+  },
+  {
+   "id": "nebo",
+   "ru": "не́бо",
+   "de": "der Himmel",
+   "genus": "n",
+   "satz": "Ку́пол смо́трит в не́бо.",
+   "satz_de": "Die Kuppel blickt in den Himmel.",
+   "hinweis": "в не́бо – Akkusativ, denn wohin? Sächlich: wie im Nominativ."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "В окне́ гори́т свет.",
+   "satz_de": "Im Fenster brennt Licht.",
+   "hinweis": "в окне́ – Präpositiv, denn wo? Endung -о → -е́."
+  },
+  {
+   "id": "baraban",
+   "ru": "бараба́н",
+   "de": "der Kuppelturm (die Trommel)",
+   "genus": "m",
+   "satz": "Под ку́полом бараба́н с о́кнами.",
+   "satz_de": "Unter der Kuppel ist die Trommel mit Fenstern.",
+   "hinweis": "под ку́полом – Instrumental, denn под (unter) bei „wo?“. с о́кнами – Instrumental Mehrzahl, denn mit."
+  },
+  {
+   "id": "krysha",
+   "ru": "кры́ша",
+   "de": "das Dach",
+   "genus": "f",
+   "satz": "Кры́ша зелёная.",
+   "satz_de": "Das Dach ist grün.",
+   "hinweis": "кры́ша ist weiblich: зелёная."
+  },
+  {
+   "id": "kolokola",
+   "ru": "колокола́",
+   "de": "die Glocken",
+   "genus": "pl",
+   "satz": "Колокола́ зову́т на слу́жбу.",
+   "satz_de": "Die Glocken rufen zum Gottesdienst.",
+   "hinweis": "на слу́жбу – Akkusativ, denn wohin? Endung -а → -у."
+  },
+  {
+   "id": "postament",
+   "ru": "постаме́нт",
+   "de": "der Sockel",
+   "genus": "m",
+   "satz": "Постаме́нт из грани́та.",
+   "satz_de": "Der Sockel ist aus Granit.",
+   "hinweis": "из грани́та – Genitiv, denn из (aus) verlangt ihn. Endung -а."
+  },
+  {
+   "id": "nadpis",
+   "ru": "на́дпись",
+   "de": "die Inschrift",
+   "genus": "f",
+   "satz": "Прочита́йте на́дпись на па́мятнике.",
+   "satz_de": "Lesen Sie die Inschrift am Denkmal.",
+   "hinweis": "на́дпись – Akkusativ, denn was? Weiblich auf -ь: unverändert. РОССІЯ mit І ist die alte Schreibung vor 1918."
+  },
+  {
+   "id": "reshotka",
+   "ru": "решётка",
+   "de": "das Gitter",
+   "genus": "f",
+   "satz": "Решётка закры́та.",
+   "satz_de": "Das Gitter ist geschlossen.",
+   "hinweis": "закры́та – Kurzform, weiblich: ist geschlossen."
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Mauer",
+   "genus": "f",
+   "satz": "За стено́й Кремль.",
+   "satz_de": "Hinter der Mauer ist der Kreml.",
+   "hinweis": "за стено́й – Instrumental, denn за (hinter) bei „wo?“. Endung -а́ → -о́й."
+  },
+  {
+   "id": "zubtsy",
+   "ru": "зубцы́",
+   "de": "die Zinnen",
+   "genus": "pl",
+   "satz": "На стене́ зубцы́.",
+   "satz_de": "Auf der Mauer sind Zinnen.",
+   "hinweis": "на стене́ – Präpositiv, denn wo? Einzahl: зубе́ц."
+  },
+  {
+   "id": "kuranty",
+   "ru": "кура́нты",
+   "de": "die Turmuhr",
+   "genus": "pl",
+   "satz": "Кура́нты пока́зывают три часа́.",
+   "satz_de": "Die Turmuhr zeigt drei Uhr.",
+   "hinweis": "кура́нты gibt es nur in der Mehrzahl. Nach три steht der Genitiv Einzahl: часа́."
+  },
+  {
+   "id": "zvezda",
+   "ru": "звезда́",
+   "de": "der Stern",
+   "genus": "f",
+   "satz": "Звезда́ на ба́шне из руби́нового стекла́.",
+   "satz_de": "Der Stern auf dem Turm ist aus Rubinglas.",
+   "hinweis": "из стекла́ – Genitiv, denn из (aus) verlangt ihn. Endung -о́ → -а́."
+  },
+  {
+   "id": "derevo",
+   "ru": "де́рево",
+   "de": "der Baum",
+   "genus": "n",
+   "satz": "Под де́ревом прохла́дно.",
+   "satz_de": "Unter dem Baum ist es kühl.",
+   "hinweis": "под де́ревом – Instrumental, denn под (unter) bei „wo?“. Endung -о → -ом."
+  },
+  {
+   "id": "fonar",
+   "ru": "фона́рь",
+   "de": "die Laterne",
+   "genus": "m",
+   "satz": "Ве́чером гори́т фона́рь.",
+   "satz_de": "Abends brennt die Laterne.",
+   "hinweis": "ве́чером – abends: Instrumental der Zeit, ohne Präposition."
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка",
+   "de": "die Infotafel",
+   "genus": "f",
+   "satz": "На табли́чке исто́рия хра́ма.",
+   "satz_de": "Auf der Tafel steht die Geschichte der Kirche.",
+   "hinweis": "на табли́чке – Präpositiv, denn wo? хра́ма – Genitiv, denn wessen Geschichte?"
+  },
+  {
+   "id": "raspisanie",
+   "ru": "расписа́ние",
+   "de": "die Öffnungszeiten",
+   "genus": "n",
+   "satz": "Посмотри́ расписа́ние!",
+   "satz_de": "Schau dir die Öffnungszeiten an!",
+   "hinweis": "расписа́ние – Akkusativ, denn was? Sächlich: unverändert. Am Bahnhof ist es der Fahrplan."
+  },
+  {
+   "id": "skameyka",
+   "ru": "скаме́йка",
+   "de": "die Bank",
+   "genus": "f",
+   "satz": "Ба́бушка отдыха́ет на скаме́йке.",
+   "satz_de": "Die Oma ruht sich auf der Bank aus.",
+   "hinweis": "на скаме́йке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "golub",
+   "ru": "го́лубь",
+   "de": "die Taube",
+   "genus": "m",
+   "satz": "Го́лубь и́щет кро́шки.",
+   "satz_de": "Die Taube sucht Krümel.",
+   "hinweis": "кро́шки – Akkusativ Mehrzahl, denn was? Unbelebt: wie im Nominativ. го́лубь ist im Russischen männlich."
+  },
+  {
+   "id": "gid",
+   "ru": "гид",
+   "de": "die Reiseführerin",
+   "genus": "m",
+   "satz": "Гид расска́зывает интере́сно.",
+   "satz_de": "Die Reiseführerin erzählt interessant.",
+   "hinweis": "гид ist grammatisch männlich, auch für eine Frau."
+  },
+  {
+   "id": "masha",
+   "ru": "Ма́ша",
+   "de": "Mascha",
+   "genus": "f",
+   "satz": "Ма́ша счита́ет купола́.",
+   "satz_de": "Mascha zählt die Kuppeln.",
+   "hinweis": "купола́ – Akkusativ Mehrzahl, denn was? Unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "babushka",
+   "ru": "ба́бушка",
+   "de": "die Großmutter",
+   "genus": "f",
+   "satz": "Ба́бушка хо́дит в це́рковь.",
+   "satz_de": "Die Oma geht regelmäßig in die Kirche.",
+   "hinweis": "хо́дит – geht immer wieder. в це́рковь – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "dedushka",
+   "ru": "де́душка",
+   "de": "der Großvater",
+   "genus": "m",
+   "satz": "Де́душка лю́бит спо́рить.",
+   "satz_de": "Der Opa diskutiert gern.",
+   "hinweis": "де́душка endet auf -а, ist aber männlich."
+  }
+ ],
+ "raum": {
+  "start": {
+   "x": 28,
+   "z": 8.5,
+   "dreh": 0.05,
+   "neig": 0.24
+  },
+  "boden": "mostovaya",
+  "himmel": true,
+  "helligkeit": 1.8,
+  "raster": 3.0,
+  "grenzen": [
+   4.4,
+   -42,
+   47.6,
+   12.5
+  ],
+  "orte": [
+   {
+    "x": 28,
+    "z": 8.5,
+    "dreh": 0.05,
+    "neig": 0.24,
+    "ru": "Храм",
+    "de": "ganze Kathedrale"
+   },
+   {
+    "x": 26,
+    "z": -10.5,
+    "dreh": 0,
+    "neig": 0.2,
+    "ru": "Вход",
+    "de": "Eingang"
+   },
+   {
+    "x": 16.5,
+    "z": -10.5,
+    "dreh": 0.2,
+    "neig": 0.15,
+    "ru": "Приде́л Васи́лия",
+    "de": "Grabkapelle"
+   },
+   {
+    "x": 33.6,
+    "z": -7.6,
+    "dreh": -0.1,
+    "neig": 0.08,
+    "ru": "Па́мятник",
+    "de": "Minin und Poscharski"
+   },
+   {
+    "x": 15.4,
+    "z": -1.4,
+    "dreh": 0.35,
+    "neig": -0.05,
+    "ru": "Ло́бное ме́сто",
+    "de": "Steintribüne"
+   },
+   {
+    "x": 6.5,
+    "z": -26,
+    "dreh": -0.75,
+    "neig": 0.3,
+    "ru": "Колоко́льня",
+    "de": "Glockenturm"
+   },
+   {
+    "x": 44.5,
+    "z": -12.6,
+    "dreh": -0.1,
+    "neig": 0.0,
+    "ru": "Ка́сса",
+    "de": "Kasse"
+   },
+   {
+    "x": 33,
+    "z": 2,
+    "dreh": -1.05,
+    "neig": 0.35,
+    "ru": "Спа́сская ба́шня",
+    "de": "Erlöserturm"
+   }
+  ],
+  "spiegel": [
+   28,
+   3,
+   -4
+  ],
+  "figuren": {
+   "gid": {
+    "name": "Еле́на Серге́евна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#7a4a2c",
+    "oben": "#2f4a6b",
+    "hose": "#2c3038",
+    "x": 27.4,
+    "z": -7.6,
+    "ry": 0.2
+   },
+   "masha": {
+    "name": "Ма́ша",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a5a30",
+    "oben": "#d8a23f",
+    "hose": "#4f6f8f",
+    "gross": 0.78,
+    "x": 26.2,
+    "z": -4.6,
+    "ry": 3.141592653589793
+   },
+   "babushka": {
+    "name": "Ни́на Петро́вна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#c9c4bc",
+    "oben": "#8a6f9a",
+    "hose": "#5a4a58",
+    "x": 27.6,
+    "z": -4.2,
+    "ry": 3.141592653589793
+   },
+   "dedushka": {
+    "name": "Ива́н Ильи́ч",
+    "stimme": "maennlich",
+    "haar": "#d8d5ce",
+    "oben": "#7a6a4a",
+    "hose": "#4a4238",
+    "x": 29.0,
+    "z": -4.6,
+    "ry": 3.141592653589793
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "stroika",
+   "ru": "Де́вять церкве́й в одно́й",
+   "de": "Neun Kirchen in einer",
+   "zeichen": "🏗️",
+   "thema": "1555–1561: Sieg, Bau und eine grausame Legende",
+   "quellen": [
+    [
+     "culture.ru: 7 Fakten zur Kathedrale",
+     "https://www.culture.ru/materials/211445/7-interesnykh-faktov-o-khrame-vasiliya-blazhennogo"
+    ],
+    [
+     "Узнай Москву",
+     "https://um.mos.ru/houses/pokrovskiy-sobor-na-rvu-sobor-vasiliya-blazhennogo/"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Раз, два, три… Ско́лько здесь куполо́в?",
+     "de": "Eins, zwei, drei … Wie viele Kuppeln sind das?",
+     "wer": "masha",
+     "blick": "kupol",
+     "figuren": {
+      "gid": {
+       "x": 27.4,
+       "z": -7.6,
+       "ry": 0.2
+      },
+      "masha": {
+       "x": 26.2,
+       "z": -4.6,
+       "ry": 3.141592653589793
+      },
+      "babushka": {
+       "x": 27.6,
+       "z": -4.2,
+       "ry": 3.141592653589793
+      },
+      "dedushka": {
+       "x": 29.0,
+       "z": -4.6,
+       "ry": 3.141592653589793
+      }
+     }
+    },
+    {
+     "ru": "Снача́ла постро́или де́вять церкве́й.",
+     "de": "Zuerst baute man neun Kirchen.",
+     "wer": "gid",
+     "blick": "khram"
+    },
+    {
+     "ru": "Они́ стоя́т на одно́м фунда́менте.",
+     "de": "Sie stehen auf einem gemeinsamen Fundament.",
+     "wer": "gid",
+     "blick": "galereya"
+    },
+    {
+     "ru": "В 1552 году́ Ива́н Гро́зный взял Каза́нь.",
+     "de": "1552 eroberte Iwan der Schreckliche Kasan.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "В честь побе́ды он постро́ил э́тот храм.",
+     "de": "Zu Ehren des Sieges baute er diese Kirche.",
+     "wer": "gid",
+     "blick": "shatyor"
+    },
+    {
+     "ru": "Строи́тели рабо́тали шесть лет.",
+     "de": "Die Bauleute arbeiteten sechs Jahre.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Мастера́ми бы́ли Ба́рма и По́стник.",
+     "de": "Die Baumeister waren Barma und Postnik.",
+     "wer": "gid",
+     "blick": "tablichka"
+    },
+    {
+     "ru": "Говоря́т, царь ослепи́л мастеро́в.",
+     "de": "Man sagt, der Zar habe die Meister geblendet.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "Как стра́шно! Почему́?",
+     "de": "Wie schrecklich! Warum?",
+     "wer": "masha"
+    },
+    {
+     "ru": "Что́бы они́ не постро́или друго́й тако́й храм.",
+     "de": "Damit sie keine zweite solche Kirche bauen.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "Но э́то то́лько леге́нда.",
+     "de": "Aber das ist nur eine Legende.",
+     "wer": "gid"
+    },
+    {
+     "ru": "По́сле э́того По́стник стро́ил в Каза́ни.",
+     "de": "Danach baute Postnik in Kasan.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Слепо́й ма́стер стро́ить не мо́жет!",
+     "de": "Ein blinder Meister kann nicht bauen!",
+     "wer": "masha"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Ско́лько церкве́й постро́или снача́ла?",
+     "de": "Wie viele Kirchen baute man zuerst?",
+     "richtig": {
+      "ru": "Де́вять.",
+      "de": "Neun."
+     },
+     "falsch": [
+      {
+       "ru": "Одну́.",
+       "de": "Eine.",
+       "hinweis": "Es sieht aus wie eine, besteht aber aus mehreren."
+      },
+      {
+       "ru": "Шесть.",
+       "de": "Sechs.",
+       "hinweis": "Sechs Jahre dauerte der Bau."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ царь постро́ил храм?",
+     "de": "Warum baute der Zar die Kirche?",
+     "richtig": {
+      "ru": "В честь побе́ды.",
+      "de": "Zu Ehren eines Sieges."
+     },
+     "falsch": [
+      {
+       "ru": "В честь сва́дьбы.",
+       "de": "Zu Ehren einer Hochzeit.",
+       "hinweis": "Von einer Hochzeit ist keine Rede. Denk an Kasan."
+      },
+      {
+       "ru": "Для мастеро́в.",
+       "de": "Für die Meister.",
+       "hinweis": "Die Meister bauten sie nur."
+      }
+     ]
+    },
+    {
+     "ru": "Что говори́т леге́нда?",
+     "de": "Was sagt die Legende?",
+     "richtig": {
+      "ru": "Царь ослепи́л мастеро́в.",
+      "de": "Der Zar habe die Meister geblendet."
+     },
+     "falsch": [
+      {
+       "ru": "Царь сам постро́ил храм.",
+       "de": "Der Zar habe die Kirche selbst gebaut.",
+       "hinweis": "Er gab den Auftrag. Die Legende handelt von den Meistern."
+      },
+      {
+       "ru": "Мастера́ уе́хали в Ита́лию.",
+       "de": "Die Meister seien nach Italien gefahren.",
+       "hinweis": "Italien gehört zur Geschichte des Kremls."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ э́то то́лько леге́нда?",
+     "de": "Warum ist es nur eine Legende?",
+     "richtig": {
+      "ru": "По́стник стро́ил и пото́м.",
+      "de": "Postnik baute auch danach."
+     },
+     "falsch": [
+      {
+       "ru": "Царь был до́брый.",
+       "de": "Der Zar war gutmütig.",
+       "hinweis": "Er heißt nicht umsonst „der Schreckliche“. Entscheidend ist, was Postnik später tat."
+      },
+      {
+       "ru": "Храм постро́или италья́нцы.",
+       "de": "Die Kirche bauten Italiener.",
+       "hinweis": "Die Baumeister hießen Barma und Postnik."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    4,
+    5,
+    6,
+    12
+   ]
+  },
+  {
+   "id": "yurodivyy",
+   "ru": "Челове́к, кото́рого боя́лся царь",
+   "de": "Der Mann, den der Zar fürchtete",
+   "zeichen": "🧣",
+   "thema": "Wer war Wassili? Der heilige Narr",
+   "quellen": [
+    [
+     "culture.ru: 7 Fakten zur Kathedrale",
+     "https://www.culture.ru/materials/211445/7-interesnykh-faktov-o-khrame-vasiliya-blazhennogo"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "А кто тако́й Васи́лий Блаже́нный?",
+     "de": "Und wer ist Wassili der Selige?",
+     "wer": "masha",
+     "blick": "pridel",
+     "ort": 2,
+     "figuren": {
+      "gid": {
+       "x": 18.9,
+       "z": -14.6,
+       "ry": 0.3
+      },
+      "masha": {
+       "x": 17.6,
+       "z": -11.6,
+       "ry": 3.141592653589793
+      },
+      "babushka": {
+       "x": 19.0,
+       "z": -11.3,
+       "ry": 3.141592653589793
+      },
+      "dedushka": {
+       "x": 20.4,
+       "z": -11.7,
+       "ry": 3.141592653589793
+      }
+     }
+    },
+    {
+     "ru": "Он был юро́дивый, свято́й челове́к.",
+     "de": "Er war ein „Narr in Christus“, ein heiliger Mann.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "У него́ не́ было ни до́ма, ни де́нег.",
+     "de": "Er hatte weder ein Haus noch Geld.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "По преда́нию, он ходи́л босико́м да́же зимо́й.",
+     "de": "Der Überlieferung nach ging er sogar im Winter barfuß.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Он говори́л лю́дям пра́вду.",
+     "de": "Er sagte den Menschen die Wahrheit.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "И царю́ то́же?",
+     "de": "Auch dem Zaren?",
+     "wer": "masha"
+    },
+    {
+     "ru": "Да, и царь его́ слу́шал.",
+     "de": "Ja, und der Zar hörte ihm zu.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Говоря́т, да́же Ива́н Гро́зный его́ боя́лся.",
+     "de": "Man sagt, sogar Iwan der Schreckliche fürchtete ihn.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "В 1588 году́ над его́ моги́лой постро́или приде́л.",
+     "de": "1588 baute man über seinem Grab eine Kapelle.",
+     "wer": "gid",
+     "blick": "pridel",
+     "ort": 2
+    },
+    {
+     "ru": "Поэ́тому лю́ди так называ́ют весь храм.",
+     "de": "Deshalb nennen die Leute die ganze Kirche so.",
+     "wer": "gid",
+     "blick": "khram",
+     "ort": 0
+    },
+    {
+     "ru": "Официа́льно он называ́ется Покро́вский собо́р.",
+     "de": "Offiziell heißt sie Mariä-Schutz-Kathedrale.",
+     "wer": "gid",
+     "blick": "tablichka",
+     "ort": 1
+    },
+    {
+     "ru": "Челове́к без де́нег, а по́мнят его́, а не царя́!",
+     "de": "Ein Mann ohne Geld, und man erinnert sich an ihn und nicht an den Zaren!",
+     "wer": "dedushka"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что бы́ло у Васи́лия?",
+     "de": "Was besaß Wassili?",
+     "richtig": {
+      "ru": "У него́ ничего́ не́ было.",
+      "de": "Er besaß nichts."
+     },
+     "falsch": [
+      {
+       "ru": "У него́ был большо́й дом.",
+       "de": "Er hatte ein großes Haus.",
+       "hinweis": "Hör den dritten Satz noch einmal: ни … ни heißt „weder … noch“."
+      },
+      {
+       "ru": "У него́ бы́ли де́ньги.",
+       "de": "Er hatte Geld.",
+       "hinweis": "Ohne Geld – gerade deshalb hörte man auf ihn."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лал Васи́лий?",
+     "de": "Was tat Wassili?",
+     "richtig": {
+      "ru": "Он говори́л пра́вду.",
+      "de": "Er sagte die Wahrheit."
+     },
+     "falsch": [
+      {
+       "ru": "Он стро́ил хра́мы.",
+       "de": "Er baute Kirchen.",
+       "hinweis": "Das taten Barma und Postnik."
+      },
+      {
+       "ru": "Он писа́л ука́зы.",
+       "de": "Er schrieb Erlasse.",
+       "hinweis": "Das tat der Zar."
+      }
+     ]
+    },
+    {
+     "ru": "Что постро́или в 1588 году́?",
+     "de": "Was baute man 1588?",
+     "richtig": {
+      "ru": "Приде́л над моги́лой.",
+      "de": "Eine Kapelle über dem Grab."
+     },
+     "falsch": [
+      {
+       "ru": "Весь храм.",
+       "de": "Die ganze Kirche.",
+       "hinweis": "Die stand schon seit 1561."
+      },
+      {
+       "ru": "Колоко́льню.",
+       "de": "Den Glockenturm.",
+       "hinweis": "Der heutige Glockenturm ist jünger. Es geht um Wassilis Grab."
+      }
+     ]
+    },
+    {
+     "ru": "Како́е официа́льное назва́ние у хра́ма?",
+     "de": "Wie heißt die Kirche offiziell?",
+     "richtig": {
+      "ru": "Покро́вский собо́р.",
+      "de": "Mariä-Schutz-Kathedrale."
+     },
+     "falsch": [
+      {
+       "ru": "Успе́нский собо́р.",
+       "de": "Mariä-Entschlafens-Kathedrale.",
+       "hinweis": "Die steht im Kreml."
+      },
+      {
+       "ru": "Храм Христа́ Спаси́теля.",
+       "de": "Christ-Erlöser-Kathedrale.",
+       "hinweis": "Das ist eine andere Moskauer Kirche, die mit der goldenen Hauptkuppel an der Moskwa."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    4,
+    7,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "pravoslavie",
+   "ru": "Почему́ Па́сха в друго́й день?",
+   "de": "Warum ist Ostern an einem anderen Tag?",
+   "zeichen": "🥚",
+   "thema": "Orthodoxie: Taufe der Rus, Trennung von Rom, Kalender, Feste",
+   "quellen": [
+    [
+     "Pravmir: Orthodoxe Bibliothek",
+     "https://lib.pravmir.ru/"
+    ]
+   ],
+   "hinweis": "Orthodoxe Kirchen anderer Länder, zum Beispiel in Griechenland, feiern Weihnachten am 25. Dezember; Ostern berechnen fast alle orthodoxen Kirchen nach dem alten Kalender.",
+   "szenen": [
+    {
+     "ru": "Ба́бушка, мы правосла́вные?",
+     "de": "Oma, sind wir orthodox?",
+     "wer": "masha",
+     "figuren": {
+      "gid": {
+       "x": 28.0,
+       "z": -11.4,
+       "ry": 0.3
+      },
+      "masha": {
+       "x": 30.8,
+       "z": -10.8,
+       "ry": -0.9
+      },
+      "babushka": {
+       "x": 29.4,
+       "z": -12.6,
+       "ry": -0.9
+      },
+      "dedushka": {
+       "x": 31.6,
+       "z": -12.2,
+       "ry": -0.9
+      }
+     }
+    },
+    {
+     "ru": "Я ве́рю, а де́душка сомнева́ется.",
+     "de": "Ich glaube, und Opa zweifelt.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "В 988 году́ князь Влади́мир крести́л Русь.",
+     "de": "Im Jahr 988 taufte Fürst Wladimir die Rus.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Ве́ра пришла́ из Византи́и.",
+     "de": "Der Glaube kam aus Byzanz.",
+     "wer": "gid",
+     "blick": "krest",
+     "ort": 0
+    },
+    {
+     "ru": "В 1054 году́ це́рковь раздели́лась.",
+     "de": "1054 spaltete sich die Kirche.",
+     "wer": "gid"
+    },
+    {
+     "ru": "На за́паде като́лики, на восто́ке правосла́вные.",
+     "de": "Im Westen die Katholiken, im Osten die Orthodoxen.",
+     "wer": "gid"
+    },
+    {
+     "ru": "У правосла́вных нет па́пы ри́мского.",
+     "de": "Die Orthodoxen haben keinen Papst.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "У ру́сской це́ркви есть патриа́рх.",
+     "de": "Die russische Kirche hat einen Patriarchen.",
+     "wer": "gid"
+    },
+    {
+     "ru": "А почему́ у нас Рождество́ седьмо́го января́?",
+     "de": "Und warum ist bei uns Weihnachten am siebten Januar?",
+     "wer": "masha"
+    },
+    {
+     "ru": "Це́рковь живёт по ста́рому календарю́.",
+     "de": "Die Kirche lebt nach dem alten Kalender.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Ра́зница сейча́с трина́дцать дней.",
+     "de": "Der Unterschied beträgt jetzt dreizehn Tage.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "На Па́сху мы кра́сим я́йца и печём кули́ч.",
+     "de": "Zu Ostern färben wir Eier und backen Kulitsch.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "Кули́ч лю́бит да́же де́душка!",
+     "de": "Kulitsch mag sogar Opa!",
+     "wer": "masha"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кто крести́л Русь?",
+     "de": "Wer taufte die Rus?",
+     "richtig": {
+      "ru": "Князь Влади́мир.",
+      "de": "Fürst Wladimir."
+     },
+     "falsch": [
+      {
+       "ru": "Ива́н Гро́зный.",
+       "de": "Iwan der Schreckliche.",
+       "hinweis": "Er lebte mehr als fünfhundert Jahre später."
+      },
+      {
+       "ru": "Васи́лий Блаже́нный.",
+       "de": "Wassili der Selige.",
+       "hinweis": "Er war ein heiliger Narr im 16. Jahrhundert."
+      }
+     ]
+    },
+    {
+     "ru": "Отку́да пришла́ ве́ра?",
+     "de": "Woher kam der Glaube?",
+     "richtig": {
+      "ru": "Из Византи́и.",
+      "de": "Aus Byzanz."
+     },
+     "falsch": [
+      {
+       "ru": "Из Ри́ма.",
+       "de": "Aus Rom.",
+       "hinweis": "Rom blieb das Zentrum der Katholiken."
+      },
+      {
+       "ru": "Из Каза́ни.",
+       "de": "Aus Kasan.",
+       "hinweis": "Kasan eroberte der Zar 1552."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ в Росси́и Рождество́?",
+     "de": "Wann ist in Russland Weihnachten?",
+     "richtig": {
+      "ru": "Седьмо́го января́.",
+      "de": "Am siebten Januar."
+     },
+     "falsch": [
+      {
+       "ru": "Два́дцать пя́того декабря́.",
+       "de": "Am fünfundzwanzigsten Dezember.",
+       "hinweis": "So ist es im Westen. Die russische Kirche rechnet nach dem alten Kalender."
+      },
+      {
+       "ru": "Пе́рвого января́.",
+       "de": "Am ersten Januar.",
+       "hinweis": "Das ist Neujahr."
+      }
+     ]
+    },
+    {
+     "ru": "Кто сомнева́ется?",
+     "de": "Wer zweifelt?",
+     "richtig": {
+      "ru": "Де́душка.",
+      "de": "Der Opa."
+     },
+     "falsch": [
+      {
+       "ru": "Ба́бушка.",
+       "de": "Die Oma.",
+       "hinweis": "Sie sagt: Я ве́рю."
+      },
+      {
+       "ru": "Гид.",
+       "de": "Die Reiseführerin.",
+       "hinweis": "Sie erzählt nur, was war. Hör den zweiten Satz."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    3,
+    5,
+    8,
+    10
+   ]
+  },
+  {
+   "id": "raskol",
+   "ru": "Два па́льца и́ли три?",
+   "de": "Zwei Finger oder drei?",
+   "zeichen": "✋",
+   "thema": "17. Jahrhundert: Kirchenspaltung und Altgläubige",
+   "quellen": [
+    [
+     "Wikipedia: Раскол Русской церкви",
+     "https://ru.wikipedia.org/wiki/Раскол_Русской_церкви"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Ба́бушка, покажи́, как ты кре́стишься.",
+     "de": "Oma, zeig mir, wie du dich bekreuzigst.",
+     "wer": "masha",
+     "figuren": {
+      "gid": {
+       "x": 16.6,
+       "z": -5.6,
+       "ry": 1.1
+      },
+      "masha": {
+       "x": 18.8,
+       "z": -4.0,
+       "ry": -1.6
+      },
+      "babushka": {
+       "x": 19.2,
+       "z": -5.4,
+       "ry": -1.6
+      },
+      "dedushka": {
+       "x": 18.6,
+       "z": -6.8,
+       "ry": -1.6
+      }
+     }
+    },
+    {
+     "ru": "Три па́льца вме́сте, вот так.",
+     "de": "Drei Finger zusammen, so.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "Из-за э́того когда́-то была́ больша́я беда́.",
+     "de": "Deswegen gab es einmal großes Unglück.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "Ра́ньше на Руси́ крести́лись двумя́ па́льцами.",
+     "de": "Früher bekreuzigte man sich in der Rus mit zwei Fingern.",
+     "wer": "gid"
+    },
+    {
+     "ru": "В 1653 году́ патриа́рх Ни́кон на́чал рефо́рму.",
+     "de": "1653 begann Patriarch Nikon eine Reform.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Он исправля́л кни́ги и обря́ды.",
+     "de": "Er verbesserte Bücher und Bräuche.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Не все бы́ли согла́сны.",
+     "de": "Nicht alle waren einverstanden.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Э́тих люде́й называ́ют старообря́дцами.",
+     "de": "Diese Menschen nennt man Altgläubige.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Госуда́рство их пресле́довало.",
+     "de": "Der Staat verfolgte sie.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "Мно́гие ушли́ в леса́ и в Сиби́рь.",
+     "de": "Viele gingen in die Wälder und nach Sibirien.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Их протопо́па Авваку́ма сожгли́.",
+     "de": "Ihren Erzpriester Awwakum verbrannte man.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "Старообря́дцы есть и сего́дня.",
+     "de": "Altgläubige gibt es auch heute.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Лю́ди, не спо́рьте из-за па́льцев!",
+     "de": "Leute, streitet euch nicht wegen Fingern!",
+     "wer": "masha"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Как крести́лись ра́ньше?",
+     "de": "Wie bekreuzigte man sich früher?",
+     "richtig": {
+      "ru": "Двумя́ па́льцами.",
+      "de": "Mit zwei Fingern."
+     },
+     "falsch": [
+      {
+       "ru": "Тремя́ па́льцами.",
+       "de": "Mit drei Fingern.",
+       "hinweis": "So macht es die Oma heute, nach der Reform."
+      },
+      {
+       "ru": "Ле́вой руко́й.",
+       "de": "Mit der linken Hand.",
+       "hinweis": "Um die Hand ging es nicht, sondern um die Finger."
+      }
+     ]
+    },
+    {
+     "ru": "Кто на́чал рефо́рму?",
+     "de": "Wer begann die Reform?",
+     "richtig": {
+      "ru": "Патриа́рх Ни́кон.",
+      "de": "Patriarch Nikon."
+     },
+     "falsch": [
+      {
+       "ru": "Протопо́п Авваку́м.",
+       "de": "Erzpriester Awwakum.",
+       "hinweis": "Er war ihr bekanntester Gegner."
+      },
+      {
+       "ru": "Пётр Пе́рвый.",
+       "de": "Peter der Erste.",
+       "hinweis": "Peters Kirchenreform kam später."
+      }
+     ]
+    },
+    {
+     "ru": "Кто таки́е старообря́дцы?",
+     "de": "Wer sind die Altgläubigen?",
+     "richtig": {
+      "ru": "Лю́ди, кото́рые не при́няли рефо́рму.",
+      "de": "Menschen, die die Reform nicht annahmen."
+     },
+     "falsch": [
+      {
+       "ru": "Ста́рые свяще́нники.",
+       "de": "Alte Priester.",
+       "hinweis": "ста́рый meint hier den alten Brauch, nicht das Alter."
+      },
+      {
+       "ru": "Строи́тели хра́ма.",
+       "de": "Die Bauleute der Kirche.",
+       "hinweis": "Die Kirche war da schon hundert Jahre alt."
+      }
+     ]
+    },
+    {
+     "ru": "Куда́ они́ ушли́?",
+     "de": "Wohin gingen sie?",
+     "richtig": {
+      "ru": "В леса́ и в Сиби́рь.",
+      "de": "In die Wälder und nach Sibirien."
+     },
+     "falsch": [
+      {
+       "ru": "В Рим.",
+       "de": "Nach Rom.",
+       "hinweis": "Dort sitzt das Oberhaupt der Katholiken."
+      },
+      {
+       "ru": "В Кремль.",
+       "de": "In den Kreml.",
+       "hinweis": "Von dort kam die Verfolgung."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    4,
+    5,
+    7,
+    10,
+    12
+   ]
+  },
+  {
+   "id": "tsar_tserkov",
+   "ru": "Царь и патриа́рх",
+   "de": "Zar und Patriarch",
+   "zeichen": "⚖️",
+   "thema": "Kirche und Staat I: 1589–1917",
+   "quellen": [
+    [
+     "Smolitsch: Geschichte der russischen Kirche 1700–1917",
+     "https://azbyka.ru/otechnik/Igor_Smolich/istorija-russkoj-tserkvi-1700-1917/2"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Кто был важне́е: царь и́ли патриа́рх?",
+     "de": "Wer war wichtiger: der Zar oder der Patriarch?",
+     "wer": "masha",
+     "figuren": {
+      "gid": {
+       "x": 16.6,
+       "z": -5.6,
+       "ry": 1.1
+      },
+      "masha": {
+       "x": 18.8,
+       "z": -4.0,
+       "ry": -1.6
+      },
+      "babushka": {
+       "x": 19.2,
+       "z": -5.4,
+       "ry": -1.6
+      },
+      "dedushka": {
+       "x": 18.6,
+       "z": -6.8,
+       "ry": -1.6
+      }
+     }
+    },
+    {
+     "ru": "Хоро́ший вопро́с! Они́ ча́сто спо́рили.",
+     "de": "Gute Frage! Sie stritten oft.",
+     "wer": "gid"
+    },
+    {
+     "ru": "В 1589 году́ в Москве́ появи́лся пе́рвый патриа́рх.",
+     "de": "1589 bekam Moskau den ersten Patriarchen.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Раз в год он приезжа́л сюда́ на осле́.",
+     "de": "Einmal im Jahr ritt er auf einem Esel hierher.",
+     "wer": "gid",
+     "blick": "lobnoye",
+     "ort": 4
+    },
+    {
+     "ru": "Осла́ вёл сам царь.",
+     "de": "Den Esel führte der Zar selbst.",
+     "wer": "gid"
+    },
+    {
+     "ru": "На са́мом де́ле э́то была́ ло́шадь.",
+     "de": "In Wirklichkeit war es ein Pferd.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "Осло́в в Москве́ не́ было.",
+     "de": "Esel gab es in Moskau nicht.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "Пётр Пе́рвый всё измени́л.",
+     "de": "Peter der Erste änderte alles.",
+     "wer": "gid"
+    },
+    {
+     "ru": "В 1721 году́ он созда́л Сино́д.",
+     "de": "1721 schuf er den Synod.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Патриа́рха бо́льше не́ было.",
+     "de": "Einen Patriarchen gab es nicht mehr.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Це́рковью управля́ли чино́вники.",
+     "de": "Die Kirche verwalteten Beamte.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "Так бы́ло почти́ две́сти лет.",
+     "de": "So war es fast zweihundert Jahre.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Зна́чит, победи́л царь.",
+     "de": "Also hat der Zar gewonnen.",
+     "wer": "masha"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Когда́ появи́лся пе́рвый патриа́рх?",
+     "de": "Wann gab es den ersten Patriarchen?",
+     "richtig": {
+      "ru": "В 1589 году́.",
+      "de": "Im Jahr 1589."
+     },
+     "falsch": [
+      {
+       "ru": "В 1721 году́.",
+       "de": "Im Jahr 1721.",
+       "hinweis": "Da schaffte Peter das Amt ab."
+      },
+      {
+       "ru": "В 988 году́.",
+       "de": "Im Jahr 988.",
+       "hinweis": "Das ist die Taufe der Rus."
+      }
+     ]
+    },
+    {
+     "ru": "Кто вёл осла́?",
+     "de": "Wer führte den Esel?",
+     "richtig": {
+      "ru": "Царь.",
+      "de": "Der Zar."
+     },
+     "falsch": [
+      {
+       "ru": "Патриа́рх.",
+       "de": "Der Patriarch.",
+       "hinweis": "Er saß darauf."
+      },
+      {
+       "ru": "Чино́вник.",
+       "de": "Ein Beamter.",
+       "hinweis": "Beamte bekamen erst unter Peter das Sagen."
+      }
+     ]
+    },
+    {
+     "ru": "Что сде́лал Пётр Пе́рвый?",
+     "de": "Was tat Peter der Erste?",
+     "richtig": {
+      "ru": "Он созда́л Сино́д.",
+      "de": "Er schuf den Synod."
+     },
+     "falsch": [
+      {
+       "ru": "Он вы́брал патриа́рха.",
+       "de": "Er wählte einen Patriarchen.",
+       "hinweis": "Im Gegenteil: Danach gab es keinen mehr."
+      },
+      {
+       "ru": "Он постро́ил э́тот храм.",
+       "de": "Er baute diese Kirche.",
+       "hinweis": "Das war Iwan der Schreckliche."
+      }
+     ]
+    },
+    {
+     "ru": "Кто управля́л це́рковью по́сле 1721 го́да?",
+     "de": "Wer verwaltete die Kirche nach 1721?",
+     "richtig": {
+      "ru": "Чино́вники.",
+      "de": "Beamte."
+     },
+     "falsch": [
+      {
+       "ru": "Па́па ри́мский.",
+       "de": "Der Papst.",
+       "hinweis": "Mit der russischen Kirche hat er nichts zu tun."
+      },
+      {
+       "ru": "Старообря́дцы.",
+       "de": "Die Altgläubigen.",
+       "hinweis": "Sie wurden vom Staat verfolgt."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    3,
+    5,
+    9,
+    12
+   ]
+  },
+  {
+   "id": "sssr_tserkov",
+   "ru": "Храм и динами́т",
+   "de": "Kirche und Dynamit",
+   "zeichen": "💥",
+   "thema": "Kirche und Staat II: 1917–1991",
+   "quellen": [
+    [
+     "Orthodoxe Enzyklopädie: Gewissensfreiheit",
+     "https://www.pravenc.ru/text/2662068.html"
+    ],
+    [
+     "culture.ru: 7 Fakten zur Kathedrale",
+     "https://www.culture.ru/materials/211445/7-interesnykh-faktov-o-khrame-vasiliya-blazhennogo"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "В 1917 году́ це́рковь вы́брала патриа́рха Ти́хона.",
+     "de": "1917 wählte die Kirche Tichon zum Patriarchen.",
+     "wer": "gid",
+     "figuren": {
+      "gid": {
+       "x": 28.0,
+       "z": -11.4,
+       "ry": 0.3
+      },
+      "masha": {
+       "x": 30.8,
+       "z": -10.8,
+       "ry": -0.9
+      },
+      "babushka": {
+       "x": 29.4,
+       "z": -12.6,
+       "ry": -0.9
+      },
+      "dedushka": {
+       "x": 31.6,
+       "z": -12.2,
+       "ry": -0.9
+      }
+     }
+    },
+    {
+     "ru": "Но в стране́ уже́ была́ револю́ция.",
+     "de": "Aber im Land war schon Revolution.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "В 1918 году́ це́рковь отдели́ли от госуда́рства.",
+     "de": "1918 trennte man die Kirche vom Staat.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Э́то ведь хорошо́?",
+     "de": "Das ist doch gut?",
+     "wer": "masha"
+    },
+    {
+     "ru": "Но у неё отобра́ли всё иму́щество.",
+     "de": "Aber man nahm ihr den ganzen Besitz weg.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Ты́сячи свяще́нников арестова́ли и расстреля́ли.",
+     "de": "Tausende Priester verhaftete und erschoss man.",
+     "wer": "gid"
+    },
+    {
+     "ru": "В 1931 году́ взорва́ли храм Христа́ Спаси́теля.",
+     "de": "1931 sprengte man die Christ-Erlöser-Kathedrale.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "А наш храм?",
+     "de": "Und unsere Kirche?",
+     "wer": "masha",
+     "blick": "khram",
+     "ort": 0
+    },
+    {
+     "ru": "Он уже́ был музе́ем и уцеле́л.",
+     "de": "Sie war schon ein Museum und blieb erhalten.",
+     "wer": "gid",
+     "blick": "khram",
+     "ort": 0
+    },
+    {
+     "ru": "В 1943 году́, во вре́мя войны́, Ста́лин разреши́л вы́брать патриа́рха.",
+     "de": "1943, während des Krieges, erlaubte Stalin, einen Patriarchen zu wählen.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Госуда́рству нужна́ была́ по́мощь це́ркви.",
+     "de": "Der Staat brauchte die Hilfe der Kirche.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "Моя́ ма́ма та́йно меня́ крести́ла.",
+     "de": "Meine Mutter ließ mich heimlich taufen.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "С 1991 го́да здесь опя́ть есть слу́жбы.",
+     "de": "Seit 1991 gibt es hier wieder Gottesdienste.",
+     "wer": "gid",
+     "blick": "dver"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что случи́лось в 1918 году́?",
+     "de": "Was geschah 1918?",
+     "richtig": {
+      "ru": "Це́рковь отдели́ли от госуда́рства.",
+      "de": "Man trennte die Kirche vom Staat."
+     },
+     "falsch": [
+      {
+       "ru": "Взорва́ли э́тот храм.",
+       "de": "Man sprengte diese Kirche.",
+       "hinweis": "Diese Kirche blieb stehen."
+      },
+      {
+       "ru": "Вы́брали патриа́рха.",
+       "de": "Man wählte einen Patriarchen.",
+       "hinweis": "Das war 1917 und dann wieder 1943."
+      }
+     ]
+    },
+    {
+     "ru": "Како́й храм взорва́ли в 1931 году́?",
+     "de": "Welche Kirche sprengte man 1931?",
+     "richtig": {
+      "ru": "Храм Христа́ Спаси́теля.",
+      "de": "Die Christ-Erlöser-Kathedrale."
+     },
+     "falsch": [
+      {
+       "ru": "Храм Васи́лия Блаже́нного.",
+       "de": "Die Basilius-Kathedrale.",
+       "hinweis": "Du stehst gerade davor!"
+      },
+      {
+       "ru": "Успе́нский собо́р.",
+       "de": "Die Mariä-Entschlafens-Kathedrale.",
+       "hinweis": "Sie steht bis heute im Kreml."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ наш храм уцеле́л?",
+     "de": "Warum blieb unsere Kirche erhalten?",
+     "richtig": {
+      "ru": "Он был музе́ем.",
+      "de": "Sie war ein Museum."
+     },
+     "falsch": [
+      {
+       "ru": "Он был о́чень ма́ленький.",
+       "de": "Sie war sehr klein.",
+       "hinweis": "Mit 65 Metern ist sie nicht zu übersehen."
+      },
+      {
+       "ru": "Там жил Ста́лин.",
+       "de": "Dort wohnte Stalin.",
+       "hinweis": "Stalin wohnte im Kreml."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ Ста́лин разреши́л вы́брать патриа́рха?",
+     "de": "Wann erlaubte Stalin, einen Patriarchen zu wählen?",
+     "richtig": {
+      "ru": "Во вре́мя войны́.",
+      "de": "Während des Krieges."
+     },
+     "falsch": [
+      {
+       "ru": "По́сле 1991 го́да.",
+       "de": "Nach 1991.",
+       "hinweis": "Stalin starb 1953."
+      },
+      {
+       "ru": "В 1917 году́.",
+       "de": "Im Jahr 1917.",
+       "hinweis": "Da wählte die Kirche ohne Stalin."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    7,
+    10,
+    13
+   ]
+  },
+  {
+   "id": "segodnya",
+   "ru": "Це́рковь и госуда́рство сего́дня",
+   "de": "Kirche und Staat heute",
+   "zeichen": "📰",
+   "thema": "Kirche und Staat III: Was im Gesetz steht und was man sieht",
+   "quellen": [
+    [
+     "Verfassung der Russischen Föderation",
+     "https://ru.wikisource.org/wiki/Конституция_Российской_Федерации"
+    ],
+    [
+     "WZIOM-Umfrage 2026 (Newsler)",
+     "https://www.newsler.ru/society/2026/05/27/vera-po-vyboru-a-ne-po-privychke-kak-za-15-let-izmenilos-pravoslavie-v-rossii"
+    ],
+    [
+     "Novaya Gazeta Europe zu Ioann Kowal",
+     "https://novayagazeta.eu/en/articles/2023/05/14/moscow-ecclesiastical-court-defrocks-priest-who-replaced-victory-with-peace-in-prayer-en-news"
+    ],
+    [
+     "Carnegie zur Kirche und zum Krieg",
+     "https://carnegieendowment.org/russia-eurasia/politika/2024/02/the-anti-war-faction-in-the-russian-orthodox-church-has-yet-to-find-its-voice"
+    ]
+   ],
+   "hinweis": "Umfrage des staatlichen Instituts WZIOM: 2011 nannten sich 76 % orthodox, 2026 waren es 66 %. Das Moskauer Kirchengericht enthob Ioann Kowal im Mai 2023 seines Amtes; das Patriarchat von Konstantinopel setzte ihn im Juni 2023 wieder ein.",
+   "szenen": [
+    {
+     "ru": "По Конститу́ции Росси́я све́тское госуда́рство.",
+     "de": "Laut Verfassung ist Russland ein weltlicher Staat.",
+     "wer": "gid",
+     "figuren": {
+      "gid": {
+       "x": 32.0,
+       "z": -10.4,
+       "ry": 0.4
+      },
+      "masha": {
+       "x": 33.0,
+       "z": -7.8,
+       "ry": 3.141592653589793
+      },
+      "babushka": {
+       "x": 34.4,
+       "z": -7.6,
+       "ry": 3.141592653589793
+      },
+      "dedushka": {
+       "x": 35.8,
+       "z": -8.0,
+       "ry": 3.141592653589793
+      }
+     }
+    },
+    {
+     "ru": "Све́тское? Э́то зна́чит све́тлое?",
+     "de": "Weltlich? Heißt das hell?",
+     "wer": "masha"
+    },
+    {
+     "ru": "Нет. Э́то зна́чит: нет госуда́рственной рели́гии.",
+     "de": "Nein. Das heißt: Es gibt keine Staatsreligion.",
+     "wer": "gid"
+    },
+    {
+     "ru": "В Росси́и живу́т христиа́не, мусульма́не, иуде́и, будди́сты.",
+     "de": "In Russland leben Christen, Muslime, Juden und Buddhisten.",
+     "wer": "gid"
+    },
+    {
+     "ru": "А кто́-то ни во что не ве́рит.",
+     "de": "Und manche glauben an nichts.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "Две тре́ти называ́ют себя́ правосла́вными.",
+     "de": "Zwei Drittel nennen sich orthodox.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Но в храм хо́дят не все.",
+     "de": "Aber nicht alle gehen in die Kirche.",
+     "wer": "babushka",
+     "blick": "khram",
+     "ort": 1
+    },
+    {
+     "ru": "На пра́здники президе́нт и патриа́рх ча́сто вме́сте.",
+     "de": "An Feiertagen sind Präsident und Patriarch oft zusammen.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Патриа́рх Кири́лл подде́рживает войну́ в Украи́не.",
+     "de": "Patriarch Kirill unterstützt den Krieg in der Ukraine.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Оди́н свяще́нник моли́лся о ми́ре вме́сто побе́ды.",
+     "de": "Ein Priester betete um Frieden statt um den Sieg.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Церко́вный суд лиши́л его́ са́на.",
+     "de": "Das Kirchengericht nahm ihm die Priesterwürde.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Я то́же молю́сь о ми́ре.",
+     "de": "Ich bete auch um Frieden.",
+     "wer": "babushka"
+    },
+    {
+     "ru": "Зна́чит, зако́н и жизнь – э́то не всегда́ одно́ и то же.",
+     "de": "Das Gesetz und das Leben sind also nicht immer dasselbe.",
+     "wer": "dedushka"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что зна́чит «све́тское госуда́рство»?",
+     "de": "Was heißt „weltlicher Staat“?",
+     "richtig": {
+      "ru": "Нет госуда́рственной рели́гии.",
+      "de": "Es gibt keine Staatsreligion."
+     },
+     "falsch": [
+      {
+       "ru": "В стране́ нет рели́гии.",
+       "de": "Im Land gibt es keine Religion.",
+       "hinweis": "Religion darf es geben, viele sogar. Nur keine staatliche."
+      },
+      {
+       "ru": "Патриа́рх – глава́ госуда́рства.",
+       "de": "Der Patriarch ist das Staatsoberhaupt.",
+       "hinweis": "Staatsoberhaupt ist der Präsident."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько люде́й называ́ют себя́ правосла́вными?",
+     "de": "Wie viele Menschen nennen sich orthodox?",
+     "richtig": {
+      "ru": "Две тре́ти.",
+      "de": "Zwei Drittel."
+     },
+     "falsch": [
+      {
+       "ru": "Все.",
+       "de": "Alle.",
+       "hinweis": "In Russland leben auch Muslime, Juden, Buddhisten und Nichtgläubige."
+      },
+      {
+       "ru": "Две ты́сячи.",
+       "de": "Zweitausend.",
+       "hinweis": "две тре́ти heißt „zwei Drittel“, две ты́сячи „zweitausend“."
+      }
+     ]
+    },
+    {
+     "ru": "О чём моли́лся свяще́нник?",
+     "de": "Worum betete der Priester?",
+     "richtig": {
+      "ru": "О ми́ре.",
+      "de": "Um Frieden."
+     },
+     "falsch": [
+      {
+       "ru": "О побе́де.",
+       "de": "Um den Sieg.",
+       "hinweis": "So stand es im Text. Er sagte ein anderes Wort."
+      },
+      {
+       "ru": "О деньга́х.",
+       "de": "Um Geld.",
+       "hinweis": "Geld kommt in der Lektion nicht vor."
+      }
+     ]
+    },
+    {
+     "ru": "Что сде́лал церко́вный суд?",
+     "de": "Was tat das Kirchengericht?",
+     "richtig": {
+      "ru": "Он лиши́л свяще́нника са́на.",
+      "de": "Es nahm dem Priester die Würde."
+     },
+     "falsch": [
+      {
+       "ru": "Он помо́г свяще́ннику.",
+       "de": "Es half dem Priester.",
+       "hinweis": "Geholfen hat ihm später Konstantinopel, nicht Moskau."
+      },
+      {
+       "ru": "Он вы́брал патриа́рха.",
+       "de": "Es wählte den Patriarchen.",
+       "hinweis": "Ein Gericht wählt keinen Patriarchen."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    6,
+    10,
+    11
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-khram": {
+    "ru": "храм",
+    "de": "die Kirche (das Gotteshaus)"
+   },
+   "ziel-u-kupol": {
+    "ru": "ку́пол",
+    "de": "die Kuppel"
+   },
+   "ziel-u-krest": {
+    "ru": "крест",
+    "de": "das Kreuz"
+   },
+   "ziel-u-shatyor": {
+    "ru": "шатёр",
+    "de": "das Zeltdach"
+   },
+   "ziel-u-kokoshnik": {
+    "ru": "коко́шник",
+    "de": "der Zierbogen"
+   },
+   "ziel-u-pridel": {
+    "ru": "приде́л",
+    "de": "die Seitenkapelle"
+   },
+   "ziel-u-kolokolnya": {
+    "ru": "колоко́льня",
+    "de": "der Glockenturm"
+   },
+   "ziel-u-kryltso": {
+    "ru": "крыльцо́",
+    "de": "der Treppenvorbau"
+   },
+   "ziel-u-pamyatnik": {
+    "ru": "па́мятник",
+    "de": "das Denkmal"
+   },
+   "ziel-u-lobnoye": {
+    "ru": "Ло́бное ме́сто",
+    "de": "die Steintribüne (Lobnoje Mesto)"
+   },
+   "ziel-u-kassa": {
+    "ru": "ка́сса",
+    "de": "die Kasse"
+   },
+   "ziel-u-dver": {
+    "ru": "дверь",
+    "de": "die Tür"
+   },
+   "ziel-u-bashnya": {
+    "ru": "ба́шня",
+    "de": "der Turm"
+   },
+   "ziel-u-okno": {
+    "ru": "окно́",
+    "de": "das Fenster"
+   },
+   "ziel-u-kolokola": {
+    "ru": "колокола́",
+    "de": "die Glocken"
+   },
+   "ziel-u-postament": {
+    "ru": "постаме́нт",
+    "de": "der Sockel"
+   },
+   "ziel-u-kuranty": {
+    "ru": "кура́нты",
+    "de": "die Turmuhr"
+   },
+   "ziel-u-tablichka": {
+    "ru": "табли́чка",
+    "de": "die Infotafel"
+   },
+   "ziel-u-raspisanie": {
+    "ru": "расписа́ние",
+    "de": "die Öffnungszeiten"
+   },
+   "ziel-u-skameyka": {
+    "ru": "скаме́йка",
+    "de": "die Bank"
+   },
+   "ziel-u-gid": {
+    "ru": "гид",
+    "de": "die Reiseführerin"
+   },
+   "ziel-u-masha": {
+    "ru": "Ма́ша",
+    "de": "Mascha"
+   }
+  },
+  "zadaniya": {
+   "titel": "Rätsel vor der Kirche",
+   "text": "Mascha und die Großeltern raten. Hör zu und tippe an, was gemeint ist.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "khram01",
+     "ru": "Здесь продаю́т биле́ты.",
+     "de": "Hier verkauft man Karten.",
+     "ziel": "ziel-u-kassa",
+     "hinweis": "Ein Holzhäuschen rechts hinten.",
+     "falsch": {
+      "ziel-u-raspisanie": "Hier liest man nur, wann geöffnet ist."
+     },
+     "danach": {
+      "ru": "Да, э́то ка́сса.",
+      "de": "Ja, das ist die Kasse."
+     }
+    },
+    {
+     "id": "khram02",
+     "ru": "Здесь моги́ла Васи́лия Блаже́нного.",
+     "de": "Hier ist das Grab von Wassili dem Seligen.",
+     "ziel": "ziel-u-pridel",
+     "hinweis": "Der niedrige Anbau vorn links.",
+     "falsch": {
+      "ziel-u-khram": "Das ist die ganze Kirche. Gesucht ist der kleine Anbau links."
+     },
+     "danach": {
+      "ru": "Пра́вильно, э́то приде́л.",
+      "de": "Richtig, das ist die Kapelle."
+     }
+    },
+    {
+     "id": "khram03",
+     "ru": "Что стои́т на ка́ждом ку́поле?",
+     "de": "Was steht auf jeder Kuppel?",
+     "ziel": "ziel-u-krest",
+     "hinweis": "Golden, ganz oben.",
+     "falsch": {
+      "ziel-u-kupol": "Das ist die Kuppel. Schau noch höher."
+     },
+     "danach": {
+      "ru": "Ве́рно, крест.",
+      "de": "Richtig, ein Kreuz."
+     }
+    },
+    {
+     "id": "khram04",
+     "ru": "Он стои́т в це́нтре, са́мый высо́кий.",
+     "de": "Es steht in der Mitte, ganz hoch.",
+     "ziel": "ziel-u-shatyor",
+     "hinweis": "Das spitze rote Dach hinter den bunten Kuppeln. Geh ein Stück zurück.",
+     "falsch": {
+      "ziel-u-kupol": "Die bunten Kuppeln stehen ringsum. Gesucht ist das spitze Dach in der Mitte."
+     },
+     "danach": {
+      "ru": "Да, э́то шатёр.",
+      "de": "Ja, das ist das Zeltdach."
+     }
+    },
+    {
+     "id": "khram05",
+     "ru": "Покажи́ па́мятник двум геро́ям.",
+     "de": "Zeig das Denkmal für zwei Helden.",
+     "ziel": "ziel-u-pamyatnik",
+     "hinweis": "Zwei Männer aus Bronze, einer steht, einer sitzt.",
+     "falsch": {
+      "ziel-u-postament": "Das ist nur der Sockel. Schau darüber."
+     },
+     "danach": {
+      "ru": "Ми́нин и Пожа́рский освободи́ли Москву́ в 1612 году́.",
+      "de": "Minin und Poscharski befreiten 1612 Moskau."
+     }
+    },
+    {
+     "id": "khram06",
+     "ru": "Здесь чита́ли ука́зы царя́.",
+     "de": "Hier verlas man die Erlasse des Zaren.",
+     "ziel": "ziel-u-lobnoye",
+     "hinweis": "Eine runde Tribüne aus Stein, links vorn.",
+     "falsch": {
+      "ziel-u-tablichka": "Auf der Tafel liest du heute etwas. Gesucht ist die runde Tribüne."
+     },
+     "danach": {
+      "ru": "Да, Ло́бное ме́сто.",
+      "de": "Ja, die Steintribüne."
+     }
+    },
+    {
+     "id": "khram07",
+     "ru": "Там вися́т колокола́. Что э́то?",
+     "de": "Dort hängen Glocken. Was ist das?",
+     "ziel": "ziel-u-kolokolnya",
+     "hinweis": "Ein eigener Turm mit grünem Spitzdach, links hinten.",
+     "falsch": {
+      "ziel-u-kolokola": "Das sind die Glocken selbst. Gesucht ist das Gebäude."
+     },
+     "danach": {
+      "ru": "Пра́вильно, колоко́льня.",
+      "de": "Richtig, der Glockenturm."
+     }
+    },
+    {
+     "id": "khram08",
+     "ru": "Де́душка хо́чет знать, когда́ откры́т музе́й.",
+     "de": "Der Opa will wissen, wann das Museum geöffnet hat.",
+     "ziel": "ziel-u-raspisanie",
+     "hinweis": "Ein weißes Blatt an der Kasse.",
+     "falsch": {
+      "ziel-u-kassa": "Fast! An der Kasse hängt ein Blatt mit den Zeiten."
+     },
+     "danach": {
+      "ru": "С десяти́ до шести́.",
+      "de": "Von zehn bis sechs."
+     }
+    },
+    {
+     "id": "khram09",
+     "ru": "Ба́бушка уста́ла. Где мо́жно посиде́ть?",
+     "de": "Die Oma ist müde. Wo kann man sitzen?",
+     "ziel": "ziel-u-skameyka",
+     "hinweis": "Vor der Kirche, aus Holz.",
+     "falsch": {
+      "ziel-u-kryltso": "Auf der Treppe sitzt man nicht. Gesucht ist etwas aus Holz."
+     },
+     "danach": {
+      "ru": "Спаси́бо, дорога́я.",
+      "de": "Danke, meine Liebe."
+     }
+    },
+    {
+     "id": "khram10",
+     "ru": "Он похо́ж на же́нский головно́й убо́р.",
+     "de": "Er ähnelt einem Frauenkopfschmuck.",
+     "ziel": "ziel-u-kokoshnik",
+     "hinweis": "Die spitzen weißen Bögen unter den Kuppeln.",
+     "falsch": {
+      "ziel-u-okno": "Das ist ein Fenster. Schau auf die Bögen darüber."
+     },
+     "danach": {
+      "ru": "Да, э́то коко́шник!",
+      "de": "Ja, das ist ein Zierbogen!"
+     }
+    },
+    {
+     "id": "khram11",
+     "ru": "Кто счита́ет купола́?",
+     "de": "Wer zählt die Kuppeln?",
+     "ziel": "ziel-u-masha",
+     "hinweis": "Sie ist acht Jahre alt.",
+     "falsch": {
+      "ziel-u-gid": "Die Reiseführerin kennt die Zahl schon."
+     },
+     "danach": {
+      "ru": "Де́вять, де́сять… Всё!",
+      "de": "Neun, zehn … Fertig!"
+     }
+    },
+    {
+     "id": "khram12",
+     "ru": "Как войти́ в храм? Найди́ вход.",
+     "de": "Wie kommt man in die Kirche? Finde den Eingang.",
+     "ziel": "ziel-u-dver",
+     "hinweis": "Aus Holz, in der Mitte der Galerie.",
+     "falsch": {
+      "ziel-u-okno": "Durch das Fenster lieber nicht."
+     },
+     "danach": {
+      "ru": "Входи́те, пожа́луйста!",
+      "de": "Treten Sie bitte ein!"
+     }
+    },
+    {
+     "id": "khram13",
+     "ru": "Что пока́зывает вре́мя?",
+     "de": "Was zeigt die Zeit?",
+     "ziel": "ziel-u-kuranty",
+     "hinweis": "An dem Turm rechts.",
+     "falsch": {
+      "ziel-u-bashnya": "Das ist der Turm. Gesucht ist, was daran die Zeit zeigt."
+     },
+     "danach": {
+      "ru": "То́чное моско́вское вре́мя!",
+      "de": "Die genaue Moskauer Zeit!"
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "man",
+   "titel": "„Man“ auf Russisch",
+   "zeichen": "👥",
+   "art": "luecke",
+   "regel": "<p>„<b>man</b>“ gibt es im Russischen nicht. Man nimmt die <b>Mehrzahl ohne они́</b>:</p><table><tr><td>man sagt</td><td><b>говоря́т</b></td></tr><tr><td>man verkauft</td><td><b>продаю́т</b></td></tr><tr><td>man baute</td><td><b>постро́или</b></td></tr></table><p>Es ist egal, wer es tat, auch wenn es nur einer war: Храм <b>взорва́ли</b> – die Kirche wurde gesprengt.</p>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "…, царь ослепи́л мастеро́в.",
+     "de": "Man sagt, der Zar habe die Meister geblendet.",
+     "richtig": {
+      "text": "Говоря́т",
+      "erkl": "„man sagt“ – Mehrzahl ohne они́.",
+      "de": "Man sagt, der Zar habe die Meister geblendet."
+     },
+     "falsch": [
+      {
+       "text": "Говори́т",
+       "de": "Er/sie sagt",
+       "hinweis": "Das ist eine bestimmte Person. „man“ braucht die Mehrzahl."
+      },
+      {
+       "text": "Говоря́щий",
+       "de": "Der Sprechende",
+       "hinweis": "Das ist kein Satzverb, sondern ein Partizip."
+      }
+     ]
+    },
+    {
+     "text": "Биле́ты … в ка́ссе.",
+     "de": "Karten verkauft man an der Kasse.",
+     "richtig": {
+      "text": "продаю́т",
+      "erkl": "„man verkauft“ – Mehrzahl, Gegenwart.",
+      "de": "Karten verkauft man an der Kasse."
+     },
+     "falsch": [
+      {
+       "text": "продаёт",
+       "de": "verkauft (er, sie)",
+       "hinweis": "Dann müsste dastehen, wer verkauft."
+      },
+      {
+       "text": "продава́ть",
+       "de": "verkaufen",
+       "hinweis": "Das ist die Grundform. Hier fehlt das gebeugte Verb."
+      }
+     ],
+     "blick": "kassa"
+    },
+    {
+     "text": "Храм … шесть лет.",
+     "de": "Die Kirche baute man sechs Jahre lang.",
+     "richtig": {
+      "text": "стро́или",
+      "erkl": "„man baute“ – Vergangenheit, Mehrzahl auf -ли.",
+      "de": "Die Kirche baute man sechs Jahre lang."
+     },
+     "falsch": [
+      {
+       "text": "стро́ил",
+       "de": "baute (er)",
+       "hinweis": "Dann wäre die Kirche selbst der Baumeister."
+      },
+      {
+       "text": "стро́ят",
+       "de": "baut man (jetzt)",
+       "hinweis": "Das ist Gegenwart. Der Bau war im 16. Jahrhundert."
+      }
+     ],
+     "blick": "khram"
+    },
+    {
+     "text": "На Ло́бном ме́сте … ука́зы царя́.",
+     "de": "Auf der Steintribüne verlas man die Erlasse des Zaren.",
+     "richtig": {
+      "text": "чита́ли",
+      "erkl": "„man las“ – Vergangenheit, Mehrzahl auf -ли.",
+      "de": "Auf der Steintribüne verlas man die Erlasse des Zaren."
+     },
+     "falsch": [
+      {
+       "text": "чита́л",
+       "de": "las (er)",
+       "hinweis": "Das ist eine bestimmte Person. Sie müsste genannt werden."
+      },
+      {
+       "text": "чита́ла",
+       "de": "las (sie)",
+       "hinweis": "Das ist eine bestimmte Frau. „man“ braucht die Mehrzahl."
+      }
+     ],
+     "blick": "lobnoye"
+    },
+    {
+     "text": "В 1931 году́ … храм Христа́ Спаси́теля.",
+     "de": "1931 sprengte man die Christ-Erlöser-Kathedrale.",
+     "richtig": {
+      "text": "взорва́ли",
+      "erkl": "Wer es tat, bleibt offen: Mehrzahl ohne они́.",
+      "de": "1931 sprengte man die Christ-Erlöser-Kathedrale."
+     },
+     "falsch": [
+      {
+       "text": "взорва́л",
+       "de": "sprengte (er)",
+       "hinweis": "Dann müsste ein Täter genannt sein."
+      },
+      {
+       "text": "взрыва́ют",
+       "de": "sprengt man (gerade)",
+       "hinweis": "Das ist Gegenwart. 1931 ist lange vorbei."
+      }
+     ]
+    },
+    {
+     "text": "Э́тих люде́й … старообря́дцами.",
+     "de": "Diese Menschen nennt man Altgläubige.",
+     "richtig": {
+      "text": "называ́ют",
+      "erkl": "„man nennt“ – Mehrzahl, Gegenwart. Danach steht der Name im Instrumental: старообря́дцами.",
+      "de": "Diese Menschen nennt man Altgläubige."
+     },
+     "falsch": [
+      {
+       "text": "называ́ются",
+       "de": "heißen (sie)",
+       "hinweis": "Mit -ся braucht der Satz den Nominativ: Э́ти лю́ди называ́ются …"
+      },
+      {
+       "text": "называ́ет",
+       "de": "nennt (er, sie)",
+       "hinweis": "Dann müsste dastehen, wer sie so nennt."
+      }
+     ]
+    },
+    {
+     "text": "На Па́сху … я́йца.",
+     "de": "Zu Ostern färbt man Eier.",
+     "richtig": {
+      "text": "кра́сят",
+      "erkl": "„man färbt“ – Mehrzahl, Gegenwart: кра́сить → кра́сят.",
+      "de": "Zu Ostern färbt man Eier."
+     },
+     "falsch": [
+      {
+       "text": "кра́сит",
+       "de": "färbt (er, sie)",
+       "hinweis": "Das ist nur eine Person."
+      },
+      {
+       "text": "кра́сили",
+       "de": "färbte man (früher)",
+       "hinweis": "Das ist Vergangenheit. Eier färbt man jedes Jahr."
+      }
+     ]
+    },
+    {
+     "text": "В хра́ме … ти́хо.",
+     "de": "In der Kirche spricht man leise.",
+     "richtig": {
+      "text": "говоря́т",
+      "erkl": "„man spricht“ – Mehrzahl ohne они́.",
+      "de": "In der Kirche spricht man leise."
+     },
+     "falsch": [
+      {
+       "text": "говорю́",
+       "de": "spreche (ich)",
+       "hinweis": "Das bin nur ich."
+      },
+      {
+       "text": "говори́ть",
+       "de": "sprechen",
+       "hinweis": "Das ist die Grundform. Hier fehlt das gebeugte Verb."
+      }
+     ],
+     "blick": "dver"
+    }
+   ]
+  },
+  {
+   "id": "saetze",
+   "titel": "Kirche und Staat in Sätzen",
+   "zeichen": "🧩",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p>Lege den Satz aus den Wörtern. Oft steht vorn, <b>wann</b> etwas geschah, und am Ende das Neue.</p><p><b>от + Genitiv</b>: weg von – от госуда́рств<b>а</b>. <b>без + Genitiv</b>: ohne – без де́н<b>ег</b>.</p>",
+   "aufgaben": [
+    {
+     "ru": "Це́рковь отдели́ли от госуда́рства.",
+     "de": "Man trennte die Kirche vom Staat.",
+     "dazu": [
+      "госуда́рство"
+     ],
+     "auch": [
+      "От госуда́рства отдели́ли це́рковь."
+     ],
+     "erkl": "от госуда́рства – Genitiv, denn от (von … weg) verlangt ihn. Endung -о → -а."
+    },
+    {
+     "ru": "Васи́лий жил без де́нег.",
+     "de": "Wassili lebte ohne Geld.",
+     "dazu": [
+      "де́ньги"
+     ],
+     "namen": [
+      "Васи́лий"
+     ],
+     "auch": [
+      "Без де́нег жил Васи́лий."
+     ],
+     "erkl": "без де́нег – Genitiv, denn без (ohne) verlangt ihn. де́ньги gibt es nur in der Mehrzahl."
+    },
+    {
+     "ru": "Он говори́л лю́дям пра́вду.",
+     "de": "Er sagte den Menschen die Wahrheit.",
+     "dazu": [
+      "лю́ди"
+     ],
+     "auch": [
+      "Он говори́л пра́вду лю́дям.",
+      "Лю́дям он говори́л пра́вду."
+     ],
+     "erkl": "лю́дям – Dativ, denn wem? пра́вду – Akkusativ, denn was?"
+    },
+    {
+     "ru": "Мы кра́сим я́йца на Па́сху.",
+     "de": "Wir färben zu Ostern Eier.",
+     "dazu": [
+      "Па́сха"
+     ],
+     "namen": [
+      "Па́сху",
+      "Па́сха"
+     ],
+     "auch": [
+      "На Па́сху мы кра́сим я́йца."
+     ],
+     "erkl": "на Па́сху – Akkusativ, denn на bei Festen auf die Frage wann? Endung -а → -у."
+    },
+    {
+     "ru": "В Росси́и нет госуда́рственной рели́гии.",
+     "de": "In Russland gibt es keine Staatsreligion.",
+     "dazu": [
+      "рели́гия"
+     ],
+     "namen": [
+      "Росси́и"
+     ],
+     "auch": [
+      "Госуда́рственной рели́гии в Росси́и нет.",
+      "Нет в Росси́и госуда́рственной рели́гии."
+     ],
+     "erkl": "рели́гии – Genitiv, denn nach нет (es gibt nicht) steht immer der Genitiv."
+    },
+    {
+     "ru": "Ба́бушка мо́лится о ми́ре.",
+     "de": "Die Oma betet um Frieden.",
+     "dazu": [
+      "мир"
+     ],
+     "auch": [
+      "О ми́ре мо́лится ба́бушка."
+     ],
+     "erkl": "о ми́ре – Präpositiv, denn worum? о verlangt ihn. Endung -е."
+    },
+    {
+     "ru": "Храм стои́т на Кра́сной пло́щади.",
+     "de": "Die Kirche steht auf dem Roten Platz.",
+     "dazu": [
+      "пло́щадь"
+     ],
+     "namen": [
+      "Кра́сной"
+     ],
+     "auch": [
+      "На Кра́сной пло́щади стои́т храм."
+     ],
+     "erkl": "на пло́щади – Präpositiv, denn wo? Weiblich auf -ь: Endung -и."
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Wörter rund um die Kirche",
+   "zeichen": "🗝️",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Tippe links ein russisches und rechts das passende deutsche Wort an.</p>",
+   "aufgaben": [
+    {
+     "titel": "Menschen",
+     "paare": [
+      [
+       "патриа́рх",
+       "der Patriarch"
+      ],
+      [
+       "свяще́нник",
+       "der Priester"
+      ],
+      [
+       "свято́й",
+       "der Heilige"
+      ],
+      [
+       "чино́вник",
+       "der Beamte"
+      ],
+      [
+       "ве́рующий",
+       "der Gläubige"
+      ]
+     ]
+    },
+    {
+     "titel": "Was man tut",
+     "paare": [
+      [
+       "ве́рить",
+       "glauben"
+      ],
+      [
+       "моли́ться",
+       "beten"
+      ],
+      [
+       "крести́ть",
+       "taufen"
+      ],
+      [
+       "сомнева́ться",
+       "zweifeln"
+      ],
+      [
+       "спо́рить",
+       "streiten"
+      ]
+     ]
+    },
+    {
+     "titel": "Feste und Begriffe",
+     "paare": [
+      [
+       "Па́сха",
+       "Ostern"
+      ],
+      [
+       "Рождество́",
+       "Weihnachten"
+      ],
+      [
+       "ве́ра",
+       "der Glaube"
+      ],
+      [
+       "слу́жба",
+       "der Gottesdienst"
+      ],
+      [
+       "госуда́рство",
+       "der Staat"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

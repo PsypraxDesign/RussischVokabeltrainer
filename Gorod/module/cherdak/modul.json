@@ -1,0 +1,58 @@
+{
+  "titel": {
+    "ru": "Черда́к",
+    "de": "Dachboden"
+  },
+  "praeposition": "на",
+  "satz_hin": "Я иду́ на черда́к.",
+  "satz_hin_de": "Ich gehe auf den Dachboden.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Auf dem Dachboden suchen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🧳",
+      "text": "Die Dachluke klemmt noch …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "dom",
+      "zeichen": "🏠",
+      "ru": "В дом",
+      "de": "alle Zimmer"
+    },
+    {
+      "id": "masterskaya",
+      "zeichen": "🎨",
+      "ru": "В мастерску́ю",
+      "de": "Atelier"
+    },
+    {
+      "id": "sportzal",
+      "zeichen": "🏋️",
+      "ru": "В спортза́л",
+      "de": "Fitnessraum"
+    },
+    {
+      "id": "zimniy_sad",
+      "zeichen": "🌴",
+      "ru": "В зи́мний сад",
+      "de": "Wintergarten"
+    }
+  ],
+  "farbe": "#8a5a3a",
+  "breite": 250
+}

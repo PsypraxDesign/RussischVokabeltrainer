@@ -1,0 +1,4185 @@
+{
+ "entdecken_hinweis": "Ein Filmatelier in Petersburg. Hier studierte Sergej Eisenstein. Sein berühmtes Schiff, der Panzerkreuzer „Potemkin“, gehört eigentlich ans Schwarze Meer (Odessa) – hier steht sein Deck als Kulisse. Tippe alles an: Jedes Ding hat einen Namen.",
+ "woerter": [
+  {
+   "id": "kamera",
+   "ru": "кинока́мера",
+   "de": "die Filmkamera",
+   "genus": "f",
+   "hotspot": "hs-kamera",
+   "satz": "Кинока́мера стои́т на штати́ве.",
+   "satz_de": "Die Filmkamera steht auf dem Stativ.",
+   "hinweis": "на штати́ве – Präpositiv, denn wo? Kurz sagt man ка́мера."
+  },
+  {
+   "id": "khlopushka",
+   "ru": "хлопу́шка",
+   "de": "die Filmklappe",
+   "genus": "f",
+   "hotspot": "hs-khlopushka",
+   "satz": "Хлопу́шка гро́мко щёлкает.",
+   "satz_de": "Die Filmklappe klappt laut.",
+   "hinweis": "von хло́пать – klatschen, klappen."
+  },
+  {
+   "id": "prozhektor",
+   "ru": "проже́ктор",
+   "de": "der Scheinwerfer",
+   "genus": "m",
+   "hotspot": "hs-prozhektor",
+   "satz": "Проже́ктор све́тит на па́лубу.",
+   "satz_de": "Der Scheinwerfer leuchtet auf das Deck.",
+   "hinweis": "на па́лубу – Akkusativ, denn wohin leuchtet er?"
+  },
+  {
+   "id": "montazhny_stol",
+   "ru": "монта́жный стол",
+   "de": "der Schneidetisch",
+   "genus": "m",
+   "hotspot": "hs-montazhny_stol",
+   "satz": "На монта́жном столе́ лежи́т плёнка.",
+   "satz_de": "Auf dem Schneidetisch liegt Film.",
+   "hinweis": "на монта́жном столе́ – Präpositiv, denn wo? Adjektiv -ом, Nomen -е́."
+  },
+  {
+   "id": "plyonka",
+   "ru": "плёнка",
+   "de": "der Film (das Band)",
+   "genus": "f",
+   "hotspot": "hs-plyonka",
+   "satz": "Он ре́жет плёнку.",
+   "satz_de": "Er schneidet den Film.",
+   "hinweis": "плёнку – Akkusativ, denn was schneidet er? Endung -а → -у."
+  },
+  {
+   "id": "ekran",
+   "ru": "экра́н",
+   "de": "die Leinwand, der Bildschirm",
+   "genus": "m",
+   "hotspot": "hs-ekran",
+   "satz": "На экра́не мо́ре.",
+   "satz_de": "Auf der Leinwand ist das Meer.",
+   "hinweis": "на экра́не – Präpositiv, denn wo?"
+  },
+  {
+   "id": "dekoratsiya",
+   "ru": "декора́ция",
+   "de": "die Kulisse",
+   "genus": "f",
+   "hotspot": "hs-dekoratsiya",
+   "satz": "Э́то не мо́ре, а декора́ция.",
+   "satz_de": "Das ist nicht das Meer, sondern eine Kulisse.",
+   "hinweis": "не …, а … – nicht …, sondern …"
+  },
+  {
+   "id": "lestnitsa",
+   "ru": "ле́стница",
+   "de": "die Treppe",
+   "genus": "f",
+   "hotspot": "hs-lestnitsa",
+   "satz": "Ле́стница идёт вверх.",
+   "satz_de": "Die Treppe führt nach oben.",
+   "hinweis": "Die berühmte Treppe in Odessa heißt Потёмкинская ле́стница."
+  },
+  {
+   "id": "paluba",
+   "ru": "па́луба",
+   "de": "das Deck",
+   "genus": "f",
+   "hotspot": "hs-paluba",
+   "satz": "Матро́сы стоя́т на па́лубе.",
+   "satz_de": "Die Matrosen stehen an Deck.",
+   "hinweis": "на па́лубе – Präpositiv, denn wo? Man sagt на, nicht в."
+  },
+  {
+   "id": "bashnya",
+   "ru": "оруди́йная ба́шня",
+   "de": "der Geschützturm",
+   "genus": "f",
+   "hotspot": "hs-bashnya",
+   "satz": "Ору́дия стоя́т в ба́шне.",
+   "satz_de": "Die Geschütze sind im Turm.",
+   "hinweis": "в ба́шне – Präpositiv."
+  },
+  {
+   "id": "pushka",
+   "ru": "пу́шка",
+   "de": "die Kanone",
+   "genus": "f",
+   "hotspot": "hs-pushka",
+   "satz": "Пу́шка смо́трит на го́род.",
+   "satz_de": "Die Kanone zeigt auf die Stadt.",
+   "hinweis": "на го́род – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "truba",
+   "ru": "труба́",
+   "de": "der Schornstein",
+   "genus": "f",
+   "hotspot": "hs-truba",
+   "satz": "Из трубы́ идёт дым.",
+   "satz_de": "Aus dem Schornstein kommt Rauch.",
+   "hinweis": "из трубы́ – Genitiv, denn из verlangt ihn. Mehrzahl: тру́бы."
+  },
+  {
+   "id": "flag",
+   "ru": "фла́г",
+   "de": "die Fahne",
+   "genus": "m",
+   "hotspot": "hs-flag",
+   "satz": "Кра́сный фла́г на ма́чте.",
+   "satz_de": "Die rote Fahne ist am Mast.",
+   "hinweis": "на ма́чте – Präpositiv."
+  },
+  {
+   "id": "borshch",
+   "ru": "борщ",
+   "de": "der Borschtsch (Rote-Bete-Suppe)",
+   "genus": "m",
+   "hotspot": "hs-borshch",
+   "satz": "Матро́сы не хоте́ли борща́.",
+   "satz_de": "Die Matrosen wollten keinen Borschtsch.",
+   "hinweis": "борща́ – Genitiv, denn nach не хоте́ть steht oft der Genitiv."
+  },
+  {
+   "id": "plakat",
+   "ru": "плака́т",
+   "de": "das Plakat",
+   "genus": "m",
+   "hotspot": "hs-plakat",
+   "satz": "На стене́ виси́т плака́т.",
+   "satz_de": "An der Wand hängt ein Plakat.",
+   "hinweis": "на стене́ – Präpositiv."
+  },
+  {
+   "id": "portret",
+   "ru": "портре́т",
+   "de": "das Porträt",
+   "genus": "m",
+   "hotspot": "hs-portret",
+   "satz": "Э́то портре́т Эйзенште́йна.",
+   "satz_de": "Das ist ein Porträt Eisensteins.",
+   "hinweis": "Эйзенште́йна – Genitiv, denn wessen Porträt?"
+  },
+  {
+   "id": "kreslo",
+   "ru": "режиссёрское кре́сло",
+   "de": "der Regiestuhl",
+   "genus": "n",
+   "hotspot": "hs-kreslo",
+   "satz": "Режиссёр сиди́т в кре́сле.",
+   "satz_de": "Der Regisseur sitzt im Stuhl.",
+   "hinweis": "в кре́сле – Präpositiv, denn wo?"
+  },
+  {
+   "id": "rupor",
+   "ru": "ру́пор",
+   "de": "das Megafon",
+   "genus": "m",
+   "hotspot": "hs-rupor",
+   "satz": "Режиссёр кричи́т в ру́пор.",
+   "satz_de": "Der Regisseur ruft ins Megafon.",
+   "hinweis": "в ру́пор – Akkusativ, denn wohin ruft er?"
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Fußboden",
+   "genus": "m",
+   "satz": "Пол деревя́нный.",
+   "satz_de": "Der Fußboden ist aus Holz.",
+   "hinweis": "на полу́ – auf dem Boden, mit betontem -у́."
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "Стена́ из кирпича́.",
+   "satz_de": "Die Wand ist aus Ziegeln.",
+   "hinweis": "из кирпича́ – Genitiv nach из."
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (im Raum)",
+   "genus": "m",
+   "satz": "Потоло́к высо́кий.",
+   "satz_de": "Die Decke ist hoch.",
+   "hinweis": "на потолке́ – an der Decke."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Дверь закры́та.",
+   "satz_de": "Die Tür ist zu.",
+   "hinweis": "дверь ist weiblich: закры́та."
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель у две́ри.",
+   "satz_de": "Der Schalter ist bei der Tür.",
+   "hinweis": "у две́ри – Genitiv nach у."
+  },
+  {
+   "id": "rozetka",
+   "ru": "розе́тка",
+   "de": "die Steckdose",
+   "genus": "f",
+   "satz": "Розе́тка о́коло две́ри.",
+   "satz_de": "Die Steckdose ist neben der Tür.",
+   "hinweis": "о́коло + Genitiv."
+  },
+  {
+   "id": "machta",
+   "ru": "ма́чта",
+   "de": "der Mast",
+   "genus": "f",
+   "satz": "Ма́чта высо́кая.",
+   "satz_de": "Der Mast ist hoch.",
+   "hinweis": "на ма́чте – am Mast."
+  },
+  {
+   "id": "kanat",
+   "ru": "кана́т",
+   "de": "das Tau, das Seil",
+   "genus": "m",
+   "satz": "Матро́с тя́нет кана́т.",
+   "satz_de": "Der Matrose zieht am Seil.",
+   "hinweis": "кана́т – Akkusativ, denn was zieht er?"
+  },
+  {
+   "id": "perila",
+   "ru": "пери́ла",
+   "de": "das Geländer, die Reling",
+   "genus": "pl",
+   "satz": "Не сади́тесь на пери́ла!",
+   "satz_de": "Setzt euch nicht auf das Geländer!",
+   "hinweis": "пери́ла gibt es nur in der Mehrzahl."
+  },
+  {
+   "id": "krug",
+   "ru": "спаса́тельный круг",
+   "de": "der Rettungsring",
+   "genus": "m",
+   "satz": "Спаса́тельный круг виси́т на пери́лах.",
+   "satz_de": "Der Rettungsring hängt an der Reling.",
+   "hinweis": "на пери́лах – Präpositiv Mehrzahl."
+  },
+  {
+   "id": "stol",
+   "ru": "стол",
+   "de": "der Tisch",
+   "genus": "m",
+   "satz": "Стол накры́т для обе́да.",
+   "satz_de": "Der Tisch ist zum Essen gedeckt.",
+   "hinweis": "для обе́да – Genitiv nach для."
+  },
+  {
+   "id": "skameyka",
+   "ru": "скаме́йка",
+   "de": "die Bank",
+   "genus": "f",
+   "satz": "Матро́сы сидя́т на скаме́йке.",
+   "satz_de": "Die Matrosen sitzen auf der Bank.",
+   "hinweis": "на скаме́йке – Präpositiv."
+  },
+  {
+   "id": "kastryulya",
+   "ru": "кастрю́ля",
+   "de": "der Kochtopf",
+   "genus": "f",
+   "satz": "Борщ в кастрю́ле.",
+   "satz_de": "Der Borschtsch ist im Topf.",
+   "hinweis": "в кастрю́ле – Präpositiv."
+  },
+  {
+   "id": "lozhka",
+   "ru": "ло́жка",
+   "de": "der Löffel",
+   "genus": "f",
+   "satz": "Ло́жка лежи́т у таре́лки.",
+   "satz_de": "Der Löffel liegt beim Teller.",
+   "hinweis": "у таре́лки – Genitiv nach у."
+  },
+  {
+   "id": "khleb",
+   "ru": "хлеб",
+   "de": "das Brot",
+   "genus": "m",
+   "satz": "Матро́с ест хлеб.",
+   "satz_de": "Der Matrose isst Brot.",
+   "hinweis": "хлеб – Akkusativ, sieht bei Dingen wie der Nominativ aus."
+  },
+  {
+   "id": "bochka",
+   "ru": "бо́чка",
+   "de": "das Fass",
+   "genus": "f",
+   "satz": "В бо́чке вода́.",
+   "satz_de": "Im Fass ist Wasser.",
+   "hinweis": "в бо́чке – Präpositiv."
+  },
+  {
+   "id": "yakor",
+   "ru": "я́корь",
+   "de": "der Anker",
+   "genus": "m",
+   "satz": "Кора́бль стои́т на я́коре.",
+   "satz_de": "Das Schiff liegt vor Anker.",
+   "hinweis": "я́корь ist männlich: на я́коре."
+  },
+  {
+   "id": "brezent",
+   "ru": "брезе́нт",
+   "de": "die Persenning, die Plane",
+   "genus": "m",
+   "satz": "Под брезе́нтом темно́.",
+   "satz_de": "Unter der Plane ist es dunkel.",
+   "hinweis": "под брезе́нтом – Instrumental, denn wo? под."
+  },
+  {
+   "id": "kolokol",
+   "ru": "ко́локол",
+   "de": "die Schiffsglocke",
+   "genus": "m",
+   "satz": "Ко́локол гро́мко звони́т.",
+   "satz_de": "Die Glocke läutet laut.",
+   "hinweis": "Auf Schiffen sagt man auch ры́нда."
+  },
+  {
+   "id": "lestnichka",
+   "ru": "трап",
+   "de": "die Schiffsleiter",
+   "genus": "m",
+   "satz": "Матро́с поднима́ется по тра́пу.",
+   "satz_de": "Der Matrose steigt die Leiter hoch.",
+   "hinweis": "по тра́пу – по + Dativ."
+  },
+  {
+   "id": "shtativ",
+   "ru": "штати́в",
+   "de": "das Stativ",
+   "genus": "m",
+   "satz": "Ка́мера на штати́ве.",
+   "satz_de": "Die Kamera ist auf dem Stativ.",
+   "hinweis": "на штати́ве – Präpositiv."
+  },
+  {
+   "id": "yashchik",
+   "ru": "я́щик",
+   "de": "die Kiste",
+   "genus": "m",
+   "satz": "В я́щике лежа́т ла́мпы.",
+   "satz_de": "In der Kiste liegen Lampen.",
+   "hinweis": "в я́щике – Präpositiv."
+  },
+  {
+   "id": "katushka",
+   "ru": "кату́шка",
+   "de": "die Filmspule",
+   "genus": "f",
+   "satz": "Плёнка на кату́шке.",
+   "satz_de": "Der Film ist auf der Spule.",
+   "hinweis": "на кату́шке – Präpositiv."
+  },
+  {
+   "id": "verevka",
+   "ru": "верёвка",
+   "de": "die Schnur, die Leine",
+   "genus": "f",
+   "satz": "Ка́дры вися́т на верёвке.",
+   "satz_de": "Die Bilder hängen an der Leine.",
+   "hinweis": "на верёвке – Präpositiv."
+  },
+  {
+   "id": "nozhnitsy",
+   "ru": "но́жницы",
+   "de": "die Schere",
+   "genus": "pl",
+   "satz": "Монтажёр берёт но́жницы.",
+   "satz_de": "Die Cutterin nimmt die Schere.",
+   "hinweis": "но́жницы gibt es nur in der Mehrzahl."
+  },
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die Lampe",
+   "genus": "f",
+   "satz": "Ла́мпа гори́т на столе́.",
+   "satz_de": "Die Lampe brennt auf dem Tisch.",
+   "hinweis": "на столе́ – Präpositiv."
+  },
+  {
+   "id": "stul",
+   "ru": "стул",
+   "de": "der Stuhl",
+   "genus": "m",
+   "satz": "Стул стои́т у стола́.",
+   "satz_de": "Der Stuhl steht am Tisch.",
+   "hinweis": "у стола́ – Genitiv nach у."
+  },
+  {
+   "id": "polka",
+   "ru": "по́лка",
+   "de": "das Regalbrett",
+   "genus": "f",
+   "satz": "Коро́бки стоя́т на по́лке.",
+   "satz_de": "Die Dosen stehen im Regal.",
+   "hinweis": "на по́лке – Präpositiv."
+  },
+  {
+   "id": "korobka",
+   "ru": "коро́бка",
+   "de": "die Filmdose",
+   "genus": "f",
+   "satz": "В коро́бке ста́рый фильм.",
+   "satz_de": "In der Dose ist ein alter Film.",
+   "hinweis": "в коро́бке – Präpositiv."
+  },
+  {
+   "id": "proektor",
+   "ru": "кинопрое́ктор",
+   "de": "der Filmprojektor",
+   "genus": "m",
+   "satz": "Кинопрое́ктор пока́зывает фильм.",
+   "satz_de": "Der Projektor zeigt den Film.",
+   "hinweis": "фильм – Akkusativ, denn was zeigt er?"
+  },
+  {
+   "id": "balka",
+   "ru": "фе́рма",
+   "de": "das Lichtgerüst (Traverse)",
+   "genus": "f",
+   "satz": "Проже́кторы вися́т на фе́рме.",
+   "satz_de": "Die Scheinwerfer hängen am Gerüst.",
+   "hinweis": "на фе́рме – Präpositiv. Achtung: фе́рма heißt auch „Bauernhof“."
+  },
+  {
+   "id": "lyustra",
+   "ru": "софи́т",
+   "de": "der Deckenscheinwerfer",
+   "genus": "m",
+   "satz": "Софи́т све́тит све́рху.",
+   "satz_de": "Der Deckenscheinwerfer leuchtet von oben.",
+   "hinweis": "све́рху – von oben."
+  },
+  {
+   "id": "devochka",
+   "ru": "де́вочка",
+   "de": "das Mädchen",
+   "genus": "f",
+   "satz": "Де́вочка смо́трит на кинока́меру.",
+   "satz_de": "Das Mädchen schaut auf die Filmkamera.",
+   "hinweis": "на кинока́меру – Akkusativ, denn wohin schaut sie?"
+  },
+  {
+   "id": "operator",
+   "ru": "опера́тор",
+   "de": "der Kameramann",
+   "genus": "m",
+   "satz": "Опера́тор крути́т ру́чку.",
+   "satz_de": "Der Kameramann dreht die Kurbel.",
+   "hinweis": "ру́чку – Akkusativ, denn was dreht er?"
+  },
+  {
+   "id": "montazhyor",
+   "ru": "монтажёр",
+   "de": "die Cutterin, der Cutter",
+   "genus": "m",
+   "satz": "Монтажёр кле́ит плёнку.",
+   "satz_de": "Die Cutterin klebt den Film.",
+   "hinweis": "Монтажёр ist grammatisch männlich, auch für eine Frau."
+  }
+ ],
+ "raum": {
+  "helligkeit": 1.5,
+  "start": {
+   "x": 5.6,
+   "z": -0.7,
+   "dreh": 0.0,
+   "neig": 0.02
+  },
+  "orte": [
+   {
+    "x": 5.6,
+    "z": -0.7,
+    "dreh": 0.0,
+    "neig": 0.02,
+    "ru": "Киносту́дия",
+    "de": "das ganze Atelier"
+   },
+   {
+    "x": 5.8,
+    "z": -4.5,
+    "dreh": -0.15,
+    "neig": -0.1,
+    "ru": "Па́луба",
+    "de": "Schiffsdeck mit Borschtsch"
+   },
+   {
+    "x": 4.2,
+    "z": -2.9,
+    "dreh": 1.05,
+    "neig": 0.0,
+    "ru": "Ле́стница",
+    "de": "Treppenkulisse"
+   },
+   {
+    "x": 5.0,
+    "z": -0.8,
+    "dreh": 0.25,
+    "neig": -0.1,
+    "ru": "Кинока́мера",
+    "de": "Kamera und Klappe"
+   },
+   {
+    "x": 8.8,
+    "z": -2.5,
+    "dreh": -0.94,
+    "neig": -0.25,
+    "ru": "Монта́жный стол",
+    "de": "Schneidetisch"
+   },
+   {
+    "x": 3.7,
+    "z": -1.6,
+    "dreh": 3.141592653589793,
+    "neig": 0.08,
+    "ru": "Плака́т",
+    "de": "Plakat"
+   }
+  ],
+  "spiegel": [
+   5.5,
+   2.0,
+   -4.0
+  ],
+  "figuren": {
+   "nina": {
+    "name": "Ни́на",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#4a2c1c",
+    "oben": "#5a7f6a",
+    "hose": "#3a3a46",
+    "wort": "montazhyor",
+    "x": 9.6,
+    "z": -4.75,
+    "ry": -0.3
+   },
+   "pavel": {
+    "name": "Па́вел",
+    "stimme": "maennlich",
+    "haar": "#b59a6a",
+    "oben": "#6b5a48",
+    "hose": "#2f3440",
+    "wort": "operator",
+    "x": 5.35,
+    "z": -3.05,
+    "ry": -2.1
+   },
+   "masha": {
+    "name": "Ма́ша",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a5a30",
+    "oben": "#d8a23f",
+    "hose": "#4f6f8f",
+    "gross": 0.78,
+    "wort": "devochka",
+    "x": 7.4,
+    "z": -1.3,
+    "ry": -2.4
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "borshch",
+   "ru": "Борщ с червя́ми",
+   "de": "Borschtsch mit Würmern",
+   "zeichen": "🥣",
+   "thema": "Der Aufstand von 1905: Warum?",
+   "quellen": [
+    [
+     "aif.ru: Борщ раздора",
+     "https://aif.ru/society/history/borshch_razdora_13_maloizvestnyh_detaley_vosstaniya_na_bronenosce_potemkin"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Идёт ию́нь ты́сяча девятьсо́т пя́того го́да.",
+     "de": "Es ist Juni 1905.",
+     "wer": "nina",
+     "ort": {
+      "x": 5.8,
+      "z": -4.3,
+      "dreh": -0.15,
+      "neig": 0.28
+     },
+     "figuren": {
+      "nina": {
+       "x": 5.0,
+       "z": -6.4,
+       "ry": 0.35,
+       "weg": false
+      },
+      "pavel": {
+       "x": 5.0,
+       "z": -6.4,
+       "ry": 0.35,
+       "weg": true
+      },
+      "masha": {
+       "x": 5.0,
+       "z": -6.4,
+       "ry": 0.35,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "На Чёрном мо́ре стои́т кора́бль «Потёмкин».",
+     "de": "Auf dem Schwarzen Meer liegt das Schiff „Potemkin“.",
+     "ort": {
+      "x": 4.6,
+      "z": -5.0,
+      "dreh": 0.2,
+      "neig": -0.05
+     },
+     "figuren": {
+      "nina": {
+       "x": 5.3,
+       "z": -6.8,
+       "ry": -0.4,
+       "weg": true
+      },
+      "pavel": {
+       "x": 5.3,
+       "z": -6.8,
+       "ry": -0.4,
+       "weg": true
+      },
+      "masha": {
+       "x": 5.3,
+       "z": -6.8,
+       "ry": -0.4,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "На обе́д матро́сам даю́т борщ.",
+     "de": "Zu Mittag bekommen die Matrosen Borschtsch.",
+     "ort": {
+      "x": 6.4,
+      "z": -4.5,
+      "dreh": -0.2,
+      "neig": -0.2
+     },
+     "figuren": {
+      "nina": {
+       "x": 8.0,
+       "z": -6.7,
+       "ry": -0.6,
+       "weg": true
+      },
+      "pavel": {
+       "x": 8.0,
+       "z": -6.7,
+       "ry": -0.6,
+       "weg": true
+      },
+      "masha": {
+       "x": 8.0,
+       "z": -6.7,
+       "ry": -0.6,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Но мя́со в борще́ плохо́е: в нём че́рви.",
+     "de": "Aber das Fleisch im Borschtsch ist schlecht: Es hat Würmer.",
+     "ort": {
+      "x": 6.4,
+      "z": -4.5,
+      "dreh": -0.2,
+      "neig": -0.2
+     },
+     "figuren": {
+      "nina": {
+       "x": 8.0,
+       "z": -6.7,
+       "ry": -0.6,
+       "weg": true
+      },
+      "pavel": {
+       "x": 8.0,
+       "z": -6.7,
+       "ry": -0.6,
+       "weg": true
+      },
+      "masha": {
+       "x": 8.0,
+       "z": -6.7,
+       "ry": -0.6,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Врач говори́т: «Мя́со мо́жно есть».",
+     "de": "Der Arzt sagt: „Das Fleisch kann man essen.“",
+     "wer": "nina",
+     "ort": {
+      "x": 4.6,
+      "z": -5.0,
+      "dreh": 0.2,
+      "neig": -0.05
+     },
+     "figuren": {
+      "nina": {
+       "x": 5.3,
+       "z": -6.8,
+       "ry": -0.4,
+       "weg": false
+      },
+      "pavel": {
+       "x": 5.3,
+       "z": -6.8,
+       "ry": -0.4,
+       "weg": true
+      },
+      "masha": {
+       "x": 5.3,
+       "z": -6.8,
+       "ry": -0.4,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Матро́сы не хотя́т борща́.",
+     "de": "Die Matrosen wollen keinen Borschtsch.",
+     "ort": {
+      "x": 6.4,
+      "z": -4.5,
+      "dreh": -0.2,
+      "neig": -0.2
+     },
+     "figuren": {
+      "nina": {
+       "x": 8.0,
+       "z": -6.7,
+       "ry": -0.6,
+       "weg": true
+      },
+      "pavel": {
+       "x": 8.0,
+       "z": -6.7,
+       "ry": -0.6,
+       "weg": true
+      },
+      "masha": {
+       "x": 8.0,
+       "z": -6.7,
+       "ry": -0.6,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Они́ едя́т то́лько хлеб.",
+     "de": "Sie essen nur Brot.",
+     "ort": {
+      "x": 6.4,
+      "z": -4.5,
+      "dreh": -0.2,
+      "neig": -0.2
+     },
+     "figuren": {
+      "nina": {
+       "x": 8.0,
+       "z": -6.7,
+       "ry": -0.6,
+       "weg": true
+      },
+      "pavel": {
+       "x": 8.0,
+       "z": -6.7,
+       "ry": -0.6,
+       "weg": true
+      },
+      "masha": {
+       "x": 8.0,
+       "z": -6.7,
+       "ry": -0.6,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Начина́ется восста́ние.",
+     "de": "Ein Aufstand beginnt.",
+     "wer": "nina",
+     "ort": {
+      "x": 5.8,
+      "z": -4.3,
+      "dreh": -0.15,
+      "neig": 0.28
+     },
+     "figuren": {
+      "nina": {
+       "x": 5.0,
+       "z": -6.4,
+       "ry": 0.35,
+       "weg": false
+      },
+      "pavel": {
+       "x": 5.0,
+       "z": -6.4,
+       "ry": 0.35,
+       "weg": true
+      },
+      "masha": {
+       "x": 5.0,
+       "z": -6.4,
+       "ry": 0.35,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Матро́с Вакуленчу́к погиба́ет в пе́рвый день.",
+     "de": "Der Matrose Wakulentschuk stirbt am ersten Tag.",
+     "wer": "nina",
+     "ort": {
+      "x": 5.6,
+      "z": -6.0,
+      "dreh": 0.0,
+      "neig": 0.02
+     },
+     "figuren": {
+      "nina": {
+       "x": 6.6,
+       "z": -7.6,
+       "ry": -0.55,
+       "weg": false
+      },
+      "pavel": {
+       "x": 6.6,
+       "z": -7.6,
+       "ry": -0.55,
+       "weg": true
+      },
+      "masha": {
+       "x": 6.6,
+       "z": -7.6,
+       "ry": -0.55,
+       "weg": true
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Где стои́т кора́бль?",
+     "de": "Wo liegt das Schiff?",
+     "richtig": {
+      "ru": "На Чёрном мо́ре.",
+      "de": "Auf dem Schwarzen Meer."
+     },
+     "falsch": [
+      {
+       "ru": "На Неве́.",
+       "de": "Auf der Newa.",
+       "hinweis": "Die Newa fließt durch Petersburg – der Aufstand war im Süden."
+      },
+      {
+       "ru": "На Во́лге.",
+       "de": "Auf der Wolga.",
+       "hinweis": "Der zweite Satz nennt ein Meer."
+      }
+     ]
+    },
+    {
+     "ru": "Что на обе́д плохо́е?",
+     "de": "Was ist zu Mittag schlecht?",
+     "richtig": {
+      "ru": "Мя́со.",
+      "de": "Das Fleisch."
+     },
+     "falsch": [
+      {
+       "ru": "Хлеб.",
+       "de": "Das Brot.",
+       "hinweis": "Das Brot essen die Matrosen."
+      },
+      {
+       "ru": "Чай.",
+       "de": "Der Tee.",
+       "hinweis": "Von Tee ist keine Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Что говори́т врач?",
+     "de": "Was sagt der Arzt?",
+     "richtig": {
+      "ru": "Мя́со мо́жно есть.",
+      "de": "Das Fleisch kann man essen."
+     },
+     "falsch": [
+      {
+       "ru": "Мя́со нельзя́ есть.",
+       "de": "Das Fleisch darf man nicht essen.",
+       "hinweis": "Hör genau hin: мо́жно, nicht нельзя́."
+      },
+      {
+       "ru": "Борщ вку́сный.",
+       "de": "Der Borschtsch ist lecker.",
+       "hinweis": "Er spricht vom Fleisch."
+      }
+     ]
+    },
+    {
+     "ru": "Чего́ не хотя́т матро́сы?",
+     "de": "Was wollen die Matrosen nicht?",
+     "richtig": {
+      "ru": "Борща́.",
+      "de": "Keinen Borschtsch."
+     },
+     "falsch": [
+      {
+       "ru": "Хле́ба.",
+       "de": "Kein Brot.",
+       "hinweis": "Brot essen sie."
+      },
+      {
+       "ru": "Мо́ря.",
+       "de": "Kein Meer.",
+       "hinweis": "Es geht ums Essen."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    3,
+    4,
+    6,
+    8
+   ]
+  },
+  {
+   "id": "more",
+   "ru": "Оди́ннадцать дней",
+   "de": "Elf Tage auf See",
+   "zeichen": "⚓",
+   "thema": "Bewegungsverben: kommen, fahren, weggehen",
+   "quellen": [
+    [
+     "aif.ru: Борщ раздора",
+     "https://aif.ru/society/history/borshch_razdora_13_maloizvestnyh_detaley_vosstaniya_na_bronenosce_potemkin"
+    ],
+    [
+     "ru.wikipedia.org: Броненосец «Потёмкин»",
+     "https://ru.wikipedia.org/wiki/Броненосец_«Потёмкин»_(фильм)"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Четы́рнадцатого ию́ня матро́сы захвати́ли кора́бль.",
+     "de": "Am 14. Juni (alter Stil) brachten die Matrosen das Schiff in ihre Gewalt.",
+     "wer": "nina",
+     "ort": {
+      "x": 5.8,
+      "z": -4.3,
+      "dreh": -0.15,
+      "neig": 0.28
+     },
+     "figuren": {
+      "nina": {
+       "x": 5.0,
+       "z": -6.4,
+       "ry": 0.35,
+       "weg": false
+      },
+      "pavel": {
+       "x": 5.0,
+       "z": -6.4,
+       "ry": 0.35,
+       "weg": true
+      },
+      "masha": {
+       "x": 5.0,
+       "z": -6.4,
+       "ry": 0.35,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "По но́вому сти́лю э́то два́дцать седьмо́е ию́ня.",
+     "de": "Nach neuem Stil ist das der 27. Juni.",
+     "wer": "nina",
+     "ort": {
+      "x": 5.6,
+      "z": -6.0,
+      "dreh": 0.0,
+      "neig": 0.02
+     },
+     "figuren": {
+      "nina": {
+       "x": 6.6,
+       "z": -7.6,
+       "ry": -0.55,
+       "weg": false
+      },
+      "pavel": {
+       "x": 6.6,
+       "z": -7.6,
+       "ry": -0.55,
+       "weg": true
+      },
+      "masha": {
+       "x": 6.6,
+       "z": -7.6,
+       "ry": -0.55,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "«Потёмкин» пришёл в Оде́ссу.",
+     "de": "Die „Potemkin“ kam nach Odessa.",
+     "ort": {
+      "x": 4.6,
+      "z": -5.0,
+      "dreh": 0.2,
+      "neig": -0.05
+     },
+     "figuren": {
+      "nina": {
+       "x": 5.3,
+       "z": -6.8,
+       "ry": -0.4,
+       "weg": true
+      },
+      "pavel": {
+       "x": 5.3,
+       "z": -6.8,
+       "ry": -0.4,
+       "weg": true
+      },
+      "masha": {
+       "x": 5.3,
+       "z": -6.8,
+       "ry": -0.4,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Пото́м кора́бль ушёл в мо́ре.",
+     "de": "Dann lief das Schiff aufs Meer aus.",
+     "ort": {
+      "x": 3.6,
+      "z": -3.0,
+      "dreh": 0.0,
+      "neig": -0.2
+     },
+     "figuren": {
+      "nina": {
+       "x": 4.2,
+       "z": -5.3,
+       "ry": -0.25,
+       "weg": true
+      },
+      "pavel": {
+       "x": 4.2,
+       "z": -5.3,
+       "ry": -0.25,
+       "weg": true
+      },
+      "masha": {
+       "x": 4.2,
+       "z": -5.3,
+       "ry": -0.25,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Он плыл по Чёрному мо́рю.",
+     "de": "Es fuhr über das Schwarze Meer.",
+     "ort": {
+      "x": 5.8,
+      "z": -4.5,
+      "dreh": -0.15,
+      "neig": -0.1
+     },
+     "figuren": {
+      "nina": {
+       "x": 8.0,
+       "z": -6.7,
+       "ry": -0.75,
+       "weg": true
+      },
+      "pavel": {
+       "x": 8.0,
+       "z": -6.7,
+       "ry": -0.75,
+       "weg": true
+      },
+      "masha": {
+       "x": 8.0,
+       "z": -6.7,
+       "ry": -0.75,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Матро́сы не зна́ли, куда́ идти́.",
+     "de": "Die Matrosen wussten nicht, wohin.",
+     "wer": "pavel",
+     "ort": {
+      "x": 5.6,
+      "z": -6.0,
+      "dreh": 0.0,
+      "neig": 0.02
+     },
+     "figuren": {
+      "nina": {
+       "x": 6.6,
+       "z": -7.6,
+       "ry": -0.55,
+       "weg": true
+      },
+      "pavel": {
+       "x": 6.6,
+       "z": -7.6,
+       "ry": -0.55,
+       "weg": false
+      },
+      "masha": {
+       "x": 6.6,
+       "z": -7.6,
+       "ry": -0.55,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Наконе́ц они́ пришли́ в Румы́нию.",
+     "de": "Schließlich kamen sie nach Rumänien.",
+     "wer": "pavel",
+     "ort": {
+      "x": 3.6,
+      "z": -3.0,
+      "dreh": 0.0,
+      "neig": -0.2
+     },
+     "figuren": {
+      "nina": {
+       "x": 4.2,
+       "z": -5.3,
+       "ry": -0.25,
+       "weg": true
+      },
+      "pavel": {
+       "x": 4.2,
+       "z": -5.3,
+       "ry": -0.25,
+       "weg": false
+      },
+      "masha": {
+       "x": 4.2,
+       "z": -5.3,
+       "ry": -0.25,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "В Конста́нце матро́сы сошли́ на бе́рег.",
+     "de": "In Constanța gingen die Matrosen an Land.",
+     "wer": "pavel",
+     "ort": {
+      "x": 4.6,
+      "z": -5.0,
+      "dreh": 0.2,
+      "neig": -0.05
+     },
+     "figuren": {
+      "nina": {
+       "x": 5.3,
+       "z": -6.8,
+       "ry": -0.4,
+       "weg": true
+      },
+      "pavel": {
+       "x": 5.3,
+       "z": -6.8,
+       "ry": -0.4,
+       "weg": false
+      },
+      "masha": {
+       "x": 5.3,
+       "z": -6.8,
+       "ry": -0.4,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Э́то бы́ло восьмо́го ию́ля по но́вому сти́лю.",
+     "de": "Das war am 8. Juli nach neuem Stil.",
+     "wer": "nina",
+     "ort": {
+      "x": 5.6,
+      "z": -6.0,
+      "dreh": 0.0,
+      "neig": 0.02
+     },
+     "figuren": {
+      "nina": {
+       "x": 6.6,
+       "z": -7.6,
+       "ry": -0.55,
+       "weg": false
+      },
+      "pavel": {
+       "x": 6.6,
+       "z": -7.6,
+       "ry": -0.55,
+       "weg": true
+      },
+      "masha": {
+       "x": 6.6,
+       "z": -7.6,
+       "ry": -0.55,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Пото́м кора́бль верну́ли в Росси́ю.",
+     "de": "Dann gab man das Schiff an Russland zurück.",
+     "wer": "nina",
+     "ort": {
+      "x": 5.8,
+      "z": -4.3,
+      "dreh": -0.15,
+      "neig": 0.28
+     },
+     "figuren": {
+      "nina": {
+       "x": 5.0,
+       "z": -6.4,
+       "ry": 0.35,
+       "weg": false
+      },
+      "pavel": {
+       "x": 5.0,
+       "z": -6.4,
+       "ry": 0.35,
+       "weg": true
+      },
+      "masha": {
+       "x": 5.0,
+       "z": -6.4,
+       "ry": 0.35,
+       "weg": true
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Куда́ пришёл кора́бль снача́ла?",
+     "de": "Wohin kam das Schiff zuerst?",
+     "richtig": {
+      "ru": "В Оде́ссу.",
+      "de": "Nach Odessa."
+     },
+     "falsch": [
+      {
+       "ru": "В Петербу́рг.",
+       "de": "Nach Petersburg.",
+       "hinweis": "Petersburg liegt an der Ostsee."
+      },
+      {
+       "ru": "В Москву́.",
+       "de": "Nach Moskau.",
+       "hinweis": "Moskau hat kein Meer."
+      }
+     ]
+    },
+    {
+     "ru": "Где матро́сы сошли́ на бе́рег?",
+     "de": "Wo gingen die Matrosen an Land?",
+     "richtig": {
+      "ru": "В Конста́нце.",
+      "de": "In Constanța."
+     },
+     "falsch": [
+      {
+       "ru": "В Оде́ссе.",
+       "de": "In Odessa.",
+       "hinweis": "Dorthin kam das Schiff, verließ es aber nicht dort."
+      },
+      {
+       "ru": "В Севасто́поле.",
+       "de": "In Sewastopol.",
+       "hinweis": "Der Satz nennt eine Stadt in Rumänien."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько дней плыл кора́бль?",
+     "de": "Wie viele Tage war das Schiff unterwegs?",
+     "richtig": {
+      "ru": "Оди́ннадцать дней.",
+      "de": "Elf Tage."
+     },
+     "falsch": [
+      {
+       "ru": "Два дня.",
+       "de": "Zwei Tage.",
+       "hinweis": "Zähle vom 27. Juni bis zum 8. Juli."
+      },
+      {
+       "ru": "Сто дней.",
+       "de": "Hundert Tage.",
+       "hinweis": "Zähle vom 27. Juni bis zum 8. Juli."
+      }
+     ]
+    },
+    {
+     "ru": "Что пото́м сде́лали с корабле́м?",
+     "de": "Was machte man dann mit dem Schiff?",
+     "richtig": {
+      "ru": "Верну́ли в Росси́ю.",
+      "de": "Gab es an Russland zurück."
+     },
+     "falsch": [
+      {
+       "ru": "Оста́вили в Оде́ссе.",
+       "de": "Ließ es in Odessa.",
+       "hinweis": "Es war zuletzt in Rumänien."
+      },
+      {
+       "ru": "Подари́ли Румы́нии.",
+       "de": "Schenkte es Rumänien.",
+       "hinweis": "Es kehrte heim."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    4,
+    7,
+    10
+   ]
+  },
+  {
+   "id": "rezhissyor",
+   "ru": "Режиссёру два́дцать семь лет",
+   "de": "Ein Regisseur mit 27",
+   "zeichen": "🎬",
+   "thema": "Eisenstein und die Entstehung des Films",
+   "quellen": [
+    [
+     "ru.wikipedia.org: Эйзенштейн, Сергей Михайлович",
+     "https://ru.wikipedia.org/wiki/Эйзенштейн,_Сергей_Михайлович"
+    ],
+    [
+     "ru.wikipedia.org: Броненосец «Потёмкин»",
+     "https://ru.wikipedia.org/wiki/Броненосец_«Потёмкин»_(фильм)"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Э́то Серге́й Эйзенште́йн.",
+     "de": "Das ist Sergej Eisenstein.",
+     "ort": {
+      "x": 8.2,
+      "z": -1.9,
+      "dreh": 3.141592653589793,
+      "neig": 0.03
+     },
+     "figuren": {
+      "nina": {
+       "x": 7.5,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      },
+      "pavel": {
+       "x": 7.5,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      },
+      "masha": {
+       "x": 7.5,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Он роди́лся в Ри́ге в ты́сяча восемьсо́т девяно́сто восьмо́м году́.",
+     "de": "Er wurde 1898 in Riga geboren.",
+     "ort": {
+      "x": 8.2,
+      "z": -1.9,
+      "dreh": 3.141592653589793,
+      "neig": 0.03
+     },
+     "figuren": {
+      "nina": {
+       "x": 7.5,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      },
+      "pavel": {
+       "x": 7.5,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      },
+      "masha": {
+       "x": 7.5,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "В Петрогра́де он учи́лся на инжене́ра.",
+     "de": "In Petrograd studierte er Ingenieurwesen.",
+     "wer": "nina",
+     "ort": {
+      "x": 8.2,
+      "z": -1.9,
+      "dreh": 3.141592653589793,
+      "neig": 0.03
+     },
+     "figuren": {
+      "nina": {
+       "x": 7.5,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": false
+      },
+      "pavel": {
+       "x": 7.5,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      },
+      "masha": {
+       "x": 7.5,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Пото́м он рабо́тал в теа́тре.",
+     "de": "Dann arbeitete er am Theater.",
+     "wer": "nina",
+     "ort": {
+      "x": 8.2,
+      "z": -1.9,
+      "dreh": 3.141592653589793,
+      "neig": 0.03
+     },
+     "figuren": {
+      "nina": {
+       "x": 7.5,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": false
+      },
+      "pavel": {
+       "x": 7.5,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      },
+      "masha": {
+       "x": 7.5,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Ему́ два́дцать семь лет, когда́ он снима́ет «Потёмкина».",
+     "de": "Er ist siebenundzwanzig, als er „Potemkin“ dreht.",
+     "ort": {
+      "x": 3.7,
+      "z": -1.6,
+      "dreh": 3.141592653589793,
+      "neig": 0.08
+     },
+     "figuren": {
+      "nina": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      },
+      "pavel": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      },
+      "masha": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Снима́ют фильм в Оде́ссе.",
+     "de": "Gedreht wird der Film in Odessa.",
+     "wer": "pavel",
+     "ort": {
+      "x": 3.7,
+      "z": -1.6,
+      "dreh": 3.141592653589793,
+      "neig": 0.08
+     },
+     "figuren": {
+      "nina": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      },
+      "pavel": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": false
+      },
+      "masha": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Опера́тор – Эдуа́рд Тиссэ́.",
+     "de": "Der Kameramann ist Eduard Tisse.",
+     "ort": {
+      "x": 5.0,
+      "z": -0.8,
+      "dreh": 0.25,
+      "neig": -0.1
+     },
+     "figuren": {
+      "nina": {
+       "x": 5.35,
+       "z": -3.05,
+       "ry": -0.4,
+       "weg": true
+      },
+      "pavel": {
+       "x": 5.35,
+       "z": -3.05,
+       "ry": -0.4,
+       "weg": true
+      },
+      "masha": {
+       "x": 5.35,
+       "z": -3.05,
+       "ry": -0.4,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Сцена́рий пи́шет Ни́на Агаджа́нова.",
+     "de": "Das Drehbuch schreibt Nina Agadschanowa.",
+     "wer": "nina",
+     "ort": {
+      "x": 3.7,
+      "z": -1.6,
+      "dreh": 3.141592653589793,
+      "neig": 0.08
+     },
+     "figuren": {
+      "nina": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": false
+      },
+      "pavel": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      },
+      "masha": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Роль корабля́ игра́ет ста́рый бронено́сец «Двена́дцать апо́столов».",
+     "de": "Die Rolle des Schiffes spielt das alte Panzerschiff „Zwölf Apostel“.",
+     "ort": {
+      "x": 4.6,
+      "z": -5.0,
+      "dreh": 0.2,
+      "neig": -0.05
+     },
+     "figuren": {
+      "nina": {
+       "x": 5.3,
+       "z": -6.8,
+       "ry": -0.4,
+       "weg": true
+      },
+      "pavel": {
+       "x": 5.3,
+       "z": -6.8,
+       "ry": -0.4,
+       "weg": true
+      },
+      "masha": {
+       "x": 5.3,
+       "z": -6.8,
+       "ry": -0.4,
+       "weg": true
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Где роди́лся Эйзенште́йн?",
+     "de": "Wo wurde Eisenstein geboren?",
+     "richtig": {
+      "ru": "В Ри́ге.",
+      "de": "In Riga."
+     },
+     "falsch": [
+      {
+       "ru": "В Оде́ссе.",
+       "de": "In Odessa.",
+       "hinweis": "In Odessa drehte er."
+      },
+      {
+       "ru": "В Москве́.",
+       "de": "In Moskau.",
+       "hinweis": "Der zweite Satz nennt die Stadt."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько ему́ лет во вре́мя съёмок?",
+     "de": "Wie alt ist er beim Dreh?",
+     "richtig": {
+      "ru": "Два́дцать семь.",
+      "de": "Siebenundzwanzig."
+     },
+     "falsch": [
+      {
+       "ru": "Со́рок семь.",
+       "de": "Siebenundvierzig.",
+       "hinweis": "Er war jung."
+      },
+      {
+       "ru": "Семна́дцать.",
+       "de": "Siebzehn.",
+       "hinweis": "Hör auf два́дцать."
+      }
+     ]
+    },
+    {
+     "ru": "Кто тако́й Тиссэ́?",
+     "de": "Wer ist Tisse?",
+     "richtig": {
+      "ru": "Опера́тор.",
+      "de": "Der Kameramann."
+     },
+     "falsch": [
+      {
+       "ru": "Врач.",
+       "de": "Ein Arzt.",
+       "hinweis": "Der Arzt gehört zur Geschichte von 1905."
+      },
+      {
+       "ru": "Матро́с.",
+       "de": "Ein Matrose.",
+       "hinweis": "Er steht hinter der Kamera."
+      }
+     ]
+    },
+    {
+     "ru": "Где снима́ют фильм?",
+     "de": "Wo wird der Film gedreht?",
+     "richtig": {
+      "ru": "В Оде́ссе.",
+      "de": "In Odessa."
+     },
+     "falsch": [
+      {
+       "ru": "В Ри́ге.",
+       "de": "In Riga.",
+       "hinweis": "Dort wurde er geboren."
+      },
+      {
+       "ru": "В Петрогра́де.",
+       "de": "In Petrograd.",
+       "hinweis": "Dort studierte er."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "montazh",
+   "ru": "Что тако́е монта́ж?",
+   "de": "Was ist Montage?",
+   "zeichen": "✂️",
+   "thema": "Der Kuleschow-Effekt: zwei Bilder, ein neuer Sinn",
+   "quellen": [
+    [
+     "en.wikipedia.org: Kuleshov effect",
+     "https://en.wikipedia.org/wiki/Kuleshov_effect"
+    ],
+    [
+     "en.wikipedia.org: Soviet montage theory",
+     "https://en.wikipedia.org/wiki/Soviet_montage_theory"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Фильм де́лают из ма́леньких кусо́чков.",
+     "de": "Ein Film wird aus kleinen Stücken gemacht.",
+     "wer": "nina",
+     "ort": {
+      "x": 8.8,
+      "z": -2.5,
+      "dreh": -0.94,
+      "neig": -0.25
+     },
+     "figuren": {
+      "nina": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": false
+      },
+      "pavel": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "masha": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Ка́ждый кусо́чек – э́то кадр.",
+     "de": "Jedes Stück ist eine Einstellung.",
+     "ort": {
+      "x": 8.8,
+      "z": -2.5,
+      "dreh": -0.94,
+      "neig": -0.25
+     },
+     "figuren": {
+      "nina": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "pavel": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "masha": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Монтажёр ре́жет и кле́ит плёнку.",
+     "de": "Die Cutterin schneidet und klebt den Film.",
+     "ort": {
+      "x": 8.8,
+      "z": -2.5,
+      "dreh": -0.94,
+      "neig": -0.25
+     },
+     "figuren": {
+      "nina": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "pavel": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "masha": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Режиссёр Лев Кулешо́в показа́л споко́йное лицо́ актёра.",
+     "de": "Der Regisseur Lew Kuleschow zeigte das ruhige, ausdruckslose Gesicht eines Schauspielers.",
+     "ort": {
+      "x": 8.8,
+      "z": -2.5,
+      "dreh": -0.94,
+      "neig": -0.25
+     },
+     "figuren": {
+      "nina": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "pavel": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "masha": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "По́сле лица́ – таре́лка су́па.",
+     "de": "Nach dem Gesicht kommt ein Teller Suppe.",
+     "ort": {
+      "x": 8.8,
+      "z": -2.5,
+      "dreh": -0.94,
+      "neig": -0.25
+     },
+     "figuren": {
+      "nina": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "pavel": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "masha": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Зри́тель ду́мает: «Он го́лоден».",
+     "de": "Der Zuschauer denkt: „Er hat Hunger.“",
+     "wer": "masha",
+     "ort": {
+      "x": 8.8,
+      "z": -2.5,
+      "dreh": -0.94,
+      "neig": -0.25
+     },
+     "figuren": {
+      "nina": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "pavel": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "masha": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "По́сле того́ же лица́ – печа́льная карти́на.",
+     "de": "Nach demselben Gesicht kommt ein trauriges Bild.",
+     "ort": {
+      "x": 8.8,
+      "z": -2.5,
+      "dreh": -0.94,
+      "neig": -0.25
+     },
+     "figuren": {
+      "nina": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "pavel": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "masha": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Зри́тель ду́мает: «Ему́ гру́стно».",
+     "de": "Der Zuschauer denkt: „Er ist traurig.“",
+     "wer": "masha",
+     "ort": {
+      "x": 8.8,
+      "z": -2.5,
+      "dreh": -0.94,
+      "neig": -0.25
+     },
+     "figuren": {
+      "nina": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "pavel": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "masha": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Лицо́ то же са́мое, а смысл друго́й.",
+     "de": "Das Gesicht ist dasselbe, aber der Sinn ist ein anderer.",
+     "wer": "nina",
+     "ort": {
+      "x": 8.8,
+      "z": -2.5,
+      "dreh": -0.94,
+      "neig": -0.25
+     },
+     "figuren": {
+      "nina": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": false
+      },
+      "pavel": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "masha": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Э́то называ́ют эффе́ктом Кулешо́ва.",
+     "de": "Das nennt man den Kuleschow-Effekt.",
+     "wer": "nina",
+     "ort": {
+      "x": 8.8,
+      "z": -2.5,
+      "dreh": -0.94,
+      "neig": -0.25
+     },
+     "figuren": {
+      "nina": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": false
+      },
+      "pavel": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "masha": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Эйзенште́йн пошёл да́льше: два ка́дра вме́сте даю́т но́вую мысль.",
+     "de": "Eisenstein ging weiter: Zwei Bilder zusammen ergeben einen neuen Gedanken.",
+     "ort": {
+      "x": 8.2,
+      "z": -1.9,
+      "dreh": 3.141592653589793,
+      "neig": 0.03
+     },
+     "figuren": {
+      "nina": {
+       "x": 7.5,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      },
+      "pavel": {
+       "x": 7.5,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      },
+      "masha": {
+       "x": 7.5,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Из чего́ де́лают фильм?",
+     "de": "Woraus macht man einen Film?",
+     "richtig": {
+      "ru": "Из кусо́чков плёнки.",
+      "de": "Aus Filmstücken."
+     },
+     "falsch": [
+      {
+       "ru": "Из бума́ги.",
+       "de": "Aus Papier.",
+       "hinweis": "Es geht um плёнка, den Filmstreifen."
+      },
+      {
+       "ru": "Из воды́.",
+       "de": "Aus Wasser.",
+       "hinweis": "Das Meer ist nur Kulisse."
+      }
+     ]
+    },
+    {
+     "ru": "Кто ре́жет плёнку?",
+     "de": "Wer schneidet den Film?",
+     "richtig": {
+      "ru": "Монтажёр.",
+      "de": "Die Cutterin."
+     },
+     "falsch": [
+      {
+       "ru": "Опера́тор.",
+       "de": "Der Kameramann.",
+       "hinweis": "Der Kameramann filmt."
+      },
+      {
+       "ru": "Матро́с.",
+       "de": "Ein Matrose.",
+       "hinweis": "Matrosen schneiden keine Filme."
+      }
+     ]
+    },
+    {
+     "ru": "Что ду́мает зри́тель по́сле су́па?",
+     "de": "Was denkt der Zuschauer nach der Suppe?",
+     "richtig": {
+      "ru": "Он го́лоден.",
+      "de": "Er hat Hunger."
+     },
+     "falsch": [
+      {
+       "ru": "Ему́ гру́стно.",
+       "de": "Er ist traurig.",
+       "hinweis": "So denkt man nach dem traurigen Bild."
+      },
+      {
+       "ru": "Он бо́лен.",
+       "de": "Er ist krank.",
+       "hinweis": "Davon ist keine Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Что меня́ется?",
+     "de": "Was ändert sich?",
+     "richtig": {
+      "ru": "Смысл.",
+      "de": "Der Sinn."
+     },
+     "falsch": [
+      {
+       "ru": "Лицо́.",
+       "de": "Das Gesicht.",
+       "hinweis": "Das Gesicht bleibt gleich."
+      },
+      {
+       "ru": "Ка́мера.",
+       "de": "Die Kamera.",
+       "hinweis": "Die Kamera spielt hier keine Rolle."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    2,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "lestnitsa",
+   "ru": "Ле́стница: фильм и́ли пра́вда?",
+   "de": "Die Treppe: Film oder Wahrheit?",
+   "zeichen": "🪜",
+   "thema": "Was der Film zeigt und was geschah",
+   "quellen": [
+    [
+     "en.wikipedia.org: Battleship Potemkin",
+     "https://en.wikipedia.org/wiki/Battleship_Potemkin"
+    ],
+    [
+     "aif.ru: Борщ раздора",
+     "https://aif.ru/society/history/borshch_razdora_13_maloizvestnyh_detaley_vosstaniya_na_bronenosce_potemkin"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Ле́стница – са́мая изве́стная сце́на фи́льма.",
+     "de": "Die Treppe ist die berühmteste Szene des Films.",
+     "ort": {
+      "x": 3.0,
+      "z": -4.1,
+      "dreh": 1.0,
+      "neig": -0.02
+     },
+     "figuren": {
+      "nina": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": true
+      },
+      "pavel": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": true
+      },
+      "masha": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "В фи́льме солда́ты стреля́ют на ле́стнице.",
+     "de": "Im Film schießen Soldaten auf der Treppe.",
+     "ort": {
+      "x": 3.0,
+      "z": -4.1,
+      "dreh": 1.0,
+      "neig": -0.02
+     },
+     "figuren": {
+      "nina": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": true
+      },
+      "pavel": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": true
+      },
+      "masha": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Лю́ди бегу́т вниз по ступе́ням.",
+     "de": "Die Menschen laufen die Stufen hinunter.",
+     "ort": {
+      "x": 3.0,
+      "z": -4.1,
+      "dreh": 1.0,
+      "neig": -0.02
+     },
+     "figuren": {
+      "nina": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": true
+      },
+      "pavel": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": true
+      },
+      "masha": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "А на са́мом де́ле тако́й сце́ны на ле́стнице не́ было.",
+     "de": "In Wirklichkeit gab es so eine Szene auf der Treppe nicht.",
+     "wer": "nina",
+     "ort": {
+      "x": 3.0,
+      "z": -4.1,
+      "dreh": 1.0,
+      "neig": -0.02
+     },
+     "figuren": {
+      "nina": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": false
+      },
+      "pavel": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": true
+      },
+      "masha": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Но в Оде́ссе в те дни стреля́ли.",
+     "de": "Aber in Odessa wurde in jenen Tagen geschossen.",
+     "wer": "nina",
+     "ort": {
+      "x": 3.0,
+      "z": -4.1,
+      "dreh": 1.0,
+      "neig": -0.02
+     },
+     "figuren": {
+      "nina": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": false
+      },
+      "pavel": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": true
+      },
+      "masha": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Бы́ли беспоря́дки и мно́го поги́бших.",
+     "de": "Es gab Unruhen und viele Tote.",
+     "wer": "pavel",
+     "ort": {
+      "x": 3.0,
+      "z": -4.1,
+      "dreh": 1.0,
+      "neig": -0.02
+     },
+     "figuren": {
+      "nina": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": true
+      },
+      "pavel": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": false
+      },
+      "masha": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Фильм – э́то не уче́бник исто́рии.",
+     "de": "Ein Film ist kein Geschichtsbuch.",
+     "wer": "nina",
+     "ort": {
+      "x": 3.0,
+      "z": -4.1,
+      "dreh": 1.0,
+      "neig": -0.02
+     },
+     "figuren": {
+      "nina": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": false
+      },
+      "pavel": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": true
+      },
+      "masha": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Режиссёр пока́зывает чу́вства, а не все фа́кты.",
+     "de": "Der Regisseur zeigt Gefühle, nicht alle Tatsachen.",
+     "wer": "pavel",
+     "ort": {
+      "x": 3.0,
+      "z": -4.1,
+      "dreh": 1.0,
+      "neig": -0.02
+     },
+     "figuren": {
+      "nina": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": true
+      },
+      "pavel": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": false
+      },
+      "masha": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Пра́вда и кино́ – ра́зные ве́щи.",
+     "de": "Wahrheit und Kino sind verschiedene Dinge.",
+     "wer": "masha",
+     "ort": {
+      "x": 3.0,
+      "z": -4.1,
+      "dreh": 1.0,
+      "neig": -0.02
+     },
+     "figuren": {
+      "nina": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": true
+      },
+      "pavel": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": true
+      },
+      "masha": {
+       "x": 2.4,
+       "z": -5.6,
+       "ry": 0.4,
+       "weg": false
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Где стреля́ют в фи́льме?",
+     "de": "Wo wird im Film geschossen?",
+     "richtig": {
+      "ru": "На ле́стнице.",
+      "de": "Auf der Treppe."
+     },
+     "falsch": [
+      {
+       "ru": "В теа́тре.",
+       "de": "Im Theater.",
+       "hinweis": "Die berühmte Szene spielt draußen."
+      },
+      {
+       "ru": "На ма́чте.",
+       "de": "Am Mast.",
+       "hinweis": "Die Szene hat Stufen."
+      }
+     ]
+    },
+    {
+     "ru": "Была́ ли така́я сце́на на са́мом де́ле?",
+     "de": "Gab es diese Szene wirklich?",
+     "richtig": {
+      "ru": "Нет, так не́ было.",
+      "de": "Nein, so war es nicht."
+     },
+     "falsch": [
+      {
+       "ru": "Да, то́чно так.",
+       "de": "Ja, genau so.",
+       "hinweis": "Im vierten Satz steht не́ было."
+      },
+      {
+       "ru": "Да, но в Москве́.",
+       "de": "Ja, aber in Moskau.",
+       "hinweis": "Die Treppe steht in Odessa."
+      }
+     ]
+    },
+    {
+     "ru": "Что бы́ло в Оде́ссе?",
+     "de": "Was geschah in Odessa?",
+     "richtig": {
+      "ru": "Беспоря́дки и стрельба́.",
+      "de": "Unruhen und Schüsse."
+     },
+     "falsch": [
+      {
+       "ru": "Ничего́.",
+       "de": "Nichts.",
+       "hinweis": "Der fünfte Satz widerspricht."
+      },
+      {
+       "ru": "Пра́здник.",
+       "de": "Ein Fest.",
+       "hinweis": "Es gab Tote."
+      }
+     ]
+    },
+    {
+     "ru": "Что тако́е фильм?",
+     "de": "Was ist ein Film?",
+     "richtig": {
+      "ru": "Не уче́бник исто́рии.",
+      "de": "Kein Geschichtsbuch."
+     },
+     "falsch": [
+      {
+       "ru": "Фотоальбо́м.",
+       "de": "Ein Fotoalbum.",
+       "hinweis": "Siehe den siebten Satz."
+      },
+      {
+       "ru": "Газе́та.",
+       "de": "Eine Zeitung.",
+       "hinweis": "Siehe den siebten Satz."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    2,
+    4,
+    5,
+    7
+   ]
+  },
+  {
+   "id": "flag",
+   "ru": "Кра́сный флаг",
+   "de": "Die rote Fahne",
+   "zeichen": "🚩",
+   "thema": "Farbe in einem Schwarzweißfilm",
+   "quellen": [
+    [
+     "ru.wikipedia.org: Броненосец «Потёмкин»",
+     "https://ru.wikipedia.org/wiki/Броненосец_«Потёмкин»_(фильм)"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Фильм чёрно-бе́лый.",
+     "de": "Der Film ist schwarzweiß.",
+     "ort": {
+      "x": 8.8,
+      "z": -2.5,
+      "dreh": -0.94,
+      "neig": -0.25
+     },
+     "figuren": {
+      "nina": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "pavel": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "masha": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Кра́сный цвет на плёнке вы́глядит чёрным.",
+     "de": "Rot sieht auf dem Film schwarz aus.",
+     "ort": {
+      "x": 8.8,
+      "z": -2.5,
+      "dreh": -0.94,
+      "neig": -0.25
+     },
+     "figuren": {
+      "nina": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "pavel": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "masha": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Поэ́тому снима́ют бе́лый флаг.",
+     "de": "Deshalb filmt man eine weiße Fahne.",
+     "ort": {
+      "x": 5.8,
+      "z": -4.3,
+      "dreh": -0.15,
+      "neig": 0.28
+     },
+     "figuren": {
+      "nina": {
+       "x": 5.0,
+       "z": -6.4,
+       "ry": 0.35,
+       "weg": true
+      },
+      "pavel": {
+       "x": 5.0,
+       "z": -6.4,
+       "ry": 0.35,
+       "weg": true
+      },
+      "masha": {
+       "x": 5.0,
+       "z": -6.4,
+       "ry": 0.35,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Пото́м флаг кра́сят кра́сной кра́ской.",
+     "de": "Dann wird die Fahne mit roter Farbe bemalt.",
+     "ort": {
+      "x": 5.8,
+      "z": -4.3,
+      "dreh": -0.15,
+      "neig": 0.28
+     },
+     "figuren": {
+      "nina": {
+       "x": 5.0,
+       "z": -6.4,
+       "ry": 0.35,
+       "weg": true
+      },
+      "pavel": {
+       "x": 5.0,
+       "z": -6.4,
+       "ry": 0.35,
+       "weg": true
+      },
+      "masha": {
+       "x": 5.0,
+       "z": -6.4,
+       "ry": 0.35,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Кра́сят от руки́ сто во́семь ка́дров.",
+     "de": "Von Hand werden 108 Einzelbilder bemalt.",
+     "ort": {
+      "x": 8.8,
+      "z": -2.5,
+      "dreh": -0.94,
+      "neig": -0.25
+     },
+     "figuren": {
+      "nina": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "pavel": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "masha": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Два́дцать четвёртого декабря́ ты́сяча девятьсо́т два́дцать пя́того го́да фильм пока́зывают в Большо́м теа́тре.",
+     "de": "Am 24. Dezember 1925 wird der Film im Bolschoi-Theater gezeigt.",
+     "wer": "nina",
+     "ort": {
+      "x": 3.7,
+      "z": -1.6,
+      "dreh": 3.141592653589793,
+      "neig": 0.08
+     },
+     "figuren": {
+      "nina": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": false
+      },
+      "pavel": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      },
+      "masha": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Зри́тели ви́дят кра́сный флаг.",
+     "de": "Die Zuschauer sehen die rote Fahne.",
+     "ort": {
+      "x": 5.8,
+      "z": -4.3,
+      "dreh": -0.15,
+      "neig": 0.28
+     },
+     "figuren": {
+      "nina": {
+       "x": 5.0,
+       "z": -6.4,
+       "ry": 0.35,
+       "weg": true
+      },
+      "pavel": {
+       "x": 5.0,
+       "z": -6.4,
+       "ry": 0.35,
+       "weg": true
+      },
+      "masha": {
+       "x": 5.0,
+       "z": -6.4,
+       "ry": 0.35,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Они́ аплоди́руют.",
+     "de": "Sie klatschen.",
+     "wer": "masha",
+     "ort": {
+      "x": 3.7,
+      "z": -1.6,
+      "dreh": 3.141592653589793,
+      "neig": 0.08
+     },
+     "figuren": {
+      "nina": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      },
+      "pavel": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      },
+      "masha": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": false
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Како́й фильм?",
+     "de": "Was für ein Film ist es?",
+     "richtig": {
+      "ru": "Чёрно-бе́лый.",
+      "de": "Schwarzweiß."
+     },
+     "falsch": [
+      {
+       "ru": "Цветно́й.",
+       "de": "Farbig.",
+       "hinweis": "Der erste Satz sagt das Gegenteil."
+      },
+      {
+       "ru": "Мультипликацио́нный.",
+       "de": "Ein Zeichentrickfilm.",
+       "hinweis": "Es ist ein Spielfilm."
+      }
+     ]
+    },
+    {
+     "ru": "Како́й флаг снима́ют?",
+     "de": "Welche Fahne wird gefilmt?",
+     "richtig": {
+      "ru": "Бе́лый.",
+      "de": "Eine weiße."
+     },
+     "falsch": [
+      {
+       "ru": "Кра́сный.",
+       "de": "Eine rote.",
+       "hinweis": "Rot sähe schwarz aus."
+      },
+      {
+       "ru": "Зелёный.",
+       "de": "Eine grüne.",
+       "hinweis": "Siehe den dritten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько ка́дров кра́сят?",
+     "de": "Wie viele Bilder werden bemalt?",
+     "richtig": {
+      "ru": "Сто во́семь.",
+      "de": "108."
+     },
+     "falsch": [
+      {
+       "ru": "Во́семь.",
+       "de": "Acht.",
+       "hinweis": "Es sind über hundert."
+      },
+      {
+       "ru": "Ты́сячу во́семь.",
+       "de": "1008.",
+       "hinweis": "Die Zahl ist kleiner."
+      }
+     ]
+    },
+    {
+     "ru": "Где пока́зывают фильм?",
+     "de": "Wo wird der Film gezeigt?",
+     "richtig": {
+      "ru": "В Большо́м теа́тре.",
+      "de": "Im Bolschoi-Theater."
+     },
+     "falsch": [
+      {
+       "ru": "В Эрмита́же.",
+       "de": "In der Eremitage.",
+       "hinweis": "Das ist ein Museum."
+      },
+      {
+       "ru": "На корабле́.",
+       "de": "Auf dem Schiff.",
+       "hinweis": "Siehe den sechsten Satz."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    2,
+    3,
+    4,
+    7
+   ]
+  },
+  {
+   "id": "stalin",
+   "ru": "Эйзенште́йн и Ста́лин",
+   "de": "Eisenstein und Stalin",
+   "zeichen": "📽️",
+   "thema": "Lob, Verbot und ein später Film",
+   "quellen": [
+    [
+     "ru.wikipedia.org: Эйзенштейн, Сергей Михайлович",
+     "https://ru.wikipedia.org/wiki/Эйзенштейн,_Сергей_Михайлович"
+    ],
+    [
+     "soviethistory.msu.edu: Beschluss zu „Iwan der Schreckliche“",
+     "https://soviethistory.msu.edu/1943/cult-of-leadership/cult-of-leadership-texts/central-committee-resolution-on-ivan-the-terrible/"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Эйзенште́йн рабо́тал, когда́ страно́й пра́вил Ста́лин.",
+     "de": "Eisenstein arbeitete, als Stalin das Land regierte.",
+     "ort": {
+      "x": 8.2,
+      "z": -1.9,
+      "dreh": 3.141592653589793,
+      "neig": 0.03
+     },
+     "figuren": {
+      "nina": {
+       "x": 7.5,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      },
+      "pavel": {
+       "x": 7.5,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      },
+      "masha": {
+       "x": 7.5,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Фильм «Бе́жин луг» запрети́ли.",
+     "de": "Der Film „Die Beschin-Wiese“ wurde verboten.",
+     "wer": "nina",
+     "ort": {
+      "x": 8.8,
+      "z": -2.5,
+      "dreh": -0.94,
+      "neig": -0.25
+     },
+     "figuren": {
+      "nina": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": false
+      },
+      "pavel": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "masha": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "В ты́сяча девятьсо́т три́дцать восьмо́м году́ он снял «Алекса́ндра Не́вского».",
+     "de": "1938 drehte er „Alexander Newski“.",
+     "ort": {
+      "x": 3.7,
+      "z": -1.6,
+      "dreh": 3.141592653589793,
+      "neig": 0.08
+     },
+     "figuren": {
+      "nina": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      },
+      "pavel": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      },
+      "masha": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Му́зыку написа́л Серге́й Проко́фьев.",
+     "de": "Die Musik schrieb Sergej Prokofjew.",
+     "wer": "nina",
+     "ort": {
+      "x": 3.7,
+      "z": -1.6,
+      "dreh": 3.141592653589793,
+      "neig": 0.08
+     },
+     "figuren": {
+      "nina": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": false
+      },
+      "pavel": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      },
+      "masha": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Пе́рвая часть «Ива́на Гро́зного» получи́ла Ста́линскую пре́мию.",
+     "de": "Der erste Teil von „Iwan der Schreckliche“ bekam den Stalinpreis.",
+     "wer": "pavel",
+     "ort": {
+      "x": 3.7,
+      "z": -1.6,
+      "dreh": 3.141592653589793,
+      "neig": 0.08
+     },
+     "figuren": {
+      "nina": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      },
+      "pavel": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": false
+      },
+      "masha": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Втору́ю часть в ты́сяча девятьсо́т со́рок шесто́м году́ запрети́ли.",
+     "de": "Den zweiten Teil verbot man 1946.",
+     "wer": "pavel",
+     "ort": {
+      "x": 8.8,
+      "z": -2.5,
+      "dreh": -0.94,
+      "neig": -0.25
+     },
+     "figuren": {
+      "nina": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "pavel": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": false
+      },
+      "masha": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Ста́лину не понра́вилось, как пока́зан царь.",
+     "de": "Stalin gefiel nicht, wie der Zar dargestellt war.",
+     "wer": "nina",
+     "ort": {
+      "x": 8.8,
+      "z": -2.5,
+      "dreh": -0.94,
+      "neig": -0.25
+     },
+     "figuren": {
+      "nina": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": false
+      },
+      "pavel": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      },
+      "masha": {
+       "x": 9.6,
+       "z": -4.75,
+       "ry": -0.3,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Зри́тели уви́дели э́ту часть то́лько в пятьдеся́т восьмо́м году́.",
+     "de": "Die Zuschauer sahen diesen Teil erst 1958.",
+     "wer": "nina",
+     "ort": {
+      "x": 3.7,
+      "z": -1.6,
+      "dreh": 3.141592653589793,
+      "neig": 0.08
+     },
+     "figuren": {
+      "nina": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": false
+      },
+      "pavel": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      },
+      "masha": {
+       "x": 4.4,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Эйзенште́йн у́мер в со́рок восьмо́м году́.",
+     "de": "Eisenstein starb 1948.",
+     "ort": {
+      "x": 8.2,
+      "z": -1.9,
+      "dreh": 3.141592653589793,
+      "neig": 0.03
+     },
+     "figuren": {
+      "nina": {
+       "x": 7.5,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      },
+      "pavel": {
+       "x": 7.5,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      },
+      "masha": {
+       "x": 7.5,
+       "z": -0.55,
+       "ry": 3.141592653589793,
+       "weg": true
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кто написа́л му́зыку к «Алекса́ндру Не́вскому»?",
+     "de": "Wer schrieb die Musik zu „Alexander Newski“?",
+     "richtig": {
+      "ru": "Проко́фьев.",
+      "de": "Prokofjew."
+     },
+     "falsch": [
+      {
+       "ru": "Чайко́вский.",
+       "de": "Tschaikowski.",
+       "hinweis": "Er lebte lange davor."
+      },
+      {
+       "ru": "Эйзенште́йн.",
+       "de": "Eisenstein.",
+       "hinweis": "Er war der Regisseur."
+      }
+     ]
+    },
+    {
+     "ru": "Что получи́ла пе́рвая часть?",
+     "de": "Was bekam der erste Teil?",
+     "richtig": {
+      "ru": "Ста́линскую пре́мию.",
+      "de": "Den Stalinpreis."
+     },
+     "falsch": [
+      {
+       "ru": "Запре́т.",
+       "de": "Ein Verbot.",
+       "hinweis": "Das traf den zweiten Teil."
+      },
+      {
+       "ru": "О́скар.",
+       "de": "Den Oscar.",
+       "hinweis": "Siehe den fünften Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ запрети́ли втору́ю часть?",
+     "de": "Wann verbot man den zweiten Teil?",
+     "richtig": {
+      "ru": "В со́рок шесто́м году́.",
+      "de": "1946."
+     },
+     "falsch": [
+      {
+       "ru": "В со́рок восьмо́м году́.",
+       "de": "1948.",
+       "hinweis": "In dem Jahr starb Eisenstein."
+      },
+      {
+       "ru": "В пятьдеся́т восьмо́м году́.",
+       "de": "1958.",
+       "hinweis": "Da wurde der Teil gezeigt."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ зри́тели уви́дели втору́ю часть?",
+     "de": "Wann sahen die Zuschauer den zweiten Teil?",
+     "richtig": {
+      "ru": "Че́рез мно́го лет, в пятьдеся́т восьмо́м.",
+      "de": "Viele Jahre später, 1958."
+     },
+     "falsch": [
+      {
+       "ru": "Сра́зу.",
+       "de": "Sofort.",
+       "hinweis": "Er war verboten."
+      },
+      {
+       "ru": "В три́дцать восьмо́м.",
+       "de": "1938.",
+       "hinweis": "Damals entstand „Newski“."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    3,
+    5,
+    6,
+    8,
+    9
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-kamera": {
+    "ru": "кинока́мера",
+    "de": "die Filmkamera"
+   },
+   "ziel-u-khlopushka": {
+    "ru": "хлопу́шка",
+    "de": "die Filmklappe"
+   },
+   "ziel-u-prozhektor": {
+    "ru": "проже́ктор",
+    "de": "der Scheinwerfer"
+   },
+   "ziel-u-montazhny_stol": {
+    "ru": "монта́жный стол",
+    "de": "der Schneidetisch"
+   },
+   "ziel-u-plyonka": {
+    "ru": "плёнка",
+    "de": "der Film (das Band)"
+   },
+   "ziel-u-ekran": {
+    "ru": "экра́н",
+    "de": "die Leinwand, der Bildschirm"
+   },
+   "ziel-u-dekoratsiya": {
+    "ru": "декора́ция",
+    "de": "die Kulisse"
+   },
+   "ziel-u-lestnitsa": {
+    "ru": "ле́стница",
+    "de": "die Treppe"
+   },
+   "ziel-u-paluba": {
+    "ru": "па́луба",
+    "de": "das Deck"
+   },
+   "ziel-u-bashnya": {
+    "ru": "оруди́йная ба́шня",
+    "de": "der Geschützturm"
+   },
+   "ziel-u-pushka": {
+    "ru": "пу́шка",
+    "de": "die Kanone"
+   },
+   "ziel-u-truba": {
+    "ru": "труба́",
+    "de": "der Schornstein"
+   },
+   "ziel-u-flag": {
+    "ru": "фла́г",
+    "de": "die Fahne"
+   },
+   "ziel-u-borshch": {
+    "ru": "борщ",
+    "de": "der Borschtsch (Rote-Bete-Suppe)"
+   },
+   "ziel-u-plakat": {
+    "ru": "плака́т",
+    "de": "das Plakat"
+   },
+   "ziel-u-portret": {
+    "ru": "портре́т",
+    "de": "das Porträt"
+   },
+   "ziel-u-kreslo": {
+    "ru": "режиссёрское кре́сло",
+    "de": "der Regiestuhl"
+   },
+   "ziel-u-rupor": {
+    "ru": "ру́пор",
+    "de": "das Megafon"
+   },
+   "ziel-u-krug": {
+    "ru": "спаса́тельный круг",
+    "de": "der Rettungsring"
+   },
+   "ziel-u-skameyka": {
+    "ru": "скаме́йка",
+    "de": "die Bank"
+   },
+   "ziel-u-kastryulya": {
+    "ru": "кастрю́ля",
+    "de": "der Kochtopf"
+   },
+   "ziel-u-bochka": {
+    "ru": "бо́чка",
+    "de": "das Fass"
+   },
+   "ziel-u-yakor": {
+    "ru": "я́корь",
+    "de": "der Anker"
+   },
+   "ziel-u-brezent": {
+    "ru": "брезе́нт",
+    "de": "die Persenning, die Plane"
+   },
+   "ziel-u-kolokol": {
+    "ru": "ко́локол",
+    "de": "die Schiffsglocke"
+   },
+   "ziel-u-lestnichka": {
+    "ru": "трап",
+    "de": "die Schiffsleiter"
+   },
+   "ziel-u-yashchik": {
+    "ru": "я́щик",
+    "de": "die Kiste"
+   },
+   "ziel-u-katushka": {
+    "ru": "кату́шка",
+    "de": "die Filmspule"
+   },
+   "ziel-u-verevka": {
+    "ru": "верёвка",
+    "de": "die Schnur, die Leine"
+   },
+   "ziel-u-nozhnitsy": {
+    "ru": "но́жницы",
+    "de": "die Schere"
+   },
+   "ziel-u-lampa": {
+    "ru": "ла́мпа",
+    "de": "die Lampe"
+   },
+   "ziel-u-stul": {
+    "ru": "стул",
+    "de": "der Stuhl"
+   },
+   "ziel-u-korobka": {
+    "ru": "коро́бка",
+    "de": "die Filmdose"
+   },
+   "ziel-u-proektor": {
+    "ru": "кинопрое́ктор",
+    "de": "der Filmprojektor"
+   }
+  },
+  "zadaniya": {
+   "titel": "Dreharbeiten",
+   "text": "Heute wird gedreht. Hör genau zu und tippe das Richtige an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "kinoatelye01",
+     "ru": "Возьми́те хлопу́шку!",
+     "de": "Nehmen Sie die Filmklappe!",
+     "ziel": "ziel-u-khlopushka",
+     "hinweis": "Auf dem Tisch vor der Kamera.",
+     "falsch": {
+      "ziel-u-plakat": "Das ist das Plakat, es hängt an der Wand.",
+      "ziel-u-korobka": "Das ist eine Filmdose."
+     },
+     "danach": {
+      "ru": "Мото́р!",
+      "de": "Kamera läuft!"
+     }
+    },
+    {
+     "id": "kinoatelye02",
+     "ru": "Посмотри́те в кинока́меру.",
+     "de": "Schauen Sie in die Filmkamera.",
+     "ziel": "ziel-u-kamera",
+     "hinweis": "Auf dem Holzstativ in der Mitte.",
+     "falsch": {
+      "ziel-u-proektor": "Das ist der Projektor, er zeigt Filme."
+     },
+     "danach": {
+      "ru": "Всё ви́дно!",
+      "de": "Man sieht alles!"
+     }
+    },
+    {
+     "id": "kinoatelye03",
+     "ru": "Включи́те проже́ктор!",
+     "de": "Schalten Sie den Scheinwerfer ein!",
+     "ziel": "ziel-u-prozhektor",
+     "hinweis": "Auf einem Stativ links oder rechts.",
+     "falsch": {
+      "ziel-u-lampa": "Das ist die kleine Lampe am Schneidetisch."
+     },
+     "danach": {
+      "ru": "Как я́рко!",
+      "de": "Wie hell!"
+     }
+    },
+    {
+     "id": "kinoatelye04",
+     "ru": "Ся́дьте в режиссёрское кре́сло.",
+     "de": "Setzen Sie sich in den Regiestuhl.",
+     "ziel": "ziel-u-kreslo",
+     "hinweis": "в кре́сло – Akkusativ, denn wohin?",
+     "falsch": {
+      "ziel-u-stul": "Das ist ein gewöhnlicher Stuhl.",
+      "ziel-u-skameyka": "Das ist die Bank der Matrosen."
+     },
+     "danach": {
+      "ru": "Тепе́рь вы режиссёр!",
+      "de": "Jetzt sind Sie der Regisseur!"
+     }
+    },
+    {
+     "id": "kinoatelye05",
+     "ru": "Кри́кните в ру́пор!",
+     "de": "Rufen Sie ins Megafon!",
+     "ziel": "ziel-u-rupor",
+     "hinweis": "Es liegt auf der Kiste vorne links.",
+     "danach": {
+      "ru": "Тишина́ на площа́дке!",
+      "de": "Ruhe am Set!"
+     }
+    },
+    {
+     "id": "kinoatelye06",
+     "ru": "Принеси́те борщ.",
+     "de": "Bringen Sie den Borschtsch.",
+     "ziel": "ziel-u-borshch",
+     "hinweis": "Auf dem Tisch der Matrosen.",
+     "falsch": {
+      "ziel-u-kastryulya": "Das ist der Topf. Gesucht sind die Teller mit Borschtsch."
+     },
+     "danach": {
+      "ru": "Осторо́жно, горя́чий!",
+      "de": "Vorsicht, heiß!"
+     }
+    },
+    {
+     "id": "kinoatelye07",
+     "ru": "Покажи́те ле́стницу!",
+     "de": "Zeigen Sie die Treppe!",
+     "ziel": "ziel-u-lestnitsa",
+     "hinweis": "Links, vor der gemalten Stadt.",
+     "falsch": {
+      "ziel-u-lestnichka": "Das ist die Schiffsleiter am Schornstein."
+     },
+     "danach": {
+      "ru": "Вот она́ – знамени́тая сце́на.",
+      "de": "Da ist sie – die berühmte Szene."
+     }
+    },
+    {
+     "id": "kinoatelye08",
+     "ru": "Подними́тесь на па́лубу.",
+     "de": "Gehen Sie an Deck.",
+     "ziel": "ziel-u-paluba",
+     "hinweis": "Die hölzerne Fläche hinten.",
+     "danach": {
+      "ru": "Добро́ пожа́ловать на борт!",
+      "de": "Willkommen an Bord!"
+     }
+    },
+    {
+     "id": "kinoatelye09",
+     "ru": "Покажи́те пу́шку.",
+     "de": "Zeigen Sie die Kanone.",
+     "ziel": "ziel-u-pushka",
+     "hinweis": "Am runden Turm.",
+     "danach": {
+      "ru": "Ого́нь!",
+      "de": "Feuer!"
+     }
+    },
+    {
+     "id": "kinoatelye10",
+     "ru": "Возьми́те но́жницы.",
+     "de": "Nehmen Sie die Schere.",
+     "ziel": "ziel-u-nozhnitsy",
+     "hinweis": "Auf dem Schneidetisch.",
+     "danach": {
+      "ru": "Ре́жьте аккура́тно!",
+      "de": "Schneiden Sie vorsichtig!"
+     }
+    },
+    {
+     "id": "kinoatelye11",
+     "ru": "Найди́те плёнку.",
+     "de": "Finden Sie den Film.",
+     "ziel": "ziel-u-plyonka",
+     "hinweis": "Streifen mit kleinen Bildern am Schneidetisch.",
+     "falsch": {
+      "ziel-u-katushka": "Das ist die Spule.",
+      "ziel-u-verevka": "Das ist die Leine."
+     },
+     "danach": {
+      "ru": "Э́то сто́ит до́рого!",
+      "de": "Das ist teuer!"
+     }
+    },
+    {
+     "id": "kinoatelye12",
+     "ru": "Положи́те ла́мпу в я́щик.",
+     "de": "Legen Sie die Lampe in die Kiste.",
+     "ziel": "ziel-u-yashchik",
+     "hinweis": "в я́щик – Akkusativ, denn wohin?",
+     "danach": {
+      "ru": "Спаси́бо!",
+      "de": "Danke!"
+     }
+    },
+    {
+     "id": "kinoatelye13",
+     "ru": "Пове́сьте спаса́тельный круг.",
+     "de": "Hängen Sie den Rettungsring auf.",
+     "ziel": "ziel-u-krug",
+     "hinweis": "An der Reling vorne links.",
+     "danach": {
+      "ru": "Молоде́ц!",
+      "de": "Prima!"
+     }
+    },
+    {
+     "id": "kinoatelye14",
+     "ru": "Уда́рьте в ко́локол!",
+     "de": "Schlagen Sie die Glocke!",
+     "ziel": "ziel-u-kolokol",
+     "hinweis": "Hinten am Deck, golden.",
+     "danach": {
+      "ru": "Бом!",
+      "de": "Bong!"
+     }
+    },
+    {
+     "id": "kinoatelye15",
+     "ru": "Посмотри́те на экра́н.",
+     "de": "Schauen Sie auf die Leinwand.",
+     "ziel": "ziel-u-ekran",
+     "hinweis": "на экра́н – Akkusativ, denn wohin schaut man?",
+     "danach": {
+      "ru": "Начина́ем пока́з.",
+      "de": "Die Vorführung beginnt."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "shnit",
+   "titel": "Am Schneidetisch",
+   "zeichen": "✂️",
+   "art": "bauen",
+   "runde": 6,
+   "regel": "<p><b>Монта́ж:</b> Die Reihenfolge der Bilder ergibt den Sinn. Ordne die Stücke zu einem Satz.</p><p><b>снача́ла</b> (zuerst) · <b>пото́м</b> (dann) · <b>наконе́ц</b> (schließlich)</p>",
+   "aufgaben": [
+    {
+     "ru": "Снача́ла мя́со, пото́м че́рви, наконе́ц бунт.",
+     "de": "Zuerst das Fleisch, dann die Würmer, schließlich der Aufstand.",
+     "dazu": [
+      "борщ"
+     ],
+     "erkl": "So erzählt der Schnitt eine Ursache: Fleisch – Würmer – Aufstand."
+    },
+    {
+     "ru": "Снача́ла челове́к, пото́м суп.",
+     "de": "Zuerst der Mensch, dann die Suppe.",
+     "dazu": [
+      "ребёнок"
+     ],
+     "erkl": "Das Gesicht bleibt ruhig, aber mit der Suppe denkt der Zuschauer an Hunger (Kuleschow-Effekt)."
+    },
+    {
+     "ru": "Снача́ла челове́к, пото́м печа́льная карти́на.",
+     "de": "Zuerst der Mensch, dann ein trauriges Bild.",
+     "dazu": [
+      "суп"
+     ],
+     "erkl": "Dasselbe ruhige Gesicht, aber jetzt denkt der Zuschauer an Trauer."
+    },
+    {
+     "ru": "Снача́ла солда́ты, пото́м лю́ди на ле́стнице.",
+     "de": "Zuerst die Soldaten, dann die Menschen auf der Treppe.",
+     "dazu": [
+      "мо́ре"
+     ],
+     "erkl": "Die Reihenfolge zeigt: Die Soldaten bedrohen die Menschen."
+    },
+    {
+     "ru": "Снача́ла бе́лый флаг, пото́м кра́сная кра́ска.",
+     "de": "Zuerst die weiße Fahne, dann die rote Farbe.",
+     "dazu": [
+      "чёрный"
+     ],
+     "erkl": "So entstand die rote Fahne: erst filmen, dann bemalen."
+    },
+    {
+     "ru": "Снача́ла восста́ние, пото́м Румы́ния.",
+     "de": "Zuerst der Aufstand, dann Rumänien.",
+     "dazu": [
+      "Ри́га"
+     ],
+     "erkl": "Nach dem Aufstand fuhr das Schiff nach Rumänien."
+    }
+   ]
+  },
+  {
+   "id": "smysl",
+   "titel": "Was sagt der Schnitt?",
+   "zeichen": "🎞️",
+   "art": "luecke",
+   "runde": 6,
+   "regel": "<p>Zwei Bilder nebeneinander ergeben einen Gedanken. <b>ду́мать</b> (denken) · <b>он</b>, <b>она́</b>, <b>они́</b> + Kurzform: <b>го́лоден</b>, <b>голодна́</b>, <b>го́лодны</b>.</p>",
+   "aufgaben": [
+    {
+     "text": "Споко́йное лицо́ и суп: он …",
+     "de": "Ruhiges Gesicht und Suppe: er …",
+     "richtig": {
+      "text": "го́лоден",
+      "erkl": "Kurzform männlich: го́лоден.",
+      "de": "Ruhiges Gesicht und Suppe: er …"
+     },
+     "falsch": [
+      {
+       "text": "голодна́",
+       "de": "sie hat Hunger",
+       "hinweis": "Das ist die weibliche Form: он → го́лоден."
+      },
+      {
+       "text": "го́лодны",
+       "de": "sie haben Hunger",
+       "hinweis": "Mehrzahl; hier geht es um einen Mann."
+      }
+     ]
+    },
+    {
+     "text": "Споко́йное лицо́ и печа́льная карти́на: ему́ …",
+     "de": "Ruhiges Gesicht und trauriges Bild: ihm ist …",
+     "richtig": {
+      "text": "гру́стно",
+      "erkl": "Nach ему́ steht die Form auf -о: ему́ гру́стно.",
+      "de": "Ruhiges Gesicht und trauriges Bild: ihm ist …"
+     },
+     "falsch": [
+      {
+       "text": "гру́стный",
+       "de": "traurig (männlich)",
+       "hinweis": "Nach ему́ steht die Form auf -о."
+      },
+      {
+       "text": "гру́стная",
+       "de": "traurig (weiblich)",
+       "hinweis": "Nach ему́ steht die Form auf -о."
+      }
+     ]
+    },
+    {
+     "text": "Пу́шка и го́род: кора́бль …",
+     "de": "Kanone und Stadt: das Schiff …",
+     "richtig": {
+      "text": "угрожа́ет",
+      "erkl": "угрожа́ть – drohen: die Kanone zielt auf die Stadt.",
+      "de": "Kanone und Stadt: das Schiff …"
+     },
+     "falsch": [
+      {
+       "text": "спит",
+       "de": "schläft",
+       "hinweis": "Eine Kanone macht wach, nicht schläfrig."
+      },
+      {
+       "text": "отдыха́ет",
+       "de": "ruht sich aus",
+       "hinweis": "Das passt nicht zum Bild."
+      }
+     ]
+    },
+    {
+     "text": "Ча́йки и бе́лое не́бо: у́тро …",
+     "de": "Möwen und weißer Himmel: der Morgen …",
+     "richtig": {
+      "text": "ти́хое",
+      "erkl": "у́тро ist sächlich: ти́хое.",
+      "de": "Möwen und weißer Himmel: der Morgen …"
+     },
+     "falsch": [
+      {
+       "text": "ти́хий",
+       "de": "(still, männlich)",
+       "hinweis": "у́тро ist sächlich, also -ое."
+      },
+      {
+       "text": "ти́хая",
+       "de": "(still, weiblich)",
+       "hinweis": "у́тро ist sächlich, also -ое."
+      }
+     ]
+    },
+    {
+     "text": "Матро́сы и флаг: они́ …",
+     "de": "Matrosen und Fahne: sie …",
+     "richtig": {
+      "text": "сме́лые",
+      "erkl": "Mehrzahl: сме́лые.",
+      "de": "Matrosen und Fahne: sie …"
+     },
+     "falsch": [
+      {
+       "text": "сме́лый",
+       "de": "mutig (ein Mann)",
+       "hinweis": "Bei они́ die Mehrzahl -ые."
+      },
+      {
+       "text": "сме́лая",
+       "de": "mutig (eine Frau)",
+       "hinweis": "Bei они́ die Mehrzahl -ые."
+      }
+     ]
+    },
+    {
+     "text": "Пусто́й стул и по́лная таре́лка: кто́-то …",
+     "de": "Ein leerer Stuhl und ein voller Teller: Jemand …",
+     "richtig": {
+      "text": "ушёл",
+      "erkl": "кто́-то ist männlich: ушёл.",
+      "de": "Ein leerer Stuhl und ein voller Teller: Jemand …"
+     },
+     "falsch": [
+      {
+       "text": "ушла́",
+       "de": "ging weg (weiblich)",
+       "hinweis": "Nach кто́-то steht die männliche Form."
+      },
+      {
+       "text": "пришёл",
+       "de": "ist gekommen",
+       "hinweis": "Der Stuhl ist leer: Jemand ist weg."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "genitiv",
+   "titel": "Ohne Borschtsch",
+   "zeichen": "🥣",
+   "art": "luecke",
+   "runde": 7,
+   "regel": "<p>Nach <b>нет</b> und oft nach <b>не хоте́ть</b>, <b>без</b> steht der <b>Genitiv</b>: мя́со → мя́са, борщ → борща́, ло́жка → ло́жки.</p>",
+   "aufgaben": [
+    {
+     "text": "Матро́сы не хотя́т … (борщ).",
+     "de": "Die Matrosen wollen keinen Borschtsch.",
+     "richtig": {
+      "text": "борща́",
+      "erkl": "не хоте́ть + Genitiv: борщ → борща́.",
+      "de": "Die Matrosen wollen keinen Borschtsch."
+     },
+     "falsch": [
+      {
+       "text": "борщ",
+       "de": "den Borschtsch",
+       "hinweis": "Nach der Verneinung steht hier der Genitiv."
+      },
+      {
+       "text": "борщу́",
+       "de": "dem Borschtsch",
+       "hinweis": "Das ist der Dativ."
+      }
+     ]
+    },
+    {
+     "text": "У нас нет … (мя́со).",
+     "de": "Wir haben kein Fleisch.",
+     "richtig": {
+      "text": "мя́са",
+      "erkl": "нет + Genitiv: -о → -а.",
+      "de": "Wir haben kein Fleisch."
+     },
+     "falsch": [
+      {
+       "text": "мя́со",
+       "de": "das Fleisch",
+       "hinweis": "Nach нет steht der Genitiv."
+      },
+      {
+       "text": "мя́сом",
+       "de": "mit Fleisch",
+       "hinweis": "Instrumental; нет braucht den Genitiv."
+      }
+     ]
+    },
+    {
+     "text": "Суп без … (мя́со).",
+     "de": "Suppe ohne Fleisch.",
+     "richtig": {
+      "text": "мя́са",
+      "erkl": "без + Genitiv.",
+      "de": "Suppe ohne Fleisch."
+     },
+     "falsch": [
+      {
+       "text": "мя́со",
+       "de": "das Fleisch",
+       "hinweis": "без verlangt den Genitiv."
+      },
+      {
+       "text": "мя́су",
+       "de": "dem Fleisch",
+       "hinweis": "Dativ; без will den Genitiv."
+      }
+     ]
+    },
+    {
+     "text": "На столе́ нет … (ло́жка).",
+     "de": "Auf dem Tisch ist kein Löffel.",
+     "richtig": {
+      "text": "ло́жки",
+      "erkl": "нет + Genitiv: -ка → -ки.",
+      "de": "Auf dem Tisch ist kein Löffel."
+     },
+     "falsch": [
+      {
+       "text": "ло́жка",
+       "de": "der Löffel",
+       "hinweis": "Nach нет steht der Genitiv."
+      },
+      {
+       "text": "ло́жку",
+       "de": "den Löffel",
+       "hinweis": "Akkusativ; нет will den Genitiv."
+      }
+     ]
+    },
+    {
+     "text": "В Конста́нце нет … (флаг).",
+     "de": "In Constanța ist keine Fahne.",
+     "richtig": {
+      "text": "фла́га",
+      "erkl": "нет + Genitiv: флаг → фла́га.",
+      "de": "In Constanța ist keine Fahne."
+     },
+     "falsch": [
+      {
+       "text": "флаг",
+       "de": "die Fahne",
+       "hinweis": "Nach нет steht der Genitiv."
+      },
+      {
+       "text": "фла́гу",
+       "de": "der Fahne (Dativ)",
+       "hinweis": "Dativ; нет will den Genitiv."
+      }
+     ]
+    },
+    {
+     "text": "Обе́д без … (хлеб) – не обе́д.",
+     "de": "Ein Mittagessen ohne Brot ist kein Mittagessen.",
+     "richtig": {
+      "text": "хле́ба",
+      "erkl": "без + Genitiv: хле́ба.",
+      "de": "Ein Mittagessen ohne Brot ist kein Mittagessen."
+     },
+     "falsch": [
+      {
+       "text": "хлеб",
+       "de": "das Brot",
+       "hinweis": "без verlangt den Genitiv."
+      },
+      {
+       "text": "хле́бом",
+       "de": "mit Brot",
+       "hinweis": "Instrumental; без will den Genitiv."
+      }
+     ]
+    },
+    {
+     "text": "У врача́ нет … (лека́рство).",
+     "de": "Der Arzt hat keine Arznei.",
+     "richtig": {
+      "text": "лека́рства",
+      "erkl": "нет + Genitiv: -во → -ва.",
+      "de": "Der Arzt hat keine Arznei."
+     },
+     "falsch": [
+      {
+       "text": "лека́рство",
+       "de": "die Arznei",
+       "hinweis": "Nach нет steht der Genitiv."
+      },
+      {
+       "text": "лека́рством",
+       "de": "mit Arznei",
+       "hinweis": "Instrumental."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "korabl",
+   "titel": "Kommen und wegfahren",
+   "zeichen": "🚢",
+   "art": "luecke",
+   "runde": 7,
+   "regel": "<p><b>прийти́ / пришёл</b> (ankommen, zu Fuß oder mit dem Schiff) · <b>уйти́ / ушёл</b> (weggehen) · <b>плыть / плыл</b> (schwimmen, mit dem Schiff fahren) · <b>при-</b> = her, <b>у-</b> = weg</p>",
+   "aufgaben": [
+    {
+     "text": "Кора́бль … в Оде́ссу.",
+     "de": "Das Schiff kam in Odessa an.",
+     "richtig": {
+      "text": "пришёл",
+      "erkl": "при- + шёл: ankommen.",
+      "de": "Das Schiff kam in Odessa an."
+     },
+     "falsch": [
+      {
+       "text": "ушёл",
+       "de": "ging weg",
+       "hinweis": "Wegfahren wäre ушёл; hier kommt es an."
+      },
+      {
+       "text": "пришла́",
+       "de": "kam an (weiblich)",
+       "hinweis": "кора́бль ist männlich."
+      }
+     ]
+    },
+    {
+     "text": "Пото́м он … в мо́ре.",
+     "de": "Dann fuhr es aufs Meer hinaus.",
+     "richtig": {
+      "text": "ушёл",
+      "erkl": "у- heißt „weg“: у- + шёл = ging weg.",
+      "de": "Dann fuhr es aufs Meer hinaus."
+     },
+     "falsch": [
+      {
+       "text": "пришёл",
+       "de": "kam an",
+       "hinweis": "Vom Hafen weg heißt ушёл."
+      },
+      {
+       "text": "ушла́",
+       "de": "ging weg (weiblich)",
+       "hinweis": "он ist männlich."
+      }
+     ]
+    },
+    {
+     "text": "Матро́сы … по Чёрному мо́рю.",
+     "de": "Die Matrosen fuhren über das Schwarze Meer.",
+     "richtig": {
+      "text": "плы́ли",
+      "erkl": "Mehrzahl von плыть.",
+      "de": "Die Matrosen fuhren über das Schwarze Meer."
+     },
+     "falsch": [
+      {
+       "text": "плыл",
+       "de": "fuhr (ein Mann)",
+       "hinweis": "Matrosen sind Mehrzahl."
+      },
+      {
+       "text": "е́хали",
+       "de": "fuhren (mit dem Auto)",
+       "hinweis": "Auf dem Wasser: плыть."
+      }
+     ]
+    },
+    {
+     "text": "Они́ … в Румы́нию.",
+     "de": "Sie kamen nach Rumänien.",
+     "richtig": {
+      "text": "пришли́",
+      "erkl": "Mehrzahl von прийти́.",
+      "de": "Sie kamen nach Rumänien."
+     },
+     "falsch": [
+      {
+       "text": "пришёл",
+       "de": "kam (ein Mann)",
+       "hinweis": "они́ ist Mehrzahl."
+      },
+      {
+       "text": "ушли́",
+       "de": "gingen weg",
+       "hinweis": "Hier kommen sie an."
+      }
+     ]
+    },
+    {
+     "text": "Матро́сы … на бе́рег.",
+     "de": "Die Matrosen gingen an Land.",
+     "richtig": {
+      "text": "сошли́",
+      "erkl": "с- heißt hinunter: сойти́ с корабля́ на бе́рег.",
+      "de": "Die Matrosen gingen an Land."
+     },
+     "falsch": [
+      {
+       "text": "взошли́",
+       "de": "gingen hinauf",
+       "hinweis": "Vom Schiff hinunter heißt сойти́."
+      },
+      {
+       "text": "вошли́",
+       "de": "gingen hinein",
+       "hinweis": "Sie verlassen das Schiff."
+      }
+     ]
+    },
+    {
+     "text": "Режиссёр … в Оде́ссу.",
+     "de": "Der Regisseur fuhr nach Odessa.",
+     "richtig": {
+      "text": "пое́хал",
+      "erkl": "Mit einem Fahrzeug: пое́хать.",
+      "de": "Der Regisseur fuhr nach Odessa."
+     },
+     "falsch": [
+      {
+       "text": "пошёл пешко́м",
+       "de": "ging zu Fuß",
+       "hinweis": "Von Petrograd nach Odessa geht man nicht zu Fuß."
+      },
+      {
+       "text": "пое́хала",
+       "de": "fuhr (weiblich)",
+       "hinweis": "Der Regisseur ist männlich."
+      }
+     ]
+    },
+    {
+     "text": "Плёнка … из Москвы́ в Ри́гу.",
+     "de": "Der Film kam aus Moskau nach Riga.",
+     "richtig": {
+      "text": "пришла́",
+      "erkl": "плёнка ist weiblich: пришла́.",
+      "de": "Der Film kam aus Moskau nach Riga."
+     },
+     "falsch": [
+      {
+       "text": "пришёл",
+       "de": "kam (männlich)",
+       "hinweis": "плёнка ist weiblich."
+      },
+      {
+       "text": "пришли́",
+       "de": "kamen",
+       "hinweis": "Mehrzahl; hier ist es nur eine Sendung."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

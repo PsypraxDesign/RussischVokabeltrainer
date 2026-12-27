@@ -14,8 +14,8 @@
         rechnen: 'Mathe', literatur: 'Literatur', wege: 'Gehen & Fahren', kasus: 'Fälle am Bahnhof',
         platz: 'Platz finden', verstauen: 'Gepäck verstauen', tee: 'Tee bestellen', provodnitsa: 'Schaffnerin', sosedi: 'Mitreisende', klasse: 'Zugklassen',
         naryad: 'Einkleiden', kto: 'Wer ist das?', poryadok: 'Aufräumen', vozvrat: 'Umtausch', atele: 'Maßatelier',
-        fahrt: 'Fahren', urok: 'Unterricht läuft', televizor: 'Fernsehen', produkty: 'Zutaten holen', kochen: 'Mit Wera kochen', zeiten: 'Küchenuhr', vkus: 'Wie schmeckt das?', zdorovye: 'Gesund essen', stol: 'Tisch decken', obed: 'Gäste zum Essen',
-        utro: 'Morgenroutine' };
+        fahrt: 'Fahren', poezdka: 'Nach St. Petersburg', avto: 'Losfahren', dopros: 'Verhör', urok: 'Unterricht läuft', televizor: 'Fernsehen', spektakl: 'Aufführung', produkty: 'Zutaten holen', kochen: 'Mit Wera kochen', zeiten: 'Küchenuhr', vkus: 'Wie schmeckt das?', zdorovye: 'Gesund essen', stol: 'Tisch decken', obed: 'Gäste zum Essen',
+        utro: 'Morgenroutine', istoriya: 'Geschichten', zadaniya: 'Aufträge', uprazhneniya: 'Übungen' };
     G.STUFEN_TITEL = STUFEN_TITEL;     // auch für Bausteine („Weiter: …“)
     const START_GELD = { 1000: 1, 500: 2, 100: 4, 50: 2, 10: 10 };
     // Noch nicht gebaute Gebäude — als Ausblick auf der Straße
@@ -421,6 +421,33 @@
     $('#zur-karte').addEventListener('click', zurueck);
     $('#logo').addEventListener('click', zeigeStadt);
 
+    // „Direkt hin“ in der Kopfleiste: ferne Orte ohne Zug-, Auto- oder Metrofahrt. [Modul, Stufe oder null, Zeichen, Russisch, Deutsch]
+    const DIREKT = [
+        ['kpp', 'dopros', '🗂️', 'Допро́с', 'Verhör am Schlagbaum'],
+        ['kpp', null, '🚧', 'Пропускно́й пункт', 'Kontrollposten bei Murmansk'],
+        ['prichal', null, '⚓', 'Прича́л', 'Pier'],
+        ['podlodka', null, '🌊', 'Подво́дная ло́дка', 'U-Boot'],
+        ['nevskiy', null, '🌉', 'Не́вский проспе́кт', 'St. Petersburg'],
+        ['borodino', null, '🎖️', 'Бородино́', 'Schlachtfeld'],
+        ['bolshoi', null, '🎭', 'Большо́й теа́тр', 'Bolschoi-Theater'],
+        ['zapravka', null, '⛽', 'Запра́вка', 'Tankstelle'],
+    ];
+    const direktZu = (zu) => { $('#direkt-liste').hidden = zu; $('#direkt-knopf').setAttribute('aria-expanded', String(!zu)); };
+    $('#direkt-knopf').addEventListener('click', () => {
+        const da = DIREKT.filter(d => { const m = G.module.find(x => x.id === d[0]); return m && (!d[1] || m.stufen.includes(d[1])); });
+        $('#direkt-liste').innerHTML = da.map(d => `<button type="button" data-m="${d[0]}" data-s="${d[1] || ''}">${d[2]} <span class="ru">${d[3]}</span> <small>${d[4]}</small></button>`).join('');
+        direktZu(!$('#direkt-liste').hidden);
+    });
+    $('#direkt-liste').addEventListener('click', (ev) => {
+        const b = ev.target.closest('button');
+        if (!b) return;
+        direktZu(true);
+        if (document.body.dataset.ansicht === 'stadt3d') G.herkunft = '3d';      // von dort gekommen: dorthin zurück
+        G.oeffneModul(b.dataset.m, null, null, b.dataset.s || null);
+    });
+    document.addEventListener('pointerdown', (ev) => { if (!ev.target.closest('.direkt')) direktZu(true); });
+    document.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') direktZu(true); });
+
     // ---------------- Startseite: die Straße ----------------
     function fassadePlatzhalter(b, i) {
         const hoehe = [210, 250, 190][i % 3];
@@ -441,7 +468,7 @@
         G.herkunft = null;
         ansicht('stadt');
         const haeuser = [];
-        G.module.forEach(m => {
+        G.module.filter(m => !m.im_haus).forEach(m => {      // Zimmer des Wohnhauses: über das Wohnhaus
             const inh = G.inhalte[m.id];
             const st = G.modulStand(m.id);
             const gesamt = inh ? inh.woerter.length : 0;
@@ -477,13 +504,15 @@
 
     // Aus der 3D-Stadt direkt ins Haus (Satz beim Hineingehen wie auf der Straße;
     // die Metro gibt einen eigenen Satz mit, z. B. „Я иду́ в аэропо́рт.“)
-    G.oeffneModul = function (id, satz, satzDe) {
+    G.oeffneModul = function (id, satz, satzDe, stufe) {        // stufe: gleich dort weitermachen, falls das Modul sie hat
         const m = G.module.find(x => x.id === id);
         if (!m) return;
+        // Die Metro will wissen, aus welchem Gebäude man kommt (Start an der Universität bzw. am Theater)
+        if (id === 'metro') G.metroVon = document.querySelector('#inhalt section.modul') && aktuellesModul ? aktuellesModul.id : null;
         const ru = satz || m.satz_hin, de = satz ? satzDe : m.satz_hin_de;
         Stimmen.sage(ru || `Я иду́ ${m.praeposition} ${m.titel.ru}.`);
         if (ru) G.toast(ru.replace(/́/g, '') + (de ? ` – ${de}` : ''));
-        zeigeModul(m.id, null, true);
+        zeigeModul(m.id, m.stufen.includes(stufe) ? stufe : null, true);
     };
 
     async function hineingehen(haus) {
@@ -514,8 +543,13 @@
         aktuellesModul = m;
         ansicht('modul');
         // Tür nach nebenan (modul.json: nebenan [{ id, zeichen, ru, de }]): Wohnhaus ↔ Küche
-        const nebenan = (m.nebenan || []).filter(n => G.module.some(x => x.id === n.id)).map(n =>
-            `<button type="button" class="nebenan" data-nebenan="${n.id}">${n.zeichen} <span class="ru">${n.ru}</span><span class="de">${n.de}</span></button>`).join('');
+        // Einträge mit `etage` (Wohnhaus: alle Zimmer) stehen nach Stockwerken geordnet in einer eigenen Leiste unter dem Kopf
+        const tuerHtml = (n) => `<button type="button" class="nebenan" data-nebenan="${n.id}">${n.zeichen} <span class="ru">${n.ru}</span><span class="de">${n.de}</span></button>`;
+        const tueren = (m.nebenan || []).filter(n => G.module.some(x => x.id === n.id));
+        const direkt = tueren.filter(n => !n.etage), knoepfe = direkt.map(tuerHtml).join('');
+        const nebenan = direkt.length > 1 ? `<div class="tueren${direkt.length > 2 ? ' viele' : ''}">${knoepfe}</div>` : knoepfe;
+        const etagen = [...new Set(tueren.map(n => n.etage).filter(Boolean))];
+        const zimmerwahl = etagen.length ? `<nav class="zimmerwahl" aria-label="Zimmer betreten">${etagen.map(e => { const [ru, de] = e.split('|'); return `<div class="zw-etage"><div class="zw-name"><span class="ru">${ru}</span>${de}</div><div class="zw-knoepfe">${tueren.filter(n => n.etage === e).map(tuerHtml).join('')}</div></div>`; }).join('')}</nav>` : '';
         $('#inhalt').innerHTML = `
         <section class="modul" style="--akzent:${m.farbe || 'var(--terrakotta)'}">
           <div class="modul-kopf">
@@ -523,6 +557,7 @@
             <ol class="stufen${m.stufen.length > 8 ? ' viele' : ''}">${m.stufen.map((s, i) =>
                 `<li><button data-stufe="${s}"><span class="nr">${i + 1}</span>${(m.stufen_titel || {})[s] || STUFEN_TITEL[s] || s}</button></li>`).join('')}</ol>
           </div>
+          ${zimmerwahl}
           <div class="modul-buehne">
             <div class="szene-rahmen"><div class="szene ${inhalt.raeume ? 'mit-raeumen' : ''}" id="szene">
               <div class="blase" id="blase" hidden></div>
@@ -535,6 +570,7 @@
         document.querySelectorAll('[data-nebenan]').forEach(k => k.addEventListener('click', () => G.oeffneModul(k.dataset.nebenan)));
         if (G.klang) { G.klang.knopf(m); G.klang.an(m); }      // Hintergrundgeräusch (modul.json: grafik.klang)
         const svgText = await fetch(`/module/${id}/${m.grafik.innen}`).then(r => r.text());
+        if (aktuellesModul !== m || !$('#szene')) return;                 // inzwischen weggeklickt
         $('#szene').insertAdjacentHTML('afterbegin', svgText);
         const svg = $('#szene svg');
         svg.dataset.voll = svg.getAttribute('viewBox');

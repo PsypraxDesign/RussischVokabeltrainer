@@ -1,0 +1,3120 @@
+{
+ "entdecken_hinweis": "Du bist im Keller unter dem Winterpalast, im «Ко́шкин дом». Die neun Katzen und die beiden Helfer hier sind erfunden – tippe alles an!",
+ "woerter": [
+  {
+   "id": "ryzhik",
+   "ru": "Ры́жик",
+   "de": "Ryschik, der rote Kater",
+   "genus": "m",
+   "hotspot": "hs-ryzhik",
+   "satz": "Ры́жик сиди́т на ковре́.",
+   "satz_de": "Ryschik sitzt auf dem Teppich.",
+   "hinweis": "ры́жий – rot (Fell). Akkusativ: Ры́жика – belebt wie Genitiv."
+  },
+  {
+   "id": "dymka",
+   "ru": "Ды́мка",
+   "de": "Dymka, die graue Katze",
+   "genus": "f",
+   "hotspot": "hs-dymka",
+   "satz": "Ды́мка лежи́т на трубе́.",
+   "satz_de": "Dymka liegt auf dem Rohr.",
+   "hinweis": "дым – Rauch. на трубе́ – Präpositiv, denn wo? труба́ → на трубе́."
+  },
+  {
+   "id": "snezhok",
+   "ru": "Снежо́к",
+   "de": "Sneschok, der weiße Kater",
+   "genus": "m",
+   "hotspot": "hs-snezhok",
+   "satz": "У Снежка́ голубы́е глаза́.",
+   "satz_de": "Sneschok hat blaue Augen.",
+   "hinweis": "у Снежка́ – Genitiv, denn у (bei) verlangt ihn. Das о fällt aus: Снежо́к → Снежка́."
+  },
+  {
+   "id": "ugolyok",
+   "ru": "Уголёк",
+   "de": "Ugoljok, der schwarze Kater",
+   "genus": "m",
+   "hotspot": "hs-ugolyok",
+   "satz": "Уголёк сиди́т на шкафу́.",
+   "satz_de": "Ugoljok sitzt auf dem Schrank.",
+   "hinweis": "у́голь – Kohle. на шкафу́ – Ort: шкаф bildet -у́ statt -е."
+  },
+  {
+   "id": "murka",
+   "ru": "Му́рка",
+   "de": "Murka, die dreifarbige Katze",
+   "genus": "f",
+   "hotspot": "hs-murka",
+   "satz": "Му́рка боле́ет.",
+   "satz_de": "Murka ist krank.",
+   "hinweis": "боле́ть – krank sein; она́ боле́ет."
+  },
+  {
+   "id": "baron",
+   "ru": "Баро́н",
+   "de": "Baron, der schwarz-weiße Kater",
+   "genus": "m",
+   "hotspot": "hs-baron",
+   "satz": "Баро́н ждёт у ку́хни.",
+   "satz_de": "Baron wartet bei der Küche.",
+   "hinweis": "у ку́хни – Genitiv, denn у (bei) verlangt ihn: ку́хня → ку́хни."
+  },
+  {
+   "id": "sonya",
+   "ru": "Со́ня",
+   "de": "Sonja, die schlafende Katze",
+   "genus": "f",
+   "hotspot": "hs-sonya",
+   "satz": "Со́ня спит на поду́шке.",
+   "satz_de": "Sonja schläft auf dem Kissen.",
+   "hinweis": "со́ня heißt auch „Schlafmütze“. на поду́шке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "tishka",
+   "ru": "Ти́шка",
+   "de": "Tischka, der getigerte Kater",
+   "genus": "m",
+   "hotspot": "hs-tishka",
+   "satz": "Ти́шка ест из ми́ски.",
+   "satz_de": "Tischka frisst aus dem Napf.",
+   "hinweis": "из ми́ски – Genitiv, denn из (aus) verlangt ihn. Ти́шка ist männlich, beugt sich aber wie ein Wort auf -а."
+  },
+  {
+   "id": "pushok",
+   "ru": "Пушо́к",
+   "de": "Puschok, der flauschige Kater",
+   "genus": "m",
+   "hotspot": "hs-pushok",
+   "satz": "Пушо́к лежи́т на сту́ле.",
+   "satz_de": "Puschok liegt auf dem Stuhl.",
+   "hinweis": "пух – Flaum. на сту́ле – Präpositiv, denn wo?"
+  },
+  {
+   "id": "miska",
+   "ru": "ми́ска",
+   "de": "der Napf",
+   "genus": "f",
+   "hotspot": "hs-miska",
+   "satz": "У ка́ждого кота́ своя́ ми́ска.",
+   "satz_de": "Jede Katze hat ihren eigenen Napf.",
+   "hinweis": "у ка́ждого кота́ – Genitiv, denn у verlangt ihn. своя́ ми́ска – Nominativ: der Napf ist da."
+  },
+  {
+   "id": "korm",
+   "ru": "корм",
+   "de": "das Futter",
+   "genus": "m",
+   "hotspot": "hs-korm",
+   "satz": "Нам ну́жен корм.",
+   "satz_de": "Wir brauchen Futter.",
+   "hinweis": "ну́жен richtet sich nach корм (männlich)."
+  },
+  {
+   "id": "kasha",
+   "ru": "ка́ша",
+   "de": "der Brei",
+   "genus": "f",
+   "hotspot": "hs-kasha",
+   "satz": "Гали́на ва́рит ка́шу.",
+   "satz_de": "Galina kocht Brei.",
+   "hinweis": "ка́шу – Akkusativ, denn was? Weiblich: -а → -у."
+  },
+  {
+   "id": "ryba",
+   "ru": "ры́ба",
+   "de": "der Fisch",
+   "genus": "f",
+   "hotspot": "hs-ryba",
+   "satz": "Ры́жик лю́бит ры́бу.",
+   "satz_de": "Ryschik mag Fisch.",
+   "hinweis": "ры́бу – Akkusativ, denn was mag er? -а → -у."
+  },
+  {
+   "id": "kastryulya",
+   "ru": "кастрю́ля",
+   "de": "der Kochtopf",
+   "genus": "f",
+   "hotspot": "hs-kastryulya",
+   "satz": "Ка́ша в кастрю́ле.",
+   "satz_de": "Der Brei ist im Topf.",
+   "hinweis": "в кастрю́ле – Präpositiv, denn wo? -я → -е."
+  },
+  {
+   "id": "plita",
+   "ru": "плита́",
+   "de": "der Herd",
+   "genus": "f",
+   "hotspot": "hs-plita",
+   "satz": "Кастрю́ля стои́т на плите́.",
+   "satz_de": "Der Topf steht auf dem Herd.",
+   "hinweis": "на плите́ – Präpositiv, denn wo? Die Betonung bleibt auf der Endung."
+  },
+  {
+   "id": "truba",
+   "ru": "труба́",
+   "de": "das Rohr",
+   "genus": "f",
+   "hotspot": "hs-truba",
+   "satz": "Труба́ тёплая.",
+   "satz_de": "Das Rohr ist warm.",
+   "hinweis": "тёплая – weiblich wie труба́."
+  },
+  {
+   "id": "korzina",
+   "ru": "корзи́на",
+   "de": "der Korb",
+   "genus": "f",
+   "hotspot": "hs-korzina",
+   "satz": "Кот спит в корзи́не.",
+   "satz_de": "Der Kater schläft im Korb.",
+   "hinweis": "в корзи́не – Präpositiv, denn wo? -а → -е."
+  },
+  {
+   "id": "lestnitsa",
+   "ru": "ле́стница",
+   "de": "die Leiter",
+   "genus": "f",
+   "hotspot": "hs-lestnitsa",
+   "satz": "Ле́стница стои́т у стены́.",
+   "satz_de": "Die Leiter steht an der Wand.",
+   "hinweis": "у стены́ – Genitiv, denn у (bei) verlangt ihn."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "Стена́ из кирпича́.",
+   "satz_de": "Die Wand ist aus Ziegeln.",
+   "hinweis": "из кирпича́ – Genitiv, denn из (aus)."
+  },
+  {
+   "id": "potolok",
+   "ru": "свод",
+   "de": "das Gewölbe",
+   "genus": "m",
+   "satz": "В подва́ле ни́зкий свод.",
+   "satz_de": "Im Keller ist ein niedriges Gewölbe.",
+   "hinweis": "в подва́ле – Präpositiv, denn wo?"
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Fußboden",
+   "genus": "m",
+   "satz": "Пол тёплый.",
+   "satz_de": "Der Boden ist warm.",
+   "hinweis": "männlich: тёплый пол."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Закро́йте дверь!",
+   "satz_de": "Schließen Sie die Tür!",
+   "hinweis": "дверь – Akkusativ, denn was? Weiblich auf -ь: wie im Nominativ."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Kellerfenster",
+   "genus": "n",
+   "satz": "Окно́ ма́ленькое.",
+   "satz_de": "Das Fenster ist klein.",
+   "hinweis": "sächlich: ма́ленькое окно́."
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "Подоко́нник у́зкий.",
+   "satz_de": "Die Fensterbank ist schmal.",
+   "hinweis": "männlich: у́зкий."
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель у две́ри.",
+   "satz_de": "Der Lichtschalter ist an der Tür.",
+   "hinweis": "у две́ри – Genitiv, denn у."
+  },
+  {
+   "id": "lyustra",
+   "ru": "ла́мпочка",
+   "de": "die Glühbirne",
+   "genus": "f",
+   "satz": "Гори́т ла́мпочка.",
+   "satz_de": "Die Birne brennt.",
+   "hinweis": "Verkleinerung von ла́мпа."
+  },
+  {
+   "id": "stol",
+   "ru": "стол",
+   "de": "der Tisch",
+   "genus": "m",
+   "satz": "На столе́ лежи́т ры́ба.",
+   "satz_de": "Auf dem Tisch liegt Fisch.",
+   "hinweis": "на столе́ – Präpositiv, denn wo? Betonung auf der Endung."
+  },
+  {
+   "id": "kolonna",
+   "ru": "столб",
+   "de": "der Pfeiler",
+   "genus": "m",
+   "satz": "Кот трётся о столб.",
+   "satz_de": "Der Kater reibt sich am Pfeiler.",
+   "hinweis": "о столб – Akkusativ, denn о (an) bei Bewegung."
+  },
+  {
+   "id": "kogtetochka",
+   "ru": "когтето́чка",
+   "de": "das Kratzseil (zum Krallenwetzen)",
+   "genus": "f",
+   "satz": "Коты́ лю́бят когтето́чку.",
+   "satz_de": "Die Katzen mögen das Kratzseil.",
+   "hinweis": "когтето́чку – Akkusativ, denn was mögen sie?"
+  },
+  {
+   "id": "ventil",
+   "ru": "ве́нтиль",
+   "de": "das Ventil",
+   "genus": "m",
+   "satz": "Ве́нтиль кра́сный.",
+   "satz_de": "Das Ventil ist rot.",
+   "hinweis": "männlich: кра́сный."
+  },
+  {
+   "id": "rakovina",
+   "ru": "ра́ковина",
+   "de": "das Waschbecken",
+   "genus": "f",
+   "satz": "Ми́ски мо́ют в ра́ковине.",
+   "satz_de": "Die Näpfe wäscht man im Becken.",
+   "hinweis": "в ра́ковине – Präpositiv, denn wo?"
+  },
+  {
+   "id": "kran",
+   "ru": "кран",
+   "de": "der Wasserhahn",
+   "genus": "m",
+   "satz": "Из кра́на идёт вода́.",
+   "satz_de": "Aus dem Hahn kommt Wasser.",
+   "hinweis": "из кра́на – Genitiv, denn из."
+  },
+  {
+   "id": "polka",
+   "ru": "по́лка",
+   "de": "das Regal",
+   "genus": "f",
+   "satz": "Ми́ски стоя́т на по́лке.",
+   "satz_de": "Die Näpfe stehen im Regal.",
+   "hinweis": "на по́лке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "banki",
+   "ru": "ба́нки",
+   "de": "die Dosen",
+   "genus": "pl",
+   "satz": "В ба́нках консе́рвы.",
+   "satz_de": "In den Dosen ist Nassfutter.",
+   "hinweis": "в ба́нках – Präpositiv Mehrzahl, denn wo?"
+  },
+  {
+   "id": "vedro",
+   "ru": "ведро́",
+   "de": "der Eimer",
+   "genus": "n",
+   "satz": "Ведро́ под столо́м.",
+   "satz_de": "Der Eimer ist unter dem Tisch.",
+   "hinweis": "под столо́м – Instrumental, denn под bei „wo?“."
+  },
+  {
+   "id": "kholodilnik",
+   "ru": "холоди́льник",
+   "de": "der Kühlschrank",
+   "genus": "m",
+   "satz": "Ры́ба в холоди́льнике.",
+   "satz_de": "Der Fisch ist im Kühlschrank.",
+   "hinweis": "в холоди́льнике – Präpositiv, denn wo?"
+  },
+  {
+   "id": "lozhka",
+   "ru": "ло́жка",
+   "de": "der Kochlöffel",
+   "genus": "f",
+   "satz": "Меша́йте ка́шу ло́жкой.",
+   "satz_de": "Rühren Sie den Brei mit dem Löffel.",
+   "hinweis": "ло́жкой – Instrumental, denn womit?"
+  },
+  {
+   "id": "korobka",
+   "ru": "коро́бка",
+   "de": "die Kiste (Karton)",
+   "genus": "f",
+   "satz": "Ко́шки лю́бят коро́бки.",
+   "satz_de": "Katzen lieben Kartons.",
+   "hinweis": "коро́бки – Akkusativ Mehrzahl, denn was?"
+  },
+  {
+   "id": "odeyalo",
+   "ru": "одея́ло",
+   "de": "die Decke (zum Zudecken)",
+   "genus": "n",
+   "satz": "Му́рка лежи́т на одея́ле.",
+   "satz_de": "Murka liegt auf der Decke.",
+   "hinweis": "на одея́ле – Präpositiv, denn wo?"
+  },
+  {
+   "id": "bint",
+   "ru": "бинт",
+   "de": "der Verband",
+   "genus": "m",
+   "satz": "У Му́рки на ла́пе бинт.",
+   "satz_de": "Murka hat einen Verband an der Pfote.",
+   "hinweis": "у Му́рки – Genitiv; на ла́пе – Präpositiv, denn wo?"
+  },
+  {
+   "id": "shprits",
+   "ru": "лека́рство",
+   "de": "die Medizin",
+   "genus": "n",
+   "satz": "Му́рке даю́т лека́рство.",
+   "satz_de": "Murka bekommt Medizin.",
+   "hinweis": "Му́рке – Dativ, denn wem? лека́рство – Akkusativ, denn was?"
+  },
+  {
+   "id": "aptechka",
+   "ru": "апте́чка",
+   "de": "der Verbandskasten",
+   "genus": "f",
+   "satz": "Бинт лежи́т в апте́чке.",
+   "satz_de": "Der Verband liegt im Verbandskasten.",
+   "hinweis": "в апте́чке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "perenoska",
+   "ru": "перено́ска",
+   "de": "die Transportbox",
+   "genus": "f",
+   "satz": "Кота́ несу́т в перено́ске.",
+   "satz_de": "Den Kater trägt man in der Box.",
+   "hinweis": "в перено́ске – Präpositiv, denn wo?"
+  },
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die Lampe",
+   "genus": "f",
+   "satz": "Ла́мпа гре́ет Му́рку.",
+   "satz_de": "Die Lampe wärmt Murka.",
+   "hinweis": "Му́рку – Akkusativ, denn wen?"
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чки с имена́ми",
+   "de": "die Namensschilder",
+   "genus": "pl",
+   "satz": "На табли́чках имена́ кото́в.",
+   "satz_de": "Auf den Schildern stehen die Katzennamen.",
+   "hinweis": "на табли́чках – Präpositiv; кото́в – Genitiv Mehrzahl, denn wessen Namen?"
+  },
+  {
+   "id": "shkaf",
+   "ru": "шкаф",
+   "de": "der Schrank",
+   "genus": "m",
+   "satz": "Чёрный кот на шкафу́.",
+   "satz_de": "Der schwarze Kater ist auf dem Schrank.",
+   "hinweis": "на шкафу́ – Sonderform -у́ beim Ort."
+  },
+  {
+   "id": "podushka",
+   "ru": "поду́шка",
+   "de": "das Kissen",
+   "genus": "f",
+   "satz": "Поду́шка мя́гкая.",
+   "satz_de": "Das Kissen ist weich.",
+   "hinweis": "weiblich: мя́гкая."
+  },
+  {
+   "id": "lezhanka",
+   "ru": "лежа́нка",
+   "de": "das Körbchen (Schlafplatz)",
+   "genus": "f",
+   "satz": "Э́та лежа́нка свобо́дна.",
+   "satz_de": "Dieses Körbchen ist frei.",
+   "hinweis": "свобо́дна – Kurzform, weiblich."
+  },
+  {
+   "id": "kovyor",
+   "ru": "ковёр",
+   "de": "der Teppich",
+   "genus": "m",
+   "satz": "Ры́жик сиди́т на ковре́.",
+   "satz_de": "Ryschik sitzt auf dem Teppich.",
+   "hinweis": "на ковре́ – Präpositiv, denn wo? Das ё fällt aus."
+  },
+  {
+   "id": "myshka",
+   "ru": "игру́шечная мышь",
+   "de": "die Spielmaus",
+   "genus": "f",
+   "satz": "Коты́ игра́ют с мы́шью.",
+   "satz_de": "Die Katzen spielen mit der Maus.",
+   "hinweis": "с мы́шью – Instrumental, denn с (mit)."
+  },
+  {
+   "id": "klubok",
+   "ru": "клубо́к",
+   "de": "das Wollknäuel",
+   "genus": "m",
+   "satz": "Кот игра́ет с клубко́м.",
+   "satz_de": "Der Kater spielt mit dem Knäuel.",
+   "hinweis": "с клубко́м – Instrumental; das о fällt aus."
+  },
+  {
+   "id": "voda",
+   "ru": "вода́",
+   "de": "das Wasser",
+   "genus": "f",
+   "satz": "Коты́ пьют во́ду.",
+   "satz_de": "Die Katzen trinken Wasser.",
+   "hinweis": "во́ду – Akkusativ, denn was? Die Betonung wandert nach vorn."
+  },
+  {
+   "id": "stul",
+   "ru": "стул",
+   "de": "der Stuhl",
+   "genus": "m",
+   "satz": "Пушо́к лежи́т на сту́ле.",
+   "satz_de": "Puschok liegt auf dem Stuhl.",
+   "hinweis": "на сту́ле – Präpositiv, denn wo?"
+  },
+  {
+   "id": "vyveska",
+   "ru": "вы́веска",
+   "de": "das Schild",
+   "genus": "f",
+   "satz": "На вы́веске напи́сано «Ко́шкин дом».",
+   "satz_de": "Auf dem Schild steht „Katzenhaus“.",
+   "hinweis": "на вы́веске – Präpositiv, denn wo?"
+  },
+  {
+   "id": "plakat",
+   "ru": "распоря́док дня",
+   "de": "der Tagesplan",
+   "genus": "m",
+   "satz": "Распоря́док дня виси́т на стене́.",
+   "satz_de": "Der Tagesplan hängt an der Wand.",
+   "hinweis": "дня – Genitiv von день."
+  },
+  {
+   "id": "kalendar",
+   "ru": "плака́т",
+   "de": "das Plakat",
+   "genus": "m",
+   "satz": "Плака́т о Дне эрмита́жного кота́.",
+   "satz_de": "Ein Plakat zum Tag der Eremitage-Katze.",
+   "hinweis": "о Дне – Präpositiv, denn о (über): день → о дне."
+  },
+  {
+   "id": "stolik",
+   "ru": "сто́лик",
+   "de": "das Tischchen",
+   "genus": "m",
+   "satz": "На сто́лике анке́та.",
+   "satz_de": "Auf dem Tischchen liegt der Fragebogen.",
+   "hinweis": "на сто́лике – Präpositiv, denn wo?"
+  },
+  {
+   "id": "kopilka",
+   "ru": "копи́лка",
+   "de": "die Spendendose",
+   "genus": "f",
+   "satz": "Положи́те де́ньги в копи́лку.",
+   "satz_de": "Legen Sie Geld in die Dose.",
+   "hinweis": "в копи́лку – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "anketa",
+   "ru": "анке́та",
+   "de": "der Fragebogen",
+   "genus": "f",
+   "satz": "Запо́лните анке́ту.",
+   "satz_de": "Füllen Sie den Fragebogen aus.",
+   "hinweis": "анке́ту – Akkusativ, denn was?"
+  },
+  {
+   "id": "ruchka",
+   "ru": "ру́чка",
+   "de": "der Kugelschreiber",
+   "genus": "f",
+   "satz": "Да́йте мне ру́чку.",
+   "satz_de": "Geben Sie mir einen Stift.",
+   "hinweis": "мне – Dativ (wem?), ру́чку – Akkusativ (was?)."
+  },
+  {
+   "id": "foto",
+   "ru": "фотогра́фия",
+   "de": "das Foto",
+   "genus": "f",
+   "satz": "На фотогра́фии Эрмита́ж.",
+   "satz_de": "Auf dem Foto ist die Eremitage.",
+   "hinweis": "на фотогра́фии – Präpositiv, denn wo? Wörter auf -ия enden auf -ии."
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "satz": "Часы́ пока́зывают вре́мя.",
+   "satz_de": "Die Uhr zeigt die Zeit.",
+   "hinweis": "часы́ gibt es so nur in der Mehrzahl."
+  },
+  {
+   "id": "shvabra",
+   "ru": "шва́бра",
+   "de": "der Wischmopp",
+   "genus": "f",
+   "satz": "Пол мо́ют шва́брой.",
+   "satz_de": "Den Boden wischt man mit dem Mopp.",
+   "hinweis": "шва́брой – Instrumental, denn womit?"
+  },
+  {
+   "id": "lotok",
+   "ru": "лото́к",
+   "de": "das Katzenklo",
+   "genus": "m",
+   "satz": "Лото́к убира́ют ка́ждый день.",
+   "satz_de": "Das Katzenklo macht man jeden Tag sauber.",
+   "hinweis": "ка́ждый день – Akkusativ der Zeit."
+  },
+  {
+   "id": "pesok",
+   "ru": "песо́к",
+   "de": "der Sand (Streu)",
+   "genus": "m",
+   "satz": "В лотке́ песо́к.",
+   "satz_de": "Im Katzenklo ist Sand.",
+   "hinweis": "в лотке́ – Präpositiv; das о fällt aus."
+  },
+  {
+   "id": "volontyorka",
+   "ru": "волонтёрка",
+   "de": "die Helferin",
+   "genus": "f",
+   "satz": "Волонтёрка Гали́на ко́рмит кото́в.",
+   "satz_de": "Die Helferin Galina füttert die Katzen.",
+   "hinweis": "кото́в – Akkusativ, denn wen? Belebt wie Genitiv."
+  },
+  {
+   "id": "volontyor",
+   "ru": "волонтёр",
+   "de": "der Helfer",
+   "genus": "m",
+   "satz": "Волонтёр Дени́с мо́ет ми́ски.",
+   "satz_de": "Der Helfer Denis wäscht die Näpfe.",
+   "hinweis": "ми́ски – Akkusativ Mehrzahl, denn was?"
+  }
+ ],
+ "raum": {
+  "start": {
+   "x": 3.5,
+   "z": -0.45,
+   "dreh": 0.0,
+   "neig": -0.24
+  },
+  "orte": [
+   {
+    "x": 3.5,
+    "z": -0.45,
+    "dreh": 0.0,
+    "neig": -0.24,
+    "ru": "Весь подва́л",
+    "de": "ganzer Keller"
+   },
+   {
+    "x": 1.7,
+    "z": -3.6,
+    "dreh": 0.15,
+    "neig": -0.2,
+    "ru": "Ку́хня",
+    "de": "Futterküche"
+   },
+   {
+    "x": 2.0,
+    "z": -2.6,
+    "dreh": 1.5707963267948966,
+    "neig": -0.2,
+    "ru": "Ми́ски",
+    "de": "Napfregal"
+   },
+   {
+    "x": 4.6,
+    "z": -3.6,
+    "dreh": -0.05,
+    "neig": -0.25,
+    "ru": "Тёплая труба́",
+    "de": "Rohr und Kissen"
+   },
+   {
+    "x": 5.7,
+    "z": -3.7,
+    "dreh": -0.45,
+    "neig": -0.3,
+    "ru": "Для больны́х",
+    "de": "Krankenecke"
+   },
+   {
+    "x": 5.2,
+    "z": -2.2,
+    "dreh": -1.4707963267948965,
+    "neig": -0.25,
+    "ru": "Шкаф и стул",
+    "de": "Schrank und Stuhl"
+   }
+  ],
+  "helligkeit": 1.5,
+  "figuren": {
+   "galina": {
+    "name": "Гали́на",
+    "wort": "volontyorka",
+    "stimme": "weiblich",
+    "frau": true,
+    "tuch": "#b23a34",
+    "latz": "#d8c9a8",
+    "haar": "#b9b2a8",
+    "oben": "#3f6b5a",
+    "hose": "#4a4a58",
+    "x": 3.0,
+    "z": -5.05,
+    "ry": 0.15
+   },
+   "denis": {
+    "name": "Дени́с",
+    "wort": "volontyor",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#b0674a",
+    "muetze": "#2f4f6f",
+    "hose": "#3a4a5f",
+    "x": 7.45,
+    "z": -0.45,
+    "ry": -2.3
+   },
+   "olga": {
+    "name": "О́льга",
+    "stimme": "weiblich",
+    "frau": true,
+    "haube": "#6b3a22",
+    "halstuch": "#e0b040",
+    "haar": "#6b3a22",
+    "oben": "#4f6f8f",
+    "hose": "#3a3a48",
+    "x": 1.2,
+    "z": -2.0,
+    "ry": -1.4,
+    "weg": true
+   }
+  },
+  "ansicht": {
+   "ruchka": {
+    "x": 1.4,
+    "z": -1.35,
+    "auf": {
+     "x": 0.49,
+     "y": 0.73,
+     "z": -1.02
+    }
+   }
+  },
+  "hindernisse": [
+   [
+    2.6,
+    -5.4,
+    3.4,
+    -4.65
+   ],
+   [
+    7.0,
+    -0.9,
+    7.9,
+    -0.1
+   ]
+  ]
+ },
+ "geschichten": [
+  {
+   "id": "den",
+   "ru": "Оди́н день в подва́ле",
+   "de": "Ein Tag im Keller",
+   "zeichen": "🕙",
+   "thema": "Uhrzeiten und Tageslauf",
+   "szenen": [
+    {
+     "ru": "Под Зи́мним дворцо́м живу́т ко́шки.",
+     "de": "Unter dem Winterpalast leben Katzen.",
+     "ort": {
+      "x": 3.6,
+      "z": -2.6,
+      "auf": {
+       "x": 4.3,
+       "y": 1.6,
+       "z": -5.9
+      }
+     }
+    },
+    {
+     "ru": "Их приме́рно от пяти́десяти до семи́десяти.",
+     "de": "Es sind ungefähr fünfzig bis siebzig.",
+     "ort": {
+      "x": 3.6,
+      "z": -0.6,
+      "auf": {
+       "x": 3.6,
+       "y": 0.7,
+       "z": -4.0
+      }
+     }
+    },
+    {
+     "ru": "В де́сять часо́в ко́шки уже́ ждут за́втрак.",
+     "de": "Um zehn Uhr warten die Katzen schon auf das Frühstück.",
+     "ort": {
+      "x": 1.9,
+      "z": -3.6,
+      "auf": {
+       "x": 1.2,
+       "y": -0.05,
+       "z": -4.82
+      }
+     }
+    },
+    {
+     "ru": "Волонтёры прино́сят корм и чи́стую во́ду.",
+     "de": "Die Helfer bringen Futter und frisches Wasser.",
+     "ort": {
+      "x": 2.5,
+      "z": -1.9,
+      "auf": {
+       "x": 2.25,
+       "y": -0.3,
+       "z": -3.3
+      }
+     }
+    },
+    {
+     "ru": "По́сле за́втрака коты́ отдыха́ют.",
+     "de": "Nach dem Frühstück ruhen die Katzen.",
+     "ort": {
+      "x": 4.5,
+      "z": -3.95,
+      "auf": {
+       "x": 4.85,
+       "y": -0.25,
+       "z": -5.27
+      }
+     }
+    },
+    {
+     "ru": "Одни́ спят на поду́шках, други́е лежа́т на тёплых тру́бах.",
+     "de": "Die einen schlafen auf Kissen, andere liegen auf warmen Rohren.",
+     "ort": {
+      "x": 4.3,
+      "z": -4.2,
+      "auf": {
+       "x": 4.45,
+       "y": 0.7,
+       "z": -5.74
+      }
+     }
+    },
+    {
+     "ru": "Пото́м быва́ет небольшо́й переку́с.",
+     "de": "Dann gibt es einen kleinen Imbiss.",
+     "ort": {
+      "x": 2.5,
+      "z": -1.9,
+      "auf": {
+       "x": 2.25,
+       "y": -0.3,
+       "z": -3.3
+      }
+     }
+    },
+    {
+     "ru": "Приме́рно в шесть часо́в ве́чера — у́жин.",
+     "de": "Gegen sechs Uhr abends gibt es Abendessen.",
+     "ort": {
+      "x": 1.9,
+      "z": -1.6,
+      "auf": {
+       "x": 0.0,
+       "y": 1.35,
+       "z": -1.5
+      }
+     }
+    },
+    {
+     "ru": "Иногда́ помо́щники остаю́тся до восьми́.",
+     "de": "Manchmal bleiben die Helfer bis acht.",
+     "ort": {
+      "x": 1.9,
+      "z": -1.6,
+      "auf": {
+       "x": 0.0,
+       "y": 1.35,
+       "z": -1.5
+      }
+     }
+    },
+    {
+     "ru": "По среда́м прихо́дит врач.",
+     "de": "Mittwochs kommt der Tierarzt.",
+     "ort": {
+      "x": 6.25,
+      "z": -4.05,
+      "auf": {
+       "x": 6.8,
+       "y": 0.55,
+       "z": -5.3
+      }
+     }
+    },
+    {
+     "ru": "Тогда́ не́которые ко́шки пря́чутся!",
+     "de": "Dann verstecken sich manche Katzen!",
+     "ort": {
+      "x": 6.15,
+      "z": -2.3,
+      "auf": {
+       "x": 7.66,
+       "y": 0.95,
+       "z": -2.35
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Где живу́т ко́шки?",
+     "de": "Wo wohnen die Katzen?",
+     "richtig": {
+      "ru": "Под Зи́мним дворцо́м.",
+      "de": "Unter dem Winterpalast."
+     },
+     "falsch": [
+      {
+       "ru": "На кры́ше дворца́.",
+       "de": "Auf dem Dach des Palastes.",
+       "hinweis": "под – unter. Lies den ersten Satz."
+      },
+      {
+       "ru": "В зоопа́рке.",
+       "de": "Im Zoo.",
+       "hinweis": "Sie leben beim Museum selbst."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ за́втрак?",
+     "de": "Wann ist Frühstück?",
+     "richtig": {
+      "ru": "В де́сять часо́в.",
+      "de": "Um zehn Uhr."
+     },
+     "falsch": [
+      {
+       "ru": "В шесть часо́в.",
+       "de": "Um sechs Uhr.",
+       "hinweis": "Um diese Zeit gibt es abends etwas."
+      },
+      {
+       "ru": "В во́семь часо́в.",
+       "de": "Um acht Uhr.",
+       "hinweis": "Die Acht kommt erst beim Abend vor."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ прихо́дит врач?",
+     "de": "Wann kommt der Tierarzt?",
+     "richtig": {
+      "ru": "По среда́м.",
+      "de": "Mittwochs."
+     },
+     "falsch": [
+      {
+       "ru": "По суббо́там.",
+       "de": "Samstags.",
+       "hinweis": "Ein anderer Wochentag steht im Text."
+      },
+      {
+       "ru": "Ка́ждый ве́чер.",
+       "de": "Jeden Abend.",
+       "hinweis": "Er kommt nur an einem Tag der Woche."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лают не́которые ко́шки, когда́ прихо́дит врач?",
+     "de": "Was tun manche Katzen, wenn der Arzt kommt?",
+     "richtig": {
+      "ru": "Они́ пря́чутся.",
+      "de": "Sie verstecken sich."
+     },
+     "falsch": [
+      {
+       "ru": "Они́ пою́т.",
+       "de": "Sie singen.",
+       "hinweis": "Lies den letzten Satz."
+      },
+      {
+       "ru": "Они́ прино́сят ми́ски.",
+       "de": "Sie bringen die Näpfe.",
+       "hinweis": "Näpfe bringen die Menschen."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    3,
+    5,
+    7,
+    8,
+    10
+   ]
+  },
+  {
+   "id": "korm",
+   "ru": "Гото́вим еду́",
+   "de": "Futter zubereiten",
+   "zeichen": "🍲",
+   "thema": "Кому́ что? Dativ",
+   "szenen": [
+    {
+     "ru": "В подва́ле есть настоя́щая ко́шачья ку́хня.",
+     "de": "Im Keller gibt es eine richtige Katzenküche.",
+     "ort": {
+      "x": 2.0,
+      "z": -2.9,
+      "auf": {
+       "x": 1.9,
+       "y": 0.9,
+       "z": -5.4
+      }
+     }
+    },
+    {
+     "ru": "Гали́на ва́рит ка́шу в большо́й кастрю́ле.",
+     "de": "Galina kocht Brei in einem großen Topf.",
+     "ort": {
+      "x": 2.0,
+      "z": -2.9,
+      "auf": {
+       "x": 1.9,
+       "y": 0.9,
+       "z": -5.4
+      }
+     },
+     "figuren": {
+      "galina": {
+       "x": 1.1,
+       "z": -4.9,
+       "ry": -0.4
+      }
+     }
+    },
+    {
+     "ru": "Дени́с, доста́нь, пожа́луйста, ры́бу!",
+     "de": "Denis, hol bitte den Fisch heraus!",
+     "ort": {
+      "x": 2.0,
+      "z": -2.9,
+      "auf": {
+       "x": 1.9,
+       "y": 0.9,
+       "z": -5.4
+      }
+     },
+     "wer": "galina",
+     "figuren": {
+      "galina": {
+       "x": 1.1,
+       "z": -4.7,
+       "ry": 0.5
+      },
+      "denis": {
+       "x": 2.9,
+       "z": -4.6,
+       "ry": -0.3
+      }
+     }
+    },
+    {
+     "ru": "Сейча́с. Она́ в холоди́льнике.",
+     "de": "Sofort. Er ist im Kühlschrank.",
+     "ort": {
+      "x": 2.0,
+      "z": -2.9,
+      "auf": {
+       "x": 1.9,
+       "y": 0.9,
+       "z": -5.4
+      }
+     },
+     "wer": "denis"
+    },
+    {
+     "ru": "Ры́жику мы даём ры́бу.",
+     "de": "Ryschik geben wir Fisch.",
+     "ort": {
+      "x": 3.05,
+      "z": -0.65,
+      "auf": {
+       "x": 2.82,
+       "y": 0.0,
+       "z": -2.0
+      }
+     },
+     "wer": "galina"
+    },
+    {
+     "ru": "А Снежку́?",
+     "de": "Und Sneschok?",
+     "ort": {
+      "x": 6.3,
+      "z": -4.15,
+      "auf": {
+       "x": 7.72,
+       "y": 0.8,
+       "z": -4.37
+      }
+     },
+     "wer": "denis"
+    },
+    {
+     "ru": "Снежку́ — ку́рицу. Ры́бу он не ест.",
+     "de": "Sneschok Huhn. Fisch frisst er nicht.",
+     "ort": {
+      "x": 6.3,
+      "z": -4.15,
+      "auf": {
+       "x": 7.72,
+       "y": 0.8,
+       "z": -4.37
+      }
+     },
+     "wer": "galina"
+    },
+    {
+     "ru": "А что лю́бит Баро́н?",
+     "de": "Und was mag Baron?",
+     "ort": {
+      "x": 1.9,
+      "z": -3.6,
+      "auf": {
+       "x": 1.2,
+       "y": -0.05,
+       "z": -4.82
+      }
+     },
+     "wer": "denis",
+     "figuren": {
+      "galina": {
+       "x": 3.9,
+       "z": -2.0,
+       "ry": -1.0
+      },
+      "denis": {
+       "x": 4.6,
+       "z": -1.4,
+       "ry": -1.0
+      }
+     }
+    },
+    {
+     "ru": "Баро́н лю́бит всё!",
+     "de": "Baron mag alles!",
+     "ort": {
+      "x": 1.9,
+      "z": -3.6,
+      "auf": {
+       "x": 1.2,
+       "y": -0.05,
+       "z": -4.82
+      }
+     },
+     "wer": "galina",
+     "figuren": {
+      "galina": {
+       "x": 3.9,
+       "z": -2.0,
+       "ry": -1.0
+      },
+      "denis": {
+       "x": 4.6,
+       "z": -1.4,
+       "ry": -1.0
+      }
+     }
+    },
+    {
+     "ru": "У ка́ждой ко́шки свой вкус.",
+     "de": "Jede Katze hat ihren eigenen Geschmack.",
+     "ort": {
+      "x": 2.5,
+      "z": -1.9,
+      "auf": {
+       "x": 2.25,
+       "y": -0.3,
+       "z": -3.3
+      }
+     }
+    },
+    {
+     "ru": "Поэ́тому тут мно́го ра́зных ми́сок.",
+     "de": "Deshalb gibt es hier viele verschiedene Näpfe.",
+     "ort": {
+      "x": 2.1,
+      "z": -3.2,
+      "auf": {
+       "x": 0.2,
+       "y": 0.9,
+       "z": -3.6
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что ва́рит Гали́на?",
+     "de": "Was kocht Galina?",
+     "richtig": {
+      "ru": "Она́ ва́рит ка́шу.",
+      "de": "Sie kocht Brei."
+     },
+     "falsch": [
+      {
+       "ru": "Она́ ва́рит суп для Дени́са.",
+       "de": "Sie kocht Suppe für Denis.",
+       "hinweis": "Gekocht wird für die Katzen. Lies den zweiten Satz."
+      },
+      {
+       "ru": "Она́ ва́рит ко́фе.",
+       "de": "Sie kocht Kaffee.",
+       "hinweis": "Von Kaffee ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Где ры́ба?",
+     "de": "Wo ist der Fisch?",
+     "richtig": {
+      "ru": "В холоди́льнике.",
+      "de": "Im Kühlschrank."
+     },
+     "falsch": [
+      {
+       "ru": "В кастрю́ле.",
+       "de": "Im Topf.",
+       "hinweis": "Im Topf ist etwas anderes."
+      },
+      {
+       "ru": "Под столо́м.",
+       "de": "Unter dem Tisch.",
+       "hinweis": "Denis sagt, wo er ist."
+      }
+     ]
+    },
+    {
+     "ru": "Кто не ест ры́бу?",
+     "de": "Wer frisst keinen Fisch?",
+     "richtig": {
+      "ru": "Снежо́к.",
+      "de": "Sneschok."
+     },
+     "falsch": [
+      {
+       "ru": "Ры́жик.",
+       "de": "Ryschik.",
+       "hinweis": "Ihm gibt man gerade Fisch."
+      },
+      {
+       "ru": "Баро́н.",
+       "de": "Baron.",
+       "hinweis": "Er mag alles."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ там мно́го ра́зных ми́сок?",
+     "de": "Warum gibt es so viele verschiedene Näpfe?",
+     "richtig": {
+      "ru": "У ка́ждой ко́шки свой вкус.",
+      "de": "Jede Katze hat ihren eigenen Geschmack."
+     },
+     "falsch": [
+      {
+       "ru": "Ми́ски о́чень дешёвые.",
+       "de": "Näpfe sind sehr billig.",
+       "hinweis": "Vom Preis steht nichts da."
+      },
+      {
+       "ru": "Гали́на их собира́ет.",
+       "de": "Galina sammelt sie.",
+       "hinweis": "Sie sind zum Fressen da."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    3,
+    5,
+    7,
+    9
+   ]
+  },
+  {
+   "id": "istoriya",
+   "ru": "Пётр, Елизаве́та, Екатери́на и коты́",
+   "de": "Peter, Elisabeth, Katharina und die Katzen",
+   "zeichen": "👑",
+   "thema": "Geschichte: Vergangenheit",
+   "szenen": [
+    {
+     "ru": "Коты́ живу́т во дворце́ о́чень давно́.",
+     "de": "Katzen leben schon sehr lange im Palast.",
+     "ort": {
+      "x": 3.6,
+      "z": -2.6,
+      "auf": {
+       "x": 4.3,
+       "y": 1.6,
+       "z": -5.9
+      }
+     }
+    },
+    {
+     "ru": "По леге́нде, Пётр Пе́рвый привёз кота́ из Голла́ндии.",
+     "de": "Der Legende nach brachte Peter der Erste einen Kater aus Holland mit.",
+     "ort": {
+      "x": 3.05,
+      "z": -0.65,
+      "auf": {
+       "x": 2.82,
+       "y": 0.0,
+       "z": -2.0
+      }
+     }
+    },
+    {
+     "ru": "Пото́м пра́вила его́ дочь Елизаве́та.",
+     "de": "Später regierte seine Tochter Elisabeth.",
+     "ort": {
+      "x": 6.0,
+      "z": -2.45,
+      "auf": {
+       "x": 6.55,
+       "y": 0.2,
+       "z": -1.27
+      }
+     }
+    },
+    {
+     "ru": "Во дворце́ бы́ло мно́го мыше́й и крыс.",
+     "de": "Im Palast gab es viele Mäuse und Ratten.",
+     "ort": {
+      "x": 3.6,
+      "z": -0.9,
+      "auf": {
+       "x": 3.4,
+       "y": 0.0,
+       "z": -1.62
+      }
+     }
+    },
+    {
+     "ru": "В ты́сяча семьсо́т со́рок пя́том году́ Елизаве́та веле́ла привезти́ кото́в из Каза́ни.",
+     "de": "1745 ließ Elisabeth Katzen aus Kasan holen.",
+     "ort": {
+      "x": 6.15,
+      "z": -2.3,
+      "auf": {
+       "x": 7.66,
+       "y": 0.95,
+       "z": -2.35
+      }
+     }
+    },
+    {
+     "ru": "Каза́нские коты́ хорошо́ лови́ли мыше́й.",
+     "de": "Die Kater aus Kasan fingen gut Mäuse.",
+     "ort": {
+      "x": 2.5,
+      "z": -1.9,
+      "auf": {
+       "x": 2.25,
+       "y": -0.3,
+       "z": -3.3
+      }
+     }
+    },
+    {
+     "ru": "При Екатери́не Второ́й бы́ли ра́зные коты́.",
+     "de": "Unter Katharina der Zweiten gab es verschiedene Katzen.",
+     "ort": {
+      "x": 4.5,
+      "z": -3.95,
+      "auf": {
+       "x": 4.85,
+       "y": -0.25,
+       "z": -5.27
+      }
+     }
+    },
+    {
+     "ru": "Ко́мнатные коты́ жи́ли в поко́ях.",
+     "de": "Die Zimmerkatzen lebten in den Gemächern.",
+     "ort": {
+      "x": 4.5,
+      "z": -3.95,
+      "auf": {
+       "x": 4.85,
+       "y": -0.25,
+       "z": -5.27
+      }
+     }
+    },
+    {
+     "ru": "А придво́рные коты́ охо́тились в подва́лах.",
+     "de": "Und die Hofkatzen jagten in den Kellern.",
+     "ort": {
+      "x": 6.15,
+      "z": -2.3,
+      "auf": {
+       "x": 7.66,
+       "y": 0.95,
+       "z": -2.35
+      }
+     }
+    },
+    {
+     "ru": "Сего́дня коты́ бо́льше не охо́тятся — они́ отдыха́ют.",
+     "de": "Heute jagen die Katzen nicht mehr – sie ruhen.",
+     "ort": {
+      "x": 6.0,
+      "z": -2.45,
+      "auf": {
+       "x": 6.55,
+       "y": 0.2,
+       "z": -1.27
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Отку́да, по леге́нде, был кот Петра́?",
+     "de": "Woher stammte der Legende nach Peters Kater?",
+     "richtig": {
+      "ru": "Из Голла́ндии.",
+      "de": "Aus Holland."
+     },
+     "falsch": [
+      {
+       "ru": "Из Каза́ни.",
+       "de": "Aus Kasan.",
+       "hinweis": "Von dort kamen später andere Katzen."
+      },
+      {
+       "ru": "Из Москвы́.",
+       "de": "Aus Moskau.",
+       "hinweis": "Lies den zweiten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Кто веле́л привезти́ кото́в из Каза́ни?",
+     "de": "Wer ließ Katzen aus Kasan holen?",
+     "richtig": {
+      "ru": "Елизаве́та.",
+      "de": "Elisabeth."
+     },
+     "falsch": [
+      {
+       "ru": "Екатери́на Втора́я.",
+       "de": "Katharina die Zweite.",
+       "hinweis": "Unter ihr gab es schon zwei Sorten Katzen. Den Befehl gab jemand vor ihr."
+      },
+      {
+       "ru": "Гали́на.",
+       "de": "Galina.",
+       "hinweis": "Galina arbeitet heute im Keller."
+      }
+     ]
+    },
+    {
+     "ru": "Где охо́тились придво́рные коты́?",
+     "de": "Wo jagten die Hofkatzen?",
+     "richtig": {
+      "ru": "В подва́лах.",
+      "de": "In den Kellern."
+     },
+     "falsch": [
+      {
+       "ru": "В поко́ях.",
+       "de": "In den Gemächern.",
+       "hinweis": "Dort lebten die Zimmerkatzen."
+      },
+      {
+       "ru": "В саду́.",
+       "de": "Im Garten.",
+       "hinweis": "Vom Garten ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лают коты́ сего́дня?",
+     "de": "Was tun die Katzen heute?",
+     "richtig": {
+      "ru": "Они́ отдыха́ют.",
+      "de": "Sie ruhen."
+     },
+     "falsch": [
+      {
+       "ru": "Они́ охо́тятся весь день.",
+       "de": "Sie jagen den ganzen Tag.",
+       "hinweis": "Der letzte Satz sagt das Gegenteil."
+      },
+      {
+       "ru": "Они́ е́здят в Голла́ндию.",
+       "de": "Sie fahren nach Holland.",
+       "hinweis": "Sie bleiben in Petersburg."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    3,
+    5,
+    7,
+    10
+   ]
+  },
+  {
+   "id": "blokada",
+   "ru": "Блока́да и коты́ из Яросла́вля",
+   "de": "Die Blockade und die Katzen aus Jaroslawl",
+   "zeichen": "🚂",
+   "thema": "Eine Überlieferung",
+   "szenen": [
+    {
+     "ru": "Во вре́мя войны́ го́род был в блока́де.",
+     "de": "Während des Krieges war die Stadt belagert.",
+     "ort": {
+      "x": 3.6,
+      "z": -0.7,
+      "auf": {
+       "x": 4.3,
+       "y": 1.5,
+       "z": -5.9
+      }
+     }
+    },
+    {
+     "ru": "Лю́ди голода́ли, и ко́шек почти́ не оста́лось.",
+     "de": "Die Menschen hungerten, und es blieben fast keine Katzen.",
+     "ort": {
+      "x": 4.62,
+      "z": -4.42,
+      "auf": {
+       "x": 4.85,
+       "y": -0.1,
+       "z": -5.27
+      }
+     }
+    },
+    {
+     "ru": "Пото́м в го́роде ста́ло о́чень мно́го крыс.",
+     "de": "Dann gab es in der Stadt sehr viele Ratten.",
+     "ort": {
+      "x": 3.6,
+      "z": -0.9,
+      "auf": {
+       "x": 3.4,
+       "y": 0.0,
+       "z": -1.62
+      }
+     }
+    },
+    {
+     "ru": "Кры́сы е́ли проду́кты и порти́ли ве́щи.",
+     "de": "Die Ratten fraßen Lebensmittel und verdarben Sachen.",
+     "ort": {
+      "x": 2.0,
+      "z": -2.9,
+      "auf": {
+       "x": 1.9,
+       "y": 0.9,
+       "z": -5.4
+      }
+     }
+    },
+    {
+     "ru": "Расска́зывают, что в ты́сяча девятьсо́т со́рок тре́тьем году́ привезли́ кото́в из Яросла́вля.",
+     "de": "Man erzählt, dass 1943 Katzen aus Jaroslawl gebracht wurden.",
+     "ort": {
+      "x": 3.05,
+      "z": -0.65,
+      "auf": {
+       "x": 2.82,
+       "y": 0.0,
+       "z": -2.0
+      }
+     },
+     "wer": "galina",
+     "figuren": {
+      "galina": {
+       "x": 2.0,
+       "z": -2.1,
+       "ry": 0.5
+      }
+     }
+    },
+    {
+     "ru": "Говоря́т, что э́то бы́ли четы́ре ваго́на ко́шек.",
+     "de": "Es heißt, es seien vier Waggons Katzen gewesen.",
+     "ort": {
+      "x": 2.45,
+      "z": -2.25,
+      "auf": {
+       "x": 1.8,
+       "y": -0.15,
+       "z": -3.3
+      }
+     }
+    },
+    {
+     "ru": "Но то́чное число́ мы не зна́ем: э́то преда́ние.",
+     "de": "Aber die genaue Zahl kennen wir nicht: Das ist Überlieferung.",
+     "ort": {
+      "x": 5.6,
+      "z": -4.05,
+      "auf": {
+       "x": 7.6,
+       "y": 1.28,
+       "z": -4.1
+      }
+     },
+     "wer": "galina",
+     "figuren": {
+      "galina": {
+       "x": 7.3,
+       "z": -3.62,
+       "ry": -1.85
+      }
+     }
+    },
+    {
+     "ru": "Пото́м привезли́ кото́в и из Сиби́ри.",
+     "de": "Später brachte man auch Katzen aus Sibirien.",
+     "ort": {
+      "x": 6.0,
+      "z": -2.45,
+      "auf": {
+       "x": 6.55,
+       "y": 0.2,
+       "z": -1.27
+      }
+     }
+    },
+    {
+     "ru": "На Ма́лой Садо́вой у́лице есть па́мятники коту́ и ко́шке.",
+     "de": "In der Malaja-Sadowaja-Straße stehen Denkmäler für einen Kater und eine Katze.",
+     "ort": {
+      "x": 1.9,
+      "z": -1.6,
+      "auf": {
+       "x": 0.0,
+       "y": 1.35,
+       "z": -1.5
+      }
+     }
+    },
+    {
+     "ru": "Их зову́т Елисе́й и Васили́са.",
+     "de": "Sie heißen Jelissej und Wassilissa.",
+     "ort": {
+      "x": 1.9,
+      "z": -1.6,
+      "auf": {
+       "x": 0.0,
+       "y": 1.35,
+       "z": -1.5
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Почему́ в го́роде ста́ло мно́го крыс?",
+     "de": "Warum gab es in der Stadt viele Ratten?",
+     "richtig": {
+      "ru": "Ко́шек почти́ не оста́лось.",
+      "de": "Es gab fast keine Katzen mehr."
+     },
+     "falsch": [
+      {
+       "ru": "Кры́сы прие́хали из Сиби́ри.",
+       "de": "Die Ratten kamen aus Sibirien.",
+       "hinweis": "Aus Sibirien kamen Katzen."
+      },
+      {
+       "ru": "Бы́ло мно́го еды́.",
+       "de": "Es gab viel zu essen.",
+       "hinweis": "Die Menschen hungerten."
+      }
+     ]
+    },
+    {
+     "ru": "Отку́да, по расска́зам, привезли́ кото́в в со́рок тре́тьем году́?",
+     "de": "Woher brachte man den Erzählungen nach 1943 Katzen?",
+     "richtig": {
+      "ru": "Из Яросла́вля.",
+      "de": "Aus Jaroslawl."
+     },
+     "falsch": [
+      {
+       "ru": "Из Голла́ндии.",
+       "de": "Aus Holland.",
+       "hinweis": "Holland gehört zu Peters Legende."
+      },
+      {
+       "ru": "Из Москвы́.",
+       "de": "Aus Moskau.",
+       "hinweis": "Lies den fünften Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Что мы зна́ем о числе́ ваго́нов?",
+     "de": "Was wissen wir über die Zahl der Waggons?",
+     "richtig": {
+      "ru": "Э́то преда́ние.",
+      "de": "Das ist Überlieferung."
+     },
+     "falsch": [
+      {
+       "ru": "Бы́ло то́чно де́сять ваго́нов.",
+       "de": "Es waren genau zehn Waggons.",
+       "hinweis": "Der Text nennt eine andere Zahl und zweifelt an ihr."
+      },
+      {
+       "ru": "Ваго́нов не́ было, коты́ шли пешко́м.",
+       "de": "Es gab keine Waggons, die Kater liefen zu Fuß.",
+       "hinweis": "Davon steht nichts im Text."
+      }
+     ]
+    },
+    {
+     "ru": "Кому́ поста́вили па́мятники?",
+     "de": "Wem sind die Denkmäler gewidmet?",
+     "richtig": {
+      "ru": "Коту́ и ко́шке.",
+      "de": "Einem Kater und einer Katze."
+     },
+     "falsch": [
+      {
+       "ru": "Кры́се.",
+       "de": "Einer Ratte.",
+       "hinweis": "Die Ratten waren die Plage."
+      },
+      {
+       "ru": "Волонтёрам.",
+       "de": "Den Helfern.",
+       "hinweis": "Lies den neunten Satz."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    2,
+    3,
+    5,
+    8
+   ]
+  },
+  {
+   "id": "vzyat",
+   "ru": "Взять ко́шку домо́й",
+   "de": "Eine Katze aufnehmen",
+   "zeichen": "🏠",
+   "thema": "Ein Gespräch mit Fragebogen",
+   "szenen": [
+    {
+     "ru": "О́льга хо́чет взять эрмита́жного кота́.",
+     "de": "Olga möchte eine Eremitage-Katze aufnehmen.",
+     "ort": {
+      "x": 1.9,
+      "z": -1.5,
+      "auf": {
+       "x": 0.3,
+       "y": 0.8,
+       "z": -1.2
+      }
+     },
+     "figuren": {
+      "olga": {
+       "x": 1.2,
+       "z": -0.6,
+       "ry": -2.2,
+       "weg": false
+      },
+      "galina": {
+       "x": 1.2,
+       "z": -1.9,
+       "ry": -1.2
+      }
+     }
+    },
+    {
+     "ru": "Здра́вствуйте! Мо́жно взять ко́шку домо́й?",
+     "de": "Guten Tag! Darf man eine Katze mit nach Hause nehmen?",
+     "ort": {
+      "x": 1.9,
+      "z": -1.5,
+      "auf": {
+       "x": 0.3,
+       "y": 0.8,
+       "z": -1.2
+      }
+     },
+     "wer": "olga"
+    },
+    {
+     "ru": "Мо́жно. Ско́лько вам лет?",
+     "de": "Ja. Wie alt sind Sie?",
+     "ort": {
+      "x": 1.9,
+      "z": -1.5,
+      "auf": {
+       "x": 0.3,
+       "y": 0.8,
+       "z": -1.2
+      }
+     },
+     "wer": "galina"
+    },
+    {
+     "ru": "Мне три́дцать лет.",
+     "de": "Ich bin dreißig.",
+     "ort": {
+      "x": 1.9,
+      "z": -1.5,
+      "auf": {
+       "x": 0.3,
+       "y": 0.8,
+       "z": -1.2
+      }
+     },
+     "wer": "olga"
+    },
+    {
+     "ru": "Хорошо́: нам нужны́ лю́ди ста́рше восемна́дцати.",
+     "de": "Gut: Wir brauchen Menschen über achtzehn.",
+     "ort": {
+      "x": 1.9,
+      "z": -1.5,
+      "auf": {
+       "x": 0.3,
+       "y": 0.8,
+       "z": -1.2
+      }
+     },
+     "wer": "galina"
+    },
+    {
+     "ru": "Запо́лните анке́ту, пото́м мы поговори́м.",
+     "de": "Füllen Sie den Fragebogen aus, dann reden wir.",
+     "ort": {
+      "x": 1.9,
+      "z": -1.5,
+      "auf": {
+       "x": 0.3,
+       "y": 0.8,
+       "z": -1.2
+      }
+     },
+     "wer": "galina"
+    },
+    {
+     "ru": "Мне нра́вится вот э́тот ры́жий.",
+     "de": "Mir gefällt dieser rote da.",
+     "ort": {
+      "x": 3.05,
+      "z": -0.65,
+      "auf": {
+       "x": 2.82,
+       "y": 0.0,
+       "z": -2.0
+      }
+     },
+     "wer": "olga",
+     "figuren": {
+      "olga": {
+       "x": 2.0,
+       "z": -1.7,
+       "ry": 1.6,
+       "weg": false
+      },
+      "galina": {
+       "x": 3.7,
+       "z": -2.3,
+       "ry": -1.4
+      }
+     }
+    },
+    {
+     "ru": "Э́то Ры́жик. У него́ есть па́спорт и чип.",
+     "de": "Das ist Ryschik. Er hat einen Pass und einen Chip.",
+     "ort": {
+      "x": 3.05,
+      "z": -0.65,
+      "auf": {
+       "x": 2.82,
+       "y": 0.0,
+       "z": -2.0
+      }
+     },
+     "wer": "galina"
+    },
+    {
+     "ru": "Пото́м пришли́те нам фотогра́фии из до́ма.",
+     "de": "Schicken Sie uns später Fotos von zu Hause.",
+     "ort": {
+      "x": 3.05,
+      "z": -0.65,
+      "auf": {
+       "x": 2.82,
+       "y": 0.0,
+       "z": -2.0
+      }
+     },
+     "wer": "galina"
+    },
+    {
+     "ru": "Обяза́тельно! Спаси́бо!",
+     "de": "Unbedingt! Danke!",
+     "ort": {
+      "x": 3.05,
+      "z": -0.65,
+      "auf": {
+       "x": 2.82,
+       "y": 0.0,
+       "z": -2.0
+      }
+     },
+     "wer": "olga"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кого́ хо́чет взять О́льга?",
+     "de": "Wen möchte Olga aufnehmen?",
+     "richtig": {
+      "ru": "Ры́жика.",
+      "de": "Ryschik."
+     },
+     "falsch": [
+      {
+       "ru": "Снежка́.",
+       "de": "Sneschok.",
+       "hinweis": "Ihr gefällt der rote."
+      },
+      {
+       "ru": "Дени́са.",
+       "de": "Denis.",
+       "hinweis": "Sie sucht eine Katze."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько О́льге лет?",
+     "de": "Wie alt ist Olga?",
+     "richtig": {
+      "ru": "Ей три́дцать лет.",
+      "de": "Sie ist dreißig."
+     },
+     "falsch": [
+      {
+       "ru": "Ей восемна́дцать лет.",
+       "de": "Sie ist achtzehn.",
+       "hinweis": "Achtzehn ist das Mindestalter."
+      },
+      {
+       "ru": "Ей во́семь лет.",
+       "de": "Sie ist acht.",
+       "hinweis": "Lies den vierten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Что ну́жно запо́лнить?",
+     "de": "Was muss man ausfüllen?",
+     "richtig": {
+      "ru": "Анке́ту.",
+      "de": "Den Fragebogen."
+     },
+     "falsch": [
+      {
+       "ru": "Па́спорт кота́.",
+       "de": "Den Pass des Katers.",
+       "hinweis": "Den Pass hat der Kater schon."
+      },
+      {
+       "ru": "Ми́ску.",
+       "de": "Den Napf.",
+       "hinweis": "запо́лнить steht hier für ein Blatt Papier."
+      }
+     ]
+    },
+    {
+     "ru": "Что О́льга пришлёт из до́ма?",
+     "de": "Was wird Olga von zu Hause schicken?",
+     "richtig": {
+      "ru": "Фотогра́фии.",
+      "de": "Fotos."
+     },
+     "falsch": [
+      {
+       "ru": "Ры́бу.",
+       "de": "Fisch.",
+       "hinweis": "Galina bittet um etwas zum Ansehen."
+      },
+      {
+       "ru": "Де́ньги.",
+       "de": "Geld.",
+       "hinweis": "Von Geld ist hier nicht die Rede."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    3,
+    6,
+    7,
+    9
+   ]
+  },
+  {
+   "id": "den_kota",
+   "ru": "День эрмита́жного кота́",
+   "de": "Der Tag der Eremitage-Katze",
+   "zeichen": "🎉",
+   "thema": "Ein Fest im Frühling",
+   "szenen": [
+    {
+     "ru": "Ка́ждую весну́ в Эрмита́же есть осо́бый пра́здник.",
+     "de": "Jeden Frühling gibt es in der Eremitage ein besonderes Fest.",
+     "ort": {
+      "x": 1.9,
+      "z": -1.6,
+      "auf": {
+       "x": 0.0,
+       "y": 1.35,
+       "z": -1.5
+      }
+     }
+    },
+    {
+     "ru": "Э́то День эрмита́жного кота́.",
+     "de": "Es ist der Tag der Eremitage-Katze.",
+     "ort": {
+      "x": 1.9,
+      "z": -1.6,
+      "auf": {
+       "x": 0.0,
+       "y": 1.35,
+       "z": -1.5
+      }
+     }
+    },
+    {
+     "ru": "В две ты́сячи два́дцать шесто́м году́ его́ отмеча́ли в два́дцать шесто́й раз.",
+     "de": "2026 wurde er zum sechsundzwanzigsten Mal gefeiert.",
+     "ort": {
+      "x": 1.9,
+      "z": -1.6,
+      "auf": {
+       "x": 0.0,
+       "y": 1.35,
+       "z": -1.5
+      }
+     }
+    },
+    {
+     "ru": "В э́тот день открыва́ют подва́лы.",
+     "de": "An diesem Tag öffnet man die Keller.",
+     "ort": {
+      "x": 3.6,
+      "z": -0.5,
+      "auf": {
+       "x": 3.6,
+       "y": 0.8,
+       "z": -4.5
+      }
+     }
+    },
+    {
+     "ru": "Го́сти смо́трят, как живу́т коты́.",
+     "de": "Die Gäste schauen, wie die Katzen leben.",
+     "ort": {
+      "x": 2.5,
+      "z": -1.9,
+      "auf": {
+       "x": 2.25,
+       "y": -0.3,
+       "z": -3.3
+      }
+     }
+    },
+    {
+     "ru": "Де́ти рису́ют ко́шек.",
+     "de": "Die Kinder malen Katzen.",
+     "ort": {
+      "x": 1.9,
+      "z": -1.5,
+      "auf": {
+       "x": 0.3,
+       "y": 0.8,
+       "z": -1.2
+      }
+     }
+    },
+    {
+     "ru": "Тогда́ присла́ли о́коло четырёх ты́сяч рису́нков.",
+     "de": "Damals kamen etwa viertausend Zeichnungen.",
+     "ort": {
+      "x": 1.9,
+      "z": -1.5,
+      "auf": {
+       "x": 0.3,
+       "y": 0.8,
+       "z": -1.2
+      }
+     }
+    },
+    {
+     "ru": "Рису́нки пришли́ бо́лее чем из десяти́ стран.",
+     "de": "Die Zeichnungen kamen aus mehr als zehn Ländern.",
+     "ort": {
+      "x": 1.9,
+      "z": -1.5,
+      "auf": {
+       "x": 0.3,
+       "y": 0.8,
+       "z": -1.2
+      }
+     }
+    },
+    {
+     "ru": "Ещё был пра́здничный марш цирка́чей.",
+     "de": "Außerdem gab es einen festlichen Umzug von Zirkusleuten.",
+     "ort": {
+      "x": 3.6,
+      "z": -0.6,
+      "auf": {
+       "x": 3.6,
+       "y": 0.7,
+       "z": -4.0
+      }
+     }
+    },
+    {
+     "ru": "А ко́шки? Они́ ду́мают: «Како́й шум!»",
+     "de": "Und die Katzen? Sie denken: „Was für ein Lärm!“",
+     "ort": {
+      "x": 4.5,
+      "z": -3.95,
+      "auf": {
+       "x": 4.85,
+       "y": -0.25,
+       "z": -5.27
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Когда́ быва́ет пра́здник?",
+     "de": "Wann findet das Fest statt?",
+     "richtig": {
+      "ru": "Весно́й.",
+      "de": "Im Frühling."
+     },
+     "falsch": [
+      {
+       "ru": "Зимо́й.",
+       "de": "Im Winter.",
+       "hinweis": "Lies den ersten Satz."
+      },
+      {
+       "ru": "О́сенью.",
+       "de": "Im Herbst.",
+       "hinweis": "Eine andere Jahreszeit steht am Anfang."
+      }
+     ]
+    },
+    {
+     "ru": "Что открыва́ют в э́тот день?",
+     "de": "Was öffnet man an diesem Tag?",
+     "richtig": {
+      "ru": "Подва́лы.",
+      "de": "Die Keller."
+     },
+     "falsch": [
+      {
+       "ru": "Ба́нки.",
+       "de": "Die Dosen.",
+       "hinweis": "Gefragt ist, was für die Gäste aufgeht."
+      },
+      {
+       "ru": "Кла́дбище.",
+       "de": "Den Friedhof.",
+       "hinweis": "Davon ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лают де́ти?",
+     "de": "Was machen die Kinder?",
+     "richtig": {
+      "ru": "Они́ рису́ют ко́шек.",
+      "de": "Sie malen Katzen."
+     },
+     "falsch": [
+      {
+       "ru": "Они́ ва́рят ка́шу.",
+       "de": "Sie kochen Brei.",
+       "hinweis": "Den Brei kochen die Helfer in der Küche, nicht die Kinder."
+      },
+      {
+       "ru": "Они́ спят на поду́шках.",
+       "de": "Sie schlafen auf Kissen.",
+       "hinweis": "Das tun eher die Katzen."
+      }
+     ]
+    },
+    {
+     "ru": "Отку́да пришли́ рису́нки?",
+     "de": "Woher kamen die Zeichnungen?",
+     "richtig": {
+      "ru": "Бо́лее чем из десяти́ стран.",
+      "de": "Aus mehr als zehn Ländern."
+     },
+     "falsch": [
+      {
+       "ru": "То́лько из Петербу́рга.",
+       "de": "Nur aus Petersburg.",
+       "hinweis": "Lies den achten Satz."
+      },
+      {
+       "ru": "Из одно́й шко́лы.",
+       "de": "Aus einer Schule.",
+       "hinweis": "Es waren viel mehr Orte."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    6,
+    7,
+    10
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-ryzhik": {
+    "ru": "Ры́жик",
+    "de": "Ryschik, der rote Kater"
+   },
+   "ziel-u-dymka": {
+    "ru": "Ды́мка",
+    "de": "Dymka, die graue Katze"
+   },
+   "ziel-u-snezhok": {
+    "ru": "Снежо́к",
+    "de": "Sneschok, der weiße Kater"
+   },
+   "ziel-u-ugolyok": {
+    "ru": "Уголёк",
+    "de": "Ugoljok, der schwarze Kater"
+   },
+   "ziel-u-murka": {
+    "ru": "Му́рка",
+    "de": "Murka, die dreifarbige Katze"
+   },
+   "ziel-u-baron": {
+    "ru": "Баро́н",
+    "de": "Baron, der schwarz-weiße Kater"
+   },
+   "ziel-u-sonya": {
+    "ru": "Со́ня",
+    "de": "Sonja, die schlafende Katze"
+   },
+   "ziel-u-tishka": {
+    "ru": "Ти́шка",
+    "de": "Tischka, der getigerte Kater"
+   },
+   "ziel-u-pushok": {
+    "ru": "Пушо́к",
+    "de": "Puschok, der flauschige Kater"
+   },
+   "ziel-u-miska": {
+    "ru": "ми́ска",
+    "de": "der Napf"
+   },
+   "ziel-u-ryba": {
+    "ru": "ры́ба",
+    "de": "der Fisch"
+   },
+   "ziel-u-kastryulya": {
+    "ru": "кастрю́ля",
+    "de": "der Kochtopf"
+   },
+   "ziel-u-truba": {
+    "ru": "труба́",
+    "de": "das Rohr"
+   },
+   "ziel-u-korzina": {
+    "ru": "корзи́на",
+    "de": "der Korb"
+   },
+   "ziel-u-kholodilnik": {
+    "ru": "холоди́льник",
+    "de": "der Kühlschrank"
+   },
+   "ziel-u-lozhka": {
+    "ru": "ло́жка",
+    "de": "der Kochlöffel"
+   },
+   "ziel-u-korobka": {
+    "ru": "коро́бка",
+    "de": "die Kiste (Karton)"
+   },
+   "ziel-u-shprits": {
+    "ru": "лека́рство",
+    "de": "die Medizin"
+   },
+   "ziel-u-aptechka": {
+    "ru": "апте́чка",
+    "de": "der Verbandskasten"
+   },
+   "ziel-u-perenoska": {
+    "ru": "перено́ска",
+    "de": "die Transportbox"
+   },
+   "ziel-u-podushka": {
+    "ru": "поду́шка",
+    "de": "das Kissen"
+   },
+   "ziel-u-myshka": {
+    "ru": "игру́шечная мышь",
+    "de": "die Spielmaus"
+   },
+   "ziel-u-klubok": {
+    "ru": "клубо́к",
+    "de": "das Wollknäuel"
+   },
+   "ziel-u-voda": {
+    "ru": "вода́",
+    "de": "das Wasser"
+   },
+   "ziel-u-stolik": {
+    "ru": "сто́лик",
+    "de": "das Tischchen"
+   },
+   "ziel-u-kopilka": {
+    "ru": "копи́лка",
+    "de": "die Spendendose"
+   },
+   "ziel-u-anketa": {
+    "ru": "анке́та",
+    "de": "der Fragebogen"
+   },
+   "ziel-u-lotok": {
+    "ru": "лото́к",
+    "de": "das Katzenklo"
+   },
+   "ziel-u-pesok": {
+    "ru": "песо́к",
+    "de": "der Sand (Streu)"
+   }
+  },
+  "zadaniya": {
+   "titel": "Im Keller helfen",
+   "text": "Galina braucht Hilfe. Hör zu und tippe die richtige Katze oder das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "koshki01",
+     "ru": "Покажи́ Ры́жика!",
+     "de": "Zeig mir Ryschik!",
+     "ziel": "ziel-u-ryzhik",
+     "hinweis": "Ры́жика – Akkusativ, denn wen? Er ist rot und sitzt auf dem Teppich.",
+     "falsch": {
+      "ziel-u-pushok": "Das ist Puschok: flauschig und hell. Ryschik ist rot.",
+      "ziel-u-tishka": "Das ist Tischka: braun getigert. Ryschik ist rot mit weißer Brust."
+     },
+     "danach": {
+      "ru": "Мур-р!",
+      "de": "Schnurr!"
+     }
+    },
+    {
+     "id": "koshki02",
+     "ru": "Где спит Со́ня?",
+     "de": "Wo schläft Sonja?",
+     "ziel": "ziel-u-sonya",
+     "hinweis": "Sie liegt eingerollt auf dem großen Kissen unter dem Rohr.",
+     "falsch": {
+      "ziel-u-dymka": "Das ist Dymka. Sie ist wach und liegt auf dem Rohr.",
+      "ziel-u-podushka": "Das ist das Kissen. Gesucht ist die Katze darauf."
+     },
+     "danach": {
+      "ru": "Тс-с, не буди́!",
+      "de": "Pst, nicht wecken!"
+     }
+    },
+    {
+     "id": "koshki03",
+     "ru": "Найди́ Ды́мку.",
+     "de": "Finde Dymka.",
+     "ziel": "ziel-u-dymka",
+     "hinweis": "Ды́мку – Akkusativ. Sie ist grau und liegt oben auf dem Rohr.",
+     "falsch": {
+      "ziel-u-truba": "Das ist das Rohr. Gesucht ist die Katze darauf."
+     },
+     "danach": {
+      "ru": "Ей там тепло́.",
+      "de": "Dort ist ihr warm."
+     }
+    },
+    {
+     "id": "koshki04",
+     "ru": "Погла́дь Снежка́.",
+     "de": "Streichle Sneschok.",
+     "ziel": "ziel-u-snezhok",
+     "hinweis": "Снежка́ – Akkusativ, denn wen? Er ist ganz weiß und sitzt im Korb an der Wand.",
+     "falsch": {
+      "ziel-u-korzina": "Das ist der Korb. Streichle den Kater darin.",
+      "ziel-u-pushok": "Das ist Puschok. Sneschok ist ganz weiß und hat blaue Augen."
+     },
+     "danach": {
+      "ru": "Он дово́лен.",
+      "de": "Er ist zufrieden."
+     }
+    },
+    {
+     "id": "koshki05",
+     "ru": "Где Уголёк?",
+     "de": "Wo ist Ugoljok?",
+     "ziel": "ziel-u-ugolyok",
+     "hinweis": "Schwarz wie Kohle, oben auf dem Schrank.",
+     "falsch": {
+      "ziel-u-baron": "Das ist Baron: schwarz mit weißer Brust. Ugoljok ist ganz schwarz."
+     },
+     "danach": {
+      "ru": "Вот он, на шкафу́.",
+      "de": "Da ist er, auf dem Schrank."
+     }
+    },
+    {
+     "id": "koshki06",
+     "ru": "Принеси́ Му́рке лека́рство.",
+     "de": "Bring Murka die Medizin.",
+     "ziel": "ziel-u-shprits",
+     "hinweis": "Му́рке – Dativ (wem?). лека́рство: die Fläschchen auf dem Tisch in der Krankenecke.",
+     "falsch": {
+      "ziel-u-murka": "Das ist Murka selbst. Gesucht ist die Medizin.",
+      "ziel-u-aptechka": "Das ist der Verbandskasten an der Wand. Die Fläschchen stehen auf dem Tisch."
+     },
+     "danach": {
+      "ru": "Спаси́бо, тепе́рь ей лу́чше.",
+      "de": "Danke, jetzt geht es ihr besser."
+     }
+    },
+    {
+     "id": "koshki07",
+     "ru": "Покажи́ Баро́на.",
+     "de": "Zeig Baron.",
+     "ziel": "ziel-u-baron",
+     "hinweis": "Schwarz-weiß, er bettelt vor der Küche.",
+     "falsch": {
+      "ziel-u-ugolyok": "Das ist Ugoljok, ganz schwarz. Baron hat eine weiße Brust."
+     },
+     "danach": {
+      "ru": "Он всегда́ хо́чет есть!",
+      "de": "Er will immer fressen!"
+     }
+    },
+    {
+     "id": "koshki08",
+     "ru": "Нале́й коту́ воды́.",
+     "de": "Gieß der Katze Wasser ein.",
+     "ziel": "ziel-u-voda",
+     "hinweis": "коту́ – Dativ; воды́ – etwas Wasser. Die Schale auf dem Boden.",
+     "falsch": {
+      "ziel-u-miska": "Das ist ein Futternapf. Das Wasser ist in der Schale mit dem hellblauen Inhalt."
+     },
+     "danach": {
+      "ru": "Тепе́рь есть све́жая вода́.",
+      "de": "Jetzt ist frisches Wasser da."
+     }
+    },
+    {
+     "id": "koshki09",
+     "ru": "Помеша́й ка́шу.",
+     "de": "Rühr den Brei um.",
+     "ziel": "ziel-u-lozhka",
+     "hinweis": "Womit? Mit dem Löffel im Topf.",
+     "falsch": {
+      "ziel-u-kastryulya": "Das ist der Topf. Zum Rühren braucht man den Löffel."
+     },
+     "danach": {
+      "ru": "Ка́ша почти́ гото́ва.",
+      "de": "Der Brei ist fast fertig."
+     }
+    },
+    {
+     "id": "koshki10",
+     "ru": "Доста́нь ры́бу из холоди́льника.",
+     "de": "Hol den Fisch aus dem Kühlschrank.",
+     "ziel": "ziel-u-kholodilnik",
+     "hinweis": "из холоди́льника – Genitiv. Öffne den großen weißen Schrank.",
+     "falsch": {
+      "ziel-u-ryba": "Der Teller auf dem Tisch ist schon gebraucht. Gemeint ist der Kühlschrank."
+     },
+     "danach": {
+      "ru": "Вот ры́ба!",
+      "de": "Hier ist der Fisch!"
+     }
+    },
+    {
+     "id": "koshki11",
+     "ru": "Убери́ лото́к.",
+     "de": "Mach das Katzenklo sauber.",
+     "ziel": "ziel-u-lotok",
+     "hinweis": "Die flache Wanne mit Sand bei der Tür.",
+     "falsch": {
+      "ziel-u-pesok": "Das ist der Sand. Gemeint ist die ganze Wanne."
+     },
+     "danach": {
+      "ru": "Чи́сто!",
+      "de": "Sauber!"
+     }
+    },
+    {
+     "id": "koshki12",
+     "ru": "Положи́ де́ньги в копи́лку.",
+     "de": "Leg Geld in die Spendendose.",
+     "ziel": "ziel-u-kopilka",
+     "hinweis": "Blau, auf dem Tischchen an der Wand.",
+     "falsch": {
+      "ziel-u-anketa": "Das ist der Fragebogen."
+     },
+     "danach": {
+      "ru": "Спаси́бо от кото́в!",
+      "de": "Danke von den Katzen!"
+     }
+    },
+    {
+     "id": "koshki13",
+     "ru": "Возьми́ анке́ту.",
+     "de": "Nimm den Fragebogen.",
+     "ziel": "ziel-u-anketa",
+     "hinweis": "Das Blatt auf dem Tischchen.",
+     "falsch": {
+      "ziel-u-stolik": "Das ist das Tischchen. Gesucht ist das Blatt."
+     },
+     "danach": {
+      "ru": "Запо́лни, пожа́луйста.",
+      "de": "Bitte ausfüllen."
+     }
+    },
+    {
+     "id": "koshki14",
+     "ru": "Принеси́ перено́ску.",
+     "de": "Bring die Transportbox.",
+     "ziel": "ziel-u-perenoska",
+     "hinweis": "Blau, unter dem Tisch in der Krankenecke.",
+     "falsch": {
+      "ziel-u-korobka": "Das ist die offene Kiste. Die Box hat eine Gittertür."
+     },
+     "danach": {
+      "ru": "Му́рку отнесу́т к врачу́.",
+      "de": "Murka bringt man zum Arzt."
+     }
+    },
+    {
+     "id": "koshki15",
+     "ru": "Дай Пушку́ игру́шку.",
+     "de": "Gib Puschok ein Spielzeug.",
+     "ziel": "ziel-u-myshka",
+     "hinweis": "Пушку́ – Dativ (wem?). Die kleine graue Maus auf dem Teppich.",
+     "falsch": {
+      "ziel-u-klubok": "Das Knäuel ist auch ein Spielzeug – nimm heute die Maus."
+     },
+     "danach": {
+      "ru": "Пушку́ лень игра́ть.",
+      "de": "Puschok ist zu faul zum Spielen."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "kto",
+   "titel": "Wer ist wer?",
+   "zeichen": "🐈",
+   "art": "luecke",
+   "regel": "<p><b>у кого́?</b> Genitiv: <b>У Снежка́ голубы́е глаза́.</b> – Sneschok hat blaue Augen. Die Augen stehen im Nominativ.</p>",
+   "runde": 7,
+   "aufgaben": [
+    {
+     "text": "Ры́жий кот на ковре́ — э́то …",
+     "de": "Der rote Kater auf dem Teppich ist Ryschik.",
+     "richtig": {
+      "text": "Ры́жик",
+      "erkl": "э́то + Nominativ: wer ist es?",
+      "de": "Der rote Kater auf dem Teppich ist Ryschik."
+     },
+     "falsch": [
+      {
+       "text": "Пушо́к",
+       "de": "Puschok",
+       "hinweis": "Puschok ist hell und flauschig."
+      },
+      {
+       "text": "Ры́жика",
+       "de": "den Ryschik (Akkusativ)",
+       "hinweis": "Nach э́то steht der Nominativ."
+      }
+     ],
+     "blick": "ryzhik"
+    },
+    {
+     "text": "Бе́лый кот в корзи́не — э́то …",
+     "de": "Der weiße Kater im Korb ist Sneschok.",
+     "richtig": {
+      "text": "Снежо́к",
+      "erkl": "снег – Schnee: Sneschok ist weiß.",
+      "de": "Der weiße Kater im Korb ist Sneschok."
+     },
+     "falsch": [
+      {
+       "text": "Уголёк",
+       "de": "Ugoljok",
+       "hinweis": "у́голь ist Kohle: schwarz."
+      },
+      {
+       "text": "Снежка́",
+       "de": "den Sneschok",
+       "hinweis": "Nach э́то steht der Nominativ."
+      }
+     ],
+     "blick": "snezhok"
+    },
+    {
+     "text": "У … голубы́е глаза́.",
+     "de": "Sneschok hat blaue Augen.",
+     "richtig": {
+      "text": "Снежка́",
+      "erkl": "у + Genitiv: Снежо́к → Снежка́.",
+      "de": "Sneschok hat blaue Augen."
+     },
+     "falsch": [
+      {
+       "text": "Снежо́к",
+       "de": "Sneschok (Grundform)",
+       "hinweis": "Nach у steht der Genitiv."
+      },
+      {
+       "text": "Снежку́",
+       "de": "dem Sneschok",
+       "hinweis": "Das ist der Dativ. у verlangt den Genitiv."
+      }
+     ],
+     "blick": "snezhok"
+    },
+    {
+     "text": "Чёрный кот на шкафу́ — э́то …",
+     "de": "Der schwarze Kater auf dem Schrank ist Ugoljok.",
+     "richtig": {
+      "text": "Уголёк",
+      "erkl": "Nominativ nach э́то.",
+      "de": "Der schwarze Kater auf dem Schrank ist Ugoljok."
+     },
+     "falsch": [
+      {
+       "text": "Баро́н",
+       "de": "Baron",
+       "hinweis": "Baron ist schwarz-weiß."
+      },
+      {
+       "text": "Уголька́",
+       "de": "den Ugoljok",
+       "hinweis": "Nach э́то steht der Nominativ."
+      }
+     ],
+     "blick": "ugolyok"
+    },
+    {
+     "text": "У … бинт на ла́пе.",
+     "de": "Murka hat einen Verband an der Pfote.",
+     "richtig": {
+      "text": "Му́рки",
+      "erkl": "у + Genitiv: Му́рка → Му́рки (nach к steht -и, nicht -ы).",
+      "de": "Murka hat einen Verband an der Pfote."
+     },
+     "falsch": [
+      {
+       "text": "Му́рка",
+       "de": "Murka (Grundform)",
+       "hinweis": "Nach у steht der Genitiv."
+      },
+      {
+       "text": "Му́рке",
+       "de": "der Murka",
+       "hinweis": "Das ist der Dativ. у verlangt den Genitiv."
+      }
+     ],
+     "blick": "murka"
+    },
+    {
+     "text": "Се́рая ко́шка на трубе́ — э́то …",
+     "de": "Die graue Katze auf dem Rohr ist Dymka.",
+     "richtig": {
+      "text": "Ды́мка",
+      "erkl": "дым – Rauch: grau.",
+      "de": "Die graue Katze auf dem Rohr ist Dymka."
+     },
+     "falsch": [
+      {
+       "text": "Со́ня",
+       "de": "Sonja",
+       "hinweis": "Sonja schläft unten auf dem Kissen."
+      },
+      {
+       "text": "Ды́мку",
+       "de": "die Dymka",
+       "hinweis": "Nach э́то steht der Nominativ."
+      }
+     ],
+     "blick": "dymka"
+    },
+    {
+     "text": "Полоса́тый кот у ми́ски — э́то …",
+     "de": "Der getigerte Kater am Napf ist Tischka.",
+     "richtig": {
+      "text": "Ти́шка",
+      "erkl": "полоса́тый – gestreift.",
+      "de": "Der getigerte Kater am Napf ist Tischka."
+     },
+     "falsch": [
+      {
+       "text": "Му́рка",
+       "de": "Murka",
+       "hinweis": "Murka ist dreifarbig und liegt in der Krankenecke."
+      },
+      {
+       "text": "Ти́шки",
+       "de": "von Tischka",
+       "hinweis": "Nach э́то steht der Nominativ."
+      }
+     ],
+     "blick": "tishka"
+    }
+   ]
+  },
+  {
+   "id": "eda",
+   "titel": "Wer frisst was?",
+   "zeichen": "🐟",
+   "art": "luecke",
+   "regel": "<p><b>люби́ть что?</b> Akkusativ: weibliche Wörter auf -а bekommen <b>-у</b> (ры́ба → ры́бу); мя́со, паште́т und корм bleiben gleich.</p>",
+   "runde": 7,
+   "aufgaben": [
+    {
+     "text": "Ры́жик лю́бит …",
+     "de": "Ryschik mag Fisch.",
+     "richtig": {
+      "text": "ры́бу",
+      "erkl": "Was? Akkusativ: ры́ба → ры́бу.",
+      "de": "Ryschik mag Fisch."
+     },
+     "falsch": [
+      {
+       "text": "ры́ба",
+       "de": "der Fisch (Grundform)",
+       "hinweis": "Nach люби́ть steht der Akkusativ."
+      },
+      {
+       "text": "ры́бы",
+       "de": "des Fisches",
+       "hinweis": "Das ist der Genitiv."
+      }
+     ],
+     "blick": "ryba"
+    },
+    {
+     "text": "Снежо́к лю́бит …",
+     "de": "Sneschok mag Huhn.",
+     "richtig": {
+      "text": "ку́рицу",
+      "erkl": "ку́рица → ку́рицу: Akkusativ, weibliches -а wird -у.",
+      "de": "Sneschok mag Huhn."
+     },
+     "falsch": [
+      {
+       "text": "ку́рица",
+       "de": "das Huhn (Grundform)",
+       "hinweis": "Nach люби́ть steht der Akkusativ."
+      },
+      {
+       "text": "ку́рицей",
+       "de": "mit dem Huhn",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ],
+     "blick": "snezhok"
+    },
+    {
+     "text": "Му́рка ест то́лько …",
+     "de": "Murka frisst nur Brei.",
+     "richtig": {
+      "text": "ка́шу",
+      "erkl": "Was isst sie? Akkusativ: ка́ша → ка́шу.",
+      "de": "Murka frisst nur Brei."
+     },
+     "falsch": [
+      {
+       "text": "ка́ша",
+       "de": "der Brei (Grundform)",
+       "hinweis": "Nach есть (essen) steht der Akkusativ."
+      },
+      {
+       "text": "ка́ше",
+       "de": "dem Brei",
+       "hinweis": "Das ist Dativ oder Präpositiv."
+      }
+     ],
+     "blick": "kasha"
+    },
+    {
+     "text": "Уголёк о́чень лю́бит …",
+     "de": "Ugoljok mag sehr gern Fleisch.",
+     "richtig": {
+      "text": "мя́со",
+      "erkl": "Sächlich: Akkusativ wie Nominativ.",
+      "de": "Ugoljok mag sehr gern Fleisch."
+     },
+     "falsch": [
+      {
+       "text": "мя́са",
+       "de": "des Fleisches",
+       "hinweis": "Das ist der Genitiv."
+      },
+      {
+       "text": "мя́сом",
+       "de": "mit Fleisch",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ]
+    },
+    {
+     "text": "Со́ня ест …",
+     "de": "Sonja frisst Pastete.",
+     "richtig": {
+      "text": "паште́т",
+      "erkl": "Männlich und unbelebt: Akkusativ wie Nominativ.",
+      "de": "Sonja frisst Pastete."
+     },
+     "falsch": [
+      {
+       "text": "паште́та",
+       "de": "der Pastete",
+       "hinweis": "Unbelebtes ändert sich im Akkusativ nicht."
+      },
+      {
+       "text": "паште́ту",
+       "de": "der Pastete (Dativ)",
+       "hinweis": "Gefragt ist „was?“, nicht „wem?“."
+      }
+     ],
+     "blick": "sonya"
+    },
+    {
+     "text": "Ды́мка лю́бит сухо́й …",
+     "de": "Dymka mag Trockenfutter.",
+     "richtig": {
+      "text": "корм",
+      "erkl": "сухо́й корм: männlich, unbelebt.",
+      "de": "Dymka mag Trockenfutter."
+     },
+     "falsch": [
+      {
+       "text": "ко́рма",
+       "de": "des Futters",
+       "hinweis": "Das ist der Genitiv."
+      },
+      {
+       "text": "ко́рмом",
+       "de": "mit dem Futter",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ],
+     "blick": "korm"
+    },
+    {
+     "text": "Баро́н ест …",
+     "de": "Baron frisst alles.",
+     "richtig": {
+      "text": "всё",
+      "erkl": "всё – alles.",
+      "de": "Baron frisst alles."
+     },
+     "falsch": [
+      {
+       "text": "все",
+       "de": "alle (Personen)",
+       "hinweis": "все meint mehrere Leute; hier: alles."
+      },
+      {
+       "text": "всех",
+       "de": "alle (Akkusativ, Lebewesen)",
+       "hinweis": "Er frisst Dinge, keine Leute."
+      }
+     ],
+     "blick": "baron"
+    }
+   ]
+  },
+  {
+   "id": "miski",
+   "titel": "Näpfe verteilen",
+   "zeichen": "🥣",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p><b>Wem gebe ich etwas?</b> Dativ. Männlich: <b>-у</b>; weiblich auf -а/-я: <b>-е</b>. Das Ding selbst steht im Akkusativ.</p><table><tr><th>Grundform</th><th>Dativ</th></tr><tr><td>Ры́жик</td><td><b>Ры́жику</b></td></tr><tr><td>Снежо́к</td><td><b>Снежку́</b></td></tr><tr><td>Ды́мка</td><td><b>Ды́мке</b></td></tr><tr><td>Со́ня</td><td><b>Со́не</b></td></tr></table>",
+   "aufgaben": [
+    {
+     "ru": "Дай ми́ску Ры́жику.",
+     "de": "Gib Ryschik den Napf.",
+     "dazu": [
+      "Ры́жика"
+     ],
+     "namen": [
+      "Ры́жику"
+     ],
+     "auch": [
+      "Дай Ры́жику ми́ску."
+     ],
+     "erkl": "Ры́жику – Dativ, denn wem? ми́ску – Akkusativ, denn was?"
+    },
+    {
+     "ru": "Дай ры́бу Снежку́.",
+     "de": "Gib Sneschok den Fisch.",
+     "dazu": [
+      "Снежо́к"
+     ],
+     "namen": [
+      "Снежку́"
+     ],
+     "auch": [
+      "Дай Снежку́ ры́бу."
+     ],
+     "erkl": "Снежку́ – Dativ; das о fällt aus."
+    },
+    {
+     "ru": "Нале́йте Ды́мке воды́.",
+     "de": "Gießen Sie Dymka Wasser ein.",
+     "dazu": [
+      "Ды́мку"
+     ],
+     "namen": [
+      "Ды́мке"
+     ],
+     "auch": [
+      "Нале́йте воды́ Ды́мке."
+     ],
+     "erkl": "Ды́мке – Dativ: -а → -е. воды́ – etwas Wasser (Genitiv)."
+    },
+    {
+     "ru": "Му́рке нужна́ ка́ша.",
+     "de": "Murka braucht Brei.",
+     "dazu": [
+      "ну́жен"
+     ],
+     "namen": [
+      "Му́рке"
+     ],
+     "auch": [
+      "Ка́ша нужна́ Му́рке."
+     ],
+     "erkl": "Му́рке – Dativ; нужна́ richtet sich nach ка́ша."
+    },
+    {
+     "ru": "Со́не нра́вится поду́шка.",
+     "de": "Sonja gefällt das Kissen.",
+     "dazu": [
+      "Со́ню"
+     ],
+     "namen": [
+      "Со́не"
+     ],
+     "auch": [
+      "Поду́шка нра́вится Со́не."
+     ],
+     "erkl": "Со́не – Dativ, denn wem gefällt es?"
+    },
+    {
+     "ru": "Гали́на даёт корм кота́м.",
+     "de": "Galina gibt den Katzen Futter.",
+     "dazu": [
+      "коты́"
+     ],
+     "namen": [
+      "Гали́на"
+     ],
+     "auch": [
+      "Гали́на даёт кота́м корм.",
+      "Гали́на кота́м даёт корм."
+     ],
+     "erkl": "кота́м – Dativ Mehrzahl, denn wem?"
+    },
+    {
+     "ru": "Баро́ну всегда́ ма́ло.",
+     "de": "Baron ist es immer zu wenig.",
+     "dazu": [
+      "Баро́н"
+     ],
+     "namen": [
+      "Баро́ну"
+     ],
+     "auch": [
+      "Всегда́ Баро́ну ма́ло."
+     ],
+     "erkl": "Баро́ну – Dativ: ihm ist es wenig."
+    }
+   ]
+  },
+  {
+   "id": "anketa",
+   "titel": "Der Fragebogen",
+   "zeichen": "📝",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Fragen und Antworten aus dem Fragebogen. Tippe links eine russische Zeile und rechts die passende deutsche an.</p>",
+   "aufgaben": [
+    {
+     "titel": "Fragen",
+     "paare": [
+      [
+       "Как вас зову́т?",
+       "Wie heißen Sie?"
+      ],
+      [
+       "Ско́лько вам лет?",
+       "Wie alt sind Sie?"
+      ],
+      [
+       "Где вы живёте?",
+       "Wo wohnen Sie?"
+      ],
+      [
+       "У вас есть де́ти?",
+       "Haben Sie Kinder?"
+      ],
+      [
+       "Почему́ вы хоти́те кота́?",
+       "Warum wollen Sie eine Katze?"
+      ]
+     ]
+    },
+    {
+     "titel": "Antworten",
+     "paare": [
+      [
+       "Меня́ зову́т О́льга.",
+       "Ich heiße Olga."
+      ],
+      [
+       "Мне три́дцать лет.",
+       "Ich bin dreißig."
+      ],
+      [
+       "Я живу́ в Петербу́рге.",
+       "Ich wohne in Petersburg."
+      ],
+      [
+       "У меня́ нет дете́й.",
+       "Ich habe keine Kinder."
+      ],
+      [
+       "Я люблю́ живо́тных.",
+       "Ich mag Tiere."
+      ]
+     ]
+    },
+    {
+     "titel": "Fell und Farbe",
+     "paare": [
+      [
+       "ры́жий",
+       "rot (Fell)"
+      ],
+      [
+       "се́рый",
+       "grau"
+      ],
+      [
+       "бе́лый",
+       "weiß"
+      ],
+      [
+       "чёрный",
+       "schwarz"
+      ],
+      [
+       "полоса́тый",
+       "getigert"
+      ],
+      [
+       "пуши́стый",
+       "flauschig"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -24,6 +24,11 @@
             return { ru: t.ru.replace('{st}', h ? h.ru : ''), de: t.de.replace('{st}', h ? h.de.replace(/ \(.*/, '') : '') };
         }
 
+        // Aus dem Gebäude oder dem Stadteingang mitgebracht: an welcher Station man in die Metro kommt
+        const herkunft = G.metroStart || ({ vysotka: 'universitet', bolshoi: 'teatralnaya' })[G.metroVon] || null;
+        G.metroStart = G.metroVon = null;
+        let hierSt = 'okhotny';                                  // Station, an der man vor der Fahrt steht
+        const abSt = (z) => z.ab || 'okhotny';
         let einstieg = null;                                     // solange ein Zug wartet: hineingehen (Knopf oder Tipp auf Zug, Wagen, Tür)
         const imRaum = (liste) => { if (R) R.aktion('knoepfe', liste); };
 
@@ -34,19 +39,19 @@
             ctx.tafel.innerHTML = `
               <header class="tafel-kopf metro-kopf"><span class="metro-m">М</span><div><h2>${T.wohin.ru}</h2><p class="metro-frage">${T.wohin.de}</p></div></header>
               <p class="metro-los">${R ? 'Geh in den Wagen, dann fährt der Zug los. Oder drück auf <strong>Einsteigen</strong>.' : 'Drück auf dein Ziel, dann fährt der Zug los.'}</p>
-              <div class="metro-ziele">${ziele.map(z => {
+              <div class="metro-ziele">${[...ziele].sort((a, b) => (abSt(b) === hierSt) - (abSt(a) === hierSt)).map(z => {
                   const n = z.linien.flatMap(l => l.halte).filter(h => h.st).length - z.linien.length;
                   return `<button class="metro-ziel" data-ziel="${z.id}">
                     <span class="metro-icon">${z.icon}</span>
-                    <span class="metro-text"><span class="ru">${z.ru}</span><span class="zusatz">${z.zusatz}</span><span class="de">${z.de} · ${n} Halte</span></span>
+                    <span class="metro-text"><span class="ru">${z.ru}</span><span class="zusatz">${z.zusatz}</span><span class="de">${z.de} · ${n} Halte${abSt(z) !== hierSt ? ` · ab ${z.ab_name ? ohne(z.ab_name) : 'Охотный Ряд'}` : ''}</span></span>
                     <span class="metro-linien">${linienBild(z)}</span></button>`;
               }).join('')}</div>
               <p class="klein metro-hinweis">Unterwegs hältst du an echten Moskauer Stationen. An jeder kannst du aussteigen und dich umsehen – der Zug wartet auf dich.</p>`;
             ctx.tafel.querySelectorAll('.metro-ziel').forEach(b => b.addEventListener('click', () => fahre(ziele.find(z => z.id === b.dataset.ziel))));
             if (!R || !ziele.length) return;
             // Der Zug an diesem Gleis (rote Linie) fährt zu den Bahnhöfen; zum Flughafen geht es vom Nachbarbahnhof aus
-            const dieser = ziele.find(z => z.linien[0].halte[0].st === 'okhotny') || ziele[0];
-            imRaum(ziele.map(z => ({ text: `${z.icon} Einsteigen – <span class="ru">${z.richtung}</span>`, titel: z.de, haupt: z === dieser, tat: () => fahre(z) })));
+            const dieser = ziele.find(z => abSt(z) === hierSt) || ziele[0];
+            imRaum(ziele.filter(z => abSt(z) === hierSt).map(z => ({ text: `${z.icon} Einsteigen – <span class="ru">${z.richtung}</span>`, titel: z.de, haupt: z === dieser, tat: () => fahre(z) })));
             einstieg = () => fahre(dieser);
             if (G.metroLos) { G.metroLos = false; fahre(dieser); return; }
             (async () => { while (hier === nr) { if (drin()) { fahre(dieser); return; } await G.pause(120); } })();
@@ -64,6 +69,8 @@
                 halte.push({ ...h, farbe: l.farbe });
             }));
             const n = halte.length;
+            // zu Fuß von Station zu Station (Übergang): schwarz blenden, neue Station, Ansage
+            const geheNach = async (st, zug, t) => { sprich(t); await raum('stelle', { st, zug }); hierSt = st; };
             const naechster = (i) => halte.findIndex((h, j) => j > i && h.st);
             let schnell = false, i = 0;
 
@@ -152,9 +159,17 @@
             // ---- zur ersten Station: Охо́тный Ряд oder der Übergang nebenan
             stand(false); zeigeInfo(halte[0]);
             q('#mf-de').textContent = '';
-            if (halte[0].st !== 'okhotny') {
-                sprich(text('uebergang', halte[0]));
-                await raum('stelle', { st: halte[0].st, zug: true }); await warte(R ? 1200 : 1800); if (!gilt()) return;
+            if (z.davor) {                                       // erst zum Übergang (Rückweg vom Theater)
+                if (hierSt !== z.davor.st) { await raum('stelle', { st: z.davor.st, zug: false }); hierSt = z.davor.st; if (!gilt()) return; }
+                sprich(z.davor);
+                let los = false;
+                knoepfe([{ text: `🚶 ${z.davor.knopf} <span>→</span>`, haupt: true, tat: () => { los = true; } }]);
+                while (gilt() && !schnell && !los) await G.pause(120);
+                if (!gilt()) return;
+                knoepfe(null);
+                await raum('stelle', { st: halte[0].st, zug: true }); hierSt = halte[0].st; await warte(R ? 1200 : 1800); if (!gilt()) return;
+            } else if (halte[0].st !== hierSt) {
+                await geheNach(halte[0].st, true, z.anfahrt || text('uebergang', halte[0])); await warte(R ? 1200 : 1800); if (!gilt()) return;
             }
             plan('A');
             if (!schnell) await oderSchnell(raum('rein', { gleis: 'A' })); if (!gilt()) return;
@@ -221,7 +236,20 @@
                 if (drin()) await Promise.race([raum('raus'), G.pause(5000)]);
                 if (gilt()) { nr++; G.oeffneModul(z.id, z.satz, z.satz_de); }
             };
-            knoepfe([{ text: `${z.icon} Aussteigen und hinaus <span>→</span>`, haupt: true, titel: z.de, tat: hinaus }]);
+            const ausgang = () => knoepfe([{ text: `${z.icon} Aussteigen und hinaus <span>→</span>`, haupt: true, titel: z.de, tat: hinaus }]);
+            if (!z.danach) { ausgang(); return; }
+            // erst noch zu Fuß zur Nachbarstation, dort geht es hinaus
+            const d = z.danach;
+            knoepfe([{ text: `🚶 ${d.knopf} <span>→</span>`, haupt: true, titel: 'Aussteigen und zu Fuß weiter', tat: async () => {
+                knoepfe(null);
+                if (drin()) await Promise.race([raum('raus'), G.pause(5000)]);
+                if (!gilt()) return;
+                await geheNach(d.st, false, d); if (!gilt()) return;
+                q('#mf-ort').textContent = d.name; q('#mf-lage').textContent = 'du bist hier';
+                zeigeInfo(d);
+                sprich({ ru: z.ankunft, de: z.ankunft_de });
+                ausgang();
+            } }]);
         }
 
         // Im Wagen und auf dem Bahnsteig kann man auch hier alles antippen: Name als kleine Meldung
@@ -231,7 +259,11 @@
             ctx.markiere(hs, 'gewaehlt', 1500); G.toast(`${ohne(w.ru)} – ${w.de}`);
             if (Stimmen.ruhe() > 300) ctx.sage(w.ru);
         };
-        auswahl();
+        // wer aus der Universität oder dem Theater kommt, steht gleich an der richtigen Station
+        (async () => {
+            if (herkunft) { hierSt = herkunft; await raum('stelle', { st: herkunft, zug: herkunft !== 'teatralnaya' }, 100); }
+            auswahl();
+        })();
         return () => { nr++; ctx.entmarkiere('gewaehlt'); };
     }
     Gorod.bausteine.fahrt = { klickbar: true, start: fahrt };

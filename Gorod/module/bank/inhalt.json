@@ -1,0 +1,2257 @@
+{
+ "entdecken_hinweis": "Du bist in der Bankfiliale „Ла́сточка“: zwei Schalter, Geldautomat, Nummernautomat, Beratungstisch und Tresor. Tippe alles an: Jedes Ding hat einen Namen.",
+ "woerter": [
+  {
+   "id": "bank",
+   "ru": "банк",
+   "de": "die Bank (Geldinstitut)",
+   "genus": "m",
+   "hotspot": "hs-bank",
+   "satz": "Банк открыва́ется в де́вять часо́в.",
+   "satz_de": "Die Bank öffnet um neun Uhr.",
+   "hinweis": "банк – Nominativ: Subjekt. Die Sitzbank heißt скаме́йка."
+  },
+  {
+   "id": "bankomat",
+   "ru": "банкома́т",
+   "de": "der Geldautomat",
+   "genus": "m",
+   "hotspot": "hs-bankomat",
+   "satz": "Я снима́ю де́ньги в банкома́те.",
+   "satz_de": "Ich hebe Geld am Automaten ab.",
+   "hinweis": "в банкома́те – Präpositiv, denn wo? де́ньги – Akkusativ, denn was?"
+  },
+  {
+   "id": "karta",
+   "ru": "ка́рта",
+   "de": "die Bankkarte",
+   "genus": "f",
+   "hotspot": "hs-karta",
+   "satz": "Вста́вьте ка́рту, пожа́луйста.",
+   "satz_de": "Stecken Sie bitte die Karte ein.",
+   "hinweis": "ка́рту – Akkusativ, denn was? Weiblich: -а → -у. ка́рта heißt auch „Landkarte“."
+  },
+  {
+   "id": "schyot",
+   "ru": "счёт",
+   "de": "das Konto, die Rechnung",
+   "genus": "m",
+   "hotspot": "hs-schyot",
+   "satz": "На моём счёте есть де́ньги.",
+   "satz_de": "Auf meinem Konto ist Geld.",
+   "hinweis": "на счёте – Präpositiv, denn wo? „aufs Konto“ (wohin) heißt на счёт, „vom Konto“ со счёта."
+  },
+  {
+   "id": "kupyura",
+   "ru": "купю́ра",
+   "de": "der Geldschein",
+   "genus": "f",
+   "hotspot": "hs-kupyura",
+   "satz": "Вот купю́ра в ты́сячу рубле́й.",
+   "satz_de": "Hier ist ein Tausendrubelschein.",
+   "hinweis": "в ты́сячу – Akkusativ nach в bei Werten: купю́ра в ты́сячу (рубле́й)."
+  },
+  {
+   "id": "moneta",
+   "ru": "моне́та",
+   "de": "die Münze",
+   "genus": "f",
+   "hotspot": "hs-moneta",
+   "satz": "Ма́льчик броса́ет моне́ту в копи́лку.",
+   "satz_de": "Der Junge wirft eine Münze ins Sparschwein.",
+   "hinweis": "моне́ту – Akkusativ, denn was? в копи́лку – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "kassa",
+   "ru": "ка́сса",
+   "de": "die Kasse (Schalter)",
+   "genus": "f",
+   "hotspot": "hs-kassa",
+   "satz": "Обме́н де́нег в ка́ссе.",
+   "satz_de": "Geldwechsel an der Kasse.",
+   "hinweis": "в ка́ссе – Präpositiv, denn wo? де́нег – Genitiv von де́ньги."
+  },
+  {
+   "id": "kurs",
+   "ru": "курс",
+   "de": "der Wechselkurs",
+   "genus": "m",
+   "hotspot": "hs-kurs",
+   "satz": "Како́й сего́дня курс е́вро?",
+   "satz_de": "Wie ist heute der Eurokurs?",
+   "hinweis": "е́вро – unveränderlich. курс heißt auch „Lehrgang“."
+  },
+  {
+   "id": "ochered",
+   "ru": "о́чередь",
+   "de": "die Warteschlange",
+   "genus": "f",
+   "hotspot": "hs-ochered",
+   "satz": "Мы стои́м в о́череди.",
+   "satz_de": "Wir stehen in der Schlange.",
+   "hinweis": "в о́череди – Präpositiv, denn wo? о́чередь ist weiblich (-ь → -и)."
+  },
+  {
+   "id": "talon",
+   "ru": "тало́н",
+   "de": "die Wartenummer, der Abschnitt",
+   "genus": "m",
+   "hotspot": "hs-talon",
+   "satz": "Возьми́те тало́н и жди́те.",
+   "satz_de": "Nehmen Sie eine Nummer und warten Sie.",
+   "hinweis": "тало́н – Akkusativ, denn was? Männlich unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "podpis",
+   "ru": "по́дпись",
+   "de": "die Unterschrift",
+   "genus": "f",
+   "hotspot": "hs-podpis",
+   "satz": "Здесь нужна́ ва́ша по́дпись.",
+   "satz_de": "Hier braucht es Ihre Unterschrift.",
+   "hinweis": "по́дпись – weiblich: ва́ша по́дпись. нужна́ richtet sich nach по́дпись."
+  },
+  {
+   "id": "seyf",
+   "ru": "сейф",
+   "de": "der Tresor",
+   "genus": "m",
+   "hotspot": "hs-seyf",
+   "satz": "Де́ньги лежа́т в се́йфе.",
+   "satz_de": "Das Geld liegt im Tresor.",
+   "hinweis": "в се́йфе – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "perevod",
+   "ru": "перево́д",
+   "de": "die Überweisung",
+   "genus": "m",
+   "hotspot": "hs-perevod",
+   "satz": "Я хочу́ сде́лать перево́д.",
+   "satz_de": "Ich möchte eine Überweisung machen.",
+   "hinweis": "перево́д – Akkusativ, denn was? перево́д heißt auch „Übersetzung“."
+  },
+  {
+   "id": "kvitantsiya",
+   "ru": "квита́нция",
+   "de": "die Quittung",
+   "genus": "f",
+   "hotspot": "hs-kvitantsiya",
+   "satz": "Сохраня́йте квита́нцию.",
+   "satz_de": "Bewahren Sie die Quittung auf.",
+   "hinweis": "квита́нцию – Akkusativ, denn was? Wörter auf -ия → -ию."
+  },
+  {
+   "id": "pin",
+   "ru": "пин-ко́д",
+   "de": "die PIN",
+   "genus": "m",
+   "hotspot": "hs-pin",
+   "satz": "Введи́те пин-ко́д.",
+   "satz_de": "Geben Sie die PIN ein.",
+   "hinweis": "пин-ко́д – Akkusativ, denn was? Niemandem sagen!"
+  },
+  {
+   "id": "kopilka",
+   "ru": "копи́лка",
+   "de": "das Sparschwein",
+   "genus": "f",
+   "hotspot": "hs-kopilka",
+   "satz": "Копи́лка стои́т на столе́.",
+   "satz_de": "Das Sparschwein steht auf dem Tisch.",
+   "hinweis": "на столе́ – Präpositiv, denn wo? копи́лка kommt von копи́ть „sparen“."
+  },
+  {
+   "id": "okoshko",
+   "ru": "око́шко",
+   "de": "das Schalterfenster",
+   "genus": "n",
+   "hotspot": "hs-okoshko",
+   "satz": "Подойди́те к пе́рвому око́шку.",
+   "satz_de": "Kommen Sie zum ersten Schalter.",
+   "hinweis": "к пе́рвому око́шку – Dativ, denn к (zu) verlangt ihn."
+  },
+  {
+   "id": "pasport",
+   "ru": "па́спорт",
+   "de": "der Reisepass",
+   "genus": "m",
+   "hotspot": "hs-pasport",
+   "satz": "Ваш па́спорт, пожа́луйста.",
+   "satz_de": "Ihren Pass, bitte.",
+   "hinweis": "па́спорт – Nominativ/Akkusativ: männlich unbelebt, unverändert."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "kassirsha",
+   "ru": "касси́рша",
+   "de": "die Kassiererin",
+   "genus": "f",
+   "satz": "Касси́рша счита́ет де́ньги.",
+   "satz_de": "Die Kassiererin zählt Geld.",
+   "hinweis": "де́ньги – Akkusativ, denn was zählt sie? (Mehrzahlwort)"
+  },
+  {
+   "id": "konsultant",
+   "ru": "консульта́нт",
+   "de": "der Berater",
+   "genus": "m",
+   "satz": "Консульта́нт помога́ет ба́бушке.",
+   "satz_de": "Der Berater hilft der Oma.",
+   "hinweis": "ба́бушке – Dativ, denn wem hilft er?"
+  },
+  {
+   "id": "ohrannik",
+   "ru": "охра́нник",
+   "de": "der Wachmann",
+   "genus": "m",
+   "satz": "Охра́нник стои́т у две́ри.",
+   "satz_de": "Der Wachmann steht an der Tür.",
+   "hinweis": "у две́ри – Genitiv nach у."
+  },
+  {
+   "id": "terminal",
+   "ru": "термина́л",
+   "de": "das Kartenlesegerät",
+   "genus": "m",
+   "satz": "Приложи́те ка́рту к термина́лу.",
+   "satz_de": "Halten Sie die Karte ans Lesegerät.",
+   "hinweis": "к термина́лу – Dativ nach к."
+  },
+  {
+   "id": "terminal_ocheredi",
+   "ru": "автома́т с тало́нами",
+   "de": "der Nummernautomat",
+   "genus": "m",
+   "satz": "Нажми́те кно́пку на автома́те.",
+   "satz_de": "Drücken Sie den Knopf am Automaten.",
+   "hinweis": "с тало́нами – Instrumental Mehrzahl nach с (mit)."
+  },
+  {
+   "id": "tablo",
+   "ru": "табло́",
+   "de": "die Anzeigetafel",
+   "genus": "n",
+   "satz": "Ваш но́мер на табло́.",
+   "satz_de": "Ihre Nummer steht auf der Anzeige.",
+   "hinweis": "табло́ verändert sich nie."
+  },
+  {
+   "id": "steklo",
+   "ru": "стекло́",
+   "de": "die Glasscheibe",
+   "genus": "n",
+   "satz": "Касси́рша сиди́т за стекло́м.",
+   "satz_de": "Die Kassiererin sitzt hinter Glas.",
+   "hinweis": "за стекло́м – Instrumental nach за bei „wo?“."
+  },
+  {
+   "id": "lotok",
+   "ru": "лото́к",
+   "de": "die Geldschale",
+   "genus": "m",
+   "satz": "Положи́те де́ньги в лото́к.",
+   "satz_de": "Legen Sie das Geld in die Schale.",
+   "hinweis": "в лото́к – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "schyotnaya",
+   "ru": "счётная маши́нка",
+   "de": "die Geldzählmaschine",
+   "genus": "f",
+   "satz": "Счётная маши́нка счита́ет купю́ры.",
+   "satz_de": "Die Zählmaschine zählt Scheine.",
+   "hinweis": "купю́ры – Akkusativ Mehrzahl, denn was?"
+  },
+  {
+   "id": "yacheyka",
+   "ru": "яче́йка",
+   "de": "das Schließfach",
+   "genus": "f",
+   "satz": "У меня́ яче́йка в ба́нке.",
+   "satz_de": "Ich habe ein Schließfach bei der Bank.",
+   "hinweis": "в ба́нке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "kamera",
+   "ru": "ка́мера",
+   "de": "die Überwachungskamera",
+   "genus": "f",
+   "satz": "Ка́мера всё ви́дит.",
+   "satz_de": "Die Kamera sieht alles.",
+   "hinweis": "Nominativ: Subjekt."
+  },
+  {
+   "id": "ruchka",
+   "ru": "ру́чка",
+   "de": "der Kugelschreiber",
+   "genus": "f",
+   "satz": "Распиши́тесь э́той ру́чкой.",
+   "satz_de": "Unterschreiben Sie mit diesem Stift.",
+   "hinweis": "э́той ру́чкой – Instrumental, denn womit?"
+  },
+  {
+   "id": "kompyuter",
+   "ru": "компью́тер",
+   "de": "der Computer",
+   "genus": "m",
+   "satz": "Консульта́нт рабо́тает на компью́тере.",
+   "satz_de": "Der Berater arbeitet am Computer.",
+   "hinweis": "на компью́тере – Präpositiv nach на."
+  },
+  {
+   "id": "kalkulyator",
+   "ru": "калькуля́тор",
+   "de": "der Taschenrechner",
+   "genus": "m",
+   "satz": "Я счита́ю на калькуля́торе.",
+   "satz_de": "Ich rechne mit dem Taschenrechner.",
+   "hinweis": "на калькуля́торе – Präpositiv nach на."
+  },
+  {
+   "id": "portfel",
+   "ru": "портфе́ль",
+   "de": "die Aktentasche",
+   "genus": "m",
+   "satz": "Портфе́ль стои́т под сту́лом.",
+   "satz_de": "Die Aktentasche steht unter dem Stuhl.",
+   "hinweis": "под сту́лом – Instrumental nach под bei „wo?“."
+  },
+  {
+   "id": "broshyura",
+   "ru": "брошю́ра",
+   "de": "die Broschüre",
+   "genus": "f",
+   "satz": "Возьми́те брошю́ру.",
+   "satz_de": "Nehmen Sie eine Broschüre.",
+   "hinweis": "брошю́ру – Akkusativ, denn was?"
+  },
+  {
+   "id": "stend",
+   "ru": "стенд",
+   "de": "der Prospektständer",
+   "genus": "m",
+   "satz": "Брошю́ры лежа́т на сте́нде.",
+   "satz_de": "Die Broschüren liegen auf dem Ständer.",
+   "hinweis": "на сте́нде – Präpositiv, denn wo?"
+  },
+  {
+   "id": "zhurnal",
+   "ru": "букле́т",
+   "de": "das Faltblatt",
+   "genus": "m",
+   "satz": "Букле́т лежи́т на сто́лике.",
+   "satz_de": "Das Faltblatt liegt auf dem Tischchen.",
+   "hinweis": "на сто́лике – Präpositiv, denn wo?"
+  },
+  {
+   "id": "papka",
+   "ru": "па́пка",
+   "de": "der Ordner",
+   "genus": "f",
+   "satz": "Докуме́нты в па́пке.",
+   "satz_de": "Die Unterlagen sind im Ordner.",
+   "hinweis": "в па́пке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка",
+   "de": "das Schild",
+   "genus": "f",
+   "satz": "На табли́чке «Консульта́нт».",
+   "satz_de": "Auf dem Schild steht „Berater“.",
+   "hinweis": "на табли́чке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "plakat",
+   "ru": "плака́т",
+   "de": "das Plakat",
+   "genus": "m",
+   "satz": "Плака́т виси́т у банкома́та.",
+   "satz_de": "Das Plakat hängt beim Automaten.",
+   "hinweis": "у банкома́та – Genitiv nach у."
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "satz": "На часа́х пять мину́т деся́того.",
+   "satz_de": "Auf der Uhr ist es fünf nach neun.",
+   "hinweis": "на часа́х – Präpositiv Mehrzahl, denn wo?"
+  },
+  {
+   "id": "kalendar",
+   "ru": "календа́рь",
+   "de": "der Kalender",
+   "genus": "m",
+   "satz": "Како́е сего́дня число́? Посмотри́ в календа́рь.",
+   "satz_de": "Welches Datum ist heute? Schau in den Kalender.",
+   "hinweis": "в календа́рь – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "stol",
+   "ru": "стол",
+   "de": "der Tisch",
+   "genus": "m",
+   "satz": "Докуме́нты лежа́т на столе́.",
+   "satz_de": "Die Unterlagen liegen auf dem Tisch.",
+   "hinweis": "на столе́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "stul",
+   "ru": "стул",
+   "de": "der Stuhl",
+   "genus": "m",
+   "satz": "Сади́тесь на стул.",
+   "satz_de": "Setzen Sie sich auf den Stuhl.",
+   "hinweis": "на стул – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "kreslo",
+   "ru": "кре́сло",
+   "de": "der Sessel",
+   "genus": "n",
+   "satz": "Мо́жно подожда́ть в кре́сле.",
+   "satz_de": "Man kann im Sessel warten.",
+   "hinweis": "в кре́сле – Präpositiv, denn wo?"
+  },
+  {
+   "id": "stolik",
+   "ru": "сто́лик",
+   "de": "das Tischchen",
+   "genus": "m",
+   "satz": "На сто́лике брошю́ры.",
+   "satz_de": "Auf dem Tischchen liegen Broschüren.",
+   "hinweis": "на сто́лике – Präpositiv, denn wo?"
+  },
+  {
+   "id": "urna",
+   "ru": "у́рна",
+   "de": "der Abfalleimer",
+   "genus": "f",
+   "satz": "Бро́сьте чек в у́рну.",
+   "satz_de": "Werfen Sie den Beleg in den Eimer.",
+   "hinweis": "в у́рну – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "kovrik",
+   "ru": "ко́врик",
+   "de": "die Fußmatte",
+   "genus": "m",
+   "satz": "Вы́трите но́ги о ко́врик.",
+   "satz_de": "Treten Sie die Schuhe auf der Matte ab.",
+   "hinweis": "о ко́врик – о mit Akkusativ: „an etwas reiben“."
+  },
+  {
+   "id": "ognetushitel",
+   "ru": "огнетуши́тель",
+   "de": "der Feuerlöscher",
+   "genus": "m",
+   "satz": "Огнетуши́тель стои́т в углу́.",
+   "satz_de": "Der Feuerlöscher steht in der Ecke.",
+   "hinweis": "в углу́ – Präpositiv auf -у́ (у́гол → в углу́)."
+  },
+  {
+   "id": "tsvetok",
+   "ru": "цвето́к",
+   "de": "die Topfblume",
+   "genus": "m",
+   "satz": "Цвето́к в углу́.",
+   "satz_de": "Die Pflanze steht in der Ecke.",
+   "hinweis": "в углу́ – Präpositiv auf -у́."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Дверь открыва́ется автомати́чески.",
+   "satz_de": "Die Tür öffnet automatisch.",
+   "hinweis": "дверь – weiblich auf -ь."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "За окно́м снег.",
+   "satz_de": "Vor dem Fenster liegt Schnee.",
+   "hinweis": "за окно́м – Instrumental nach за."
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "das Fensterbrett",
+   "genus": "m",
+   "satz": "На подоко́ннике ничего́ нет.",
+   "satz_de": "Auf dem Fensterbrett ist nichts.",
+   "hinweis": "на подоко́ннике – Präpositiv, denn wo?"
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Fußboden",
+   "genus": "m",
+   "satz": "Пол о́чень чи́стый.",
+   "satz_de": "Der Boden ist sehr sauber.",
+   "hinweis": "Nominativ: Subjekt."
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (Zimmer)",
+   "genus": "m",
+   "satz": "Ла́мпы на потолке́.",
+   "satz_de": "Die Lampen sind an der Decke.",
+   "hinweis": "на потолке́ – Präpositiv; das о fällt aus."
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "Курс виси́т на стене́.",
+   "satz_de": "Die Kurstafel hängt an der Wand.",
+   "hinweis": "на стене́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Пли́нтус бе́лый.",
+   "satz_de": "Die Fußleiste ist weiß.",
+   "hinweis": "Nominativ: Subjekt."
+  },
+  {
+   "id": "lyustra",
+   "ru": "лю́стра",
+   "de": "die Deckenlampe",
+   "genus": "f",
+   "satz": "Лю́стра све́тит.",
+   "satz_de": "Die Lampe leuchtet.",
+   "hinweis": "Nominativ: Subjekt."
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель у две́ри.",
+   "satz_de": "Der Schalter ist neben der Tür.",
+   "hinweis": "у две́ри – Genitiv nach у."
+  },
+  {
+   "id": "rozetka",
+   "ru": "розе́тка",
+   "de": "die Steckdose",
+   "genus": "f",
+   "satz": "Розе́тка в стене́.",
+   "satz_de": "Die Steckdose ist in der Wand.",
+   "hinweis": "в стене́ – Präpositiv, denn wo?"
+  }
+ ],
+ "raum": {
+  "start": {
+   "x": 4.5,
+   "z": -1.3,
+   "dreh": 0.18,
+   "neig": -0.1
+  },
+  "orte": [
+   {
+    "x": 4.5,
+    "z": -1.3,
+    "dreh": 0.18,
+    "neig": -0.1,
+    "ru": "Весь банк",
+    "de": "ganze Filiale"
+   },
+   {
+    "x": 1.4,
+    "z": -2.9,
+    "dreh": 0,
+    "neig": -0.2,
+    "ru": "Ка́сса",
+    "de": "Schalter mit Kasse"
+   },
+   {
+    "x": 1.8,
+    "z": -2.0,
+    "dreh": 1.5707963267948966,
+    "neig": -0.15,
+    "ru": "Банкома́т",
+    "de": "Geldautomat"
+   },
+   {
+    "x": 5.1,
+    "z": -1.5,
+    "dreh": -0.75,
+    "neig": -0.3,
+    "ru": "Консульта́нт",
+    "de": "Beratungstisch"
+   },
+   {
+    "x": 6.2,
+    "z": -4.2,
+    "dreh": -0.1,
+    "neig": -0.1,
+    "ru": "Сейф",
+    "de": "Tresor und Schließfächer"
+   },
+   {
+    "x": 5.9,
+    "z": -1.5,
+    "dreh": -2.4,
+    "neig": -0.2,
+    "ru": "Тало́ны",
+    "de": "Nummernautomat und Tür"
+   }
+  ],
+  "spiegel": [
+   4.0,
+   1.5,
+   -2.2
+  ],
+  "figuren": {
+   "kassirsha": {
+    "name": "Ка́тя",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#5a3a2a",
+    "oben": "#1d4466",
+    "hose": "#2a2a30",
+    "x": 1.19,
+    "z": -5.35,
+    "ry": 0.0,
+    "sitzt": true,
+    "beine": true
+   },
+   "konsultant": {
+    "name": "И́горь Серге́евич",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#4a5660",
+    "hose": "#2e3238",
+    "x": 7.5,
+    "z": -2.62,
+    "ry": -1.5707963267948966,
+    "sitzt": true,
+    "beine": true
+   },
+   "ohrannik": {
+    "name": "Охра́нник",
+    "stimme": "maennlich",
+    "haar": "#3a3430",
+    "oben": "#23262c",
+    "hose": "#1c1e22",
+    "x": 4.65,
+    "z": -0.42,
+    "ry": 3.141592653589793
+   },
+   "andrey": {
+    "name": "Андре́й",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#7d93ab",
+    "hose": "#3a3f4a",
+    "x": 1.6,
+    "z": -2.0,
+    "ry": -1.5707963267948966,
+    "weg": true
+   },
+   "anna": {
+    "name": "А́нна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#c9a35a",
+    "oben": "#c96a48",
+    "hose": "#4f6f8f",
+    "x": 1.2,
+    "z": -3.85,
+    "ry": 3.141592653589793,
+    "weg": true
+   },
+   "zoya": {
+    "name": "Ба́бушка Зо́я",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#d8d5ce",
+    "oben": "#6f5a80",
+    "hose": "#4a3a46",
+    "x": 6.0,
+    "z": -1.82,
+    "ry": 3.141592653589793,
+    "sitzt": true,
+    "beine": true,
+    "weg": true
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "karta_ist",
+   "ru": "Банкома́т съел ка́рту",
+   "de": "Der Automat hat die Karte geschluckt",
+   "zeichen": "💳",
+   "thema": "Vergangenheit: Der Automat hat die Karte gefressen",
+   "szenen": [
+    {
+     "ru": "Андре́й подхо́дит к банкома́ту.",
+     "de": "Andrej geht zum Geldautomaten.",
+     "blick": "bankomat",
+     "licht": "morgen",
+     "figuren": {
+      "andrey": {
+       "x": 0.62,
+       "z": -1.42,
+       "ry": -2.7,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Он вставля́ет ка́рту и вво́дит пин-ко́д.",
+     "de": "Er steckt die Karte ein und gibt die PIN ein.",
+     "blick": "pin",
+     "figuren": {
+      "andrey": {
+       "x": 0.62,
+       "z": -1.42,
+       "ry": -2.7,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Вдруг на экра́не на́дпись: «Извини́те!»",
+     "de": "Plötzlich erscheint auf dem Bildschirm: „Entschuldigung!“",
+     "blick": "bankomat"
+    },
+    {
+     "ru": "Банкома́т съел мою́ ка́рту!",
+     "de": "Der Automat hat meine Karte gefressen!",
+     "wer": "andrey",
+     "blick": "karta"
+    },
+    {
+     "ru": "Андре́й берёт тало́н и ждёт в о́череди.",
+     "de": "Andrej zieht eine Nummer und wartet in der Schlange.",
+     "blick": "talon",
+     "figuren": {
+      "andrey": {
+       "x": 6.4,
+       "z": -1.2,
+       "ry": -0.6,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "На табло́: «А восемна́дцать, окно́ оди́н».",
+     "de": "Auf der Anzeige: „A 18, Schalter eins“.",
+     "blick": "tablo",
+     "figuren": {
+      "andrey": {
+       "x": 2.0,
+       "z": -2.5,
+       "ry": 3.141592653589793,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Ваш банкома́т съел мою́ ка́рту!",
+     "de": "Ihr Automat hat meine Karte geschluckt!",
+     "wer": "andrey",
+     "blick": "okoshko",
+     "figuren": {
+      "andrey": {
+       "x": 1.2,
+       "z": -3.9,
+       "ry": 3.141592653589793,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Не волну́йтесь. Ваш па́спорт, пожа́луйста.",
+     "de": "Keine Sorge. Ihren Pass, bitte.",
+     "wer": "kassirsha",
+     "blick": "pasport"
+    },
+    {
+     "ru": "Андре́й даёт па́спорт.",
+     "de": "Andrej gibt den Pass.",
+     "blick": "pasport"
+    },
+    {
+     "ru": "Касси́рша проверя́ет па́спорт и открыва́ет банкома́т.",
+     "de": "Die Kassiererin prüft den Pass und öffnet den Automaten.",
+     "blick": "bankomat"
+    },
+    {
+     "ru": "Вот ва́ша ка́рта. Распиши́тесь здесь.",
+     "de": "Hier ist Ihre Karte. Unterschreiben Sie hier.",
+     "wer": "kassirsha",
+     "ort": {
+      "x": 2.25,
+      "z": -3.92,
+      "auf": {
+       "x": 1.15,
+       "y": 1.2,
+       "z": -4.9
+      }
+     }
+    },
+    {
+     "ru": "И никому́ не говори́те пин-ко́д. Да́же мне!",
+     "de": "Und sagen Sie niemandem die PIN. Nicht einmal mir!",
+     "wer": "kassirsha"
+    },
+    {
+     "ru": "А я и сам его́ не по́мню!",
+     "de": "Die weiß ich doch selbst nicht mehr!",
+     "wer": "andrey"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кто съел ка́рту?",
+     "de": "Wer hat die Karte gefressen?",
+     "richtig": {
+      "ru": "Банкома́т.",
+      "de": "Der Automat."
+     },
+     "falsch": [
+      {
+       "ru": "Кот.",
+       "de": "Der Kater.",
+       "hinweis": "Ein Kater kommt in dieser Geschichte nicht vor."
+      },
+      {
+       "ru": "Охра́нник.",
+       "de": "Der Wachmann.",
+       "hinweis": "Lies den vierten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Како́й тало́н берёт Андре́й?",
+     "de": "Welche Nummer hat Andrej?",
+     "richtig": {
+      "ru": "А восемна́дцать.",
+      "de": "A 18."
+     },
+     "falsch": [
+      {
+       "ru": "А семна́дцать.",
+       "de": "A 17.",
+       "hinweis": "семна́дцать ist 17. Schau auf die Anzeige im sechsten Satz."
+      },
+      {
+       "ru": "А во́семь.",
+       "de": "A 8.",
+       "hinweis": "во́семь ist 8. восемна́дцать ist 18."
+      }
+     ]
+    },
+    {
+     "ru": "Что даёт Андре́й касси́рше?",
+     "de": "Was gibt Andrej der Kassiererin?",
+     "richtig": {
+      "ru": "Он даёт па́спорт.",
+      "de": "Er gibt den Pass."
+     },
+     "falsch": [
+      {
+       "ru": "Он даёт де́ньги.",
+       "de": "Er gibt Geld.",
+       "hinweis": "Lies den neunten Satz."
+      },
+      {
+       "ru": "Он даёт пин-ко́д.",
+       "de": "Er gibt die PIN.",
+       "hinweis": "Gerade die PIN gibt man niemals jemandem."
+      }
+     ]
+    },
+    {
+     "ru": "Кому́ нельзя́ говори́ть пин-ко́д?",
+     "de": "Wem darf man die PIN nicht sagen?",
+     "richtig": {
+      "ru": "Никому́.",
+      "de": "Niemandem."
+     },
+     "falsch": [
+      {
+       "ru": "То́лько друзья́м.",
+       "de": "Nur Freunden darf man sie nicht sagen.",
+       "hinweis": "Es gibt keine Ausnahme: Lies den zwölften Satz."
+      },
+      {
+       "ru": "То́лько охра́ннику.",
+       "de": "Nur dem Wachmann nicht.",
+       "hinweis": "Es gibt keine Ausnahme: nicht einmal der Kassiererin."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    4,
+    7,
+    8,
+    11
+   ]
+  },
+  {
+   "id": "obmen",
+   "ru": "Меня́ем де́ньги",
+   "de": "Geld wechseln",
+   "zeichen": "💱",
+   "thema": "Zahlen und Rubel beim Geldwechsel",
+   "szenen": [
+    {
+     "ru": "А́нна из Герма́нии идёт в банк.",
+     "de": "Anna aus Deutschland geht in die Bank.",
+     "ort": {
+      "x": 3.4,
+      "z": -2.3,
+      "auf": {
+       "x": 5.6,
+       "y": 1.25,
+       "z": -1.3
+      }
+     },
+     "licht": null,
+     "figuren": {
+      "anna": {
+       "x": 5.6,
+       "z": -1.3,
+       "ry": 3.141592653589793,
+       "weg": false
+      },
+      "andrey": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Она́ хо́чет обменя́ть е́вро на рубли́.",
+     "de": "Sie möchte Euro in Rubel tauschen.",
+     "blick": "kurs"
+    },
+    {
+     "ru": "Здра́вствуйте! Како́й сего́дня курс?",
+     "de": "Guten Tag! Wie ist heute der Kurs?",
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 1.2,
+       "z": -3.9,
+       "ry": 3.141592653589793,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Мы покупа́ем е́вро по девяно́сто рубле́й.",
+     "de": "Wir kaufen den Euro für 90 Rubel an.",
+     "wer": "kassirsha",
+     "blick": "kurs",
+     "ort": {
+      "x": 6.0,
+      "z": -3.9,
+      "auf": {
+       "x": 7.97,
+       "y": 1.8,
+       "z": -4.05
+      }
+     }
+    },
+    {
+     "ru": "У меня́ сто е́вро.",
+     "de": "Ich habe hundert Euro.",
+     "wer": "anna"
+    },
+    {
+     "ru": "Зна́чит, вы полу́чите де́вять ты́сяч рубле́й.",
+     "de": "Dann bekommen Sie neuntausend Rubel.",
+     "wer": "kassirsha",
+     "blick": "kassa"
+    },
+    {
+     "ru": "Касси́рша кладёт купю́ры в счётную маши́нку.",
+     "de": "Die Kassiererin legt Scheine in die Zählmaschine.",
+     "blick": "schyotnaya"
+    },
+    {
+     "ru": "Маши́нка жужжи́т: раз, два, три, четы́ре…",
+     "de": "Die Maschine surrt: eins, zwei, drei, vier …",
+     "blick": "schyotnaya"
+    },
+    {
+     "ru": "Вот пять ты́сяч и четы́ре купю́ры по ты́сяче.",
+     "de": "Hier sind fünftausend und vier Tausenderscheine.",
+     "wer": "kassirsha",
+     "ort": {
+      "x": 2.0,
+      "z": -5.25,
+      "auf": {
+       "x": 1.2,
+       "y": 1.15,
+       "z": -4.2
+      }
+     }
+    },
+    {
+     "ru": "И ва́ша квита́нция.",
+     "de": "Und Ihre Quittung.",
+     "wer": "kassirsha",
+     "blick": "kvitantsiya"
+    },
+    {
+     "ru": "А копе́йки где?",
+     "de": "Und wo sind die Kopeken?",
+     "wer": "anna",
+     "ort": {
+      "x": 2.0,
+      "z": -5.25,
+      "auf": {
+       "x": 1.2,
+       "y": 1.2,
+       "z": -4.2
+      }
+     }
+    },
+    {
+     "ru": "Копе́ек нет. Но вот конфе́тка!",
+     "de": "Kopeken gibt es nicht. Aber hier ist ein Bonbon!",
+     "wer": "kassirsha",
+     "blick": "lotok"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Отку́да А́нна?",
+     "de": "Woher kommt Anna?",
+     "richtig": {
+      "ru": "Она́ из Герма́нии.",
+      "de": "Sie ist aus Deutschland."
+     },
+     "falsch": [
+      {
+       "ru": "Она́ из Петербу́рга.",
+       "de": "Sie ist aus Petersburg.",
+       "hinweis": "Lies den ersten Satz."
+      },
+      {
+       "ru": "Она́ из Фра́нции.",
+       "de": "Sie ist aus Frankreich.",
+       "hinweis": "Lies den ersten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "По како́му ку́рсу банк покупа́ет е́вро?",
+     "de": "Zu welchem Kurs kauft die Bank Euro?",
+     "richtig": {
+      "ru": "По девяно́сто рубле́й.",
+      "de": "Zu 90 Rubel."
+     },
+     "falsch": [
+      {
+       "ru": "По девятна́дцать рубле́й.",
+       "de": "Zu 19 Rubel.",
+       "hinweis": "девятна́дцать ist 19. девяно́сто ist 90."
+      },
+      {
+       "ru": "По девяно́сто пять рубле́й.",
+       "de": "Zu 95 Rubel.",
+       "hinweis": "95 ist der Verkaufskurs (прода́жа) auf der Tafel. Die Bank kauft Annas Euro."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько рубле́й получа́ет А́нна?",
+     "de": "Wie viele Rubel bekommt Anna?",
+     "richtig": {
+      "ru": "Де́вять ты́сяч.",
+      "de": "Neuntausend."
+     },
+     "falsch": [
+      {
+       "ru": "Девятьсо́т.",
+       "de": "Neunhundert.",
+       "hinweis": "Rechne: hundert Euro mal neunzig."
+      },
+      {
+       "ru": "Пять ты́сяч.",
+       "de": "Fünftausend.",
+       "hinweis": "Fünftausend ist nur der große Schein. Dazu kommen noch vier Tausender."
+      }
+     ]
+    },
+    {
+     "ru": "Что даёт касси́рша в конце́?",
+     "de": "Was gibt die Kassiererin am Ende?",
+     "richtig": {
+      "ru": "Конфе́тку.",
+      "de": "Ein Bonbon."
+     },
+     "falsch": [
+      {
+       "ru": "Моне́ту.",
+       "de": "Eine Münze.",
+       "hinweis": "Lies den letzten Satz."
+      },
+      {
+       "ru": "Тало́н.",
+       "de": "Eine Wartenummer.",
+       "hinweis": "Die Nummer zieht man selbst am Automaten."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    6,
+    7,
+    10
+   ]
+  },
+  {
+   "id": "kopilka_ist",
+   "ru": "Ба́бушкина копи́лка",
+   "de": "Omas Sparschwein",
+   "zeichen": "🐷",
+   "thema": "Ein Konto eröffnen und Geld einzahlen",
+   "szenen": [
+    {
+     "ru": "У ба́бушки Зо́и есть ста́рая копи́лка.",
+     "de": "Oma Soja hat ein altes Sparschwein.",
+     "blick": "kopilka",
+     "licht": "morgen",
+     "figuren": {
+      "zoya": {
+       "x": 6.0,
+       "z": -1.82,
+       "ry": 3.141592653589793,
+       "sitzt": false,
+       "podest": 0,
+       "weg": false
+      },
+      "anna": {
+       "weg": true
+      }
+     }
+    },
+    {
+     "ru": "Вну́ку ну́жен велосипе́д.",
+     "de": "Der Enkel braucht ein Fahrrad.",
+     "blick": "kopilka"
+    },
+    {
+     "ru": "Ба́бушка несёт копи́лку в банк.",
+     "de": "Die Oma trägt das Sparschwein zur Bank.",
+     "blick": "kopilka"
+    },
+    {
+     "ru": "Здра́вствуйте! Мо́жно откры́ть счёт?",
+     "de": "Guten Tag! Kann ich ein Konto eröffnen?",
+     "wer": "zoya",
+     "blick": "schyot"
+    },
+    {
+     "ru": "Коне́чно! Сади́тесь, пожа́луйста.",
+     "de": "Natürlich! Nehmen Sie bitte Platz.",
+     "wer": "konsultant",
+     "blick": "stul",
+     "figuren": {
+      "zoya": {
+       "x": 6.0,
+       "z": -1.82,
+       "ry": 3.141592653589793,
+       "sitzt": true,
+       "beine": true,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Снача́ла посчита́ем моне́ты.",
+     "de": "Zuerst zählen wir die Münzen.",
+     "wer": "konsultant",
+     "blick": "kopilka"
+    },
+    {
+     "ru": "Моне́ты звеня́т, их о́чень мно́го!",
+     "de": "Die Münzen klimpern, es sind sehr viele!",
+     "blick": "kopilka"
+    },
+    {
+     "ru": "Всего́ три ты́сячи два́дцать оди́н рубль.",
+     "de": "Insgesamt 3021 Rubel.",
+     "wer": "konsultant",
+     "blick": "kalkulyator"
+    },
+    {
+     "ru": "Подпиши́те догово́р вот здесь.",
+     "de": "Unterschreiben Sie den Vertrag genau hier.",
+     "wer": "konsultant",
+     "blick": "podpis"
+    },
+    {
+     "ru": "Ба́бушка берёт ру́чку и подпи́сывает.",
+     "de": "Die Oma nimmt den Stift und unterschreibt.",
+     "blick": "ruchka"
+    },
+    {
+     "ru": "Тепе́рь де́ньги лежа́т на счёте.",
+     "de": "Jetzt liegt das Geld auf dem Konto.",
+     "blick": "schyot"
+    },
+    {
+     "ru": "А когда́ бу́дет велосипе́д?",
+     "de": "Und wann gibt es das Fahrrad?",
+     "wer": "zoya"
+    },
+    {
+     "ru": "Весно́й! А копи́лку беру́ домо́й: бу́дем копи́ть опя́ть.",
+     "de": "Im Frühling! Und das Sparschwein nehme ich mit: Wir sparen wieder.",
+     "wer": "zoya",
+     "blick": "kopilka",
+     "figuren": {
+      "zoya": {
+       "x": 5.6,
+       "z": -1.2,
+       "ry": 0.0,
+       "sitzt": false,
+       "podest": 0,
+       "weg": false
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что ну́жно вну́ку?",
+     "de": "Was braucht der Enkel?",
+     "richtig": {
+      "ru": "Ему́ ну́жен велосипе́д.",
+      "de": "Er braucht ein Fahrrad."
+     },
+     "falsch": [
+      {
+       "ru": "Ему́ ну́жен компью́тер.",
+       "de": "Er braucht einen Computer.",
+       "hinweis": "Lies den zweiten Satz."
+      },
+      {
+       "ru": "Ему́ нужна́ копи́лка.",
+       "de": "Er braucht ein Sparschwein.",
+       "hinweis": "Das Sparschwein hat die Oma. Lies den zweiten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Что хо́чет откры́ть ба́бушка?",
+     "de": "Was will die Oma eröffnen?",
+     "richtig": {
+      "ru": "Она́ хо́чет откры́ть счёт.",
+      "de": "Sie will ein Konto eröffnen."
+     },
+     "falsch": [
+      {
+       "ru": "Она́ хо́чет откры́ть окно́.",
+       "de": "Sie will das Fenster öffnen.",
+       "hinweis": "откры́ть passt zu окно́, aber in der Bank geht es um ein Konto."
+      },
+      {
+       "ru": "Она́ хо́чет откры́ть сейф.",
+       "de": "Sie will den Tresor öffnen.",
+       "hinweis": "An den Tresor kommt sie nicht. Lies den vierten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько де́нег в копи́лке?",
+     "de": "Wie viel Geld ist im Sparschwein?",
+     "richtig": {
+      "ru": "Три ты́сячи два́дцать оди́н рубль.",
+      "de": "3021 Rubel."
+     },
+     "falsch": [
+      {
+       "ru": "Две ты́сячи два́дцать оди́н рубль.",
+       "de": "2021 Rubel.",
+       "hinweis": "две ты́сячи sind 2000. Lies den achten Satz."
+      },
+      {
+       "ru": "Три ты́сячи два́дцать рубле́й.",
+       "de": "3020 Rubel.",
+       "hinweis": "Am Ende steht оди́н рубль."
+      }
+     ]
+    },
+    {
+     "ru": "Что ба́бушка берёт домо́й?",
+     "de": "Was nimmt die Oma mit nach Hause?",
+     "richtig": {
+      "ru": "Копи́лку.",
+      "de": "Das Sparschwein."
+     },
+     "falsch": [
+      {
+       "ru": "Догово́р и стул.",
+       "de": "Den Vertrag und den Stuhl.",
+       "hinweis": "Den Stuhl lässt sie stehen. Lies den letzten Satz."
+      },
+      {
+       "ru": "Велосипе́д.",
+       "de": "Das Fahrrad.",
+       "hinweis": "Das Fahrrad kommt erst im Frühling."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    4,
+    6,
+    9,
+    11
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-bankomat": {
+    "ru": "банкома́т",
+    "de": "der Geldautomat"
+   },
+   "ziel-u-karta": {
+    "ru": "ка́рта",
+    "de": "die Bankkarte"
+   },
+   "ziel-u-schyot": {
+    "ru": "счёт",
+    "de": "das Konto, die Rechnung"
+   },
+   "ziel-u-kupyura": {
+    "ru": "купю́ра",
+    "de": "der Geldschein"
+   },
+   "ziel-u-moneta": {
+    "ru": "моне́та",
+    "de": "die Münze"
+   },
+   "ziel-u-kassa": {
+    "ru": "ка́сса",
+    "de": "die Kasse (Schalter)"
+   },
+   "ziel-u-kurs": {
+    "ru": "курс",
+    "de": "der Wechselkurs"
+   },
+   "ziel-u-ochered": {
+    "ru": "о́чередь",
+    "de": "die Warteschlange"
+   },
+   "ziel-u-talon": {
+    "ru": "тало́н",
+    "de": "die Wartenummer, der Abschnitt"
+   },
+   "ziel-u-podpis": {
+    "ru": "по́дпись",
+    "de": "die Unterschrift"
+   },
+   "ziel-u-seyf": {
+    "ru": "сейф",
+    "de": "der Tresor"
+   },
+   "ziel-u-perevod": {
+    "ru": "перево́д",
+    "de": "die Überweisung"
+   },
+   "ziel-u-kvitantsiya": {
+    "ru": "квита́нция",
+    "de": "die Quittung"
+   },
+   "ziel-u-pin": {
+    "ru": "пин-ко́д",
+    "de": "die PIN"
+   },
+   "ziel-u-kopilka": {
+    "ru": "копи́лка",
+    "de": "das Sparschwein"
+   },
+   "ziel-u-okoshko": {
+    "ru": "око́шко",
+    "de": "das Schalterfenster"
+   },
+   "ziel-u-pasport": {
+    "ru": "па́спорт",
+    "de": "der Reisepass"
+   },
+   "ziel-u-terminal": {
+    "ru": "термина́л",
+    "de": "das Kartenlesegerät"
+   },
+   "ziel-u-terminal_ocheredi": {
+    "ru": "автома́т с тало́нами",
+    "de": "der Nummernautomat"
+   },
+   "ziel-u-tablo": {
+    "ru": "табло́",
+    "de": "die Anzeigetafel"
+   },
+   "ziel-u-steklo": {
+    "ru": "стекло́",
+    "de": "die Glasscheibe"
+   },
+   "ziel-u-yacheyka": {
+    "ru": "яче́йка",
+    "de": "das Schließfach"
+   },
+   "ziel-u-kalkulyator": {
+    "ru": "калькуля́тор",
+    "de": "der Taschenrechner"
+   },
+   "ziel-u-portfel": {
+    "ru": "портфе́ль",
+    "de": "die Aktentasche"
+   },
+   "ziel-u-kreslo": {
+    "ru": "кре́сло",
+    "de": "der Sessel"
+   }
+  },
+  "zadaniya": {
+   "titel": "In der Bank helfen",
+   "text": "In der Filiale ist viel los. Hör zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "bank01",
+     "ru": "Где мо́жно снять де́ньги?",
+     "de": "Wo kann man Geld abheben?",
+     "ziel": "ziel-u-bankomat",
+     "hinweis": "Er steht an der linken Wand, mit Bildschirm.",
+     "falsch": {
+      "ziel-u-kassa": "An der Kasse geht das auch, aber hier ist der Automat gesucht.",
+      "ziel-u-terminal": "Das Lesegerät ist zum Bezahlen mit Karte."
+     },
+     "danach": {
+      "ru": "Банкома́т тут.",
+      "de": "Hier ist der Automat."
+     }
+    },
+    {
+     "id": "bank02",
+     "ru": "Возьми́те тало́н, пожа́луйста.",
+     "de": "Ziehen Sie bitte eine Nummer.",
+     "ziel": "ziel-u-talon",
+     "hinweis": "Er ragt aus dem Automaten an der Tür.",
+     "falsch": {
+      "ziel-u-terminal_ocheredi": "Das ist der Automat selbst. Gesucht ist der Zettel."
+     },
+     "danach": {
+      "ru": "Ваш но́мер – А восемна́дцать.",
+      "de": "Ihre Nummer ist A 18."
+     }
+    },
+    {
+     "id": "bank03",
+     "ru": "Встань в о́чередь.",
+     "de": "Stell dich in die Schlange.",
+     "ziel": "ziel-u-ochered",
+     "hinweis": "Die rote Absperrkordel vor den Schaltern.",
+     "falsch": {
+      "ziel-u-kreslo": "Sessel sind zum Warten im Sitzen. Gesucht ist die Schlange an der Kordel."
+     },
+     "danach": {
+      "ru": "Тепе́рь жди свой но́мер.",
+      "de": "Jetzt warte auf deine Nummer."
+     }
+    },
+    {
+     "id": "bank04",
+     "ru": "Распиши́тесь! Где ну́жно поста́вить по́дпись?",
+     "de": "Unterschreiben Sie! Wo muss die Unterschrift hin?",
+     "ziel": "ziel-u-podpis",
+     "hinweis": "Auf dem Vertrag auf dem Beratungstisch.",
+     "falsch": {
+      "ziel-u-schyot": "Das ist der Kontoauszug. Gesucht ist der Vertrag mit Unterschrift.",
+      "ziel-u-perevod": "Das ist das Überweisungsformular."
+     },
+     "danach": {
+      "ru": "По́дпись на ме́сте.",
+      "de": "Die Unterschrift sitzt."
+     }
+    },
+    {
+     "id": "bank05",
+     "ru": "Приложи́те ка́рту. Где ка́рта?",
+     "de": "Halten Sie die Karte hin. Wo ist die Karte?",
+     "ziel": "ziel-u-karta",
+     "hinweis": "Sie steckt im Geldautomaten.",
+     "falsch": {
+      "ziel-u-terminal": "Das ist das Lesegerät, die Karte steckt woanders."
+     },
+     "danach": {
+      "ru": "Ка́рта у меня́.",
+      "de": "Die Karte habe ich."
+     }
+    },
+    {
+     "id": "bank06",
+     "ru": "Введи́те пин-ко́д. Никому́ не говори́те!",
+     "de": "Geben Sie die PIN ein. Sagen Sie sie niemandem!",
+     "ziel": "ziel-u-pin",
+     "hinweis": "Die Tastatur am Geldautomaten.",
+     "falsch": {
+      "ziel-u-terminal": "Am Lesegerät gibt man die PIN beim Bezahlen ein. Hier geht es um den Automaten.",
+      "ziel-u-kalkulyator": "Das ist der Taschenrechner."
+     },
+     "danach": {
+      "ru": "Осторо́жно, за спино́й никого́?",
+      "de": "Vorsicht, steht niemand hinter dir?"
+     }
+    },
+    {
+     "id": "bank07",
+     "ru": "Покажи́те ваш па́спорт.",
+     "de": "Zeigen Sie Ihren Pass.",
+     "ziel": "ziel-u-pasport",
+     "hinweis": "Er liegt auf dem zweiten Schalter.",
+     "falsch": {
+      "ziel-u-portfel": "Das ist eine Aktentasche."
+     },
+     "danach": {
+      "ru": "Спаси́бо.",
+      "de": "Danke."
+     }
+    },
+    {
+     "id": "bank08",
+     "ru": "Како́й сего́дня курс? Посмотри́!",
+     "de": "Wie ist der Kurs heute? Schau!",
+     "ziel": "ziel-u-kurs",
+     "hinweis": "Die schwarze Tafel rechts an der Wand.",
+     "falsch": {
+      "ziel-u-tablo": "Das ist die Nummernanzeige, nicht die Kurstafel."
+     },
+     "danach": {
+      "ru": "Мы покупа́ем е́вро по девяно́сто.",
+      "de": "Wir kaufen den Euro zu 90."
+     }
+    },
+    {
+     "id": "bank09",
+     "ru": "Сде́лайте перево́д. Где бланк?",
+     "de": "Machen Sie eine Überweisung. Wo ist das Formular?",
+     "ziel": "ziel-u-perevod",
+     "hinweis": "Auf dem Schalter, Überschrift «Перево́д».",
+     "falsch": {
+      "ziel-u-schyot": "Das ist der Kontoauszug, nicht die Überweisung."
+     },
+     "danach": {
+      "ru": "Де́ньги ушли́.",
+      "de": "Das Geld ist unterwegs."
+     }
+    },
+    {
+     "id": "bank10",
+     "ru": "Не забу́дьте квита́нцию!",
+     "de": "Vergessen Sie die Quittung nicht!",
+     "ziel": "ziel-u-kvitantsiya",
+     "hinweis": "Der schmale Zettel am ersten Schalter.",
+     "falsch": {
+      "ziel-u-talon": "Das ist die Wartenummer, keine Quittung."
+     },
+     "danach": {
+      "ru": "Квита́нцию храни́те.",
+      "de": "Heben Sie die Quittung auf."
+     }
+    },
+    {
+     "id": "bank11",
+     "ru": "Положи́ моне́ты в копи́лку. Где копи́лка?",
+     "de": "Leg die Münzen ins Sparschwein. Wo ist es?",
+     "ziel": "ziel-u-kopilka",
+     "hinweis": "Es steht auf dem Beratungstisch.",
+     "falsch": {
+      "ziel-u-yacheyka": "Das sind die Schließfächer, kein Sparschwein."
+     },
+     "danach": {
+      "ru": "Дзынь! Копи́лка ра́да.",
+      "de": "Kling! Das Schwein freut sich."
+     }
+    },
+    {
+     "id": "bank12",
+     "ru": "Покажи́ большу́ю купю́ру.",
+     "de": "Zeig den großen Schein.",
+     "ziel": "ziel-u-kupyura",
+     "hinweis": "Scheine liegen am ersten Schalter.",
+     "falsch": {
+      "ziel-u-moneta": "Das ist eine Münze. Gesucht ist ein Schein aus Papier."
+     },
+     "danach": {
+      "ru": "Ты́сяча рубле́й!",
+      "de": "Tausend Rubel!"
+     }
+    },
+    {
+     "id": "bank13",
+     "ru": "Где лежа́т са́мые ва́жные ве́щи? Покажи́ сейф.",
+     "de": "Wo liegen die wichtigsten Sachen? Zeig den Tresor.",
+     "ziel": "ziel-u-seyf",
+     "hinweis": "Die große runde Tür hinten.",
+     "falsch": {
+      "ziel-u-yacheyka": "Das sind die Schließfächer. Der Tresor hat die große runde Tür."
+     },
+     "danach": {
+      "ru": "Сейф о́чень кре́пкий.",
+      "de": "Der Tresor ist sehr stabil."
+     }
+    },
+    {
+     "id": "bank14",
+     "ru": "Подойди́те к око́шку.",
+     "de": "Kommen Sie zum Schalter.",
+     "ziel": "ziel-u-okoshko",
+     "hinweis": "Schalter mit der gelben Nummer.",
+     "falsch": {
+      "ziel-u-steklo": "Das ist nur die Scheibe. Gesucht ist das Schalterfenster mit Nummer."
+     },
+     "danach": {
+      "ru": "Слу́шаю вас.",
+      "de": "Ja, bitte?"
+     }
+    },
+    {
+     "id": "bank15",
+     "ru": "Где обме́н де́нег? Покажи́ ка́ссу.",
+     "de": "Wo wird Geld gewechselt? Zeig die Kasse.",
+     "ziel": "ziel-u-kassa",
+     "hinweis": "Der Tresen mit dem Schild «Ка́сса».",
+     "falsch": {
+      "ziel-u-bankomat": "Am Automaten hebt man Geld ab, wechselt aber nicht."
+     },
+     "danach": {
+      "ru": "Ка́сса рабо́тает до шести́.",
+      "de": "Die Kasse hat bis sechs geöffnet."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "atm",
+   "titel": "Am Geldautomaten",
+   "zeichen": "🏧",
+   "art": "luecke",
+   "regel": "<p>Am Automaten steht der <b>Imperativ</b> in der höflichen Form (auf <b>-те</b>): встав<b>ьте</b>, введи́<b>те</b>, возьми́<b>те</b>. Das ist meist der <b>vollendete</b> Aspekt: eine einzelne Handlung. Nach <b>не забу́дьте</b> steht das, was man nicht liegen lassen soll, im <b>Akkusativ</b>.</p>",
+   "runde": 7,
+   "aufgaben": [
+    {
+     "text": "Снача́ла … ка́рту.",
+     "de": "Zuerst stecken Sie die Karte ein.",
+     "richtig": {
+      "text": "вста́вьте",
+      "erkl": "вста́вьте – höflicher Imperativ, vollendet: eine einzelne Handlung.",
+      "de": "Zuerst stecken Sie die Karte ein."
+     },
+     "falsch": [
+      {
+       "text": "вставля́ет",
+       "de": "er steckt ein",
+       "hinweis": "Das ist Gegenwart einer dritten Person. Die höfliche Aufforderung endet auf -те."
+      },
+      {
+       "text": "вста́вили",
+       "de": "Sie haben eingesteckt",
+       "hinweis": "Das ist Vergangenheit, keine Aufforderung."
+      }
+     ],
+     "blick": "karta"
+    },
+    {
+     "text": "Пото́м … пин-ко́д.",
+     "de": "Dann geben Sie die PIN ein.",
+     "richtig": {
+      "text": "введи́те",
+      "erkl": "введи́те – höflicher Imperativ von ввести́ (eingeben).",
+      "de": "Dann geben Sie die PIN ein."
+     },
+     "falsch": [
+      {
+       "text": "вво́дит",
+       "de": "er gibt ein",
+       "hinweis": "Das ist Gegenwart einer dritten Person, keine Aufforderung."
+      },
+      {
+       "text": "вво́дим",
+       "de": "wir geben ein",
+       "hinweis": "Das ist „wir“, keine höfliche Aufforderung."
+      }
+     ],
+     "blick": "pin"
+    },
+    {
+     "text": "… су́мму на экра́не.",
+     "de": "Wählen Sie den Betrag auf dem Bildschirm.",
+     "richtig": {
+      "text": "Вы́берите",
+      "erkl": "вы́берите – höflicher Imperativ von вы́брать (auswählen).",
+      "de": "Wählen Sie den Betrag auf dem Bildschirm."
+     },
+     "falsch": [
+      {
+       "text": "Выбира́ет",
+       "de": "er wählt aus",
+       "hinweis": "Das ist Gegenwart einer dritten Person, keine Aufforderung."
+      },
+      {
+       "text": "Вы́брал",
+       "de": "hat ausgewählt",
+       "hinweis": "Das ist Vergangenheit."
+      }
+     ],
+     "blick": "bankomat"
+    },
+    {
+     "text": "Не забу́дьте …!",
+     "de": "Vergessen Sie die Karte nicht!",
+     "richtig": {
+      "text": "ка́рту",
+      "erkl": "ка́рту – Akkusativ: was soll man nicht vergessen?",
+      "de": "Vergessen Sie die Karte nicht!"
+     },
+     "falsch": [
+      {
+       "text": "ка́рта",
+       "de": "die Karte",
+       "hinweis": "Das ist der Nominativ. Nach не забу́дьте steht der Akkusativ."
+      },
+      {
+       "text": "ка́ртой",
+       "de": "mit der Karte",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ],
+     "blick": "karta"
+    },
+    {
+     "text": "Пото́м … де́ньги.",
+     "de": "Danach nehmen Sie das Geld.",
+     "richtig": {
+      "text": "забери́те",
+      "erkl": "забери́те – höflicher Imperativ von забра́ть (mitnehmen).",
+      "de": "Danach nehmen Sie das Geld."
+     },
+     "falsch": [
+      {
+       "text": "забира́ет",
+       "de": "er nimmt mit",
+       "hinweis": "Das ist Gegenwart einer dritten Person, keine Aufforderung."
+      },
+      {
+       "text": "забира́л",
+       "de": "hat mitgenommen",
+       "hinweis": "Das ist Vergangenheit."
+      }
+     ],
+     "blick": "kupyura"
+    },
+    {
+     "text": "… чек. Он вам пригоди́тся.",
+     "de": "Nehmen Sie den Beleg. Er wird Ihnen nützen.",
+     "richtig": {
+      "text": "Возьми́те",
+      "erkl": "возьми́те – höflicher Imperativ von взять (nehmen).",
+      "de": "Nehmen Sie den Beleg. Er wird Ihnen nützen."
+     },
+     "falsch": [
+      {
+       "text": "Возьми́",
+       "de": "Nimm (du)",
+       "hinweis": "Das ist die du-Form. Die Bank spricht höflich: -те."
+      },
+      {
+       "text": "Берём",
+       "de": "Wir nehmen",
+       "hinweis": "Das ist „wir“, keine Aufforderung."
+      }
+     ],
+     "blick": "kvitantsiya"
+    },
+    {
+     "text": "Что́бы отмени́ть, … «Отме́на».",
+     "de": "Zum Abbrechen drücken Sie „Abbruch“.",
+     "richtig": {
+      "text": "нажми́те",
+      "erkl": "нажми́те – höflicher Imperativ von нажа́ть (drücken).",
+      "de": "Zum Abbrechen drücken Sie „Abbruch“."
+     },
+     "falsch": [
+      {
+       "text": "нажима́ет",
+       "de": "er drückt",
+       "hinweis": "Das ist Gegenwart einer dritten Person, keine Aufforderung."
+      },
+      {
+       "text": "нажима́ли",
+       "de": "haben gedrückt",
+       "hinweis": "Das ist Vergangenheit."
+      }
+     ],
+     "blick": "bankomat"
+    }
+   ]
+  },
+  {
+   "id": "rubli",
+   "titel": "Rubel nach Zahlen",
+   "zeichen": "🪙",
+   "art": "luecke",
+   "regel": "<p><b>1, 21, 31 …</b> → <b>рубль</b> · <b>2, 3, 4, 22 …</b> → <b>рубля́</b> · <b>5–20, 25–30 …</b> → <b>рубле́й</b>.</p><p>Entscheidend ist die <b>letzte Stelle</b>, außer bei 11–14: 11 рубле́й, 12 рубле́й.</p>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "Э́то сто́ит оди́н …",
+     "de": "Das kostet einen Rubel.",
+     "richtig": {
+      "text": "рубль",
+      "erkl": "оди́н рубль – nach 1 steht die Grundform.",
+      "de": "Das kostet einen Rubel."
+     },
+     "falsch": [
+      {
+       "text": "рубля́",
+       "de": "Rubel (2–4)",
+       "hinweis": "Nach оди́н bleibt es bei der Grundform."
+      },
+      {
+       "text": "рубле́й",
+       "de": "Rubel (ab 5)",
+       "hinweis": "рубле́й steht erst ab 5 (und bei 11–14)."
+      }
+     ],
+     "blick": "moneta"
+    },
+    {
+     "text": "У меня́ два …",
+     "de": "Ich habe zwei Rubel.",
+     "richtig": {
+      "text": "рубля́",
+      "erkl": "два рубля́ – nach 2, 3, 4 steht der Genitiv Einzahl.",
+      "de": "Ich habe zwei Rubel."
+     },
+     "falsch": [
+      {
+       "text": "рубль",
+       "de": "Rubel (1)",
+       "hinweis": "Nach два steht nicht die Grundform."
+      },
+      {
+       "text": "рубле́й",
+       "de": "Rubel (ab 5)",
+       "hinweis": "рубле́й steht erst ab 5."
+      }
+     ],
+     "blick": "moneta"
+    },
+    {
+     "text": "Сда́чи пять …",
+     "de": "Fünf Rubel Wechselgeld.",
+     "richtig": {
+      "text": "рубле́й",
+      "erkl": "пять рубле́й – ab 5 steht der Genitiv Mehrzahl.",
+      "de": "Fünf Rubel Wechselgeld."
+     },
+     "falsch": [
+      {
+       "text": "рубля́",
+       "de": "Rubel (2–4)",
+       "hinweis": "рубля́ gehört zu 2, 3, 4."
+      },
+      {
+       "text": "рубли́",
+       "de": "die Rubel",
+       "hinweis": "Nach Zahlen steht nicht der Nominativ Mehrzahl."
+      }
+     ],
+     "blick": "moneta"
+    },
+    {
+     "text": "Всего́ два́дцать оди́н …",
+     "de": "Insgesamt 21 Rubel.",
+     "richtig": {
+      "text": "рубль",
+      "erkl": "21: Es zählt die letzte Stelle 1 → рубль.",
+      "de": "Insgesamt 21 Rubel."
+     },
+     "falsch": [
+      {
+       "text": "рубле́й",
+       "de": "Rubel (ab 5)",
+       "hinweis": "Am Ende steht оди́н, also die Einzahl."
+      },
+      {
+       "text": "рубля́",
+       "de": "Rubel (2–4)",
+       "hinweis": "Am Ende steht eins, nicht zwei bis vier."
+      }
+     ],
+     "blick": "kalkulyator"
+    },
+    {
+     "text": "Я плачу́ два́дцать два …",
+     "de": "Ich zahle 22 Rubel.",
+     "richtig": {
+      "text": "рубля́",
+      "erkl": "22: letzte Stelle 2 → рубля́.",
+      "de": "Ich zahle 22 Rubel."
+     },
+     "falsch": [
+      {
+       "text": "рубль",
+       "de": "Rubel (1)",
+       "hinweis": "Am Ende steht два, nicht оди́н."
+      },
+      {
+       "text": "рубле́й",
+       "de": "Rubel (ab 5)",
+       "hinweis": "Am Ende steht два."
+      }
+     ],
+     "blick": "terminal"
+    },
+    {
+     "text": "Ему́ ну́жно оди́ннадцать …",
+     "de": "Er braucht elf Rubel.",
+     "richtig": {
+      "text": "рубле́й",
+      "erkl": "11–14 sind Ausnahmen: рубле́й, auch wenn die 1 am Ende steht.",
+      "de": "Er braucht elf Rubel."
+     },
+     "falsch": [
+      {
+       "text": "рубль",
+       "de": "Rubel (1)",
+       "hinweis": "11 ist eine Ausnahme: nicht рубль."
+      },
+      {
+       "text": "рубля́",
+       "de": "Rubel (2–4)",
+       "hinweis": "11 ist eine Ausnahme."
+      }
+     ],
+     "blick": "kupyura"
+    },
+    {
+     "text": "Вот купю́ра в ты́сячу …",
+     "de": "Hier ist ein Tausendrubelschein.",
+     "richtig": {
+      "text": "рубле́й",
+      "erkl": "ты́сяча рубле́й – nach ты́сяча steht immer Genitiv Mehrzahl.",
+      "de": "Hier ist ein Tausendrubelschein."
+     },
+     "falsch": [
+      {
+       "text": "рубля́",
+       "de": "Rubel (2–4)",
+       "hinweis": "Nach ты́сяча steht die Mehrzahl."
+      },
+      {
+       "text": "рубли́",
+       "de": "die Rubel",
+       "hinweis": "Nach ты́сяча steht Genitiv Mehrzahl."
+      }
+     ],
+     "blick": "kupyura"
+    },
+    {
+     "text": "У меня́ сто четы́ре …",
+     "de": "Ich habe 104 Rubel.",
+     "richtig": {
+      "text": "рубля́",
+      "erkl": "104: letzte Stelle 4 → рубля́.",
+      "de": "Ich habe 104 Rubel."
+     },
+     "falsch": [
+      {
+       "text": "рубле́й",
+       "de": "Rubel (ab 5)",
+       "hinweis": "Am Ende steht четы́ре."
+      },
+      {
+       "text": "рубль",
+       "de": "Rubel (1)",
+       "hinweis": "Am Ende steht четы́ре, nicht оди́н."
+      }
+     ],
+     "blick": "kassa"
+    }
+   ]
+  },
+  {
+   "id": "aspekt",
+   "titel": "Abheben, einzahlen, überweisen",
+   "zeichen": "🔁",
+   "art": "luecke",
+   "regel": "<p><b>Unvollendet</b> (wiederholt, gerade dabei): снима́ть, класть, переводи́ть. <b>Vollendet</b> (einmal, Ergebnis): снять, положи́ть, перевести́.</p><p><b>со счёта</b> (vom Konto, Genitiv) · <b>на счёт</b> (aufs Konto, Akkusativ) · <b>на счёте</b> (auf dem Konto, Präpositiv).</p>",
+   "runde": 7,
+   "aufgaben": [
+    {
+     "text": "Я хочу́ … де́ньги со счёта.",
+     "de": "Ich möchte Geld vom Konto abheben.",
+     "richtig": {
+      "text": "снять",
+      "erkl": "снять – vollendet: eine einzelne Abhebung.",
+      "de": "Ich möchte Geld vom Konto abheben."
+     },
+     "falsch": [
+      {
+       "text": "снима́л",
+       "de": "hob ab",
+       "hinweis": "Das ist Vergangenheit. Nach хочу́ steht die Grundform."
+      },
+      {
+       "text": "снима́ю",
+       "de": "ich hebe ab",
+       "hinweis": "Nach хочу́ steht die Grundform, nicht die 1. Person."
+      }
+     ],
+     "blick": "bankomat"
+    },
+    {
+     "text": "Вчера́ я … де́ньги на счёт.",
+     "de": "Gestern habe ich Geld aufs Konto eingezahlt.",
+     "richtig": {
+      "text": "положи́л",
+      "erkl": "положи́л – vollendet, abgeschlossen: das Geld ist jetzt auf dem Konto.",
+      "de": "Gestern habe ich Geld aufs Konto eingezahlt."
+     },
+     "falsch": [
+      {
+       "text": "кла́сть",
+       "de": "legen (Grundform)",
+       "hinweis": "Das ist die Grundform, hier braucht es die Vergangenheit."
+      },
+      {
+       "text": "положу́",
+       "de": "ich werde einzahlen",
+       "hinweis": "Das ist Zukunft. вчера́ zeigt die Vergangenheit."
+      }
+     ],
+     "blick": "schyot"
+    },
+    {
+     "text": "Ка́ждый ме́сяц па́па … де́ньги вну́ку.",
+     "de": "Jeden Monat überweist Papa dem Enkel Geld.",
+     "richtig": {
+      "text": "перево́дит",
+      "erkl": "перево́дит – unvollendet: es wiederholt sich (ка́ждый ме́сяц).",
+      "de": "Jeden Monat überweist Papa dem Enkel Geld."
+     },
+     "falsch": [
+      {
+       "text": "перевёл",
+       "de": "hat (einmal) überwiesen",
+       "hinweis": "Bei ка́ждый ме́сяц braucht man den unvollendeten Aspekt."
+      },
+      {
+       "text": "переведёт",
+       "de": "wird (einmal) überweisen",
+       "hinweis": "Das ist einmalige Zukunft. Es geschieht jeden Monat."
+      }
+     ],
+     "blick": "perevod"
+    },
+    {
+     "text": "Мне на́до … де́ньги на друго́й счёт.",
+     "de": "Ich muss Geld auf ein anderes Konto überweisen.",
+     "richtig": {
+      "text": "перевести́",
+      "erkl": "перевести́ – vollendet: diese eine Überweisung.",
+      "de": "Ich muss Geld auf ein anderes Konto überweisen."
+     },
+     "falsch": [
+      {
+       "text": "перевожу́",
+       "de": "ich überweise",
+       "hinweis": "Nach на́до steht die Grundform."
+      },
+      {
+       "text": "перевёл",
+       "de": "hat überwiesen",
+       "hinweis": "Nach на́до steht die Grundform, nicht die Vergangenheit."
+      }
+     ],
+     "blick": "perevod"
+    },
+    {
+     "text": "Она́ кладёт моне́ты … копи́лку.",
+     "de": "Sie steckt Münzen ins Sparschwein.",
+     "richtig": {
+      "text": "в",
+      "erkl": "в копи́лку – Akkusativ, denn wohin?",
+      "de": "Sie steckt Münzen ins Sparschwein."
+     },
+     "falsch": [
+      {
+       "text": "на",
+       "de": "auf",
+       "hinweis": "на bedeutet „auf“. In etwas hinein: в."
+      },
+      {
+       "text": "из",
+       "de": "aus",
+       "hinweis": "из heißt „heraus“. Die Münzen gehen hinein."
+      }
+     ],
+     "blick": "kopilka"
+    },
+    {
+     "text": "Он снял де́ньги … счёта.",
+     "de": "Er hat Geld vom Konto abgehoben.",
+     "richtig": {
+      "text": "со",
+      "erkl": "со счёта – „vom“ Konto, Genitiv nach с; vor сч schreibt man со.",
+      "de": "Er hat Geld vom Konto abgehoben."
+     },
+     "falsch": [
+      {
+       "text": "на",
+       "de": "auf",
+       "hinweis": "на счёт wäre „aufs Konto“."
+      },
+      {
+       "text": "из",
+       "de": "aus",
+       "hinweis": "Vom Konto heißt со счёта, nicht из счёта."
+      }
+     ],
+     "blick": "schyot"
+    },
+    {
+     "text": "На … счёте ещё есть де́ньги.",
+     "de": "Auf meinem Konto ist noch Geld.",
+     "richtig": {
+      "text": "моём",
+      "erkl": "на моём счёте – Präpositiv, denn wo?",
+      "de": "Auf meinem Konto ist noch Geld."
+     },
+     "falsch": [
+      {
+       "text": "мой",
+       "de": "mein",
+       "hinweis": "Das ist der Nominativ. на … (wo?) verlangt den Präpositiv."
+      },
+      {
+       "text": "моему́",
+       "de": "meinem (Dativ)",
+       "hinweis": "Das ist der Dativ. на (wo?) verlangt den Präpositiv."
+      }
+     ],
+     "blick": "schyot"
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Was gehört zusammen?",
+   "zeichen": "🔗",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Verbinde die russischen Bankwörter mit dem, was man damit tut.</p>",
+   "aufgaben": [
+    {
+     "titel": "Dinge am Schalter",
+     "paare": [
+      [
+       "купю́ра",
+       "Geld aus Papier"
+      ],
+      [
+       "моне́та",
+       "Geld aus Metall"
+      ],
+      [
+       "квита́нция",
+       "Nachweis einer Zahlung"
+      ],
+      [
+       "тало́н",
+       "Nummer zum Warten"
+      ],
+      [
+       "по́дпись",
+       "der eigene Name, von Hand"
+      ]
+     ]
+    },
+    {
+     "titel": "Verben",
+     "paare": [
+      [
+       "снять",
+       "abheben"
+      ],
+      [
+       "положи́ть",
+       "einzahlen"
+      ],
+      [
+       "перевести́",
+       "überweisen"
+      ],
+      [
+       "обменя́ть",
+       "wechseln"
+      ],
+      [
+       "подписа́ть",
+       "unterschreiben"
+      ]
+     ]
+    },
+    {
+     "titel": "Sicher bleiben",
+     "paare": [
+      [
+       "пин-ко́д",
+       "geheime Zahl"
+      ],
+      [
+       "сейф",
+       "gepanzerter Schrank"
+      ],
+      [
+       "ка́мера",
+       "beobachtet alles"
+      ],
+      [
+       "охра́нник",
+       "passt auf"
+      ],
+      [
+       "копи́лка",
+       "spart zu Hause"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

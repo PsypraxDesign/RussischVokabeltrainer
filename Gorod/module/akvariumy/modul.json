@@ -1,0 +1,40 @@
+{
+  "titel": {
+    "ru": "Аква́риумный отде́л",
+    "de": "Aquaristikabteilung"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в аква́риумный отде́л.",
+  "satz_hin_de": "Ich gehe in die Aquaristikabteilung.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Im Laden helfen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🐠",
+      "text": "Die Fische ziehen ihre Kreise …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "zoomagazin",
+      "zeichen": "🐹",
+      "ru": "В зоомагази́н",
+      "de": "Zoofachgeschäft"
+    }
+  ],
+  "farbe": "#2b6f96",
+  "breite": 250
+}

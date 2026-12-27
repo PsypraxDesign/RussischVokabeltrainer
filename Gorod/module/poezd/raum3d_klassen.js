@@ -124,6 +124,7 @@ export function klassen(k, h) {
         for (let i = 0; i < 26; i++) { const x = r() * w, y = py(0.35 + r() * 0.2), rr = 28 + r() * 30; wrap(x, 70, (xx) => { c.beginPath(); c.ellipse(xx, y, rr * 1.4, rr * 0.7, 0, 0, 7); c.fill(); }); }
     }, { kacheln: [1, 1] });
 
+    landBild.userData.horizont = (LY + LH - 1.0) / LH;          // Anteil von oben: dort beginnt der Boden (für den Winter)
     const schildM = stdMap(schilderBild, 0.6, 0.55), nummerM = stdMap(nummernBild, 0.6, 0.5);
     const landMat = new THREE.MeshBasicMaterial({ map: landBild, color: new THREE.Color(1.1, 1.1, 1.1) });
 
@@ -523,9 +524,10 @@ export function klassen(k, h) {
     }
 
     // ------------------------------------------------------------------ wandernde Landschaft (~20 Bilder/s, nur wenn man in der Nähe ist)
-    let nahe = true;
+    let nahe = true, rollt = true;
     const takt = setInterval(() => {
         if (!k.huelle.isConnected) { clearInterval(takt); return; }
+        if (!rollt) return;
         landBild.offset.x += 3.0 * 0.05 / ZEIT;                        // ≈ 3 m/s Bewegung der Landschaft
         if (nahe) k.fordere(1);
     }, 50);
@@ -547,6 +549,9 @@ export function klassen(k, h) {
             if (x >= W5.x1 + 1.2 && x <= W5.x2 && z >= 2.28) return (x >= 18.3 && x <= 26.5 && z >= 2.55 && z <= 3.15) ? 'kovyor' : 'koridor';
             return null;
         },
+        // Stufe poezdka: Zug hält oder rollt, Tageszeit vor den Fenstern
+        landschaftsBild: landBild,
+        fahrt(r, licht) { rollt = r; landMat.color.set(licht).multiplyScalar(1.1); },
         // aktion('platz', { ziel }): leuchtende Marke über dem Platz (true, wenn er in Wagen 5, 8 oder 9 liegt); null räumt ab
         aktion(name, daten) {
             if (name !== 'platz') return false;

@@ -1,0 +1,13 @@
+// Maltafel des Beratungszimmers: gemalte Porträts, Uhr, Türschild, Landschaftsbild, Teppich, Kalender.
+const GROESSE = 2048;
+const A = { font: 'Arial' };
+const FELDER = {
+    myasishchev: [200, 250, (c, w, h) => { portraet(c, w, h, { grund: '#c6bba6', haut: '#e8bd9c', haar: '#cfcbc2', kleid: '#3c3a42', brille: true }); c.fillStyle = '#f1e8d2'; c.fillRect(0, h - 32, w, 32); schrift(c, 'В. Н. МЯСИЩЕВ', w / 2, h - 16, 19, '#22201c', A); }],
+    karvasarskiy: [200, 250, (c, w, h) => { portraet(c, w, h, { grund: '#b7c2c0', haut: '#eabf9e', haar: '#54463a', kleid: '#44505e' }); c.fillStyle = '#f1e8d2'; c.fillRect(0, h - 32, w, 32); schrift(c, 'Б. Д. КАРВАСАРСКИЙ', w / 2, h - 16, 17, '#22201c', A); }],
+    uhr: [180, 180, (c, w, h) => { voll(c, w, h, '#fbf7ea'); for (let i = 1; i < 13; i++) { const a = i * Math.PI / 6; schrift(c, String(i), w / 2 + Math.sin(a) * 68, h / 2 - Math.cos(a) * 68, 22, '#222', A); } strich(c, '#1b1b1b', 8, [[w / 2, h / 2], [w / 2 - 38, h / 2]]); strich(c, '#1b1b1b', 5, [[w / 2, h / 2], [w / 2, h / 2 - 58]]); kreis(c, w / 2, h / 2, 7, '#b23a34'); }],
+    schild: [380, 190, (c, w, h) => { voll(c, w, h, '#f7f1e0'); c.strokeStyle = '#8a6a42'; c.lineWidth = 9; c.strokeRect(6, 6, w - 12, h - 12); schrift(c, 'Тихо!', w / 2, 60, 46, '#8a2f2a', A); schrift(c, 'Идёт беседа', w / 2, 128, 46, '#2a2118', A); }],
+    landschaft: [420, 280, (c, w, h) => { verlauf(c, w, h, '#cfe0ec', '#f0e6c8'); wolke(c, 110, 60, 130); c.fillStyle = '#7fa267'; c.beginPath(); c.ellipse(120, 260, 240, 90, 0, 0, 7); c.fill(); c.fillStyle = '#6d8f5a'; c.beginPath(); c.ellipse(360, 270, 200, 80, 0, 0, 7); c.fill(); strich(c, '#6c9fc0', 16, [[420, 200], [300, 230], [210, 228], [90, 270]]); [50, 80, 330, 365].forEach((x, i) => { strich(c, '#f4f0e6', 5, [[x, 215], [x, 140 - (i % 2) * 14]]); kreis(c, x, 130 - (i % 2) * 14, 26, '#8fb45f'); }); }],
+    teppich: [460, 340, (c, w, h) => musterteppich(c, w, h, { grund: '#56705f', rand: '#2e4238', hell: '#e3d4ac', zier: '#c08a52', felder: 2 })],
+    kalendar: [150, 200, (c, w, h) => { voll(c, w, h, '#fdfaf0'); c.fillStyle = '#3f6b5a'; c.fillRect(0, 0, w, 46); schrift(c, 'АПРЕЛЬ', w / 2, 24, 24, '#fff', A); for (let i = 0; i < 30; i++) schrift(c, String(i + 1), 18 + (i % 7) * 19, 68 + Math.floor(i / 7) * 27, 14, i % 7 > 4 ? '#b23a34' : '#333', A); c.strokeStyle = '#b23a34'; c.lineWidth = 3; c.beginPath(); c.arc(18 + 1 * 19, 95, 11, 0, 7); c.stroke(); }],
+    block: [130, 180, (c, w, h) => { voll(c, w, h, '#fdf6d8'); for (let i = 0; i < 9; i++) strich(c, '#9ab0c8', 2, [[10, 34 + i * 16], [w - 10, 34 + i * 16]]); schrift(c, 'Вт, 10:00', w / 2, 46, 20, '#2f4d9a'); strich(c, '#b23a34', 2, [[24, 4], [24, h - 4]]); }],
+};

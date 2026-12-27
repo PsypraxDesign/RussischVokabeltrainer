@@ -1,0 +1,2932 @@
+{
+ "entdecken_hinweis": "Ein altes U-Boot, heute ein Museum. Tippe alles an: Jedes Ding hat einen Namen.",
+ "woerter": [
+  {
+   "id": "periskop",
+   "ru": "периско́п",
+   "de": "das Periskop",
+   "genus": "m",
+   "hotspot": "hs-periskop",
+   "satz": "Команди́р смо́трит в периско́п.",
+   "satz_de": "Der Kommandant schaut durch das Periskop.",
+   "hinweis": "в периско́п – Akkusativ, denn wohin schaut man? Männlich und unbelebt: unverändert."
+  },
+  {
+   "id": "lyuk",
+   "ru": "люк",
+   "de": "die Luke",
+   "genus": "m",
+   "hotspot": "hs-lyuk",
+   "satz": "Закро́йте люк!",
+   "satz_de": "Schließt die Luke!",
+   "hinweis": "люк – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "trap",
+   "ru": "трап",
+   "de": "die Schiffsleiter",
+   "genus": "m",
+   "hotspot": "hs-trap",
+   "satz": "Матро́с поднима́ется по тра́пу.",
+   "satz_de": "Der Matrose steigt die Leiter hinauf.",
+   "hinweis": "по тра́пу – Dativ, denn по (auf, entlang) verlangt ihn. Endung -у."
+  },
+  {
+   "id": "shturval",
+   "ru": "штурва́л",
+   "de": "das Steuerrad",
+   "genus": "m",
+   "hotspot": "hs-shturval",
+   "satz": "Матро́с стои́т у штурва́ла.",
+   "satz_de": "Der Matrose steht am Steuerrad.",
+   "hinweis": "у штурва́ла – Genitiv, denn у (an, bei) verlangt ihn. Endung -а."
+  },
+  {
+   "id": "kompas",
+   "ru": "ко́мпас",
+   "de": "der Kompass",
+   "genus": "m",
+   "hotspot": "hs-kompas",
+   "satz": "Ко́мпас пока́зывает на се́вер.",
+   "satz_de": "Der Kompass zeigt nach Norden.",
+   "hinweis": "на се́вер – Akkusativ, denn wohin zeigt er?"
+  },
+  {
+   "id": "karta",
+   "ru": "морска́я ка́рта",
+   "de": "die Seekarte",
+   "genus": "f",
+   "hotspot": "hs-karta",
+   "satz": "На морско́й ка́рте Ба́ренцево мо́ре.",
+   "satz_de": "Auf der Seekarte ist die Barentssee.",
+   "hinweis": "на морско́й ка́рте – Präpositiv, denn wo? Endungen -ой und -е."
+  },
+  {
+   "id": "manometr",
+   "ru": "мано́метр",
+   "de": "das Manometer",
+   "genus": "m",
+   "hotspot": "hs-manometr",
+   "satz": "Прове́рь мано́метр!",
+   "satz_de": "Prüf das Manometer!",
+   "hinweis": "мано́метр – Akkusativ, denn was? Unbelebt: unverändert."
+  },
+  {
+   "id": "ventil",
+   "ru": "ве́нтиль",
+   "de": "das Ventil",
+   "genus": "m",
+   "hotspot": "hs-ventil",
+   "satz": "Откро́йте ве́нтиль!",
+   "satz_de": "Öffnet das Ventil!",
+   "hinweis": "ве́нтиль – männlich, obwohl er auf -ь endet. Akkusativ = Nominativ."
+  },
+  {
+   "id": "truby",
+   "ru": "тру́бы",
+   "de": "die Rohre",
+   "genus": "pl",
+   "hotspot": "hs-truby",
+   "satz": "Тру́бы иду́т по всей ло́дке.",
+   "satz_de": "Die Rohre laufen durch das ganze Boot.",
+   "hinweis": "по всей ло́дке – Dativ, denn по verlangt ihn."
+  },
+  {
+   "id": "koika",
+   "ru": "ко́йка",
+   "de": "die Koje",
+   "genus": "f",
+   "hotspot": "hs-koika",
+   "satz": "Матро́с спит на ко́йке.",
+   "satz_de": "Der Matrose schläft in der Koje.",
+   "hinweis": "на ко́йке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "dizel",
+   "ru": "ди́зель",
+   "de": "der Dieselmotor",
+   "genus": "m",
+   "hotspot": "hs-dizel",
+   "satz": "Ди́зель о́чень гро́мко гуди́т.",
+   "satz_de": "Der Diesel brummt sehr laut.",
+   "hinweis": "ди́зель ist männlich, obwohl er auf -ь endet."
+  },
+  {
+   "id": "torpeda",
+   "ru": "торпе́да",
+   "de": "der Torpedo",
+   "genus": "f",
+   "hotspot": "hs-torpeda",
+   "satz": "Э́то ста́рая торпе́да из музе́я.",
+   "satz_de": "Das ist ein alter Torpedo aus dem Museum.",
+   "hinweis": "из музе́я – Genitiv, denn из (aus) verlangt ihn."
+  },
+  {
+   "id": "torpedny_apparat",
+   "ru": "торпе́дный аппара́т",
+   "de": "das Torpedorohr",
+   "genus": "m",
+   "hotspot": "hs-torpedny_apparat",
+   "satz": "Торпе́дный аппара́т давно́ не рабо́тает.",
+   "satz_de": "Das Torpedorohr arbeitet schon lange nicht mehr.",
+   "hinweis": "Männliches Adjektiv auf -ый, denn аппара́т ist männlich."
+  },
+  {
+   "id": "plita",
+   "ru": "плита́",
+   "de": "der Herd",
+   "genus": "f",
+   "hotspot": "hs-plita",
+   "satz": "Кастрю́ля стои́т на плите́.",
+   "satz_de": "Der Topf steht auf dem Herd.",
+   "hinweis": "на плите́ – Präpositiv, denn wo? Die Betonung bleibt am Ende."
+  },
+  {
+   "id": "kastryulya",
+   "ru": "кастрю́ля",
+   "de": "der Kochtopf",
+   "genus": "f",
+   "hotspot": "hs-kastryulya",
+   "satz": "В кастрю́ле вари́тся борщ.",
+   "satz_de": "Im Topf kocht der Borschtsch.",
+   "hinweis": "в кастрю́ле – Präpositiv, denn wo? Endung -я → -е."
+  },
+  {
+   "id": "kot",
+   "ru": "кот",
+   "de": "der Kater",
+   "genus": "m",
+   "hotspot": "hs-kot",
+   "satz": "Кот Ми́чман спит на ко́йке.",
+   "satz_de": "Kater Mitschman schläft in der Koje.",
+   "hinweis": "на ко́йке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "hotspot": "hs-chasy",
+   "satz": "Часы́ пока́зывают по́лдень.",
+   "satz_de": "Die Uhr zeigt Mittag.",
+   "hinweis": "часы́ steht immer in der Mehrzahl, deshalb пока́зывают."
+  },
+  {
+   "id": "kolokol",
+   "ru": "ко́локол",
+   "de": "die Schiffsglocke",
+   "genus": "m",
+   "hotspot": "hs-kolokol",
+   "satz": "Команди́р звони́т в ко́локол.",
+   "satz_de": "Der Kommandant läutet die Glocke.",
+   "hinweis": "звони́ть в + Akkusativ: в ко́локол."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "pereborka",
+   "ru": "перебо́рка",
+   "de": "das Schott (Trennwand)",
+   "genus": "f",
+   "satz": "В перебо́рке есть люк.",
+   "satz_de": "Im Schott ist eine Luke.",
+   "hinweis": "в перебо́рке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка",
+   "de": "das Schild",
+   "genus": "f",
+   "satz": "На табли́чке напи́сано «Ка́мбуз».",
+   "satz_de": "Auf dem Schild steht „Kombüse“.",
+   "hinweis": "на табли́чке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "shpangout",
+   "ru": "шпанго́ут",
+   "de": "der Spant (Rippe des Rumpfs)",
+   "genus": "m",
+   "satz": "Шпанго́уты де́ржат ко́рпус.",
+   "satz_de": "Die Spanten halten den Rumpf.",
+   "hinweis": "ко́рпус – Akkusativ, denn was? Unbelebt: unverändert."
+  },
+  {
+   "id": "rychag",
+   "ru": "рыча́г",
+   "de": "der Hebel",
+   "genus": "m",
+   "satz": "Не тро́гайте рыча́г!",
+   "satz_de": "Fasst den Hebel nicht an!",
+   "hinweis": "рыча́г – Akkusativ, denn was? Unbelebt: unverändert."
+  },
+  {
+   "id": "instrumenty",
+   "ru": "инструме́нты",
+   "de": "das Werkzeug",
+   "genus": "pl",
+   "satz": "Инструме́нты вися́т на стене́.",
+   "satz_de": "Das Werkzeug hängt an der Wand.",
+   "hinweis": "на стене́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "ognetushitel",
+   "ru": "огнетуши́тель",
+   "de": "der Feuerlöscher",
+   "genus": "m",
+   "satz": "Огнетуши́тель виси́т у две́ри.",
+   "satz_de": "Der Feuerlöscher hängt an der Tür.",
+   "hinweis": "у две́ри – Genitiv, denn у verlangt ihn: дверь → две́ри."
+  },
+  {
+   "id": "spasatelny_krug",
+   "ru": "спаса́тельный круг",
+   "de": "der Rettungsring",
+   "genus": "m",
+   "satz": "Спаса́тельный круг кра́сный и бе́лый.",
+   "satz_de": "Der Rettungsring ist rot-weiß.",
+   "hinweis": "круг ist männlich: кра́сный и бе́лый."
+  },
+  {
+   "id": "vedro",
+   "ru": "ведро́",
+   "de": "der Eimer",
+   "genus": "n",
+   "satz": "Ведро́ стои́т в углу́.",
+   "satz_de": "Der Eimer steht in der Ecke.",
+   "hinweis": "в углу́ – Präpositiv, denn wo? Sonderendung -у́."
+  },
+  {
+   "id": "dukhovka",
+   "ru": "духо́вка",
+   "de": "der Backofen",
+   "genus": "f",
+   "satz": "Хлеб в духо́вке.",
+   "satz_de": "Das Brot ist im Backofen.",
+   "hinweis": "в духо́вке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "chainik",
+   "ru": "ча́йник",
+   "de": "der Wasserkessel",
+   "genus": "m",
+   "satz": "Ча́йник уже́ горя́чий.",
+   "satz_de": "Der Kessel ist schon heiß.",
+   "hinweis": "ча́йник ist männlich: горя́чий."
+  },
+  {
+   "id": "polka",
+   "ru": "по́лка",
+   "de": "das Wandbrett",
+   "genus": "f",
+   "satz": "На по́лке лежа́т о́вощи.",
+   "satz_de": "Auf dem Brett liegt Gemüse.",
+   "hinweis": "на по́лке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "sol",
+   "ru": "соль",
+   "de": "das Salz",
+   "genus": "f",
+   "satz": "В борще́ нет со́ли.",
+   "satz_de": "Im Borschtsch fehlt Salz.",
+   "hinweis": "нет со́ли – Genitiv, denn нет verlangt ihn. соль ist weiblich."
+  },
+  {
+   "id": "svyokla",
+   "ru": "свёкла",
+   "de": "die Rote Bete",
+   "genus": "f",
+   "satz": "Борщ без свёклы – не борщ.",
+   "satz_de": "Borschtsch ohne Rote Bete ist kein Borschtsch.",
+   "hinweis": "без свёклы – Genitiv, denn без (ohne) verlangt ihn."
+  },
+  {
+   "id": "kapusta",
+   "ru": "капу́ста",
+   "de": "der Kohl",
+   "genus": "f",
+   "satz": "Кок ре́жет капу́сту.",
+   "satz_de": "Der Koch schneidet Kohl.",
+   "hinweis": "капу́сту – Akkusativ, denn was? Endung -а → -у."
+  },
+  {
+   "id": "morkov",
+   "ru": "морко́вь",
+   "de": "die Möhren",
+   "genus": "f",
+   "satz": "Возьми́те морко́вь!",
+   "satz_de": "Nehmt die Möhren!",
+   "hinweis": "морко́вь – weiblich auf -ь: Akkusativ = Nominativ."
+  },
+  {
+   "id": "kartofel",
+   "ru": "карто́фель",
+   "de": "die Kartoffeln",
+   "genus": "m",
+   "satz": "В я́щике карто́фель.",
+   "satz_de": "In der Kiste sind Kartoffeln.",
+   "hinweis": "карто́фель ist männlich und steht nur in der Einzahl."
+  },
+  {
+   "id": "tarelka",
+   "ru": "таре́лка",
+   "de": "der Teller",
+   "genus": "f",
+   "satz": "Борщ в таре́лке.",
+   "satz_de": "Der Borschtsch ist im Teller.",
+   "hinweis": "в таре́лке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "kruzhka",
+   "ru": "кру́жка",
+   "de": "der Becher",
+   "genus": "f",
+   "satz": "Дай мне кру́жку ча́я.",
+   "satz_de": "Gib mir einen Becher Tee.",
+   "hinweis": "кру́жку – Akkusativ (was?); ча́я – Genitiv, denn ein Becher wovon?"
+  },
+  {
+   "id": "khleb",
+   "ru": "хлеб",
+   "de": "das Brot",
+   "genus": "m",
+   "satz": "Мы еди́м борщ с хле́бом.",
+   "satz_de": "Wir essen Borschtsch mit Brot.",
+   "hinweis": "с хле́бом – Instrumental, denn с (mit) verlangt ihn."
+  },
+  {
+   "id": "lozhka",
+   "ru": "ло́жка",
+   "de": "der Löffel",
+   "genus": "f",
+   "satz": "Я ем борщ ло́жкой.",
+   "satz_de": "Ich esse den Borschtsch mit dem Löffel.",
+   "hinweis": "ло́жкой – Instrumental, denn womit? Endung -а → -ой."
+  },
+  {
+   "id": "stol",
+   "ru": "стол",
+   "de": "der Tisch",
+   "genus": "m",
+   "satz": "Матро́сы сидя́т за столо́м.",
+   "satz_de": "Die Matrosen sitzen am Tisch.",
+   "hinweis": "за столо́м – Instrumental, denn за bei „wo?“."
+  },
+  {
+   "id": "skameika",
+   "ru": "скаме́йка",
+   "de": "die Bank",
+   "genus": "f",
+   "satz": "Кок сиди́т на скаме́йке.",
+   "satz_de": "Der Koch sitzt auf der Bank.",
+   "hinweis": "на скаме́йке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "kalendar",
+   "ru": "календа́рь",
+   "de": "der Kalender",
+   "genus": "m",
+   "satz": "На календаре́ дека́брь.",
+   "satz_de": "Der Kalender zeigt Dezember.",
+   "hinweis": "на календаре́ – Präpositiv, denn wo? Die Betonung wandert ans Ende."
+  },
+  {
+   "id": "plakat",
+   "ru": "плака́т",
+   "de": "das Plakat",
+   "genus": "m",
+   "satz": "На плака́те напи́сано «Тишина́!».",
+   "satz_de": "Auf dem Plakat steht „Ruhe!“.",
+   "hinweis": "на плака́те – Präpositiv, denn wo?"
+  },
+  {
+   "id": "tsirkul",
+   "ru": "ци́ркуль",
+   "de": "der Zirkel",
+   "genus": "m",
+   "satz": "Команди́р берёт ци́ркуль.",
+   "satz_de": "Der Kommandant nimmt den Zirkel.",
+   "hinweis": "ци́ркуль ist männlich, Akkusativ = Nominativ."
+  },
+  {
+   "id": "binokl",
+   "ru": "бино́кль",
+   "de": "das Fernglas",
+   "genus": "m",
+   "satz": "Бино́кль лежи́т на столе́.",
+   "satz_de": "Das Fernglas liegt auf dem Tisch.",
+   "hinweis": "на столе́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "mikrofon",
+   "ru": "перегово́рная труба́",
+   "de": "das Sprachrohr",
+   "genus": "f",
+   "satz": "Команди́р говори́т в перегово́рную трубу́.",
+   "satz_de": "Der Kommandant spricht ins Sprachrohr.",
+   "hinweis": "в перегово́рную трубу́ – Akkusativ, denn wohin spricht er? Endungen -ую und -у."
+  },
+  {
+   "id": "telefon",
+   "ru": "телефо́н",
+   "de": "das Telefon",
+   "genus": "m",
+   "satz": "Телефо́н виси́т на стене́.",
+   "satz_de": "Das Telefon hängt an der Wand.",
+   "hinweis": "на стене́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "lampochka",
+   "ru": "авари́йная ла́мпа",
+   "de": "die Alarmlampe",
+   "genus": "f",
+   "satz": "Авари́йная ла́мпа гори́т кра́сным све́том.",
+   "satz_de": "Die Alarmlampe leuchtet rot.",
+   "hinweis": "кра́сным све́том – Instrumental, denn mit welchem Licht?"
+  },
+  {
+   "id": "odeyalo",
+   "ru": "одея́ло",
+   "de": "die Decke",
+   "genus": "n",
+   "satz": "Одея́ло лежи́т на ко́йке.",
+   "satz_de": "Die Decke liegt in der Koje.",
+   "hinweis": "на ко́йке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "podushka",
+   "ru": "поду́шка",
+   "de": "das Kissen",
+   "genus": "f",
+   "satz": "Под поду́шкой лежи́т письмо́.",
+   "satz_de": "Unter dem Kissen liegt ein Brief.",
+   "hinweis": "под поду́шкой – Instrumental, denn под bei „wo?“."
+  },
+  {
+   "id": "foto",
+   "ru": "фотогра́фия",
+   "de": "das Foto",
+   "genus": "f",
+   "satz": "На фотогра́фии ста́рая ло́дка.",
+   "satz_de": "Auf dem Foto ist ein altes Boot.",
+   "hinweis": "на фотогра́фии – Präpositiv, denn wo? Endung -ия → -ии."
+  },
+  {
+   "id": "kniga",
+   "ru": "кни́га",
+   "de": "das Buch",
+   "genus": "f",
+   "satz": "Матро́с чита́ет кни́гу.",
+   "satz_de": "Der Matrose liest ein Buch.",
+   "hinweis": "кни́гу – Akkusativ, denn was? Endung -а → -у."
+  },
+  {
+   "id": "furazhka",
+   "ru": "фура́жка",
+   "de": "die Schirmmütze",
+   "genus": "f",
+   "satz": "Команди́р надева́ет фура́жку.",
+   "satz_de": "Der Kommandant setzt die Mütze auf.",
+   "hinweis": "фура́жку – Akkusativ, denn was? Endung -а → -у."
+  },
+  {
+   "id": "kitel",
+   "ru": "ки́тель",
+   "de": "die Uniformjacke",
+   "genus": "m",
+   "satz": "Ки́тель виси́т у ко́йки.",
+   "satz_de": "Die Uniformjacke hängt an der Koje.",
+   "hinweis": "у ко́йки – Genitiv, denn у verlangt ihn."
+  },
+  {
+   "id": "sunduk",
+   "ru": "рунду́к",
+   "de": "die Seekiste",
+   "genus": "m",
+   "satz": "В рундуке́ мои́ ве́щи.",
+   "satz_de": "In der Seekiste sind meine Sachen.",
+   "hinweis": "в рундуке́ – Präpositiv, denn wo? Die Betonung wandert ans Ende."
+  },
+  {
+   "id": "botinki",
+   "ru": "боти́нки",
+   "de": "die Schuhe",
+   "genus": "pl",
+   "satz": "Боти́нки стоя́т под ко́йкой.",
+   "satz_de": "Die Schuhe stehen unter der Koje.",
+   "hinweis": "под ко́йкой – Instrumental, denn под bei „wo?“."
+  },
+  {
+   "id": "stellazh",
+   "ru": "стелла́ж",
+   "de": "das Gestell",
+   "genus": "m",
+   "satz": "Торпе́ды лежа́т на стеллаже́.",
+   "satz_de": "Die Torpedos liegen im Gestell.",
+   "hinweis": "на стеллаже́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "yashchik",
+   "ru": "я́щик",
+   "de": "die Kiste",
+   "genus": "m",
+   "satz": "На я́щике лежи́т бума́га.",
+   "satz_de": "Auf der Kiste liegt ein Blatt.",
+   "hinweis": "на я́щике – Präpositiv, denn wo?"
+  },
+  {
+   "id": "retsept",
+   "ru": "реце́пт",
+   "de": "das Rezept",
+   "genus": "m",
+   "satz": "Кок и́щет реце́пт борща́.",
+   "satz_de": "Der Koch sucht das Borschtsch-Rezept.",
+   "hinweis": "реце́пт борща́ – Genitiv, denn das Rezept wovon?"
+  },
+  {
+   "id": "fonarik",
+   "ru": "фона́рик",
+   "de": "die Taschenlampe",
+   "genus": "m",
+   "satz": "Возьми́ фона́рик: здесь темно́.",
+   "satz_de": "Nimm die Taschenlampe: Hier ist es dunkel.",
+   "hinweis": "фона́рик – Akkusativ, unbelebt: unverändert."
+  },
+  {
+   "id": "yakor",
+   "ru": "я́корь",
+   "de": "der Anker",
+   "genus": "m",
+   "satz": "Я́корь виси́т на перебо́рке.",
+   "satz_de": "Der Anker hängt am Schott.",
+   "hinweis": "я́корь ist männlich, obwohl er auf -ь endet."
+  },
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die Lampe",
+   "genus": "f",
+   "satz": "Ла́мпа гори́т под потолко́м.",
+   "satz_de": "Die Lampe brennt unter der Decke.",
+   "hinweis": "под потолко́м – Instrumental, denn под bei „wo?“: потоло́к → потолко́м."
+  },
+  {
+   "id": "stena",
+   "ru": "борт",
+   "de": "die Bordwand",
+   "genus": "m",
+   "satz": "Борт холо́дный и мо́крый.",
+   "satz_de": "Die Bordwand ist kalt und feucht.",
+   "hinweis": "борт ist männlich: холо́дный."
+  },
+  {
+   "id": "potolok",
+   "ru": "подволо́к",
+   "de": "die Decke im Schiff",
+   "genus": "m",
+   "satz": "Подволо́к в ло́дке ни́зкий.",
+   "satz_de": "Die Decke im Boot ist niedrig.",
+   "hinweis": "Seemannswort: auf Schiffen heißt die Decke подволо́к."
+  },
+  {
+   "id": "pol",
+   "ru": "па́луба",
+   "de": "der Boden (das Deck)",
+   "genus": "f",
+   "satz": "Па́луба из желе́за.",
+   "satz_de": "Das Deck ist aus Eisen.",
+   "hinweis": "из желе́за – Genitiv, denn из (aus) verlangt ihn."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Дверь ведёт на прича́л.",
+   "satz_de": "Die Tür führt auf den Kai.",
+   "hinweis": "на прича́л – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "komandir",
+   "ru": "команди́р",
+   "de": "der Kommandant",
+   "genus": "m",
+   "satz": "Команди́р Орло́в ждёт вас.",
+   "satz_de": "Kommandant Orlow erwartet Sie.",
+   "hinweis": "вас – Akkusativ, denn wen erwartet er?"
+  },
+  {
+   "id": "kok",
+   "ru": "кок",
+   "de": "der Schiffskoch",
+   "genus": "m",
+   "satz": "Кок ва́рит борщ.",
+   "satz_de": "Der Schiffskoch kocht Borschtsch.",
+   "hinweis": "борщ – Akkusativ, denn was? Unbelebt: unverändert."
+  },
+  {
+   "id": "matros",
+   "ru": "матро́с",
+   "de": "der Matrose",
+   "genus": "m",
+   "satz": "Матро́с чи́стит торпе́дный аппара́т.",
+   "satz_de": "Der Matrose putzt das Torpedorohr.",
+   "hinweis": "Akkusativ, denn was? Unbelebt: unverändert."
+  }
+ ],
+ "raum": {
+  "helligkeit": 1.5,
+  "start": {
+   "x": 1.8,
+   "z": -6.4,
+   "dreh": 0.0,
+   "neig": -0.1
+  },
+  "orte": [
+   {
+    "x": 1.8,
+    "z": -6.4,
+    "dreh": 0.0,
+    "neig": -0.1,
+    "ru": "Центра́льный пост",
+    "de": "Zentrale"
+   },
+   {
+    "x": 1.8,
+    "z": -2.7,
+    "dreh": 3.141592653589793,
+    "neig": -0.2,
+    "ru": "Маши́нное отделе́ние",
+    "de": "Maschinenraum"
+   },
+   {
+    "x": 1.8,
+    "z": -3.35,
+    "dreh": 0.0,
+    "neig": -0.3,
+    "ru": "Ка́мбуз",
+    "de": "Kombüse"
+   },
+   {
+    "x": 1.8,
+    "z": -9.9,
+    "dreh": 0.0,
+    "neig": -0.2,
+    "ru": "Ку́брик",
+    "de": "Mannschaftsraum"
+   },
+   {
+    "x": 1.8,
+    "z": -12.1,
+    "dreh": 0.0,
+    "neig": -0.2,
+    "ru": "Торпе́дный отсе́к",
+    "de": "Torpedoraum"
+   }
+  ],
+  "figuren": {
+   "komandir": {
+    "name": "Команди́р Орло́в",
+    "stimme": "maennlich",
+    "haar": "#9a958d",
+    "oben": "#2b3d5a",
+    "hose": "#22304a",
+    "x": 1.2,
+    "z": -9.0,
+    "ry": 0.35,
+    "wort": "komandir"
+   },
+   "kok": {
+    "name": "Дя́дя Ми́ша",
+    "stimme": "maennlich",
+    "haar": "#6a4a30",
+    "oben": "#e8e4da",
+    "hose": "#3a3f4a",
+    "x": 2.35,
+    "z": -5.6,
+    "ry": -1.0,
+    "wort": "kok"
+   },
+   "matros": {
+    "name": "Матро́с Ди́ма",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#e8e8ee",
+    "hose": "#2a3550",
+    "x": 1.25,
+    "z": -12.95,
+    "ry": 0.35,
+    "gross": 0.96,
+    "wort": "matros"
+   }
+  },
+  "boden": "pol",
+  "ansicht": {
+   "lozhka": {
+    "x": 2.3,
+    "z": -4.5,
+    "auf": {
+     "x": 3.0,
+     "y": 0.77,
+     "z": -4.5
+    }
+   },
+   "tsirkul": {
+    "x": 1.18,
+    "z": -6.75,
+    "auf": {
+     "x": 0.45,
+     "y": 0.93,
+     "z": -6.62
+    }
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "zadanie",
+   "ru": "Секре́тное зада́ние",
+   "de": "Der Geheimauftrag",
+   "zeichen": "🕵️",
+   "thema": "Befehlsform und „wo liegt es?“",
+   "szenen": [
+    {
+     "ru": "Вы – секре́тный аге́нт.",
+     "de": "Sie sind ein Geheimagent.",
+     "ort": {
+      "x": 1.18,
+      "z": -6.75,
+      "auf": {
+       "x": 1.25,
+       "y": 1.25,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "Команди́р Орло́в ждёт вас в ло́дке.",
+     "de": "Kommandant Orlow erwartet Sie im Boot.",
+     "ort": {
+      "x": 1.18,
+      "z": -6.75,
+      "auf": {
+       "x": 1.25,
+       "y": 1.25,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "Това́рищ аге́нт, у нас беда́!",
+     "de": "Genosse Agent, wir haben ein Problem!",
+     "wer": "komandir"
+    },
+    {
+     "ru": "Наш кок потеря́л реце́пт борща́.",
+     "de": "Unser Koch hat das Borschtsch-Rezept verloren.",
+     "wer": "komandir"
+    },
+    {
+     "ru": "Дя́дя Ми́ша о́чень гру́стный.",
+     "de": "Onkel Mischa ist sehr traurig.",
+     "ort": {
+      "x": 1.4,
+      "z": -3.5,
+      "auf": {
+       "x": 2.35,
+       "y": 1.2,
+       "z": -5.6
+      }
+     }
+    },
+    {
+     "ru": "Без реце́пта я не могу́ гото́вить!",
+     "de": "Ohne Rezept kann ich nicht kochen!",
+     "wer": "kok",
+     "ort": {
+      "x": 1.4,
+      "z": -3.5,
+      "auf": {
+       "x": 2.35,
+       "y": 1.2,
+       "z": -5.6
+      }
+     }
+    },
+    {
+     "ru": "Найди́те реце́пт, пожа́луйста!",
+     "de": "Finden Sie das Rezept, bitte!",
+     "wer": "kok"
+    },
+    {
+     "ru": "Вы идёте в торпе́дный отсе́к.",
+     "de": "Sie gehen in den Torpedoraum.",
+     "ort": {
+      "x": 1.95,
+      "z": -12.0,
+      "auf": {
+       "x": 1.25,
+       "y": 1.2,
+       "z": -12.95
+      }
+     }
+    },
+    {
+     "ru": "Матро́с Ди́ма пока́зывает на я́щик.",
+     "de": "Matrose Dima zeigt auf die Kiste.",
+     "ort": {
+      "x": 1.95,
+      "z": -12.0,
+      "auf": {
+       "x": 1.25,
+       "y": 1.2,
+       "z": -12.95
+      }
+     }
+    },
+    {
+     "ru": "Смотри́те, там бума́га!",
+     "de": "Sehen Sie, da liegt ein Blatt!",
+     "wer": "matros",
+     "ort": {
+      "x": 1.95,
+      "z": -12.0,
+      "auf": {
+       "x": 1.25,
+       "y": 1.2,
+       "z": -12.95
+      }
+     }
+    },
+    {
+     "ru": "На я́щике лежи́т реце́пт борща́.",
+     "de": "Auf der Kiste liegt das Borschtsch-Rezept.",
+     "blick": "retsept"
+    },
+    {
+     "ru": "Внизу́ напи́сано: «И мно́го любви́».",
+     "de": "Unten steht: „Und viel Liebe.“",
+     "blick": "retsept"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что потеря́л кок?",
+     "de": "Was hat der Koch verloren?",
+     "richtig": {
+      "ru": "Он потеря́л реце́пт борща́.",
+      "de": "Er hat das Borschtsch-Rezept verloren."
+     },
+     "falsch": [
+      {
+       "ru": "Он потеря́л свою́ фура́жку.",
+       "de": "Er hat seine Mütze verloren.",
+       "hinweis": "Die Mütze hängt am Schott und spielt keine Rolle. Denk an den vierten Satz."
+      },
+      {
+       "ru": "Он потеря́л ключ от ло́дки.",
+       "de": "Er hat den Bootsschlüssel verloren.",
+       "hinweis": "Von einem Schlüssel ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Како́й сего́дня кок?",
+     "de": "Wie ist der Koch heute?",
+     "richtig": {
+      "ru": "Он о́чень гру́стный.",
+      "de": "Er ist sehr traurig."
+     },
+     "falsch": [
+      {
+       "ru": "Он о́чень весёлый.",
+       "de": "Er ist sehr fröhlich.",
+       "hinweis": "Ohne Rezept kann er nicht kochen. Fröhlich ist er nicht."
+      },
+      {
+       "ru": "Он о́чень за́нят.",
+       "de": "Er ist sehr beschäftigt.",
+       "hinweis": "Lies den fünften Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Куда́ идёт аге́нт?",
+     "de": "Wohin geht der Agent?",
+     "richtig": {
+      "ru": "Он идёт в торпе́дный отсе́к.",
+      "de": "Er geht in den Torpedoraum."
+     },
+     "falsch": [
+      {
+       "ru": "Он идёт на ка́мбуз.",
+       "de": "Er geht in die Kombüse.",
+       "hinweis": "In der Kombüse sucht man nichts. Dort steht der Koch."
+      },
+      {
+       "ru": "Он идёт на прича́л.",
+       "de": "Er geht auf den Kai.",
+       "hinweis": "Die Suche bleibt im Boot."
+      }
+     ]
+    },
+    {
+     "ru": "Где лежи́т реце́пт?",
+     "de": "Wo liegt das Rezept?",
+     "richtig": {
+      "ru": "Он лежи́т на я́щике.",
+      "de": "Es liegt auf der Kiste."
+     },
+     "falsch": [
+      {
+       "ru": "Он лежи́т под поду́шкой.",
+       "de": "Es liegt unter dem Kissen.",
+       "hinweis": "Unter dem Kissen sucht niemand. Matrose Dima zeigt woandershin."
+      },
+      {
+       "ru": "Он лежи́т на плите́.",
+       "de": "Es liegt auf dem Herd.",
+       "hinweis": "Auf dem Herd steht der Topf."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    3,
+    4,
+    7,
+    8,
+    11
+   ]
+  },
+  {
+   "id": "komandy",
+   "ru": "Уче́бная трево́га",
+   "de": "Übungsalarm",
+   "zeichen": "🚨",
+   "thema": "Befehle an Bord: Imperativ, links und rechts",
+   "szenen": [
+    {
+     "ru": "Вдруг гори́т кра́сная ла́мпа.",
+     "de": "Plötzlich leuchtet die rote Lampe.",
+     "blick": "lampochka"
+    },
+    {
+     "ru": "Трево́га! Все по места́м!",
+     "de": "Alarm! Alle auf die Plätze!",
+     "wer": "komandir",
+     "ort": {
+      "x": 1.18,
+      "z": -6.75,
+      "auf": {
+       "x": 1.25,
+       "y": 1.25,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "Ди́зель, стоп!",
+     "de": "Diesel, stopp!",
+     "wer": "komandir",
+     "ort": {
+      "x": 1.18,
+      "z": -6.75,
+      "auf": {
+       "x": 1.25,
+       "y": 1.25,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "Матро́с, закро́й люк!",
+     "de": "Matrose, schließ die Luke!",
+     "wer": "komandir",
+     "ort": {
+      "x": 1.18,
+      "z": -6.75,
+      "auf": {
+       "x": 1.25,
+       "y": 1.25,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "Откро́йте ве́нтиль!",
+     "de": "Öffnet das Ventil!",
+     "wer": "komandir",
+     "ort": {
+      "x": 1.18,
+      "z": -6.75,
+      "auf": {
+       "x": 1.25,
+       "y": 1.25,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "Ле́во руля́, три́дцать гра́дусов!",
+     "de": "Ruder links, dreißig Grad!",
+     "wer": "komandir",
+     "ort": {
+      "x": 1.18,
+      "z": -6.75,
+      "auf": {
+       "x": 1.25,
+       "y": 1.25,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "«Есть ле́во руля́!» – отвеча́ет матро́с.",
+     "de": "„Ruder links, verstanden!“, antwortet der Matrose.",
+     "blick": "shturval"
+    },
+    {
+     "ru": "Ко́мпас пока́зывает на за́пад.",
+     "de": "Der Kompass zeigt nach Westen.",
+     "blick": "kompas"
+    },
+    {
+     "ru": "Погруже́ние!",
+     "de": "Tauchen!",
+     "wer": "komandir",
+     "ort": {
+      "x": 1.18,
+      "z": -6.75,
+      "auf": {
+       "x": 1.25,
+       "y": 1.25,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "Из ка́мбуза кричи́т кок.",
+     "de": "Aus der Kombüse ruft der Koch.",
+     "ort": {
+      "x": 1.4,
+      "z": -3.5,
+      "auf": {
+       "x": 2.35,
+       "y": 1.2,
+       "z": -5.6
+      }
+     }
+    },
+    {
+     "ru": "Това́рищ команди́р, борщ гото́в!",
+     "de": "Genosse Kommandant, der Borschtsch ist fertig!",
+     "wer": "kok",
+     "ort": {
+      "x": 1.4,
+      "z": -3.5,
+      "auf": {
+       "x": 2.35,
+       "y": 1.2,
+       "z": -5.6
+      }
+     }
+    },
+    {
+     "ru": "Отбо́й трево́ги! Все на ка́мбуз!",
+     "de": "Entwarnung! Alle in die Kombüse!",
+     "wer": "komandir"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что гори́т?",
+     "de": "Was leuchtet?",
+     "richtig": {
+      "ru": "Гори́т кра́сная ла́мпа.",
+      "de": "Die rote Lampe leuchtet."
+     },
+     "falsch": [
+      {
+       "ru": "Гори́т плита́.",
+       "de": "Der Herd brennt.",
+       "hinweis": "Am Herd brennt nichts Schlimmes. Denk an den ersten Satz."
+      },
+      {
+       "ru": "Гори́т ма́сло.",
+       "de": "Das Öl brennt.",
+       "hinweis": "Von Öl ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько гра́дусов?",
+     "de": "Wie viel Grad?",
+     "richtig": {
+      "ru": "Три́дцать гра́дусов.",
+      "de": "Dreißig Grad."
+     },
+     "falsch": [
+      {
+       "ru": "Трина́дцать гра́дусов.",
+       "de": "Dreizehn Grad.",
+       "hinweis": "трина́дцать klingt ähnlich wie три́дцать, ist aber kleiner."
+      },
+      {
+       "ru": "Три гра́дуса.",
+       "de": "Drei Grad.",
+       "hinweis": "Das wäre fast gar keine Drehung. Lies den Befehl noch einmal."
+      }
+     ]
+    },
+    {
+     "ru": "Куда́ пока́зывает ко́мпас?",
+     "de": "Wohin zeigt der Kompass?",
+     "richtig": {
+      "ru": "Он пока́зывает на за́пад.",
+      "de": "Er zeigt nach Westen."
+     },
+     "falsch": [
+      {
+       "ru": "Он пока́зывает на се́вер.",
+       "de": "Er zeigt nach Norden.",
+       "hinweis": "Nach der Drehung zeigt er woandershin. Lies den achten Satz."
+      },
+      {
+       "ru": "Он пока́зывает на юг.",
+       "de": "Er zeigt nach Süden.",
+       "hinweis": "Südwärts fährt hier niemand."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ отбо́й?",
+     "de": "Warum gibt es Entwarnung?",
+     "richtig": {
+      "ru": "Потому́ что борщ гото́в.",
+      "de": "Weil der Borschtsch fertig ist."
+     },
+     "falsch": [
+      {
+       "ru": "Потому́ что все уста́ли.",
+       "de": "Weil alle müde sind.",
+       "hinweis": "Müde ist niemand. Was ruft der Koch?"
+      },
+      {
+       "ru": "Потому́ что слома́лся люк.",
+       "de": "Weil die Luke kaputt ist.",
+       "hinweis": "Die Luke ist in Ordnung."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    6,
+    9,
+    11
+   ]
+  },
+  {
+   "id": "periskop",
+   "ru": "Что ви́дно в периско́п?",
+   "de": "Was sieht man im Periskop?",
+   "zeichen": "🔭",
+   "thema": "Sagen, was man sieht: я ви́жу … сле́ва, спра́ва, на се́вере",
+   "szenen": [
+    {
+     "ru": "Команди́р смо́трит в периско́п.",
+     "de": "Der Kommandant schaut durch das Periskop.",
+     "ort": {
+      "x": 1.8,
+      "z": -6.5,
+      "auf": {
+       "x": 1.8,
+       "y": 1.45,
+       "z": -7.85
+      }
+     }
+    },
+    {
+     "ru": "Я ви́жу мо́ре и не́бо.",
+     "de": "Ich sehe Meer und Himmel.",
+     "wer": "komandir",
+     "ort": {
+      "x": 1.8,
+      "z": -6.5,
+      "auf": {
+       "x": 1.8,
+       "y": 1.45,
+       "z": -7.85
+      }
+     }
+    },
+    {
+     "ru": "Спра́ва я ви́жу мая́к.",
+     "de": "Rechts sehe ich einen Leuchtturm.",
+     "wer": "komandir"
+    },
+    {
+     "ru": "Сле́ва плывёт рыба́чья ло́дка.",
+     "de": "Links schwimmt ein Fischerboot.",
+     "wer": "komandir"
+    },
+    {
+     "ru": "На се́вере лежи́т снег.",
+     "de": "Im Norden liegt Schnee.",
+     "wer": "komandir"
+    },
+    {
+     "ru": "Тепе́рь смотри́те вы, аге́нт.",
+     "de": "Jetzt schauen Sie, Agent.",
+     "wer": "komandir"
+    },
+    {
+     "ru": "Ого́! Там что́-то огро́мное!",
+     "de": "Oho! Da ist etwas Riesiges!",
+     "wer": "matros",
+     "ort": {
+      "x": 1.8,
+      "z": -6.5,
+      "auf": {
+       "x": 1.8,
+       "y": 1.45,
+       "z": -7.85
+      }
+     }
+    },
+    {
+     "ru": "Оно́ се́рое и пуши́стое.",
+     "de": "Es ist grau und flauschig.",
+     "wer": "matros"
+    },
+    {
+     "ru": "Э́то кит? И́ли сне́жная гора́?",
+     "de": "Ist das ein Wal? Oder ein Schneeberg?",
+     "wer": "matros"
+    },
+    {
+     "ru": "Команди́р смо́трит ещё раз.",
+     "de": "Der Kommandant schaut noch einmal.",
+     "ort": {
+      "x": 1.8,
+      "z": -6.5,
+      "auf": {
+       "x": 1.8,
+       "y": 1.45,
+       "z": -7.85
+      }
+     }
+    },
+    {
+     "ru": "Э́то ча́йка сиди́т на периско́пе!",
+     "de": "Das ist eine Möwe, die auf dem Periskop sitzt!",
+     "wer": "komandir",
+     "ort": {
+      "x": 1.8,
+      "z": -6.5,
+      "auf": {
+       "x": 1.8,
+       "y": 1.45,
+       "z": -7.85
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что ви́дно спра́ва?",
+     "de": "Was ist rechts zu sehen?",
+     "richtig": {
+      "ru": "Спра́ва ви́ден мая́к.",
+      "de": "Rechts ist ein Leuchtturm zu sehen."
+     },
+     "falsch": [
+      {
+       "ru": "Спра́ва видна́ ло́дка.",
+       "de": "Rechts ist ein Boot zu sehen.",
+       "hinweis": "Das Boot ist auf der anderen Seite. Lies den dritten Satz."
+      },
+      {
+       "ru": "Спра́ва видна́ ча́йка.",
+       "de": "Rechts ist eine Möwe zu sehen.",
+       "hinweis": "Die Möwe kommt erst am Ende."
+      }
+     ]
+    },
+    {
+     "ru": "Где лежи́т снег?",
+     "de": "Wo liegt Schnee?",
+     "richtig": {
+      "ru": "Он лежи́т на се́вере.",
+      "de": "Er liegt im Norden."
+     },
+     "falsch": [
+      {
+       "ru": "Он лежи́т на ю́ге.",
+       "de": "Er liegt im Süden.",
+       "hinweis": "Süden kommt nicht vor. на се́вере ist der Ort."
+      },
+      {
+       "ru": "Он лежи́т на периско́пе.",
+       "de": "Er liegt auf dem Periskop.",
+       "hinweis": "Auf dem Periskop sitzt am Ende jemand, kein Schnee."
+      }
+     ]
+    },
+    {
+     "ru": "Како́е э́то бы́ло «что́-то»?",
+     "de": "Wie war dieses „Etwas“?",
+     "richtig": {
+      "ru": "Оно́ бы́ло се́рое и пуши́стое.",
+      "de": "Es war grau und flauschig."
+     },
+     "falsch": [
+      {
+       "ru": "Оно́ бы́ло кра́сное и гро́мкое.",
+       "de": "Es war rot und laut.",
+       "hinweis": "Die Farbe steht im achten Satz."
+      },
+      {
+       "ru": "Оно́ бы́ло чёрное и мо́крое.",
+       "de": "Es war schwarz und nass.",
+       "hinweis": "Das ist eine gute Beschreibung für einen Wal, aber so steht es nicht da."
+      }
+     ]
+    },
+    {
+     "ru": "Кто сиди́т на периско́пе?",
+     "de": "Wer sitzt auf dem Periskop?",
+     "richtig": {
+      "ru": "Там сиди́т ча́йка.",
+      "de": "Dort sitzt eine Möwe."
+     },
+     "falsch": [
+      {
+       "ru": "Там сиди́т кит.",
+       "de": "Dort sitzt ein Wal.",
+       "hinweis": "Ein Wal kann nicht auf einem Periskop sitzen. Der Matrose irrt sich."
+      },
+      {
+       "ru": "Там сиди́т кот.",
+       "de": "Dort sitzt ein Kater.",
+       "hinweis": "Der Kater bleibt in der Koje."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    6,
+    7,
+    11
+   ]
+  },
+  {
+   "id": "noch",
+   "ru": "Поля́рная ночь",
+   "de": "Die Polarnacht",
+   "zeichen": "🌌",
+   "thema": "Jahreszeiten, „с … по …“, всю зи́му",
+   "hinweis": "In Murmansk geht die Sonne ungefähr von Anfang Dezember bis Mitte Januar nicht auf. Je nach Berechnung schwanken die Daten um ein bis zwei Tage.",
+   "quellen": [
+    [
+     "Полярная ночь в Мурманске",
+     "https://travelto.ru/blog/kakoj-budet-dekabr-2026-murmansk/"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "За поля́рным кру́гом зимо́й темно́.",
+     "de": "Nördlich des Polarkreises ist es im Winter dunkel.",
+     "blick": "chasy"
+    },
+    {
+     "ru": "В Му́рманске со́лнце не восхо́дит.",
+     "de": "In Murmansk geht die Sonne nicht auf.",
+     "ort": {
+      "x": 1.8,
+      "z": -9.9,
+      "auf": {
+       "x": 0.4,
+       "y": 1.2,
+       "z": -10.7
+      }
+     }
+    },
+    {
+     "ru": "Э́то поля́рная ночь.",
+     "de": "Das ist die Polarnacht.",
+     "ort": {
+      "x": 1.18,
+      "z": -6.75,
+      "auf": {
+       "x": 1.25,
+       "y": 1.25,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "Она́ дли́тся бо́льше ме́сяца.",
+     "de": "Sie dauert länger als einen Monat.",
+     "blick": "kalendar"
+    },
+    {
+     "ru": "Приме́рно со второ́го декабря́ по оди́ннадцатое января́.",
+     "de": "Etwa vom zweiten Dezember bis zum elften Januar.",
+     "blick": "kalendar"
+    },
+    {
+     "ru": "Но днём всё равно́ быва́ет све́т.",
+     "de": "Aber mittags gibt es trotzdem Licht.",
+     "ort": {
+      "x": 1.18,
+      "z": -6.75,
+      "auf": {
+       "x": 1.25,
+       "y": 1.25,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "Не́бо стано́вится си́ним на не́сколько часо́в.",
+     "de": "Der Himmel wird für ein paar Stunden blau.",
+     "ort": {
+      "x": 1.18,
+      "z": -6.75,
+      "auf": {
+       "x": 1.25,
+       "y": 1.25,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "Иногда́ по не́бу идёт поля́рное сия́ние.",
+     "de": "Manchmal zieht Polarlicht über den Himmel.",
+     "ort": {
+      "x": 1.18,
+      "z": -6.75,
+      "auf": {
+       "x": 1.25,
+       "y": 1.25,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "В ло́дке всегда́ гори́т свет.",
+     "de": "Im Boot brennt immer Licht.",
+     "blick": "lampa"
+    },
+    {
+     "ru": "Моряки́ смо́трят на часы́.",
+     "de": "Die Seeleute schauen auf die Uhr.",
+     "blick": "chasy"
+    },
+    {
+     "ru": "Без часо́в нельзя́ поня́ть, день и́ли ночь.",
+     "de": "Ohne Uhr kann man nicht wissen, ob Tag oder Nacht ist.",
+     "blick": "chasy"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что тако́е поля́рная ночь?",
+     "de": "Was ist die Polarnacht?",
+     "richtig": {
+      "ru": "Со́лнце до́лго не восхо́дит.",
+      "de": "Die Sonne geht lange nicht auf."
+     },
+     "falsch": [
+      {
+       "ru": "Со́лнце не захо́дит всё ле́то.",
+       "de": "Die Sonne geht den ganzen Sommer nicht unter.",
+       "hinweis": "Das ist das Gegenteil: der Polartag im Sommer."
+      },
+      {
+       "ru": "Всю ночь идёт снег.",
+       "de": "Die ganze Nacht schneit es.",
+       "hinweis": "Vom Schnee ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ она́ быва́ет?",
+     "de": "Wann ist sie?",
+     "richtig": {
+      "ru": "Приме́рно в декабре́ и в нача́ле января́.",
+      "de": "Ungefähr im Dezember und Anfang Januar."
+     },
+     "falsch": [
+      {
+       "ru": "Приме́рно в ию́не.",
+       "de": "Ungefähr im Juni.",
+       "hinweis": "Im Juni ist es im Norden fast immer hell."
+      },
+      {
+       "ru": "Приме́рно в сентябре́.",
+       "de": "Ungefähr im September.",
+       "hinweis": "Der September liegt zwischen Polartag und Polarnacht."
+      }
+     ]
+    },
+    {
+     "ru": "Что мо́жно уви́деть на не́бе?",
+     "de": "Was kann man am Himmel sehen?",
+     "richtig": {
+      "ru": "Иногда́ ви́дно поля́рное сия́ние.",
+      "de": "Manchmal sieht man Polarlicht."
+     },
+     "falsch": [
+      {
+       "ru": "Всегда́ видна́ ра́дуга.",
+       "de": "Man sieht immer einen Regenbogen.",
+       "hinweis": "Ein Regenbogen braucht Sonne. Lies den achten Satz."
+      },
+      {
+       "ru": "Всегда́ ви́дно со́лнце.",
+       "de": "Man sieht immer die Sonne.",
+       "hinweis": "Gerade die Sonne fehlt."
+      }
+     ]
+    },
+    {
+     "ru": "Заче́м моряка́м часы́?",
+     "de": "Wozu brauchen die Seeleute die Uhr?",
+     "richtig": {
+      "ru": "Что́бы поня́ть, день и́ли ночь.",
+      "de": "Um zu wissen, ob Tag oder Nacht ist."
+     },
+     "falsch": [
+      {
+       "ru": "Что́бы вари́ть борщ.",
+       "de": "Um Borschtsch zu kochen.",
+       "hinweis": "Der Borschtsch braucht Zeit, aber danach fragt der Text nicht."
+      },
+      {
+       "ru": "Что́бы измеря́ть хо́лод.",
+       "de": "Um die Kälte zu messen.",
+       "hinweis": "Dafür braucht man ein Thermometer."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    5,
+    6,
+    9
+   ]
+  },
+  {
+   "id": "k21",
+   "ru": "Ло́дка К-21",
+   "de": "Das Boot K-21",
+   "zeichen": "⚓",
+   "thema": "Jahreszahlen und Vergangenheit",
+   "hinweis": "Der Raum ist dem Museumsboot K-21 in Seweromorsk nur nachempfunden. Ob der Angriff auf die „Tirpitz“ 1942 Treffer brachte, ist umstritten; deutsche Unterlagen verzeichnen keinen.",
+   "quellen": [
+    [
+     "Angriff der K-21 auf die Tirpitz",
+     "https://en.wikipedia.org/wiki/Attack_on_the_battleship_Tirpitz_by_submarine_K-21"
+    ],
+    [
+     "K-21 als Museum",
+     "https://en.wikipedia.org/wiki/Soviet_submarine_K-21"
+    ],
+    [
+     "Führung in Seweromorsk",
+     "https://www.sputnik8.com/ru/murmansk/activities/37875-severomorsk-i-severnyy-flot"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "В Северомо́рске стои́т ло́дка К-21.",
+     "de": "In Seweromorsk liegt das Boot K-21.",
+     "ort": {
+      "x": 1.18,
+      "z": -6.75,
+      "auf": {
+       "x": 1.25,
+       "y": 1.25,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "Тепе́рь э́то музе́й.",
+     "de": "Heute ist es ein Museum.",
+     "ort": {
+      "x": 1.18,
+      "z": -6.75,
+      "auf": {
+       "x": 1.25,
+       "y": 1.25,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "Она́ служи́ла на Се́верном фло́те.",
+     "de": "Sie diente in der Nordflotte.",
+     "blick": "karta"
+    },
+    {
+     "ru": "Э́то бы́ло во вре́мя войны́.",
+     "de": "Das war während des Krieges.",
+     "blick": "foto"
+    },
+    {
+     "ru": "Команди́ром был Никола́й Лу́нин.",
+     "de": "Kommandant war Nikolai Lunin.",
+     "ort": {
+      "x": 1.18,
+      "z": -6.75,
+      "auf": {
+       "x": 1.25,
+       "y": 1.25,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "В ию́ле со́рок второ́го го́да ло́дка атакова́ла лине́йный кора́бль «Ти́рпиц».",
+     "de": "Im Juli 1942 griff das Boot das Schlachtschiff „Tirpitz“ an.",
+     "ort": {
+      "x": 1.8,
+      "z": -7.0,
+      "auf": {
+       "x": 1.8,
+       "y": 1.45,
+       "z": -7.85
+      }
+     }
+    },
+    {
+     "ru": "Попа́ла ли торпе́да, спо́рят до сих пор.",
+     "de": "Ob ein Torpedo traf, ist bis heute umstritten.",
+     "blick": "torpeda"
+    },
+    {
+     "ru": "По неме́цким докуме́нтам, попада́ний не́ было.",
+     "de": "Nach deutschen Unterlagen gab es keine Treffer.",
+     "blick": "karta"
+    },
+    {
+     "ru": "В войну́ ло́дка сде́лала двена́дцать похо́дов.",
+     "de": "Im Krieg unternahm das Boot zwölf Fahrten.",
+     "blick": "shturval"
+    },
+    {
+     "ru": "Сего́дня сюда́ прихо́дят тури́сты.",
+     "de": "Heute kommen Touristen hierher.",
+     "blick": "trap"
+    },
+    {
+     "ru": "Де́ти смо́трят в периско́п.",
+     "de": "Die Kinder schauen durch das Periskop.",
+     "ort": {
+      "x": 1.8,
+      "z": -7.0,
+      "auf": {
+       "x": 1.8,
+       "y": 1.45,
+       "z": -7.85
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что тако́е К-21 сего́дня?",
+     "de": "Was ist K-21 heute?",
+     "richtig": {
+      "ru": "Сего́дня э́то музе́й.",
+      "de": "Heute ist es ein Museum."
+     },
+     "falsch": [
+      {
+       "ru": "Сего́дня э́то вое́нный кора́бль.",
+       "de": "Heute ist es ein Kriegsschiff.",
+       "hinweis": "Es fährt nicht mehr. Lies den zweiten Satz."
+      },
+      {
+       "ru": "Сего́дня э́то рыба́чья ло́дка.",
+       "de": "Heute ist es ein Fischerboot.",
+       "hinweis": "Fischen geht es nicht."
+      }
+     ]
+    },
+    {
+     "ru": "Кто был команди́ром?",
+     "de": "Wer war Kommandant?",
+     "richtig": {
+      "ru": "Команди́ром был Никола́й Лу́нин.",
+      "de": "Kommandant war Nikolai Lunin."
+     },
+     "falsch": [
+      {
+       "ru": "Команди́ром был Орло́в.",
+       "de": "Kommandant war Orlow.",
+       "hinweis": "Orlow ist der erfundene Museumsführer in unserem Spiel."
+      },
+      {
+       "ru": "Команди́ром был кок Ми́ша.",
+       "de": "Kommandant war der Koch Mischa.",
+       "hinweis": "Mischa kocht nur."
+      }
+     ]
+    },
+    {
+     "ru": "Что мы зна́ем об ата́ке на «Ти́рпиц»?",
+     "de": "Was wissen wir über den Angriff auf die „Tirpitz“?",
+     "richtig": {
+      "ru": "Неме́цкие докуме́нты не говоря́т о попада́ниях.",
+      "de": "Die deutschen Unterlagen erwähnen keine Treffer."
+     },
+     "falsch": [
+      {
+       "ru": "«Ти́рпиц» сра́зу утону́л.",
+       "de": "Die „Tirpitz“ sank sofort.",
+       "hinweis": "Das Schiff sank damals nicht. Lies die Sätze 7 und 8."
+      },
+      {
+       "ru": "Ата́ки не́ было.",
+       "de": "Es gab keinen Angriff.",
+       "hinweis": "Angegriffen wurde sehr wohl; umstritten ist nur die Wirkung."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько боевы́х похо́дов сде́лала ло́дка?",
+     "de": "Wie viele Fahrten machte das Boot?",
+     "richtig": {
+      "ru": "Двена́дцать.",
+      "de": "Zwölf."
+     },
+     "falsch": [
+      {
+       "ru": "Два́дцать.",
+       "de": "Zwanzig.",
+       "hinweis": "двена́дцать ist zwölf, два́дцать zwanzig. Hör genau hin."
+      },
+      {
+       "ru": "Две.",
+       "de": "Zwei.",
+       "hinweis": "Lies den neunten Satz."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    3,
+    6,
+    7,
+    10
+   ]
+  },
+  {
+   "id": "kursk",
+   "ru": "В па́мять о моряка́х",
+   "de": "Im Gedenken an die Seeleute",
+   "zeichen": "🕯️",
+   "thema": "Still erinnern: „в па́мять о …“",
+   "hinweis": "Das U-Boot „Kursk“ sank am 12. August 2000 in der Barentssee; alle 118 Menschen an Bord starben. Über die Ursachen wurde lange gestritten.",
+   "quellen": [
+    [
+     "Kursk submarine disaster",
+     "https://en.wikipedia.org/wiki/Kursk_submarine_disaster"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "В ку́брике ти́хо.",
+     "de": "Im Mannschaftsraum ist es still.",
+     "ort": {
+      "x": 1.8,
+      "z": -9.9,
+      "auf": {
+       "x": 0.4,
+       "y": 1.2,
+       "z": -10.7
+      }
+     }
+    },
+    {
+     "ru": "Команди́р стои́т у ко́локола.",
+     "de": "Der Kommandant steht an der Glocke.",
+     "ort": {
+      "x": 1.18,
+      "z": -6.75,
+      "auf": {
+       "x": 1.25,
+       "y": 1.25,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "Сего́дня двена́дцатое а́вгуста.",
+     "de": "Heute ist der zwölfte August.",
+     "blick": "chasy"
+    },
+    {
+     "ru": "В двухты́сячном году́ поги́бла ло́дка «Курск».",
+     "de": "Im Jahr 2000 ging das Boot „Kursk“ unter.",
+     "blick": "foto"
+    },
+    {
+     "ru": "Э́то случи́лось в Ба́ренцевом мо́ре.",
+     "de": "Es geschah in der Barentssee.",
+     "blick": "karta"
+    },
+    {
+     "ru": "На борту́ бы́ло сто восемна́дцать челове́к.",
+     "de": "An Bord waren 118 Menschen.",
+     "ort": {
+      "x": 1.95,
+      "z": -12.0,
+      "auf": {
+       "x": 1.25,
+       "y": 1.2,
+       "z": -12.95
+      }
+     }
+    },
+    {
+     "ru": "Никто́ из них не верну́лся домо́й.",
+     "de": "Keiner von ihnen kam nach Hause zurück.",
+     "ort": {
+      "x": 1.8,
+      "z": -9.9,
+      "auf": {
+       "x": 0.4,
+       "y": 1.2,
+       "z": -10.7
+      }
+     }
+    },
+    {
+     "ru": "Мы их по́мним.",
+     "de": "Wir erinnern uns an sie.",
+     "wer": "komandir"
+    },
+    {
+     "ru": "Команди́р звони́т в ко́локол.",
+     "de": "Der Kommandant läutet die Glocke.",
+     "blick": "kolokol"
+    },
+    {
+     "ru": "Все мо́лча стоя́т.",
+     "de": "Alle stehen schweigend da.",
+     "ort": {
+      "x": 1.18,
+      "z": -6.75,
+      "auf": {
+       "x": 1.25,
+       "y": 1.25,
+       "z": -9.0
+      }
+     }
+    },
+    {
+     "ru": "Пото́м матро́с ти́хо говори́т: «Мо́ре по́мнит».",
+     "de": "Dann sagt der Matrose leise: „Das Meer erinnert sich.“",
+     "ort": {
+      "x": 1.95,
+      "z": -12.0,
+      "auf": {
+       "x": 1.25,
+       "y": 1.2,
+       "z": -12.95
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Когда́ поги́бла ло́дка «Курск»?",
+     "de": "Wann ging die „Kursk“ unter?",
+     "richtig": {
+      "ru": "В а́вгусте двухты́сячного го́да.",
+      "de": "Im August 2000."
+     },
+     "falsch": [
+      {
+       "ru": "В ию́ле со́рок второ́го го́да.",
+       "de": "Im Juli 1942.",
+       "hinweis": "Das war der Angriff der K-21 im Krieg."
+      },
+      {
+       "ru": "В декабре́ двухты́сячного го́да.",
+       "de": "Im Dezember 2000.",
+       "hinweis": "Der Monat ist ein anderer. Lies den dritten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Где э́то случи́лось?",
+     "de": "Wo geschah es?",
+     "richtig": {
+      "ru": "В Ба́ренцевом мо́ре.",
+      "de": "In der Barentssee."
+     },
+     "falsch": [
+      {
+       "ru": "В Чёрном мо́ре.",
+       "de": "Im Schwarzen Meer.",
+       "hinweis": "Das Schwarze Meer liegt weit im Süden."
+      },
+      {
+       "ru": "В Балти́йском мо́ре.",
+       "de": "In der Ostsee.",
+       "hinweis": "Lies den fünften Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько люде́й бы́ло на борту́?",
+     "de": "Wie viele Menschen waren an Bord?",
+     "richtig": {
+      "ru": "Сто восемна́дцать.",
+      "de": "Hundertachtzehn."
+     },
+     "falsch": [
+      {
+       "ru": "Сто во́семь.",
+       "de": "Hundertacht.",
+       "hinweis": "восемна́дцать ist achtzehn, во́семь acht."
+      },
+      {
+       "ru": "Восемна́дцать.",
+       "de": "Achtzehn.",
+       "hinweis": "Es waren viel mehr."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лает команди́р?",
+     "de": "Was macht der Kommandant?",
+     "richtig": {
+      "ru": "Он звони́т в ко́локол.",
+      "de": "Er läutet die Glocke."
+     },
+     "falsch": [
+      {
+       "ru": "Он включа́ет трево́гу.",
+       "de": "Er löst den Alarm aus.",
+       "hinweis": "Alarm gibt es heute nicht. Es wird gedacht."
+      },
+      {
+       "ru": "Он уплыва́ет на ло́дке.",
+       "de": "Er fährt mit dem Boot weg.",
+       "hinweis": "Das Museumsboot fährt nicht."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    3,
+    4,
+    6,
+    8,
+    9
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-periskop": {
+    "ru": "периско́п",
+    "de": "das Periskop"
+   },
+   "ziel-u-lyuk": {
+    "ru": "люк",
+    "de": "die Luke"
+   },
+   "ziel-u-shturval": {
+    "ru": "штурва́л",
+    "de": "das Steuerrad"
+   },
+   "ziel-u-kompas": {
+    "ru": "ко́мпас",
+    "de": "der Kompass"
+   },
+   "ziel-u-manometr": {
+    "ru": "мано́метр",
+    "de": "das Manometer"
+   },
+   "ziel-u-ventil": {
+    "ru": "ве́нтиль",
+    "de": "das Ventil"
+   },
+   "ziel-u-koika": {
+    "ru": "ко́йка",
+    "de": "die Koje"
+   },
+   "ziel-u-kastryulya": {
+    "ru": "кастрю́ля",
+    "de": "der Kochtopf"
+   },
+   "ziel-u-kot": {
+    "ru": "кот",
+    "de": "der Kater"
+   },
+   "ziel-u-chasy": {
+    "ru": "часы́",
+    "de": "die Uhr"
+   },
+   "ziel-u-kolokol": {
+    "ru": "ко́локол",
+    "de": "die Schiffsglocke"
+   },
+   "ziel-u-chainik": {
+    "ru": "ча́йник",
+    "de": "der Wasserkessel"
+   },
+   "ziel-u-sol": {
+    "ru": "соль",
+    "de": "das Salz"
+   },
+   "ziel-u-svyokla": {
+    "ru": "свёкла",
+    "de": "die Rote Bete"
+   },
+   "ziel-u-kapusta": {
+    "ru": "капу́ста",
+    "de": "der Kohl"
+   },
+   "ziel-u-morkov": {
+    "ru": "морко́вь",
+    "de": "die Möhren"
+   },
+   "ziel-u-kartofel": {
+    "ru": "карто́фель",
+    "de": "die Kartoffeln"
+   },
+   "ziel-u-tarelka": {
+    "ru": "таре́лка",
+    "de": "der Teller"
+   },
+   "ziel-u-kalendar": {
+    "ru": "календа́рь",
+    "de": "der Kalender"
+   },
+   "ziel-u-binokl": {
+    "ru": "бино́кль",
+    "de": "das Fernglas"
+   },
+   "ziel-u-telefon": {
+    "ru": "телефо́н",
+    "de": "das Telefon"
+   },
+   "ziel-u-furazhka": {
+    "ru": "фура́жка",
+    "de": "die Schirmmütze"
+   },
+   "ziel-u-kitel": {
+    "ru": "ки́тель",
+    "de": "die Uniformjacke"
+   },
+   "ziel-u-retsept": {
+    "ru": "реце́пт",
+    "de": "das Rezept"
+   },
+   "ziel-u-fonarik": {
+    "ru": "фона́рик",
+    "de": "die Taschenlampe"
+   },
+   "ziel-u-lampa": {
+    "ru": "ла́мпа",
+    "de": "die Lampe"
+   },
+   "ziel-u-dver": {
+    "ru": "дверь",
+    "de": "die Tür"
+   }
+  },
+  "zadaniya": {
+   "titel": "Aufgaben an Bord",
+   "text": "Der Kommandant und der Koch brauchen Hilfe. Hör zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "podlodka01",
+     "ru": "Найди́те реце́пт!",
+     "de": "Finden Sie das Rezept!",
+     "ziel": "ziel-u-retsept",
+     "hinweis": "реце́пт – Akkusativ, denn was? Er liegt im Torpedoraum.",
+     "falsch": {
+      "ziel-u-kalendar": "Das ist der Kalender. реце́пт ist ein Blatt zum Kochen."
+     },
+     "danach": {
+      "ru": "Ура́! Бу́дет борщ!",
+      "de": "Hurra! Es gibt Borschtsch!"
+     }
+    },
+    {
+     "id": "podlodka02",
+     "ru": "Посмотри́те в периско́п!",
+     "de": "Schauen Sie durch das Periskop!",
+     "ziel": "ziel-u-periskop",
+     "hinweis": "в периско́п – Akkusativ, denn wohin?",
+     "falsch": {
+      "ziel-u-binokl": "Das ist das Fernglas. Gesucht ist das Periskop."
+     },
+     "danach": {
+      "ru": "Что вы ви́дите?",
+      "de": "Was sehen Sie?"
+     }
+    },
+    {
+     "id": "podlodka03",
+     "ru": "Поверни́те штурва́л!",
+     "de": "Drehen Sie das Steuerrad!",
+     "ziel": "ziel-u-shturval",
+     "hinweis": "Das große Holzrad an der Seite.",
+     "falsch": {
+      "ziel-u-ventil": "Das ist ein Ventil. Das Steuerrad ist viel größer und aus Holz."
+     },
+     "danach": {
+      "ru": "Ле́во руля́! Хорошо́.",
+      "de": "Ruder links! Gut."
+     }
+    },
+    {
+     "id": "podlodka04",
+     "ru": "Откро́йте ве́нтиль!",
+     "de": "Öffnen Sie das Ventil!",
+     "ziel": "ziel-u-ventil",
+     "hinweis": "Ein kleines rotes Rad.",
+     "falsch": {
+      "ziel-u-shturval": "Das ist das Steuerrad. ве́нтиль ist klein und rot."
+     },
+     "danach": {
+      "ru": "Пш-ш! Во́здух идёт.",
+      "de": "Pschsch! Die Luft strömt."
+     }
+    },
+    {
+     "id": "podlodka05",
+     "ru": "Прове́рьте мано́метр!",
+     "de": "Prüfen Sie das Manometer!",
+     "ziel": "ziel-u-manometr",
+     "hinweis": "Rund, mit Zeiger.",
+     "falsch": {
+      "ziel-u-chasy": "Das ist die Uhr. Das Manometer misst den Druck."
+     },
+     "danach": {
+      "ru": "Давле́ние в но́рме.",
+      "de": "Der Druck ist in Ordnung."
+     }
+    },
+    {
+     "id": "podlodka06",
+     "ru": "Посмотри́те на ко́мпас.",
+     "de": "Schauen Sie auf den Kompass.",
+     "ziel": "ziel-u-kompas",
+     "hinweis": "на ко́мпас – Akkusativ, denn wohin schauen?",
+     "falsch": {
+      "ziel-u-chasy": "Die Uhr zeigt die Zeit, der Kompass die Richtung."
+     },
+     "danach": {
+      "ru": "Се́вер там!",
+      "de": "Norden ist dort!"
+     }
+    },
+    {
+     "id": "podlodka07",
+     "ru": "Позвони́те в ко́локол!",
+     "de": "Läuten Sie die Glocke!",
+     "ziel": "ziel-u-kolokol",
+     "hinweis": "Aus Messing, mit Klöppel.",
+     "falsch": {
+      "ziel-u-telefon": "Das ist das Telefon. ко́локол ist die Glocke."
+     },
+     "danach": {
+      "ru": "Дзинь-дзинь!",
+      "de": "Kling-kling!"
+     }
+    },
+    {
+     "id": "podlodka08",
+     "ru": "Закро́йте люк!",
+     "de": "Schließen Sie die Luke!",
+     "ziel": "ziel-u-lyuk",
+     "hinweis": "Der runde Rahmen im Schott oder die Luke oben.",
+     "falsch": {
+      "ziel-u-dver": "Das ist die Tür nach draußen. люк ist die Luke."
+     },
+     "danach": {
+      "ru": "Есть! Закры́то.",
+      "de": "Verstanden! Zu."
+     }
+    },
+    {
+     "id": "podlodka09",
+     "ru": "Дай мне свёклу!",
+     "de": "Gib mir die Rote Bete!",
+     "ziel": "ziel-u-svyokla",
+     "hinweis": "свёклу – Akkusativ, denn was? Rote Knollen auf dem Brett.",
+     "falsch": {
+      "ziel-u-morkov": "Das sind Möhren. Gesucht ist die Rote Bete."
+     },
+     "danach": {
+      "ru": "Спаси́бо, борщ бу́дет кра́сный.",
+      "de": "Danke, der Borschtsch wird rot."
+     }
+    },
+    {
+     "id": "podlodka10",
+     "ru": "Возьми́ капу́сту.",
+     "de": "Nimm den Kohl.",
+     "ziel": "ziel-u-kapusta",
+     "hinweis": "Grüne runde Köpfe.",
+     "falsch": {
+      "ziel-u-kartofel": "Das sind Kartoffeln. капу́ста ist der Kohl."
+     },
+     "danach": {
+      "ru": "Отли́чно!",
+      "de": "Ausgezeichnet!"
+     }
+    },
+    {
+     "id": "podlodka11",
+     "ru": "Где соль?",
+     "de": "Wo ist das Salz?",
+     "ziel": "ziel-u-sol",
+     "hinweis": "Eine weiße Dose auf dem Brett.",
+     "falsch": {
+      "ziel-u-tarelka": "Das sind Teller. соль ist in der Dose."
+     },
+     "danach": {
+      "ru": "Вот она́, бери́!",
+      "de": "Hier ist es, nimm!"
+     }
+    },
+    {
+     "id": "podlodka12",
+     "ru": "Возьми́ кастрю́лю.",
+     "de": "Nimm den Kochtopf.",
+     "ziel": "ziel-u-kastryulya",
+     "hinweis": "Auf dem Herd.",
+     "falsch": {
+      "ziel-u-chainik": "Das ist der Wasserkessel. кастрю́ля ist der Topf."
+     },
+     "danach": {
+      "ru": "Тепе́рь мо́жно вари́ть.",
+      "de": "Jetzt kann man kochen."
+     }
+    },
+    {
+     "id": "podlodka13",
+     "ru": "Наде́ньте фура́жку.",
+     "de": "Setzen Sie die Mütze auf.",
+     "ziel": "ziel-u-furazhka",
+     "hinweis": "Hängt am Schott im Mannschaftsraum.",
+     "falsch": {
+      "ziel-u-kitel": "Das ist die Uniformjacke. фура́жка ist die Mütze."
+     },
+     "danach": {
+      "ru": "Вы настоя́щий моря́к!",
+      "de": "Sie sind ein echter Seemann!"
+     }
+    },
+    {
+     "id": "podlodka14",
+     "ru": "Накорми́те кота́!",
+     "de": "Füttern Sie den Kater!",
+     "ziel": "ziel-u-kot",
+     "hinweis": "кота́ – Akkusativ, denn wen? Belebt: wie im Genitiv.",
+     "falsch": {
+      "ziel-u-koika": "Das ist die Koje. Der Kater liegt darauf."
+     },
+     "danach": {
+      "ru": "Мя́у! Спаси́бо.",
+      "de": "Miau! Danke."
+     }
+    },
+    {
+     "id": "podlodka15",
+     "ru": "Возьми́те фона́рик!",
+     "de": "Nehmen Sie die Taschenlampe!",
+     "ziel": "ziel-u-fonarik",
+     "hinweis": "Eine rote Lampe zum Halten.",
+     "falsch": {
+      "ziel-u-lampa": "Das ist die Deckenlampe. фона́рик hält man in der Hand."
+     },
+     "danach": {
+      "ru": "Тепе́рь светло́.",
+      "de": "Jetzt ist es hell."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "befehle",
+   "titel": "Befehle an Bord",
+   "zeichen": "🚨",
+   "art": "luecke",
+   "regel": "<p><b>Befehlsform:</b> Zu <b>einer Person</b> (du): <b>Откро́й! Закро́й! Посмотри́!</b><br>Höflich oder zu <b>mehreren</b> (вы): Endung <b>-те</b>: <b>Откро́йте! Посмотри́те!</b></p><table><tr><th>ты</th><th>вы</th><th>Bedeutung</th></tr><tr><td><b>откро́й</b></td><td><b>откро́йте</b></td><td>öffne / öffnet</td></tr><tr><td><b>закро́й</b></td><td><b>закро́йте</b></td><td>schließe / schließt</td></tr><tr><td><b>возьми́</b></td><td><b>возьми́те</b></td><td>nimm / nehmt</td></tr></table>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "Матро́сы, … люк!",
+     "de": "Matrosen, schließt die Luke!",
+     "richtig": {
+      "text": "закро́йте",
+      "erkl": "Zu mehreren: Endung -те.",
+      "de": "Matrosen, schließt die Luke!"
+     },
+     "falsch": [
+      {
+       "text": "закро́й",
+       "de": "schließe (du)",
+       "hinweis": "Die Endung -те fehlt: Es sind mehrere."
+      },
+      {
+       "text": "закры́ть",
+       "de": "schließen (Grundform)",
+       "hinweis": "Im Befehl steht nicht die Grundform."
+      }
+     ],
+     "blick": "lyuk"
+    },
+    {
+     "text": "Ди́ма, … ве́нтиль!",
+     "de": "Dima, öffne das Ventil!",
+     "richtig": {
+      "text": "откро́й",
+      "erkl": "Zu einer Person (du): ohne -те.",
+      "de": "Dima, öffne das Ventil!"
+     },
+     "falsch": [
+      {
+       "text": "откро́йте",
+       "de": "öffnet (ihr)",
+       "hinweis": "Dima ist nur einer und wird geduzt."
+      },
+      {
+       "text": "открыва́ет",
+       "de": "er öffnet",
+       "hinweis": "Das ist eine Aussage, kein Befehl."
+      }
+     ],
+     "blick": "ventil"
+    },
+    {
+     "text": "Аге́нт, … в периско́п!",
+     "de": "Agent, schauen Sie durch das Periskop!",
+     "richtig": {
+      "text": "посмотри́те",
+      "erkl": "Höfliches Sie: Endung -те.",
+      "de": "Agent, schauen Sie durch das Periskop!"
+     },
+     "falsch": [
+      {
+       "text": "посмотри́",
+       "de": "schau (du)",
+       "hinweis": "Mit „Sie“ braucht man -те."
+      },
+      {
+       "text": "смотрю́",
+       "de": "ich schaue",
+       "hinweis": "Das ist „ich“, kein Befehl."
+      }
+     ],
+     "blick": "periskop"
+    },
+    {
+     "text": "Ди́зель …!",
+     "de": "Diesel stopp!",
+     "richtig": {
+      "text": "стоп",
+      "erkl": "стоп ist ein kurzes Kommando und bleibt immer gleich.",
+      "de": "Diesel stopp!"
+     },
+     "falsch": [
+      {
+       "text": "сто́йте",
+       "de": "bleibt stehen",
+       "hinweis": "Menschen bittet man so, eine Maschine nicht."
+      },
+      {
+       "text": "стои́т",
+       "de": "er steht",
+       "hinweis": "Das ist eine Aussage."
+      }
+     ],
+     "blick": "dizel"
+    },
+    {
+     "text": "Ле́во …!",
+     "de": "Ruder links!",
+     "richtig": {
+      "text": "руля́",
+      "erkl": "Fester Seemannsausdruck: ле́во руля́ (Genitiv).",
+      "de": "Ruder links!"
+     },
+     "falsch": [
+      {
+       "text": "руль",
+       "de": "das Ruder (Nominativ)",
+       "hinweis": "Im Befehl steht der Genitiv руля́."
+      },
+      {
+       "text": "рулём",
+       "de": "mit dem Ruder",
+       "hinweis": "Das wäre der Instrumental."
+      }
+     ],
+     "blick": "shturval"
+    },
+    {
+     "text": "Все по …!",
+     "de": "Alle auf die Plätze!",
+     "richtig": {
+      "text": "места́м",
+      "erkl": "по + Dativ Mehrzahl: ме́сто → места́м.",
+      "de": "Alle auf die Plätze!"
+     },
+     "falsch": [
+      {
+       "text": "места́",
+       "de": "die Plätze (Nominativ)",
+       "hinweis": "по verlangt hier den Dativ."
+      },
+      {
+       "text": "ме́сте",
+       "de": "am Platz",
+       "hinweis": "Das ist Präpositiv Einzahl."
+      }
+     ]
+    },
+    {
+     "text": "Ми́ша, … борщ!",
+     "de": "Mischa, koch Borschtsch!",
+     "richtig": {
+      "text": "свари́",
+      "erkl": "Zu einer Person: свари́.",
+      "de": "Mischa, koch Borschtsch!"
+     },
+     "falsch": [
+      {
+       "text": "свари́те",
+       "de": "kocht (ihr)",
+       "hinweis": "Onkel Mischa ist einer, und man duzt ihn hier."
+      },
+      {
+       "text": "ва́рит",
+       "de": "er kocht",
+       "hinweis": "Das ist eine Aussage."
+      }
+     ],
+     "blick": "plita"
+    },
+    {
+     "text": "Това́рищ аге́нт, … за мной!",
+     "de": "Genosse Agent, folgen Sie mir!",
+     "richtig": {
+      "text": "иди́те",
+      "erkl": "Höflich: идти́ → иди́те.",
+      "de": "Genosse Agent, folgen Sie mir!"
+     },
+     "falsch": [
+      {
+       "text": "иди́",
+       "de": "geh (du)",
+       "hinweis": "Mit „Sie“ steht -те."
+      },
+      {
+       "text": "идёте",
+       "de": "Sie gehen",
+       "hinweis": "Das ist eine Aussage, der Befehl endet auf -и́те."
+      }
+     ]
+    },
+    {
+     "text": "… тишину́!",
+     "de": "Halten Sie Ruhe!",
+     "richtig": {
+      "text": "Соблюда́йте",
+      "erkl": "Zu allen: соблюда́ть → соблюда́йте.",
+      "de": "Halten Sie Ruhe!"
+     },
+     "falsch": [
+      {
+       "text": "Соблюда́й",
+       "de": "halte (du)",
+       "hinweis": "Das Schild meint alle, also -те."
+      },
+      {
+       "text": "Соблюда́ть",
+       "de": "halten (Grundform)",
+       "hinweis": "Im Befehl steht nicht die Grundform."
+      }
+     ],
+     "blick": "plakat"
+    }
+   ]
+  },
+  {
+   "id": "videt",
+   "titel": "Ich sehe …",
+   "zeichen": "🔭",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p><b>Я ви́жу</b> + Akkusativ. Wo? <b>сле́ва</b> (links), <b>спра́ва</b> (rechts), <b>впереди́</b> (vorn), <b>на се́вере</b> (im Norden).</p>",
+   "aufgaben": [
+    {
+     "ru": "Я ви́жу большо́е мо́ре.",
+     "de": "Ich sehe ein großes Meer.",
+     "dazu": [
+      "большо́й"
+     ],
+     "auch": [
+      "Большо́е мо́ре я ви́жу."
+     ],
+     "erkl": "мо́ре – Akkusativ, sächlich: wie Nominativ."
+    },
+    {
+     "ru": "Спра́ва стои́т мая́к.",
+     "de": "Rechts steht ein Leuchtturm.",
+     "dazu": [
+      "мая́ка"
+     ],
+     "auch": [
+      "Мая́к стои́т спра́ва."
+     ],
+     "erkl": "мая́к – Nominativ, denn wer steht?"
+    },
+    {
+     "ru": "Сле́ва плывёт ло́дка.",
+     "de": "Links schwimmt ein Boot.",
+     "dazu": [
+      "ло́дку"
+     ],
+     "auch": [
+      "Ло́дка плывёт сле́ва."
+     ],
+     "erkl": "ло́дка – Nominativ, denn wer schwimmt?"
+    },
+    {
+     "ru": "Впереди́ я ви́жу скалу́.",
+     "de": "Vorn sehe ich einen Felsen.",
+     "dazu": [
+      "скала́"
+     ],
+     "auch": [
+      "Я ви́жу скалу́ впереди́."
+     ],
+     "erkl": "скалу́ – Akkusativ, denn was? Endung -а → -у."
+    },
+    {
+     "ru": "На се́вере лежи́т снег.",
+     "de": "Im Norden liegt Schnee.",
+     "dazu": [
+      "се́вер"
+     ],
+     "auch": [
+      "Снег лежи́т на се́вере."
+     ],
+     "erkl": "на се́вере – Präpositiv, denn wo?"
+    },
+    {
+     "ru": "Ча́йка сиди́т на периско́пе.",
+     "de": "Eine Möwe sitzt auf dem Periskop.",
+     "dazu": [
+      "периско́п"
+     ],
+     "auch": [
+      "На периско́пе сиди́т ча́йка."
+     ],
+     "erkl": "на периско́пе – Präpositiv, denn wo?"
+    },
+    {
+     "ru": "Я не ви́жу корабля́.",
+     "de": "Ich sehe kein Schiff.",
+     "dazu": [
+      "кора́бль"
+     ],
+     "auch": [
+      "Корабля́ я не ви́жу."
+     ],
+     "erkl": "корабля́ – Genitiv, denn nach der Verneinung."
+    },
+    {
+     "ru": "Ко́мпас пока́зывает на юг.",
+     "de": "Der Kompass zeigt nach Süden.",
+     "dazu": [
+      "ю́ге"
+     ],
+     "auch": [
+      "На юг пока́зывает ко́мпас."
+     ],
+     "erkl": "на юг – Akkusativ, denn wohin?"
+    }
+   ]
+  },
+  {
+   "id": "alfavit",
+   "titel": "Buchstabieralphabet",
+   "zeichen": "🔤",
+   "art": "luecke",
+   "runde": 7,
+   "regel": "<p>Am Funk buchstabiert man mit Namen und Wörtern: <b>А</b> А́нна, <b>Б</b> Бори́с, <b>В</b> Васи́лий, <b>Г</b> Григо́рий, <b>Д</b> Дми́трий, <b>Е</b> Еле́на, <b>К</b> Константи́н, <b>М</b> Михаи́л, <b>Н</b> Никола́й, <b>О</b> О́льга, <b>П</b> Па́вел, <b>Р</b> Рома́н, <b>С</b> Семён, <b>Т</b> Татья́на, <b>Щ</b> Щу́ка. Im Alltag sind mehrere Varianten üblich.</p>",
+   "aufgaben": [
+    {
+     "text": "Бори́с – О́льга – Рома́н – Щу́ка: …",
+     "de": "Entschlüssle: Б-О-Р-Щ.",
+     "richtig": {
+      "text": "борщ",
+      "erkl": "Die Anfangsbuchstaben zählen: Бори́с = Б, О́льга = О, Рома́н = Р, Щу́ка = Щ. Das ergibt борщ.",
+      "de": "Entschlüssle: Б-О-Р-Щ."
+     },
+     "falsch": [
+      {
+       "text": "порт",
+       "de": "der Hafen",
+       "hinweis": "Das wäre П-О-Р-Т. Hier beginnt alles mit Бори́с."
+      },
+      {
+       "text": "бо́чка",
+       "de": "das Fass",
+       "hinweis": "Ein Щу́ка steht am Ende, also endet das Wort auf Щ."
+      }
+     ]
+    },
+    {
+     "text": "Константи́н – О́льга – Татья́на: …",
+     "de": "Entschlüssle: К-О-Т.",
+     "richtig": {
+      "text": "кот",
+      "erkl": "Die Anfangsbuchstaben: К, О, Т. Das ergibt кот.",
+      "de": "Entschlüssle: К-О-Т."
+     },
+     "falsch": [
+      {
+       "text": "код",
+       "de": "der Code",
+       "hinweis": "Татья́на ist Т, nicht Д."
+      },
+      {
+       "text": "кок",
+       "de": "der Koch",
+       "hinweis": "Der letzte Buchstabe ist Т (Татья́на)."
+      }
+     ]
+    },
+    {
+     "text": "Михаи́л – О́льга – Рома́н – Еле́на: …",
+     "de": "Entschlüssle: М-О-Р-Е.",
+     "richtig": {
+      "text": "мо́ре",
+      "erkl": "Die Anfangsbuchstaben: М, О, Р, Е. Das ergibt мо́ре (das Meer).",
+      "de": "Entschlüssle: М-О-Р-Е."
+     },
+     "falsch": [
+      {
+       "text": "мост",
+       "de": "die Brücke",
+       "hinweis": "мост wäre М-О-С-Т; hier folgt nach О ein Р."
+      },
+      {
+       "text": "мир",
+       "de": "die Welt",
+       "hinweis": "Nach М folgt О, nicht И."
+      }
+     ]
+    },
+    {
+     "text": "Семён – Никола́й – Еле́на – Григо́рий: …",
+     "de": "Entschlüssle: С-Н-Е-Г.",
+     "richtig": {
+      "text": "снег",
+      "erkl": "С, Н, Е, Г: снег (der Schnee).",
+      "de": "Entschlüssle: С-Н-Е-Г."
+     },
+     "falsch": [
+      {
+       "text": "сок",
+       "de": "der Saft",
+       "hinweis": "Sehr kurz: hier sind es vier Buchstaben."
+      },
+      {
+       "text": "сне́жный",
+       "de": "schneeig",
+       "hinweis": "Das Wort hat mehr als vier Buchstaben."
+      }
+     ]
+    },
+    {
+     "text": "Михаи́л – О́льга – Рома́н – Семён: …",
+     "de": "Entschlüssle: М-О-Р-С.",
+     "richtig": {
+      "text": "морс",
+      "erkl": "М, О, Р, С: морс (ein Beerensaft).",
+      "de": "Entschlüssle: М-О-Р-С."
+     },
+     "falsch": [
+      {
+       "text": "мо́ре",
+       "de": "das Meer",
+       "hinweis": "Der letzte Buchstabe ist С (Семён)."
+      },
+      {
+       "text": "мо́рда",
+       "de": "die Schnauze",
+       "hinweis": "Das Wort ist länger."
+      }
+     ]
+    },
+    {
+     "text": "Татья́на – Рома́н – А́нна – Па́вел: …",
+     "de": "Entschlüssle: Т-Р-А-П.",
+     "richtig": {
+      "text": "трап",
+      "erkl": "Т, Р, А, П: трап (die Schiffsleiter).",
+      "de": "Entschlüssle: Т-Р-А-П."
+     },
+     "falsch": [
+      {
+       "text": "тара́н",
+       "de": "der Rammstoß",
+       "hinweis": "Па́вел ist П, nicht Н."
+      },
+      {
+       "text": "танк",
+       "de": "der Panzer",
+       "hinweis": "Die zweite Stelle ist Р."
+      }
+     ]
+    },
+    {
+     "text": "Дми́трий – Еле́на – Никола́й – Мя́гкий знак: …",
+     "de": "Entschlüssle: Д-Е-Н-Ь.",
+     "richtig": {
+      "text": "день",
+      "erkl": "Мя́гкий знак ist das Weichheitszeichen ь.",
+      "de": "Entschlüssle: Д-Е-Н-Ь."
+     },
+     "falsch": [
+      {
+       "text": "дом",
+       "de": "das Haus",
+       "hinweis": "Die zweite Stelle ist Е."
+      },
+      {
+       "text": "де́ти",
+       "de": "die Kinder",
+       "hinweis": "Am Ende steht ein Weichheitszeichen, kein И."
+      }
+     ]
+    },
+    {
+     "text": "Григо́рий – Рома́н – О́льга – Михаи́л: …",
+     "de": "Entschlüssle: Г-Р-О-М.",
+     "richtig": {
+      "text": "гром",
+      "erkl": "Г, Р, О, М: гром (der Donner).",
+      "de": "Entschlüssle: Г-Р-О-М."
+     },
+     "falsch": [
+      {
+       "text": "грот",
+       "de": "die Grotte",
+       "hinweis": "Михаи́л ist М, nicht Т."
+      },
+      {
+       "text": "гора́",
+       "de": "der Berg",
+       "hinweis": "Das zweite Wort ist Рома́н."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Befehle und Wörter",
+   "zeichen": "⚓",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Tippe links das russische und rechts das passende deutsche Wort an.</p>",
+   "aufgaben": [
+    {
+     "titel": "An Bord",
+     "paare": [
+      [
+       "ка́мбуз",
+       "die Kombüse"
+      ],
+      [
+       "ку́брик",
+       "der Mannschaftsraum"
+      ],
+      [
+       "ко́йка",
+       "die Koje"
+      ],
+      [
+       "трап",
+       "die Leiter"
+      ],
+      [
+       "люк",
+       "die Luke"
+      ],
+      [
+       "отсе́к",
+       "die Abteilung"
+      ]
+     ]
+    },
+    {
+     "titel": "Befehle",
+     "paare": [
+      [
+       "Погруже́ние!",
+       "Tauchen!"
+      ],
+      [
+       "Всплы́тие!",
+       "Auftauchen!"
+      ],
+      [
+       "Трево́га!",
+       "Alarm!"
+      ],
+      [
+       "Отбо́й!",
+       "Entwarnung!"
+      ],
+      [
+       "Есть!",
+       "Verstanden!"
+      ]
+     ]
+    },
+    {
+     "titel": "Richtungen",
+     "paare": [
+      [
+       "сле́ва",
+       "links"
+      ],
+      [
+       "спра́ва",
+       "rechts"
+      ],
+      [
+       "впереди́",
+       "vorn"
+      ],
+      [
+       "сза́ди",
+       "hinten"
+      ],
+      [
+       "на се́вере",
+       "im Norden"
+      ]
+     ]
+    },
+    {
+     "titel": "Kombüse",
+     "paare": [
+      [
+       "борщ",
+       "der Borschtsch"
+      ],
+      [
+       "свёкла",
+       "die Rote Bete"
+      ],
+      [
+       "капу́ста",
+       "der Kohl"
+      ],
+      [
+       "соль",
+       "das Salz"
+      ],
+      [
+       "кок",
+       "der Schiffskoch"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

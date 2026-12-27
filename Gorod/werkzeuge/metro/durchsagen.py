@@ -4,6 +4,9 @@ STATION: Kürzel -> (ru, de), wird an „Вы на ста́нции «…».“ 
 GRUSS = ("Уважа́емые пассажи́ры! Вы на ста́нции «{st}».", "Sehr geehrte Fahrgäste! Sie sind an der Station {st}.")
 AUSGANG = ("Вы́ход в го́род – в конце́ за́ла.", "Der Ausgang zur Stadt ist am Ende der Halle.")
 STATION = {
+ "universitet": ("Вы́ход к Моско́вскому университе́ту – в конце́ за́ла.", "Der Ausgang zur Moskauer Universität ist am Ende der Halle."),
+ "vorobyovy": ("Э́та ста́нция нахо́дится на мосту́ над Москво́й-реко́й.", "Diese Station liegt auf einer Brücke über der Moskwa."),
+ "teatralnaya": ("Вы́ход к Большо́му теа́тру – в конце́ за́ла.", "Der Ausgang zum Bolschoi-Theater ist am Ende der Halle."),
  "okhotny": ("Вы́ход к Кра́сной пло́щади – в конце́ за́ла.", "Der Ausgang zum Roten Platz ist am Ende der Halle."),
  "komsomol": ("Вы́ход к вокза́лам – в конце́ за́ла.", "Der Ausgang zu den Bahnhöfen ist am Ende der Halle."),
  "revolution": ("Вы́ход к Кра́сной пло́щади – в конце́ за́ла.", "Der Ausgang zum Roten Platz ist am Ende der Halle."),

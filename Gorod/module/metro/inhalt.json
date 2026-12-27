@@ -1,5 +1,5 @@
 {
- "entdecken_hinweis": "Du bist in der Station Охо́тный Ряд. Tippe auf den Zug, die Türen, die Rolltreppe – oder steig ein.",
+ "entdecken_hinweis": "Du bist in der Moskauer Metro. Tippe auf den Zug, die Türen, die Rolltreppe – oder steig ein.",
  "woerter": [
   {
    "id": "poezd",
@@ -246,6 +246,33 @@
    "hinweis": "wo? → Präpositiv: на стене́ – an der Wand (Endung -е); напи́сано – steht geschrieben"
   },
   {
+   "id": "kolonna",
+   "ru": "коло́нна",
+   "de": "die Säule",
+   "genus": "f",
+   "satz": "Ста́нция стои́т на коло́ннах.",
+   "satz_de": "Die Station steht auf Säulen.",
+   "hinweis": "wo? → Präpositiv: на коло́ннах – auf Säulen (Mehrzahl, Endung -ах); eine eckige, breite Stütze heißt пило́н"
+  },
+  {
+   "id": "figura",
+   "ru": "фигу́ра",
+   "de": "die Figur",
+   "genus": "f",
+   "satz": "Я смотрю́ на фарфо́ровую фигу́ру.",
+   "satz_de": "Ich schaue die Porzellanfigur an.",
+   "hinweis": "wohin schaue ich? → на + Akkusativ: на фигу́ру (Endung -у), das Adjektiv geht mit: фарфо́ровую (-ую)"
+  },
+  {
+   "id": "reka",
+   "ru": "река́",
+   "de": "der Fluss",
+   "genus": "f",
+   "satz": "Мост идёт че́рез ре́ку.",
+   "satz_de": "Die Brücke führt über den Fluss.",
+   "hinweis": "worüber? → че́рез + Akkusativ: че́рез ре́ку – über den Fluss (Endung -у, die Betonung wandert nach vorn: река́ → ре́ку)"
+  },
+  {
    "id": "shpaly",
    "ru": "шпа́лы",
    "de": "die Schwellen",
@@ -415,6 +442,24 @@
     "st": "vnukovo",
     "ru": "Уважа́емые пассажи́ры! Вы на ста́нции «Аэропо́рт Вну́ково». Вы́ход в аэропо́рт – в конце́ за́ла.",
     "de": "Sehr geehrte Fahrgäste! Sie sind an der Station Flughafen Wnukowo. Der Ausgang zum Flughafen ist am Ende der Halle."
+   },
+   {
+    "id": "st_universitet",
+    "st": "universitet",
+    "ru": "Уважа́емые пассажи́ры! Вы на ста́нции «Университе́т». Вы́ход к Моско́вскому университе́ту – в конце́ за́ла.",
+    "de": "Sehr geehrte Fahrgäste! Sie sind an der Station Universitet. Der Ausgang zur Moskauer Universität ist am Ende der Halle."
+   },
+   {
+    "id": "st_vorobyovy",
+    "st": "vorobyovy",
+    "ru": "Уважа́емые пассажи́ры! Вы на ста́нции «Воробьёвы го́ры». Э́та ста́нция нахо́дится на мосту́ над Москво́й-реко́й.",
+    "de": "Sehr geehrte Fahrgäste! Sie sind an der Station Worobjowy Gory. Diese Station liegt auf einer Brücke über der Moskwa."
+   },
+   {
+    "id": "st_teatralnaya",
+    "st": "teatralnaya",
+    "ru": "Уважа́емые пассажи́ры! Вы на ста́нции «Театра́льная». Вы́ход к Большо́му теа́тру – в конце́ за́ла.",
+    "de": "Sehr geehrte Fahrgäste! Sie sind an der Station Teatralnaja. Der Ausgang zum Bolschoi-Theater ist am Ende der Halle."
    },
    {
     "id": "liniya",
@@ -655,6 +700,148 @@
         "info": {
          "ru": "Э́та ста́нция рабо́тает с 2023 го́да.",
          "de": "Diese Station ist seit 2023 in Betrieb."
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bolshoi",
+    "ab": "universitet",
+    "ab_name": "Университе́т",
+    "richtung": "к Большо́му теа́тру",
+    "richtung_de": "zum Bolschoi-Theater",
+    "ru": "Большо́й теа́тр",
+    "zusatz": "от ста́нции «Университе́т» · перехо́д на «Театра́льную»",
+    "zusatz_de": "ab der Universität, Übergang zur Theaterstation",
+    "de": "Zum Bolschoi-Theater",
+    "icon": "🎭",
+    "anfahrt": {
+     "ru": "Снача́ла – на ста́нцию «Университе́т». Там начина́ется пое́здка.",
+     "de": "Zuerst zur Station Universität. Dort beginnt die Fahrt."
+    },
+    "danach": {
+     "st": "teatralnaya",
+     "name": "Театра́льная",
+     "knopf": "Zur Station «Театра́льная»",
+     "ru": "Переходи́те на ста́нцию «Театра́льная».",
+     "de": "Gehen Sie hinüber zur Station Teatralnaja.",
+     "info": {
+      "ru": "Здесь есть ма́ленькие фарфо́ровые фигу́ры в национа́льных костю́мах.",
+      "de": "Hier gibt es kleine Porzellanfiguren in Nationaltrachten."
+     }
+    },
+    "ankunft": "Вы́ход к Большо́му теа́тру.",
+    "ankunft_de": "Ausgang zum Bolschoi-Theater.",
+    "satz": "Я иду́ в Большо́й теа́тр.",
+    "satz_de": "Ich gehe ins Bolschoi-Theater.",
+    "linien": [
+     {
+      "farbe": "#e42313",
+      "nr": 1,
+      "halte": [
+       {
+        "st": "universitet",
+        "ru": "Университе́т",
+        "de": "Universitet („Universität“)",
+        "info": {
+         "ru": "Э́та ста́нция рабо́тает с 1959 го́да.",
+         "de": "Diese Station ist seit 1959 in Betrieb."
+        }
+       },
+       {
+        "st": "vorobyovy",
+        "ru": "Воробьёвы го́ры",
+        "de": "Worobjowy Gory („Sperlingsberge“)",
+        "info": {
+         "ru": "Э́та ста́нция нахо́дится на мосту́. Из о́кон видна́ Москва́-река́.",
+         "de": "Diese Station liegt auf einer Brücke. Aus den Fenstern sieht man die Moskwa."
+        }
+       },
+       {
+        "st": null,
+        "ru": "…",
+        "de": "weitere Stationen",
+        "info": {
+         "ru": "По́езд проезжа́ет Спорти́вную, Фру́нзенскую и ещё не́сколько ста́нций.",
+         "de": "Der Zug fährt an Sportiwnaja, Frunsenskaja und ein paar weiteren Stationen vorbei."
+        }
+       },
+       {
+        "st": "okhotny",
+        "ru": "Охо́тный Ряд",
+        "de": "Ochotny Rjad („Wildbret-Reihe“)",
+        "info": {
+         "ru": "Здесь перехо́д на ста́нцию «Театра́льная».",
+         "de": "Hier ist der Übergang zur Station Teatralnaja."
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "vysotka",
+    "ab": "teatralnaya",
+    "ab_name": "Театра́льная",
+    "richtung": "к университе́ту",
+    "richtung_de": "zur Universität",
+    "ru": "Университе́т",
+    "zusatz": "от ста́нции «Театра́льная» · перехо́д на «Охо́тный Ряд»",
+    "zusatz_de": "ab der Theaterstation, Übergang zur roten Linie",
+    "de": "Zur Universität",
+    "icon": "🎓",
+    "davor": {
+     "st": "teatralnaya",
+     "name": "Театра́льная",
+     "knopf": "Zur roten Linie",
+     "ru": "Переходи́те на ста́нцию «Охо́тный Ряд».",
+     "de": "Gehen Sie hinüber zur Station Ochotny Rjad."
+    },
+    "ankunft": "Вы́ход к университе́ту.",
+    "ankunft_de": "Ausgang zur Universität.",
+    "satz": "Я иду́ в университе́т.",
+    "satz_de": "Ich gehe in die Universität.",
+    "linien": [
+     {
+      "farbe": "#e42313",
+      "nr": 1,
+      "halte": [
+       {
+        "st": "okhotny",
+        "ru": "Охо́тный Ряд",
+        "de": "Ochotny Rjad („Wildbret-Reihe“)",
+        "info": {
+         "ru": "Э́та ста́нция рабо́тает с 1935 го́да.",
+         "de": "Diese Station ist seit 1935 in Betrieb."
+        }
+       },
+       {
+        "st": null,
+        "ru": "…",
+        "de": "weitere Stationen",
+        "info": {
+         "ru": "По́езд проезжа́ет Парк культу́ры, Фру́нзенскую и ещё не́сколько ста́нций.",
+         "de": "Der Zug fährt an Park Kultury, Frunsenskaja und ein paar weiteren Stationen vorbei."
+        }
+       },
+       {
+        "st": "vorobyovy",
+        "ru": "Воробьёвы го́ры",
+        "de": "Worobjowy Gory („Sperlingsberge“)",
+        "info": {
+         "ru": "Э́та ста́нция нахо́дится на мосту́. Из о́кон видна́ Москва́-река́.",
+         "de": "Diese Station liegt auf einer Brücke. Aus den Fenstern sieht man die Moskwa."
+        }
+       },
+       {
+        "st": "universitet",
+        "ru": "Университе́т",
+        "de": "Universitet („Universität“)",
+        "info": {
+         "ru": "Ря́дом Моско́вский университе́т.",
+         "de": "In der Nähe ist die Moskauer Universität."
         }
        }
       ]

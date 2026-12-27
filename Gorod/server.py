@@ -45,10 +45,10 @@ app = Flask(__name__, static_folder=None)
 SCHALTER = {"pass", "gepaeck", "zoll", "fahrkarte", "zug", "theke", "kasse", "unterricht", "anprobe",
            "tee", "provodnitsa", "sosedi", "klasse",   # schalter.js (Zug: tee … klasse)
            "vozvrat", "atele", "obed"}                         # Mode: Umtausch (Damen), Maßatelier (Herren)
-AUFTRAEGE = {"platz", "verstauen", "kto", "poryadok", "produkty", "stol", "utro"}   # auftrag.js: Ziele im Zug / in der Mode antippen
+AUFTRAEGE = {"platz", "verstauen", "kto", "poryadok", "produkty", "stol", "utro", "zadaniya"}   # auftrag.js: Ziele im Zug / in der Mode antippen
 TAFELN = {"fahrplan", "stundenplan"}   # fahrplan.js: Abfahrtstafel / Stundenplan
 STUFEN = {"entdecken", "hoeren", "dialog", "bezahlen", "wo", "etagen", "aufzug", "einkaufen", "rechnen", "literatur", "wege", "kasus",
-          "durchsagen", "naryad", "kino", "kochen", "zeiten", "vkus", "zdorovye", "televizor", "urok", "fahrt"} | SCHALTER | TAFELN | AUFTRAEGE
+          "durchsagen", "naryad", "kino", "kochen", "zeiten", "vkus", "zdorovye", "televizor", "urok", "spektakl", "fahrt", "poezdka", "avto", "dopros", "istoriya", "uprazhneniya"} | SCHALTER | TAFELN | AUFTRAEGE
 
 # Kleidung (naryad.js, static/raum3d_mode.js): Art -> belegte Slots; ein neues Teil verdraengt alles im selben Slot
 KLEIDER_SLOTS = {
@@ -93,8 +93,8 @@ def pruefe_modul(ordner: Path):
     ort = f"{name}/modul.json"
     _pflicht(modul, "titel", dict, ort, fehler)
     praep = _pflicht(modul, "praeposition", str, ort, fehler)
-    if praep and praep not in ("в", "на"):
-        fehler.append(f"{ort}: 'praeposition' muss в oder на sein")
+    if praep and praep not in ("в", "на", "во", "у"):
+        fehler.append(f"{ort}: 'praeposition' muss в, во, на oder у sein")
     stufen = _pflicht(modul, "stufen", list, ort, fehler) or []
     for s in stufen:
         if s not in STUFEN:
@@ -380,6 +380,37 @@ def pruefe_modul(ordner: Path):
             if len(set(texte)) != len(texte):
                 fehler.append(f"{wo}: zwei Antworten sind gleich")
 
+    if "poezdka" in stufen:      # poezdka.js: Fahrt nach St. Petersburg (Zug von innen)
+        pz = _pflicht(inhalt, "poezdka", dict, ort, fehler) or {}
+        for z in pz.get("zuege", []):
+            for richtung in ("hin", "zurueck"):
+                for i, sz in enumerate(z.get(richtung) or []):
+                    wo = f"{ort} poezdka.{z.get('id')}.{richtung}[{i}]"
+                    if not sz.get("ru") or not sz.get("de"):
+                        fehler.append(f"{wo}: braucht ru und de")
+                    if sz.get("art") == "frage" and (not any(x.get("ok") for x in sz.get("antworten", []))
+                                                     or any(not x.get("de") or (not x.get("ok") and not x.get("hinweis")) for x in sz["antworten"])):
+                        fehler.append(f"{wo}: braucht eine richtige Antwort, jede ein de, jede falsche einen hinweis")
+        if not pz.get("zuege"):
+            fehler.append(f"{ort}: poezdka braucht zuege")
+
+    if "dopros" in stufen:       # dopros.js: Verhör am Schlagbaum
+        dp = _pflicht(inhalt, "dopros", dict, ort, fehler) or {}
+        for i, s in enumerate((s for a in dp.get("abschnitte") or [] for s in a.get("schritte") or []), 1):
+            if s.get("art") not in ("sage", "frage", "pruefe") or s.get("wer") not in (dp.get("wachen") or {}) or not s.get("ru") or not s.get("de"):
+                fehler.append(f"{ort}: dopros Schritt {i} unvollständig")
+            if s.get("art") != "sage" and not s.get("antworten"):
+                fehler.append(f"{ort}: dopros Schritt {i} ohne Antworten")
+    if "avto" in stufen:         # avto.js: Autofahrt (Garage, Tankstelle)
+        av = _pflicht(inhalt, "avto", dict, ort, fehler) or {}
+        for i, s in enumerate(av.get("schritte") or [], 1):
+            if s.get("art") not in ("sage", "tat", "wahl", "frage", "ankunft") or not s.get("ru") or not s.get("de"):
+                fehler.append(f"{ort}: avto.schritte[{i}] unvollständig")
+            if s.get("art") == "tat" and s.get("ziel") not in (av.get("worte") or {}):
+                fehler.append(f"{ort}: avto.schritte[{i}] Ziel „{s.get('ziel')}“ ohne Wort")
+        if not av.get("schritte"):
+            fehler.append(f"{ort}: avto braucht schritte")
+
     if "durchsagen" in stufen:      # durchsage.js: Lautsprecher-Durchsagen am Gate (Flughafen)
         ds = _pflicht(inhalt, "durchsagen", dict, ort, fehler) or {}
         flug_ids = {f.get("id") for f in ds.get("fluege", [])}
@@ -398,7 +429,7 @@ def pruefe_modul(ordner: Path):
                 elif len(set(texte)) != len(texte):
                     fehler.append(f"{wo}.fragen[{j}]: zwei Antworten sind gleich")
 
-    if {"kino", "televizor", "urok"} & set(stufen):     # kino.js: Filme mit Untertiteln (Mausoleum), Fernsehen (Wohnhaus); Bilder in filme/<id>.js
+    if {"kino", "televizor", "urok", "spektakl"} & set(stufen):     # kino.js: Filme mit Untertiteln (Mausoleum), Fernsehen (Wohnhaus); Bilder in filme/<id>.js
         kino = _pflicht(inhalt, "kino", dict, ort, fehler) or {}
         if not kino.get("filme"):
             fehler.append(f"{ort}: kino braucht filme")
@@ -471,6 +502,22 @@ def pruefe_modul(ordner: Path):
                             and HEX_FARBE.match(str(d.get("farbe", "")))):
                         fehler.append(f"{wo}: ding braucht wort (Wort-id), art (Kleidungsart) und farbe (#rrggbb)")
 
+    if "istoriya" in stufen:        # geschichte.js: Geschichten im Raum
+        figuren = (inhalt.get("raum") or {}).get("figuren") or {}
+        for i, g in enumerate(_pflicht(inhalt, "geschichten", list, ort, fehler) or [{}]):
+            wo = f"{ort} geschichten[{i}]"
+            for k in ("id", "ru", "de", "zeichen"):
+                _pflicht(g, k, str, wo, fehler)
+            if not g.get("szenen") or any(not (s.get("ru") and s.get("de")) or (s.get("wer") and s["wer"] not in figuren) for s in g["szenen"]):
+                fehler.append(f"{wo}: braucht szenen mit ru und de (wer = Figur aus raum.figuren)")
+            for j, f in enumerate(g.get("fragen") or [{}]):
+                if not (f.get("ru") and f.get("de") and isinstance(f.get("richtig"), dict) and f.get("falsch")):
+                    fehler.append(f"{wo}.fragen[{j}]: braucht ru, de, richtig und falsch")
+    if "uprazhneniya" in stufen:    # uebung.js
+        for i, u in enumerate(_pflicht(inhalt, "uebungen", list, ort, fehler) or [{}]):
+            if u.get("art") not in ("luecke", "bauen", "paare", "versuch") or not (u.get("id") and u.get("titel") and u.get("regel") and u.get("aufgaben")):
+                fehler.append(f"{ort} uebungen[{i}]: braucht id, titel, art (luecke|bauen|paare|versuch), regel und aufgaben")
+
     if "kochen" in stufen:          # kochen.js: Gerichte mit Schritten
         for i, g in enumerate((_pflicht(inhalt, "kochen", dict, ort, fehler) or {}).get("gerichte") or [{}]):
             wo = f"{ort} kochen.gerichte[{i}]"
@@ -497,6 +544,7 @@ def pruefe_modul(ordner: Path):
         "farbe": modul.get("farbe"),
         "breite": modul.get("breite"),
         "in_stadt": modul.get("in_stadt", True) is not False,     # false: kein Haus in der 3D-Stadt (Zug)
+        "im_haus": bool(modul.get("im_haus")),                    # Zimmer des Wohnhauses: kein eigenes Haus auf der gezeichneten Strasse
         "nebenan": modul.get("nebenan") or [],                    # Knöpfe neben dem Titel (Wohnhaus ↔ Küche)
     }
     return info, fehler

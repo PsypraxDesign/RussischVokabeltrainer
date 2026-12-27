@@ -1,0 +1,3061 @@
+{
+ "entdecken_hinweis": "Schau dich in der Galerie um. Tippe alles an, auch die Porträts: Unter „Lektionen“ erzählen die Professorin und die Studentin.",
+ "woerter": [
+  {
+   "id": "polka",
+   "ru": "по́лка",
+   "de": "das Regal",
+   "genus": "f",
+   "hotspot": "hs-polka",
+   "satz": "Кни́ги стоя́т на по́лке.",
+   "satz_de": "Die Bücher stehen im Regal.",
+   "hinweis": "на по́лке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "knigi",
+   "ru": "кни́ги",
+   "de": "die Bücher",
+   "genus": "pl",
+   "hotspot": "hs-knigi",
+   "satz": "В библиоте́ке мно́го книг.",
+   "satz_de": "In der Bibliothek gibt es viele Bücher.",
+   "hinweis": "мно́го книг – Genitiv Mehrzahl, denn viel wovon? кни́га → книг."
+  },
+  {
+   "id": "zhurnaly",
+   "ru": "журна́лы",
+   "de": "die Zeitschriften",
+   "genus": "pl",
+   "hotspot": "hs-zhurnaly",
+   "satz": "Ста́рые журна́лы лежа́т на по́лке.",
+   "satz_de": "Alte Zeitschriften liegen im Regal.",
+   "hinweis": "журна́лы – Nominativ Mehrzahl, denn wer oder was liegt?"
+  },
+  {
+   "id": "katalog",
+   "ru": "катало́г",
+   "de": "der Zettelkatalog",
+   "genus": "m",
+   "hotspot": "hs-katalog",
+   "satz": "Я ищу́ кни́гу в катало́ге.",
+   "satz_de": "Ich suche das Buch im Katalog.",
+   "hinweis": "в катало́ге – Präpositiv, denn wo? кни́гу – Akkusativ, denn was?"
+  },
+  {
+   "id": "stol",
+   "ru": "стол",
+   "de": "der Lesetisch",
+   "genus": "m",
+   "hotspot": "hs-stol",
+   "satz": "Студе́нты чита́ют за столо́м.",
+   "satz_de": "Die Studenten lesen am Tisch.",
+   "hinweis": "за столо́м – Instrumental, denn за bei „wo?“."
+  },
+  {
+   "id": "stul",
+   "ru": "стул",
+   "de": "der Stuhl",
+   "genus": "m",
+   "hotspot": "hs-stul",
+   "satz": "Сади́тесь на стул, пожа́луйста.",
+   "satz_de": "Setzen Sie sich bitte auf den Stuhl.",
+   "hinweis": "на стул – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die Lampe",
+   "genus": "f",
+   "hotspot": "hs-lampa",
+   "satz": "Я чита́ю под ла́мпой.",
+   "satz_de": "Ich lese unter der Lampe.",
+   "hinweis": "под ла́мпой – Instrumental, denn под bei „wo?“. Endung -а → -ой."
+  },
+  {
+   "id": "tetrad",
+   "ru": "тетра́дь",
+   "de": "das Heft",
+   "genus": "f",
+   "hotspot": "hs-tetrad",
+   "satz": "Я пишу́ в тетра́ди.",
+   "satz_de": "Ich schreibe ins Heft.",
+   "hinweis": "в тетра́ди – Präpositiv, denn wo? Weiblich auf -ь → -и."
+  },
+  {
+   "id": "knizhka",
+   "ru": "кни́жка",
+   "de": "das Büchlein",
+   "genus": "f",
+   "hotspot": "hs-knizhka",
+   "satz": "Лу́рия написа́л кни́жку о па́мяти.",
+   "satz_de": "Lurija schrieb ein Büchlein über das Gedächtnis.",
+   "hinweis": "кни́жку – Akkusativ, denn was? о па́мяти – Präpositiv, denn о (über) verlangt ihn."
+  },
+  {
+   "id": "bukvar",
+   "ru": "буква́рь",
+   "de": "die Fibel",
+   "genus": "m",
+   "hotspot": "hs-bukvar",
+   "satz": "Де́ти у́чат бу́квы по букварю́.",
+   "satz_de": "Die Kinder lernen die Buchstaben mit der Fibel.",
+   "hinweis": "по букварю́ – Dativ, denn по (nach, mit Hilfe von) verlangt ihn. Männlich auf -ь → -ю́."
+  },
+  {
+   "id": "vitrina",
+   "ru": "витри́на",
+   "de": "die Vitrine",
+   "genus": "f",
+   "hotspot": "hs-vitrina",
+   "satz": "Письмо́ лежи́т в витри́не.",
+   "satz_de": "Der Brief liegt in der Vitrine.",
+   "hinweis": "в витри́не – Präpositiv, denn wo?"
+  },
+  {
+   "id": "pismo",
+   "ru": "письмо́",
+   "de": "der Brief",
+   "genus": "n",
+   "hotspot": "hs-pismo",
+   "satz": "Э́то ко́пия письма́ Па́влова.",
+   "satz_de": "Das ist die Kopie eines Briefes von Pawlow.",
+   "hinweis": "ко́пия письма́ Па́влова – zweimal Genitiv, denn Kopie wovon? Brief von wem?"
+  },
+  {
+   "id": "lenta",
+   "ru": "ле́нта вре́мени",
+   "de": "die Zeitleiste",
+   "genus": "f",
+   "hotspot": "hs-lenta",
+   "satz": "На ле́нте вре́мени мно́го дат.",
+   "satz_de": "Auf der Zeitleiste stehen viele Jahreszahlen.",
+   "hinweis": "на ле́нте – Präpositiv, denn wo? вре́мени ist der Genitiv von вре́мя."
+  },
+  {
+   "id": "karta",
+   "ru": "ка́рта",
+   "de": "die Landkarte",
+   "genus": "f",
+   "hotspot": "hs-karta",
+   "satz": "На ка́рте мо́жно найти́ Москву́.",
+   "satz_de": "Auf der Karte kann man Moskau finden.",
+   "hinweis": "на ка́рте – Präpositiv, denn wo? Москву́ – Akkusativ, denn wen oder was?"
+  },
+  {
+   "id": "kreslo",
+   "ru": "кре́сло",
+   "de": "der Sessel",
+   "genus": "n",
+   "hotspot": "hs-kreslo",
+   "satz": "Профе́ссор лю́бит э́то кре́сло.",
+   "satz_de": "Die Professorin liebt diesen Sessel.",
+   "hinweis": "э́то кре́сло – Akkusativ, denn was? Sächlich: wie im Nominativ."
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "hotspot": "hs-chasy",
+   "satz": "Часы́ пока́зывают два часа́.",
+   "satz_de": "Die Uhr zeigt zwei Uhr.",
+   "hinweis": "часы́ steht immer in der Mehrzahl; два часа́ – nach два der Genitiv Einzahl."
+  },
+  {
+   "id": "globus",
+   "ru": "гло́бус",
+   "de": "der Globus",
+   "genus": "m",
+   "hotspot": "hs-globus",
+   "satz": "На гло́бусе мы и́щем Росси́ю.",
+   "satz_de": "Auf dem Globus suchen wir Russland.",
+   "hinweis": "на гло́бусе – Präpositiv, denn wo? Росси́ю – Akkusativ, denn was?"
+  },
+  {
+   "id": "pechatnaya_mashinka",
+   "ru": "пи́шущая маши́нка",
+   "de": "die Schreibmaschine",
+   "genus": "f",
+   "hotspot": "hs-pechatnaya_mashinka",
+   "satz": "Ра́ньше статьи́ печа́тали на пи́шущей маши́нке.",
+   "satz_de": "Früher tippte man Artikel auf der Schreibmaschine.",
+   "hinweis": "на пи́шущей маши́нке – Präpositiv, denn auf welchem Gerät? Auch das Partizip пи́шущая wird gebeugt."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "p_sechenov",
+   "ru": "Се́ченов",
+   "de": "Porträt: Iwan Setschenow",
+   "genus": "m",
+   "satz": "Э́то портре́т Се́ченова. Он писа́л о рефле́ксах мо́зга.",
+   "satz_de": "Das ist ein Porträt von Iwan Setschenow. Er schrieb über die Reflexe des Gehirns.",
+   "hinweis": "портре́т кого́? – Genitiv: Се́ченов → Се́ченова. "
+  },
+  {
+   "id": "p_pavlov",
+   "ru": "Па́влов",
+   "de": "Porträt: Iwan Pawlow",
+   "genus": "m",
+   "satz": "Э́то портре́т Па́влова. Он изуча́л усло́вные рефле́ксы.",
+   "satz_de": "Das ist ein Porträt von Iwan Pawlow. Er erforschte die bedingten Reflexe.",
+   "hinweis": "портре́т кого́? – Genitiv: Па́влов → Па́влова. "
+  },
+  {
+   "id": "p_bekhterev",
+   "ru": "Бе́хтерев",
+   "de": "Porträt: Wladimir Bechterew",
+   "genus": "m",
+   "satz": "Э́то портре́т Бе́хтерева. Он изуча́л мозг и поведе́ние.",
+   "satz_de": "Das ist ein Porträt von Wladimir Bechterew. Er erforschte Gehirn und Verhalten.",
+   "hinweis": "портре́т кого́? – Genitiv: Бе́хтерев → Бе́хтерева. "
+  },
+  {
+   "id": "p_vygotsky",
+   "ru": "Выго́тский",
+   "de": "Porträt: Lew Wygotski",
+   "genus": "m",
+   "satz": "Э́то портре́т Выго́тского. Он изуча́л, как разви́вается ребёнок.",
+   "satz_de": "Das ist ein Porträt von Lew Wygotski. Er erforschte, wie sich ein Kind entwickelt.",
+   "hinweis": "портре́т кого́? – Genitiv: Выго́тский → Выго́тского. "
+  },
+  {
+   "id": "p_luria",
+   "ru": "Лу́рия",
+   "de": "Porträt: Alexander Lurija",
+   "genus": "m",
+   "satz": "Э́то портре́т Лу́рии. Он изуча́л мозг и речь.",
+   "satz_de": "Das ist ein Porträt von Alexander Lurija. Er erforschte Gehirn und Sprache.",
+   "hinweis": "портре́т кого́? – Genitiv: Лу́рия → Лу́рии. "
+  },
+  {
+   "id": "p_leontyev",
+   "ru": "Лео́нтьев",
+   "de": "Porträt: Alexej Leontjew",
+   "genus": "m",
+   "satz": "Э́то портре́т Лео́нтьева. Он писа́л о де́ятельности.",
+   "satz_de": "Das ist ein Porträt von Alexej Leontjew. Er schrieb über die Tätigkeit.",
+   "hinweis": "портре́т кого́? – Genitiv: Лео́нтьев → Лео́нтьева. "
+  },
+  {
+   "id": "p_rubinshteyn",
+   "ru": "Рубинште́йн",
+   "de": "Porträt: Sergej Rubinstein",
+   "genus": "m",
+   "satz": "Э́то портре́т Рубинште́йна. Он написа́л большо́й уче́бник.",
+   "satz_de": "Das ist ein Porträt von Sergej Rubinstein. Er schrieb ein großes Lehrbuch.",
+   "hinweis": "портре́т кого́? – Genitiv: Рубинште́йн → Рубинште́йна. "
+  },
+  {
+   "id": "p_zeygarnik",
+   "ru": "Зейга́рник",
+   "de": "Porträt: Bljuma Zeigarnik",
+   "genus": "f",
+   "satz": "Э́то портре́т Блю́мы Зейга́рник. Она́ изуча́ла незако́нченные дела́.",
+   "satz_de": "Das ist ein Porträt von Bljuma Zeigarnik. Sie erforschte unerledigte Aufgaben.",
+   "hinweis": "портре́т кого́? – Genitiv. Bei einer Frau wird nur der Vorname gebeugt (Блю́мы), der Nachname auf Konsonant bleibt gleich. "
+  },
+  {
+   "id": "p_galperin",
+   "ru": "Гальпе́рин",
+   "de": "Porträt: Pjotr Galperin",
+   "genus": "m",
+   "satz": "Э́то портре́т Гальпе́рина. Он изуча́л, как мы у́чимся ду́мать.",
+   "satz_de": "Das ist ein Porträt von Pjotr Galperin. Er erforschte, wie wir denken lernen.",
+   "hinweis": "портре́т кого́? – Genitiv: Гальпе́рин → Гальпе́рина. "
+  },
+  {
+   "id": "p_elkonin",
+   "ru": "Элько́нин",
+   "de": "Porträt: Daniil Elkonin",
+   "genus": "m",
+   "satz": "Э́то портре́т Элько́нина. Он изуча́л де́тскую игру́.",
+   "satz_de": "Das ist ein Porträt von Daniil Elkonin. Er erforschte das kindliche Spiel.",
+   "hinweis": "портре́т кого́? – Genitiv: Элько́нин → Элько́нина. "
+  },
+  {
+   "id": "p_bernshteyn",
+   "ru": "Бернште́йн",
+   "de": "Porträt: Nikolai Bernstein",
+   "genus": "m",
+   "satz": "Э́то портре́т Бернште́йна. Он изуча́л движе́ния.",
+   "satz_de": "Das ist ein Porträt von Nikolai Bernstein. Er erforschte die Bewegungen.",
+   "hinweis": "портре́т кого́? – Genitiv: Бернште́йн → Бернште́йна. "
+  },
+  {
+   "id": "p_anokhin",
+   "ru": "Ано́хин",
+   "de": "Porträt: Pjotr Anochin",
+   "genus": "m",
+   "satz": "Э́то портре́т Ано́хина. Он изуча́л мозг как систе́му.",
+   "satz_de": "Das ist ein Porträt von Pjotr Anochin. Er erforschte das Gehirn als System.",
+   "hinweis": "портре́т кого́? – Genitiv: Ано́хин → Ано́хина. "
+  },
+  {
+   "id": "p_ukhtomsky",
+   "ru": "Ухто́мский",
+   "de": "Porträt: Alexej Uchtomski",
+   "genus": "m",
+   "satz": "Э́то портре́т Ухто́мского. Он писа́л о домина́нте.",
+   "satz_de": "Das ist ein Porträt von Alexej Uchtomski. Er schrieb über die „Dominante“ (einen vorherrschenden Erregungsherd).",
+   "hinweis": "портре́т кого́? – Genitiv: Ухто́мский → Ухто́мского. "
+  },
+  {
+   "id": "p_shpilreyn",
+   "ru": "Шпильре́йн",
+   "de": "Porträt: Sabina Spielrein",
+   "genus": "f",
+   "satz": "Э́то портре́т Саби́ны Шпильре́йн. Она́ была́ психоанали́тиком.",
+   "satz_de": "Das ist ein Porträt von Sabina Spielrein. Sie war Psychoanalytikerin.",
+   "hinweis": "портре́т кого́? – Genitiv. Bei einer Frau wird nur der Vorname gebeugt (Саби́ны), der Nachname auf Konsonant bleibt gleich. "
+  },
+  {
+   "id": "p_chelpanov",
+   "ru": "Челпа́нов",
+   "de": "Porträt: Georgi Tschelpanow",
+   "genus": "m",
+   "satz": "Э́то портре́т Челпа́нова. Он основа́л институ́т психоло́гии в Москве́.",
+   "satz_de": "Das ist ein Porträt von Georgi Tschelpanow. Er gründete in Moskau ein Institut für Psychologie.",
+   "hinweis": "портре́т кого́? – Genitiv: Челпа́нов → Челпа́нова. "
+  },
+  {
+   "id": "professor",
+   "ru": "профе́ссор",
+   "de": "die Professorin",
+   "genus": "m",
+   "satz": "Профе́ссор Ири́на Серге́евна чита́ет ле́кции.",
+   "satz_de": "Professorin Irina Sergejewna hält Vorlesungen.",
+   "hinweis": "профе́ссор ist grammatisch männlich, auch bei einer Frau; das Verb richtet sich meist nach der Person."
+  },
+  {
+   "id": "studentka",
+   "ru": "студе́нтка",
+   "de": "die Studentin",
+   "genus": "f",
+   "satz": "Студе́нтка Да́ша всё спра́шивает.",
+   "satz_de": "Die Studentin Dascha fragt alles.",
+   "hinweis": "Männlich: студе́нт, weiblich: студе́нтка."
+  },
+  {
+   "id": "bibliotekar",
+   "ru": "библиоте́карь",
+   "de": "der Bibliothekar",
+   "genus": "m",
+   "satz": "Библиоте́карь нахо́дит лю́бую кни́гу.",
+   "satz_de": "Der Bibliothekar findet jedes Buch.",
+   "hinweis": "кни́гу – Akkusativ, denn was findet er?"
+  },
+  {
+   "id": "lestnitsa",
+   "ru": "стремя́нка",
+   "de": "die Bibliotheksleiter",
+   "genus": "f",
+   "satz": "Стремя́нка стои́т у по́лки.",
+   "satz_de": "Die Leiter steht am Regal.",
+   "hinweis": "у по́лки – Genitiv, denn у (bei, an) verlangt ihn."
+  },
+  {
+   "id": "telega",
+   "ru": "теле́жка",
+   "de": "der Bücherwagen",
+   "genus": "f",
+   "satz": "Библиоте́карь везёт кни́ги на теле́жке.",
+   "satz_de": "Der Bibliothekar fährt die Bücher auf dem Wagen.",
+   "hinweis": "на теле́жке – Präpositiv, denn womit fährt man (worauf)?"
+  },
+  {
+   "id": "stolik",
+   "ru": "пи́сьменный стол",
+   "de": "der Schreibtisch",
+   "genus": "m",
+   "satz": "Маши́нка стои́т на пи́сьменном столе́.",
+   "satz_de": "Die Maschine steht auf dem Schreibtisch.",
+   "hinweis": "на пи́сьменном столе́ – Präpositiv, denn wo? Adjektiv -ом, Substantiv -е́."
+  },
+  {
+   "id": "ochki",
+   "ru": "очки́",
+   "de": "die Brille",
+   "genus": "pl",
+   "satz": "Я забы́л очки́ на столе́.",
+   "satz_de": "Ich habe die Brille auf dem Tisch vergessen.",
+   "hinweis": "очки́ steht immer in der Mehrzahl; на столе́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "doska_obyavleniy",
+   "ru": "доска́ объявле́ний",
+   "de": "das Anschlagbrett",
+   "genus": "f",
+   "satz": "На доске́ объявле́ний виси́т расписа́ние.",
+   "satz_de": "Am Anschlagbrett hängt der Plan.",
+   "hinweis": "доска́ чего́? объявле́ний – Genitiv Mehrzahl; на доске́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "skameyka",
+   "ru": "скаме́йка",
+   "de": "die Bank",
+   "genus": "f",
+   "satz": "Под портре́тами стои́т скаме́йка.",
+   "satz_de": "Unter den Porträts steht eine Bank.",
+   "hinweis": "под портре́тами – Instrumental Mehrzahl, denn под bei „wo?“."
+  },
+  {
+   "id": "tsvetok",
+   "ru": "цвето́к",
+   "de": "die Zimmerpflanze",
+   "genus": "m",
+   "satz": "Цвето́к стои́т на катало́ге.",
+   "satz_de": "Die Pflanze steht auf dem Katalogschrank.",
+   "hinweis": "на катало́ге – Präpositiv, denn wo?"
+  },
+  {
+   "id": "kovyor",
+   "ru": "ковёр",
+   "de": "der Teppich",
+   "genus": "m",
+   "satz": "Стол стои́т на ковре́.",
+   "satz_de": "Der Tisch steht auf dem Teppich.",
+   "hinweis": "на ковре́ – Präpositiv, denn wo? Das ё fällt weg: ковёр → ковре́."
+  },
+  {
+   "id": "lyustra",
+   "ru": "лю́стра",
+   "de": "die Deckenlampe",
+   "genus": "f",
+   "satz": "Лю́стра гори́т днём и ве́чером.",
+   "satz_de": "Die Deckenlampe brennt tags und abends.",
+   "hinweis": "днём и ве́чером – Instrumental der Zeit, ohne Präposition."
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "На стене́ вися́т портре́ты.",
+   "satz_de": "An der Wand hängen Porträts.",
+   "hinweis": "на стене́ – Präpositiv, denn wo? Endung -а́ → -е́."
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (oben)",
+   "genus": "m",
+   "satz": "Потоло́к высо́кий.",
+   "satz_de": "Die Decke ist hoch.",
+   "hinweis": "потоло́к ist männlich: высо́кий."
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Fußboden",
+   "genus": "m",
+   "satz": "Пол деревя́нный.",
+   "satz_de": "Der Boden ist aus Holz.",
+   "hinweis": "деревя́нный – männlich wie пол."
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Пли́нтус тёмный.",
+   "satz_de": "Die Fußleiste ist dunkel.",
+   "hinweis": "пли́нтус ist männlich: тёмный."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "За окно́м видна́ Москва́.",
+   "satz_de": "Vor dem Fenster sieht man Moskau.",
+   "hinweis": "за окно́м – Instrumental, denn за bei „wo?“."
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "Не ста́вьте ча́шку на подоко́нник.",
+   "satz_de": "Stellen Sie die Tasse nicht auf die Fensterbank.",
+   "hinweis": "на подоко́нник – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "shtory",
+   "ru": "што́ры",
+   "de": "die Vorhänge",
+   "genus": "pl",
+   "satz": "Ве́чером библиоте́карь закрыва́ет што́ры.",
+   "satz_de": "Abends zieht der Bibliothekar die Vorhänge zu.",
+   "hinweis": "што́ры – Akkusativ Mehrzahl, denn was?"
+  },
+  {
+   "id": "karniz",
+   "ru": "карни́з",
+   "de": "die Gardinenstange",
+   "genus": "m",
+   "satz": "Што́ры вися́т на карни́зе.",
+   "satz_de": "Die Vorhänge hängen an der Stange.",
+   "hinweis": "на карни́зе – Präpositiv, denn wo?"
+  },
+  {
+   "id": "batareya",
+   "ru": "батаре́я",
+   "de": "der Heizkörper",
+   "genus": "f",
+   "satz": "Зимо́й батаре́я горя́чая.",
+   "satz_de": "Im Winter ist der Heizkörper heiß.",
+   "hinweis": "зимо́й – Instrumental der Zeit, ohne Präposition."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Закро́йте, пожа́луйста, дверь.",
+   "satz_de": "Schließen Sie bitte die Tür.",
+   "hinweis": "дверь – Akkusativ, denn was? Weiblich auf -ь: unverändert."
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель у две́ри.",
+   "satz_de": "Der Lichtschalter ist an der Tür.",
+   "hinweis": "у две́ри – Genitiv, denn у (bei) verlangt ihn."
+  }
+ ],
+ "raum": {
+  "start": {
+   "x": 4.05,
+   "z": -0.55,
+   "dreh": 0,
+   "neig": 0.02
+  },
+  "orte": [
+   {
+    "x": 4.05,
+    "z": -0.55,
+    "dreh": 0,
+    "neig": 0.02,
+    "ru": "Вся галере́я",
+    "de": "ganze Galerie"
+   },
+   {
+    "x": 4.0,
+    "z": -4.5,
+    "dreh": 0,
+    "neig": 0.08,
+    "ru": "Портре́ты",
+    "de": "Porträts"
+   },
+   {
+    "x": 2.2,
+    "z": -3.3,
+    "dreh": 1.5707963267948966,
+    "neig": -0.08,
+    "ru": "Библиоте́ка",
+    "de": "Bibliothek"
+   },
+   {
+    "x": 3.75,
+    "z": -1.05,
+    "dreh": 0,
+    "neig": -0.4,
+    "ru": "Стол",
+    "de": "Lesetisch"
+   },
+   {
+    "x": 5.4,
+    "z": -2.2,
+    "dreh": -0.65,
+    "neig": -0.45,
+    "ru": "Витри́на",
+    "de": "Vitrine"
+   },
+   {
+    "x": 4.0,
+    "z": -3.7,
+    "dreh": 3.141592653589793,
+    "neig": 0.0,
+    "ru": "Дверь и ка́рта",
+    "de": "Tür und Karte"
+   }
+  ],
+  "helligkeit": 1.4,
+  "spiegel": [
+   4.0,
+   1.4,
+   -3.0
+  ],
+  "figuren": {
+   "professor": {
+    "name": "Ири́на Серге́евна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a8580",
+    "oben": "#5a3b52",
+    "hose": "#33303a",
+    "x": 7.55,
+    "z": -2.85,
+    "ry": -1.5707963267948966
+   },
+   "studentka": {
+    "name": "Да́ша",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a5a30",
+    "oben": "#d8a23f",
+    "hose": "#3f5a78",
+    "gross": 0.95,
+    "x": 0.65,
+    "z": -2.3,
+    "ry": 1.5707963267948966
+   },
+   "bibliotekar": {
+    "name": "Па́вел Петро́вич",
+    "stimme": "maennlich",
+    "haar": "#c9c6c0",
+    "oben": "#5f7458",
+    "hose": "#4a4238",
+    "x": 0.55,
+    "z": -0.45,
+    "ry": 2.356194490192345
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "rundgang",
+   "ru": "Кто на портре́тах?",
+   "de": "Wer ist auf den Porträts?",
+   "zeichen": "🖼️",
+   "thema": "Ein Rundgang: Namen und „Э́то портре́т кого́?“",
+   "gruppe": "In der Galerie",
+   "szenen": [
+    {
+     "ru": "Ири́на Серге́евна, кто э́то на стене́?",
+     "de": "Irina Sergejewna, wer ist das an der Wand?",
+     "wer": "studentka",
+     "blick": "p_sechenov"
+    },
+    {
+     "ru": "Э́то учёные, кото́рые изуча́ли психоло́гию и мозг.",
+     "de": "Das sind Gelehrte, die Psychologie und Gehirn erforscht haben.",
+     "wer": "professor",
+     "blick": "p_bekhterev"
+    },
+    {
+     "ru": "Вот Се́ченов. В 1863 году́ он написа́л о рефле́ксах головно́го мо́зга.",
+     "de": "Hier ist Setschenow. 1863 schrieb er über die Reflexe des Gehirns.",
+     "wer": "professor",
+     "blick": "p_sechenov"
+    },
+    {
+     "ru": "А э́то Па́влов?",
+     "de": "Und das ist Pawlow?",
+     "wer": "studentka",
+     "blick": "p_pavlov"
+    },
+    {
+     "ru": "Да. В 1904 году́ он получи́л Но́белевскую пре́мию за рабо́ты о пищеваре́нии.",
+     "de": "Ja. 1904 bekam er den Nobelpreis für Arbeiten über die Verdauung.",
+     "wer": "professor",
+     "blick": "p_pavlov"
+    },
+    {
+     "ru": "О пищеваре́нии? Не о рефле́ксах?",
+     "de": "Über die Verdauung? Nicht über Reflexe?",
+     "wer": "studentka",
+     "blick": "p_pavlov"
+    },
+    {
+     "ru": "Нет. Усло́вные рефле́ксы – э́то его́ бо́лее по́здняя те́ма.",
+     "de": "Nein. Die bedingten Reflexe sind sein späteres Thema.",
+     "wer": "professor",
+     "blick": "p_pavlov"
+    },
+    {
+     "ru": "А кто э́та же́нщина?",
+     "de": "Und wer ist diese Frau?",
+     "wer": "studentka",
+     "blick": "p_zeygarnik"
+    },
+    {
+     "ru": "Блю́ма Зейга́рник. Она́ учи́лась в Берли́не и изуча́ла незако́нченные дела́.",
+     "de": "Bljuma Zeigarnik. Sie studierte in Berlin und erforschte unerledigte Aufgaben.",
+     "wer": "professor",
+     "blick": "p_zeygarnik"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "За что Па́влов получи́л Но́белевскую пре́мию?",
+     "de": "Wofür bekam Pawlow den Nobelpreis?",
+     "richtig": {
+      "ru": "За рабо́ты о пищеваре́нии.",
+      "de": "Für Arbeiten über die Verdauung."
+     },
+     "falsch": [
+      {
+       "ru": "За рабо́ты о па́мяти.",
+       "de": "Für Arbeiten über das Gedächtnis.",
+       "hinweis": "Das Gedächtnis kam im Gespräch bei Pawlow nicht vor."
+      },
+      {
+       "ru": "За кни́гу о де́тях.",
+       "de": "Für ein Buch über Kinder.",
+       "hinweis": "Die Professorin nennt die Verdauung."
+      }
+     ]
+    },
+    {
+     "ru": "Что изуча́ла Зейга́рник?",
+     "de": "Was erforschte Zeigarnik?",
+     "richtig": {
+      "ru": "Незако́нченные дела́.",
+      "de": "Unerledigte Aufgaben."
+     },
+     "falsch": [
+      {
+       "ru": "Де́тскую игру́.",
+       "de": "Das kindliche Spiel.",
+       "hinweis": "Darüber forschte Elkonin, nicht Zeigarnik."
+      },
+      {
+       "ru": "Пищеваре́ние.",
+       "de": "Die Verdauung.",
+       "hinweis": "Das war Pawlows Thema."
+      }
+     ]
+    },
+    {
+     "ru": "Кто написа́л о рефле́ксах головно́го мо́зга в 1863 году́?",
+     "de": "Wer schrieb 1863 über die Reflexe des Gehirns?",
+     "richtig": {
+      "ru": "Се́ченов.",
+      "de": "Setschenow."
+     },
+     "falsch": [
+      {
+       "ru": "Челпа́нов.",
+       "de": "Tschelpanow.",
+       "hinweis": "Tschelpanow gründete später das Institut in Moskau."
+      },
+      {
+       "ru": "Лу́рия.",
+       "de": "Lurija.",
+       "hinweis": "Lurija wurde erst 1902 geboren."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    5,
+    8
+   ]
+  },
+  {
+   "id": "biblioteka",
+   "ru": "В библиоте́ке",
+   "de": "In der Bibliothek",
+   "zeichen": "📚",
+   "thema": "Ein Buch suchen: где? куда́? Höflich fragen",
+   "gruppe": "In der Galerie",
+   "szenen": [
+    {
+     "ru": "Па́вел Петро́вич, мне нужна́ кни́жка о па́мяти.",
+     "de": "Pawel Petrowitsch, ich brauche das Büchlein über das Gedächtnis.",
+     "wer": "studentka",
+     "blick": "bibliotekar"
+    },
+    {
+     "ru": "Кака́я кни́жка? О па́мяти мно́го книг.",
+     "de": "Welches Büchlein? Über das Gedächtnis gibt es viele Bücher.",
+     "wer": "bibliotekar",
+     "blick": "knigi"
+    },
+    {
+     "ru": "Кни́жка Лу́рии о челове́ке с о́чень большо́й па́мятью.",
+     "de": "Lurijas Büchlein über einen Mann mit einem sehr großen Gedächtnis.",
+     "wer": "studentka",
+     "blick": "p_luria"
+    },
+    {
+     "ru": "А, «Ма́ленькая кни́жка о большо́й па́мяти»! Она́ лежи́т на столе́.",
+     "de": "Ach, „Ein kleines Buch über ein großes Gedächtnis“! Es liegt auf dem Tisch.",
+     "wer": "bibliotekar",
+     "blick": "knizhka"
+    },
+    {
+     "ru": "Мо́жно взять её домо́й?",
+     "de": "Darf ich es mit nach Hause nehmen?",
+     "wer": "studentka",
+     "blick": "knizhka"
+    },
+    {
+     "ru": "Нет, э́ту кни́жку мо́жно чита́ть то́лько здесь.",
+     "de": "Nein, dieses Büchlein darf man nur hier lesen.",
+     "wer": "bibliotekar",
+     "blick": "stol"
+    },
+    {
+     "ru": "Тогда́ я ся́ду под ла́мпой.",
+     "de": "Dann setze ich mich unter die Lampe.",
+     "wer": "studentka",
+     "blick": "lampa"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Где лежи́т кни́жка?",
+     "de": "Wo liegt das Büchlein?",
+     "richtig": {
+      "ru": "На столе́.",
+      "de": "Auf dem Tisch."
+     },
+     "falsch": [
+      {
+       "ru": "В витри́не.",
+       "de": "In der Vitrine.",
+       "hinweis": "In der Vitrine liegen Brief und Fibel."
+      },
+      {
+       "ru": "На по́лке.",
+       "de": "Im Regal.",
+       "hinweis": "Der Bibliothekar sagt, wo es liegt."
+      }
+     ]
+    },
+    {
+     "ru": "О чём э́та кни́жка?",
+     "de": "Wovon handelt das Büchlein?",
+     "richtig": {
+      "ru": "О большо́й па́мяти.",
+      "de": "Von einem großen Gedächtnis."
+     },
+     "falsch": [
+      {
+       "ru": "О рефле́ксах.",
+       "de": "Von Reflexen.",
+       "hinweis": "Von Reflexen ist hier nicht die Rede."
+      },
+      {
+       "ru": "Об игре́ дете́й.",
+       "de": "Vom Spiel der Kinder.",
+       "hinweis": "Dascha fragt nach einem Buch über das Gedächtnis."
+      }
+     ]
+    },
+    {
+     "ru": "Мо́жно взять кни́жку домо́й?",
+     "de": "Darf man das Büchlein mit nach Hause nehmen?",
+     "richtig": {
+      "ru": "Нет, то́лько здесь.",
+      "de": "Nein, nur hier."
+     },
+     "falsch": [
+      {
+       "ru": "Да, на неде́лю.",
+       "de": "Ja, für eine Woche.",
+       "hinweis": "Der Bibliothekar verneint."
+      },
+      {
+       "ru": "Да, на оди́н день.",
+       "de": "Ja, für einen Tag.",
+       "hinweis": "Hör die Antwort noch einmal."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    4,
+    6
+   ]
+  },
+  {
+   "id": "psy_k",
+   "ru": "От души́ к лаборато́рии",
+   "de": "Von der Seele zum Labor",
+   "zeichen": "🕰️",
+   "thema": "Wie die Psychologie eine eigene Wissenschaft wurde",
+   "quellen": [
+    [
+     "Stanford Encyclopedia of Philosophy: Wundt",
+     "https://plato.stanford.edu/entries/wilhelm-wundt/"
+    ],
+    [
+     "Wikipedia de: Wilhelm Wundt",
+     "https://de.wikipedia.org/wiki/Wilhelm_Wundt"
+    ],
+    [
+     "Wikipedia ru: Челпанов",
+     "https://ru.wikipedia.org/wiki/Челпанов,_Георгий_Иванович"
+    ],
+    [
+     "psyjournals.ru: Psychologisches Institut (2012)",
+     "https://psyjournals.ru:443/journals/bppe/archive/2012_n4/bppe_2012_n4_pirao.pdf"
+    ],
+    [
+     "Wikipedia de: Hermann Ebbinghaus",
+     "https://de.wikipedia.org/wiki/Hermann_Ebbinghaus"
+    ],
+    [
+     "Wikipedia ru: Факультет психологии МГУ",
+     "https://ru.wikipedia.org/wiki/Факультет_психологии_МГУ"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "О душе́ лю́ди ду́мали уже́ о́чень давно́.",
+     "de": "Über die Seele haben die Menschen schon sehr lange nachgedacht.",
+     "wer": "professor",
+     "blick": "lenta"
+    },
+    {
+     "ru": "Наприме́р, гре́ческий фило́соф Аристо́тель написа́л кни́гу «О душе́».",
+     "de": "Der griechische Philosoph Aristoteles zum Beispiel schrieb das Buch „Über die Seele“.",
+     "wer": "professor",
+     "blick": "knigi"
+    },
+    {
+     "ru": "Но нау́кой с лаборато́рией психоло́гия ста́ла по́зже.",
+     "de": "Aber eine Wissenschaft mit eigenem Labor wurde die Psychologie erst später.",
+     "wer": "professor",
+     "blick": "lenta"
+    },
+    {
+     "ru": "В 1879 году́ Вильге́льм Вундт откры́л в Ле́йпциге лаборато́рию.",
+     "de": "1879 eröffnete Wilhelm Wundt in Leipzig ein Labor.",
+     "wer": "professor",
+     "blick": "lenta"
+    },
+    {
+     "ru": "Там изуча́ли созна́ние в о́пытах.",
+     "de": "Dort erforschte man das Bewusstsein in Versuchen.",
+     "wer": "professor",
+     "blick": "lenta"
+    },
+    {
+     "ru": "А Ге́рман Э́ббингауз изуча́л па́мять на са́мом себе́.",
+     "de": "Und Hermann Ebbinghaus erforschte das Gedächtnis an sich selbst.",
+     "wer": "professor",
+     "blick": "knigi"
+    },
+    {
+     "ru": "А в Росси́и?",
+     "de": "Und in Russland?",
+     "wer": "studentka"
+    },
+    {
+     "ru": "В Москве́ Гео́ргий Челпа́нов со́здал Психологи́ческий институ́т.",
+     "de": "In Moskau gründete Georgi Tschelpanow das Psychologische Institut.",
+     "wer": "professor",
+     "blick": "p_chelpanov"
+    },
+    {
+     "ru": "Заня́тия там начали́сь в 1912 году́, а торже́ственное откры́тие бы́ло в 1914 году́.",
+     "de": "Der Unterricht begann dort 1912, die feierliche Eröffnung war 1914.",
+     "wer": "professor",
+     "blick": "lenta"
+    },
+    {
+     "ru": "Зна́чит, у институ́та два дня рожде́ния?",
+     "de": "Dann hat das Institut also zwei Geburtstage?",
+     "wer": "studentka"
+    },
+    {
+     "ru": "Мо́жно сказа́ть и так.",
+     "de": "Das kann man so sagen.",
+     "wer": "professor"
+    },
+    {
+     "ru": "А в 1966 году́ в МГУ появи́лся психологи́ческий факульте́т.",
+     "de": "Und 1966 entstand an der MGU eine Fakultät für Psychologie.",
+     "wer": "professor",
+     "blick": "lenta"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Где Вундт откры́л лаборато́рию?",
+     "de": "Wo eröffnete Wundt sein Labor?",
+     "richtig": {
+      "ru": "В Ле́йпциге.",
+      "de": "In Leipzig."
+     },
+     "falsch": [
+      {
+       "ru": "В Москве́.",
+       "de": "In Moskau.",
+       "hinweis": "In Moskau entstand später Tschelpanows Institut."
+      },
+      {
+       "ru": "В Берли́не.",
+       "de": "In Berlin.",
+       "hinweis": "Hör noch einmal den Satz über Wundt."
+      }
+     ]
+    },
+    {
+     "ru": "Что изуча́л Э́ббингауз?",
+     "de": "Was erforschte Ebbinghaus?",
+     "richtig": {
+      "ru": "Па́мять.",
+      "de": "Das Gedächtnis."
+     },
+     "falsch": [
+      {
+       "ru": "Мышле́ние живо́тных.",
+       "de": "Das Denken der Tiere.",
+       "hinweis": "Er untersuchte sich selbst."
+      },
+      {
+       "ru": "Сон.",
+       "de": "Den Schlaf.",
+       "hinweis": "Davon ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Кто со́здал Психологи́ческий институ́т в Москве́?",
+     "de": "Wer gründete das Psychologische Institut in Moskau?",
+     "richtig": {
+      "ru": "Челпа́нов.",
+      "de": "Tschelpanow."
+     },
+     "falsch": [
+      {
+       "ru": "Вундт.",
+       "de": "Wundt.",
+       "hinweis": "Wundt arbeitete in Leipzig."
+      },
+      {
+       "ru": "Аристо́тель.",
+       "de": "Aristoteles.",
+       "hinweis": "Er lebte vor mehr als zweitausend Jahren."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    8,
+    9,
+    12
+   ],
+   "gruppe": "Einführung"
+  },
+  {
+   "id": "psy_s1",
+   "ru": "Се́ченов: рефле́ксы и мозг",
+   "de": "Setschenow: Reflexe und Gehirn",
+   "zeichen": "🐸",
+   "thema": "Der Anfang der russischen Physiologie der Psyche – und ein Buch vor der Zensur",
+   "quellen": [
+    [
+     "Wikipedia ru: Сеченов",
+     "https://ru.wikipedia.org/wiki/Сеченов,_Иван_Михайлович"
+    ],
+    [
+     "Wikipedia en: Ivan Sechenov",
+     "https://en.wikipedia.org/wiki/Ivan_Sechenov"
+    ],
+    [
+     "Cornell eCommons: Zensurfall um das Buch",
+     "https://ecommons.cornell.edu/server/api/core/bitstreams/297f39d1-f55a-440d-931f-d882e2ce2d2f/content"
+    ],
+    [
+     "encyclopedia.com: Sechenov (zentrale Hemmung)",
+     "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/sechenov-ivan-mikhaylovich"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Ива́н Миха́йлович Се́ченов был физио́логом.",
+     "de": "Iwan Michailowitsch Setschenow war Physiologe.",
+     "wer": "professor",
+     "blick": "p_sechenov"
+    },
+    {
+     "ru": "В 1862 году́ в Пари́же он де́лал о́пыты с лягу́шками.",
+     "de": "1862 machte er in Paris Versuche mit Fröschen.",
+     "wer": "professor",
+     "blick": "lenta"
+    },
+    {
+     "ru": "Он обнару́жил, что мозг мо́жет тормози́ть рефле́ксы.",
+     "de": "Er entdeckte, dass das Gehirn Reflexe hemmen kann.",
+     "wer": "professor"
+    },
+    {
+     "ru": "Э́то называ́ют центра́льным торможе́нием.",
+     "de": "Das nennt man zentrale Hemmung.",
+     "wer": "professor"
+    },
+    {
+     "ru": "В 1863 году́ вы́шла его́ рабо́та «Рефле́ксы головно́го мо́зга».",
+     "de": "1863 erschien seine Arbeit „Reflexe des Gehirns“.",
+     "wer": "professor",
+     "blick": "knigi"
+    },
+    {
+     "ru": "Его́ иде́я: психи́ческие проце́ссы мо́жно изуча́ть физиологи́чески.",
+     "de": "Seine Idee: Seelische Vorgänge lassen sich physiologisch erforschen.",
+     "wer": "professor",
+     "blick": "lampa"
+    },
+    {
+     "ru": "Всем э́то понра́вилось?",
+     "de": "Hat das allen gefallen?",
+     "wer": "studentka"
+    },
+    {
+     "ru": "Нет. Кни́гу, кото́рая вы́шла в 1866 году́, цензу́ра арестова́ла.",
+     "de": "Nein. Das Buch, das 1866 erschien, beschlagnahmte die Zensur.",
+     "wer": "professor",
+     "blick": "knigi"
+    },
+    {
+     "ru": "Се́ченова хоте́ли суди́ть за материали́зм.",
+     "de": "Man wollte Setschenow wegen Materialismus vor Gericht stellen.",
+     "wer": "professor",
+     "blick": "p_sechenov"
+    },
+    {
+     "ru": "Но суда́ не́ было, и кни́га всё-таки дошла́ до чита́телей.",
+     "de": "Aber es kam zu keinem Prozess, und das Buch erreichte doch seine Leser.",
+     "wer": "professor",
+     "blick": "knigi"
+    },
+    {
+     "ru": "Его́ иде́и пото́м бы́ли важны́ и для Па́влова.",
+     "de": "Seine Ideen waren später auch für Pawlow wichtig.",
+     "wer": "professor",
+     "blick": "p_sechenov"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что обнару́жил Се́ченов?",
+     "de": "Was entdeckte Setschenow?",
+     "richtig": {
+      "ru": "Мозг мо́жет тормози́ть рефле́ксы.",
+      "de": "Das Gehirn kann Reflexe hemmen."
+     },
+     "falsch": [
+      {
+       "ru": "У лягу́шек нет мо́зга.",
+       "de": "Frösche haben kein Gehirn.",
+       "hinweis": "Mit Fröschen machte er gerade die Versuche am Gehirn."
+      },
+      {
+       "ru": "Рефле́ксы быва́ют то́лько у люде́й.",
+       "de": "Reflexe gibt es nur beim Menschen.",
+       "hinweis": "Er untersuchte Frösche."
+      }
+     ]
+    },
+    {
+     "ru": "Что случи́лось с кни́гой?",
+     "de": "Was geschah mit dem Buch?",
+     "richtig": {
+      "ru": "Цензу́ра арестова́ла её.",
+      "de": "Die Zensur beschlagnahmte es."
+     },
+     "falsch": [
+      {
+       "ru": "Её сра́зу все купи́ли.",
+       "de": "Alle kauften es sofort.",
+       "hinweis": "Zuerst kam es gar nicht in die Läden."
+      },
+      {
+       "ru": "Она́ вы́шла то́лько в Пари́же.",
+       "de": "Es erschien nur in Paris.",
+       "hinweis": "Paris war der Ort der Froschversuche."
+      }
+     ]
+    },
+    {
+     "ru": "В чём его́ хоте́ли обвини́ть?",
+     "de": "Was warf man ihm vor?",
+     "richtig": {
+      "ru": "В материали́зме.",
+      "de": "Materialismus."
+     },
+     "falsch": [
+      {
+       "ru": "В кра́же.",
+       "de": "Diebstahl.",
+       "hinweis": "Es ging um die Ideen des Buches."
+      },
+      {
+       "ru": "В рели́гии.",
+       "de": "Religion.",
+       "hinweis": "Gerade Kirche und Sittlichkeit sah man bedroht."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    5,
+    8,
+    9,
+    11
+   ],
+   "gruppe": "Russische Beiträge"
+  },
+  {
+   "id": "psy_s3",
+   "ru": "Бе́хтерев: объекти́вная психоло́гия",
+   "de": "Bechterew: objektive Psychologie",
+   "zeichen": "🧠",
+   "thema": "Ein Nervenarzt will die Psyche von außen erforschen",
+   "quellen": [
+    [
+     "Wikipedia ru: Бехтерев",
+     "https://ru.wikipedia.org/wiki/Бехтерев,_Владимир_Михайлович"
+    ],
+    [
+     "Кругосвет: Бехтерев",
+     "https://www.krugosvet.ru/enc/medicina/BEHTEREV_VLADIMIR_MIHALOVICH.html"
+    ],
+    [
+     "en.wikipedia: Vladimir Bekhterev",
+     "https://en.wikipedia.org/wiki/Vladimir_Bekhterev"
+    ],
+    [
+     "University of Georgia: Bekhterev (motorische Konditionierung, Verhältnis zu Pawlow)",
+     "https://www.psychology.uga.edu/sites/default/files/inline-files/Bekhterev.pdf"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Влади́мир Миха́йлович Бе́хтерев роди́лся в 1857 году́.",
+     "de": "Wladimir Michailowitsch Bechterew wurde 1857 geboren.",
+     "wer": "professor",
+     "blick": "p_bekhterev"
+    },
+    {
+     "ru": "Он был невропато́логом и психиа́тром и рабо́тал в Каза́ни и в Петербу́рге.",
+     "de": "Er war Neurologe und Psychiater und arbeitete in Kasan und Petersburg.",
+     "wer": "professor",
+     "blick": "lenta"
+    },
+    {
+     "ru": "Бе́хтерев хоте́л изуча́ть то, что мо́жно уви́деть и изме́рить.",
+     "de": "Bechterew wollte erforschen, was man sehen und messen kann.",
+     "wer": "professor"
+    },
+    {
+     "ru": "Зна́чит, без вопро́сов о чу́вствах?",
+     "de": "Also ohne Fragen nach den Gefühlen?",
+     "wer": "studentka"
+    },
+    {
+     "ru": "Своё направле́ние он назва́л рефлексоло́гией.",
+     "de": "Seine Richtung nannte er Reflexologie.",
+     "wer": "professor",
+     "blick": "knigi"
+    },
+    {
+     "ru": "Гла́вное поня́тие в ней – сочета́тельный рефле́кс.",
+     "de": "Ihr Hauptbegriff ist der Assoziationsreflex.",
+     "wer": "professor",
+     "blick": "knigi"
+    },
+    {
+     "ru": "Приме́р: по́сле сигна́ла челове́к получа́ет сла́бый уда́р то́ком и отдёргивает па́лец.",
+     "de": "Beispiel: Nach einem Signal bekommt ein Mensch einen schwachen Stromstoß und zieht den Finger weg.",
+     "wer": "professor"
+    },
+    {
+     "ru": "Пото́м он отдёргивает па́лец уже́ по одному́ сигна́лу.",
+     "de": "Später zieht er den Finger schon beim bloßen Signal weg.",
+     "wer": "professor"
+    },
+    {
+     "ru": "Па́влов называ́л подо́бный рефле́кс усло́вным, но изуча́л слюну́ у соба́к.",
+     "de": "Pawlow nannte einen ähnlichen Reflex bedingt, erforschte aber den Speichel von Hunden.",
+     "wer": "professor"
+    },
+    {
+     "ru": "Бе́хтерев изуча́л движе́ния, и учёные до́лго спо́рили.",
+     "de": "Bechterew erforschte Bewegungen, und die Gelehrten stritten lange.",
+     "wer": "professor"
+    },
+    {
+     "ru": "В 1907 году́ он основа́л в Петербу́рге Психоневрологи́ческий институ́т.",
+     "de": "1907 gründete er in Petersburg das Psychoneurologische Institut.",
+     "wer": "professor",
+     "blick": "lenta"
+    },
+    {
+     "ru": "Бе́хтерев у́мер в 1927 году́ в Москве́.",
+     "de": "Bechterew starb 1927 in Moskau.",
+     "wer": "professor",
+     "blick": "p_bekhterev"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что хоте́л Бе́хтерев?",
+     "de": "Was wollte Bechterew?",
+     "richtig": {
+      "ru": "Изуча́ть челове́ка объекти́вно.",
+      "de": "Den Menschen objektiv erforschen."
+     },
+     "falsch": [
+      {
+       "ru": "Толкова́ть сны.",
+       "de": "Träume deuten.",
+       "hinweis": "Davon ist nicht die Rede."
+      },
+      {
+       "ru": "Спра́шивать то́лько о чу́вствах.",
+       "de": "Nur nach Gefühlen fragen.",
+       "hinweis": "Er wollte das beobachten, was man messen kann."
+      }
+     ]
+    },
+    {
+     "ru": "Как он назва́л своё направле́ние?",
+     "de": "Wie nannte er seine Richtung?",
+     "richtig": {
+      "ru": "Рефлексоло́гией.",
+      "de": "Reflexologie."
+     },
+     "falsch": [
+      {
+       "ru": "Психоана́лизом.",
+       "de": "Psychoanalyse.",
+       "hinweis": "Die Psychoanalyse stammt von Freud."
+      },
+      {
+       "ru": "Педоло́гией.",
+       "de": "Pädologie.",
+       "hinweis": "Pädologie war die Wissenschaft vom Kind."
+      }
+     ]
+    },
+    {
+     "ru": "Что он основа́л в 1907 году́?",
+     "de": "Was gründete er 1907?",
+     "richtig": {
+      "ru": "Институ́т в Петербу́рге.",
+      "de": "Ein Institut in Petersburg."
+     },
+     "falsch": [
+      {
+       "ru": "Теа́тр в Москве́.",
+       "de": "Ein Theater in Moskau.",
+       "hinweis": "Es war eine wissenschaftliche Einrichtung."
+      },
+      {
+       "ru": "Журна́л в Ле́йпциге.",
+       "de": "Eine Zeitschrift in Leipzig.",
+       "hinweis": "Leipzig gehört zu Wundt."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    6,
+    11,
+    12
+   ],
+   "gruppe": "Russische Beiträge"
+  },
+  {
+   "id": "psy_s12",
+   "ru": "Ано́хин и Ухто́мский",
+   "de": "Anochin und Uchtomski",
+   "zeichen": "🔁",
+   "thema": "Rückmeldung an das Gehirn und ein Herd, der alles an sich zieht",
+   "quellen": [
+    [
+     "Wikipedia ru: Анохин",
+     "https://ru.wikipedia.org/wiki/Анохин,_Пётр_Кузьмич"
+    ],
+    [
+     "Wikipedia ru: Ухтомский",
+     "https://ru.wikipedia.org/wiki/Ухтомский,_Алексей_Алексеевич"
+    ],
+    [
+     "en.wikipedia: P. K. Anokhin",
+     "https://en.wikipedia.org/wiki/Pyotr_Anokhin"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Алексе́й Алексе́евич Ухто́мский роди́лся в 1875 году́.",
+     "de": "Alexei Alexejewitsch Uchtomski wurde 1875 geboren.",
+     "wer": "professor",
+     "blick": "p_ukhtomsky"
+    },
+    {
+     "ru": "Он со́здал уче́ние о доми́нанте.",
+     "de": "Er schuf die Lehre von der Dominante.",
+     "wer": "professor",
+     "blick": "doska_obyavleniy"
+    },
+    {
+     "ru": "Э́то си́льный оча́г возбужде́ния в мо́зге.",
+     "de": "Das ist ein starker Erregungsherd im Gehirn.",
+     "wer": "professor",
+     "blick": "doska_obyavleniy"
+    },
+    {
+     "ru": "Доми́нанта притя́гивает други́е сигна́лы и тормози́т други́е це́нтры.",
+     "de": "Die Dominante zieht andere Signale an und hemmt andere Zentren.",
+     "wer": "professor",
+     "blick": "doska_obyavleniy"
+    },
+    {
+     "ru": "Э́то как когда́ я о́чень хочу́ есть и ду́маю то́лько о еде́?",
+     "de": "Ist das so, wie wenn ich großen Hunger habe und nur ans Essen denke?",
+     "wer": "studentka"
+    },
+    {
+     "ru": "Да, э́то хоро́шая карти́нка.",
+     "de": "Ja, das ist ein gutes Bild.",
+     "wer": "professor"
+    },
+    {
+     "ru": "Пётр Кузьми́ч Ано́хин разрабо́тал тео́рию функциона́льных систе́м.",
+     "de": "Pjotr Kusmitsch Anochin entwickelte die Theorie der funktionellen Systeme.",
+     "wer": "professor",
+     "blick": "p_anokhin"
+    },
+    {
+     "ru": "Мозг не то́лько посыла́ет кома́нду, но и получа́ет отве́т о результа́те.",
+     "de": "Das Gehirn schickt nicht nur einen Befehl, sondern bekommt auch Antwort über das Ergebnis.",
+     "wer": "professor",
+     "blick": "doska_obyavleniy"
+    },
+    {
+     "ru": "Э́то называ́ют обра́тной афферента́цией.",
+     "de": "Das nennt man Reafferenz (Rückafferentation).",
+     "wer": "professor"
+    },
+    {
+     "ru": "По́сле 1950 го́да Ано́хина отпра́вили в Ряза́нь.",
+     "de": "Nach 1950 schickte man Anochin nach Rjasan.",
+     "wer": "professor",
+     "blick": "p_anokhin"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что тако́е доми́нанта?",
+     "de": "Was ist die Dominante?",
+     "richtig": {
+      "ru": "Си́льный оча́г возбужде́ния.",
+      "de": "Ein starker Erregungsherd."
+     },
+     "falsch": [
+      {
+       "ru": "Са́мый ста́рый институ́т.",
+       "de": "Das älteste Institut.",
+       "hinweis": "Es geht um das Gehirn."
+      },
+      {
+       "ru": "Сла́бый сигна́л.",
+       "de": "Ein schwaches Signal.",
+       "hinweis": "Die Dominante ist gerade stark."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лает доми́нанта с други́ми це́нтрами?",
+     "de": "Was macht sie mit anderen Zentren?",
+     "richtig": {
+      "ru": "Тормози́т их.",
+      "de": "Sie hemmt sie."
+     },
+     "falsch": [
+      {
+       "ru": "Ле́чит их.",
+       "de": "Sie heilt sie.",
+       "hinweis": "Die Rede ist von Hemmung."
+      },
+      {
+       "ru": "Кра́сит их.",
+       "de": "Sie färbt sie.",
+       "hinweis": "Die Rede ist von Hemmung."
+      }
+     ]
+    },
+    {
+     "ru": "Что получа́ет мозг по тео́рии Ано́хина?",
+     "de": "Was bekommt das Gehirn nach Anochins Theorie?",
+     "richtig": {
+      "ru": "Отве́т о результа́те.",
+      "de": "Antwort über das Ergebnis."
+     },
+     "falsch": [
+      {
+       "ru": "Письмо́ из Ряза́ни.",
+       "de": "Einen Brief aus Rjasan.",
+       "hinweis": "Gemeint ist die Rückmeldung vom Körper."
+      },
+      {
+       "ru": "Пла́ту за рабо́ту.",
+       "de": "Lohn für die Arbeit.",
+       "hinweis": "Gemeint ist die Rückmeldung vom Körper."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    2,
+    4,
+    7,
+    10
+   ],
+   "gruppe": "Russische Beiträge"
+  },
+  {
+   "id": "psy_s14",
+   "ru": "Саби́на Шпильре́йн",
+   "de": "Sabina Spielrein",
+   "zeichen": "🕯️",
+   "thema": "Eine Pionierin der Psychoanalyse zwischen Zürich und Russland",
+   "quellen": [
+    [
+     "Wikipedia ru: Шпильрейн",
+     "https://ru.wikipedia.org/wiki/Шпильрейн,_Сабина_Николаевна"
+    ],
+    [
+     "en.wikipedia: Sabina Spielrein",
+     "https://en.wikipedia.org/wiki/Sabina_Spielrein"
+    ],
+    [
+     "jwa.org: Spielrein",
+     "https://jwa.org/encyclopedia/article/spielrein-sabina"
+    ],
+    [
+     "Yad Vashem: Namenseintrag",
+     "https://collections.yadvashem.org/en/names/12822647"
+    ],
+    [
+     "SciELO: Spielrein und der Todestrieb",
+     "https://www.scielo.br/j/pusp/a/ppnrGmCbXRrPr8rrTCvj4kn/?lang=en"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Саби́на Никола́евна Шпильре́йн роди́лась в 1885 году́ в евре́йской семье́.",
+     "de": "Sabina Nikolajewna Spielrein wurde 1885 in einer jüdischen Familie geboren.",
+     "wer": "professor",
+     "blick": "p_shpilreyn"
+    },
+    {
+     "ru": "Она́ учи́лась медици́не в Швейца́рии.",
+     "de": "Sie studierte Medizin in der Schweiz.",
+     "wer": "professor",
+     "blick": "lenta"
+    },
+    {
+     "ru": "Она́ знала́ Ю́нга и Фре́йда и ста́ла психоанали́тиком.",
+     "de": "Sie kannte Jung und Freud und wurde Psychoanalytikerin.",
+     "wer": "professor",
+     "blick": "p_shpilreyn"
+    },
+    {
+     "ru": "В 1912 году́ вы́шла её статья́: разруше́ние мо́жет быть нача́лом но́вого.",
+     "de": "1912 erschien ihr Aufsatz: Zerstörung kann der Anfang von Neuem sein.",
+     "wer": "professor",
+     "blick": "knigi"
+    },
+    {
+     "ru": "Пото́м Фре́йд упомяну́л э́ту рабо́ту в свое́й кни́ге.",
+     "de": "Später erwähnte Freud diese Arbeit in seinem Buch.",
+     "wer": "professor",
+     "blick": "knigi"
+    },
+    {
+     "ru": "В 1923 году́ она́ верну́лась в Росси́ю.",
+     "de": "1923 kehrte sie nach Russland zurück.",
+     "wer": "professor",
+     "blick": "lenta"
+    },
+    {
+     "ru": "В Москве́ она́ рабо́тала психоанали́тиком и педо́логом, а пото́м перее́хала в Росто́в.",
+     "de": "In Moskau arbeitete sie als Psychoanalytikerin und Pädologin, dann zog sie nach Rostow.",
+     "wer": "professor"
+    },
+    {
+     "ru": "В тридца́тые го́ды психоана́лиз в СССР факти́чески запрети́ли.",
+     "de": "In den dreißiger Jahren wurde die Psychoanalyse in der UdSSR faktisch verboten.",
+     "wer": "professor",
+     "blick": "knigi"
+    },
+    {
+     "ru": "А что с ней бы́ло пото́м?",
+     "de": "Und was geschah später mit ihr?",
+     "wer": "studentka"
+    },
+    {
+     "ru": "В а́вгусте 1942 го́да не́мцы расстреля́ли её в Змиёвской ба́лке в Росто́ве вме́сте с двумя́ дочерьми́.",
+     "de": "Im August 1942 erschossen die Deutschen sie in der Smijowskaja Balka in Rostow, zusammen mit ihren zwei Töchtern.",
+     "wer": "professor",
+     "blick": "p_shpilreyn"
+    },
+    {
+     "ru": "Их уби́ли, потому́ что они́ бы́ли евре́йками.",
+     "de": "Sie wurden ermordet, weil sie Jüdinnen waren.",
+     "wer": "professor",
+     "blick": "p_shpilreyn"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Где учи́лась Шпильре́йн?",
+     "de": "Wo studierte Spielrein?",
+     "richtig": {
+      "ru": "В Швейца́рии.",
+      "de": "In der Schweiz."
+     },
+     "falsch": [
+      {
+       "ru": "В А́нглии.",
+       "de": "In England.",
+       "hinweis": "Sie studierte in der Schweiz."
+      },
+      {
+       "ru": "В Япо́нии.",
+       "de": "In Japan.",
+       "hinweis": "Sie studierte in der Schweiz."
+      }
+     ]
+    },
+    {
+     "ru": "Кем она́ ста́ла?",
+     "de": "Was wurde sie?",
+     "richtig": {
+      "ru": "Психоанали́тиком.",
+      "de": "Psychoanalytikerin."
+     },
+     "falsch": [
+      {
+       "ru": "Инжене́ром.",
+       "de": "Ingenieurin.",
+       "hinweis": "Sie studierte Medizin."
+      },
+      {
+       "ru": "Певи́цей.",
+       "de": "Sängerin.",
+       "hinweis": "Sie studierte Medizin."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ её уби́ли в 1942 году́?",
+     "de": "Warum wurde sie 1942 ermordet?",
+     "richtig": {
+      "ru": "Потому́ что она́ была́ евре́йкой.",
+      "de": "Weil sie Jüdin war."
+     },
+     "falsch": [
+      {
+       "ru": "Из-за её статьи́.",
+       "de": "Wegen ihres Aufsatzes.",
+       "hinweis": "Die Deutschen ermordeten sie als Jüdin."
+      },
+      {
+       "ru": "Из-за оши́бки врача́.",
+       "de": "Wegen eines Arztfehlers.",
+       "hinweis": "Sie wurde erschossen."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    2,
+    4,
+    6,
+    10
+   ],
+   "gruppe": "Russische Beiträge"
+  },
+  {
+   "id": "psy_s15",
+   "ru": "Челпа́нов и институ́т",
+   "de": "Tschelpanow und das Institut",
+   "zeichen": "🏛️",
+   "thema": "Der Gründer des Moskauer Psychologischen Instituts und seine Absetzung",
+   "quellen": [
+    [
+     "Wikipedia ru: Челпанов",
+     "https://ru.wikipedia.org/wiki/Челпанов,_Георгий_Иванович"
+    ],
+    [
+     "psyjournals.ru: Psychologisches Institut",
+     "https://psyjournals.ru:443/journals/bppe/archive/2012_n4/bppe_2012_n4_pirao.pdf"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Гео́ргий Ива́нович Челпа́нов был фило́софом и психо́логом.",
+     "de": "Georgi Iwanowitsch Tschelpanow war Philosoph und Psychologe.",
+     "wer": "professor",
+     "blick": "p_chelpanov"
+    },
+    {
+     "ru": "Он хоте́л, что́бы психоло́гия ста́ла эксперимента́льной нау́кой.",
+     "de": "Er wollte, dass die Psychologie eine experimentelle Wissenschaft wird.",
+     "wer": "professor",
+     "blick": "knigi"
+    },
+    {
+     "ru": "В Москве́ он со́здал Психологи́ческий институ́т при университе́те.",
+     "de": "In Moskau gründete er das Psychologische Institut an der Universität.",
+     "wer": "professor",
+     "blick": "p_chelpanov"
+    },
+    {
+     "ru": "Купе́ц Серге́й Щу́кин дал де́ньги на э́тот институ́т.",
+     "de": "Der Kaufmann Sergei Schtschukin gab Geld für dieses Institut.",
+     "wer": "professor",
+     "blick": "knigi"
+    },
+    {
+     "ru": "Заня́тия начали́сь в 1912 году́.",
+     "de": "Der Unterricht begann 1912.",
+     "wer": "professor",
+     "blick": "lenta"
+    },
+    {
+     "ru": "Торже́ственное откры́тие бы́ло в 1914 году́.",
+     "de": "Die feierliche Eröffnung war 1914.",
+     "wer": "professor",
+     "blick": "lenta"
+    },
+    {
+     "ru": "Институ́т рабо́тает до сих по́р.",
+     "de": "Das Institut arbeitet bis heute.",
+     "wer": "professor"
+    },
+    {
+     "ru": "Зна́чит, Челпа́нов руководи́л им всю жизнь?",
+     "de": "Dann leitete Tschelpanow es sein Leben lang?",
+     "wer": "studentka"
+    },
+    {
+     "ru": "Нет. В 1923 году́ его́ сня́ли и уво́лили из университе́та.",
+     "de": "Nein. 1923 wurde er abgesetzt und aus der Universität entlassen.",
+     "wer": "professor",
+     "blick": "lenta"
+    },
+    {
+     "ru": "По́сле э́того институ́том руководи́ли други́е.",
+     "de": "Danach leiteten andere das Institut.",
+     "wer": "professor"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что со́здал Челпа́нов?",
+     "de": "Was gründete Tschelpanow?",
+     "richtig": {
+      "ru": "Психологи́ческий институ́т.",
+      "de": "Das Psychologische Institut."
+     },
+     "falsch": [
+      {
+       "ru": "Теа́тр.",
+       "de": "Ein Theater.",
+       "hinweis": "Er war Psychologe."
+      },
+      {
+       "ru": "Медици́нскую акаде́мию.",
+       "de": "Eine medizinische Akademie.",
+       "hinweis": "Es ging um Psychologie."
+      }
+     ]
+    },
+    {
+     "ru": "Кто дал де́ньги?",
+     "de": "Wer gab das Geld?",
+     "richtig": {
+      "ru": "Щу́кин.",
+      "de": "Schtschukin."
+     },
+     "falsch": [
+      {
+       "ru": "Вундт.",
+       "de": "Wundt.",
+       "hinweis": "Wundt lebte in Leipzig."
+      },
+      {
+       "ru": "Фре́йд.",
+       "de": "Freud.",
+       "hinweis": "Freud war kein Geldgeber dieses Instituts."
+      }
+     ]
+    },
+    {
+     "ru": "Что случи́лось в 1923 году́?",
+     "de": "Was geschah 1923?",
+     "richtig": {
+      "ru": "Челпа́нова уво́лили.",
+      "de": "Tschelpanow wurde entlassen."
+     },
+     "falsch": [
+      {
+       "ru": "Институ́т то́лько откры́ли.",
+       "de": "Das Institut wurde erst eröffnet.",
+       "hinweis": "Eröffnet wurde schon 1914."
+      },
+      {
+       "ru": "Институ́т сгоре́л.",
+       "de": "Das Institut brannte ab.",
+       "hinweis": "Davon ist nicht die Rede."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    5,
+    6,
+    9
+   ],
+   "gruppe": "Russische Beiträge"
+  },
+  {
+   "id": "psy_s16",
+   "ru": "Психоло́гия и власть",
+   "de": "Psychologie und Macht",
+   "zeichen": "⚖️",
+   "thema": "Verbote, Sitzungen und der Missbrauch der Psychiatrie – nur Belegtes",
+   "quellen": [
+    [
+     "Wikisource: Beschluss von 1936",
+     "https://ru.wikisource.org/wiki/Постановление_ЦК_ВКП(б)_от_4.07.1936_о_педологических_извращениях_в_системе_Наркомпросов"
+    ],
+    [
+     "Wikipedia ru: Павловская сессия",
+     "https://ru.wikipedia.org/wiki/Павловская_сессия"
+    ],
+    [
+     "Wikipedia ru: Политическая психиатрия в СССР",
+     "https://ru.wikipedia.org/wiki/Использование_психиатрии_в_политических_целях_в_СССР"
+    ],
+    [
+     "psychiatryonline: Cold War in Psychiatry",
+     "https://psychiatryonline.org/doi/10.1176/appi.ajp.2010.10111651"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Нау́ка в СССР не всегда́ была́ свобо́дной.",
+     "de": "Die Wissenschaft war in der UdSSR nicht immer frei.",
+     "wer": "professor"
+    },
+    {
+     "ru": "В 1936 году́ па́ртия запрети́ла педоло́гию.",
+     "de": "1936 verbot die Partei die Pädologie.",
+     "wer": "professor",
+     "blick": "lenta"
+    },
+    {
+     "ru": "Педоло́гия изуча́ла ребёнка и по́льзовалась те́стами, что́бы помо́чь шко́ле.",
+     "de": "Die Pädologie erforschte das Kind und nutzte Tests, um der Schule zu helfen.",
+     "wer": "professor",
+     "blick": "knigi"
+    },
+    {
+     "ru": "Учёного Исаа́ка Шпильре́йна арестова́ли в 1935 году́ и расстреля́ли в 1937 году́.",
+     "de": "Den Wissenschaftler Isaak Spielrein verhaftete man 1935 und erschoss ihn 1937.",
+     "wer": "professor",
+     "blick": "knigi"
+    },
+    {
+     "ru": "В 1950 году́ прошла́ так называ́емая Па́вловская се́ссия.",
+     "de": "1950 fand die sogenannte Pawlow-Sitzung statt.",
+     "wer": "professor",
+     "blick": "lenta"
+    },
+    {
+     "ru": "На ней критикова́ли учёных, кото́рые ду́мали ина́че.",
+     "de": "Auf ihr kritisierte man Wissenschaftler, die anders dachten.",
+     "wer": "professor"
+    },
+    {
+     "ru": "А психиатри́ю испо́льзовали про́тив инакомы́слящих?",
+     "de": "Und wurde die Psychiatrie gegen Andersdenkende eingesetzt?",
+     "wer": "studentka"
+    },
+    {
+     "ru": "Да. Инакомы́слящим ча́сто ста́вили диа́гноз «вялотеку́щая шизофрени́я».",
+     "de": "Ja. Andersdenkenden stellte man oft die Diagnose „schleichende Schizophrenie“.",
+     "wer": "professor",
+     "blick": "knigi"
+    },
+    {
+     "ru": "В 1983 году́ сове́тские психиа́тры вы́шли из Всеми́рной ассоциа́ции.",
+     "de": "1983 traten die sowjetischen Psychiater aus dem Weltverband aus.",
+     "wer": "professor",
+     "blick": "lenta"
+    },
+    {
+     "ru": "В 1989 году́ их при́няли обра́тно.",
+     "de": "1989 wurden sie wieder aufgenommen.",
+     "wer": "professor",
+     "blick": "lenta"
+    },
+    {
+     "ru": "Како́й была́ роль А. В. Снежне́вского, исто́рики спо́рят до сих по́р.",
+     "de": "Welche Rolle A. W. Sneschnewski spielte, ist bis heute umstritten.",
+     "wer": "professor",
+     "blick": "knigi"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что запрети́ли в 1936 году́?",
+     "de": "Was wurde 1936 verboten?",
+     "richtig": {
+      "ru": "Педоло́гию.",
+      "de": "Die Pädologie."
+     },
+     "falsch": [
+      {
+       "ru": "Матема́тику.",
+       "de": "Die Mathematik.",
+       "hinweis": "Es ging um eine Wissenschaft vom Kind."
+      },
+      {
+       "ru": "Жи́вопись.",
+       "de": "Die Malerei.",
+       "hinweis": "Es ging um eine Wissenschaft vom Kind."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ прошла́ Па́вловская се́ссия?",
+     "de": "Wann fand die Pawlow-Sitzung statt?",
+     "richtig": {
+      "ru": "В 1950 году́.",
+      "de": "1950."
+     },
+     "falsch": [
+      {
+       "ru": "В 1904 году́.",
+       "de": "1904.",
+       "hinweis": "1904 erhielt Pawlow den Nobelpreis."
+      },
+      {
+       "ru": "В 1989 году́.",
+       "de": "1989.",
+       "hinweis": "1989 ging es um die Wiederaufnahme."
+      }
+     ]
+    },
+    {
+     "ru": "О чём исто́рики спо́рят до сих по́р?",
+     "de": "Worüber streiten Historiker bis heute?",
+     "richtig": {
+      "ru": "О ро́ли Снежне́вского.",
+      "de": "Über Sneschnewskis Rolle."
+     },
+     "falsch": [
+      {
+       "ru": "О том, был ли запре́т 1936 го́да.",
+       "de": "Ob es das Verbot von 1936 gab.",
+       "hinweis": "Der Beschluss ist ein bekanntes Dokument."
+      },
+      {
+       "ru": "О том, что зна́ет психиа́трия сего́дня.",
+       "de": "Was die Psychiatrie heute weiß.",
+       "hinweis": "Die heutige Lage ist nicht Thema."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    5,
+    9,
+    10
+   ],
+   "gruppe": "Russische Beiträge"
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-polka": {
+    "ru": "по́лка",
+    "de": "das Regal"
+   },
+   "ziel-u-katalog": {
+    "ru": "катало́г",
+    "de": "der Zettelkatalog"
+   },
+   "ziel-u-lampa": {
+    "ru": "ла́мпа",
+    "de": "die Lampe"
+   },
+   "ziel-u-tetrad": {
+    "ru": "тетра́дь",
+    "de": "das Heft"
+   },
+   "ziel-u-knizhka": {
+    "ru": "кни́жка",
+    "de": "das Büchlein"
+   },
+   "ziel-u-bukvar": {
+    "ru": "буква́рь",
+    "de": "die Fibel"
+   },
+   "ziel-u-vitrina": {
+    "ru": "витри́на",
+    "de": "die Vitrine"
+   },
+   "ziel-u-karta": {
+    "ru": "ка́рта",
+    "de": "die Landkarte"
+   },
+   "ziel-u-chasy": {
+    "ru": "часы́",
+    "de": "die Uhr"
+   },
+   "ziel-u-globus": {
+    "ru": "гло́бус",
+    "de": "der Globus"
+   },
+   "ziel-u-pechatnaya_mashinka": {
+    "ru": "пи́шущая маши́нка",
+    "de": "die Schreibmaschine"
+   },
+   "ziel-u-p_sechenov": {
+    "ru": "Се́ченов",
+    "de": "Porträt: Iwan Setschenow"
+   },
+   "ziel-u-p_pavlov": {
+    "ru": "Па́влов",
+    "de": "Porträt: Iwan Pawlow"
+   },
+   "ziel-u-p_bekhterev": {
+    "ru": "Бе́хтерев",
+    "de": "Porträt: Wladimir Bechterew"
+   },
+   "ziel-u-p_ukhtomsky": {
+    "ru": "Ухто́мский",
+    "de": "Porträt: Alexej Uchtomski"
+   },
+   "ziel-u-lestnitsa": {
+    "ru": "стремя́нка",
+    "de": "die Bibliotheksleiter"
+   },
+   "ziel-u-telega": {
+    "ru": "теле́жка",
+    "de": "der Bücherwagen"
+   },
+   "ziel-u-stolik": {
+    "ru": "пи́сьменный стол",
+    "de": "der Schreibtisch"
+   },
+   "ziel-u-doska_obyavleniy": {
+    "ru": "доска́ объявле́ний",
+    "de": "das Anschlagbrett"
+   },
+   "ziel-u-lyustra": {
+    "ru": "лю́стра",
+    "de": "die Deckenlampe"
+   }
+  },
+  "zadaniya": {
+   "titel": "In der Bibliothek helfen",
+   "text": "Der Bibliothekar bittet um Hilfe. Hör zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "psikhfak01",
+     "ru": "Откро́йте, пожа́луйста, катало́г.",
+     "de": "Öffnen Sie bitte den Zettelkatalog.",
+     "ziel": "ziel-u-katalog",
+     "hinweis": "Der Schrank mit den vielen kleinen Schubladen an der linken Wand.",
+     "falsch": {
+      "ziel-u-polka": "по́лка ist das Regal. Der Katalog hat kleine Schubladen."
+     },
+     "danach": {
+      "ru": "Спаси́бо. Вот ка́рточка.",
+      "de": "Danke. Hier ist die Karte."
+     }
+    },
+    {
+     "id": "psikhfak02",
+     "ru": "Принеси́те стремя́нку.",
+     "de": "Bringen Sie die Leiter.",
+     "ziel": "ziel-u-lestnitsa",
+     "hinweis": "Sie lehnt an den Bücherregalen.",
+     "falsch": {
+      "ziel-u-telega": "теле́жка ist der Bücherwagen. Die Leiter lehnt am Regal."
+     },
+     "danach": {
+      "ru": "Осторо́жно на ступе́ньках!",
+      "de": "Vorsicht auf den Stufen!"
+     }
+    },
+    {
+     "id": "psikhfak03",
+     "ru": "Включи́те ла́мпу на столе́.",
+     "de": "Schalten Sie die Lampe auf dem Tisch ein.",
+     "ziel": "ziel-u-lampa",
+     "hinweis": "Die grüne Lampe.",
+     "falsch": {
+      "ziel-u-lyustra": "лю́стра ist die Deckenlampe."
+     },
+     "danach": {
+      "ru": "Тепе́рь хорошо́ ви́дно.",
+      "de": "Jetzt sieht man gut."
+     }
+    },
+    {
+     "id": "psikhfak04",
+     "ru": "Найди́те портре́т Па́влова.",
+     "de": "Finden Sie das Porträt von Pawlow.",
+     "ziel": "ziel-u-p_pavlov",
+     "hinweis": "Obere Reihe, weißer Bart.",
+     "falsch": {
+      "ziel-u-p_bekhterev": "Э́то Бе́хтерев. Pawlow hat einen weißen Bart.",
+      "ziel-u-p_sechenov": "Э́то Се́ченов. Pawlow hat einen weißen Bart.",
+      "ziel-u-p_ukhtomsky": "Э́то Ухто́мский. Pawlow hängt in der oberen Reihe."
+     },
+     "danach": {
+      "ru": "Э́то он.",
+      "de": "Das ist er."
+     }
+    },
+    {
+     "id": "psikhfak05",
+     "ru": "Где витри́на с письмо́м?",
+     "de": "Wo ist die Vitrine mit dem Brief?",
+     "ziel": "ziel-u-vitrina",
+     "hinweis": "Vor den Fenstern, mit rotem Samt.",
+     "falsch": {
+      "ziel-u-stolik": "Das ist der Schreibtisch."
+     },
+     "danach": {
+      "ru": "Письмо́ под стекло́м.",
+      "de": "Der Brief liegt unter Glas."
+     }
+    },
+    {
+     "id": "psikhfak06",
+     "ru": "Положи́те тетра́дь на стол.",
+     "de": "Legen Sie das Heft auf den Tisch.",
+     "ziel": "ziel-u-tetrad",
+     "hinweis": "Aufgeschlagen, mit blauen Zeilen.",
+     "falsch": {
+      "ziel-u-knizhka": "Das ist das Büchlein mit dem grünen Umschlag.",
+      "ziel-u-bukvar": "буква́рь ist die Fibel."
+     },
+     "danach": {
+      "ru": "Вот так.",
+      "de": "Genau so."
+     }
+    },
+    {
+     "id": "psikhfak07",
+     "ru": "Возьми́те теле́жку с кни́гами.",
+     "de": "Nehmen Sie den Wagen mit den Büchern.",
+     "ziel": "ziel-u-telega",
+     "hinweis": "Er steht neben der Tür unter der Zeitleiste.",
+     "falsch": {
+      "ziel-u-lestnitsa": "стремя́нка ist die Leiter."
+     },
+     "danach": {
+      "ru": "Кни́ги тяжёлые!",
+      "de": "Die Bücher sind schwer!"
+     }
+    },
+    {
+     "id": "psikhfak08",
+     "ru": "Посмотри́те на часы́: мы закрыва́ем в шесть.",
+     "de": "Schauen Sie auf die Uhr: Wir schließen um sechs.",
+     "ziel": "ziel-u-chasy",
+     "hinweis": "Sie hängt über der Tür.",
+     "falsch": {
+      "ziel-u-globus": "гло́бус ist der Globus."
+     },
+     "danach": {
+      "ru": "Ещё четы́ре часа́.",
+      "de": "Noch vier Stunden."
+     }
+    },
+    {
+     "id": "psikhfak09",
+     "ru": "Где пи́шущая маши́нка?",
+     "de": "Wo ist die Schreibmaschine?",
+     "ziel": "ziel-u-pechatnaya_mashinka",
+     "hinweis": "Auf dem kleinen Schreibtisch in der hinteren Ecke.",
+     "falsch": {
+      "ziel-u-stolik": "Das ist der Schreibtisch, gesucht ist die Maschine darauf."
+     },
+     "danach": {
+      "ru": "Ей мно́го лет.",
+      "de": "Sie ist viele Jahre alt."
+     }
+    },
+    {
+     "id": "psikhfak10",
+     "ru": "Прочита́йте объявле́ния на доске́.",
+     "de": "Lesen Sie die Aushänge am Brett.",
+     "ziel": "ziel-u-doska_obyavleniy",
+     "hinweis": "Das Korkbrett mit den Zetteln neben der Karte.",
+     "falsch": {
+      "ziel-u-karta": "ка́рта ist die Landkarte."
+     },
+     "danach": {
+      "ru": "Семина́р в сре́ду.",
+      "de": "Das Seminar ist am Mittwoch."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "chey_portret",
+   "titel": "Wessen Porträt ist das?",
+   "zeichen": "🖼️",
+   "art": "bauen",
+   "runde": 6,
+   "gruppe": "In der Galerie",
+   "regel": "<p><b>портре́т кого́?</b> + <b>Genitiv</b>: портре́т Па́влов<b>а</b>. Namen auf -ский bekommen <b>-ого</b>: Выго́тск<b>ого</b>.</p>",
+   "aufgaben": [
+    {
+     "ru": "Э́то портре́т Па́влова.",
+     "de": "Das ist ein Porträt von Pawlow.",
+     "erkl": "портре́т кого́? Genitiv: Па́влов → Па́влова.",
+     "dazu": [
+      "Па́влов"
+     ]
+    },
+    {
+     "ru": "Ря́дом виси́т портре́т Бе́хтерева.",
+     "de": "Daneben hängt ein Porträt von Bechterew.",
+     "erkl": "Genitiv: Бе́хтерев → Бе́хтерева.",
+     "dazu": [
+      "Бе́хтерев"
+     ],
+     "auch": [
+      "Портре́т Бе́хтерева виси́т ря́дом."
+     ]
+    },
+    {
+     "ru": "Где портре́т Выго́тского?",
+     "de": "Wo ist das Porträt von Wygotski?",
+     "erkl": "Name auf -ский: Genitiv -ого, gesprochen „-owo“.",
+     "dazu": [
+      "Выго́тский"
+     ]
+    },
+    {
+     "ru": "Мы смо́трим на портре́т Зейга́рник.",
+     "de": "Wir schauen auf das Porträt von Zeigarnik.",
+     "erkl": "на + Akkusativ (wohin schauen?); der Frauenname Зейга́рник bleibt unverändert.",
+     "dazu": [
+      "Зейга́рника"
+     ]
+    },
+    {
+     "ru": "В институ́те мно́го портре́тов.",
+     "de": "Im Institut gibt es viele Porträts.",
+     "erkl": "мно́го + Genitiv Mehrzahl: портре́т → портре́тов.",
+     "dazu": [
+      "портре́ты"
+     ],
+     "auch": [
+      "Мно́го портре́тов в институ́те."
+     ]
+    },
+    {
+     "ru": "Под портре́тами стои́т скаме́йка.",
+     "de": "Unter den Porträts steht eine Bank.",
+     "erkl": "под + Instrumental Mehrzahl: портре́тами.",
+     "dazu": [
+      "портре́тов"
+     ],
+     "auch": [
+      "Скаме́йка стои́т под портре́тами."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bib_paare",
+   "titel": "In der Bibliothek",
+   "zeichen": "📚",
+   "art": "paare",
+   "runde": 2,
+   "gruppe": "In der Galerie",
+   "regel": "<p>Tippe links ein russisches und rechts das passende deutsche Wort an.</p>",
+   "aufgaben": [
+    {
+     "titel": "Dinge",
+     "paare": [
+      [
+       "по́лка",
+       "Regal"
+      ],
+      [
+       "катало́г",
+       "Zettelkatalog"
+      ],
+      [
+       "стремя́нка",
+       "Leiter"
+      ],
+      [
+       "теле́жка",
+       "Bücherwagen"
+      ],
+      [
+       "витри́на",
+       "Vitrine"
+      ]
+     ]
+    },
+    {
+     "titel": "Fragen an den Bibliothekar",
+     "paare": [
+      [
+       "мне нужна́ кни́га",
+       "ich brauche ein Buch"
+      ],
+      [
+       "мо́жно взять?",
+       "darf ich mitnehmen?"
+      ],
+      [
+       "то́лько здесь",
+       "nur hier"
+      ],
+      [
+       "на неде́лю",
+       "für eine Woche"
+      ],
+      [
+       "чита́льный зал",
+       "Lesesaal"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "psy_k",
+   "titel": "Wann war das?",
+   "zeichen": "📅",
+   "art": "luecke",
+   "runde": 6,
+   "regel": "<p><b>Wann? В како́м году́?</b> в + Präpositiv: в … <b>году́</b>. Ganze Jahreszahl: ты́сяча восемьсо́т се́мьдесят <b>девя́том</b> – nur das letzte Wort wird gebeugt.</p>",
+   "aufgaben": [
+    {
+     "text": "В 1879 … Вундт откры́л лаборато́рию.",
+     "de": "1879 eröffnete Wundt ein Labor.",
+     "richtig": {
+      "text": "году́",
+      "erkl": "в + Präpositiv mit der Sonderendung -у́: в году́.",
+      "de": "1879 eröffnete Wundt ein Labor."
+     },
+     "falsch": [
+      {
+       "text": "год",
+       "de": "das Jahr",
+       "hinweis": "Nach в (wann?) steht der Präpositiv: в году́."
+      },
+      {
+       "text": "го́да",
+       "de": "des Jahres",
+       "hinweis": "Genitiv steht bei einem Datum: 1 сентября́ 1879 го́да."
+      }
+     ]
+    },
+    {
+     "text": "Вундт откры́л лаборато́рию в ….",
+     "de": "Wundt eröffnete das Labor in Leipzig.",
+     "richtig": {
+      "text": "Ле́йпциге",
+      "erkl": "в + Präpositiv, denn wo?",
+      "de": "Wundt eröffnete das Labor in Leipzig."
+     },
+     "falsch": [
+      {
+       "text": "Ле́йпциг",
+       "de": "Leipzig",
+       "hinweis": "Wo? Präpositiv."
+      },
+      {
+       "text": "Ле́йпцига",
+       "de": "Leipzigs",
+       "hinweis": "Das ist der Genitiv."
+      }
+     ]
+    },
+    {
+     "text": "Психоло́гия ста́ла ….",
+     "de": "Die Psychologie wurde eine Wissenschaft.",
+     "richtig": {
+      "text": "нау́кой",
+      "erkl": "стать + Instrumental: нау́ка → нау́кой.",
+      "de": "Die Psychologie wurde eine Wissenschaft."
+     },
+     "falsch": [
+      {
+       "text": "нау́ка",
+       "de": "die Wissenschaft",
+       "hinweis": "Nach стать steht der Instrumental."
+      },
+      {
+       "text": "нау́ку",
+       "de": "die Wissenschaft (Akk.)",
+       "hinweis": "стать verlangt keinen Akkusativ."
+      }
+     ]
+    },
+    {
+     "text": "Э́ббингауз изуча́л ….",
+     "de": "Ebbinghaus erforschte das Gedächtnis.",
+     "richtig": {
+      "text": "па́мять",
+      "erkl": "изуча́ть что? Akkusativ; па́мять ist weiblich auf -ь und bleibt gleich.",
+      "de": "Ebbinghaus erforschte das Gedächtnis."
+     },
+     "falsch": [
+      {
+       "text": "па́мяти",
+       "de": "dem Gedächtnis",
+       "hinweis": "Das ist Genitiv oder Dativ. Gefragt ist: was?"
+      },
+      {
+       "text": "па́мятью",
+       "de": "mit dem Gedächtnis",
+       "hinweis": "Instrumental passt nach изуча́л nicht."
+      }
+     ]
+    },
+    {
+     "text": "Заня́тия начали́сь в 1912 ….",
+     "de": "Der Unterricht begann 1912.",
+     "richtig": {
+      "text": "году́",
+      "erkl": "Im Jahr … heißt в … году́ (Präpositiv auf -у́).",
+      "de": "Der Unterricht begann 1912."
+     },
+     "falsch": [
+      {
+       "text": "лет",
+       "de": "Jahre",
+       "hinweis": "лет zählt eine Dauer (пять лет), nennt aber keinen Zeitpunkt."
+      },
+      {
+       "text": "год",
+       "de": "Jahr",
+       "hinweis": "Nach в (wann?) heißt es году́."
+      }
+     ]
+    },
+    {
+     "text": "Они́ ду́мали о ….",
+     "de": "Sie dachten über die Seele nach.",
+     "richtig": {
+      "text": "душе́",
+      "erkl": "ду́мать о чём? Präpositiv: душа́ → о душе́.",
+      "de": "Sie dachten über die Seele nach."
+     },
+     "falsch": [
+      {
+       "text": "душа́",
+       "de": "die Seele",
+       "hinweis": "Nach о steht der Präpositiv."
+      },
+      {
+       "text": "ду́шу",
+       "de": "die Seele (Akk.)",
+       "hinweis": "о + Akkusativ bedeutet „an etwas stoßen“, nicht „über“."
+      }
+     ]
+    }
+   ],
+   "gruppe": "Einführung"
+  },
+  {
+   "id": "psy_s1",
+   "titel": "Womit und was?",
+   "zeichen": "🔬",
+   "art": "luecke",
+   "runde": 6,
+   "regel": "<p><b>с</b> + Instrumental: о́пыты с лягу́шками. <b>называ́ть что чем</b>: der Name steht im Instrumental. <b>мо́жно</b> + Infinitiv = man kann.</p>",
+   "aufgaben": [
+    {
+     "text": "Он де́лал о́пыты с ….",
+     "de": "Er machte Versuche mit Fröschen.",
+     "richtig": {
+      "text": "лягу́шками",
+      "erkl": "с + Instrumental Mehrzahl: лягу́шки → лягу́шками.",
+      "de": "Er machte Versuche mit Fröschen."
+     },
+     "falsch": [
+      {
+       "text": "лягу́шки",
+       "de": "Frösche",
+       "hinweis": "Nach с steht hier der Instrumental."
+      },
+      {
+       "text": "лягу́шек",
+       "de": "der Frösche",
+       "hinweis": "Das ist der Genitiv."
+      }
+     ]
+    },
+    {
+     "text": "Он был ….",
+     "de": "Er war Physiologe.",
+     "richtig": {
+      "text": "физио́логом",
+      "erkl": "был + Instrumental für den Beruf.",
+      "de": "Er war Physiologe."
+     },
+     "falsch": [
+      {
+       "text": "физио́логу",
+       "de": "dem Physiologen",
+       "hinweis": "Dativ passt nach был nicht."
+      },
+      {
+       "text": "физио́лога",
+       "de": "des Physiologen",
+       "hinweis": "Das ist der Genitiv."
+      }
+     ]
+    },
+    {
+     "text": "Э́то называ́ют центра́льным ….",
+     "de": "Das nennt man zentrale Hemmung.",
+     "richtig": {
+      "text": "торможе́нием",
+      "erkl": "называ́ть что чем: Instrumental.",
+      "de": "Das nennt man zentrale Hemmung."
+     },
+     "falsch": [
+      {
+       "text": "торможе́ние",
+       "de": "die Hemmung",
+       "hinweis": "Der Name steht nach называ́ют im Instrumental."
+      },
+      {
+       "text": "торможе́ния",
+       "de": "der Hemmung",
+       "hinweis": "Das ist der Genitiv."
+      }
+     ]
+    },
+    {
+     "text": "Психи́ческие проце́ссы мо́жно ….",
+     "de": "Seelische Vorgänge kann man erforschen.",
+     "richtig": {
+      "text": "изуча́ть",
+      "erkl": "мо́жно + Infinitiv.",
+      "de": "Seelische Vorgänge kann man erforschen."
+     },
+     "falsch": [
+      {
+       "text": "изуча́ют",
+       "de": "man erforscht",
+       "hinweis": "Nach мо́жно steht der Infinitiv."
+      },
+      {
+       "text": "изуче́ние",
+       "de": "die Erforschung",
+       "hinweis": "Das ist ein Nomen."
+      }
+     ]
+    },
+    {
+     "text": "Се́ченова хоте́ли суди́ть за ….",
+     "de": "Man wollte Setschenow wegen Materialismus vor Gericht stellen.",
+     "richtig": {
+      "text": "материали́зм",
+      "erkl": "суди́ть за + Akkusativ: wegen was?",
+      "de": "Man wollte Setschenow wegen Materialismus vor Gericht stellen."
+     },
+     "falsch": [
+      {
+       "text": "материали́зма",
+       "de": "des Materialismus",
+       "hinweis": "за verlangt hier den Akkusativ."
+      },
+      {
+       "text": "материали́змом",
+       "de": "mit Materialismus",
+       "hinweis": "за + Instrumental hieße „hinter“."
+      }
+     ]
+    },
+    {
+     "text": "Но суда́ ….",
+     "de": "Aber es gab keinen Prozess.",
+     "richtig": {
+      "text": "не́ было",
+      "erkl": "не́ было + Genitiv: суда́ не́ было = es gab keinen Prozess. Betont wird не́.",
+      "de": "Aber es gab keinen Prozess."
+     },
+     "falsch": [
+      {
+       "text": "не́ был",
+       "de": "war nicht",
+       "hinweis": "Wenn etwas nicht da war, steht sächlich не́ было und das Fehlende im Genitiv."
+      },
+      {
+       "text": "не́ были",
+       "de": "waren nicht",
+       "hinweis": "не́ было bleibt sächlich; суда́ ist außerdem Genitiv Einzahl."
+      }
+     ]
+    }
+   ],
+   "gruppe": "Russische Beiträge"
+  },
+  {
+   "id": "psy_s3",
+   "titel": "Wer war er?",
+   "zeichen": "🩺",
+   "art": "luecke",
+   "runde": 6,
+   "regel": "<p><b>быть, стать, рабо́тать</b> + Instrumental beim Beruf: он был <b>врачо́м</b>. <b>назва́ть что чем</b>: auch der Name steht im Instrumental.</p>",
+   "aufgaben": [
+    {
+     "text": "Он был ….",
+     "de": "Er war Psychiater.",
+     "richtig": {
+      "text": "психиа́тром",
+      "erkl": "был + Instrumental.",
+      "de": "Er war Psychiater."
+     },
+     "falsch": [
+      {
+       "text": "психиа́тр",
+       "de": "Psychiater",
+       "hinweis": "Nach был (Beruf, Vergangenheit) steht der Instrumental."
+      },
+      {
+       "text": "психиа́тру",
+       "de": "dem Psychiater",
+       "hinweis": "Dativ passt nach был nicht."
+      }
+     ]
+    },
+    {
+     "text": "Он назва́л направле́ние ….",
+     "de": "Er nannte die Richtung Reflexologie.",
+     "richtig": {
+      "text": "рефлексоло́гией",
+      "erkl": "назва́ть что чем: Instrumental.",
+      "de": "Er nannte die Richtung Reflexologie."
+     },
+     "falsch": [
+      {
+       "text": "рефлексоло́гия",
+       "de": "die Reflexologie",
+       "hinweis": "Der Name steht im Instrumental."
+      },
+      {
+       "text": "рефлексоло́гию",
+       "de": "die Reflexologie (Akk.)",
+       "hinweis": "Der Akkusativ ist schon направле́ние."
+      }
+     ]
+    },
+    {
+     "text": "Он рабо́тал в ….",
+     "de": "Er arbeitete in Kasan.",
+     "richtig": {
+      "text": "Каза́ни",
+      "erkl": "в + Präpositiv; Каза́нь ist weiblich auf -ь: в Каза́ни.",
+      "de": "Er arbeitete in Kasan."
+     },
+     "falsch": [
+      {
+       "text": "Каза́нь",
+       "de": "Kasan",
+       "hinweis": "Wo? Präpositiv."
+      },
+      {
+       "text": "Каза́не",
+       "de": "in Kasan (falsche Form)",
+       "hinweis": "Weibliche Wörter auf -ь enden im Präpositiv auf -и."
+      }
+     ]
+    },
+    {
+     "text": "Мо́жно всё э́то ….",
+     "de": "Das alles kann man messen.",
+     "richtig": {
+      "text": "изме́рить",
+      "erkl": "мо́жно + Infinitiv.",
+      "de": "Das alles kann man messen."
+     },
+     "falsch": [
+      {
+       "text": "изме́рил",
+       "de": "hat gemessen",
+       "hinweis": "Nach мо́жно steht der Infinitiv."
+      },
+      {
+       "text": "измере́ние",
+       "de": "die Messung",
+       "hinweis": "Das ist ein Nomen."
+      }
+     ]
+    },
+    {
+     "text": "Вопро́сы о ….",
+     "de": "Fragen nach den Gefühlen.",
+     "richtig": {
+      "text": "чу́вствах",
+      "erkl": "о + Präpositiv Mehrzahl: -ах.",
+      "de": "Fragen nach den Gefühlen."
+     },
+     "falsch": [
+      {
+       "text": "чу́вства",
+       "de": "Gefühle",
+       "hinweis": "Nach о steht der Präpositiv."
+      },
+      {
+       "text": "чу́вствам",
+       "de": "den Gefühlen",
+       "hinweis": "Das ist der Dativ."
+      }
+     ]
+    },
+    {
+     "text": "Он изуча́л ли́чность ….",
+     "de": "Er erforschte die Persönlichkeit des Menschen.",
+     "richtig": {
+      "text": "челове́ка",
+      "erkl": "Wessen? Genitiv.",
+      "de": "Er erforschte die Persönlichkeit des Menschen."
+     },
+     "falsch": [
+      {
+       "text": "челове́к",
+       "de": "der Mensch",
+       "hinweis": "Nach ли́чность fragt man: wessen? Genitiv."
+      },
+      {
+       "text": "челове́ку",
+       "de": "dem Menschen",
+       "hinweis": "Das ist der Dativ."
+      }
+     ]
+    }
+   ],
+   "gruppe": "Russische Beiträge"
+  },
+  {
+   "id": "psy_s12",
+   "titel": "Wer tut was?",
+   "zeichen": "🧲",
+   "art": "bauen",
+   "runde": 5,
+   "regel": "<p><b>не то́лько …, но и …</b> = nicht nur …, sondern auch. <b>тормози́ть что</b> + Akkusativ. <b>получа́ть отве́т о чём</b> (Präpositiv).</p>",
+   "aufgaben": [
+    {
+     "ru": "Мозг не то́лько посыла́ет кома́нду, но и получа́ет отве́т.",
+     "de": "Das Gehirn schickt nicht nur einen Befehl, sondern bekommt auch Antwort.",
+     "dazu": [
+      "и́ли"
+     ],
+     "erkl": "не то́лько …, но и … = nicht nur …, sondern auch …"
+    },
+    {
+     "ru": "Доми́нанта тормози́т други́е це́нтры.",
+     "de": "Die Dominante hemmt andere Zentren.",
+     "dazu": [
+      "други́х"
+     ],
+     "erkl": "Akkusativ der unbelebten Mehrzahl = Nominativ."
+    },
+    {
+     "ru": "Ано́хина отпра́вили в Ряза́нь.",
+     "de": "Man schickte Anochin nach Rjasan.",
+     "dazu": [
+      "Ано́хин"
+     ],
+     "erkl": "„man“: 3. Person Mehrzahl; Anochin steht im Akkusativ."
+    },
+    {
+     "ru": "Э́то называ́ют обра́тной афферента́цией.",
+     "de": "Das nennt man Rückafferentation.",
+     "dazu": [
+      "обра́тная"
+     ],
+     "erkl": "называ́ть что чем: Instrumental."
+    }
+   ],
+   "gruppe": "Russische Beiträge"
+  },
+  {
+   "id": "psy_s14",
+   "titel": "Weiblich in der Vergangenheit",
+   "zeichen": "🕰️",
+   "art": "luecke",
+   "runde": 6,
+   "regel": "<p>Die Vergangenheit richtet sich nach dem Geschlecht: <b>она́ роди́лась, учи́лась, ста́ла, верну́лась</b>. Beruf nach стать/рабо́тать: Instrumental.</p>",
+   "aufgaben": [
+    {
+     "text": "Саби́на … в 1885 году́.",
+     "de": "Sabina wurde 1885 geboren.",
+     "richtig": {
+      "text": "роди́лась",
+      "erkl": "Weibliches Subjekt: -ла + -сь.",
+      "de": "Sabina wurde 1885 geboren."
+     },
+     "falsch": [
+      {
+       "text": "роди́лся",
+       "de": "er wurde geboren",
+       "hinweis": "Das ist die männliche Form."
+      },
+      {
+       "text": "роди́лись",
+       "de": "sie wurden geboren",
+       "hinweis": "Das ist die Mehrzahl."
+      }
+     ]
+    },
+    {
+     "text": "Она́ … медици́не.",
+     "de": "Sie studierte Medizin.",
+     "richtig": {
+      "text": "учи́лась",
+      "erkl": "учи́ться чему́ (Dativ).",
+      "de": "Sie studierte Medizin."
+     },
+     "falsch": [
+      {
+       "text": "учи́лся",
+       "de": "er studierte",
+       "hinweis": "männliche Form"
+      },
+      {
+       "text": "учи́ла",
+       "de": "sie lehrte",
+       "hinweis": "учи́ть ohne -ся heißt lehren."
+      }
+     ]
+    },
+    {
+     "text": "Она́ ста́ла ….",
+     "de": "Sie wurde Psychoanalytikerin.",
+     "richtig": {
+      "text": "психоанали́тиком",
+      "erkl": "стать + Instrumental; die Berufsbezeichnung bleibt männlich.",
+      "de": "Sie wurde Psychoanalytikerin."
+     },
+     "falsch": [
+      {
+       "text": "психоанали́тик",
+       "de": "Psychoanalytiker",
+       "hinweis": "Nach стать steht der Instrumental."
+      },
+      {
+       "text": "психоанали́тика",
+       "de": "den Analytiker",
+       "hinweis": "Das ist Genitiv/Akkusativ."
+      }
+     ]
+    },
+    {
+     "text": "Она́ … в Росси́ю.",
+     "de": "Sie kehrte nach Russland zurück.",
+     "richtig": {
+      "text": "верну́лась",
+      "erkl": "weiblich: -лась.",
+      "de": "Sie kehrte nach Russland zurück."
+     },
+     "falsch": [
+      {
+       "text": "верну́лся",
+       "de": "er kehrte zurück",
+       "hinweis": "männliche Form"
+      },
+      {
+       "text": "верну́ла",
+       "de": "sie gab zurück",
+       "hinweis": "Ohne -ся heißt es „etwas zurückgeben“."
+      }
+     ]
+    },
+    {
+     "text": "Она́ верну́лась в ….",
+     "de": "Sie kehrte nach Russland zurück.",
+     "richtig": {
+      "text": "Росси́ю",
+      "erkl": "в + Akkusativ, denn wohin?",
+      "de": "Sie kehrte nach Russland zurück."
+     },
+     "falsch": [
+      {
+       "text": "Росси́и",
+       "de": "in Russland",
+       "hinweis": "Wohin? Akkusativ."
+      },
+      {
+       "text": "Росси́ей",
+       "de": "mit Russland",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ]
+    },
+    {
+     "text": "Они́ уби́ли ….",
+     "de": "Sie ermordeten sie.",
+     "richtig": {
+      "text": "её",
+      "erkl": "Akkusativ von она́: её.",
+      "de": "Sie ermordeten sie."
+     },
+     "falsch": [
+      {
+       "text": "она́",
+       "de": "sie (Nom.)",
+       "hinweis": "Objekt braucht den Akkusativ."
+      },
+      {
+       "text": "ей",
+       "de": "ihr (Dativ)",
+       "hinweis": "уби́ть кого́: Akkusativ."
+      }
+     ]
+    }
+   ],
+   "gruppe": "Russische Beiträge"
+  },
+  {
+   "id": "psy_s15",
+   "titel": "Wann war das?",
+   "zeichen": "📅",
+   "art": "paare",
+   "runde": 4,
+   "regel": "<p>Jahreszahl: <b>в … году́</b>. <b>до сих по́р</b> = bis heute, <b>по́сле э́того</b> = danach.</p>",
+   "aufgaben": [
+    {
+     "titel": "Jahr und Ereignis",
+     "paare": [
+      [
+       "1912 год",
+       "Unterrichtsbeginn"
+      ],
+      [
+       "1914 год",
+       "feierliche Eröffnung"
+      ],
+      [
+       "1923 год",
+       "Tschelpanow wird entlassen"
+      ],
+      [
+       "до сих по́р",
+       "bis heute"
+      ]
+     ]
+    },
+    {
+     "titel": "Wendungen",
+     "paare": [
+      [
+       "по́сле э́того",
+       "danach"
+      ],
+      [
+       "снача́ла",
+       "zuerst"
+      ],
+      [
+       "пото́м",
+       "dann"
+      ],
+      [
+       "всю жизнь",
+       "das ganze Leben"
+      ]
+     ]
+    }
+   ],
+   "gruppe": "Russische Beiträge"
+  },
+  {
+   "id": "psy_s16",
+   "titel": "Man tat es: запрети́ли",
+   "zeichen": "🗂️",
+   "art": "bauen",
+   "runde": 6,
+   "regel": "<p>Ohne Subjekt, 3. Person Mehrzahl = „man“: <b>запрети́ли, арестова́ли, расстреля́ли, при́няли</b>. Die Person steht im Akkusativ.</p>",
+   "aufgaben": [
+    {
+     "ru": "В 1936 году́ запрети́ли педоло́гию.",
+     "de": "1936 verbot man die Pädologie.",
+     "dazu": [
+      "педоло́гия"
+     ],
+     "erkl": "что? Akkusativ: педоло́гию."
+    },
+    {
+     "ru": "Учёного арестова́ли в 1935 году́.",
+     "de": "Den Wissenschaftler verhaftete man 1935.",
+     "dazu": [
+      "учёный"
+     ],
+     "erkl": "Belebt männlich: Akkusativ = Genitiv: учёного."
+    },
+    {
+     "ru": "На се́ссии критикова́ли учёных.",
+     "de": "Auf der Sitzung kritisierte man Wissenschaftler.",
+     "dazu": [
+      "учёные"
+     ],
+     "erkl": "Belebte Mehrzahl: Akkusativ = Genitiv: учёных."
+    },
+    {
+     "ru": "Их при́няли обра́тно.",
+     "de": "Man nahm sie wieder auf.",
+     "dazu": [
+      "они́"
+     ],
+     "erkl": "Akkusativ von они́: их."
+    },
+    {
+     "ru": "Исто́рики спо́рят о его́ ро́ли.",
+     "de": "Historiker streiten über seine Rolle.",
+     "dazu": [
+      "роль"
+     ],
+     "erkl": "о + Präpositiv: о ро́ли."
+    }
+   ],
+   "gruppe": "Russische Beiträge"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+  "titel": {
+    "ru": "Кроншта́дт",
+    "de": "Kronstadt"
+  },
+  "praeposition": "в",
+  "satz_hin": "Мы е́дем в Кроншта́дт.",
+  "satz_hin_de": "Wir fahren nach Kronstadt.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Landgang in Kronstadt",
+    "istoriya": "Lektionen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🚢",
+      "text": "Die Schiffe legen an …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "nevskiy",
+      "zeichen": "🌉",
+      "ru": "На Не́вский проспе́кт",
+      "de": "Newski-Prospekt"
+    }
+  ],
+  "farbe": "#2b5fa8",
+  "breite": 250
+}

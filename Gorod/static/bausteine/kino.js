@@ -16,6 +16,8 @@
 //   bild? (gemalte Szene, wenn mehrere Sätze im selben Bild spielen – die Zeit läuft dann durch),
 //   teile? [{ru, de, erkl}] erklärt den ganzen Satz Stück für Stück (Pflicht im Fernsehen). Die Malfunktion bekommt als
 //   drittes die Szene: male(c, t, szene). Ein Film darf titel(c, t) und schluss(c, t) selbst malen; film.farbe färbt das Titelbild.
+// Theater im Bolschoi (kino.art: 'teatr'): wie Fernsehen (Stimmen, teile), aber der Vorhang geht auf; film.musik (Datei in
+//   module/<id>/) läuft leise mit, hält bei Pause an.
 
 (function () {
     const G = Gorod;
@@ -39,6 +41,21 @@
         c.beginPath(); c.moveTo(0, H / 2); c.lineTo(B, H / 2); c.moveTo(B / 2, 0); c.lineTo(B / 2, H); c.stroke();
         [150, 172].forEach(r => { c.beginPath(); c.arc(B / 2, H / 2, r, 0, Math.PI * 2); c.lineWidth = 5; c.stroke(); });
         zeile(c, String(n), H / 2 + 10, 230, '#2b261f', '800 #px "Playfair Display"');
+    }
+    function vorhangAuf(c, t) {                     // Theater: der rote Vorhang teilt sich
+        const f = Math.max(0, Math.min(1, (t - 0.7) / 1.6)), auf = f * f * (3 - 2 * f);
+        c.fillStyle = '#0d0708'; c.fillRect(0, 0, B, H);
+        [-1, 1].forEach(s => {
+            const br = B / 2 * (1 - auf * 0.9), x0 = s < 0 ? 0 : B - br;
+            for (let i = 0; i < 9; i++) {
+                const x = x0 + br * i / 9, g = c.createLinearGradient(x, 0, x + br / 9, 0);
+                g.addColorStop(0, '#4a060c'); g.addColorStop(0.5, '#a3131e'); g.addColorStop(1, '#4a060c');
+                c.fillStyle = g; c.fillRect(x, 0, br / 9 + 1, H);
+            }
+            c.fillStyle = '#d9ac4e'; c.fillRect(x0, H - 24, br, 10);
+        });
+        c.fillStyle = '#6e0a12'; c.fillRect(0, 0, B, 46);
+        for (let i = 0; i < 12; i++) { c.beginPath(); c.arc(i * B / 11, 46, 46, 0, Math.PI); c.fill(); }
     }
     function titelbild(c, t, film) {
         const auf = Math.min(1, t / 0.9), sanft = 1 - (1 - auf) * (1 - auf);
@@ -151,8 +168,11 @@
     Gorod.bausteine.kino = {
         ziele: true,            // Plakate im Saal sind Auftrags-Ziele („ziel-film-<id>“)
         start(ctx) {
-            const kino = ctx.inhalt.kino, raum = ctx.raum3d, urok = kino.art === 'urok', tv = urok || kino.art === 'tv';
-            const W = urok ? { viele: 'Alle Stunden', zaehler: 'Stunden mitgemacht', fragen: 'Fragen zur Stunde', kaputt: 'Diese Stunde fällt gerade aus.', gleich: 'Die Stunde beginnt gleich mit dieser Szene.', alle: 'Du hast alle Stunden mitgemacht!', info: 'Erklärung' }
+            const kino = ctx.inhalt.kino, raum = ctx.raum3d, urok = kino.art === 'urok', teatr = kino.art === 'teatr', tv = urok || teatr || kino.art === 'tv';
+            let musik = null;                        // Theater: leise Musik zum Stück
+            const musikAus = () => { if (musik) { musik.pause(); musik = null; } };
+            const W = teatr ? { viele: 'Alle Stücke', zaehler: 'Stücke gesehen', fragen: 'Fragen zum Stück', kaputt: 'Dieses Stück fällt heute aus.', gleich: 'Die Vorstellung beginnt gleich mit dieser Szene.', alle: 'Du hast den ganzen Spielplan gesehen!', info: 'Dazu' }
+                : urok ? { viele: 'Alle Stunden', zaehler: 'Stunden mitgemacht', fragen: 'Fragen zur Stunde', kaputt: 'Diese Stunde fällt gerade aus.', gleich: 'Die Stunde beginnt gleich mit dieser Szene.', alle: 'Du hast alle Stunden mitgemacht!', info: 'Erklärung' }
                 : tv ? { viele: 'Alle Sendungen', zaehler: 'Sendungen gesehen', fragen: 'Fragen zur Sendung', kaputt: 'Diese Sendung lässt sich gerade nicht abspielen.', gleich: 'Die Sendung beginnt gleich mit dieser Szene.', alle: 'Du hast das ganze Programm gesehen!', info: 'Dazu' }
                 : { viele: 'Alle Filme', zaehler: 'Filmen gesehen', fragen: 'Fragen zum Film', kaputt: 'Dieser Film lässt sich gerade nicht abspielen.', gleich: 'Der Film beginnt gleich mit dieser Szene.', alle: 'Du hast alle Filme gesehen – über tausend Jahre Geschichte!', info: 'Hintergrund' };
             const q = (s) => ctx.tafel.querySelector(s);
@@ -165,7 +185,7 @@
             const c = leinwand.getContext('2d');
             const letztes = document.createElement('canvas'); letztes.width = B; letztes.height = H;      // für die Überblendung
             const flaeche = document.createElement('div'); flaeche.className = 'kn-flaeche'; flaeche.hidden = true;
-            const band = untertitel((was) => bedienen(was), urok ? { eng: 'Klasse', lang: 'Zurück in die Klasse' } : tv ? { eng: 'Zimmer', lang: 'Zurück ins Zimmer' } : undefined);
+            const band = untertitel((was) => bedienen(was), urok ? { eng: 'Klasse', lang: 'Zurück in die Klasse' } : teatr ? undefined : tv ? { eng: 'Zimmer', lang: 'Zurück ins Zimmer' } : undefined);
             ctx.buehne.append(flaeche, band.el);
             const voll = document.createElement('div'); voll.className = 'kn-voll'; voll.hidden = true;
             document.body.appendChild(voll);
@@ -234,8 +254,8 @@
                 if (!bilder) { G.toast(W.kaputt, 'fehler'); programm(); return; }
                 // Vorspann und Titel laufen wie Szenen mit; zurück geht es bis zum Titel
                 l.folge = [
-                    { art: 'vorspann', male: gemalt.vorspann || (tv ? senderbild : countdown), dauer: ruhig() ? 0.1 : tv ? 1.3 : 2.4 },
-                    { art: 'titel', male: bilder.titel || ((k, t) => (gemalt.titel || (tv ? tvTitel : titelbild))(k, t, film)), ru: film.ru, de: film.de, min: 3.2 },
+                    { art: 'vorspann', male: gemalt.vorspann || (teatr ? vorhangAuf : tv ? senderbild : countdown), dauer: ruhig() ? 0.1 : teatr ? 2.6 : tv ? 1.3 : 2.4 },
+                    { art: 'titel', male: bilder.titel || ((k, t) => (gemalt.titel || (tv && !teatr ? tvTitel : titelbild))(k, t, film)), ru: film.ru, de: film.de, min: 3.2 },
                     ...film.szenen.map((s, n) => ({ ...s, art: 'szene', n, male: bilder.szenen[s.bild || s.id] || (() => {}) })),
                     { art: 'schluss', male: bilder.schluss || gemalt.schluss || schluss, dauer: 1.8 },
                 ];
@@ -244,6 +264,7 @@
                 ctx.buehne.classList.add('kino-laeuft');
                 band.el.hidden = false; band.leer(); band.pause(false);
                 c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.fillStyle = '#000'; c.fillRect(0, 0, B, H);
+                if (film.musik) { musik = new Audio(`/module/${ctx.modul.id}/${film.musik}`); musik.loop = true; musik.volume = 0.22; musik.play().catch(() => {}); }
                 szene(l.wunsch || 0);
                 let vorher = performance.now(), gemaltUm = 0;
                 const schritt = (jetzt) => {
@@ -267,7 +288,7 @@
                 try { s.male(c, t, s); } catch (e) { if (!s.kaputt) { s.kaputt = true; console.error('Kino, Szene', l.film.id, s.id, e); } }
                 c.restore();
                 c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.globalCompositeOperation = 'source-over';
-                const blende = l.ueber ? 1 - l.t / 0.9 : 0;
+                const blende = l.ueber ? 1 - l.t / (teatr ? 0.35 : 0.9) : 0;      // auf der Bühne kurz: das Bild soll zum Satz passen
                 if (blende > 0) { c.globalAlpha = blende; c.drawImage(letztes, 0, 0); c.globalAlpha = 1; }
                 if (raum && !gross) raum.aktion('bild');
                 const szenen = l.film.szenen.length, i = s.art === 'szene' ? s.n : s.art === 'schluss' ? szenen : -1;
@@ -312,6 +333,8 @@
                 const pause = (an) => {
                     if (l.pause === an) return;
                     l.pause = an; l.gezeigt = false; band.pause(an); ctx.buehne.classList.toggle('kino-pause', an);
+                    if (!an) musikWeg(l.film);      // läuft die Aufführung weiter, verstummt das Video
+                    if (musik) { if (an) musik.pause(); else musik.play().catch(() => {}); }
                 };
                 if (was === 'wort') { const sprach = l.stimme; pause(true); if (sprach) l.offen = true; return; }
                 if (was === 'pause') {
@@ -336,6 +359,7 @@
                     <h2>${G.esc(film.ru)}</h2>
                     <p>${G.esc(film.de)}</p>
                   </header>
+                  ${film.video ? '<div class="kn-video" id="kn-video"><button type="button" class="knopf-zweit" id="kn-musik">🎧 Musik anhören (YouTube, braucht Internet)</button></div>' : ''}
                   <ol class="kn-szenen">${film.szenen.map((s, n) => `<li><button type="button" data-n="${n}"><span class="ru">${G.esc(s.ru)}</span></button></li>`).join('')}</ol>
                   <div class="kn-info" id="kn-info"><p class="klein">Gleich geht es los. Ein Satz in der Liste oder ein Wort im Untertitel hält an und wird erklärt.</p></div>
                   <div class="knopf-reihe">
@@ -343,6 +367,7 @@
                     <button class="knopf-zweit" id="kn-fragen">Zu den Fragen →</button>
                   </div>`;
                 q('#kn-liste').addEventListener('click', programm);
+                if (film.video) q('#kn-musik').addEventListener('click', () => musikZeigen(film.video));
                 q('#kn-fragen').addEventListener('click', () => { if (lauf) fertig(); });
                 ctx.tafel.querySelectorAll('.kn-szenen button').forEach(b => b.addEventListener('click', () => {
                     if (!lauf) return;
@@ -350,11 +375,27 @@
                     satzHalt(2 + Number(b.dataset.n));
                 }));
             }
+            // Geschützte Werke: die Aufnahme kommt als eingebettetes Video vom Kanal des Orchesters oder Hauses.
+            // Erst der Klick lädt etwas von YouTube; die stumme Aufführung hält so lange an.
+            function musikZeigen(v) {
+                const l = lauf;
+                if (l && !l.pause) bedienen('wort');
+                Stimmen.stop();
+                q('#kn-video').innerHTML = `<iframe title="${G.esc(v.titel)}" src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.id)}?autoplay=1&rel=0" allow="autoplay; encrypted-media; fullscreen" referrerpolicy="strict-origin-when-cross-origin" style="width:100%;aspect-ratio:16/9;border:0;border-radius:10px"></iframe>
+                    <p class="klein">${G.esc(v.titel)} · Kanal: ${G.esc(v.kanal)} (YouTube)</p>`;
+            }
+            function musikWeg(film) {
+                const kasten = q('#kn-video');
+                if (!kasten || !kasten.querySelector('iframe')) return;
+                kasten.innerHTML = '<button type="button" class="knopf-zweit" id="kn-musik">🎧 Musik anhören (YouTube, braucht Internet)</button>';
+                q('#kn-musik').addEventListener('click', () => musikZeigen(film.video));
+            }
             // Satz aus der Liste: Bild und Erklärung dazu, einmal vorlesen – und stehen bleiben, bis man ▶ drückt
             function satzHalt(i) {
                 const l = lauf;
                 Stimmen.stop();
                 l.pause = true; band.pause(true); ctx.buehne.classList.add('kino-pause');
+                if (musik) musik.pause();
                 szene(i);
                 l.nr++;                                  // die Stimme des Ablaufs schweigt, hier spricht nur der angetippte Satz
                 l.stimme = false; l.offen = true;        // ▶ liest den Satz von vorn und spielt dann weiter
@@ -390,6 +431,7 @@
             function beenden() {
                 const lief = lauf;
                 lauf = null;
+                musikAus();
                 cancelAnimationFrame(bildId);
                 if (gross) grossSetzen(false);
                 if (!lief) return;
@@ -507,4 +549,5 @@
     };
     Gorod.bausteine.urok = Gorod.bausteine.kino;           // laufender Unterricht an der Schultafel (kino.art: 'urok')
     Gorod.bausteine.televizor = Gorod.bausteine.kino;      // Fernseher im Wohnzimmer
+    Gorod.bausteine.spektakl = Gorod.bausteine.kino;       // Aufführung im Bolschoi
 })();

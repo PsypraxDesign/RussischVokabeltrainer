@@ -1,0 +1,2500 @@
+{
+ "entdecken_hinweis": "Du bist im Zoofachgeschäft «Друг». Schau dir die Tiere, das Futter und den Papagei an – tippe alles an. Durch die Tür rechts geht es zu den Aquarien.",
+ "woerter": [
+  {
+   "id": "homyak",
+   "ru": "хомя́к",
+   "de": "der Hamster",
+   "genus": "m",
+   "hotspot": "hs-homyak",
+   "satz": "Но́чью хомя́к не спит.",
+   "satz_de": "Nachts schläft der Hamster nicht.",
+   "hinweis": "хомя́к – Nominativ, denn wer? Im Akkusativ: хомяка́ (belebt wie Genitiv)."
+  },
+  {
+   "id": "svinka",
+   "ru": "морска́я сви́нка",
+   "de": "das Meerschweinchen",
+   "genus": "f",
+   "hotspot": "hs-svinka",
+   "satz": "Морски́х сви́нок покупа́ют па́рой.",
+   "satz_de": "Meerschweinchen kauft man zu zweit.",
+   "hinweis": "морски́х сви́нок – Akkusativ Mehrzahl, denn wen kauft man? Lebewesen: wie im Genitiv. па́рой – Instrumental: als Paar."
+  },
+  {
+   "id": "krolik",
+   "ru": "кро́лик",
+   "de": "das Kaninchen",
+   "genus": "m",
+   "hotspot": "hs-krolik",
+   "satz": "Мы ко́рмим кро́лика се́ном.",
+   "satz_de": "Wir füttern das Kaninchen mit Heu.",
+   "hinweis": "кро́лика – Akkusativ, denn wen? Belebt: wie Genitiv. се́ном – Instrumental, denn womit?"
+  },
+  {
+   "id": "popugay",
+   "ru": "попуга́й",
+   "de": "der Papagei",
+   "genus": "m",
+   "hotspot": "hs-popugay",
+   "satz": "Попуга́й говори́т «приве́т».",
+   "satz_de": "Der Papagei sagt „Hallo“.",
+   "hinweis": "попуга́й – Nominativ, denn wer? Im Akkusativ: попуга́я."
+  },
+  {
+   "id": "cherepakha",
+   "ru": "черепа́ха",
+   "de": "die Schildkröte",
+   "genus": "f",
+   "hotspot": "hs-cherepakha",
+   "satz": "Я ви́жу черепа́ху.",
+   "satz_de": "Ich sehe die Schildkröte.",
+   "hinweis": "черепа́ху – Akkusativ, denn wen? Weiblich: -а → -у."
+  },
+  {
+   "id": "kletka",
+   "ru": "кле́тка",
+   "de": "der Käfig",
+   "genus": "f",
+   "hotspot": "hs-kletka",
+   "satz": "Хомя́к живёт в кле́тке.",
+   "satz_de": "Der Hamster lebt im Käfig.",
+   "hinweis": "в кле́тке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "terrarium",
+   "ru": "терра́риум",
+   "de": "das Terrarium",
+   "genus": "m",
+   "hotspot": "hs-terrarium",
+   "satz": "Черепа́ха сиди́т в терра́риуме.",
+   "satz_de": "Die Schildkröte sitzt im Terrarium.",
+   "hinweis": "в терра́риуме – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "korm",
+   "ru": "корм",
+   "de": "das Futter",
+   "genus": "m",
+   "hotspot": "hs-korm",
+   "satz": "Мне ну́жен корм для кота́.",
+   "satz_de": "Ich brauche Futter für den Kater.",
+   "hinweis": "для кота́ – Genitiv, denn для (für) verlangt ihn. кот → кота́."
+  },
+  {
+   "id": "miska",
+   "ru": "ми́ска",
+   "de": "der Napf",
+   "genus": "f",
+   "hotspot": "hs-miska",
+   "satz": "В ми́ске вода́.",
+   "satz_de": "Im Napf ist Wasser.",
+   "hinweis": "в ми́ске – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "povodok",
+   "ru": "поводо́к",
+   "de": "die Leine",
+   "genus": "m",
+   "hotspot": "hs-povodok",
+   "satz": "Соба́ка гуля́ет на поводке́.",
+   "satz_de": "Der Hund geht an der Leine spazieren.",
+   "hinweis": "на поводке́ – Präpositiv, denn wo? (an der Leine). Das о fällt aus: поводо́к → поводке́."
+  },
+  {
+   "id": "osheynik",
+   "ru": "оше́йник",
+   "de": "das Halsband",
+   "genus": "m",
+   "hotspot": "hs-osheynik",
+   "satz": "Ко́шке ну́жен оше́йник.",
+   "satz_de": "Die Katze braucht ein Halsband.",
+   "hinweis": "ко́шке – Dativ, denn wem ist es nötig?"
+  },
+  {
+   "id": "lezhanka",
+   "ru": "лежа́нка",
+   "de": "das Körbchen (Schlafplatz)",
+   "genus": "f",
+   "hotspot": "hs-lezhanka",
+   "satz": "Пёс спит на лежа́нке.",
+   "satz_de": "Der Hund schläft im Körbchen.",
+   "hinweis": "на лежа́нке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "kogtetochka",
+   "ru": "когтето́чка",
+   "de": "der Kratzbaum",
+   "genus": "f",
+   "hotspot": "hs-kogtetochka",
+   "satz": "Ко́шка то́чит ко́гти о когтето́чку.",
+   "satz_de": "Die Katze wetzt ihre Krallen am Kratzbaum.",
+   "hinweis": "о когтето́чку – Akkusativ, denn о (an, gegen) bei Bewegung; когтето́чка von ко́готь, Kralle."
+  },
+  {
+   "id": "myach",
+   "ru": "мяч",
+   "de": "der Ball",
+   "genus": "m",
+   "hotspot": "hs-myach",
+   "satz": "Соба́ка игра́ет с мячо́м.",
+   "satz_de": "Der Hund spielt mit dem Ball.",
+   "hinweis": "с мячо́м – Instrumental, denn с (mit) verlangt ihn. Die Betonung liegt auf der Endung."
+  },
+  {
+   "id": "koleso",
+   "ru": "колесо́",
+   "de": "das Laufrad",
+   "genus": "n",
+   "hotspot": "hs-koleso",
+   "satz": "Хомя́к бе́гает в колесе́.",
+   "satz_de": "Der Hamster läuft im Rad.",
+   "hinweis": "в колесе́ – Präpositiv, denn wo? Betonung wandert ans Ende."
+  },
+  {
+   "id": "domik",
+   "ru": "до́мик",
+   "de": "das Häuschen",
+   "genus": "m",
+   "hotspot": "hs-domik",
+   "satz": "Хомя́к пря́чется в до́мике.",
+   "satz_de": "Der Hamster versteckt sich im Häuschen.",
+   "hinweis": "в до́мике – Präpositiv, denn wo? Verkleinerung von дом."
+  },
+  {
+   "id": "seno",
+   "ru": "се́но",
+   "de": "das Heu",
+   "genus": "n",
+   "hotspot": "hs-seno",
+   "satz": "Кро́лики едя́т мно́го се́на.",
+   "satz_de": "Kaninchen fressen viel Heu.",
+   "hinweis": "мно́го се́на – Genitiv, denn nach мно́го. Endung -о → -а."
+  },
+  {
+   "id": "kassa",
+   "ru": "ка́сса",
+   "de": "die Kasse",
+   "genus": "f",
+   "hotspot": "hs-kassa",
+   "satz": "Плати́те на ка́ссе.",
+   "satz_de": "Bezahlen Sie an der Kasse.",
+   "hinweis": "на ка́ссе – Präpositiv, denn wo? Endung -а → -е."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "На стене́ карти́ны.",
+   "satz_de": "An der Wand hängen Bilder.",
+   "hinweis": "на стене́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (oben)",
+   "genus": "m",
+   "satz": "Потоло́к высо́кий.",
+   "satz_de": "Die Decke ist hoch.",
+   "hinweis": "männlich: высо́кий потоло́к."
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Fußboden",
+   "genus": "m",
+   "satz": "Пол чи́стый.",
+   "satz_de": "Der Boden ist sauber.",
+   "hinweis": "männlich: чи́стый пол."
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Пли́нтус бе́лый.",
+   "satz_de": "Die Fußleiste ist weiß.",
+   "hinweis": "männlich: бе́лый пли́нтус."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Schaufenster",
+   "genus": "n",
+   "satz": "Из окна́ ви́дно пло́щадь.",
+   "satz_de": "Durchs Fenster sieht man den Platz.",
+   "hinweis": "из окна́ – Genitiv, denn из (aus) verlangt ihn."
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "На подоко́ннике стоя́т цветы́.",
+   "satz_de": "Auf der Fensterbank stehen Blumen.",
+   "hinweis": "на подоко́ннике – Präpositiv, denn wo?"
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "За две́рью аква́риумы.",
+   "satz_de": "Hinter der Tür sind die Aquarien.",
+   "hinweis": "за две́рью – Instrumental, denn за bei „wo?“: дверь → две́рью."
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель у две́ри.",
+   "satz_de": "Der Lichtschalter ist an der Tür.",
+   "hinweis": "у две́ри – Genitiv, denn у (bei) verlangt ihn."
+  },
+  {
+   "id": "rozetka",
+   "ru": "розе́тка",
+   "de": "die Steckdose",
+   "genus": "f",
+   "satz": "Ла́мпа включена́ в розе́тку.",
+   "satz_de": "Die Lampe ist eingesteckt.",
+   "hinweis": "в розе́тку – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "lyustra",
+   "ru": "ла́мпа на потолке́",
+   "de": "die Deckenlampe",
+   "genus": "f",
+   "satz": "Ла́мпа гори́т.",
+   "satz_de": "Die Lampe brennt.",
+   "hinweis": "weiblich: гори́т wie bei он und она́."
+  },
+  {
+   "id": "vyveska",
+   "ru": "вы́веска",
+   "de": "das Ladenschild",
+   "genus": "f",
+   "satz": "На вы́веске напи́сано «Друг».",
+   "satz_de": "Auf dem Schild steht „Freund“.",
+   "hinweis": "на вы́веске – Präpositiv, denn wo? напи́сано – es steht geschrieben."
+  },
+  {
+   "id": "ukazatel",
+   "ru": "указа́тель",
+   "de": "der Wegweiser",
+   "genus": "m",
+   "satz": "Указа́тель пока́зывает на аква́риумы.",
+   "satz_de": "Der Wegweiser zeigt zu den Aquarien.",
+   "hinweis": "на аква́риумы – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "plakat",
+   "ru": "плака́т",
+   "de": "das Plakat",
+   "genus": "m",
+   "satz": "Пито́мец — не игру́шка!",
+   "satz_de": "Ein Haustier ist kein Spielzeug!",
+   "hinweis": "Der Gedankenstrich ersetzt „ist“: пито́мец – игру́шка."
+  },
+  {
+   "id": "kartina",
+   "ru": "карти́на",
+   "de": "das Bild",
+   "genus": "f",
+   "satz": "На карти́не кро́лик и де́рево.",
+   "satz_de": "Auf dem Bild sind ein Kaninchen und ein Baum.",
+   "hinweis": "на карти́не – Präpositiv, denn wo?"
+  },
+  {
+   "id": "tumba",
+   "ru": "ту́мба",
+   "de": "die Konsole (Tisch)",
+   "genus": "f",
+   "satz": "Кле́тка стои́т на ту́мбе.",
+   "satz_de": "Der Käfig steht auf dem Tisch.",
+   "hinweis": "на ту́мбе – Präpositiv, denn wo?"
+  },
+  {
+   "id": "opilki",
+   "ru": "опи́лки",
+   "de": "die Einstreu (Sägespäne)",
+   "genus": "pl",
+   "satz": "Хомя́к ро́ет опи́лки.",
+   "satz_de": "Der Hamster wühlt in der Streu.",
+   "hinweis": "опи́лки – Akkusativ Mehrzahl, denn was?"
+  },
+  {
+   "id": "poilka",
+   "ru": "пои́лка",
+   "de": "die Trinkflasche",
+   "genus": "f",
+   "satz": "В пои́лке све́жая вода́.",
+   "satz_de": "In der Trinkflasche ist frisches Wasser.",
+   "hinweis": "в пои́лке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "tsennik",
+   "ru": "це́нник",
+   "de": "das Preisschild",
+   "genus": "m",
+   "satz": "На це́ннике цена́.",
+   "satz_de": "Auf dem Schild steht der Preis.",
+   "hinweis": "на це́ннике – Präpositiv, denn wo?"
+  },
+  {
+   "id": "volyer",
+   "ru": "волье́р",
+   "de": "das Gehege",
+   "genus": "m",
+   "satz": "Кро́лики гуля́ют в волье́ре.",
+   "satz_de": "Die Kaninchen laufen im Gehege.",
+   "hinweis": "в волье́ре – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "pesok",
+   "ru": "песо́к",
+   "de": "der Sand",
+   "genus": "m",
+   "satz": "Черепа́ха лю́бит тёплый песо́к.",
+   "satz_de": "Die Schildkröte mag warmen Sand.",
+   "hinweis": "песо́к – Akkusativ, denn was? Unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "kamen",
+   "ru": "ка́мень",
+   "de": "der Stein",
+   "genus": "m",
+   "satz": "Черепа́ха сиди́т у ка́мня.",
+   "satz_de": "Die Schildkröte sitzt am Stein.",
+   "hinweis": "у ка́мня – Genitiv, denn у verlangt ihn: das е fällt aus."
+  },
+  {
+   "id": "rasteniye",
+   "ru": "расте́ние",
+   "de": "die Pflanze",
+   "genus": "n",
+   "satz": "Расте́ние стои́т в горшке́.",
+   "satz_de": "Die Pflanze steht im Topf.",
+   "hinweis": "в горшке́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die Wärmelampe",
+   "genus": "f",
+   "satz": "Черепа́хе нужна́ тёплая ла́мпа.",
+   "satz_de": "Die Schildkröte braucht eine Wärmelampe.",
+   "hinweis": "черепа́хе – Dativ, denn wem ist sie nötig?"
+  },
+  {
+   "id": "zherdochka",
+   "ru": "жёрдочка",
+   "de": "die Sitzstange",
+   "genus": "f",
+   "satz": "Ке́ша сиди́т на жёрдочке.",
+   "satz_de": "Kescha sitzt auf der Stange.",
+   "hinweis": "на жёрдочке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "kormushka",
+   "ru": "корму́шка",
+   "de": "der Futternapf (für Vögel)",
+   "genus": "f",
+   "satz": "В корму́шке оре́хи.",
+   "satz_de": "Im Napf sind Nüsse.",
+   "hinweis": "в корму́шке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "zerkaltse",
+   "ru": "зе́ркальце",
+   "de": "der kleine Spiegel",
+   "genus": "n",
+   "satz": "Ке́ша лю́бит своё зе́ркальце.",
+   "satz_de": "Kescha liebt seinen Spiegel.",
+   "hinweis": "своё зе́ркальце – Akkusativ, denn was? Sächlich: wie im Nominativ."
+  },
+  {
+   "id": "kolokolchik",
+   "ru": "колоко́льчик",
+   "de": "das Glöckchen",
+   "genus": "m",
+   "satz": "Колоко́льчик звени́т.",
+   "satz_de": "Das Glöckchen klingelt.",
+   "hinweis": "männlich: звени́т wie bei он."
+  },
+  {
+   "id": "kesha",
+   "ru": "табли́чка с и́менем",
+   "de": "das Namensschild",
+   "genus": "f",
+   "satz": "Попуга́я зову́т Ке́ша.",
+   "satz_de": "Der Papagei heißt Kescha.",
+   "hinweis": "попуга́я – Akkusativ, denn wen (nennt man so)? Lebewesen: wie im Genitiv."
+  },
+  {
+   "id": "myshka",
+   "ru": "игру́шечная мышь",
+   "de": "die Spielmaus",
+   "genus": "f",
+   "satz": "Му́ся игра́ет с мы́шью.",
+   "satz_de": "Musja spielt mit der Maus.",
+   "hinweis": "с мы́шью – Instrumental, denn с (mit) verlangt ihn."
+  },
+  {
+   "id": "koshka",
+   "ru": "ко́шка",
+   "de": "die Katze",
+   "genus": "f",
+   "satz": "У нас есть ко́шка Му́ся.",
+   "satz_de": "Wir haben eine Katze namens Musja.",
+   "hinweis": "у нас есть – „wir haben“: nach есть steht der Nominativ ко́шка."
+  },
+  {
+   "id": "nadpis",
+   "ru": "на́дпись",
+   "de": "das Hinweisschild",
+   "genus": "f",
+   "satz": "Му́ся не продаётся!",
+   "satz_de": "Musja ist unverkäuflich!",
+   "hinweis": "продаётся – wird verkauft (Verb auf -ся)."
+  },
+  {
+   "id": "kost",
+   "ru": "игру́шка-ко́сточка",
+   "de": "der Spielknochen",
+   "genus": "f",
+   "satz": "Щено́к грызёт ко́сточку.",
+   "satz_de": "Der Welpe nagt an einem Knochen.",
+   "hinweis": "ко́сточку – Akkusativ, denn was?"
+  },
+  {
+   "id": "stellazh",
+   "ru": "стелла́ж",
+   "de": "das Regal",
+   "genus": "m",
+   "satz": "Корм стои́т на стеллаже́.",
+   "satz_de": "Das Futter steht im Regal.",
+   "hinweis": "на стеллаже́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "polka",
+   "ru": "по́лка",
+   "de": "das Regalbrett",
+   "genus": "f",
+   "satz": "На по́лке корм для хомяко́в.",
+   "satz_de": "Auf dem Brett ist Hamsterfutter.",
+   "hinweis": "для хомяко́в – Genitiv Mehrzahl, denn для verlangt ihn."
+  },
+  {
+   "id": "konservy",
+   "ru": "консе́рвы",
+   "de": "die Dosen (Nassfutter)",
+   "genus": "pl",
+   "satz": "Коту́ нра́вятся консе́рвы.",
+   "satz_de": "Dem Kater schmecken die Dosen.",
+   "hinweis": "коту́ – Dativ, denn wem? консе́рвы – Nominativ: sie gefallen."
+  },
+  {
+   "id": "lakomstva",
+   "ru": "ла́комства",
+   "de": "die Leckerlis",
+   "genus": "pl",
+   "satz": "Соба́ка про́сит ла́комства.",
+   "satz_de": "Der Hund bettelt um Leckerlis.",
+   "hinweis": "ла́комства – Akkusativ Mehrzahl, denn was? проси́ть – bitten um."
+  },
+  {
+   "id": "shampun",
+   "ru": "шампу́нь",
+   "de": "das Shampoo",
+   "genus": "m",
+   "satz": "Мне ну́жен шампу́нь для соба́ки.",
+   "satz_de": "Ich brauche ein Hundeshampoo.",
+   "hinweis": "для соба́ки – Genitiv, denn для."
+  },
+  {
+   "id": "shchyotka",
+   "ru": "щётка",
+   "de": "die Bürste",
+   "genus": "f",
+   "satz": "Мы че́шем кота́ щёткой.",
+   "satz_de": "Wir bürsten den Kater mit der Bürste.",
+   "hinweis": "кота́ – Akkusativ, denn wen? щёткой – Instrumental, denn womit?"
+  },
+  {
+   "id": "perenoska",
+   "ru": "перено́ска",
+   "de": "die Transportbox",
+   "genus": "f",
+   "satz": "Кота́ несу́т в перено́ске.",
+   "satz_de": "Den Kater trägt man in der Box.",
+   "hinweis": "в перено́ске – Präpositiv, denn wo?"
+  },
+  {
+   "id": "lotok",
+   "ru": "лото́к",
+   "de": "das Katzenklo",
+   "genus": "m",
+   "satz": "Ко́шка хо́дит в лото́к.",
+   "satz_de": "Die Katze geht aufs Katzenklo.",
+   "hinweis": "в лото́к – Akkusativ, denn wohin? Das о fällt aus im Genitiv: лотка́."
+  },
+  {
+   "id": "lopatka",
+   "ru": "сово́к",
+   "de": "die kleine Schaufel",
+   "genus": "m",
+   "satz": "Возьми́ сово́к.",
+   "satz_de": "Nimm die Schaufel.",
+   "hinweis": "сово́к – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "prilavok",
+   "ru": "прила́вок",
+   "de": "die Theke",
+   "genus": "m",
+   "satz": "Продаве́ц стои́т за прила́вком.",
+   "satz_de": "Der Verkäufer steht hinter der Theke.",
+   "hinweis": "за прила́вком – Instrumental, denn за bei „wo?“."
+  },
+  {
+   "id": "banka",
+   "ru": "ба́нка для прию́та",
+   "de": "die Spendendose fürs Tierheim",
+   "genus": "f",
+   "satz": "Брось моне́ту в ба́нку!",
+   "satz_de": "Wirf eine Münze in die Dose!",
+   "hinweis": "в ба́нку – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "paket",
+   "ru": "паке́т",
+   "de": "die Tüte",
+   "genus": "m",
+   "satz": "Положи́те всё в паке́т.",
+   "satz_de": "Legen Sie alles in die Tüte.",
+   "hinweis": "в паке́т – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "kryuchki",
+   "ru": "крючки́",
+   "de": "die Haken",
+   "genus": "pl",
+   "satz": "Поводки́ вися́т на крючка́х.",
+   "satz_de": "Die Leinen hängen an den Haken.",
+   "hinweis": "на крючка́х – Präpositiv Mehrzahl, denn wo?"
+  },
+  {
+   "id": "kovrik",
+   "ru": "ко́врик",
+   "de": "die Fußmatte",
+   "genus": "m",
+   "satz": "Вы́трите но́ги о ко́врик.",
+   "satz_de": "Treten Sie sich die Füße ab.",
+   "hinweis": "о ко́врик – Akkusativ, denn о (an) bei Bewegung."
+  },
+  {
+   "id": "tsvetok",
+   "ru": "цвето́к",
+   "de": "die Zimmerpflanze",
+   "genus": "m",
+   "satz": "Цвето́к стои́т у окна́.",
+   "satz_de": "Die Pflanze steht am Fenster.",
+   "hinweis": "у окна́ – Genitiv, denn у verlangt ihn."
+  },
+  {
+   "id": "meshok",
+   "ru": "мешо́к се́на",
+   "de": "der Heusack",
+   "genus": "m",
+   "satz": "Здесь мешо́к се́на.",
+   "satz_de": "Hier ist ein Sack Heu.",
+   "hinweis": "мешо́к се́на – Genitiv, denn ein Sack wovon?"
+  },
+  {
+   "id": "prodavets",
+   "ru": "продаве́ц",
+   "de": "der Verkäufer",
+   "genus": "m",
+   "satz": "Продаве́ц даёт сове́т.",
+   "satz_de": "Der Verkäufer gibt Rat.",
+   "hinweis": "сове́т – Akkusativ, denn was? Männlich und unbelebt."
+  }
+ ],
+ "raum": {
+  "start": {
+   "x": 3.45,
+   "z": -0.75,
+   "dreh": 0.0,
+   "neig": -0.18
+  },
+  "orte": [
+   {
+    "x": 3.45,
+    "z": -0.75,
+    "dreh": 0.0,
+    "neig": -0.18,
+    "ru": "Весь магази́н",
+    "de": "ganzer Laden"
+   },
+   {
+    "x": 2.8,
+    "z": -2.7,
+    "dreh": 0.1,
+    "neig": -0.3,
+    "ru": "Зве́рьки",
+    "de": "Gehege"
+   },
+   {
+    "x": 5.6,
+    "z": -3.0,
+    "dreh": -0.25,
+    "neig": -0.3,
+    "ru": "Черепа́ха",
+    "de": "Terrarium"
+   },
+   {
+    "x": 4.7,
+    "z": -3.0,
+    "dreh": -1.3,
+    "neig": -0.1,
+    "ru": "Попуга́й",
+    "de": "Papagei"
+   },
+   {
+    "x": 2.2,
+    "z": -2.8,
+    "dreh": 1.5707963267948966,
+    "neig": -0.1,
+    "ru": "Корм",
+    "de": "Futterregal"
+   },
+   {
+    "x": 4.4,
+    "z": -1.8,
+    "dreh": -2.0207963267948967,
+    "neig": -0.2,
+    "ru": "Ко́шка и лежа́нка",
+    "de": "Katze und Körbchen"
+   },
+   {
+    "x": 1.6,
+    "z": -2.8,
+    "dreh": 3.141592653589793,
+    "neig": -0.15,
+    "ru": "Ка́сса и поводки́",
+    "de": "Kasse und Leinen"
+   }
+  ],
+  "figuren": {
+   "prodavets": {
+    "name": "Бори́с",
+    "stimme": "maennlich",
+    "haar": "#4a3524",
+    "oben": "#3f7a5a",
+    "hose": "#3a3f4a",
+    "x": 0.3,
+    "z": -0.38,
+    "ry": 2.4
+   },
+   "masha": {
+    "name": "Ма́ша",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a5a30",
+    "oben": "#d8a23f",
+    "hose": "#4f6f8f",
+    "gross": 0.78,
+    "x": 3.6,
+    "z": -2.0,
+    "ry": 3.141592653589793,
+    "weg": true
+   },
+   "papa": {
+    "name": "Андре́й",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#7d93ab",
+    "hose": "#3a3f4a",
+    "x": 4.2,
+    "z": -2.0,
+    "ry": 3.141592653589793,
+    "weg": true
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "popugay",
+   "ru": "Попуга́й всё зна́ет",
+   "de": "Der Papagei weiß alles",
+   "zeichen": "🦜",
+   "thema": "Was der Papagei nachspricht",
+   "szenen": [
+    {
+     "ru": "В зоомагази́не живёт попуга́й Ке́ша.",
+     "de": "Im Zoogeschäft wohnt der Papagei Kescha.",
+     "blick": "popugay",
+     "figuren": {
+      "masha": {
+       "x": 5.2,
+       "z": -3.0,
+       "ry": 1.6,
+       "weg": false
+      },
+      "papa": {
+       "x": 4.6,
+       "z": -2.4,
+       "ry": 1.0,
+       "weg": false
+      },
+      "prodavets": {
+       "x": 1.45,
+       "z": -0.55,
+       "ry": 3.141592653589793
+      }
+     }
+    },
+    {
+     "ru": "Он повторя́ет всё, что слы́шит.",
+     "de": "Er wiederholt alles, was er hört.",
+     "blick": "popugay"
+    },
+    {
+     "ru": "Приве́т! Приве́т!",
+     "de": "Hallo! Hallo!",
+     "wer": "masha",
+     "blick": "popugay"
+    },
+    {
+     "ru": "Ке́ша говори́т: «Приве́т, краса́вица!»",
+     "de": "Kescha sagt: „Hallo, Schöne!“",
+     "blick": "popugay"
+    },
+    {
+     "ru": "Ма́ша смеётся, а па́па красне́ет.",
+     "de": "Mascha lacht, und Papa wird rot.",
+     "blick": "kesha"
+    },
+    {
+     "ru": "Како́й до́брый попуга́й!",
+     "de": "Was für ein netter Papagei!",
+     "wer": "masha",
+     "ort": {
+      "x": 3.7,
+      "z": -3.25,
+      "auf": {
+       "x": 6.2,
+       "y": 1.35,
+       "z": -3.1
+      }
+     },
+     "figuren": {
+      "masha": {
+       "x": 5.3,
+       "z": -2.9,
+       "ry": -1.25,
+       "weg": false
+      },
+      "papa": {
+       "x": 5.55,
+       "z": -2.3,
+       "ry": -1.4,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Пото́м Ке́ша кричи́т: «Андре́й, плати́!»",
+     "de": "Dann ruft Kescha: „Andrej, bezahl!“",
+     "blick": "popugay",
+     "figuren": {
+      "masha": {
+       "x": 5.2,
+       "z": -3.0,
+       "ry": 1.6,
+       "weg": false
+      },
+      "papa": {
+       "x": 4.6,
+       "z": -2.4,
+       "ry": 1.0,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Отку́да он зна́ет моё и́мя?",
+     "de": "Woher kennt er meinen Namen?",
+     "wer": "papa",
+     "figuren": {
+      "papa": {
+       "x": 4.5,
+       "z": -2.6,
+       "ry": 0.7,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Ты сам сказа́л: «Андре́й».",
+     "de": "Du hast selbst „Andrej“ gesagt.",
+     "wer": "prodavets",
+     "figuren": {
+      "prodavets": {
+       "x": 4.4,
+       "z": -1.8,
+       "ry": 2.7
+      }
+     }
+    },
+    {
+     "ru": "А почему́ «плати́»?",
+     "de": "Und warum „bezahl“?",
+     "wer": "papa"
+    },
+    {
+     "ru": "Э́то он говори́т всем.",
+     "de": "Das sagt er zu allen.",
+     "wer": "prodavets"
+    },
+    {
+     "ru": "Ке́ша гро́мко смеётся: «Ха-ха-ха!»",
+     "de": "Kescha lacht laut: „Hahaha!“",
+     "blick": "popugay"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Где живёт Ке́ша?",
+     "de": "Wo wohnt Kescha?",
+     "richtig": {
+      "ru": "Он живёт в зоомагази́не.",
+      "de": "Er wohnt im Zoogeschäft."
+     },
+     "falsch": [
+      {
+       "ru": "Он живёт у Ма́ши.",
+       "de": "Er wohnt bei Mascha.",
+       "hinweis": "Mascha besucht ihn nur. Lies den ersten Satz."
+      },
+      {
+       "ru": "Он живёт в лесу́.",
+       "de": "Er wohnt im Wald.",
+       "hinweis": "Der erste Satz nennt den Ort."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лает Ке́ша?",
+     "de": "Was macht Kescha?",
+     "richtig": {
+      "ru": "Он повторя́ет всё, что слы́шит.",
+      "de": "Er wiederholt alles, was er hört."
+     },
+     "falsch": [
+      {
+       "ru": "Он всё вре́мя спит.",
+       "de": "Er schläft die ganze Zeit.",
+       "hinweis": "Er ruft und lacht. Lies den zweiten Satz."
+      },
+      {
+       "ru": "Он пло́хо слы́шит.",
+       "de": "Er hört schlecht.",
+       "hinweis": "Im Gegenteil: Er merkt sich die Wörter."
+      }
+     ]
+    },
+    {
+     "ru": "Отку́да Ке́ша зна́ет и́мя Андре́я?",
+     "de": "Woher kennt Kescha den Namen Andrejs?",
+     "richtig": {
+      "ru": "Андре́й сам сказа́л своё и́мя.",
+      "de": "Andrej hat seinen Namen selbst gesagt."
+     },
+     "falsch": [
+      {
+       "ru": "Ма́ша сказа́ла попуга́ю.",
+       "de": "Mascha hat es dem Papagei gesagt.",
+       "hinweis": "Der Verkäufer erklärt es: Wer hat das Wort gesagt?"
+      },
+      {
+       "ru": "Попуга́й прочита́л э́то на табли́чке.",
+       "de": "Der Papagei hat es auf dem Schild gelesen.",
+       "hinweis": "Papageien lesen nicht."
+      }
+     ]
+    },
+    {
+     "ru": "Что Ке́ша говори́т всем?",
+     "de": "Was sagt Kescha zu allen?",
+     "richtig": {
+      "ru": "Он всем говори́т «плати́».",
+      "de": "Er sagt allen „bezahl“."
+     },
+     "falsch": [
+      {
+       "ru": "Он всем говори́т «приве́т, краса́вица».",
+       "de": "Er sagt allen „Hallo, Schöne“.",
+       "hinweis": "Das sagt er zu Mascha. Der Verkäufer spricht vom Bezahlen."
+      },
+      {
+       "ru": "Он всем говори́т «споко́йной но́чи».",
+       "de": "Er sagt allen „gute Nacht“.",
+       "hinweis": "Davon ist nirgends die Rede."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    4,
+    7,
+    9
+   ]
+  },
+  {
+   "id": "korm",
+   "ru": "Корм для Ба́рсика",
+   "de": "Futter für Barsik",
+   "zeichen": "🐈",
+   "thema": "Was braucht der Kater? Мне ну́жно",
+   "szenen": [
+    {
+     "ru": "Ма́ша и па́па прихо́дят в зоомагази́н.",
+     "de": "Mascha und Papa kommen ins Zoogeschäft.",
+     "ort": {
+      "x": 2.3,
+      "z": -0.35,
+      "auf": {
+       "x": 3.3,
+       "y": 1.75,
+       "z": -3.0
+      }
+     },
+     "figuren": {
+      "masha": {
+       "x": 3.0,
+       "z": -2.0,
+       "ry": -0.35,
+       "weg": false
+      },
+      "papa": {
+       "x": 3.7,
+       "z": -2.0,
+       "ry": -0.45,
+       "weg": false
+      },
+      "prodavets": {
+       "x": 1.45,
+       "z": -0.55,
+       "ry": 3.141592653589793
+      }
+     }
+    },
+    {
+     "ru": "Нам ну́жен корм для кота́.",
+     "de": "Wir brauchen Futter für den Kater.",
+     "wer": "papa",
+     "ort": {
+      "x": 3.4,
+      "z": -1.25,
+      "auf": {
+       "x": 1.5,
+       "y": 1.2,
+       "z": -1.3
+      }
+     },
+     "figuren": {
+      "papa": {
+       "x": 1.95,
+       "z": -2.05,
+       "ry": -0.15,
+       "weg": false
+      },
+      "masha": {
+       "x": 1.1,
+       "z": -2.0,
+       "ry": 0.3,
+       "weg": false
+      },
+      "prodavets": {
+       "x": 1.45,
+       "z": -0.55,
+       "ry": 3.141592653589793
+      }
+     }
+    },
+    {
+     "ru": "Како́й у вас кот?",
+     "de": "Was für einen Kater haben Sie?",
+     "wer": "prodavets",
+     "ort": {
+      "x": 3.4,
+      "z": -1.25,
+      "auf": {
+       "x": 1.5,
+       "y": 1.2,
+       "z": -1.3
+      }
+     }
+    },
+    {
+     "ru": "Ры́жий и о́чень ле́нивый.",
+     "de": "Rot und sehr faul.",
+     "wer": "masha",
+     "ort": {
+      "x": 3.4,
+      "z": -1.25,
+      "auf": {
+       "x": 1.5,
+       "y": 1.2,
+       "z": -1.3
+      }
+     }
+    },
+    {
+     "ru": "Тогда́ вам ну́жен корм с ры́бой.",
+     "de": "Dann brauchen Sie Futter mit Fisch.",
+     "wer": "prodavets",
+     "ort": {
+      "x": 3.5,
+      "z": -2.45,
+      "auf": {
+       "x": 0.8,
+       "y": 1.1,
+       "z": -2.55
+      },
+      "zeige": [
+       0.22,
+       0.65,
+       -2.8,
+       0.39,
+       0.92,
+       -1.86
+      ]
+     },
+     "figuren": {
+      "prodavets": {
+       "x": 0.95,
+       "z": -3.45,
+       "ry": 1.1
+      },
+      "masha": {
+       "x": 1.1,
+       "z": -1.5,
+       "ry": 2.0,
+       "weg": false
+      },
+      "papa": {
+       "x": 1.75,
+       "z": -3.55,
+       "ry": 0.9,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "А ла́комства?",
+     "de": "Und Leckerlis?",
+     "wer": "masha",
+     "ort": {
+      "x": 3.5,
+      "z": -2.45,
+      "auf": {
+       "x": 0.8,
+       "y": 1.1,
+       "z": -2.55
+      },
+      "zeige": [
+       0.19,
+       1.19,
+       -2.77,
+       0.38,
+       1.41,
+       -1.87
+      ]
+     }
+    },
+    {
+     "ru": "Ла́комства — то́лько немно́го.",
+     "de": "Leckerlis nur ein wenig.",
+     "wer": "prodavets",
+     "ort": {
+      "x": 3.5,
+      "z": -2.45,
+      "auf": {
+       "x": 0.8,
+       "y": 1.1,
+       "z": -2.55
+      },
+      "zeige": [
+       0.19,
+       1.19,
+       -2.77,
+       0.38,
+       1.41,
+       -1.87
+      ]
+     }
+    },
+    {
+     "ru": "Ма́ша кладёт в корзи́ну пять ба́нок.",
+     "de": "Mascha legt fünf Dosen in den Korb.",
+     "ort": {
+      "x": 3.5,
+      "z": -2.45,
+      "auf": {
+       "x": 0.8,
+       "y": 1.1,
+       "z": -2.55
+      },
+      "zeige": [
+       0.22,
+       0.65,
+       -2.8,
+       0.39,
+       0.92,
+       -1.86
+      ]
+     }
+    },
+    {
+     "ru": "Па́па смо́трит на це́нник.",
+     "de": "Papa schaut auf das Preisschild.",
+     "ort": {
+      "x": 3.5,
+      "z": -2.45,
+      "auf": {
+       "x": 0.8,
+       "y": 1.1,
+       "z": -2.55
+      }
+     },
+     "figuren": {
+      "papa": {
+       "x": 1.15,
+       "z": -3.0,
+       "ry": -1.9,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Пять? Э́то же на це́лую неде́лю!",
+     "de": "Fünf? Das reicht ja eine ganze Woche!",
+     "wer": "papa",
+     "ort": {
+      "x": 3.5,
+      "z": -2.45,
+      "auf": {
+       "x": 0.8,
+       "y": 1.1,
+       "z": -2.55
+      }
+     },
+     "figuren": {
+      "papa": {
+       "x": 1.6,
+       "z": -3.2,
+       "ry": 0.9,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Для Ба́рсика — три дня!",
+     "de": "Für Barsik drei Tage!",
+     "wer": "masha",
+     "ort": {
+      "x": 3.5,
+      "z": -2.45,
+      "auf": {
+       "x": 0.8,
+       "y": 1.1,
+       "z": -2.55
+      }
+     }
+    },
+    {
+     "ru": "Они́ беру́т де́сять ба́нок и пла́тят в ка́ссе.",
+     "de": "Sie nehmen zehn Dosen und zahlen an der Kasse.",
+     "ort": {
+      "x": 3.4,
+      "z": -1.25,
+      "auf": {
+       "x": 1.5,
+       "y": 1.2,
+       "z": -1.3
+      }
+     },
+     "figuren": {
+      "papa": {
+       "x": 1.95,
+       "z": -2.05,
+       "ry": -0.15,
+       "weg": false
+      },
+      "masha": {
+       "x": 1.1,
+       "z": -2.0,
+       "ry": 0.3,
+       "weg": false
+      },
+      "prodavets": {
+       "x": 1.45,
+       "z": -0.55,
+       "ry": 3.141592653589793
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кому́ ну́жен корм?",
+     "de": "Für wen ist das Futter?",
+     "richtig": {
+      "ru": "Корм ну́жен коту́.",
+      "de": "Das Futter ist für den Kater."
+     },
+     "falsch": [
+      {
+       "ru": "Корм ну́жен соба́ке.",
+       "de": "Das Futter ist für den Hund.",
+       "hinweis": "Vom Hund ist nicht die Rede. Denk an den zweiten Satz."
+      },
+      {
+       "ru": "Корм ну́жен хомяку́.",
+       "de": "Das Futter ist für den Hamster.",
+       "hinweis": "Der Name im Titel gehört zu einem anderen Tier."
+      }
+     ]
+    },
+    {
+     "ru": "Како́й кот у Ма́ши?",
+     "de": "Was für einen Kater hat Mascha?",
+     "richtig": {
+      "ru": "Он ры́жий и ле́нивый.",
+      "de": "Er ist rot und faul."
+     },
+     "falsch": [
+      {
+       "ru": "Он чёрный и бы́стрый.",
+       "de": "Er ist schwarz und schnell.",
+       "hinweis": "Lies, was Mascha antwortet."
+      },
+      {
+       "ru": "Он бе́лый и ма́ленький.",
+       "de": "Er ist weiß und klein.",
+       "hinweis": "Mascha nennt eine andere Farbe."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько ба́нок они́ в конце́ беру́т?",
+     "de": "Wie viele Dosen nehmen sie am Ende?",
+     "richtig": {
+      "ru": "Они́ беру́т де́сять ба́нок.",
+      "de": "Sie nehmen zehn Dosen."
+     },
+     "falsch": [
+      {
+       "ru": "Они́ беру́т пять ба́нок.",
+       "de": "Sie nehmen fünf Dosen.",
+       "hinweis": "Fünf legt Mascha zuerst hinein. Am Ende werden es mehr."
+      },
+      {
+       "ru": "Они́ беру́т три ба́нки.",
+       "de": "Sie nehmen drei Dosen.",
+       "hinweis": "Drei ist die Zahl der Tage, nicht der Dosen."
+      }
+     ]
+    },
+    {
+     "ru": "Ско́лько ла́комств мо́жно дава́ть?",
+     "de": "Wie viele Leckerlis darf man geben?",
+     "richtig": {
+      "ru": "То́лько немно́го.",
+      "de": "Nur ein wenig."
+     },
+     "falsch": [
+      {
+       "ru": "Мно́го.",
+       "de": "Viele.",
+       "hinweis": "Der Verkäufer sagt das Gegenteil."
+      },
+      {
+       "ru": "Нельзя́ совсе́м.",
+       "de": "Überhaupt nicht.",
+       "hinweis": "Erlaubt ist etwas, nur wenig."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    5,
+    8,
+    10,
+    12
+   ]
+  },
+  {
+   "id": "hochet",
+   "ru": "Хочу́ хомяка́!",
+   "de": "Ich will einen Hamster!",
+   "zeichen": "🐹",
+   "thema": "Ein Tier will gut überlegt sein",
+   "szenen": [
+    {
+     "ru": "Ма́ша смо́трит на хомяка́.",
+     "de": "Mascha schaut den Hamster an.",
+     "ort": {
+      "x": 1.5,
+      "z": -1.85,
+      "auf": {
+       "x": 1.45,
+       "y": 1.05,
+       "z": -4.2
+      },
+      "zeige": [
+       0.86,
+       0.87,
+       -4.56,
+       1.05,
+       1.06,
+       -4.38
+      ]
+     },
+     "figuren": {
+      "masha": {
+       "x": 0.6,
+       "z": -3.75,
+       "ry": 0.9,
+       "weg": false
+      },
+      "papa": {
+       "x": 1.9,
+       "z": -3.75,
+       "ry": -0.4,
+       "weg": false
+      },
+      "prodavets": {
+       "x": 1.45,
+       "z": -0.55,
+       "ry": 3.141592653589793
+      }
+     }
+    },
+    {
+     "ru": "Па́па, я хочу́ хомяка́! Сейча́с!",
+     "de": "Papa, ich will einen Hamster! Sofort!",
+     "wer": "masha",
+     "ort": {
+      "x": 1.5,
+      "z": -1.85,
+      "auf": {
+       "x": 1.45,
+       "y": 1.05,
+       "z": -4.2
+      }
+     }
+    },
+    {
+     "ru": "Сейча́с? А кто бу́дет его́ корми́ть?",
+     "de": "Sofort? Und wer füttert ihn?",
+     "wer": "papa",
+     "ort": {
+      "x": 1.5,
+      "z": -1.85,
+      "auf": {
+       "x": 1.45,
+       "y": 1.05,
+       "z": -4.2
+      }
+     }
+    },
+    {
+     "ru": "Я! Ка́ждый день!",
+     "de": "Ich! Jeden Tag!",
+     "wer": "masha",
+     "ort": {
+      "x": 1.5,
+      "z": -1.85,
+      "auf": {
+       "x": 1.45,
+       "y": 1.05,
+       "z": -4.2
+      }
+     }
+    },
+    {
+     "ru": "Продаве́ц спра́шивает: «А кле́тка у вас есть?»",
+     "de": "Der Verkäufer fragt: „Haben Sie denn einen Käfig?“",
+     "ort": {
+      "x": 1.5,
+      "z": -1.85,
+      "auf": {
+       "x": 1.45,
+       "y": 1.05,
+       "z": -4.2
+      },
+      "zeige": [
+       0.45,
+       0.77,
+       -4.85,
+       1.55,
+       1.33,
+       -4.3
+      ]
+     },
+     "figuren": {
+      "prodavets": {
+       "x": 2.55,
+       "z": -3.4,
+       "ry": -0.45
+      }
+     }
+    },
+    {
+     "ru": "Нет, и се́на то́же нет.",
+     "de": "Nein, und Heu auch nicht.",
+     "wer": "papa",
+     "ort": {
+      "x": 1.5,
+      "z": -1.85,
+      "auf": {
+       "x": 1.45,
+       "y": 1.05,
+       "z": -4.2
+      }
+     }
+    },
+    {
+     "ru": "Тогда́ не покупа́йте его́ сего́дня.",
+     "de": "Dann kaufen Sie ihn heute nicht.",
+     "wer": "prodavets",
+     "ort": {
+      "x": 1.5,
+      "z": -1.85,
+      "auf": {
+       "x": 1.45,
+       "y": 1.05,
+       "z": -4.2
+      }
+     }
+    },
+    {
+     "ru": "Снача́ла кле́тка, корм и до́мик.",
+     "de": "Zuerst Käfig, Futter und Häuschen.",
+     "wer": "prodavets",
+     "ort": {
+      "x": 1.5,
+      "z": -1.85,
+      "auf": {
+       "x": 1.45,
+       "y": 1.05,
+       "z": -4.2
+      },
+      "zeige": [
+       1.14,
+       0.87,
+       -4.78,
+       1.44,
+       1.14,
+       -4.56
+      ]
+     }
+    },
+    {
+     "ru": "И по́мните: хомя́к спит днём.",
+     "de": "Und denken Sie daran: Der Hamster schläft am Tag.",
+     "wer": "prodavets",
+     "ort": {
+      "x": 1.5,
+      "z": -1.85,
+      "auf": {
+       "x": 1.45,
+       "y": 1.05,
+       "z": -4.2
+      },
+      "zeige": [
+       0.86,
+       0.87,
+       -4.56,
+       1.05,
+       1.06,
+       -4.38
+      ]
+     }
+    },
+    {
+     "ru": "Ма́ша ду́мает до́лго.",
+     "de": "Mascha denkt lange nach.",
+     "ort": {
+      "x": 1.75,
+      "z": -1.95,
+      "auf": {
+       "x": 1.75,
+       "y": 1.15,
+       "z": -3.7
+      }
+     },
+     "figuren": {
+      "masha": {
+       "x": 1.3,
+       "z": -3.4,
+       "ry": 0.15,
+       "weg": false
+      },
+      "papa": {
+       "x": 2.15,
+       "z": -3.65,
+       "ry": -0.3,
+       "weg": false
+      },
+      "prodavets": {
+       "x": 2.95,
+       "z": -3.8,
+       "ry": -0.6
+      }
+     }
+    },
+    {
+     "ru": "Я подожду́ неде́лю и всё пригото́влю.",
+     "de": "Ich warte eine Woche und bereite alles vor.",
+     "wer": "masha",
+     "ort": {
+      "x": 1.75,
+      "z": -1.95,
+      "auf": {
+       "x": 1.75,
+       "y": 1.15,
+       "z": -3.7
+      }
+     }
+    },
+    {
+     "ru": "Молоде́ц, — говори́т па́па. — Так и на́до.",
+     "de": "„Gut so“, sagt Papa. „So macht man das.“",
+     "ort": {
+      "x": 1.75,
+      "z": -1.95,
+      "auf": {
+       "x": 1.75,
+       "y": 1.15,
+       "z": -3.7
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Чего́ хо́чет Ма́ша?",
+     "de": "Was will Mascha?",
+     "richtig": {
+      "ru": "Она́ хо́чет хомяка́.",
+      "de": "Sie will einen Hamster."
+     },
+     "falsch": [
+      {
+       "ru": "Она́ хо́чет попуга́я.",
+       "de": "Sie will einen Papagei.",
+       "hinweis": "Der Papagei kommt nicht vor. Lies den ersten Satz."
+      },
+      {
+       "ru": "Она́ хо́чет соба́ку.",
+       "de": "Sie will einen Hund.",
+       "hinweis": "Kein Hund in dieser Geschichte."
+      }
+     ]
+    },
+    {
+     "ru": "Чего́ нет у па́пы и Ма́ши?",
+     "de": "Was haben Papa und Mascha nicht?",
+     "richtig": {
+      "ru": "У них нет кле́тки и се́на.",
+      "de": "Sie haben keinen Käfig und kein Heu."
+     },
+     "falsch": [
+      {
+       "ru": "У них нет де́нег.",
+       "de": "Sie haben kein Geld.",
+       "hinweis": "Geld spielt hier keine Rolle."
+      },
+      {
+       "ru": "У них нет ми́ски и воды́.",
+       "de": "Sie haben keinen Napf und kein Wasser.",
+       "hinweis": "Der Verkäufer fragt nach etwas anderem."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ спит хомя́к?",
+     "de": "Wann schläft der Hamster?",
+     "richtig": {
+      "ru": "Он спит днём.",
+      "de": "Er schläft am Tag."
+     },
+     "falsch": [
+      {
+       "ru": "Он спит но́чью.",
+       "de": "Er schläft nachts.",
+       "hinweis": "Nachts ist der Hamster wach. Lies den neunten Satz."
+      },
+      {
+       "ru": "Он никогда́ не спит.",
+       "de": "Er schläft nie.",
+       "hinweis": "Jedes Tier schläft."
+      }
+     ]
+    },
+    {
+     "ru": "Что реша́ет Ма́ша?",
+     "de": "Was beschließt Mascha?",
+     "richtig": {
+      "ru": "Она́ подождёт неде́лю.",
+      "de": "Sie wartet eine Woche."
+     },
+     "falsch": [
+      {
+       "ru": "Она́ ку́пит хомяка́ сего́дня.",
+       "de": "Sie kauft den Hamster heute.",
+       "hinweis": "Der Verkäufer rät ab, und sie hört auf ihn."
+      },
+      {
+       "ru": "Она́ ку́пит черепа́ху.",
+       "de": "Sie kauft eine Schildkröte.",
+       "hinweis": "Von der Schildkröte sagt sie nichts."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    3,
+    6,
+    8,
+    11
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-homyak": {
+    "ru": "хомя́к",
+    "de": "der Hamster"
+   },
+   "ziel-u-svinka": {
+    "ru": "морска́я сви́нка",
+    "de": "das Meerschweinchen"
+   },
+   "ziel-u-krolik": {
+    "ru": "кро́лик",
+    "de": "das Kaninchen"
+   },
+   "ziel-u-popugay": {
+    "ru": "попуга́й",
+    "de": "der Papagei"
+   },
+   "ziel-u-cherepakha": {
+    "ru": "черепа́ха",
+    "de": "die Schildkröte"
+   },
+   "ziel-u-terrarium": {
+    "ru": "терра́риум",
+    "de": "das Terrarium"
+   },
+   "ziel-u-korm": {
+    "ru": "корм",
+    "de": "das Futter"
+   },
+   "ziel-u-miska": {
+    "ru": "ми́ска",
+    "de": "der Napf"
+   },
+   "ziel-u-povodok": {
+    "ru": "поводо́к",
+    "de": "die Leine"
+   },
+   "ziel-u-osheynik": {
+    "ru": "оше́йник",
+    "de": "das Halsband"
+   },
+   "ziel-u-lezhanka": {
+    "ru": "лежа́нка",
+    "de": "das Körbchen (Schlafplatz)"
+   },
+   "ziel-u-kogtetochka": {
+    "ru": "когтето́чка",
+    "de": "der Kratzbaum"
+   },
+   "ziel-u-myach": {
+    "ru": "мяч",
+    "de": "der Ball"
+   },
+   "ziel-u-koleso": {
+    "ru": "колесо́",
+    "de": "das Laufrad"
+   },
+   "ziel-u-seno": {
+    "ru": "се́но",
+    "de": "das Heu"
+   },
+   "ziel-u-kassa": {
+    "ru": "ка́сса",
+    "de": "die Kasse"
+   },
+   "ziel-u-lyustra": {
+    "ru": "ла́мпа на потолке́",
+    "de": "die Deckenlampe"
+   },
+   "ziel-u-poilka": {
+    "ru": "пои́лка",
+    "de": "die Trinkflasche"
+   },
+   "ziel-u-lampa": {
+    "ru": "ла́мпа",
+    "de": "die Wärmelampe"
+   },
+   "ziel-u-zherdochka": {
+    "ru": "жёрдочка",
+    "de": "die Sitzstange"
+   },
+   "ziel-u-myshka": {
+    "ru": "игру́шечная мышь",
+    "de": "die Spielmaus"
+   },
+   "ziel-u-koshka": {
+    "ru": "ко́шка",
+    "de": "die Katze"
+   },
+   "ziel-u-banka": {
+    "ru": "ба́нка для прию́та",
+    "de": "die Spendendose fürs Tierheim"
+   }
+  },
+  "zadaniya": {
+   "titel": "Im Laden helfen",
+   "text": "Der Verkäufer Boris braucht Hilfe. Hör zu und tippe das richtige Ding oder Tier an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "zoomagazin01",
+     "ru": "Покажи́, где хомя́к!",
+     "de": "Zeig, wo der Hamster ist!",
+     "ziel": "ziel-u-homyak",
+     "hinweis": "Er sitzt im Käfig links.",
+     "falsch": {
+      "ziel-u-svinka": "Das ist ein Meerschweinchen. Der Hamster ist kleiner.",
+      "ziel-u-krolik": "Das ist ein Kaninchen mit langen Ohren."
+     },
+     "danach": {
+      "ru": "Вот он! Тс-с, он спит.",
+      "de": "Da ist er! Pst, er schläft."
+     }
+    },
+    {
+     "id": "zoomagazin02",
+     "ru": "Дай сви́нке се́на.",
+     "de": "Gib dem Meerschweinchen Heu.",
+     "ziel": "ziel-u-seno",
+     "hinweis": "сви́нке – Dativ, denn wem? Heu ist gelb.",
+     "falsch": {
+      "ziel-u-korm": "Das ist Futter in der Tüte. се́но ist Heu."
+     },
+     "danach": {
+      "ru": "Спаси́бо! Хрум-хрум.",
+      "de": "Danke! Knusper."
+     }
+    },
+    {
+     "id": "zoomagazin03",
+     "ru": "Нале́й воды́ в пои́лку.",
+     "de": "Füll Wasser in die Trinkflasche.",
+     "ziel": "ziel-u-poilka",
+     "hinweis": "Sie hängt am Hamsterkäfig.",
+     "falsch": {
+      "ziel-u-miska": "Das ist der Napf. пои́лка ist die Flasche."
+     },
+     "danach": {
+      "ru": "Тепе́рь есть вода́.",
+      "de": "Jetzt ist Wasser da."
+     }
+    },
+    {
+     "id": "zoomagazin04",
+     "ru": "Накорми́ черепа́ху.",
+     "de": "Füttere die Schildkröte.",
+     "ziel": "ziel-u-cherepakha",
+     "hinweis": "черепа́ху – Akkusativ, denn wen? Sie sitzt im Terrarium.",
+     "falsch": {
+      "ziel-u-terrarium": "Das ist das Terrarium. Gesucht ist das Tier selbst."
+     },
+     "danach": {
+      "ru": "Она́ ест сала́т.",
+      "de": "Sie frisst Salat."
+     }
+    },
+    {
+     "id": "zoomagazin05",
+     "ru": "Включи́ ла́мпу в терра́риуме.",
+     "de": "Schalte die Lampe im Terrarium ein.",
+     "ziel": "ziel-u-lampa",
+     "hinweis": "Sie steht oben am Terrarium.",
+     "falsch": {
+      "ziel-u-lyustra": "Das ist die Deckenlampe. Die Wärmelampe steht am Terrarium."
+     },
+     "danach": {
+      "ru": "Тепе́рь ей тепло́.",
+      "de": "Jetzt ist ihr warm."
+     }
+    },
+    {
+     "id": "zoomagazin06",
+     "ru": "Где попуга́й Ке́ша?",
+     "de": "Wo ist der Papagei Kescha?",
+     "ziel": "ziel-u-popugay",
+     "hinweis": "Er sitzt auf der Stange rechts.",
+     "falsch": {
+      "ziel-u-zherdochka": "Das ist die Stange. Gesucht ist der Vogel."
+     },
+     "danach": {
+      "ru": "Приве́т, краса́вица!",
+      "de": "Hallo, Schöne!"
+     }
+    },
+    {
+     "id": "zoomagazin07",
+     "ru": "Возьми́ поводо́к.",
+     "de": "Nimm die Leine.",
+     "ziel": "ziel-u-povodok",
+     "hinweis": "Sie hängt an den Haken an der Südwand.",
+     "falsch": {
+      "ziel-u-osheynik": "Das ist das Halsband. Die Leine ist lang."
+     },
+     "danach": {
+      "ru": "Тепе́рь мо́жно гуля́ть.",
+      "de": "Jetzt kann man spazieren gehen."
+     }
+    },
+    {
+     "id": "zoomagazin08",
+     "ru": "Приме́рь оше́йник.",
+     "de": "Probier das Halsband an.",
+     "ziel": "ziel-u-osheynik",
+     "hinweis": "Rund, neben den Leinen.",
+     "falsch": {
+      "ziel-u-povodok": "Das ist die Leine."
+     },
+     "danach": {
+      "ru": "Краси́вый!",
+      "de": "Schön!"
+     }
+    },
+    {
+     "id": "zoomagazin09",
+     "ru": "Положи́ мяч в корзи́ну.",
+     "de": "Leg den Ball in den Korb.",
+     "ziel": "ziel-u-myach",
+     "hinweis": "Die bunten Bälle im Korb unten im Regal.",
+     "falsch": {
+      "ziel-u-koleso": "Das ist das Laufrad für den Hamster."
+     },
+     "danach": {
+      "ru": "Ура́!",
+      "de": "Hurra!"
+     }
+    },
+    {
+     "id": "zoomagazin10",
+     "ru": "Дай ко́шке лежа́нку.",
+     "de": "Gib der Katze das Körbchen.",
+     "ziel": "ziel-u-lezhanka",
+     "hinweis": "Der runde Korb mit Kissen.",
+     "falsch": {
+      "ziel-u-kogtetochka": "Das ist der Kratzbaum."
+     },
+     "danach": {
+      "ru": "Му́ся дово́льна.",
+      "de": "Musja ist zufrieden."
+     }
+    },
+    {
+     "id": "zoomagazin11",
+     "ru": "Где Му́ся? Покажи́ ко́шку.",
+     "de": "Wo ist Musja? Zeig die Katze.",
+     "ziel": "ziel-u-koshka",
+     "hinweis": "Sie liegt oben auf dem Kratzbaum.",
+     "falsch": {
+      "ziel-u-myshka": "Das ist die Spielmaus."
+     },
+     "danach": {
+      "ru": "Мур-р-р…",
+      "de": "Schnurr …"
+     }
+    },
+    {
+     "id": "zoomagazin12",
+     "ru": "Положи́ моне́ту в ба́нку.",
+     "de": "Leg eine Münze in die Dose.",
+     "ziel": "ziel-u-banka",
+     "hinweis": "Auf der Theke, für das Tierheim.",
+     "falsch": {
+      "ziel-u-kassa": "Die Spende kommt in die Dose, nicht in die Kasse."
+     },
+     "danach": {
+      "ru": "Спаси́бо за прию́т!",
+      "de": "Danke für das Tierheim!"
+     }
+    },
+    {
+     "id": "zoomagazin13",
+     "ru": "Заплати́ в ка́ссе.",
+     "de": "Bezahl an der Kasse.",
+     "ziel": "ziel-u-kassa",
+     "hinweis": "Der Computer auf der Theke.",
+     "falsch": {
+      "ziel-u-banka": "Das ist die Spendendose. Bezahlt wird an der Kasse."
+     },
+     "danach": {
+      "ru": "Спаси́бо за поку́пку!",
+      "de": "Danke für den Einkauf!"
+     }
+    },
+    {
+     "id": "zoomagazin14",
+     "ru": "Покажи́ когтето́чку.",
+     "de": "Zeig den Kratzbaum.",
+     "ziel": "ziel-u-kogtetochka",
+     "hinweis": "Rechts, mit Stämmen aus Seil.",
+     "falsch": {
+      "ziel-u-lezhanka": "Das ist der Schlafplatz."
+     },
+     "danach": {
+      "ru": "Му́ся её лю́бит.",
+      "de": "Musja liebt ihn."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "kogo",
+   "titel": "Wen kaufen wir?",
+   "zeichen": "🐹",
+   "art": "luecke",
+   "regel": "<p><b>Wen kaufe ich?</b> Bei männlichen Lebewesen und bei Lebewesen in der Mehrzahl ist der Akkusativ wie der <b>Genitiv</b>; weibliche auf -а bekommen <b>-у</b>.</p><table><tr><th>Grundform</th><th>Akkusativ</th></tr><tr><td>хомя́к</td><td><b>хомяка́</b></td></tr><tr><td>кро́лик</td><td><b>кро́лика</b></td></tr><tr><td>попуга́й</td><td><b>попуга́я</b></td></tr><tr><td>черепа́ха</td><td><b>черепа́ху</b></td></tr><tr><td>ры́бка</td><td><b>ры́бку</b></td></tr></table>",
+   "runde": 7,
+   "aufgaben": [
+    {
+     "text": "Я куплю́ …",
+     "de": "Ich kaufe einen Hamster.",
+     "richtig": {
+      "text": "хомяка́",
+      "erkl": "Wen? Akkusativ, belebt: хомя́к → хомяка́.",
+      "de": "Ich kaufe einen Hamster."
+     },
+     "falsch": [
+      {
+       "text": "хомя́к",
+       "de": "der Hamster (Grundform)",
+       "hinweis": "Nach куплю́ steht der Akkusativ, bei Tieren wie der Genitiv."
+      },
+      {
+       "text": "хомяко́м",
+       "de": "mit dem Hamster",
+       "hinweis": "Das ist der Instrumental. Gefragt ist „wen?“"
+      }
+     ],
+     "blick": "homyak"
+    },
+    {
+     "text": "Ма́ша ви́дит …",
+     "de": "Mascha sieht das Kaninchen.",
+     "richtig": {
+      "text": "кро́лика",
+      "erkl": "Wen sieht sie? Akkusativ, belebt: -а.",
+      "de": "Mascha sieht das Kaninchen."
+     },
+     "falsch": [
+      {
+       "text": "кро́лик",
+       "de": "das Kaninchen (Grundform)",
+       "hinweis": "Lebewesen ändern sich im Akkusativ."
+      },
+      {
+       "text": "кро́лику",
+       "de": "dem Kaninchen",
+       "hinweis": "Das ist der Dativ (wem?). Gefragt ist wen?"
+      }
+     ],
+     "blick": "krolik"
+    },
+    {
+     "text": "Мы покупа́ем …",
+     "de": "Wir kaufen eine Schildkröte.",
+     "richtig": {
+      "text": "черепа́ху",
+      "erkl": "Weiblich: -а → -у.",
+      "de": "Wir kaufen eine Schildkröte."
+     },
+     "falsch": [
+      {
+       "text": "черепа́ха",
+       "de": "die Schildkröte (Grundform)",
+       "hinweis": "Nach покупа́ть steht der Akkusativ."
+      },
+      {
+       "text": "черепа́хи",
+       "de": "der Schildkröte",
+       "hinweis": "Das ist der Genitiv."
+      }
+     ],
+     "blick": "cherepakha"
+    },
+    {
+     "text": "Па́па хо́чет …",
+     "de": "Papa will einen Papagei.",
+     "richtig": {
+      "text": "попуга́я",
+      "erkl": "Wen will er? Akkusativ, denn das Tier lebt: попуга́й → попуга́я.",
+      "de": "Papa will einen Papagei."
+     },
+     "falsch": [
+      {
+       "text": "попуга́й",
+       "de": "der Papagei (Grundform)",
+       "hinweis": "Bei Tieren ändert sich die Form."
+      },
+      {
+       "text": "попуга́ю",
+       "de": "dem Papagei",
+       "hinweis": "Das ist der Dativ."
+      }
+     ],
+     "blick": "popugay"
+    },
+    {
+     "text": "Ко́ля хо́чет …",
+     "de": "Kolja will ein Fischlein.",
+     "richtig": {
+      "text": "ры́бку",
+      "erkl": "Weiblich: ры́бка → ры́бку.",
+      "de": "Kolja will ein Fischlein."
+     },
+     "falsch": [
+      {
+       "text": "ры́бка",
+       "de": "das Fischlein (Grundform)",
+       "hinweis": "Nach хоте́ть steht der Akkusativ."
+      },
+      {
+       "text": "ры́бкой",
+       "de": "mit dem Fischlein",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ]
+    },
+    {
+     "text": "Я ви́жу двух …",
+     "de": "Ich sehe zwei Meerschweinchen.",
+     "richtig": {
+      "text": "морски́х сви́нок",
+      "erkl": "Lebewesen in der Mehrzahl: Akkusativ wie Genitiv.",
+      "de": "Ich sehe zwei Meerschweinchen."
+     },
+     "falsch": [
+      {
+       "text": "морски́е сви́нки",
+       "de": "die Meerschweinchen (Grundform)",
+       "hinweis": "Bei Lebewesen in der Mehrzahl gilt der Genitiv."
+      },
+      {
+       "text": "морски́м сви́нкам",
+       "de": "den Meerschweinchen",
+       "hinweis": "Das ist der Dativ."
+      }
+     ],
+     "blick": "svinka"
+    },
+    {
+     "text": "Ма́ша гла́дит …",
+     "de": "Mascha streichelt die Katze.",
+     "richtig": {
+      "text": "ко́шку",
+      "erkl": "Weiblich: ко́шка → ко́шку.",
+      "de": "Mascha streichelt die Katze."
+     },
+     "falsch": [
+      {
+       "text": "ко́шка",
+       "de": "die Katze (Grundform)",
+       "hinweis": "Nach гла́дить steht der Akkusativ."
+      },
+      {
+       "text": "ко́шке",
+       "de": "der Katze",
+       "hinweis": "Das ist der Dativ."
+      }
+     ],
+     "blick": "koshka"
+    }
+   ]
+  },
+  {
+   "id": "chem",
+   "titel": "Füttern und haben",
+   "zeichen": "🥕",
+   "art": "luecke",
+   "regel": "<p><b>Корми́ть кого́? чем?</b> Das Tier steht im Akkusativ, das Futter im <b>Instrumental</b>: <b>Мы ко́рмим кро́лика се́ном</b>.</p><p><b>У меня́ есть / нет:</b> nach <b>есть</b> der Nominativ, nach <b>нет</b> der Genitiv.</p>",
+   "runde": 7,
+   "aufgaben": [
+    {
+     "text": "Мы ко́рмим кро́лика …",
+     "de": "Wir füttern das Kaninchen mit Heu.",
+     "richtig": {
+      "text": "се́ном",
+      "erkl": "Womit? Instrumental: се́но → се́ном.",
+      "de": "Wir füttern das Kaninchen mit Heu."
+     },
+     "falsch": [
+      {
+       "text": "се́но",
+       "de": "das Heu (Grundform)",
+       "hinweis": "Das Futter steht im Instrumental."
+      },
+      {
+       "text": "се́на",
+       "de": "von Heu",
+       "hinweis": "Das ist der Genitiv."
+      }
+     ],
+     "blick": "seno"
+    },
+    {
+     "text": "Ко́шку ко́рмят …",
+     "de": "Die Katze füttert man mit Fisch.",
+     "richtig": {
+      "text": "ры́бой",
+      "erkl": "Womit? ры́ба → ры́бой.",
+      "de": "Die Katze füttert man mit Fisch."
+     },
+     "falsch": [
+      {
+       "text": "ры́ба",
+       "de": "der Fisch",
+       "hinweis": "Gefragt ist womit?"
+      },
+      {
+       "text": "ры́бу",
+       "de": "den Fisch",
+       "hinweis": "Das ist der Akkusativ."
+      }
+     ],
+     "blick": "konservy"
+    },
+    {
+     "text": "Черепа́ху ко́рмят …",
+     "de": "Die Schildkröte füttert man mit Salat.",
+     "richtig": {
+      "text": "сала́том",
+      "erkl": "сала́т → сала́том (Instrumental).",
+      "de": "Die Schildkröte füttert man mit Salat."
+     },
+     "falsch": [
+      {
+       "text": "сала́т",
+       "de": "der Salat",
+       "hinweis": "Das Futter steht im Instrumental."
+      },
+      {
+       "text": "сала́та",
+       "de": "vom Salat",
+       "hinweis": "Genitiv. Gefragt ist womit?"
+      }
+     ],
+     "blick": "cherepakha"
+    },
+    {
+     "text": "У нас нет …",
+     "de": "Wir haben keinen Käfig.",
+     "richtig": {
+      "text": "кле́тки",
+      "erkl": "Nach нет steht der Genitiv: кле́тка → кле́тки.",
+      "de": "Wir haben keinen Käfig."
+     },
+     "falsch": [
+      {
+       "text": "кле́тка",
+       "de": "der Käfig (Grundform)",
+       "hinweis": "Nach нет steht der Genitiv."
+      },
+      {
+       "text": "кле́тку",
+       "de": "den Käfig",
+       "hinweis": "Das ist der Akkusativ. Nach нет steht der Genitiv."
+      }
+     ],
+     "blick": "kletka"
+    },
+    {
+     "text": "У меня́ есть …",
+     "de": "Ich habe eine Katze.",
+     "richtig": {
+      "text": "ко́шка",
+      "erkl": "Nach есть der Nominativ.",
+      "de": "Ich habe eine Katze."
+     },
+     "falsch": [
+      {
+       "text": "ко́шкой",
+       "de": "mit der Katze",
+       "hinweis": "Das ist der Instrumental. Nach есть steht die Grundform."
+      },
+      {
+       "text": "ко́шку",
+       "de": "die Katze (Akkusativ)",
+       "hinweis": "Im Russischen sagt man „bei mir ist die Katze“: Nominativ."
+      }
+     ],
+     "blick": "koshka"
+    },
+    {
+     "text": "У Ба́рсика нет …",
+     "de": "Barsik hat keinen Napf.",
+     "richtig": {
+      "text": "ми́ски",
+      "erkl": "нет + Genitiv: ми́ска → ми́ски.",
+      "de": "Barsik hat keinen Napf."
+     },
+     "falsch": [
+      {
+       "text": "ми́ска",
+       "de": "der Napf",
+       "hinweis": "Nach нет steht der Genitiv."
+      },
+      {
+       "text": "ми́ску",
+       "de": "den Napf",
+       "hinweis": "Nach нет steht der Genitiv."
+      }
+     ],
+     "blick": "miska"
+    },
+    {
+     "text": "Корм … кота́.",
+     "de": "Futter für den Kater.",
+     "richtig": {
+      "text": "для",
+      "erkl": "для + Genitiv = für.",
+      "de": "Futter für den Kater."
+     },
+     "falsch": [
+      {
+       "text": "на",
+       "de": "auf/an",
+       "hinweis": "Futter für jemanden: для."
+      },
+      {
+       "text": "без",
+       "de": "ohne",
+       "hinweis": "без heißt ohne, hier ist gemeint: für."
+      }
+     ],
+     "blick": "korm"
+    }
+   ]
+  },
+  {
+   "id": "magazin",
+   "titel": "Sätze im Laden",
+   "zeichen": "🧩",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p>Baue den Satz. Achte auf <b>кого́?</b> (Akkusativ) und <b>чем?</b> (Instrumental).</p>",
+   "aufgaben": [
+    {
+     "ru": "Мы ко́рмим кро́лика се́ном.",
+     "de": "Wir füttern das Kaninchen mit Heu.",
+     "dazu": [
+      "се́на"
+     ],
+     "auch": [
+      "Мы се́ном ко́рмим кро́лика."
+     ],
+     "erkl": "кро́лика – Akkusativ, denn wen? се́ном – Instrumental, denn womit?"
+    },
+    {
+     "ru": "Ма́ша хо́чет хомяка́.",
+     "de": "Mascha will einen Hamster.",
+     "dazu": [
+      "хомя́к"
+     ],
+     "namen": [
+      "Ма́ша"
+     ],
+     "auch": [
+      "Хомяка́ хо́чет Ма́ша."
+     ],
+     "erkl": "хомяка́ – Akkusativ, denn wen? Belebt: wie Genitiv."
+    },
+    {
+     "ru": "Нам ну́жен корм для кота́.",
+     "de": "Wir brauchen Futter für den Kater.",
+     "dazu": [
+      "нужна́"
+     ],
+     "auch": [
+      "Корм для кота́ нам ну́жен."
+     ],
+     "erkl": "корм ist männlich: ну́жен. для кота́ – Genitiv."
+    },
+    {
+     "ru": "Попуга́й сиди́т на жёрдочке.",
+     "de": "Der Papagei sitzt auf der Stange.",
+     "dazu": [
+      "жёрдочку"
+     ],
+     "auch": [
+      "На жёрдочке сиди́т попуга́й."
+     ],
+     "erkl": "на жёрдочке – Präpositiv, denn wo?"
+    },
+    {
+     "ru": "У Ке́ши есть зе́ркальце.",
+     "de": "Kescha hat einen Spiegel.",
+     "dazu": [
+      "зе́ркала"
+     ],
+     "namen": [
+      "Ке́ши"
+     ],
+     "auch": [
+      "Зе́ркальце есть у Ке́ши."
+     ],
+     "erkl": "у Ке́ши – Genitiv; зе́ркальце – Nominativ nach есть."
+    },
+    {
+     "ru": "Черепа́хе нужна́ тёплая ла́мпа.",
+     "de": "Die Schildkröte braucht eine Wärmelampe.",
+     "dazu": [
+      "ну́жен"
+     ],
+     "auch": [
+      "Тёплая ла́мпа нужна́ черепа́хе."
+     ],
+     "erkl": "черепа́хе – Dativ; нужна́ richtet sich nach ла́мпа."
+    },
+    {
+     "ru": "Хомя́к спит днём.",
+     "de": "Der Hamster schläft am Tag.",
+     "dazu": [
+      "день"
+     ],
+     "auch": [
+      "Днём спит хомя́к.",
+      "Днём хомя́к спит."
+     ],
+     "erkl": "днём – Instrumental der Zeit: tagsüber."
+    }
+   ]
+  },
+  {
+   "id": "zvuki",
+   "titel": "Wie sprechen die Tiere?",
+   "zeichen": "🗣️",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Russische Tierlaute: <b>мя́у</b> (Katze), <b>гав-гав</b> (Hund), <b>пи-пи</b> (Maus). Tippe links ein russisches und rechts das passende deutsche Wort an.</p>",
+   "aufgaben": [
+    {
+     "titel": "Laute",
+     "paare": [
+      [
+       "мя́у",
+       "miau"
+      ],
+      [
+       "гав-гав",
+       "wau wau"
+      ],
+      [
+       "пи-пи",
+       "piep (Maus)"
+      ],
+      [
+       "ква-ква",
+       "quak"
+      ],
+      [
+       "ку-ка-ре-ку́",
+       "kikeriki"
+      ]
+     ]
+    },
+    {
+     "titel": "Wer sagt was?",
+     "paare": [
+      [
+       "ко́шка мяу́кает",
+       "die Katze miaut"
+      ],
+      [
+       "соба́ка ла́ет",
+       "der Hund bellt"
+      ],
+      [
+       "мышь пищи́т",
+       "die Maus fiept"
+      ],
+      [
+       "попуга́й говори́т",
+       "der Papagei spricht"
+      ],
+      [
+       "кро́лик молчи́т",
+       "das Kaninchen ist still"
+      ]
+     ]
+    },
+    {
+     "titel": "Tiere",
+     "paare": [
+      [
+       "хомя́к",
+       "der Hamster"
+      ],
+      [
+       "кро́лик",
+       "das Kaninchen"
+      ],
+      [
+       "черепа́ха",
+       "die Schildkröte"
+      ],
+      [
+       "морска́я сви́нка",
+       "das Meerschweinchen"
+      ],
+      [
+       "ко́шка",
+       "die Katze"
+      ],
+      [
+       "соба́ка",
+       "der Hund"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

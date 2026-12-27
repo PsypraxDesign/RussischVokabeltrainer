@@ -1,0 +1,58 @@
+{
+  "titel": {
+    "ru": "Сад",
+    "de": "Garten"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в сад.",
+  "satz_hin_de": "Ich gehe in den Garten.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Im Garten helfen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🌳",
+      "text": "Die Sonne scheint in den Garten …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "dom",
+      "zeichen": "🏠",
+      "ru": "В дом",
+      "de": "alle Zimmer"
+    },
+    {
+      "id": "garazh",
+      "zeichen": "🚗",
+      "ru": "В гара́ж",
+      "de": "Garage und Hof"
+    },
+    {
+      "id": "prikhozhaya",
+      "zeichen": "🧥",
+      "ru": "В прихо́жую",
+      "de": "Flur"
+    },
+    {
+      "id": "kukhnya",
+      "zeichen": "🍲",
+      "ru": "На ку́хню",
+      "de": "Küche"
+    }
+  ],
+  "farbe": "#5f9450",
+  "breite": 250
+}

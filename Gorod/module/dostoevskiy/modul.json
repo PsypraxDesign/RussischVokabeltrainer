@@ -1,0 +1,41 @@
+{
+  "titel": {
+    "ru": "Кварта́л Достое́вского",
+    "de": "Dostojewskis Viertel"
+  },
+  "praeposition": "в",
+  "satz_hin": "Мы идём в кварта́л Достое́вского.",
+  "satz_hin_de": "Wir gehen in Dostojewskis Viertel.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Spaziergang",
+    "istoriya": "Lektionen"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🕯️",
+      "text": "Am Kanal wird es Abend …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "nevskiy",
+      "zeichen": "🌉",
+      "ru": "На Не́вский проспе́кт",
+      "de": "Newski-Prospekt"
+    }
+  ],
+  "farbe": "#8a5a2a",
+  "breite": 250
+}

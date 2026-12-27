@@ -1,0 +1,2090 @@
+{
+ "entdecken_hinweis": "Schau dich in der Sauna um – im Holzraum und im Vorraum. Tippe alles an: Jedes Ding hat einen Namen.",
+ "woerter": [
+  {
+   "id": "pech",
+   "ru": "печь",
+   "de": "der Ofen",
+   "genus": "f",
+   "hotspot": "hs-pech",
+   "satz": "В са́уне гори́т печь.",
+   "satz_de": "In der Sauna brennt der Ofen.",
+   "hinweis": "в са́уне – Präpositiv, denn wo? Endung -а → -е. печь ist weiblich."
+  },
+  {
+   "id": "kamni",
+   "ru": "ка́мни",
+   "de": "die Steine",
+   "genus": "pl",
+   "hotspot": "hs-kamni",
+   "satz": "Ка́мни о́чень горя́чие.",
+   "satz_de": "Die Steine sind sehr heiß.",
+   "hinweis": "горя́чие – Mehrzahl, denn ка́мни sind viele. Einer: ка́мень (männlich)."
+  },
+  {
+   "id": "vedro",
+   "ru": "ведро́",
+   "de": "der Eimer",
+   "genus": "n",
+   "hotspot": "hs-vedro",
+   "satz": "В ведре́ вода́.",
+   "satz_de": "Im Eimer ist Wasser.",
+   "hinweis": "в ведре́ – Präpositiv, denn wo? Die Betonung wandert ans Ende."
+  },
+  {
+   "id": "kovsh",
+   "ru": "ковш",
+   "de": "die Schöpfkelle",
+   "genus": "m",
+   "hotspot": "hs-kovsh",
+   "satz": "Де́душка берёт ковш.",
+   "satz_de": "Opa nimmt die Kelle.",
+   "hinweis": "ковш – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "venik",
+   "ru": "ве́ник",
+   "de": "der Birkenquast",
+   "genus": "m",
+   "hotspot": "hs-venik",
+   "satz": "В ба́не па́рятся ве́ником.",
+   "satz_de": "In der Banja quästet man sich mit dem Birkenbesen.",
+   "hinweis": "ве́ником – Instrumental, denn womit? Endung -ом."
+  },
+  {
+   "id": "polok",
+   "ru": "поло́к",
+   "de": "die Schwitzbank (oben)",
+   "genus": "m",
+   "hotspot": "hs-polok",
+   "satz": "На полке́ о́чень жа́рко.",
+   "satz_de": "Auf der oberen Bank ist es sehr heiß.",
+   "hinweis": "на полке́ – Präpositiv, denn wo? Das о fällt aus: поло́к → полке́."
+  },
+  {
+   "id": "skameyka",
+   "ru": "скаме́йка",
+   "de": "die Bank",
+   "genus": "f",
+   "hotspot": "hs-skameyka",
+   "satz": "Мы сиди́м на скаме́йке.",
+   "satz_de": "Wir sitzen auf der Bank.",
+   "hinweis": "на скаме́йке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "shapka",
+   "ru": "ша́пка",
+   "de": "der (Filz-)Hut",
+   "genus": "f",
+   "hotspot": "hs-shapka",
+   "satz": "Мне нужна́ ша́пка.",
+   "satz_de": "Ich brauche den Hut.",
+   "hinweis": "мне – Dativ, denn wem? (nötig ist mir). нужна́ richtet sich nach ша́пка."
+  },
+  {
+   "id": "termometr",
+   "ru": "термо́метр",
+   "de": "das Thermometer",
+   "genus": "m",
+   "hotspot": "hs-termometr",
+   "satz": "На термо́метре девяно́сто гра́дусов.",
+   "satz_de": "Das Thermometer zeigt neunzig Grad.",
+   "hinweis": "на термо́метре – Präpositiv, denn wo? гра́дусов – Genitiv Mehrzahl nach девяно́сто."
+  },
+  {
+   "id": "pesochnye_chasy",
+   "ru": "песо́чные часы́",
+   "de": "die Sanduhr",
+   "genus": "pl",
+   "hotspot": "hs-pesochnye_chasy",
+   "satz": "Переверни́ песо́чные часы́.",
+   "satz_de": "Dreh die Sanduhr um.",
+   "hinweis": "часы́ – Akkusativ Mehrzahl, denn was? Unbelebt: wie im Nominativ. Die Uhr gibt es nur in der Mehrzahl."
+  },
+  {
+   "id": "polotentse",
+   "ru": "полоте́нце",
+   "de": "das Handtuch",
+   "genus": "n",
+   "hotspot": "hs-polotentse",
+   "satz": "Я сижу́ на полоте́нце.",
+   "satz_de": "Ich sitze auf dem Handtuch.",
+   "hinweis": "на полоте́нце – Präpositiv, denn wo? Endung -е bleibt."
+  },
+  {
+   "id": "khalat",
+   "ru": "хала́т",
+   "de": "der Bademantel",
+   "genus": "m",
+   "hotspot": "hs-khalat",
+   "satz": "По́сле са́уны я надева́ю хала́т.",
+   "satz_de": "Nach der Sauna ziehe ich den Bademantel an.",
+   "hinweis": "по́сле са́уны – Genitiv, denn по́сле (nach) verlangt ihn."
+  },
+  {
+   "id": "samovar",
+   "ru": "самова́р",
+   "de": "der Samowar",
+   "genus": "m",
+   "hotspot": "hs-samovar",
+   "satz": "Чай из самова́ра вку́сный.",
+   "satz_de": "Tee aus dem Samowar schmeckt gut.",
+   "hinweis": "из самова́ра – Genitiv, denn из (aus) verlangt ihn."
+  },
+  {
+   "id": "chashka",
+   "ru": "ча́шка",
+   "de": "die Tasse",
+   "genus": "f",
+   "hotspot": "hs-chashka",
+   "satz": "Мне ча́шку ча́я, пожа́луйста.",
+   "satz_de": "Mir bitte eine Tasse Tee.",
+   "hinweis": "мне – Dativ, denn wem? ча́шку – Akkusativ, denn was? ча́я – Genitiv."
+  },
+  {
+   "id": "kupel",
+   "ru": "купе́ль",
+   "de": "der Tauchbottich",
+   "genus": "f",
+   "hotspot": "hs-kupel",
+   "satz": "По́сле па́ра пры́гни в купе́ль!",
+   "satz_de": "Nach dem Schwitzen spring in den Bottich!",
+   "hinweis": "в купе́ль – Akkusativ, denn wohin? Weiblich auf -ь: unverändert."
+  },
+  {
+   "id": "dush",
+   "ru": "душ",
+   "de": "die Dusche",
+   "genus": "m",
+   "hotspot": "hs-dush",
+   "satz": "Снача́ла прими́ душ.",
+   "satz_de": "Dusch dich zuerst.",
+   "hinweis": "душ – Akkusativ, denn was? принима́ть душ = duschen."
+  },
+  {
+   "id": "tapochki",
+   "ru": "та́почки",
+   "de": "die Hausschuhe",
+   "genus": "pl",
+   "hotspot": "hs-tapochki",
+   "satz": "Где мои́ та́почки?",
+   "satz_de": "Wo sind meine Hausschuhe?",
+   "hinweis": "мои́ та́почки – Mehrzahl. Ein Schuh: та́почка."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "ugli",
+   "ru": "у́гли",
+   "de": "die Glut",
+   "genus": "pl",
+   "satz": "В пе́чи горя́т у́гли.",
+   "satz_de": "Im Ofen glüht die Kohle.",
+   "hinweis": "в пе́чи – Präpositiv, denn wo? Weiblich auf -ь: печь → пе́чи."
+  },
+  {
+   "id": "ograda",
+   "ru": "огра́да",
+   "de": "das Schutzgitter",
+   "genus": "f",
+   "satz": "Вокру́г пе́чи огра́да.",
+   "satz_de": "Um den Ofen ist ein Gitter.",
+   "hinweis": "вокру́г пе́чи – Genitiv, denn вокру́г (um … herum) verlangt ihn."
+  },
+  {
+   "id": "voda",
+   "ru": "вода́",
+   "de": "das Wasser",
+   "genus": "f",
+   "satz": "Вода́ в купе́ли холо́дная.",
+   "satz_de": "Das Wasser im Bottich ist kalt.",
+   "hinweis": "в купе́ли – Präpositiv, denn wo? Endung -и."
+  },
+  {
+   "id": "peregorodka",
+   "ru": "перегоро́дка",
+   "de": "die Trennwand",
+   "genus": "f",
+   "satz": "За перегоро́дкой пари́лка.",
+   "satz_de": "Hinter der Trennwand ist der Schwitzraum.",
+   "hinweis": "за перегоро́дкой – Instrumental, denn за bei „wo?“: -а → -ой."
+  },
+  {
+   "id": "nadpis",
+   "ru": "на́дпись",
+   "de": "die Inschrift",
+   "genus": "f",
+   "satz": "Прочита́й на́дпись!",
+   "satz_de": "Lies die Inschrift!",
+   "hinweis": "на́дпись – Akkusativ, denn was? Weiblich auf -ь: unverändert."
+  },
+  {
+   "id": "pravila",
+   "ru": "пра́вила",
+   "de": "die Regeln",
+   "genus": "pl",
+   "satz": "Де́душка написа́л пра́вила.",
+   "satz_de": "Opa hat die Regeln geschrieben.",
+   "hinweis": "пра́вила – Akkusativ Mehrzahl, denn was? Unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "zerkalo",
+   "ru": "зе́ркало",
+   "de": "der Spiegel",
+   "genus": "n",
+   "satz": "Зе́ркало запоте́ло.",
+   "satz_de": "Der Spiegel ist beschlagen.",
+   "hinweis": "sächlich: запоте́ло (запоте́ть – beschlagen)."
+  },
+  {
+   "id": "kartina",
+   "ru": "карти́на",
+   "de": "das Bild",
+   "genus": "f",
+   "satz": "На карти́не ба́ня в снегу́.",
+   "satz_de": "Auf dem Bild ist eine Banja im Schnee.",
+   "hinweis": "в снегу́ – Präpositiv, denn wo? Sonderendung -у́."
+  },
+  {
+   "id": "kovrik",
+   "ru": "ко́врик",
+   "de": "der Vorleger",
+   "genus": "m",
+   "satz": "Встань на ко́врик.",
+   "satz_de": "Stell dich auf den Vorleger.",
+   "hinweis": "на ко́врик – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "polka",
+   "ru": "по́лка",
+   "de": "das Regalbrett",
+   "genus": "f",
+   "satz": "Полоте́нца лежа́т на по́лке.",
+   "satz_de": "Die Handtücher liegen auf dem Brett.",
+   "hinweis": "на по́лке – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "stol",
+   "ru": "стол",
+   "de": "der Tisch",
+   "genus": "m",
+   "satz": "Ча́шки стоя́т на столе́.",
+   "satz_de": "Die Tassen stehen auf dem Tisch.",
+   "hinweis": "на столе́ – Präpositiv, denn wo? Betonung auf der Endung."
+  },
+  {
+   "id": "med",
+   "ru": "мёд",
+   "de": "der Honig",
+   "genus": "m",
+   "satz": "Чай с мёдом поле́зен.",
+   "satz_de": "Tee mit Honig ist gesund.",
+   "hinweis": "с мёдом – Instrumental, denn с (mit) verlangt ihn."
+  },
+  {
+   "id": "varenye",
+   "ru": "варе́нье",
+   "de": "die Marmelade",
+   "genus": "n",
+   "satz": "Ко́ля лю́бит чай с варе́ньем.",
+   "satz_de": "Kolja mag Tee mit Marmelade.",
+   "hinweis": "с варе́ньем – Instrumental, denn с (mit)."
+  },
+  {
+   "id": "bubliki",
+   "ru": "бу́блики",
+   "de": "die Kringel",
+   "genus": "pl",
+   "satz": "Бу́блики лежа́т на таре́лке.",
+   "satz_de": "Die Kringel liegen auf dem Teller.",
+   "hinweis": "на таре́лке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "kvas",
+   "ru": "квас",
+   "de": "der Kwas",
+   "genus": "m",
+   "satz": "Мне нра́вится холо́дный квас.",
+   "satz_de": "Mir schmeckt kalter Kwas.",
+   "hinweis": "мне – Dativ, denn wem gefällt es? квас – Nominativ: er ist das, was gefällt."
+  },
+  {
+   "id": "lampa",
+   "ru": "ла́мпа",
+   "de": "die Lampe",
+   "genus": "f",
+   "satz": "Ла́мпа даёт тёплый свет.",
+   "satz_de": "Die Lampe gibt warmes Licht.",
+   "hinweis": "свет – Akkusativ, denn was? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "tazik",
+   "ru": "та́зик",
+   "de": "die Waschschüssel",
+   "genus": "m",
+   "satz": "Нале́й в та́зик воды́.",
+   "satz_de": "Gieß Wasser in die Schüssel.",
+   "hinweis": "в та́зик – Akkusativ, denn wohin? воды́ – Genitiv, denn ein Teil davon."
+  },
+  {
+   "id": "mochalka",
+   "ru": "моча́лка",
+   "de": "der Waschschwamm",
+   "genus": "f",
+   "satz": "Мне нужна́ моча́лка.",
+   "satz_de": "Ich brauche den Schwamm.",
+   "hinweis": "мне – Dativ, denn wem ist etwas nötig? нужна́ – weiblich."
+  },
+  {
+   "id": "mylo",
+   "ru": "мы́ло",
+   "de": "die Seife",
+   "genus": "n",
+   "satz": "Мы́ло па́хнет мёдом.",
+   "satz_de": "Die Seife riecht nach Honig.",
+   "hinweis": "мёдом – Instrumental, denn па́хнуть (riechen nach)."
+  },
+  {
+   "id": "taburetka",
+   "ru": "табуре́тка",
+   "de": "der Hocker",
+   "genus": "f",
+   "satz": "Та́зик стои́т на табуре́тке.",
+   "satz_de": "Die Schüssel steht auf dem Hocker.",
+   "hinweis": "на табуре́тке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "vesy",
+   "ru": "весы́",
+   "de": "die Waage",
+   "genus": "pl",
+   "satz": "Андре́й бои́тся весо́в.",
+   "satz_de": "Andrej hat Angst vor der Waage.",
+   "hinweis": "весо́в – Genitiv Mehrzahl, denn боя́ться. весы́ gibt es nur in der Mehrzahl."
+  },
+  {
+   "id": "lestnitsa",
+   "ru": "ле́сенка",
+   "de": "die kleine Leiter",
+   "genus": "f",
+   "satz": "У купе́ли стои́т ле́сенка.",
+   "satz_de": "Am Bottich steht eine kleine Leiter.",
+   "hinweis": "у купе́ли – Genitiv, denn у (bei, an) verlangt ihn."
+  },
+  {
+   "id": "kot",
+   "ru": "кот",
+   "de": "der Kater",
+   "genus": "m",
+   "satz": "Коту́ не нра́вится пар.",
+   "satz_de": "Dem Kater gefällt der Dampf nicht.",
+   "hinweis": "коту́ – Dativ, denn wem gefällt es nicht?"
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "Стена́ деревя́нная.",
+   "satz_de": "Die Wand ist aus Holz.",
+   "hinweis": "деревя́нная – weibliches Adjektiv auf -ая."
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (oben)",
+   "genus": "m",
+   "satz": "Потоло́к ни́зкий.",
+   "satz_de": "Die Decke ist niedrig.",
+   "hinweis": "männlich: ни́зкий потоло́к."
+  },
+  {
+   "id": "pol",
+   "ru": "пол",
+   "de": "der Boden",
+   "genus": "m",
+   "satz": "Пол тёплый.",
+   "satz_de": "Der Boden ist warm.",
+   "hinweis": "männlich: тёплый пол."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "За окно́м снег.",
+   "satz_de": "Draußen vor dem Fenster liegt Schnee.",
+   "hinweis": "за окно́м – Instrumental, denn за bei „wo?“: окно́ → окно́м."
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "Подоко́нник деревя́нный.",
+   "satz_de": "Die Fensterbank ist aus Holz.",
+   "hinweis": "männlich: деревя́нный подоко́нник."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Закро́й дверь, а то хо́лодно!",
+   "satz_de": "Mach die Tür zu, sonst wird es kalt!",
+   "hinweis": "дверь – Akkusativ, denn was? хо́лодно – es ist kalt, ohne Subjekt."
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель у две́ри.",
+   "satz_de": "Der Schalter ist an der Tür.",
+   "hinweis": "у две́ри – Genitiv, denn у (bei) verlangt ihn."
+  },
+  {
+   "id": "dedushka",
+   "ru": "де́душка",
+   "de": "der Opa",
+   "genus": "m",
+   "satz": "Де́душке всегда́ жа́рко.",
+   "satz_de": "Opa ist immer warm.",
+   "hinweis": "де́душке – Dativ, denn wem ist warm? Endung -а → -е."
+  }
+ ],
+ "raum": {
+  "start": {
+   "x": 3.85,
+   "z": -0.55,
+   "dreh": 0.55,
+   "neig": -0.15
+  },
+  "orte": [
+   {
+    "x": 3.85,
+    "z": -0.55,
+    "dreh": 0.55,
+    "neig": -0.15,
+    "ru": "Вся са́уна",
+    "de": "ganze Sauna"
+   },
+   {
+    "x": 2.3,
+    "z": -1.4,
+    "dreh": 0.85,
+    "neig": -0.2,
+    "ru": "Пари́лка",
+    "de": "Schwitzkabine"
+   },
+   {
+    "x": 1.5,
+    "z": -1.8,
+    "dreh": -0.45,
+    "neig": -0.25,
+    "ru": "Печь",
+    "de": "Ofen"
+   },
+   {
+    "x": 3.3,
+    "z": -1.1,
+    "dreh": -0.5,
+    "neig": -0.3,
+    "ru": "Стол",
+    "de": "Teetisch"
+   },
+   {
+    "x": 3.9,
+    "z": -1.7,
+    "dreh": 0.1,
+    "neig": -0.25,
+    "ru": "Душ и купе́ль",
+    "de": "Dusche und Bottich"
+   },
+   {
+    "x": 3.9,
+    "z": -2.2,
+    "dreh": 3.141592653589793,
+    "neig": -0.1,
+    "ru": "Хала́ты",
+    "de": "Bademäntel"
+   }
+  ],
+  "figuren": {
+   "dedushka": {
+    "name": "Ива́н Ильи́ч",
+    "stimme": "maennlich",
+    "haar": "#d8d5ce",
+    "oben": "#2f7f7a",
+    "hose": "#2b4a63",
+    "x": 4.72,
+    "z": -1.38,
+    "ry": -1.5707963267948966,
+    "sitzt": true,
+    "beine": true
+   },
+   "papa": {
+    "name": "Андре́й",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#4f7196",
+    "hose": "#4f7196",
+    "x": 3.6,
+    "z": -1.6,
+    "ry": -1.5707963267948966,
+    "weg": true
+   },
+   "gost": {
+    "name": "Лу́кас",
+    "stimme": "maennlich",
+    "haar": "#c9a14a",
+    "oben": "#c2553a",
+    "hose": "#3a5a70",
+    "x": 3.7,
+    "z": -0.9,
+    "ry": 3.141592653589793,
+    "weg": true
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "obyasnenie",
+   "ru": "Де́душка объясня́ет ба́ню",
+   "de": "Opa erklärt die Banja",
+   "zeichen": "🧖",
+   "thema": "Ablauf der Banja: сначала, пото́м",
+   "szenen": [
+    {
+     "ru": "Сего́дня суббо́та, и ба́ня гото́ва.",
+     "de": "Heute ist Samstag, und die Banja ist fertig.",
+     "licht": "abend",
+     "ort": {
+      "x": 1.5,
+      "z": -0.25,
+      "auf": {
+       "x": 1.55,
+       "y": 1.0,
+       "z": -1.9
+      }
+     },
+     "figuren": {
+      "dedushka": {
+       "x": 0.9,
+       "z": -1.8,
+       "ry": 1.5707963267948966,
+       "sitzt": true,
+       "beine": true
+      },
+      "papa": {
+       "x": 2.1,
+       "z": -1.6,
+       "ry": -1.4,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Андре́й, сади́сь на поло́к.",
+     "de": "Andrej, setz dich auf die obere Bank.",
+     "wer": "dedushka",
+     "ort": {
+      "x": 1.5,
+      "z": -0.25,
+      "auf": {
+       "x": 1.55,
+       "y": 1.0,
+       "z": -1.9
+      }
+     }
+    },
+    {
+     "ru": "Снача́ла возьми́ ша́пку.",
+     "de": "Nimm zuerst den Hut.",
+     "wer": "dedushka",
+     "ort": {
+      "x": 1.5,
+      "z": -0.25,
+      "auf": {
+       "x": 1.55,
+       "y": 1.0,
+       "z": -1.9
+      }
+     }
+    },
+    {
+     "ru": "Заче́м ша́пка? Жа́рко же!",
+     "de": "Wozu der Hut? Es ist doch heiß!",
+     "wer": "papa",
+     "figuren": {
+      "papa": {
+       "x": 2.1,
+       "z": -1.6,
+       "ry": -1.4,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Что́бы голова́ не перегре́лась.",
+     "de": "Damit der Kopf nicht zu heiß wird.",
+     "wer": "dedushka",
+     "blick": "shapka"
+    },
+    {
+     "ru": "Де́душка льёт во́ду на ка́мни.",
+     "de": "Opa gießt Wasser auf die Steine.",
+     "ort": {
+      "x": 2.25,
+      "z": -0.9,
+      "auf": {
+       "x": 1.7,
+       "y": 1.05,
+       "z": -2.8
+      }
+     },
+     "figuren": {
+      "dedushka": {
+       "x": 1.45,
+       "z": -2.4,
+       "ry": 2.2,
+       "sitzt": false,
+       "beine": false
+      },
+      "papa": {
+       "x": 0.9,
+       "z": -1.0,
+       "ry": 1.5707963267948966,
+       "sitzt": true,
+       "beine": true,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Пш-ш-ш! Вот э́то пар!",
+     "de": "Pschschsch! Was für ein Dampf!",
+     "wer": "dedushka",
+     "ort": {
+      "x": 2.25,
+      "z": -0.9,
+      "auf": {
+       "x": 1.7,
+       "y": 1.05,
+       "z": -2.8
+      }
+     }
+    },
+    {
+     "ru": "Пото́м мы берём ве́ник.",
+     "de": "Dann nehmen wir den Birkenquast.",
+     "wer": "dedushka",
+     "ort": {
+      "x": 2.3,
+      "z": -0.25,
+      "auf": {
+       "x": 1.2,
+       "y": 1.2,
+       "z": -1.5
+      }
+     },
+     "figuren": {
+      "dedushka": {
+       "x": 1.5,
+       "z": -1.6,
+       "ry": 0.45,
+       "sitzt": false,
+       "beine": false
+      }
+     }
+    },
+    {
+     "ru": "Ой, а мне уже́ о́чень жа́рко!",
+     "de": "Au, mir ist schon sehr heiß!",
+     "wer": "papa"
+    },
+    {
+     "ru": "Тогда́ бы́стро в купе́ль!",
+     "de": "Dann schnell in den Bottich!",
+     "wer": "dedushka",
+     "ort": {
+      "x": 3.1,
+      "z": -0.5,
+      "auf": {
+       "x": 4.0,
+       "y": 1.0,
+       "z": -2.6
+      }
+     },
+     "figuren": {
+      "dedushka": {
+       "x": 4.15,
+       "z": -1.6,
+       "ry": -0.9,
+       "sitzt": false,
+       "beine": false
+      },
+      "papa": {
+       "x": 3.6,
+       "z": -2.7,
+       "ry": 1.4,
+       "sitzt": false,
+       "beine": false,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Андре́й пры́гает и кричи́т: «Ай!»",
+     "de": "Andrej springt hinein und schreit: „Au!“",
+     "ort": {
+      "x": 3.35,
+      "z": -2.4,
+      "auf": {
+       "x": 4.42,
+       "y": 1.1,
+       "z": -3.45
+      }
+     },
+     "figuren": {
+      "papa": {
+       "x": 4.42,
+       "z": -3.45,
+       "ry": -0.9,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Де́душка улыба́ется: «С лёгким па́ром!»",
+     "de": "Opa lächelt: „Wohl bekomm's!“",
+     "ort": {
+      "x": 3.6,
+      "z": -0.25,
+      "auf": {
+       "x": 3.6,
+       "y": 1.25,
+       "z": -1.7
+      }
+     },
+     "figuren": {
+      "dedushka": {
+       "x": 3.15,
+       "z": -1.55,
+       "ry": 0.33,
+       "sitzt": false,
+       "beine": false
+      },
+      "papa": {
+       "x": 4.1,
+       "z": -1.75,
+       "ry": -0.32,
+       "weg": false
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что сего́дня за день?",
+     "de": "Was für ein Tag ist heute?",
+     "richtig": {
+      "ru": "Сего́дня суббо́та.",
+      "de": "Heute ist Samstag."
+     },
+     "falsch": [
+      {
+       "ru": "Сего́дня воскресе́нье.",
+       "de": "Heute ist Sonntag.",
+       "hinweis": "Lies den ersten Satz noch einmal."
+      },
+      {
+       "ru": "Сего́дня понеде́льник.",
+       "de": "Heute ist Montag.",
+       "hinweis": "Der erste Satz nennt einen anderen Tag."
+      }
+     ]
+    },
+    {
+     "ru": "Заче́м нужна́ ша́пка?",
+     "de": "Wozu braucht man den Hut?",
+     "richtig": {
+      "ru": "Что́бы голова́ не перегре́лась.",
+      "de": "Damit der Kopf nicht zu heiß wird."
+     },
+     "falsch": [
+      {
+       "ru": "Что́бы не бы́ло хо́лодно.",
+       "de": "Damit es nicht kalt ist.",
+       "hinweis": "In der Sauna friert niemand. Lies Opas Antwort."
+      },
+      {
+       "ru": "Что́бы во́лосы бы́ли краси́вые.",
+       "de": "Damit die Haare schön sind.",
+       "hinweis": "Um Schönheit geht es nicht. Es geht um die Hitze."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́душка льёт на ка́мни?",
+     "de": "Was gießt Opa auf die Steine?",
+     "richtig": {
+      "ru": "Он льёт во́ду.",
+      "de": "Er gießt Wasser."
+     },
+     "falsch": [
+      {
+       "ru": "Он льёт чай.",
+       "de": "Er gießt Tee.",
+       "hinweis": "Tee trinkt man nach der Sauna am Tisch."
+      },
+      {
+       "ru": "Он льёт квас.",
+       "de": "Er gießt Kwas.",
+       "hinweis": "Kwas gibt es, aber hier nimmt Opa etwas anderes."
+      }
+     ]
+    },
+    {
+     "ru": "Куда́ пры́гает Андре́й?",
+     "de": "Wohin springt Andrej?",
+     "richtig": {
+      "ru": "Он пры́гает в купе́ль.",
+      "de": "Er springt in den Bottich."
+     },
+     "falsch": [
+      {
+       "ru": "Он пры́гает на поло́к.",
+       "de": "Er springt auf die obere Bank.",
+       "hinweis": "Oben ist es heiß. Er will sich abkühlen."
+      },
+      {
+       "ru": "Он пры́гает под душ.",
+       "de": "Er springt unter die Dusche.",
+       "hinweis": "Opa nennt das Gefäß mit kaltem Wasser."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    6,
+    9,
+    11
+   ]
+  },
+  {
+   "id": "kto",
+   "ru": "Кто до́льше?",
+   "de": "Wer hält länger durch?",
+   "zeichen": "⏳",
+   "thema": "Wettstreit: жа́рко, нельзя́, мо́жно",
+   "szenen": [
+    {
+     "ru": "Андре́й и де́душка сидя́т в пари́лке.",
+     "de": "Andrej und Opa sitzen im Schwitzraum.",
+     "ort": {
+      "x": 2.35,
+      "z": -1.5,
+      "auf": {
+       "x": 0.9,
+       "y": 1.0,
+       "z": -1.5
+      }
+     },
+     "figuren": {
+      "dedushka": {
+       "x": 0.9,
+       "z": -1.8,
+       "ry": 1.5707963267948966,
+       "sitzt": true,
+       "beine": true
+      },
+      "papa": {
+       "x": 0.9,
+       "z": -1.2,
+       "ry": 1.5707963267948966,
+       "sitzt": true,
+       "beine": true,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Дава́й, кто до́льше!",
+     "de": "Los, wer hält länger durch!",
+     "wer": "papa"
+    },
+    {
+     "ru": "Хорошо́. Переверни́ часы́.",
+     "de": "Gut. Dreh die Sanduhr um.",
+     "wer": "dedushka",
+     "blick": "pesochnye_chasy"
+    },
+    {
+     "ru": "На термо́метре девяно́сто гра́дусов.",
+     "de": "Das Thermometer zeigt neunzig Grad.",
+     "blick": "termometr"
+    },
+    {
+     "ru": "Че́рез три мину́ты Андре́ю жа́рко.",
+     "de": "Nach drei Minuten ist Andrej heiß.",
+     "blick": "skameyka"
+    },
+    {
+     "ru": "Мне совсе́м не жа́рко!",
+     "de": "Mir ist überhaupt nicht heiß!",
+     "wer": "papa"
+    },
+    {
+     "ru": "Ну да, ты кра́сный как помидо́р.",
+     "de": "Na klar, du bist rot wie eine Tomate.",
+     "wer": "dedushka"
+    },
+    {
+     "ru": "Че́рез пять мину́т Андре́й бежи́т в душ.",
+     "de": "Nach fünf Minuten läuft Andrej zur Dusche.",
+     "ort": {
+      "x": 3.05,
+      "z": -1.15,
+      "auf": {
+       "x": 3.25,
+       "y": 1.1,
+       "z": -3.0
+      }
+     },
+     "figuren": {
+      "papa": {
+       "x": 3.2,
+       "z": -2.8,
+       "ry": 3.141592653589793,
+       "sitzt": false,
+       "beine": false,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Де́душка сиди́т споко́йно.",
+     "de": "Opa sitzt ruhig da.",
+     "blick": "dedushka"
+    },
+    {
+     "ru": "Че́рез мину́ту он то́же бежи́т.",
+     "de": "Eine Minute später läuft auch er.",
+     "figuren": {
+      "dedushka": {
+       "x": 3.4,
+       "z": -2.3,
+       "ry": 0.4,
+       "sitzt": false,
+       "beine": false
+      }
+     }
+    },
+    {
+     "ru": "Нам обо́им бы́ло жа́рко, да?",
+     "de": "Uns beiden war heiß, oder?",
+     "wer": "papa"
+    },
+    {
+     "ru": "Мне? Нет. Я про́сто захоте́л пить!",
+     "de": "Mir? Nein. Ich habe bloß Durst bekommen!",
+     "wer": "dedushka",
+     "blick": "samovar"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Ско́лько гра́дусов на термо́метре?",
+     "de": "Wie viel Grad zeigt das Thermometer?",
+     "richtig": {
+      "ru": "Там девяно́сто гра́дусов.",
+      "de": "Dort sind neunzig Grad."
+     },
+     "falsch": [
+      {
+       "ru": "Там девятна́дцать гра́дусов.",
+       "de": "Dort sind neunzehn Grad.",
+       "hinweis": "Das wäre kalt. девяно́сто klingt ähnlich, ist aber mehr."
+      },
+      {
+       "ru": "Там сто гра́дусов.",
+       "de": "Dort sind hundert Grad.",
+       "hinweis": "Hundert Grad nennt die Geschichte nicht."
+      }
+     ]
+    },
+    {
+     "ru": "Кому́ жа́рко че́рез три мину́ты?",
+     "de": "Wem ist nach drei Minuten heiß?",
+     "richtig": {
+      "ru": "Андре́ю жа́рко.",
+      "de": "Andrej ist heiß."
+     },
+     "falsch": [
+      {
+       "ru": "Де́душке жа́рко.",
+       "de": "Opa ist heiß.",
+       "hinweis": "Der Opa sitzt ruhig. Lies den fünften Satz."
+      },
+      {
+       "ru": "Коту́ жа́рко.",
+       "de": "Dem Kater ist heiß.",
+       "hinweis": "Der Kater sitzt im Vorraum und kommt nicht vor."
+      }
+     ]
+    },
+    {
+     "ru": "Куда́ бежи́т Андре́й?",
+     "de": "Wohin läuft Andrej?",
+     "richtig": {
+      "ru": "Он бежи́т в душ.",
+      "de": "Er läuft zur Dusche."
+     },
+     "falsch": [
+      {
+       "ru": "Он бежи́т к самова́ру.",
+       "de": "Er läuft zum Samowar.",
+       "hinweis": "Der Samowar kommt am Ende, und das ist Opas Grund."
+      },
+      {
+       "ru": "Он бежи́т на у́лицу.",
+       "de": "Er läuft auf die Straße.",
+       "hinweis": "Nach draußen läuft niemand. Er will kaltes Wasser."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ бежи́т де́душка?",
+     "de": "Warum läuft Opa?",
+     "richtig": {
+      "ru": "Он говори́т, что хо́чет пить.",
+      "de": "Er sagt, er hat Durst."
+     },
+     "falsch": [
+      {
+       "ru": "Он говори́т, что ему́ жа́рко.",
+       "de": "Er sagt, ihm sei heiß.",
+       "hinweis": "Das würde er nie zugeben. Lies seine letzte Antwort."
+      },
+      {
+       "ru": "Он говори́т, что хо́чет спать.",
+       "de": "Er sagt, er will schlafen.",
+       "hinweis": "Vom Schlafen ist nicht die Rede."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    3,
+    5,
+    8,
+    10
+   ]
+  },
+  {
+   "id": "gost",
+   "ru": "Гость и пра́вила",
+   "de": "Der Gast und die Regeln",
+   "zeichen": "🎓",
+   "thema": "Was man darf, nicht darf und muss",
+   "szenen": [
+    {
+     "ru": "Лу́кас из Герма́нии впервы́е в ру́сской ба́не.",
+     "de": "Lukas aus Deutschland ist zum ersten Mal in einer russischen Banja.",
+     "licht": "abend",
+     "ort": {
+      "x": 3.6,
+      "z": -2.75,
+      "auf": {
+       "x": 3.6,
+       "y": 1.2,
+       "z": -1.1
+      }
+     },
+     "figuren": {
+      "gost": {
+       "x": 4.15,
+       "z": -1.1,
+       "ry": -2.82,
+       "weg": false
+      },
+      "dedushka": {
+       "x": 3.05,
+       "z": -1.1,
+       "ry": 2.82,
+       "sitzt": false,
+       "beine": false
+      }
+     }
+    },
+    {
+     "ru": "Мо́жно мне в пари́лку с часа́ми?",
+     "de": "Darf ich mit der Armbanduhr in den Schwitzraum?",
+     "wer": "gost",
+     "ort": {
+      "x": 3.6,
+      "z": -2.75,
+      "auf": {
+       "x": 3.6,
+       "y": 1.2,
+       "z": -1.1
+      }
+     }
+    },
+    {
+     "ru": "Нет, в пари́лку с часа́ми нельзя́.",
+     "de": "Nein, mit Uhr darf man nicht in den Schwitzraum.",
+     "wer": "dedushka",
+     "blick": "pravila"
+    },
+    {
+     "ru": "Лу́кас чита́ет пра́вила на стене́.",
+     "de": "Lukas liest die Regeln an der Wand.",
+     "blick": "pravila",
+     "figuren": {
+      "gost": {
+       "x": 3.55,
+       "z": -0.7,
+       "ry": -1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Что тако́е «ша́пка»? Мне ну́жен шарф?",
+     "de": "Was ist „ша́пка“? Brauche ich einen Schal?",
+     "wer": "gost"
+    },
+    {
+     "ru": "Нет, то́лько ша́пка. И полоте́нце.",
+     "de": "Nein, nur ein Hut. Und ein Handtuch.",
+     "wer": "dedushka",
+     "blick": "polotentse"
+    },
+    {
+     "ru": "Лу́кас берёт ша́пку и идёт в пари́лку.",
+     "de": "Lukas nimmt den Hut und geht in den Schwitzraum.",
+     "blick": "shapka",
+     "figuren": {
+      "gost": {
+       "x": 1.6,
+       "z": -1.7,
+       "ry": -1.5707963267948966,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Ой, мне тепло́… О́чень тепло́!",
+     "de": "Oh, mir ist warm… Sehr warm!",
+     "wer": "gost"
+    },
+    {
+     "ru": "Ему́ жа́рко. Пора́ в холо́дную во́ду.",
+     "de": "Ihm ist heiß. Zeit für das kalte Wasser.",
+     "wer": "dedushka",
+     "ort": {
+      "x": 3.45,
+      "z": -0.3,
+      "auf": {
+       "x": 3.65,
+       "y": 1.4,
+       "z": -2.5
+      }
+     },
+     "figuren": {
+      "gost": {
+       "x": 3.95,
+       "z": -2.6,
+       "ry": 1.4,
+       "weg": false
+      },
+      "dedushka": {
+       "x": 3.15,
+       "z": -1.8,
+       "ry": 0.21,
+       "sitzt": false,
+       "beine": false
+      }
+     }
+    },
+    {
+     "ru": "По́сле купе́ли они́ пьют чай с мёдом.",
+     "de": "Nach dem Bottich trinken sie Tee mit Honig.",
+     "ort": {
+      "x": 3.55,
+      "z": -0.25,
+      "auf": {
+       "x": 3.55,
+       "y": 1.15,
+       "z": -1.9
+      }
+     },
+     "figuren": {
+      "gost": {
+       "x": 2.95,
+       "z": -1.85,
+       "ry": 0.5,
+       "weg": false
+      },
+      "dedushka": {
+       "x": 4.1,
+       "z": -1.75,
+       "ry": -0.4,
+       "sitzt": false,
+       "beine": false
+      }
+     }
+    },
+    {
+     "ru": "Де́душка говори́т: «С лёгким па́ром!»",
+     "de": "Opa sagt: „Wohl bekomm's!“",
+     "wer": "dedushka",
+     "ort": {
+      "x": 3.5,
+      "z": -0.15,
+      "auf": {
+       "x": 3.5,
+       "y": 1.3,
+       "z": -1.5
+      }
+     },
+     "figuren": {
+      "dedushka": {
+       "x": 3.9,
+       "z": -1.35,
+       "ry": -0.3,
+       "sitzt": false,
+       "beine": false
+      },
+      "gost": {
+       "x": 3.1,
+       "z": -1.4,
+       "ry": 0.3,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Лу́кас отвеча́ет: «Спаси́бо, и вам!»",
+     "de": "Lukas antwortet: „Danke, Ihnen auch!“",
+     "wer": "gost"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Отку́да Лу́кас?",
+     "de": "Woher kommt Lukas?",
+     "richtig": {
+      "ru": "Он из Герма́нии.",
+      "de": "Er ist aus Deutschland."
+     },
+     "falsch": [
+      {
+       "ru": "Он из Москвы́.",
+       "de": "Er ist aus Moskau.",
+       "hinweis": "Er kennt die Banja nicht. Der erste Satz sagt, woher er kommt."
+      },
+      {
+       "ru": "Он из А́нглии.",
+       "de": "Er ist aus England.",
+       "hinweis": "Lies den ersten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "С чем нельзя́ в пари́лку?",
+     "de": "Womit darf man nicht in den Schwitzraum?",
+     "richtig": {
+      "ru": "С часа́ми нельзя́.",
+      "de": "Mit Uhr darf man nicht."
+     },
+     "falsch": [
+      {
+       "ru": "С полоте́нцем нельзя́.",
+       "de": "Mit Handtuch darf man nicht.",
+       "hinweis": "Das Handtuch soll man sogar mitnehmen."
+      },
+      {
+       "ru": "С ша́пкой нельзя́.",
+       "de": "Mit Hut darf man nicht.",
+       "hinweis": "Den Hut braucht man gerade."
+      }
+     ]
+    },
+    {
+     "ru": "Что ну́жно взять в пари́лку?",
+     "de": "Was muss man in den Schwitzraum mitnehmen?",
+     "richtig": {
+      "ru": "Ша́пку и полоте́нце.",
+      "de": "Einen Hut und ein Handtuch."
+     },
+     "falsch": [
+      {
+       "ru": "Шарф и ша́пку.",
+       "de": "Einen Schal und einen Hut.",
+       "hinweis": "Der Schal ist Lukas' Missverständnis."
+      },
+      {
+       "ru": "То́лько ве́ник.",
+       "de": "Nur den Birkenquast.",
+       "hinweis": "Vom Quast spricht der Opa hier nicht."
+      }
+     ]
+    },
+    {
+     "ru": "Что пьют они́ по́сле купе́ли?",
+     "de": "Was trinken sie nach dem Bottich?",
+     "richtig": {
+      "ru": "Они́ пьют чай с мёдом.",
+      "de": "Sie trinken Tee mit Honig."
+     },
+     "falsch": [
+      {
+       "ru": "Они́ пьют квас.",
+       "de": "Sie trinken Kwas.",
+       "hinweis": "Kwas steht auch da, aber nicht in diesem Satz."
+      },
+      {
+       "ru": "Они́ пьют ко́фе.",
+       "de": "Sie trinken Kaffee.",
+       "hinweis": "Von Kaffee ist nirgends die Rede."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    7,
+    9,
+    10
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-pech": {
+    "ru": "печь",
+    "de": "der Ofen"
+   },
+   "ziel-u-kamni": {
+    "ru": "ка́мни",
+    "de": "die Steine"
+   },
+   "ziel-u-vedro": {
+    "ru": "ведро́",
+    "de": "der Eimer"
+   },
+   "ziel-u-kovsh": {
+    "ru": "ковш",
+    "de": "die Schöpfkelle"
+   },
+   "ziel-u-venik": {
+    "ru": "ве́ник",
+    "de": "der Birkenquast"
+   },
+   "ziel-u-shapka": {
+    "ru": "ша́пка",
+    "de": "der (Filz-)Hut"
+   },
+   "ziel-u-termometr": {
+    "ru": "термо́метр",
+    "de": "das Thermometer"
+   },
+   "ziel-u-pesochnye_chasy": {
+    "ru": "песо́чные часы́",
+    "de": "die Sanduhr"
+   },
+   "ziel-u-polotentse": {
+    "ru": "полоте́нце",
+    "de": "das Handtuch"
+   },
+   "ziel-u-khalat": {
+    "ru": "хала́т",
+    "de": "der Bademantel"
+   },
+   "ziel-u-samovar": {
+    "ru": "самова́р",
+    "de": "der Samowar"
+   },
+   "ziel-u-chashka": {
+    "ru": "ча́шка",
+    "de": "die Tasse"
+   },
+   "ziel-u-kupel": {
+    "ru": "купе́ль",
+    "de": "der Tauchbottich"
+   },
+   "ziel-u-dush": {
+    "ru": "душ",
+    "de": "die Dusche"
+   },
+   "ziel-u-tapochki": {
+    "ru": "та́почки",
+    "de": "die Hausschuhe"
+   },
+   "ziel-u-kovrik": {
+    "ru": "ко́врик",
+    "de": "der Vorleger"
+   },
+   "ziel-u-kvas": {
+    "ru": "квас",
+    "de": "der Kwas"
+   },
+   "ziel-u-tazik": {
+    "ru": "та́зик",
+    "de": "die Waschschüssel"
+   },
+   "ziel-u-mochalka": {
+    "ru": "моча́лка",
+    "de": "der Waschschwamm"
+   }
+  },
+  "zadaniya": {
+   "titel": "Banja vorbereiten",
+   "text": "Opa macht die Banja. Hör zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "sauna01",
+     "ru": "Подле́й воды́ на ка́мни!",
+     "de": "Gieß Wasser auf die Steine!",
+     "ziel": "ziel-u-kamni",
+     "hinweis": "на ка́мни – Akkusativ, denn wohin? Sie liegen auf dem Ofen.",
+     "falsch": {
+      "ziel-u-pech": "Fast! Die Steine liegen oben auf dem Ofen."
+     },
+     "danach": {
+      "ru": "Пш-ш! Хоро́ший пар!",
+      "de": "Pschsch! Guter Dampf!"
+     }
+    },
+    {
+     "id": "sauna02",
+     "ru": "Дай мне ковш!",
+     "de": "Gib mir die Kelle!",
+     "ziel": "ziel-u-kovsh",
+     "hinweis": "Sie liegt am Boden beim Eimer.",
+     "falsch": {
+      "ziel-u-vedro": "Das ist der Eimer. Die Kelle hat einen Stiel."
+     },
+     "danach": {
+      "ru": "Спаси́бо, сейча́с налью́.",
+      "de": "Danke, gleich gieße ich."
+     }
+    },
+    {
+     "id": "sauna03",
+     "ru": "Где ведро́ с водо́й?",
+     "de": "Wo ist der Eimer mit Wasser?",
+     "ziel": "ziel-u-vedro",
+     "hinweis": "Aus Holz, vor dem Ofen.",
+     "falsch": {
+      "ziel-u-kupel": "Das ist der große Bottich. Der Eimer ist klein."
+     },
+     "danach": {
+      "ru": "Вот он, по́лный воды́.",
+      "de": "Da ist er, voll Wasser."
+     }
+    },
+    {
+     "id": "sauna04",
+     "ru": "Возьми́ ве́ник!",
+     "de": "Nimm den Birkenquast!",
+     "ziel": "ziel-u-venik",
+     "hinweis": "Ein Bündel Birkenzweige mit Blättern.",
+     "falsch": {
+      "ziel-u-mochalka": "Das ist der Schwamm."
+     },
+     "danach": {
+      "ru": "Сейча́с попа́римся!",
+      "de": "Jetzt quästen wir uns!"
+     }
+    },
+    {
+     "id": "sauna05",
+     "ru": "Наде́нь ша́пку!",
+     "de": "Setz den Hut auf!",
+     "ziel": "ziel-u-shapka",
+     "hinweis": "Er liegt oben auf der Bank.",
+     "falsch": {
+      "ziel-u-polotentse": "Das Handtuch ist kein Hut."
+     },
+     "danach": {
+      "ru": "Голова́ не перегре́ется.",
+      "de": "So wird der Kopf nicht zu heiß."
+     }
+    },
+    {
+     "id": "sauna06",
+     "ru": "Посмотри́ на термо́метр.",
+     "de": "Schau auf das Thermometer.",
+     "ziel": "ziel-u-termometr",
+     "hinweis": "Rund, mit Zahlen.",
+     "falsch": {
+      "ziel-u-pesochnye_chasy": "Das ist die Sanduhr. Sie misst die Zeit, nicht die Wärme."
+     },
+     "danach": {
+      "ru": "Уже́ девяно́сто гра́дусов!",
+      "de": "Schon neunzig Grad!"
+     }
+    },
+    {
+     "id": "sauna07",
+     "ru": "Переверни́ песо́чные часы́.",
+     "de": "Dreh die Sanduhr um.",
+     "ziel": "ziel-u-pesochnye_chasy",
+     "hinweis": "Sie steht auf einem kleinen Brett an der Trennwand.",
+     "falsch": {
+      "ziel-u-termometr": "Das zeigt die Temperatur, nicht die Zeit."
+     },
+     "danach": {
+      "ru": "Тепе́рь у нас пять мину́т.",
+      "de": "Jetzt haben wir fünf Minuten."
+     }
+    },
+    {
+     "id": "sauna08",
+     "ru": "Возьми́ чи́стое полоте́нце.",
+     "de": "Nimm ein sauberes Handtuch.",
+     "ziel": "ziel-u-polotentse",
+     "hinweis": "Gerollt auf dem Brett im Vorraum oder auf der Bank in der Kabine.",
+     "falsch": {
+      "ziel-u-khalat": "Der Bademantel hängt am Haken. Gesucht ist das Handtuch."
+     },
+     "danach": {
+      "ru": "Спаси́бо, положу́ на поло́к.",
+      "de": "Danke, ich lege es auf die Bank."
+     }
+    },
+    {
+     "id": "sauna09",
+     "ru": "Прими́ душ!",
+     "de": "Dusch dich!",
+     "ziel": "ziel-u-dush",
+     "hinweis": "Oben ein Duschkopf an der Wand.",
+     "falsch": {
+      "ziel-u-kupel": "Das ist der Bottich zum Eintauchen."
+     },
+     "danach": {
+      "ru": "Тепе́рь ты чи́стый.",
+      "de": "Jetzt bist du sauber."
+     }
+    },
+    {
+     "id": "sauna10",
+     "ru": "Пры́гай в купе́ль!",
+     "de": "Spring in den Bottich!",
+     "ziel": "ziel-u-kupel",
+     "hinweis": "в купе́ль – Akkusativ, denn wohin? Das große runde Gefäß mit Wasser.",
+     "falsch": {
+      "ziel-u-dush": "Gesucht ist der Bottich, nicht die Dusche.",
+      "ziel-u-vedro": "In den Eimer passt man nicht."
+     },
+     "danach": {
+      "ru": "Бр-р! Вот э́то да!",
+      "de": "Brr! Was für ein Ding!"
+     }
+    },
+    {
+     "id": "sauna11",
+     "ru": "Наде́нь хала́т.",
+     "de": "Zieh den Bademantel an.",
+     "ziel": "ziel-u-khalat",
+     "hinweis": "Er hängt am Haken an der Südwand.",
+     "falsch": {
+      "ziel-u-polotentse": "Das Handtuch ist kein Mantel."
+     },
+     "danach": {
+      "ru": "Как прия́тно и тепло́!",
+      "de": "Wie angenehm und warm!"
+     }
+    },
+    {
+     "id": "sauna12",
+     "ru": "Нале́й чай из самова́ра.",
+     "de": "Gieß Tee aus dem Samowar ein.",
+     "ziel": "ziel-u-samovar",
+     "hinweis": "Glänzend, auf dem Tisch.",
+     "falsch": {
+      "ziel-u-kvas": "Das ist der Krug mit Kwas. Tee kommt aus dem Samowar."
+     },
+     "danach": {
+      "ru": "Како́й арома́т!",
+      "de": "Was für ein Duft!"
+     }
+    },
+    {
+     "id": "sauna13",
+     "ru": "Пода́й мне ча́шку!",
+     "de": "Reich mir eine Tasse!",
+     "ziel": "ziel-u-chashka",
+     "hinweis": "Klein, weiß, mit Henkel.",
+     "falsch": {
+      "ziel-u-tazik": "Das ist die Waschschüssel."
+     },
+     "danach": {
+      "ru": "Благодарю́!",
+      "de": "Vielen Dank!"
+     }
+    },
+    {
+     "id": "sauna14",
+     "ru": "Где мои́ та́почки?",
+     "de": "Wo sind meine Hausschuhe?",
+     "ziel": "ziel-u-tapochki",
+     "hinweis": "Unter der Bank im Vorraum.",
+     "falsch": {
+      "ziel-u-kovrik": "Das ist der Vorleger. Die Hausschuhe zieht man an."
+     },
+     "danach": {
+      "ru": "Нашёл! Спаси́бо.",
+      "de": "Gefunden! Danke."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "dativ",
+   "titel": "Mir ist heiß",
+   "zeichen": "🥵",
+   "art": "luecke",
+   "regel": "<p><b>Empfindungen mit dem Dativ:</b> Im Russischen sagt man nicht „ich bin heiß“, sondern <b>мне жа́рко</b> – „mir ist heiß“. Ebenso: <b>мне на́до</b> (ich muss), <b>мне нельзя́</b> (ich darf nicht), <b>мне мо́жно</b> (ich darf).</p><table><tr><th>wer?</th><th>mir ist …</th></tr><tr><td>я</td><td><b>мне</b></td></tr><tr><td>ты</td><td><b>тебе́</b></td></tr><tr><td>он</td><td><b>ему́</b></td></tr><tr><td>она́</td><td><b>ей</b></td></tr><tr><td>мы</td><td><b>нам</b></td></tr><tr><td>вы</td><td><b>вам</b></td></tr><tr><td>они́</td><td><b>им</b></td></tr></table><p>Grad: <b>1 гра́дус, 2 гра́дуса, 5 гра́дусов</b>.</p>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "… жа́рко.",
+     "de": "Mir ist heiß.",
+     "richtig": {
+      "text": "Мне",
+      "erkl": "Wem ist heiß? Dativ: я → мне.",
+      "de": "Mir ist heiß."
+     },
+     "falsch": [
+      {
+       "text": "Я",
+       "de": "ich",
+       "hinweis": "жа́рко sagt man nicht mit я. Die Person steht im Dativ."
+      },
+      {
+       "text": "Меня́",
+       "de": "mich",
+       "hinweis": "Das ist Genitiv/Akkusativ. Hier: Dativ."
+      }
+     ]
+    },
+    {
+     "text": "Де́душка, … не хо́лодно?",
+     "de": "Opa, ist dir nicht kalt?",
+     "richtig": {
+      "text": "тебе́",
+      "erkl": "Wem ist kalt? Dativ: ты → тебе́.",
+      "de": "Opa, ist dir nicht kalt?"
+     },
+     "falsch": [
+      {
+       "text": "ты",
+       "de": "du",
+       "hinweis": "Bei хо́лодно steht die Person nicht im Nominativ."
+      },
+      {
+       "text": "тебя́",
+       "de": "dich",
+       "hinweis": "Das ist Genitiv/Akkusativ. Hier: Dativ."
+      }
+     ],
+     "blick": "dedushka"
+    },
+    {
+     "text": "Лу́кас из Герма́нии. … на́до снять часы́.",
+     "de": "Lukas ist aus Deutschland. Er muss die Uhr abnehmen.",
+     "richtig": {
+      "text": "Ему́",
+      "erkl": "Wer muss? Dativ: он → ему́ (bei на́до).",
+      "de": "Lukas ist aus Deutschland. Er muss die Uhr abnehmen."
+     },
+     "falsch": [
+      {
+       "text": "Он",
+       "de": "er",
+       "hinweis": "Mit на́до steht die Person im Dativ."
+      },
+      {
+       "text": "Его́",
+       "de": "ihn",
+       "hinweis": "Das ist Akkusativ. на́до verlangt den Dativ."
+      }
+     ],
+     "blick": "pesochnye_chasy"
+    },
+    {
+     "text": "Ма́ме жа́рко, и … на́до в душ.",
+     "de": "Mama ist heiß, und sie muss duschen gehen.",
+     "richtig": {
+      "text": "ей",
+      "erkl": "она́ → ей (Dativ).",
+      "de": "Mama ist heiß, und sie muss duschen gehen."
+     },
+     "falsch": [
+      {
+       "text": "она́",
+       "de": "sie (Nominativ)",
+       "hinweis": "Mit на́до steht der Dativ."
+      },
+      {
+       "text": "её",
+       "de": "sie / ihr (Besitz)",
+       "hinweis": "её ist Akkusativ oder „ihr“ als Besitz. Dativ: ей."
+      }
+     ],
+     "blick": "dush"
+    },
+    {
+     "text": "… нельзя́ сиде́ть в пари́лке два часа́.",
+     "de": "Wir dürfen nicht zwei Stunden im Schwitzraum sitzen.",
+     "richtig": {
+      "text": "Нам",
+      "erkl": "нельзя́ + Dativ: мы → нам.",
+      "de": "Wir dürfen nicht zwei Stunden im Schwitzraum sitzen."
+     },
+     "falsch": [
+      {
+       "text": "Мы",
+       "de": "wir",
+       "hinweis": "Bei нельзя́ steht der Dativ."
+      },
+      {
+       "text": "Нас",
+       "de": "uns (Akkusativ)",
+       "hinweis": "Das ist Akkusativ/Genitiv. Hier: Dativ."
+      }
+     ],
+     "blick": "polok"
+    },
+    {
+     "text": "Де́ти в купе́ли, и … ве́село.",
+     "de": "Die Kinder sind im Bottich, und ihnen ist es lustig.",
+     "richtig": {
+      "text": "им",
+      "erkl": "они́ → им (Dativ).",
+      "de": "Die Kinder sind im Bottich, und ihnen ist es lustig."
+     },
+     "falsch": [
+      {
+       "text": "они́",
+       "de": "sie (Nominativ)",
+       "hinweis": "ве́село mit Dativ: wem ist es lustig?"
+      },
+      {
+       "text": "их",
+       "de": "sie / ihr (Besitz)",
+       "hinweis": "их ist Akkusativ/Genitiv. Hier: Dativ."
+      }
+     ],
+     "blick": "kupel"
+    },
+    {
+     "text": "… мо́жно ещё ча́шку?",
+     "de": "Darf ich noch eine Tasse bekommen?",
+     "richtig": {
+      "text": "Мне",
+      "erkl": "мо́жно + Dativ: wem ist erlaubt?",
+      "de": "Darf ich noch eine Tasse bekommen?"
+     },
+     "falsch": [
+      {
+       "text": "Я",
+       "de": "ich",
+       "hinweis": "Die Person steht bei мо́жно im Dativ."
+      },
+      {
+       "text": "Мой",
+       "de": "mein",
+       "hinweis": "мой heißt „mein“. Gefragt ist: wem?"
+      }
+     ],
+     "blick": "chashka"
+    },
+    {
+     "text": "Андре́ю хо́лодно, ему́ ну́жен …",
+     "de": "Andrej ist kalt, er braucht den Bademantel.",
+     "richtig": {
+      "text": "хала́т",
+      "erkl": "ну́жен + Nominativ: das, was man braucht, ist Subjekt.",
+      "de": "Andrej ist kalt, er braucht den Bademantel."
+     },
+     "falsch": [
+      {
+       "text": "хала́та",
+       "de": "des Bademantels",
+       "hinweis": "Das Gebrauchte steht im Nominativ, nicht im Genitiv."
+      },
+      {
+       "text": "хала́ту",
+       "de": "dem Bademantel",
+       "hinweis": "Der Dativ steht bei der Person, nicht beim Ding."
+      }
+     ],
+     "blick": "khalat"
+    },
+    {
+     "text": "В пари́лке сто два …",
+     "de": "Im Schwitzraum sind hundertzwei Grad.",
+     "richtig": {
+      "text": "гра́дуса",
+      "erkl": "Endet die Zahl auf два: Genitiv Einzahl гра́дуса.",
+      "de": "Im Schwitzraum sind hundertzwei Grad."
+     },
+     "falsch": [
+      {
+       "text": "гра́дус",
+       "de": "Grad (Einzahl)",
+       "hinweis": "гра́дус steht nach 1, 21, 101."
+      },
+      {
+       "text": "гра́дусов",
+       "de": "Grad (Genitiv Mehrzahl)",
+       "hinweis": "гра́дусов steht nach 5 bis 20, 25 …"
+      }
+     ],
+     "blick": "termometr"
+    },
+    {
+     "text": "За окно́м ми́нус пять …",
+     "de": "Draußen sind minus fünf Grad.",
+     "richtig": {
+      "text": "гра́дусов",
+      "erkl": "Nach пять steht der Genitiv Mehrzahl.",
+      "de": "Draußen sind minus fünf Grad."
+     },
+     "falsch": [
+      {
+       "text": "гра́дуса",
+       "de": "Grad (Genitiv Einzahl)",
+       "hinweis": "гра́дуса steht nach 2, 3, 4."
+      },
+      {
+       "text": "гра́дус",
+       "de": "Grad (Einzahl)",
+       "hinweis": "гра́дус steht nach 1."
+      }
+     ],
+     "blick": "okno"
+    }
+   ]
+  },
+  {
+   "id": "banya",
+   "titel": "Sätze in der Banja",
+   "zeichen": "🧩",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p>Die Person steht oft vorn im <b>Dativ</b>: <b>Мне жа́рко. Ему́ на́до в душ.</b> Ein Subjekt gibt es nicht.</p>",
+   "aufgaben": [
+    {
+     "ru": "Мне о́чень жа́рко.",
+     "de": "Mir ist sehr heiß.",
+     "dazu": [
+      "я"
+     ],
+     "auch": [
+      "О́чень жа́рко мне.",
+      "Мне жа́рко о́чень."
+     ],
+     "erkl": "мне – Dativ, denn wem ist heiß?"
+    },
+    {
+     "ru": "Де́душке всегда́ тепло́.",
+     "de": "Opa ist immer warm.",
+     "dazu": [
+      "де́душка"
+     ],
+     "auch": [
+      "Всегда́ де́душке тепло́."
+     ],
+     "erkl": "де́душке – Dativ. Endung -а → -е."
+    },
+    {
+     "ru": "Нам на́до в душ.",
+     "de": "Wir müssen duschen.",
+     "dazu": [
+      "мы"
+     ],
+     "auch": [
+      "В душ нам на́до."
+     ],
+     "erkl": "нам – Dativ, denn на́до verlangt ihn. в душ – wohin?"
+    },
+    {
+     "ru": "Тебе́ нельзя́ пры́гать в купе́ль.",
+     "de": "Du darfst nicht in den Bottich springen.",
+     "dazu": [
+      "ты"
+     ],
+     "auch": [
+      "В купе́ль тебе́ нельзя́ пры́гать."
+     ],
+     "erkl": "тебе́ – Dativ. нельзя́ + Infinitiv = man darf nicht."
+    },
+    {
+     "ru": "Ему́ мо́жно ча́шку ча́я.",
+     "de": "Er darf eine Tasse Tee haben.",
+     "dazu": [
+      "он"
+     ],
+     "auch": [
+      "Ча́шку ча́я ему́ мо́жно."
+     ],
+     "erkl": "ему́ – Dativ. ча́шку – Akkusativ, denn was?"
+    },
+    {
+     "ru": "На термо́метре девяно́сто гра́дусов.",
+     "de": "Das Thermometer zeigt neunzig Grad.",
+     "dazu": [
+      "гра́дуса"
+     ],
+     "auch": [
+      "Девяно́сто гра́дусов на термо́метре."
+     ],
+     "erkl": "Nach девяно́сто steht гра́дусов (Genitiv Mehrzahl)."
+    },
+    {
+     "ru": "Вода́ в купе́ли о́чень холо́дная.",
+     "de": "Das Wasser im Bottich ist sehr kalt.",
+     "dazu": [
+      "холо́дный"
+     ],
+     "auch": [
+      "В купе́ли вода́ о́чень холо́дная."
+     ],
+     "erkl": "холо́дная – weiblich, denn вода́."
+    },
+    {
+     "ru": "Ей на́до снять часы́.",
+     "de": "Sie muss die Uhr abnehmen.",
+     "dazu": [
+      "она́"
+     ],
+     "auch": [
+      "Ей на́до часы́ снять."
+     ],
+     "erkl": "ей – Dativ. часы́ – Akkusativ, denn was?"
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Heiß und kalt",
+   "zeichen": "🌡️",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Tippe links das russische und rechts das passende deutsche Wort an.</p>",
+   "aufgaben": [
+    {
+     "titel": "Wie fühlt man sich?",
+     "paare": [
+      [
+       "мне жа́рко",
+       "mir ist heiß"
+      ],
+      [
+       "мне тепло́",
+       "mir ist warm"
+      ],
+      [
+       "мне хо́лодно",
+       "mir ist kalt"
+      ],
+      [
+       "мне ве́село",
+       "mir ist lustig zumute"
+      ],
+      [
+       "мне ску́чно",
+       "mir ist langweilig"
+      ]
+     ]
+    },
+    {
+     "titel": "Erlaubt oder nicht?",
+     "paare": [
+      [
+       "мо́жно",
+       "man darf"
+      ],
+      [
+       "нельзя́",
+       "man darf nicht"
+      ],
+      [
+       "на́до",
+       "man muss"
+      ],
+      [
+       "пора́",
+       "es ist Zeit"
+      ]
+     ]
+    },
+    {
+     "titel": "In der Banja",
+     "paare": [
+      [
+       "пар",
+       "der Dampf"
+      ],
+      [
+       "пари́лка",
+       "der Schwitzraum"
+      ],
+      [
+       "па́риться",
+       "schwitzen (in der Banja)"
+      ],
+      [
+       "ве́ник",
+       "der Birkenquast"
+      ],
+      [
+       "купе́ль",
+       "der Tauchbottich"
+      ],
+      [
+       "квас",
+       "der Kwas"
+      ]
+     ]
+    },
+    {
+     "titel": "Glückwünsche",
+     "paare": [
+      [
+       "С лёгким па́ром!",
+       "Wohl bekomm's (nach dem Bad)!"
+      ],
+      [
+       "На здоро́вье!",
+       "Bitte sehr! (beim Essen)"
+      ],
+      [
+       "Прия́тного аппети́та!",
+       "Guten Appetit!"
+      ],
+      [
+       "Будь здоро́в!",
+       "Gesundheit!"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

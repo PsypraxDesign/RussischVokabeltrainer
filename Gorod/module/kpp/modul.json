@@ -1,0 +1,72 @@
+{
+  "titel": {
+    "ru": "Пропускно́й пункт",
+    "de": "Kontrollposten"
+  },
+  "praeposition": "на",
+  "satz_hin": "Я е́ду на пропускно́й пункт.",
+  "satz_hin_de": "Ich fahre zum Kontrollposten.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "avto",
+    "dopros",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Am Kontrollposten",
+    "dopros": "Verhör"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🚧",
+      "text": "Die Polarnacht wird angezündet …"
+    },
+    "klang": {
+      "titel": "Polarnacht",
+      "spuren": [
+        {
+          "datei": "/module/kpp/klang/wind.ogg",
+          "laut": 0.34
+        },
+        {
+          "datei": "/module/kpp/klang/schritte.ogg",
+          "schritte": 12,
+          "laut": 0.5
+        },
+        {
+          "datei": "/module/kpp/klang/hubschrauber.ogg",
+          "laut": 0.5,
+          "erstmals": 25,
+          "pause": [
+            100,
+            200
+          ]
+        }
+      ]
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "prichal",
+      "zeichen": "⚓",
+      "ru": "На прича́л",
+      "de": "Pier beim U-Boot"
+    },
+    {
+      "id": "poezd",
+      "zeichen": "🚆",
+      "ru": "В по́езд",
+      "de": "zurück in den Zug"
+    }
+  ],
+  "farbe": "#2c4a7a",
+  "breite": 250
+}

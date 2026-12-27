@@ -1,0 +1,2601 @@
+{
+ "entdecken_hinweis": "Schau dich im Pressesaal um. Tippe alles an: Jedes Ding hat einen Namen.",
+ "woerter": [
+  {
+   "id": "mikrofon",
+   "ru": "микрофо́н",
+   "de": "das Mikrofon",
+   "genus": "m",
+   "hotspot": "hs-mikrofon",
+   "satz": "Па́вел говори́т в микрофо́н.",
+   "satz_de": "Pawel spricht ins Mikrofon.",
+   "hinweis": "в микрофо́н – Akkusativ, denn wohin (spricht man)? Männlich und unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "kamera",
+   "ru": "ка́мера",
+   "de": "die Kamera",
+   "genus": "f",
+   "hotspot": "hs-kamera",
+   "satz": "Ка́мера стои́т на штати́ве.",
+   "satz_de": "Die Kamera steht auf dem Stativ.",
+   "hinweis": "на штати́ве – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "ekran",
+   "ru": "экра́н",
+   "de": "die Leinwand",
+   "genus": "m",
+   "hotspot": "hs-ekran",
+   "satz": "На экра́не напи́сано: «Ито́ги го́да».",
+   "satz_de": "Auf der Leinwand steht: „Bilanz des Jahres“.",
+   "hinweis": "на экра́не – Präpositiv, denn wo? го́да – Genitiv, denn wessen Bilanz?"
+  },
+  {
+   "id": "stsena",
+   "ru": "сце́на",
+   "de": "die Bühne",
+   "genus": "f",
+   "hotspot": "hs-stsena",
+   "satz": "Стол стои́т на сце́не.",
+   "satz_de": "Der Tisch steht auf der Bühne.",
+   "hinweis": "на сце́не – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "stul",
+   "ru": "стул",
+   "de": "der Stuhl",
+   "genus": "m",
+   "hotspot": "hs-stul",
+   "satz": "Журнали́сты сидя́т на сту́льях.",
+   "satz_de": "Die Journalisten sitzen auf Stühlen.",
+   "hinweis": "на сту́льях – Präpositiv Mehrzahl, denn wo? стул → сту́лья."
+  },
+  {
+   "id": "stol",
+   "ru": "стол",
+   "de": "der Tisch",
+   "genus": "m",
+   "hotspot": "hs-stol",
+   "satz": "На столе́ стоя́т буты́лки с водо́й.",
+   "satz_de": "Auf dem Tisch stehen Wasserflaschen.",
+   "hinweis": "на столе́ – Präpositiv, denn wo? с водо́й – Instrumental, denn womit?"
+  },
+  {
+   "id": "noutbuk",
+   "ru": "ноутбу́к",
+   "de": "der Laptop",
+   "genus": "m",
+   "hotspot": "hs-noutbuk",
+   "satz": "Она́ пи́шет статью́ на ноутбу́ке.",
+   "satz_de": "Sie schreibt den Artikel am Laptop.",
+   "hinweis": "на ноутбу́ке – Präpositiv, denn worauf/womit (am Gerät). статью́ – Akkusativ, denn was?"
+  },
+  {
+   "id": "bloknot",
+   "ru": "блокно́т",
+   "de": "der Notizblock",
+   "genus": "m",
+   "hotspot": "hs-bloknot",
+   "satz": "Он запи́сывает отве́т в блокно́т.",
+   "satz_de": "Er schreibt die Antwort in den Block.",
+   "hinweis": "в блокно́т – Akkusativ, denn wohin? отве́т – Akkusativ, denn was?"
+  },
+  {
+   "id": "diktofon",
+   "ru": "диктофо́н",
+   "de": "das Diktiergerät",
+   "genus": "m",
+   "hotspot": "hs-diktofon",
+   "satz": "Диктофо́н лежи́т ря́дом с блокно́том.",
+   "satz_de": "Das Diktiergerät liegt neben dem Block.",
+   "hinweis": "ря́дом с блокно́том – Instrumental, denn с (mit, neben) verlangt ihn."
+  },
+  {
+   "id": "naushniki",
+   "ru": "нау́шники",
+   "de": "die Kopfhörer",
+   "genus": "pl",
+   "hotspot": "hs-naushniki",
+   "satz": "Перево́дчик надева́ет нау́шники.",
+   "satz_de": "Der Dolmetscher setzt die Kopfhörer auf.",
+   "hinweis": "нау́шники – Akkusativ Mehrzahl, denn was? Unbelebt: wie im Nominativ."
+  },
+  {
+   "id": "prozhektor",
+   "ru": "проже́ктор",
+   "de": "der Scheinwerfer",
+   "genus": "m",
+   "hotspot": "hs-prozhektor",
+   "satz": "Проже́ктор све́тит на сце́ну.",
+   "satz_de": "Der Scheinwerfer leuchtet auf die Bühne.",
+   "hinweis": "на сце́ну – Akkusativ, denn wohin? Endung -а → -у."
+  },
+  {
+   "id": "tribuna",
+   "ru": "трибу́на",
+   "de": "das Rednerpult",
+   "genus": "f",
+   "hotspot": "hs-tribuna",
+   "satz": "Веду́щая стои́т за трибу́ной.",
+   "satz_de": "Die Moderatorin steht hinter dem Pult.",
+   "hinweis": "за трибу́ной – Instrumental, denn за (hinter) bei „wo?“."
+  },
+  {
+   "id": "vopros",
+   "ru": "вопро́с",
+   "de": "die Frage",
+   "genus": "m",
+   "hotspot": "hs-vopros",
+   "satz": "У меня́ есть вопро́с.",
+   "satz_de": "Ich habe eine Frage.",
+   "hinweis": "у меня́ есть – „ich habe“: меня́ ist Genitiv nach у."
+  },
+  {
+   "id": "flag",
+   "ru": "флаг",
+   "de": "die Flagge",
+   "genus": "m",
+   "hotspot": "hs-flag",
+   "satz": "Флаг стои́т у стены́.",
+   "satz_de": "Die Flagge steht an der Wand.",
+   "hinweis": "у стены́ – Genitiv, denn у (bei, an) verlangt ihn: стена́ → стены́."
+  },
+  {
+   "id": "zhurnalist",
+   "ru": "журнали́ст",
+   "de": "der Journalist",
+   "genus": "m",
+   "hotspot": "hs-zhurnalist",
+   "satz": "Журнали́ст задаёт вопро́с.",
+   "satz_de": "Der Journalist stellt eine Frage.",
+   "hinweis": "вопро́с – Akkusativ, denn was stellt er?"
+  },
+  {
+   "id": "operator",
+   "ru": "опера́тор",
+   "de": "der Kameramann",
+   "genus": "m",
+   "hotspot": "hs-operator",
+   "satz": "Опера́тор снима́ет пресс-конфере́нцию.",
+   "satz_de": "Der Kameramann filmt die Pressekonferenz.",
+   "hinweis": "пресс-конфере́нцию – Akkusativ, denn was? Endung -ия → -ию."
+  },
+  {
+   "id": "vedushchaya",
+   "ru": "веду́щая",
+   "de": "die Moderatorin",
+   "genus": "f",
+   "hotspot": "hs-vedushchaya",
+   "satz": "Веду́щая даёт сло́во Па́влу.",
+   "satz_de": "Die Moderatorin erteilt Pawel das Wort.",
+   "hinweis": "сло́во – Akkusativ, denn was? Па́влу – Dativ, denn wem? веду́щая ist wie ein Adjektiv gebeugt."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "zhurnalistka",
+   "ru": "журнали́стка",
+   "de": "die Journalistin",
+   "genus": "f",
+   "satz": "Журнали́стка слу́шает отве́т.",
+   "satz_de": "Die Journalistin hört die Antwort.",
+   "hinweis": "отве́т – Akkusativ, denn was?"
+  },
+  {
+   "id": "kabina",
+   "ru": "каби́на перево́дчика",
+   "de": "die Dolmetscherkabine",
+   "genus": "f",
+   "satz": "Перево́дчик сиди́т в каби́не.",
+   "satz_de": "Der Dolmetscher sitzt in der Kabine.",
+   "hinweis": "в каби́не – Präpositiv, denn wo? перево́дчика – Genitiv, denn wessen Kabine?"
+  },
+  {
+   "id": "shtativ",
+   "ru": "штати́в",
+   "de": "das Stativ",
+   "genus": "m",
+   "satz": "Ка́мера стои́т на штати́ве.",
+   "satz_de": "Die Kamera steht auf dem Stativ.",
+   "hinweis": "на штати́ве – Präpositiv, denn wo?"
+  },
+  {
+   "id": "pult",
+   "ru": "пульт",
+   "de": "das Mischpult",
+   "genus": "m",
+   "satz": "Те́хник сиди́т за пу́льтом.",
+   "satz_de": "Der Techniker sitzt am Mischpult.",
+   "hinweis": "за пу́льтом – Instrumental, denn за (hinter, an) bei „wo?“."
+  },
+  {
+   "id": "chasy",
+   "ru": "часы́",
+   "de": "die Uhr",
+   "genus": "pl",
+   "satz": "Часы́ пока́зывают три часа́.",
+   "satz_de": "Die Uhr zeigt drei Uhr.",
+   "hinweis": "часы́ gibt es nur in der Mehrzahl. три часа́ – nach три steht der Genitiv Einzahl."
+  },
+  {
+   "id": "butylka",
+   "ru": "буты́лка",
+   "de": "die Flasche",
+   "genus": "f",
+   "satz": "Буты́лка воды́ стои́т на столе́.",
+   "satz_de": "Eine Flasche Wasser steht auf dem Tisch.",
+   "hinweis": "воды́ – Genitiv, denn Flasche wovon? Endung -а → -ы."
+  },
+  {
+   "id": "stakan",
+   "ru": "стака́н",
+   "de": "das Trinkglas",
+   "genus": "m",
+   "satz": "Она́ налива́ет во́ду в стака́н.",
+   "satz_de": "Sie gießt Wasser ins Glas.",
+   "hinweis": "во́ду – Akkusativ, denn was? в стака́н – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "beydzh",
+   "ru": "бе́йдж",
+   "de": "das Namensschild (Ausweis)",
+   "genus": "m",
+   "satz": "У ка́ждого журнали́ста есть бе́йдж.",
+   "satz_de": "Jeder Journalist hat einen Ausweis.",
+   "hinweis": "у ка́ждого журнали́ста – Genitiv nach у: „jeder Journalist hat“."
+  },
+  {
+   "id": "ruchka",
+   "ru": "ру́чка",
+   "de": "der Kugelschreiber",
+   "genus": "f",
+   "satz": "Ру́чка лежи́т на блокно́те.",
+   "satz_de": "Der Stift liegt auf dem Block.",
+   "hinweis": "на блокно́те – Präpositiv, denn wo?"
+  },
+  {
+   "id": "kabel",
+   "ru": "ка́бель",
+   "de": "das Kabel",
+   "genus": "m",
+   "satz": "Ка́бель лежи́т на полу́.",
+   "satz_de": "Das Kabel liegt auf dem Boden.",
+   "hinweis": "на полу́ – Präpositiv, denn wo? Sonderendung -у́."
+  },
+  {
+   "id": "nadpis",
+   "ru": "на́дпись",
+   "de": "die Aufschrift",
+   "genus": "f",
+   "satz": "На стене́ кру́пная на́дпись «Пресс-це́нтр».",
+   "satz_de": "An der Wand ist eine große Aufschrift „Pressezentrum“.",
+   "hinweis": "на стене́ – Präpositiv, denn wo? на́дпись ist weiblich, deshalb кру́пная."
+  },
+  {
+   "id": "stend",
+   "ru": "пресс-волл",
+   "de": "die Pressewand",
+   "genus": "m",
+   "satz": "Стол стои́т пе́ред пресс-во́ллом.",
+   "satz_de": "Der Tisch steht vor der Pressewand.",
+   "hinweis": "пе́ред пресс-во́ллом – Instrumental, denn пе́ред (vor) verlangt ihn."
+  },
+  {
+   "id": "kolonka",
+   "ru": "коло́нка",
+   "de": "der Lautsprecher",
+   "genus": "f",
+   "satz": "Из коло́нки слы́шен го́лос.",
+   "satz_de": "Aus dem Lautsprecher hört man eine Stimme.",
+   "hinweis": "из коло́нки – Genitiv, denn из (aus) verlangt ihn. слы́шен – Kurzform: ist zu hören."
+  },
+  {
+   "id": "balka",
+   "ru": "фе́рма для све́та",
+   "de": "der Lichtträger",
+   "genus": "f",
+   "satz": "Проже́кторы вися́т на фе́рме.",
+   "satz_de": "Die Scheinwerfer hängen am Träger.",
+   "hinweis": "на фе́рме – Präpositiv, denn wo? для све́та – Genitiv nach для."
+  },
+  {
+   "id": "bumagi",
+   "ru": "бума́ги",
+   "de": "die Papiere",
+   "genus": "pl",
+   "satz": "На столе́ лежа́т бума́ги веду́щей.",
+   "satz_de": "Auf dem Tisch liegen die Papiere der Moderatorin.",
+   "hinweis": "веду́щей – Genitiv, denn wessen Papiere?"
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка",
+   "de": "das Namensschild (Tisch)",
+   "genus": "f",
+   "satz": "На табли́чке напи́сано «Веду́щая».",
+   "satz_de": "Auf dem Schild steht „Moderatorin“.",
+   "hinweis": "на табли́чке – Präpositiv, denn wo?"
+  },
+  {
+   "id": "kreslo",
+   "ru": "кре́сло",
+   "de": "der Sessel",
+   "genus": "n",
+   "satz": "Веду́щая сиди́т в кре́сле.",
+   "satz_de": "Die Moderatorin sitzt im Sessel.",
+   "hinweis": "в кре́сле – Präpositiv, denn wo? Endung -о → -е."
+  },
+  {
+   "id": "sumka",
+   "ru": "су́мка",
+   "de": "die Tasche",
+   "genus": "f",
+   "satz": "Су́мка опера́тора стои́т на полу́.",
+   "satz_de": "Die Tasche des Kameramanns steht auf dem Boden.",
+   "hinweis": "опера́тора – Genitiv, denn wessen Tasche?"
+  },
+  {
+   "id": "gazeta",
+   "ru": "газе́та",
+   "de": "die Zeitung",
+   "genus": "f",
+   "satz": "Он чита́ет газе́ту.",
+   "satz_de": "Er liest die Zeitung.",
+   "hinweis": "газе́ту – Akkusativ, denn was? Endung -а → -у."
+  },
+  {
+   "id": "stolik",
+   "ru": "сто́лик",
+   "de": "das Tischchen",
+   "genus": "m",
+   "satz": "Ноутбу́к стои́т на сто́лике.",
+   "satz_de": "Der Laptop steht auf dem Tischchen.",
+   "hinweis": "на сто́лике – Präpositiv, denn wo?"
+  },
+  {
+   "id": "ventilyatsiya",
+   "ru": "вентиля́ция",
+   "de": "die Lüftung",
+   "genus": "f",
+   "satz": "Вентиля́ция рабо́тает ти́хо.",
+   "satz_de": "Die Lüftung läuft leise.",
+   "hinweis": "вентиля́ция steht im Nominativ: wer arbeitet?"
+  },
+  {
+   "id": "ognetushitel",
+   "ru": "огнетуши́тель",
+   "de": "der Feuerlöscher",
+   "genus": "m",
+   "satz": "Огнетуши́тель виси́т на стене́.",
+   "satz_de": "Der Feuerlöscher hängt an der Wand.",
+   "hinweis": "на стене́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "urna",
+   "ru": "у́рна",
+   "de": "der Abfalleimer",
+   "genus": "f",
+   "satz": "Бума́гу бро́сь в у́рну.",
+   "satz_de": "Wirf das Papier in den Eimer.",
+   "hinweis": "в у́рну – Akkusativ, denn wohin? бума́гу – Akkusativ, denn was?"
+  },
+  {
+   "id": "plakat",
+   "ru": "объявле́ние",
+   "de": "der Aushang",
+   "genus": "n",
+   "satz": "На объявле́нии пра́вила для журнали́стов.",
+   "satz_de": "Auf dem Aushang stehen Regeln für Journalisten.",
+   "hinweis": "на объявле́нии – Präpositiv; Wörter auf -ие bekommen -ии. для журнали́стов – Genitiv Mehrzahl."
+  },
+  {
+   "id": "svetilnik",
+   "ru": "свети́льник",
+   "de": "die Deckenlampe",
+   "genus": "m",
+   "satz": "Свети́льник гори́т на потолке́.",
+   "satz_de": "Die Deckenlampe leuchtet an der Decke.",
+   "hinweis": "на потолке́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "kovrolin",
+   "ru": "ковроли́н",
+   "de": "der Teppichboden",
+   "genus": "m",
+   "satz": "Ковроли́н се́рый.",
+   "satz_de": "Der Teppichboden ist grau.",
+   "hinweis": "männlich: се́рый ковроли́н."
+  },
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "На стене́ виси́т объявле́ние.",
+   "satz_de": "An der Wand hängt ein Aushang.",
+   "hinweis": "на стене́ – Präpositiv, denn wo? Endung -а → -е."
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (oben)",
+   "genus": "m",
+   "satz": "Ла́мпы вися́т на потолке́.",
+   "satz_de": "Die Lampen hängen an der Decke.",
+   "hinweis": "на потолке́ – Präpositiv, denn wo? Das о fällt aus: потоло́к → потолке́."
+  },
+  {
+   "id": "plintus",
+   "ru": "пли́нтус",
+   "de": "die Fußleiste",
+   "genus": "m",
+   "satz": "Пли́нтус чёрный.",
+   "satz_de": "Die Fußleiste ist schwarz.",
+   "hinweis": "männlich: чёрный пли́нтус."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Закро́йте, пожа́луйста, дверь.",
+   "satz_de": "Machen Sie bitte die Tür zu.",
+   "hinweis": "дверь – Akkusativ, denn was? Weiblich auf -ь: unverändert."
+  },
+  {
+   "id": "vyklyuchatel",
+   "ru": "выключа́тель",
+   "de": "der Lichtschalter",
+   "genus": "m",
+   "satz": "Выключа́тель у две́ри.",
+   "satz_de": "Der Lichtschalter ist an der Tür.",
+   "hinweis": "у две́ри – Genitiv, denn у verlangt ihn."
+  },
+  {
+   "id": "rozetka",
+   "ru": "розе́тка",
+   "de": "die Steckdose",
+   "genus": "f",
+   "satz": "Ноутбу́к включён в розе́тку.",
+   "satz_de": "Der Laptop steckt in der Steckdose.",
+   "hinweis": "в розе́тку – Akkusativ, denn wohin (eingesteckt)? включён – Kurzform."
+  }
+ ],
+ "raum": {
+  "start": {
+   "x": 5.5,
+   "z": -0.9,
+   "dreh": 0,
+   "neig": -0.06
+  },
+  "boden": "kovrolin",
+  "orte": [
+   {
+    "x": 5.5,
+    "z": -0.9,
+    "dreh": 0,
+    "neig": -0.06,
+    "ru": "Весь зал",
+    "de": "ganzer Saal"
+   },
+   {
+    "x": 4.6,
+    "z": -5.6,
+    "dreh": 0,
+    "neig": -0.08,
+    "ru": "Сце́на",
+    "de": "Bühne"
+   },
+   {
+    "x": 3.6,
+    "z": -1.6,
+    "dreh": 1.5707963267948966,
+    "neig": -0.1,
+    "ru": "Ка́меры",
+    "de": "Kameras"
+   },
+   {
+    "x": 7.0,
+    "z": -2.0,
+    "dreh": -2.0707963267948966,
+    "neig": -0.4,
+    "ru": "Пульт и стол",
+    "de": "Mischpult und Pressetisch"
+   },
+   {
+    "x": 2.4,
+    "z": -4.55,
+    "dreh": 1.5707963267948966,
+    "neig": -0.15,
+    "ru": "Каби́на",
+    "de": "Dolmetscherkabine"
+   }
+  ],
+  "helligkeit": 2.2,
+  "spiegel": [
+   5.5,
+   1.5,
+   -4.5
+  ],
+  "figuren": {
+   "vedushchaya": {
+    "name": "Ири́на",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#5a3a24",
+    "oben": "#8f2f3a",
+    "hose": "#23262d",
+    "x": 6.55,
+    "z": -7.95,
+    "ry": 0,
+    "podest": 0.3
+   },
+   "zhurnalist": {
+    "name": "Па́вел",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#4a6078",
+    "hose": "#2f333a",
+    "x": 5.2,
+    "z": -4.3,
+    "ry": 3.141592653589793
+   },
+   "zhurnalistka": {
+    "name": "А́нна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#2c2420",
+    "oben": "#b0674a",
+    "hose": "#3a4a5f",
+    "x": 3.15,
+    "z": -3.7,
+    "ry": 3.141592653589793,
+    "sitzt": true,
+    "beine": true,
+    "podest": 0.01
+   },
+   "operator": {
+    "name": "И́горь",
+    "stimme": "maennlich",
+    "haar": "#4a3424",
+    "oben": "#4a5a46",
+    "hose": "#2c3038",
+    "x": 0.85,
+    "z": -1.5,
+    "ry": 2.41
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "itogi",
+   "ru": "Четы́ре часа́ вопро́сов",
+   "de": "Vier Stunden Fragen",
+   "zeichen": "🎙️",
+   "thema": "Was ist „Ито́ги го́да“? 10. Dezember 2026",
+   "quellen": [
+    [
+     "Amtliche Mitschrift (kremlin.ru, 10.12.2026, CC BY 4.0)",
+     "http://kremlin.ru/events/president/transcripts/81516"
+    ],
+    [
+     "CBS News, 10.12.2026",
+     "https://www.cbsnews.com/news/putin-touts-nuclear-arsenal-success-in-ukraine-year-end-press-conference/"
+    ]
+   ],
+   "hinweis": "Die Sendung fand nicht im Kreml statt, sondern im Ausstellungsgebäude Gostiny Dwor. In dieser App spielt niemand den Präsidenten: Die Journalisten berichten, was er laut Mitschrift gesagt hat.",
+   "szenen": [
+    {
+     "ru": "До́брый день! Мы говори́м о програ́мме «Ито́ги го́да».",
+     "de": "Guten Tag! Wir sprechen über die Sendung „Bilanz des Jahres“.",
+     "wer": "vedushchaya"
+    },
+    {
+     "ru": "Она́ прошла́ в Москве́ 10 декабря́ 2026 го́да.",
+     "de": "Sie fand am 10. Dezember 2026 in Moskau statt.",
+     "wer": "vedushchaya"
+    },
+    {
+     "ru": "Президе́нт Влади́мир Пу́тин отвеча́л на вопро́сы.",
+     "de": "Präsident Wladimir Putin beantwortete Fragen.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Как до́лго?",
+     "de": "Wie lange?",
+     "wer": "zhurnalistka"
+    },
+    {
+     "ru": "Почти́ четы́ре часа́.",
+     "de": "Fast vier Stunden.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Спра́шивали журнали́сты и обы́чные лю́ди.",
+     "de": "Es fragten Journalisten und gewöhnliche Menschen.",
+     "wer": "vedushchaya"
+    },
+    {
+     "ru": "Лю́ди писа́ли и звони́ли зара́нее.",
+     "de": "Die Menschen schrieben und riefen vorher an.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Кто выбира́ет вопро́сы?",
+     "de": "Wer wählt die Fragen aus?",
+     "wer": "zhurnalistka"
+    },
+    {
+     "ru": "Кри́тики говоря́т, что их выбира́ют зара́нее.",
+     "de": "Kritiker sagen, dass man sie vorher auswählt.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Зна́чит, не ка́ждый вопро́с прозвучи́т.",
+     "de": "Also ist nicht jede Frage zu hören.",
+     "wer": "zhurnalistka"
+    },
+    {
+     "ru": "Ве́рно. Э́то ва́жно по́мнить.",
+     "de": "Richtig. Das sollte man sich merken.",
+     "wer": "vedushchaya"
+    },
+    {
+     "ru": "Я держа́л ка́меру четы́ре часа́. Рука́ боли́т до сих пор!",
+     "de": "Ich habe vier Stunden die Kamera gehalten. Der Arm tut noch immer weh!",
+     "wer": "operator"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Когда́ прошла́ програ́мма?",
+     "de": "Wann fand die Sendung statt?",
+     "richtig": {
+      "ru": "10 декабря́ 2026 го́да.",
+      "de": "Am 10. Dezember 2026."
+     },
+     "falsch": [
+      {
+       "ru": "12 декабря́ 1993 го́да.",
+       "de": "Am 12. Dezember 1993.",
+       "hinweis": "Da stimmte man über die Verfassung ab."
+      },
+      {
+       "ru": "1 января́ 2026 го́да.",
+       "de": "Am 1. Januar 2026.",
+       "hinweis": "Eine Bilanz des Jahres zieht man am Ende."
+      }
+     ]
+    },
+    {
+     "ru": "Как до́лго она́ шла?",
+     "de": "Wie lange dauerte sie?",
+     "richtig": {
+      "ru": "Почти́ четы́ре часа́.",
+      "de": "Fast vier Stunden."
+     },
+     "falsch": [
+      {
+       "ru": "Четы́ре мину́ты.",
+       "de": "Vier Minuten.",
+       "hinweis": "Dann täte dem Kameramann nichts weh."
+      },
+      {
+       "ru": "Четы́ре дня.",
+       "de": "Vier Tage.",
+       "hinweis": "Lang war sie, aber so lang nicht."
+      }
+     ]
+    },
+    {
+     "ru": "Что говоря́т кри́тики?",
+     "de": "Was sagen Kritiker?",
+     "richtig": {
+      "ru": "Что вопро́сы выбира́ют зара́нее.",
+      "de": "Dass die Fragen vorher ausgewählt werden."
+     },
+     "falsch": [
+      {
+       "ru": "Что вопро́сов бы́ло ма́ло.",
+       "de": "Dass es wenige Fragen gab.",
+       "hinweis": "Vier Stunden lang wurde gefragt. Hör den neunten Satz noch einmal."
+      },
+      {
+       "ru": "Что ка́мера не рабо́тала.",
+       "de": "Dass die Kamera nicht funktionierte.",
+       "hinweis": "Der Kameramann filmte die ganze Zeit."
+      }
+     ]
+    },
+    {
+     "ru": "Что боли́т у опера́тора?",
+     "de": "Was tut dem Kameramann weh?",
+     "richtig": {
+      "ru": "Рука́.",
+      "de": "Der Arm."
+     },
+     "falsch": [
+      {
+       "ru": "Голова́.",
+       "de": "Der Kopf.",
+       "hinweis": "Bei vier Stunden Reden möglich, aber er nennt etwas anderes."
+      },
+      {
+       "ru": "Нога́.",
+       "de": "Das Bein.",
+       "hinweis": "Er hielt die Kamera. Womit?"
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    5,
+    7,
+    9,
+    12
+   ]
+  },
+  {
+   "id": "omsk",
+   "ru": "Столи́ца в О́мске?",
+   "de": "Hauptstadt Omsk?",
+   "zeichen": "🗺️",
+   "thema": "Ein Vorschlag, ein Scherz und eine Antwort – direkte und indirekte Rede",
+   "quellen": [
+    [
+     "Amtliche Mitschrift (kremlin.ru, 10.12.2026, CC BY 4.0)",
+     "http://kremlin.ru/events/president/transcripts/81516"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Был и весёлый вопро́с.",
+     "de": "Es gab auch eine lustige Frage.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Гость из О́мска предложи́л перенести́ столи́цу.",
+     "de": "Ein Gast aus Omsk schlug vor, die Hauptstadt zu verlegen.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Куда́?",
+     "de": "Wohin?",
+     "wer": "zhurnalistka"
+    },
+    {
+     "ru": "В Омск, в Сиби́рь!",
+     "de": "Nach Omsk, nach Sibirien!",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "И что отве́тил президе́нт?",
+     "de": "Und was antwortete der Präsident?",
+     "wer": "zhurnalistka"
+    },
+    {
+     "ru": "Цита́та: «Иде́я неплоха́я на са́мом де́ле».",
+     "de": "Zitat: „Eigentlich keine schlechte Idee.“",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Он сказа́л, что в О́мске хоро́ший кли́мат.",
+     "de": "Er sagte, in Omsk sei das Klima gut.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "В О́мске зимо́й ми́нус два́дцать!",
+     "de": "In Omsk sind es im Winter minus zwanzig Grad!",
+     "wer": "operator"
+    },
+    {
+     "ru": "Он сказа́л, что там мно́го со́лнечных дней.",
+     "de": "Er sagte, dass es dort viele Sonnentage gebe.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Зна́чит, мы переезжа́ем?",
+     "de": "Dann ziehen wir also um?",
+     "wer": "operator"
+    },
+    {
+     "ru": "Нет. Он доба́вил, что столи́ца – Москва́.",
+     "de": "Nein. Er fügte hinzu, die Hauptstadt sei Moskau.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Хорошо́. У меня́ нет тёплой ша́пки.",
+     "de": "Gut. Ich habe keine warme Mütze.",
+     "wer": "operator"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что предложи́л гость?",
+     "de": "Was schlug der Gast vor?",
+     "richtig": {
+      "ru": "Перенести́ столи́цу в Омск.",
+      "de": "Die Hauptstadt nach Omsk zu verlegen."
+     },
+     "falsch": [
+      {
+       "ru": "Постро́ить дворе́ц в Москве́.",
+       "de": "In Moskau einen Palast zu bauen.",
+       "hinweis": "Es ging um eine andere Stadt."
+      },
+      {
+       "ru": "Пое́хать в о́тпуск в Со́чи.",
+       "de": "In den Urlaub nach Sotschi zu fahren.",
+       "hinweis": "Nach Sonne klingt es, aber es ging um die Hauptstadt."
+      }
+     ]
+    },
+    {
+     "ru": "Что президе́нт сказа́л о кли́мате?",
+     "de": "Was sagte der Präsident über das Klima?",
+     "richtig": {
+      "ru": "Он сказа́л, что кли́мат хоро́ший.",
+      "de": "Er sagte, das Klima sei gut."
+     },
+     "falsch": [
+      {
+       "ru": "Он спроси́л, хоро́ший ли кли́мат.",
+       "de": "Er fragte, ob das Klima gut sei.",
+       "hinweis": "Er fragte nicht, er behauptete es: сказа́л, что …"
+      },
+      {
+       "ru": "Он сказа́л, что там хо́лодно.",
+       "de": "Er sagte, es sei dort kalt.",
+       "hinweis": "Das wandte der Kameramann ein."
+      }
+     ]
+    },
+    {
+     "ru": "Кака́я столи́ца оста́нется?",
+     "de": "Welche Hauptstadt bleibt?",
+     "richtig": {
+      "ru": "Москва́.",
+      "de": "Moskau."
+     },
+     "falsch": [
+      {
+       "ru": "Омск.",
+       "de": "Omsk.",
+       "hinweis": "Das war nur der Vorschlag."
+      },
+      {
+       "ru": "Петербу́рг.",
+       "de": "Petersburg.",
+       "hinweis": "Es war bis 1918 Hauptstadt, kommt hier aber nicht vor."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ опера́тор рад?",
+     "de": "Warum freut sich der Kameramann?",
+     "richtig": {
+      "ru": "У него́ нет тёплой ша́пки.",
+      "de": "Er hat keine warme Mütze."
+     },
+     "falsch": [
+      {
+       "ru": "Он лю́бит Омск.",
+       "de": "Er liebt Omsk.",
+       "hinweis": "Ihm ist es dort zu kalt."
+      },
+      {
+       "ru": "У него́ но́вая ка́мера.",
+       "de": "Er hat eine neue Kamera.",
+       "hinweis": "Es geht ums Wetter, nicht um die Technik."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    6,
+    7,
+    11
+   ]
+  },
+  {
+   "id": "medved",
+   "ru": "Медве́дь в дере́вне",
+   "de": "Ein Bär im Dorf",
+   "zeichen": "🐻",
+   "thema": "Eine Frage aus der Taiga: was wichtiger ist",
+   "quellen": [
+    [
+     "Amtliche Mitschrift (kremlin.ru, 10.12.2026, CC BY 4.0)",
+     "http://kremlin.ru/events/president/transcripts/81516"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "В Росси́и есть но́вая пробле́ма: медве́ди.",
+     "de": "In Russland gibt es ein neues Problem: Bären.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Они́ прихо́дят в дере́вни.",
+     "de": "Sie kommen in die Dörfer.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "О́сенью они́ и́щут еду́?",
+     "de": "Suchen sie im Herbst Futter?",
+     "wer": "zhurnalistka"
+    },
+    {
+     "ru": "Да. И лю́ди спроси́ли, мо́жно ли стреля́ть.",
+     "de": "Ja. Und die Leute fragten, ob man schießen darf.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Челове́к защити́л себя́, а пото́м был суд.",
+     "de": "Ein Mensch verteidigte sich, und dann kam es zum Prozess.",
+     "wer": "vedushchaya"
+    },
+    {
+     "ru": "Президе́нт отве́тил, что медве́дь – в изве́стной сте́пени си́мвол Росси́и.",
+     "de": "Der Präsident antwortete, der Bär sei gewissermaßen ein Symbol Russlands.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Цита́та: «Мы к нему́ всегда́ бе́режно относи́лись».",
+     "de": "Zitat: „Wir sind mit ihm immer behutsam umgegangen.“",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Но он доба́вил, что жизнь челове́ка важне́е.",
+     "de": "Aber er fügte hinzu, dass das Leben des Menschen wichtiger sei.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "А в 1962 году́ бы́ло то же са́мое.",
+     "de": "Und 1962 war es genauso.",
+     "wer": "vedushchaya"
+    },
+    {
+     "ru": "Ему́ рассказа́л об э́том мини́стр.",
+     "de": "Das erzählte ihm ein Minister.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Я снима́л медве́дя в ци́рке. Он был о́чень ве́жливый.",
+     "de": "Ich habe einen Bären im Zirkus gefilmt. Er war sehr höflich.",
+     "wer": "operator"
+    },
+    {
+     "ru": "А в лесу́ они́ не смо́трят в ка́меру!",
+     "de": "Im Wald schauen sie aber nicht in die Kamera!",
+     "wer": "zhurnalistka"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Куда́ прихо́дят медве́ди?",
+     "de": "Wohin kommen die Bären?",
+     "richtig": {
+      "ru": "В дере́вни.",
+      "de": "In die Dörfer."
+     },
+     "falsch": [
+      {
+       "ru": "В Кремль.",
+       "de": "In den Kreml.",
+       "hinweis": "So weit kommen sie nicht."
+      },
+      {
+       "ru": "В цирк.",
+       "de": "In den Zirkus.",
+       "hinweis": "Dort filmte der Kameramann einen."
+      }
+     ]
+    },
+    {
+     "ru": "О чём спроси́ли лю́ди?",
+     "de": "Wonach fragten die Leute?",
+     "richtig": {
+      "ru": "Мо́жно ли стреля́ть.",
+      "de": "Ob man schießen darf."
+     },
+     "falsch": [
+      {
+       "ru": "Где купи́ть медве́дя.",
+       "de": "Wo man einen Bären kaufen kann.",
+       "hinweis": "Kaufen wollte ihn niemand."
+      },
+      {
+       "ru": "Ско́лько лет медве́дю.",
+       "de": "Wie alt der Bär ist.",
+       "hinweis": "Es ging um Notwehr."
+      }
+     ]
+    },
+    {
+     "ru": "Что важне́е, по слова́м президе́нта?",
+     "de": "Was ist laut dem Präsidenten wichtiger?",
+     "richtig": {
+      "ru": "Жизнь челове́ка.",
+      "de": "Das Leben des Menschen."
+     },
+     "falsch": [
+      {
+       "ru": "Шку́ра медве́дя.",
+       "de": "Das Fell des Bären.",
+       "hinweis": "Vom Fell ist in dieser Lektion keine Rede."
+      },
+      {
+       "ru": "Рабо́та суда́.",
+       "de": "Die Arbeit des Gerichts.",
+       "hinweis": "Hör den achten Satz noch einmal."
+      }
+     ]
+    },
+    {
+     "ru": "Что бы́ло в 1962 году́?",
+     "de": "Was war 1962?",
+     "richtig": {
+      "ru": "Така́я же пробле́ма.",
+      "de": "Das gleiche Problem."
+     },
+     "falsch": [
+      {
+       "ru": "Пе́рвая ка́мера.",
+       "de": "Die erste Kamera.",
+       "hinweis": "Kameras gab es längst."
+      },
+      {
+       "ru": "Но́вая столи́ца.",
+       "de": "Eine neue Hauptstadt.",
+       "hinweis": "Um die Hauptstadt ging es in der Omsk-Lektion."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    6,
+    8
+   ]
+  },
+  {
+   "id": "pokoleniya",
+   "ru": "Отцы́ и де́ти",
+   "de": "Väter und Söhne",
+   "zeichen": "📱",
+   "thema": "Ein junger Journalist fragt nach seiner Generation",
+   "quellen": [
+    [
+     "Amtliche Mitschrift (kremlin.ru, 10.12.2026, CC BY 4.0)",
+     "http://kremlin.ru/events/president/transcripts/81516"
+    ]
+   ],
+   "hinweis": "„Väter und Söhne“ (Отцы́ и де́ти, wörtlich „Väter und Kinder“) heißt der bekannteste Roman von Iwan Turgenjew, 1862.",
+   "szenen": [
+    {
+     "ru": "Молодо́й журнали́ст из Ли́пецка спроси́л о зу́мерах.",
+     "de": "Ein junger Journalist aus Lipezk fragte nach der Generation Z.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Ста́ршие говоря́т, что молоды́е не хотя́т рабо́тать.",
+     "de": "Die Älteren sagen, die Jungen wollten nicht arbeiten.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Моя́ ба́бушка говори́т то же са́мое!",
+     "de": "Meine Oma sagt genau das!",
+     "wer": "zhurnalistka"
+    },
+    {
+     "ru": "Президе́нт отве́тил, что ра́зница, коне́чно, есть.",
+     "de": "Der Präsident antwortete, einen Unterschied gebe es natürlich.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Он вспо́мнил пробле́му отцо́в и дете́й.",
+     "de": "Er erinnerte an das Problem der Väter und Söhne.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Как в рома́не Турге́нева?",
+     "de": "Wie in Turgenjews Roman?",
+     "wer": "zhurnalistka"
+    },
+    {
+     "ru": "Да, он сказа́л, что об э́том пи́шет кла́ссика.",
+     "de": "Ja, er sagte, darüber schreibe die klassische Literatur.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Цита́та: «Но́вые поколе́ния лу́чше нас, умне́е нас».",
+     "de": "Zitat: „Die neuen Generationen sind besser als wir, klüger als wir.“",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Э́то покажу́ ба́бушке!",
+     "de": "Das zeige ich meiner Oma!",
+     "wer": "zhurnalistka"
+    },
+    {
+     "ru": "Он сказа́л, что с молоды́ми рабо́тать интере́сно.",
+     "de": "Er sagte, mit jungen Leuten zu arbeiten sei interessant.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "А кто сего́дня несёт штати́в?",
+     "de": "Und wer trägt heute das Stativ?",
+     "wer": "operator"
+    },
+    {
+     "ru": "Молодо́е поколе́ние! А́нна, пожа́луйста.",
+     "de": "Die junge Generation! Anna, bitte.",
+     "wer": "operator"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "О ком спроси́л журнали́ст?",
+     "de": "Nach wem fragte der Journalist?",
+     "richtig": {
+      "ru": "О молодо́м поколе́нии.",
+      "de": "Nach der jungen Generation."
+     },
+     "falsch": [
+      {
+       "ru": "О Турге́неве.",
+       "de": "Nach Turgenjew.",
+       "hinweis": "Sein Roman kam erst in der Antwort vor."
+      },
+      {
+       "ru": "О медве́дях.",
+       "de": "Nach Bären.",
+       "hinweis": "Das war eine andere Frage."
+      }
+     ]
+    },
+    {
+     "ru": "Что говоря́т ста́ршие?",
+     "de": "Was sagen die Älteren?",
+     "richtig": {
+      "ru": "Молоды́е не хотя́т рабо́тать.",
+      "de": "Die Jungen wollen nicht arbeiten."
+     },
+     "falsch": [
+      {
+       "ru": "Молоды́е умне́е нас.",
+       "de": "Die Jungen sind klüger als wir.",
+       "hinweis": "Das ist das Zitat aus der Antwort."
+      },
+      {
+       "ru": "Молоды́е мно́го чита́ют.",
+       "de": "Die Jungen lesen viel.",
+       "hinweis": "So freundlich klang es nicht."
+      }
+     ]
+    },
+    {
+     "ru": "Что президе́нт сказа́л о но́вых поколе́ниях?",
+     "de": "Was sagte der Präsident über die neuen Generationen?",
+     "richtig": {
+      "ru": "Он сказа́л, что они́ лу́чше и умне́е.",
+      "de": "Er sagte, sie seien besser und klüger."
+     },
+     "falsch": [
+      {
+       "ru": "Он сказа́л, что они́ лени́вые.",
+       "de": "Er sagte, sie seien faul.",
+       "hinweis": "Das behaupten laut Frage die Älteren."
+      },
+      {
+       "ru": "Он спроси́л, где они́.",
+       "de": "Er fragte, wo sie seien.",
+       "hinweis": "Er antwortete, statt zu fragen."
+      }
+     ]
+    },
+    {
+     "ru": "Кто понесёт штати́в?",
+     "de": "Wer trägt das Stativ?",
+     "richtig": {
+      "ru": "А́нна.",
+      "de": "Anna."
+     },
+     "falsch": [
+      {
+       "ru": "Опера́тор.",
+       "de": "Der Kameramann.",
+       "hinweis": "Er findet einen Dreh, es nicht selbst zu tun."
+      },
+      {
+       "ru": "Ба́бушка.",
+       "de": "Die Oma.",
+       "hinweis": "Sie ist gar nicht da."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    4,
+    8,
+    12
+   ]
+  },
+  {
+   "id": "vrachi",
+   "ru": "Врачи́ и це́ны",
+   "de": "Ärzte und Preise",
+   "zeichen": "🏥",
+   "thema": "Sorgen des Alltags: Krankenhaus auf dem Land, Preise, Löhne",
+   "quellen": [
+    [
+     "Amtliche Mitschrift (kremlin.ru, 10.12.2026, CC BY 4.0)",
+     "http://kremlin.ru/events/president/transcripts/81516"
+    ],
+    [
+     "Fontanka: Hauptaussagen",
+     "https://www.fontanka.ru/2026/12/10/76824223/"
+    ]
+   ],
+   "hinweis": "Alle Zahlen sind Angaben des Präsidenten in der Sendung. „Reale“ Löhne heißt: nach Abzug der Inflation.",
+   "szenen": [
+    {
+     "ru": "Мно́гие спра́шивали о просты́х веща́х.",
+     "de": "Viele fragten nach einfachen Dingen.",
+     "wer": "vedushchaya"
+    },
+    {
+     "ru": "Же́нщина сказа́ла, что в их посёлке нет врача́.",
+     "de": "Eine Frau sagte, in ihrer Siedlung gebe es keinen Arzt.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Больни́цу хотя́т закры́ть.",
+     "de": "Das Krankenhaus will man schließen.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "А до го́рода далеко́ и до́рого.",
+     "de": "Und in die Stadt ist es weit und teuer.",
+     "wer": "zhurnalistka"
+    },
+    {
+     "ru": "Президе́нт призна́л, что враче́й в райо́нах не хвата́ет.",
+     "de": "Der Präsident räumte ein, dass in den Landkreisen Ärzte fehlen.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Он сказа́л, что поговори́т с губерна́тором.",
+     "de": "Er sagte, er werde mit dem Gouverneur sprechen.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "А что он сказа́л о це́нах?",
+     "de": "Und was sagte er zu den Preisen?",
+     "wer": "zhurnalistka"
+    },
+    {
+     "ru": "Он сказа́л, что инфля́ция о́коло семи́ с полови́ной проце́нтов.",
+     "de": "Er sagte, die Inflation liege bei etwa siebeneinhalb Prozent.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Он та́кже сказа́л, что зарпла́ты расту́т.",
+     "de": "Er sagte auch, dass die Löhne steigen.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Но не у всех, э́то он то́же призна́л.",
+     "de": "Aber nicht bei allen, auch das räumte er ein.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "А в магази́не, наприме́р, я́йца ста́ли доро́же.",
+     "de": "Und im Laden sind zum Beispiel Eier teurer geworden.",
+     "wer": "vedushchaya"
+    },
+    {
+     "ru": "Поэ́тому я тепе́рь ем ка́шу.",
+     "de": "Deshalb esse ich jetzt Brei.",
+     "wer": "operator"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Чего́ нет в посёлке?",
+     "de": "Was fehlt in der Siedlung?",
+     "richtig": {
+      "ru": "Там нет врача́.",
+      "de": "Dort gibt es keinen Arzt."
+     },
+     "falsch": [
+      {
+       "ru": "Там нет воды́.",
+       "de": "Dort gibt es kein Wasser.",
+       "hinweis": "Es ging um Gesundheit."
+      },
+      {
+       "ru": "Там нет шко́лы.",
+       "de": "Dort gibt es keine Schule.",
+       "hinweis": "Hör den zweiten Satz noch einmal."
+      }
+     ]
+    },
+    {
+     "ru": "С кем поговори́т президе́нт?",
+     "de": "Mit wem will der Präsident sprechen?",
+     "richtig": {
+      "ru": "С губерна́тором.",
+      "de": "Mit dem Gouverneur."
+     },
+     "falsch": [
+      {
+       "ru": "С врачо́м.",
+       "de": "Mit dem Arzt.",
+       "hinweis": "Ein Arzt fehlt ja gerade."
+      },
+      {
+       "ru": "С опера́тором.",
+       "de": "Mit dem Kameramann.",
+       "hinweis": "Der isst seinen Brei."
+      }
+     ]
+    },
+    {
+     "ru": "Что он сказа́л об инфля́ции?",
+     "de": "Was sagte er zur Inflation?",
+     "richtig": {
+      "ru": "О́коло семи́ с полови́ной проце́нтов.",
+      "de": "Etwa siebeneinhalb Prozent."
+     },
+     "falsch": [
+      {
+       "ru": "Инфля́ции нет.",
+       "de": "Es gibt keine Inflation.",
+       "hinweis": "Er nannte eine Zahl."
+      },
+      {
+       "ru": "Се́мьдесят проце́нтов.",
+       "de": "Siebzig Prozent.",
+       "hinweis": "Klingt ähnlich: семь ist 7, се́мьдесят ist 70."
+      }
+     ]
+    },
+    {
+     "ru": "Что ста́ло доро́же?",
+     "de": "Was wurde teurer?",
+     "richtig": {
+      "ru": "Я́йца.",
+      "de": "Eier."
+     },
+     "falsch": [
+      {
+       "ru": "Ка́ша.",
+       "de": "Der Brei.",
+       "hinweis": "Den isst der Kameramann gerade deshalb, weil anderes teurer ist."
+      },
+      {
+       "ru": "Ка́меры.",
+       "de": "Kameras.",
+       "hinweis": "Es ging um Essen."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    5,
+    6,
+    8,
+    12
+   ]
+  },
+  {
+   "id": "voyna",
+   "ru": "Когда́ бу́дет мир?",
+   "de": "Wann gibt es Frieden?",
+   "zeichen": "🕊️",
+   "thema": "Die schwerste Frage – und warum Wörter wichtig sind",
+   "quellen": [
+    [
+     "Amtliche Mitschrift (kremlin.ru, 10.12.2026, CC BY 4.0)",
+     "http://kremlin.ru/events/president/transcripts/81516"
+    ],
+    [
+     "NPR/AP, 10.12.2026",
+     "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
+    ],
+    [
+     "Fontanka: Hauptaussagen",
+     "https://www.fontanka.ru/2026/12/10/76824223/"
+    ],
+    [
+     "UN: Resolution ES-11/1",
+     "https://news.un.org/en/story/2022/03/1113152"
+    ]
+   ],
+   "hinweis": "Russland begann am 24. Februar 2022 den Großangriff auf die Ukraine. Amtlich heißt er in Russland „besondere Militäroperation“ (СВО). Die UN-Generalversammlung verlangte am 2. März 2022 mit 141 Stimmen den Abzug der russischen Truppen. Putin gab in der Sendung der Ukraine und dem Westen die Schuld; Kiew und die meisten Staaten widersprechen.",
+   "szenen": [
+    {
+     "ru": "Был оди́н гла́вный вопро́с.",
+     "de": "Es gab eine Hauptfrage.",
+     "wer": "vedushchaya"
+    },
+    {
+     "ru": "Лю́ди спра́шивали, когда́ зако́нчится война́.",
+     "de": "Die Menschen fragten, wann der Krieg endet.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "В програ́мме обы́чно говори́ли «СВО».",
+     "de": "In der Sendung sagte man meistens „SWO“.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Что зна́чит СВО?",
+     "de": "Was heißt SWO?",
+     "wer": "zhurnalistka"
+    },
+    {
+     "ru": "Э́то официа́льное назва́ние: специа́льная вое́нная опера́ция.",
+     "de": "Das ist die amtliche Bezeichnung: besondere Militäroperation.",
+     "wer": "vedushchaya"
+    },
+    {
+     "ru": "В феврале́ 2022 го́да росси́йская а́рмия вошла́ в Украи́ну.",
+     "de": "Im Februar 2022 marschierte die russische Armee in die Ukraine ein.",
+     "wer": "vedushchaya"
+    },
+    {
+     "ru": "Сто со́рок одна́ страна́ в ОО́Н потре́бовала вы́вести войска́.",
+     "de": "Hunderteinundvierzig Staaten verlangten in der UNO den Abzug der Truppen.",
+     "wer": "vedushchaya"
+    },
+    {
+     "ru": "И что отве́тил президе́нт?",
+     "de": "Und was antwortete der Präsident?",
+     "wer": "zhurnalistka"
+    },
+    {
+     "ru": "Он говори́л до́лго, но да́ты не назва́л.",
+     "de": "Er sprach lange, nannte aber kein Datum.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Он сказа́л, что винова́ты Ки́ев и За́пад.",
+     "de": "Er sagte, schuld seien Kiew und der Westen.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "В Ки́еве с э́тим не согла́сны.",
+     "de": "In Kiew ist man damit nicht einverstanden.",
+     "wer": "zhurnalistka"
+    },
+    {
+     "ru": "Гро́мко об э́том в Росси́и говоря́т немно́гие.",
+     "de": "Laut sprechen darüber in Russland nur wenige.",
+     "wer": "operator"
+    },
+    {
+     "ru": "Но ми́ра ждут о́чень мно́гие.",
+     "de": "Aber sehr viele warten auf Frieden.",
+     "wer": "operator"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "О чём спра́шивали лю́ди?",
+     "de": "Wonach fragten die Menschen?",
+     "richtig": {
+      "ru": "Когда́ зако́нчится война́.",
+      "de": "Wann der Krieg endet."
+     },
+     "falsch": [
+      {
+       "ru": "Где столи́ца Росси́и.",
+       "de": "Wo die Hauptstadt Russlands ist.",
+       "hinweis": "Das war die Lektion über Omsk."
+      },
+      {
+       "ru": "Кто вы́играл матч.",
+       "de": "Wer das Spiel gewann.",
+       "hinweis": "Es ging um etwas viel Ernsteres."
+      }
+     ]
+    },
+    {
+     "ru": "Что тако́е СВО?",
+     "de": "Was ist „SWO“?",
+     "richtig": {
+      "ru": "Официа́льное назва́ние войны́.",
+      "de": "Die amtliche Bezeichnung für den Krieg."
+     },
+     "falsch": [
+      {
+       "ru": "Назва́ние програ́ммы.",
+       "de": "Der Name der Sendung.",
+       "hinweis": "Die Sendung heißt „Ито́ги го́да“."
+      },
+      {
+       "ru": "Назва́ние па́ртии.",
+       "de": "Der Name einer Partei.",
+       "hinweis": "Hör den fünften Satz noch einmal."
+      }
+     ]
+    },
+    {
+     "ru": "Каку́ю да́ту назва́л президе́нт?",
+     "de": "Welches Datum nannte der Präsident?",
+     "richtig": {
+      "ru": "Он не назва́л да́ты.",
+      "de": "Er nannte kein Datum."
+     },
+     "falsch": [
+      {
+       "ru": "Пе́рвое января́.",
+       "de": "Den ersten Januar.",
+       "hinweis": "Er sprach lange, aber ein Datum war nicht dabei."
+      },
+      {
+       "ru": "Седьмо́е января́.",
+       "de": "Den siebten Januar.",
+       "hinweis": "Das ist das russische Weihnachten."
+      }
+     ]
+    },
+    {
+     "ru": "Чего́ потре́бовали в ОО́Н?",
+     "de": "Was verlangte man in der UNO?",
+     "richtig": {
+      "ru": "Вы́вести войска́.",
+      "de": "Die Truppen abzuziehen."
+     },
+     "falsch": [
+      {
+       "ru": "Перенести́ столи́цу.",
+       "de": "Die Hauptstadt zu verlegen.",
+       "hinweis": "Das schlug ein Gast aus Omsk vor."
+      },
+      {
+       "ru": "Закры́ть програ́мму.",
+       "de": "Die Sendung zu schließen.",
+       "hinweis": "2022 ging es um die Armee."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    6,
+    7,
+    9,
+    13
+   ]
+  },
+  {
+   "id": "chitat",
+   "ru": "Как слу́шать поли́тика",
+   "de": "Wie man einem Politiker zuhört",
+   "zeichen": "🔎",
+   "thema": "Werkzeugkasten: Tatsache oder Meinung? Wer sagt es?",
+   "quellen": [
+    [
+     "Amtliche Mitschrift (kremlin.ru, 10.12.2026, CC BY 4.0)",
+     "http://kremlin.ru/events/president/transcripts/81516"
+    ],
+    [
+     "NPR/AP, 10.12.2026",
+     "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "А́нна, ты хо́чешь стать журнали́сткой?",
+     "de": "Anna, du willst Journalistin werden?",
+     "wer": "vedushchaya"
+    },
+    {
+     "ru": "Да! С чего́ нача́ть?",
+     "de": "Ja! Womit fängt man an?",
+     "wer": "zhurnalistka"
+    },
+    {
+     "ru": "Пе́рвое: кто говори́т?",
+     "de": "Erstens: Wer spricht?",
+     "wer": "vedushchaya"
+    },
+    {
+     "ru": "Второ́е: э́то факт и́ли мне́ние?",
+     "de": "Zweitens: Ist das eine Tatsache oder eine Meinung?",
+     "wer": "vedushchaya"
+    },
+    {
+     "ru": "«В О́мске живу́т лю́ди» – э́то факт.",
+     "de": "„In Omsk leben Menschen“ – das ist eine Tatsache.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "«В О́мске лу́чше всего́» – э́то мне́ние.",
+     "de": "„In Omsk ist es am besten“ – das ist eine Meinung.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Тре́тье: мо́жно ли э́то прове́рить?",
+     "de": "Drittens: Kann man das überprüfen?",
+     "wer": "vedushchaya"
+    },
+    {
+     "ru": "Четвёртое: что говоря́т други́е исто́чники?",
+     "de": "Viertens: Was sagen andere Quellen?",
+     "wer": "vedushchaya"
+    },
+    {
+     "ru": "И после́днее: о чём он не сказа́л?",
+     "de": "Und zuletzt: Was hat er nicht gesagt?",
+     "wer": "vedushchaya"
+    },
+    {
+     "ru": "Поэ́тому мы пи́шем: «Он сказа́л, что…»?",
+     "de": "Schreiben wir deshalb: „Er sagte, dass …“?",
+     "wer": "zhurnalistka"
+    },
+    {
+     "ru": "Пра́вильно! Так ви́дно, чьи э́то слова́.",
+     "de": "Richtig! So sieht man, wessen Worte das sind.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Опера́тор говори́т, что пора́ обе́дать.",
+     "de": "Der Kameramann sagt, es sei Zeit zum Mittagessen.",
+     "wer": "operator"
+    },
+    {
+     "ru": "Э́то факт!",
+     "de": "Das ist eine Tatsache!",
+     "wer": "zhurnalistka"
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что тако́е факт?",
+     "de": "Was ist eine Tatsache?",
+     "richtig": {
+      "ru": "То, что мо́жно прове́рить.",
+      "de": "Etwas, das man überprüfen kann."
+     },
+     "falsch": [
+      {
+       "ru": "То, что мне нра́вится.",
+       "de": "Etwas, das mir gefällt.",
+       "hinweis": "Das ist eine Meinung."
+      },
+      {
+       "ru": "То, что говоря́т гро́мко.",
+       "de": "Etwas, das man laut sagt.",
+       "hinweis": "Lautstärke beweist nichts."
+      }
+     ]
+    },
+    {
+     "ru": "«В О́мске лу́чше всего́» – что э́то?",
+     "de": "„In Omsk ist es am besten“ – was ist das?",
+     "richtig": {
+      "ru": "Э́то мне́ние.",
+      "de": "Das ist eine Meinung."
+     },
+     "falsch": [
+      {
+       "ru": "Э́то факт.",
+       "de": "Das ist eine Tatsache.",
+       "hinweis": "Wie wollte man „am besten“ überprüfen?"
+      },
+      {
+       "ru": "Э́то вопро́с.",
+       "de": "Das ist eine Frage.",
+       "hinweis": "Es fehlt das Fragezeichen: Jemand behauptet etwas."
+      }
+     ]
+    },
+    {
+     "ru": "Почему́ пи́шут «он сказа́л, что…»?",
+     "de": "Warum schreibt man „er sagte, dass …“?",
+     "richtig": {
+      "ru": "Что́бы бы́ло ви́дно, чьи э́то слова́.",
+      "de": "Damit man sieht, wessen Worte es sind."
+     },
+     "falsch": [
+      {
+       "ru": "Что́бы текст был длинне́е.",
+       "de": "Damit der Text länger wird.",
+       "hinweis": "Es geht nicht um die Länge."
+      },
+      {
+       "ru": "Что́бы никто́ не по́нял.",
+       "de": "Damit es niemand versteht.",
+       "hinweis": "Im Gegenteil: Es macht den Text klarer."
+      }
+     ]
+    },
+    {
+     "ru": "Что говори́т опера́тор?",
+     "de": "Was sagt der Kameramann?",
+     "richtig": {
+      "ru": "Что пора́ обе́дать.",
+      "de": "Dass es Zeit zum Mittagessen ist."
+     },
+     "falsch": [
+      {
+       "ru": "Что он уста́л.",
+       "de": "Dass er müde ist.",
+       "hinweis": "Heute hat er vor allem Hunger."
+      },
+      {
+       "ru": "Что Омск – столи́ца.",
+       "de": "Dass Omsk die Hauptstadt ist.",
+       "hinweis": "Das war nur ein Vorschlag aus einer anderen Lektion."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    3,
+    4,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "mikrofon",
+   "ru": "Микрофо́н не рабо́тает",
+   "de": "Das Mikrofon geht nicht",
+   "zeichen": "🎙️",
+   "thema": "Weitersagen: что, ли, где",
+   "szenen": [
+    {
+     "ru": "В пресс-це́нтре начина́ется пресс-конфере́нция.",
+     "de": "Im Pressezentrum beginnt die Pressekonferenz.",
+     "blick": "stsena",
+     "ort": 0,
+     "figuren": {
+      "zhurnalist": {
+       "x": 5.2,
+       "z": -4.3,
+       "ry": 3.141592653589793
+      },
+      "vedushchaya": {
+       "x": 6.55,
+       "z": -7.95,
+       "ry": 0,
+       "podest": 0.3
+      }
+     }
+    },
+    {
+     "ru": "Веду́щая даёт сло́во Па́влу.",
+     "de": "Die Moderatorin erteilt Pawel das Wort.",
+     "blick": "vedushchaya"
+    },
+    {
+     "ru": "Па́вел берёт микрофо́н и встаёт.",
+     "de": "Pawel nimmt das Mikrofon und steht auf.",
+     "blick": "zhurnalist"
+    },
+    {
+     "ru": "Он говори́т, но его́ никто́ не слы́шит.",
+     "de": "Er spricht, aber niemand hört ihn.",
+     "blick": "zhurnalist"
+    },
+    {
+     "ru": "Повтори́те, пожа́луйста! Вас не слы́шно.",
+     "de": "Wiederholen Sie bitte! Man hört Sie nicht.",
+     "wer": "vedushchaya"
+    },
+    {
+     "ru": "Па́вел говори́т, что микрофо́н не рабо́тает.",
+     "de": "Pawel sagt, dass das Mikrofon nicht geht.",
+     "blick": "zhurnalist"
+    },
+    {
+     "ru": "А́нна спра́шивает, включён ли он.",
+     "de": "Anna fragt, ob es eingeschaltet ist.",
+     "blick": "zhurnalistka"
+    },
+    {
+     "ru": "Ой! Нет, я его́ не включи́л.",
+     "de": "Oh! Nein, ich habe es nicht eingeschaltet.",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Опера́тор смеётся за ка́мерой.",
+     "de": "Der Kameramann lacht hinter der Kamera.",
+     "blick": "operator",
+     "figuren": {
+      "operator": {
+       "x": 0.85,
+       "z": -1.5,
+       "ry": 2.41
+      }
+     }
+    },
+    {
+     "ru": "Па́вел нажима́ет кно́пку и говори́т гро́мко.",
+     "de": "Pawel drückt den Knopf und spricht laut.",
+     "blick": "zhurnalist"
+    },
+    {
+     "ru": "Скажи́те, пожа́луйста, где здесь столо́вая?",
+     "de": "Sagen Sie bitte, wo ist hier die Kantine?",
+     "wer": "zhurnalist"
+    },
+    {
+     "ru": "Весь зал смеётся: э́то пе́рвый вопро́с дня!",
+     "de": "Der ganze Saal lacht: Das ist die erste Frage des Tages!",
+     "blick": "stsena",
+     "ort": {
+      "x": 4.6,
+      "z": -5.8,
+      "dreh": 3.141592653589793,
+      "neig": -0.08
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что случи́лось с микрофо́ном?",
+     "de": "Was war mit dem Mikrofon los?",
+     "richtig": {
+      "ru": "Он был не включён.",
+      "de": "Es war nicht eingeschaltet."
+     },
+     "falsch": [
+      {
+       "ru": "Он слома́лся.",
+       "de": "Es ist kaputtgegangen.",
+       "hinweis": "Pawel gibt selbst zu, was er vergessen hat."
+      },
+      {
+       "ru": "Его́ не́ было в за́ле.",
+       "de": "Es war nicht im Saal.",
+       "hinweis": "Pawel nimmt das Mikrofon doch in die Hand."
+      }
+     ]
+    },
+    {
+     "ru": "Что спра́шивает А́нна?",
+     "de": "Was fragt Anna?",
+     "richtig": {
+      "ru": "Включён ли микрофо́н.",
+      "de": "Ob das Mikrofon eingeschaltet ist."
+     },
+     "falsch": [
+      {
+       "ru": "Где микрофо́н.",
+       "de": "Wo das Mikrofon ist.",
+       "hinweis": "Wo es ist, weiß jeder: Pawel hält es."
+      },
+      {
+       "ru": "Ско́лько вре́мени.",
+       "de": "Wie spät es ist.",
+       "hinweis": "Die Uhr kommt nicht vor."
+      }
+     ]
+    },
+    {
+     "ru": "Кто смеётся за ка́мерой?",
+     "de": "Wer lacht hinter der Kamera?",
+     "richtig": {
+      "ru": "Опера́тор.",
+      "de": "Der Kameramann."
+     },
+     "falsch": [
+      {
+       "ru": "Веду́щая.",
+       "de": "Die Moderatorin.",
+       "hinweis": "Die Moderatorin steht am Pult, nicht an der Kamera."
+      },
+      {
+       "ru": "Перево́дчик.",
+       "de": "Der Dolmetscher.",
+       "hinweis": "Vom Dolmetscher ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Како́й вопро́с задаёт Па́вел?",
+     "de": "Welche Frage stellt Pawel?",
+     "richtig": {
+      "ru": "Где здесь столо́вая?",
+      "de": "Wo ist hier die Kantine?"
+     },
+     "falsch": [
+      {
+       "ru": "Когда́ нача́ло?",
+       "de": "Wann ist Beginn?",
+       "hinweis": "Begonnen hat es doch schon. Er hat wohl Hunger."
+      },
+      {
+       "ru": "Где вы́ход?",
+       "de": "Wo ist der Ausgang?",
+       "hinweis": "Er will noch bleiben, aber etwas essen."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    4,
+    7,
+    10,
+    11
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-mikrofon": {
+    "ru": "микрофо́н",
+    "de": "das Mikrofon"
+   },
+   "ziel-u-kamera": {
+    "ru": "ка́мера",
+    "de": "die Kamera"
+   },
+   "ziel-u-ekran": {
+    "ru": "экра́н",
+    "de": "die Leinwand"
+   },
+   "ziel-u-stul": {
+    "ru": "стул",
+    "de": "der Stuhl"
+   },
+   "ziel-u-stol": {
+    "ru": "стол",
+    "de": "der Tisch"
+   },
+   "ziel-u-noutbuk": {
+    "ru": "ноутбу́к",
+    "de": "der Laptop"
+   },
+   "ziel-u-bloknot": {
+    "ru": "блокно́т",
+    "de": "der Notizblock"
+   },
+   "ziel-u-diktofon": {
+    "ru": "диктофо́н",
+    "de": "das Diktiergerät"
+   },
+   "ziel-u-naushniki": {
+    "ru": "нау́шники",
+    "de": "die Kopfhörer"
+   },
+   "ziel-u-prozhektor": {
+    "ru": "проже́ктор",
+    "de": "der Scheinwerfer"
+   },
+   "ziel-u-tribuna": {
+    "ru": "трибу́на",
+    "de": "das Rednerpult"
+   },
+   "ziel-u-vopros": {
+    "ru": "вопро́с",
+    "de": "die Frage"
+   },
+   "ziel-u-shtativ": {
+    "ru": "штати́в",
+    "de": "das Stativ"
+   },
+   "ziel-u-chasy": {
+    "ru": "часы́",
+    "de": "die Uhr"
+   },
+   "ziel-u-butylka": {
+    "ru": "буты́лка",
+    "de": "die Flasche"
+   },
+   "ziel-u-stakan": {
+    "ru": "стака́н",
+    "de": "das Trinkglas"
+   },
+   "ziel-u-beydzh": {
+    "ru": "бе́йдж",
+    "de": "das Namensschild (Ausweis)"
+   },
+   "ziel-u-stend": {
+    "ru": "пресс-волл",
+    "de": "die Pressewand"
+   },
+   "ziel-u-kolonka": {
+    "ru": "коло́нка",
+    "de": "der Lautsprecher"
+   },
+   "ziel-u-tablichka": {
+    "ru": "табли́чка",
+    "de": "das Namensschild (Tisch)"
+   },
+   "ziel-u-kreslo": {
+    "ru": "кре́сло",
+    "de": "der Sessel"
+   },
+   "ziel-u-sumka": {
+    "ru": "су́мка",
+    "de": "die Tasche"
+   },
+   "ziel-u-gazeta": {
+    "ru": "газе́та",
+    "de": "die Zeitung"
+   },
+   "ziel-u-urna": {
+    "ru": "у́рна",
+    "de": "der Abfalleimer"
+   },
+   "ziel-u-svetilnik": {
+    "ru": "свети́льник",
+    "de": "die Deckenlampe"
+   }
+  },
+  "zadaniya": {
+   "titel": "Vor der Konferenz",
+   "text": "Irina bereitet die Pressekonferenz vor. Hör zu und tippe das richtige Ding an.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "pressa01",
+     "ru": "Прове́рьте микрофо́н на столе́.",
+     "de": "Prüfen Sie das Mikrofon auf dem Tisch.",
+     "ziel": "ziel-u-mikrofon",
+     "hinweis": "Ein schwarzer Kopf an einem gebogenen Stiel.",
+     "falsch": {
+      "ziel-u-kolonka": "Das ist der Lautsprecher. Ins Mikrofon spricht man."
+     },
+     "danach": {
+      "ru": "Раз, два, три. Слы́шно!",
+      "de": "Eins, zwei, drei. Man hört!"
+     }
+    },
+    {
+     "id": "pressa02",
+     "ru": "Покажи́те, где стои́т ка́мера.",
+     "de": "Zeigen Sie, wo die Kamera steht.",
+     "ziel": "ziel-u-kamera",
+     "hinweis": "Sie steht hinten auf einem Stativ.",
+     "falsch": {
+      "ziel-u-prozhektor": "Das ist der Scheinwerfer. Die Kamera filmt.",
+      "ziel-u-shtativ": "Das ist das Stativ. Gesucht ist die Kamera darauf."
+     },
+     "danach": {
+      "ru": "Ка́мера гото́ва.",
+      "de": "Die Kamera ist bereit."
+     }
+    },
+    {
+     "id": "pressa03",
+     "ru": "Посмотри́те на экра́н.",
+     "de": "Sehen Sie auf die Leinwand.",
+     "ziel": "ziel-u-ekran",
+     "hinweis": "Die große helle Fläche hinten rechts.",
+     "falsch": {
+      "ziel-u-stend": "Das ist die blaue Pressewand. Die Leinwand ist hell."
+     },
+     "danach": {
+      "ru": "Там напи́сано «Ито́ги го́да».",
+      "de": "Dort steht „Bilanz des Jahres“."
+     }
+    },
+    {
+     "id": "pressa04",
+     "ru": "Возьми́те нау́шники для перево́да.",
+     "de": "Nehmen Sie die Kopfhörer für die Übersetzung.",
+     "ziel": "ziel-u-naushniki",
+     "hinweis": "Sie liegen in der Kabine und am Mischpult.",
+     "falsch": {
+      "ziel-u-kolonka": "Das ist der Lautsprecher. Die Kopfhörer setzt man auf den Kopf."
+     },
+     "danach": {
+      "ru": "Тепе́рь слы́шно перево́д.",
+      "de": "Jetzt hört man die Übersetzung."
+     }
+    },
+    {
+     "id": "pressa05",
+     "ru": "Запиши́те э́то в блокно́т.",
+     "de": "Schreiben Sie das in den Block.",
+     "ziel": "ziel-u-bloknot",
+     "hinweis": "Er liegt auf dem Tischchen neben der Tür.",
+     "falsch": {
+      "ziel-u-noutbuk": "Das ist der Laptop. Gesucht ist der Block aus Papier.",
+      "ziel-u-gazeta": "Das ist die Zeitung."
+     },
+     "danach": {
+      "ru": "Всё запи́сано.",
+      "de": "Alles ist notiert."
+     }
+    },
+    {
+     "id": "pressa06",
+     "ru": "Включи́те диктофо́н.",
+     "de": "Schalten Sie das Diktiergerät ein.",
+     "ziel": "ziel-u-diktofon",
+     "hinweis": "Ein kleines schwarzes Gerät neben dem Block.",
+     "falsch": {
+      "ziel-u-beydzh": "Das sind die Ausweise. Das Diktiergerät ist schwarz mit rotem Knopf."
+     },
+     "danach": {
+      "ru": "За́пись пошла́.",
+      "de": "Die Aufnahme läuft."
+     }
+    },
+    {
+     "id": "pressa07",
+     "ru": "Наде́ньте бе́йдж.",
+     "de": "Legen Sie den Ausweis an.",
+     "ziel": "ziel-u-beydzh",
+     "hinweis": "Weiße Karten mit der Aufschrift ПРЕССА.",
+     "falsch": {
+      "ziel-u-tablichka": "Das ist das Schild auf dem Tisch."
+     },
+     "danach": {
+      "ru": "Вы тепе́рь пре́сса!",
+      "de": "Sie sind jetzt Presse!"
+     }
+    },
+    {
+     "id": "pressa08",
+     "ru": "Подойди́те к трибу́не.",
+     "de": "Gehen Sie zum Rednerpult.",
+     "ziel": "ziel-u-tribuna",
+     "hinweis": "Ein hölzernes Pult auf der Bühne.",
+     "falsch": {
+      "ziel-u-stol": "Das ist der Tisch. Das Pult ist schmal und hoch."
+     },
+     "danach": {
+      "ru": "Отсю́да говори́т веду́щая.",
+      "de": "Von hier spricht die Moderatorin."
+     }
+    },
+    {
+     "id": "pressa09",
+     "ru": "Ся́дьте на стул и жди́те.",
+     "de": "Setzen Sie sich auf einen Stuhl und warten Sie.",
+     "ziel": "ziel-u-stul",
+     "hinweis": "Die blauen Stühle in Reihen.",
+     "falsch": {
+      "ziel-u-kreslo": "Das sind die Sessel auf der Bühne. Für das Publikum sind die Stühle davor."
+     },
+     "danach": {
+      "ru": "Спаси́бо, начина́ем.",
+      "de": "Danke, wir fangen an."
+     }
+    },
+    {
+     "id": "pressa10",
+     "ru": "Подними́те табли́чку с вопро́сом.",
+     "de": "Heben Sie das Schild mit der Frage.",
+     "ziel": "ziel-u-vopros",
+     "hinweis": "Auf ihr steht ВОПРОС.",
+     "falsch": {
+      "ziel-u-tablichka": "Das Namensschild zeigt, wer spricht. Gesucht ist die Karte mit ВОПРОС."
+     },
+     "danach": {
+      "ru": "Пожа́луйста, ваш вопро́с!",
+      "de": "Bitte, Ihre Frage!"
+     }
+    },
+    {
+     "id": "pressa11",
+     "ru": "Посмотри́те, ско́лько вре́мени.",
+     "de": "Sehen Sie nach, wie spät es ist.",
+     "ziel": "ziel-u-chasy",
+     "hinweis": "Die Uhr hängt an der rechten Wand.",
+     "falsch": {
+      "ziel-u-svetilnik": "Das ist die Lampe."
+     },
+     "danach": {
+      "ru": "Ро́вно три часа́.",
+      "de": "Genau drei Uhr."
+     }
+    },
+    {
+     "id": "pressa12",
+     "ru": "Нале́йте воды́ в стака́н.",
+     "de": "Gießen Sie Wasser ins Glas.",
+     "ziel": "ziel-u-stakan",
+     "hinweis": "в стака́н – wohin? Ein kleines weißes Glas auf dem Tisch.",
+     "falsch": {
+      "ziel-u-butylka": "Das ist die Flasche. Eingießen kann man in das Glas."
+     },
+     "danach": {
+      "ru": "Спаси́бо за во́ду!",
+      "de": "Danke für das Wasser!"
+     }
+    },
+    {
+     "id": "pressa13",
+     "ru": "Вы́киньте бума́гу в у́рну.",
+     "de": "Werfen Sie das Papier in den Abfalleimer.",
+     "ziel": "ziel-u-urna",
+     "hinweis": "Ein runder Eimer neben der Tür.",
+     "falsch": {
+      "ziel-u-sumka": "In die Tasche wirft man keinen Abfall."
+     },
+     "danach": {
+      "ru": "Чи́сто!",
+      "de": "Sauber!"
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "chto",
+   "titel": "Weitersagen: что, ли, когда́",
+   "zeichen": "💬",
+   "art": "luecke",
+   "regel": "<p><b>Weitersagen, was jemand gesagt hat:</b> Die Zeit bleibt wie im direkten Satz – nur die Person ändert sich.</p><table><tr><th>gesagt</th><td>Он сказа́л, <b>что</b> микрофо́н не рабо́тает.</td></tr><tr><th>Ja/Nein-Frage</th><td>Она́ спроси́ла, рабо́тает <b>ли</b> микрофо́н.</td></tr><tr><th>W-Frage</th><td>Она́ спроси́ла, <b>когда́</b> начнётся конфере́нция.</td></tr></table><p><b>ли</b> steht direkt nach dem Wort, nach dem gefragt wird.</p>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "Па́вел сказа́л, … микрофо́н не рабо́тает.",
+     "de": "Pawel hat gesagt, dass das Mikrofon nicht geht.",
+     "richtig": {
+      "text": "что",
+      "erkl": "Er stellt etwas fest: что (dass).",
+      "de": "Pawel hat gesagt, dass das Mikrofon nicht geht."
+     },
+     "falsch": [
+      {
+       "text": "ли",
+       "de": "ob",
+       "hinweis": "ли steht in Ja/Nein-Fragen und nie direkt nach dem Komma."
+      },
+      {
+       "text": "когда́",
+       "de": "wann",
+       "hinweis": "Nach dem Zeitpunkt wird hier nicht gefragt."
+      }
+     ],
+     "blick": "mikrofon"
+    },
+    {
+     "text": "А́нна спроси́ла, … начнётся конфере́нция.",
+     "de": "Anna fragte, wann die Konferenz beginnt.",
+     "richtig": {
+      "text": "когда́",
+      "erkl": "Frage nach der Zeit: когда́.",
+      "de": "Anna fragte, wann die Konferenz beginnt."
+     },
+     "falsch": [
+      {
+       "text": "что",
+       "de": "was / dass",
+       "hinweis": "Nach „was“ passt der Sinn nicht: Sie fragt nach der Zeit."
+      },
+      {
+       "text": "где",
+       "de": "wo",
+       "hinweis": "где fragt nach dem Ort."
+      }
+     ]
+    },
+    {
+     "text": "Ири́на спроси́ла, гото́в … опера́тор.",
+     "de": "Irina fragte, ob der Kameramann bereit ist.",
+     "richtig": {
+      "text": "ли",
+      "erkl": "Ja/Nein-Frage: Wort + ли.",
+      "de": "Irina fragte, ob der Kameramann bereit ist."
+     },
+     "falsch": [
+      {
+       "text": "что",
+       "de": "dass / was",
+       "hinweis": "Hier wird gefragt, nicht festgestellt."
+      },
+      {
+       "text": "е́сли",
+       "de": "falls",
+       "hinweis": "е́сли heißt „wenn/falls“ als Bedingung, nicht „ob“."
+      }
+     ],
+     "blick": "operator"
+    },
+    {
+     "text": "Па́вел спроси́л, … стои́т ка́мера.",
+     "de": "Pawel fragte, wo die Kamera steht.",
+     "richtig": {
+      "text": "где",
+      "erkl": "Frage nach dem Ort: где.",
+      "de": "Pawel fragte, wo die Kamera steht."
+     },
+     "falsch": [
+      {
+       "text": "куда́",
+       "de": "wohin",
+       "hinweis": "куда́ fragt nach der Richtung. Die Kamera steht schon."
+      },
+      {
+       "text": "когда́",
+       "de": "wann",
+       "hinweis": "Die Zeit ist nicht gemeint."
+      }
+     ],
+     "blick": "kamera"
+    },
+    {
+     "text": "Журнали́ст пи́шет, … зал по́лон.",
+     "de": "Der Journalist schreibt, dass der Saal voll ist.",
+     "richtig": {
+      "text": "что",
+      "erkl": "Er berichtet etwas: что.",
+      "de": "Der Journalist schreibt, dass der Saal voll ist."
+     },
+     "falsch": [
+      {
+       "text": "ли",
+       "de": "ob",
+       "hinweis": "ли braucht eine Frage."
+      },
+      {
+       "text": "где",
+       "de": "wo",
+       "hinweis": "Ein Ort wird hier nicht erfragt."
+      }
+     ]
+    },
+    {
+     "text": "Веду́щая спроси́ла, есть … вопро́сы.",
+     "de": "Die Moderatorin fragte, ob es Fragen gibt.",
+     "richtig": {
+      "text": "ли",
+      "erkl": "Ja/Nein-Frage: есть ли – gibt es?",
+      "de": "Die Moderatorin fragte, ob es Fragen gibt."
+     },
+     "falsch": [
+      {
+       "text": "что",
+       "de": "dass / was",
+       "hinweis": "что passt nicht vor вопро́сы."
+      },
+      {
+       "text": "е́сли",
+       "de": "falls",
+       "hinweis": "е́сли drückt eine Bedingung aus, keine Frage."
+      }
+     ]
+    },
+    {
+     "text": "Опера́тор отве́тил, … он уже́ гото́в.",
+     "de": "Der Kameramann antwortete, dass er schon bereit ist.",
+     "richtig": {
+      "text": "что",
+      "erkl": "Antwort weitergeben: что.",
+      "de": "Der Kameramann antwortete, dass er schon bereit ist."
+     },
+     "falsch": [
+      {
+       "text": "ли",
+       "de": "ob",
+       "hinweis": "Er fragt nicht, er antwortet."
+      },
+      {
+       "text": "когда́",
+       "de": "wann",
+       "hinweis": "Es geht nicht um den Zeitpunkt."
+      }
+     ]
+    },
+    {
+     "text": "Мы не зна́ем, придёт … перево́дчик.",
+     "de": "Wir wissen nicht, ob der Dolmetscher kommt.",
+     "richtig": {
+      "text": "ли",
+      "erkl": "„Ob“ ist ли nach dem gefragten Wort.",
+      "de": "Wir wissen nicht, ob der Dolmetscher kommt."
+     },
+     "falsch": [
+      {
+       "text": "что",
+       "de": "dass",
+       "hinweis": "что leitet eine Aussage ein und steht vor dem Satz, nicht nach dem Verb. Hier weiß man es nicht: ли."
+      },
+      {
+       "text": "е́сли",
+       "de": "falls",
+       "hinweis": "Nach не зна́ем heißt „ob“: ли."
+      }
+     ]
+    },
+    {
+     "text": "А́нна спроси́ла, … стои́т гла́вный стол.",
+     "de": "Anna fragte, wo der Haupttisch steht.",
+     "richtig": {
+      "text": "где",
+      "erkl": "Frage nach dem Ort: где.",
+      "de": "Anna fragte, wo der Haupttisch steht."
+     },
+     "falsch": [
+      {
+       "text": "ли",
+       "de": "ob",
+       "hinweis": "ли braucht ein Wort davor, nach dem gefragt wird."
+      },
+      {
+       "text": "что",
+       "de": "was / dass",
+       "hinweis": "что passt hier nicht: gefragt ist der Ort."
+      }
+     ],
+     "blick": "stol"
+    }
+   ]
+  },
+  {
+   "id": "peresk",
+   "titel": "Er sagte, dass …",
+   "zeichen": "🧩",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p><b>Weitersagen, was jemand gesagt hat:</b> Die Zeit bleibt wie im direkten Satz – nur die Person ändert sich.</p><table><tr><th>gesagt</th><td>Он сказа́л, <b>что</b> микрофо́н не рабо́тает.</td></tr><tr><th>Ja/Nein-Frage</th><td>Она́ спроси́ла, рабо́тает <b>ли</b> микрофо́н.</td></tr><tr><th>W-Frage</th><td>Она́ спроси́ла, <b>когда́</b> начнётся конфере́нция.</td></tr></table><p><b>ли</b> steht direkt nach dem Wort, nach dem gefragt wird.</p>",
+   "aufgaben": [
+    {
+     "ru": "Он сказа́л, что микрофо́н не рабо́тает.",
+     "de": "Er sagte, dass das Mikrofon nicht geht.",
+     "dazu": [
+      "ли"
+     ],
+     "erkl": "сказа́л, что … – Komma vor что."
+    },
+    {
+     "ru": "Она́ спроси́ла, когда́ начнётся конфере́нция.",
+     "de": "Sie fragte, wann die Konferenz beginnt.",
+     "dazu": [
+      "что"
+     ],
+     "erkl": "когда́ bleibt wie in der direkten Frage."
+    },
+    {
+     "ru": "Па́вел спроси́л, включён ли микрофо́н.",
+     "de": "Pawel fragte, ob das Mikrofon eingeschaltet ist.",
+     "dazu": [
+      "что"
+     ],
+     "namen": [
+      "Па́вел"
+     ],
+     "erkl": "включён ли – ли steht nach dem gefragten Wort."
+    },
+    {
+     "ru": "А́нна сказа́ла, что вопро́с интере́сный.",
+     "de": "Anna sagte, dass die Frage interessant ist.",
+     "dazu": [
+      "ли"
+     ],
+     "namen": [
+      "А́нна"
+     ],
+     "erkl": "Die Zeit bleibt Präsens: вопро́с интере́сный."
+    },
+    {
+     "ru": "Ири́на спроси́ла, где сиди́т опера́тор.",
+     "de": "Irina fragte, wo der Kameramann sitzt.",
+     "dazu": [
+      "куда́"
+     ],
+     "namen": [
+      "Ири́на"
+     ],
+     "erkl": "где – wo? куда́ wäre wohin?"
+    },
+    {
+     "ru": "Он отве́тил, что пе́рвый вопро́с уже́ за́дан.",
+     "de": "Er antwortete, dass die erste Frage schon gestellt ist.",
+     "dazu": [
+      "за́дана"
+     ],
+     "erkl": "вопро́с ist männlich: за́дан."
+    },
+    {
+     "ru": "Мы не зна́ем, придёт ли она́.",
+     "de": "Wir wissen nicht, ob sie kommt.",
+     "dazu": [
+      "что"
+     ],
+     "erkl": "придёт ли – ob sie kommt."
+    }
+   ]
+  },
+  {
+   "id": "paare",
+   "titel": "Wörter der Konferenz",
+   "zeichen": "🎤",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Die Wörter rund um die Pressekonferenz. Tippe links ein russisches und rechts das passende deutsche Wort an.</p>",
+   "aufgaben": [
+    {
+     "titel": "Reden",
+     "paare": [
+      [
+       "сказа́ть",
+       "sagen"
+      ],
+      [
+       "спроси́ть",
+       "fragen"
+      ],
+      [
+       "отве́тить",
+       "antworten"
+      ],
+      [
+       "повтори́ть",
+       "wiederholen"
+      ],
+      [
+       "объясни́ть",
+       "erklären"
+      ]
+     ]
+    },
+    {
+     "titel": "Die Technik",
+     "paare": [
+      [
+       "микрофо́н",
+       "das Mikrofon"
+      ],
+      [
+       "ка́мера",
+       "die Kamera"
+      ],
+      [
+       "проже́ктор",
+       "der Scheinwerfer"
+      ],
+      [
+       "нау́шники",
+       "die Kopfhörer"
+      ],
+      [
+       "коло́нка",
+       "der Lautsprecher"
+      ]
+     ]
+    },
+    {
+     "titel": "Menschen",
+     "paare": [
+      [
+       "веду́щий",
+       "der Moderator"
+      ],
+      [
+       "журнали́ст",
+       "der Journalist"
+      ],
+      [
+       "опера́тор",
+       "der Kameramann"
+      ],
+      [
+       "перево́дчик",
+       "der Dolmetscher"
+      ],
+      [
+       "го́сти",
+       "die Gäste"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

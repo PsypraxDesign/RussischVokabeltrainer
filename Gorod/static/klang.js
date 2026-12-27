@@ -6,6 +6,9 @@
 // die Wiederholung fällt dann nicht auf). Mit "pause": [60, 120] erklingt sie einzeln, dazwischen so viele Sekunden Ruhe,
 // das erste Mal nach "erstmals" Sekunden, nie mitten in gesprochene Sätze hinein.
 // "bereich": { "z_ab" | "z_bis", "sonst" }: nur dort im 3D-Raum voll zu hören, anderswo mit dem Anteil "sonst".
+// "erstmals" bei einer Schleife: sie blendet erst nach so vielen Sekunden ein. "pause": [ab 9000, …] = nur ein einziges Mal.
+// "schritte": <Zahl der Tritte in der Datei, Raster 0,55 s> – klingt nur beim Gehen im 3D-Raum, je Tritt ein anderer (werkzeuge/klang_schritte.py).
+// "datei" mit führendem "/" gehört einem anderen Modul ("/module/kpp/klang/wind.ogg").
 // Alles läuft über die Stufen hinweg, wird leise, sobald eine Stimme spricht, schweigt bei verdecktem Fenster
 // und lässt sich am Knopf neben dem Titel abschalten.
 (function () {
@@ -57,7 +60,8 @@
         const spricht = ruhe < NACHLAUF;
         k.spuren.forEach(sp => {
             if (!sp.ton) return;
-            const ziel = sp.s.laut * anteil(sp.s.bereich) * (spricht ? LEISE : 1);
+            const wartet = !sp.s.pause && sp.s.erstmals && ctx.currentTime < sp.naechste;
+            const ziel = wartet ? 0 : sp.s.laut * anteil(sp.s.bereich) * (spricht ? LEISE : 1);
             if (ziel !== sp.ziel) {
                 sp.ziel = ziel;
                 sp.gain.gain.setTargetAtTime(ziel, ctx.currentTime, spricht ? 0.08 : 0.6);
@@ -85,12 +89,23 @@
                 sp.gain.gain.value = 0;
                 sp.gain.connect(ctx.destination);
                 sp.ton = ton;
-                if (sp.s.pause) sp.naechste = ctx.currentTime + (sp.s.erstmals || 0);
-                else (sp.s.tempo || [1]).forEach(t => spiele(sp, t, true));
+                sp.naechste = ctx.currentTime + (sp.s.erstmals || 0);
+                if (!sp.s.pause && !sp.s.schritte) (sp.s.tempo || [1]).forEach(t => spiele(sp, t, true));
             } catch (e) {
                 console.warn('[Klang]', sp.url, e.message);   // ohne dieses Geräusch weiter
             }
         });
+    }
+
+    // Ein Schritt im 3D-Raum: der nächste Tritt aus der Aufnahme, leicht verstimmt, damit es nie gleich klingt
+    let trittNr = 0, trittZeit = 0;
+    function tritt() {
+        const k = jetzt, sp = k && k.spuren.filter(x => x.s.schritte && x.ton).sort((a, b) => anteil(b.s.bereich) - anteil(a.s.bereich))[0];      // mehrere Böden: die Spur, die hier am lautesten ist
+        if (!sp || !anteil(sp.s.bereich) || ctx.state !== 'running' || ctx.currentTime - trittZeit < 0.24) return;
+        trittZeit = ctx.currentTime; trittNr = (trittNr + 1 + Math.floor(Math.random() * (sp.s.schritte - 2))) % sp.s.schritte;
+        const q = ctx.createBufferSource();
+        q.buffer = sp.ton; q.playbackRate.value = 0.93 + Math.random() * 0.14; q.connect(sp.gain);
+        q.start(0, trittNr * 0.55, 0.53); sp.tritte = (sp.tritte || 0) + 1;
     }
 
     function aus() {
@@ -113,7 +128,7 @@
         aus();
         const k = jetzt = {
             id: m.id,
-            spuren: (kl.spuren || [kl]).map(s => ({ s: { ...s, laut: s.laut || 0.35 }, url: `/module/${m.id}/${s.datei}`, quellen: [] })),
+            spuren: (kl.spuren || [kl]).map(s => ({ s: { ...s, laut: s.laut || 0.35 }, url: s.datei[0] === '/' ? s.datei : `/module/${m.id}/${s.datei}`, quellen: [] })),
         };
         if (Stimmen.darfTon()) los(k);               // sonst startet es der erste Klick (unten)
     }
@@ -154,11 +169,11 @@
     }
 
     G.klang = {
-        an, aus, knopfHtml, knopf,
+        an, aus, knopfHtml, knopf, tritt,
         // für Tests: je Spur Anzahl klingender Quellen, Ziel- und Ist-Lautstärke
         zustand: () => ({
             id: jetzt && jetzt.id, laeuft: !!(jetzt && ctx && ctx.state === 'running'), zeit: ctx && +ctx.currentTime.toFixed(1),
-            spuren: jetzt ? jetzt.spuren.map(sp => ({ n: sp.quellen.length, ziel: sp.ziel && +sp.ziel.toFixed(3), ist: sp.gain && +sp.gain.gain.value.toFixed(3) })) : [],
+            spuren: jetzt ? jetzt.spuren.map(sp => ({ datei: sp.url.split('/').pop(), tritte: sp.tritte, n: sp.quellen.length, ziel: sp.ziel && +sp.ziel.toFixed(3), ist: sp.gain && +sp.gain.gain.value.toFixed(3) })) : [],
         }),
     };
 })();

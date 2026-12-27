@@ -1,0 +1,2593 @@
+{
+ "entdecken_hinweis": "Du bist mit dem Vorortzug nach Borodino gekommen, etwa zwei Stunden westlich von Moskau. Hier wurde 1812 gekämpft, heute ist es ein stiller Gedenkort. Tippe alles an: Jedes Ding hat einen Namen. Das Feld ist stark verdichtet; in Wirklichkeit liegen die Denkmäler über viele Kilometer verstreut.",
+ "woerter": [
+  {
+   "id": "pole",
+   "ru": "по́ле",
+   "de": "das Feld",
+   "genus": "n",
+   "hotspot": "hs-pole",
+   "satz": "Вокру́г большо́е по́ле.",
+   "satz_de": "Ringsum ist ein großes Feld.",
+   "hinweis": "по́ле ist sächlich, deshalb большо́е. Mehrzahl: поля́."
+  },
+  {
+   "id": "kholm",
+   "ru": "холм",
+   "de": "der Hügel",
+   "genus": "m",
+   "hotspot": "hs-kholm",
+   "satz": "Па́мятник стои́т на холме́.",
+   "satz_de": "Das Denkmal steht auf dem Hügel.",
+   "hinweis": "на холме́ – Präpositiv, denn wo? Die Betonung rückt auf die Endung."
+  },
+  {
+   "id": "pamyatnik",
+   "ru": "па́мятник",
+   "de": "das Denkmal",
+   "genus": "m",
+   "hotspot": "hs-pamyatnik",
+   "satz": "Мы идём к па́мятнику.",
+   "satz_de": "Wir gehen zum Denkmal.",
+   "hinweis": "к па́мятнику – Dativ, denn к (zu) verlangt ihn. Endung -у."
+  },
+  {
+   "id": "mogila",
+   "ru": "моги́ла",
+   "de": "das Grab",
+   "genus": "f",
+   "hotspot": "hs-mogila",
+   "satz": "Э́то моги́ла генера́ла.",
+   "satz_de": "Das ist das Grab eines Generals.",
+   "hinweis": "генера́ла – Genitiv, denn wessen Grab?"
+  },
+  {
+   "id": "obelisk",
+   "ru": "обели́ск",
+   "de": "der Obelisk",
+   "genus": "m",
+   "hotspot": "hs-obelisk",
+   "satz": "На обели́ске орёл.",
+   "satz_de": "Auf dem Obelisken ist ein Adler.",
+   "hinweis": "на обели́ске – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "oryol",
+   "ru": "орёл",
+   "de": "der Adler",
+   "genus": "m",
+   "hotspot": "hs-oryol",
+   "satz": "Орёл сиди́т высоко́.",
+   "satz_de": "Der Adler sitzt hoch oben.",
+   "hinweis": "Mehrzahl: орлы́ – das ё fällt weg."
+  },
+  {
+   "id": "venok",
+   "ru": "вено́к",
+   "de": "der Kranz",
+   "genus": "m",
+   "hotspot": "hs-venok",
+   "satz": "У моги́лы лежи́т вено́к.",
+   "satz_de": "Am Grab liegt ein Kranz.",
+   "hinweis": "у моги́лы – Genitiv, denn у (bei, an) verlangt ihn. вено́к → венки́: das о fällt aus."
+  },
+  {
+   "id": "pushka",
+   "ru": "пу́шка",
+   "de": "die Kanone",
+   "genus": "f",
+   "hotspot": "hs-pushka",
+   "satz": "Ста́рая пу́шка молчи́т.",
+   "satz_de": "Die alte Kanone schweigt.",
+   "hinweis": "ста́рая – weiblich wie пу́шка."
+  },
+  {
+   "id": "yadro",
+   "ru": "ядро́",
+   "de": "die Kanonenkugel",
+   "genus": "n",
+   "hotspot": "hs-yadro",
+   "satz": "Во́зле пу́шки лежа́т я́дра.",
+   "satz_de": "Neben der Kanone liegen Kugeln.",
+   "hinweis": "во́зле пу́шки – Genitiv, denn во́зле (neben) verlangt ihn. Mehrzahl: я́дра."
+  },
+  {
+   "id": "bereza",
+   "ru": "берёза",
+   "de": "die Birke",
+   "genus": "f",
+   "hotspot": "hs-bereza",
+   "satz": "Под берёзой тень.",
+   "satz_de": "Unter der Birke ist Schatten.",
+   "hinweis": "под берёзой – Instrumental, denn wo? под (unter)."
+  },
+  {
+   "id": "monastyr",
+   "ru": "монасты́рь",
+   "de": "das Kloster",
+   "genus": "m",
+   "hotspot": "hs-monastyr",
+   "satz": "Вдали́ стои́т монасты́рь.",
+   "satz_de": "In der Ferne steht ein Kloster.",
+   "hinweis": "монасты́рь ist männlich: в монастыре́ – im Kloster."
+  },
+  {
+   "id": "derevnya",
+   "ru": "дере́вня",
+   "de": "das Dorf",
+   "genus": "f",
+   "hotspot": "hs-derevnya",
+   "satz": "За реко́й дере́вня.",
+   "satz_de": "Hinter dem Fluss liegt ein Dorf.",
+   "hinweis": "за реко́й – Instrumental, denn wo? за (hinter)."
+  },
+  {
+   "id": "reka",
+   "ru": "река́",
+   "de": "der Fluss",
+   "genus": "f",
+   "hotspot": "hs-reka",
+   "satz": "Че́рез ре́ку идёт мост.",
+   "satz_de": "Über den Fluss führt eine Brücke.",
+   "hinweis": "че́рез ре́ку – Akkusativ, denn че́рез (über) verlangt ihn; die Betonung springt nach vorn."
+  },
+  {
+   "id": "karta",
+   "ru": "ка́рта",
+   "de": "die Karte",
+   "genus": "f",
+   "hotspot": "hs-karta",
+   "satz": "Посмотри́ на ка́рту!",
+   "satz_de": "Schau auf die Karte!",
+   "hinweis": "на ка́рту – Akkusativ, denn wohin schaust du? Endung -а → -у."
+  },
+  {
+   "id": "ukazatel",
+   "ru": "указа́тель",
+   "de": "der Wegweiser",
+   "genus": "m",
+   "hotspot": "hs-ukazatel",
+   "satz": "Указа́тель пока́зывает доро́гу.",
+   "satz_de": "Der Wegweiser zeigt den Weg.",
+   "hinweis": "доро́гу – Akkusativ, denn was zeigt er? Endung -а → -у."
+  },
+  {
+   "id": "flesh",
+   "ru": "фле́ши",
+   "de": "die Schanzen (Flèchen)",
+   "genus": "pl",
+   "hotspot": "hs-flesh",
+   "satz": "Фле́ши – э́то земляны́е валы́.",
+   "satz_de": "Die Flèchen sind Erdwälle.",
+   "hinweis": "фле́ши – meist in der Mehrzahl. земляны́е валы́ – Wälle aus Erde."
+  },
+  {
+   "id": "tank",
+   "ru": "танк",
+   "de": "der Panzer",
+   "genus": "m",
+   "hotspot": "hs-tank",
+   "satz": "Танк стои́т в па́мять о 1941 го́де.",
+   "satz_de": "Der Panzer steht zur Erinnerung an das Jahr 1941.",
+   "hinweis": "о го́де – Präpositiv, denn о (an, über) verlangt ihn."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "tropa",
+   "ru": "доро́жка",
+   "de": "der Weg",
+   "genus": "f",
+   "satz": "Доро́жка ведёт к холму́.",
+   "satz_de": "Der Weg führt zum Hügel.",
+   "hinweis": "к холму́ – Dativ, denn к (zu) verlangt ihn."
+  },
+  {
+   "id": "nebo",
+   "ru": "не́бо",
+   "de": "der Himmel",
+   "genus": "n",
+   "satz": "Сего́дня не́бо се́рое.",
+   "satz_de": "Heute ist der Himmel grau.",
+   "hinweis": "се́рое – sächlich wie не́бо."
+  },
+  {
+   "id": "oblako",
+   "ru": "о́блако",
+   "de": "die Wolke",
+   "genus": "n",
+   "satz": "По не́бу плывёт о́блако.",
+   "satz_de": "Am Himmel zieht eine Wolke.",
+   "hinweis": "по не́бу – Dativ, denn по (entlang, über) verlangt ihn."
+  },
+  {
+   "id": "trava",
+   "ru": "трава́",
+   "de": "das Gras",
+   "genus": "f",
+   "satz": "Трава́ ещё зелёная.",
+   "satz_de": "Das Gras ist noch grün.",
+   "hinweis": "ещё – noch. зелёная – weiblich wie трава́."
+  },
+  {
+   "id": "romashka",
+   "ru": "рома́шка",
+   "de": "die Kamille (Margerite)",
+   "genus": "f",
+   "satz": "Ма́ша рвёт рома́шки.",
+   "satz_de": "Mascha pflückt Margeriten.",
+   "hinweis": "рома́шки – Akkusativ Mehrzahl, denn was pflückt sie?"
+  },
+  {
+   "id": "kust",
+   "ru": "куст",
+   "de": "der Busch",
+   "genus": "m",
+   "satz": "За кусто́м сиди́т пти́ца.",
+   "satz_de": "Hinter dem Busch sitzt ein Vogel.",
+   "hinweis": "за кусто́м – Instrumental, denn wo? за (hinter)."
+  },
+  {
+   "id": "list",
+   "ru": "ли́стья",
+   "de": "die Blätter",
+   "genus": "pl",
+   "satz": "Ли́стья на берёзе желте́ют.",
+   "satz_de": "Die Blätter an der Birke werden gelb.",
+   "hinweis": "Einzahl лист, Mehrzahl ли́стья. на берёзе – Präpositiv, denn wo?"
+  },
+  {
+   "id": "most",
+   "ru": "мост",
+   "de": "die Brücke",
+   "genus": "m",
+   "satz": "Мы стои́м на мосту́.",
+   "satz_de": "Wir stehen auf der Brücke.",
+   "hinweis": "на мосту́ – Präpositiv, denn wo? Sonderendung -у́."
+  },
+  {
+   "id": "stog",
+   "ru": "стог",
+   "de": "der Heuhaufen",
+   "genus": "m",
+   "satz": "В по́ле стои́т стог.",
+   "satz_de": "Auf dem Feld steht ein Heuhaufen.",
+   "hinweis": "в по́ле – Präpositiv, denn wo? по́ле bleibt gleich."
+  },
+  {
+   "id": "vorona",
+   "ru": "воро́на",
+   "de": "die Krähe",
+   "genus": "f",
+   "satz": "Воро́на сиди́т на фонаре́.",
+   "satz_de": "Eine Krähe sitzt auf der Laterne.",
+   "hinweis": "на фонаре́ – Präpositiv, denn wo? Endung -е́."
+  },
+  {
+   "id": "fonar",
+   "ru": "фона́рь",
+   "de": "die Laterne",
+   "genus": "m",
+   "satz": "Фона́рь стои́т у доро́жки.",
+   "satz_de": "Die Laterne steht am Weg.",
+   "hinweis": "у доро́жки – Genitiv, denn у (bei) verlangt ihn."
+  },
+  {
+   "id": "skameyka",
+   "ru": "скаме́йка",
+   "de": "die Bank",
+   "genus": "f",
+   "satz": "Дава́й ся́дем на скаме́йку!",
+   "satz_de": "Setzen wir uns auf die Bank!",
+   "hinweis": "на скаме́йку – Akkusativ, denn wohin? Endung -а → -у."
+  },
+  {
+   "id": "urna",
+   "ru": "у́рна",
+   "de": "der Abfalleimer",
+   "genus": "f",
+   "satz": "Брось бума́жку в у́рну.",
+   "satz_de": "Wirf das Papier in den Abfalleimer.",
+   "hinweis": "в у́рну – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "ryukzak",
+   "ru": "рюкза́к",
+   "de": "der Rucksack",
+   "genus": "m",
+   "satz": "Рюкза́к лежи́т на скаме́йке.",
+   "satz_de": "Der Rucksack liegt auf der Bank.",
+   "hinweis": "на скаме́йке – Präpositiv, denn wo? Endung -е."
+  },
+  {
+   "id": "termos",
+   "ru": "те́рмос",
+   "de": "die Thermoskanne",
+   "genus": "m",
+   "satz": "В те́рмосе горя́чий чай.",
+   "satz_de": "In der Thermoskanne ist heißer Tee.",
+   "hinweis": "в те́рмосе – Präpositiv, denn wo?"
+  },
+  {
+   "id": "korzina",
+   "ru": "корзи́на с землёй",
+   "de": "der Schanzkorb",
+   "genus": "f",
+   "satz": "Корзи́ны с землёй защища́ли солда́т.",
+   "satz_de": "Körbe mit Erde schützten die Soldaten.",
+   "hinweis": "с землёй – Instrumental, denn с (mit). солда́т – Akkusativ Mehrzahl, denn wen?"
+  },
+  {
+   "id": "koleso",
+   "ru": "колесо́",
+   "de": "das Rad",
+   "genus": "n",
+   "satz": "У пу́шки два колеса́.",
+   "satz_de": "Die Kanone hat zwei Räder.",
+   "hinweis": "Nach два steht der Genitiv Einzahl: колеса́."
+  },
+  {
+   "id": "lafet",
+   "ru": "лафе́т",
+   "de": "die Lafette (das Kanonengestell)",
+   "genus": "m",
+   "satz": "Ствол лежи́т на лафе́те.",
+   "satz_de": "Das Rohr liegt auf dem Gestell.",
+   "hinweis": "на лафе́те – Präpositiv, denn wo?"
+  },
+  {
+   "id": "doska",
+   "ru": "мемориа́льная доска́",
+   "de": "die Gedenktafel",
+   "genus": "f",
+   "satz": "На доске́ золоты́е бу́квы.",
+   "satz_de": "Auf der Tafel sind goldene Buchstaben.",
+   "hinweis": "на доске́ – Präpositiv, denn wo? Endung -а́ → -е́."
+  },
+  {
+   "id": "nadpis",
+   "ru": "на́дпись",
+   "de": "die Inschrift",
+   "genus": "f",
+   "satz": "Прочита́й на́дпись.",
+   "satz_de": "Lies die Inschrift.",
+   "hinweis": "на́дпись ist weiblich und bleibt im Akkusativ gleich."
+  },
+  {
+   "id": "kupol",
+   "ru": "купо́льчик",
+   "de": "die kleine Kuppel",
+   "genus": "m",
+   "satz": "На па́мятнике золото́й купо́льчик.",
+   "satz_de": "Auf dem Denkmal ist eine kleine goldene Kuppel.",
+   "hinweis": "купо́льчик ist die Verkleinerung von ку́пол."
+  },
+  {
+   "id": "krest",
+   "ru": "крест",
+   "de": "das Kreuz",
+   "genus": "m",
+   "satz": "На ку́поле крест.",
+   "satz_de": "Auf der Kuppel ist ein Kreuz.",
+   "hinweis": "на ку́поле – Präpositiv, denn wo?"
+  },
+  {
+   "id": "tsep",
+   "ru": "цепь",
+   "de": "die Kette",
+   "genus": "f",
+   "satz": "Вокру́г моги́лы виси́т цепь.",
+   "satz_de": "Um das Grab hängt eine Kette.",
+   "hinweis": "вокру́г моги́лы – Genitiv, denn вокру́г (um … herum) verlangt ihn."
+  },
+  {
+   "id": "lenta",
+   "ru": "ле́нта",
+   "de": "die Schleife, das Band",
+   "genus": "f",
+   "satz": "На венке́ кра́сная ле́нта.",
+   "satz_de": "Am Kranz ist ein rotes Band.",
+   "hinweis": "на венке́ – Präpositiv, denn wo? вено́к → венке́."
+  },
+  {
+   "id": "postament",
+   "ru": "постаме́нт",
+   "de": "der Sockel",
+   "genus": "m",
+   "satz": "Танк стои́т на постаме́нте.",
+   "satz_de": "Der Panzer steht auf einem Sockel.",
+   "hinweis": "на постаме́нте – Präpositiv, denn wo?"
+  },
+  {
+   "id": "gid",
+   "ru": "экскурсово́д",
+   "de": "die Führerin",
+   "genus": "m",
+   "satz": "Наш экскурсово́д расска́зывает споко́йно.",
+   "satz_de": "Unsere Führerin erzählt ruhig.",
+   "hinweis": "экскурсово́д ist grammatisch männlich, auch für eine Frau."
+  },
+  {
+   "id": "masha",
+   "ru": "Ма́ша",
+   "de": "Mascha",
+   "genus": "f",
+   "satz": "Ма́ша несёт рома́шки.",
+   "satz_de": "Mascha trägt Margeriten.",
+   "hinweis": "несёт – sie trägt (zu Fuß, in eine Richtung)."
+  },
+  {
+   "id": "papa",
+   "ru": "па́па",
+   "de": "Papa",
+   "genus": "m",
+   "satz": "Па́па чита́ет ка́рту.",
+   "satz_de": "Papa liest die Karte.",
+   "hinweis": "па́па ist männlich, obwohl es auf -а endet. ка́рту – Akkusativ."
+  }
+ ],
+ "raum": {
+  "ansicht": {
+   "pole": {
+    "x": 28.6,
+    "z": -8.4,
+    "auf": {
+     "x": 45.0,
+     "y": 0.2,
+     "z": -10.5
+    }
+   }
+  },
+  "start": {
+   "x": 15,
+   "z": -2.2,
+   "dreh": 0,
+   "neig": 0.06
+  },
+  "boden": "trava",
+  "himmel": true,
+  "helligkeit": 1.8,
+  "raster": 2.5,
+  "grenzen": [
+   1.0,
+   -21.0,
+   29.0,
+   -0.8
+  ],
+  "orte": [
+   {
+    "x": 15,
+    "z": -2.2,
+    "dreh": 0,
+    "neig": 0.06,
+    "ru": "Всё по́ле",
+    "de": "ganzer Platz"
+   },
+   {
+    "x": 15,
+    "z": -11.0,
+    "dreh": 0,
+    "neig": 0.16,
+    "ru": "Гла́вный па́мятник",
+    "de": "Hauptdenkmal"
+   },
+   {
+    "x": 10.5,
+    "z": -9.5,
+    "dreh": 0.75,
+    "neig": 0.0,
+    "ru": "Пу́шки",
+    "de": "die Kanonen"
+   },
+   {
+    "x": 19.5,
+    "z": -7.5,
+    "dreh": -0.9,
+    "neig": 0.05,
+    "ru": "Па́мятники полка́м",
+    "de": "Regimentsdenkmäler"
+   },
+   {
+    "x": 9.0,
+    "z": -20.5,
+    "dreh": 0.6,
+    "neig": 0.05,
+    "ru": "Монасты́рь",
+    "de": "Blick zum Kloster"
+   },
+   {
+    "x": 22.0,
+    "z": -18.0,
+    "dreh": -0.75,
+    "neig": 0.0,
+    "ru": "Па́мять о 1941 го́де",
+    "de": "der Panzer"
+   },
+   {
+    "x": 14.2,
+    "z": -0.9,
+    "dreh": 0,
+    "neig": 0.06,
+    "ru": "Ка́рта и скаме́йка",
+    "de": "Karte und Bank",
+    "auf": {
+     "x": 14.2,
+     "y": 1.0,
+     "z": -7.1
+    }
+   }
+  ],
+  "spiegel": [
+   15,
+   3,
+   -12
+  ],
+  "figuren": {
+   "gid": {
+    "name": "А́нна Па́вловна",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a6a4a",
+    "oben": "#3f6b4c",
+    "hose": "#3a3f4a",
+    "x": 13.6,
+    "z": -10.4,
+    "ry": 0.3
+   },
+   "masha": {
+    "name": "Ма́ша",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a5a30",
+    "oben": "#d8a23f",
+    "hose": "#4f6f8f",
+    "gross": 0.78,
+    "x": 12.5,
+    "z": -8.8,
+    "ry": 2.2
+   },
+   "papa": {
+    "name": "Андре́й",
+    "stimme": "maennlich",
+    "haar": "#3a2a20",
+    "oben": "#7d93ab",
+    "hose": "#3a3f4a",
+    "x": 11.7,
+    "z": -9.8,
+    "ry": 1.3
+   }
+  }
+ },
+ "geschichten": [
+  {
+   "id": "vojna",
+   "ru": "Почему́ пришёл Наполео́н",
+   "de": "Warum Napoleon kam",
+   "zeichen": "🗺️",
+   "thema": "1812: die Vorgeschichte",
+   "quellen": [
+    [
+     "Отечественная война 1812 года (Википедия)",
+     "https://ru.wikipedia.org/wiki/Отечественная_война_1812_года"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Мы с тобо́й в Бородине́.",
+     "de": "Wir sind in Borodino.",
+     "figuren": {
+      "gid": {
+       "x": 12.4,
+       "z": -9.7,
+       "ry": 0.6
+      },
+      "masha": {
+       "x": 11.9,
+       "z": -8.9,
+       "ry": 1.4
+      },
+      "papa": {
+       "x": 11.3,
+       "z": -10.3,
+       "ry": 1.0
+      }
+     },
+     "ort": {
+      "x": 13.7,
+      "z": -6.4,
+      "auf": {
+       "x": 12.3,
+       "y": 1.3,
+       "z": -10.0
+      }
+     }
+    },
+    {
+     "ru": "Почему́ здесь па́мятники?",
+     "de": "Warum stehen hier Denkmäler?",
+     "wer": "masha",
+     "blick": "pamyatnik",
+     "ort": 1
+    },
+    {
+     "ru": "В 1812 году́ здесь была́ би́тва.",
+     "de": "Im Jahr 1812 war hier eine Schlacht.",
+     "wer": "gid",
+     "blick": "pamyatnik",
+     "ort": 1
+    },
+    {
+     "ru": "Наполео́н был импера́тором Фра́нции.",
+     "de": "Napoleon war Kaiser von Frankreich.",
+     "wer": "gid",
+     "blick": "karta",
+     "figuren": {
+      "gid": {
+       "x": 18.05,
+       "z": -6.3,
+       "ry": 0.5
+      },
+      "masha": {
+       "x": 21.0,
+       "z": -6.2,
+       "ry": -0.5
+      },
+      "papa": {
+       "x": 17.2,
+       "z": -5.7,
+       "ry": 0.7
+      }
+     },
+     "ort": {
+      "x": 19.5,
+      "z": -3.9,
+      "auf": {
+       "x": 19.5,
+       "y": 1.45,
+       "z": -7.2
+      }
+     }
+    },
+    {
+     "ru": "Он хоте́л, что́бы Росси́я не торгова́ла с А́нглией.",
+     "de": "Er wollte, dass Russland nicht mit England handelt.",
+     "wer": "gid",
+     "blick": "karta",
+     "ort": {
+      "x": 19.5,
+      "z": -3.9,
+      "auf": {
+       "x": 19.5,
+       "y": 1.45,
+       "z": -7.2
+      }
+     }
+    },
+    {
+     "ru": "А Росси́я продолжа́ла торгова́ть.",
+     "de": "Aber Russland handelte weiter.",
+     "wer": "papa",
+     "blick": "karta",
+     "ort": {
+      "x": 19.5,
+      "z": -3.9,
+      "auf": {
+       "x": 19.5,
+       "y": 1.45,
+       "z": -7.2
+      }
+     }
+    },
+    {
+     "ru": "В ию́не его́ а́рмия перешла́ ре́ку Не́ман.",
+     "de": "Im Juni überschritt seine Armee den Fluss Memel.",
+     "wer": "gid",
+     "blick": "karta",
+     "ort": {
+      "x": 19.5,
+      "z": -3.9,
+      "auf": {
+       "x": 19.5,
+       "y": 1.45,
+       "z": -7.2
+      }
+     }
+    },
+    {
+     "ru": "Э́то была́ о́чень больша́я а́рмия.",
+     "de": "Das war eine sehr große Armee.",
+     "wer": "papa"
+    },
+    {
+     "ru": "Ру́сские а́рмии отступа́ли на восто́к.",
+     "de": "Die russischen Armeen zogen sich nach Osten zurück.",
+     "wer": "gid",
+     "blick": "karta",
+     "ort": {
+      "x": 19.5,
+      "z": -3.9,
+      "auf": {
+       "x": 19.5,
+       "y": 1.45,
+       "z": -7.2
+      }
+     }
+    },
+    {
+     "ru": "Лю́ди хоте́ли большо́го сраже́ния.",
+     "de": "Die Menschen wollten eine große Schlacht.",
+     "wer": "gid"
+    },
+    {
+     "ru": "В а́вгусте кома́ндовать стал Куту́зов.",
+     "de": "Im August übernahm Kutusow den Oberbefehl.",
+     "wer": "gid",
+     "blick": "karta",
+     "ort": {
+      "x": 19.5,
+      "z": -3.9,
+      "auf": {
+       "x": 19.5,
+       "y": 1.45,
+       "z": -7.2
+      }
+     }
+    },
+    {
+     "ru": "И он реши́л дать бой здесь.",
+     "de": "Und er beschloss, hier zu kämpfen.",
+     "wer": "gid",
+     "blick": "pole",
+     "ort": 0,
+     "figuren": {
+      "gid": {
+       "x": 12.4,
+       "z": -9.7,
+       "ry": 0.6
+      },
+      "masha": {
+       "x": 11.9,
+       "z": -8.9,
+       "ry": 1.4
+      },
+      "papa": {
+       "x": 11.3,
+       "z": -10.3,
+       "ry": 1.0
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Когда́ была́ би́тва?",
+     "de": "Wann war die Schlacht?",
+     "richtig": {
+      "ru": "В 1812 году́.",
+      "de": "Im Jahr 1812."
+     },
+     "falsch": [
+      {
+       "ru": "В 1941 году́.",
+       "de": "Im Jahr 1941.",
+       "hinweis": "Das ist eine spätere Zeit. Denk an die erste Antwort der Führerin."
+      },
+      {
+       "ru": "В 1721 году́.",
+       "de": "Im Jahr 1721.",
+       "hinweis": "So weit zurück geht die Geschichte nicht."
+      }
+     ]
+    },
+    {
+     "ru": "Отку́да пришла́ а́рмия Наполео́на?",
+     "de": "Woher kam Napoleons Armee?",
+     "richtig": {
+      "ru": "Из Фра́нции.",
+      "de": "Aus Frankreich."
+     },
+     "falsch": [
+      {
+       "ru": "Из А́нглии.",
+       "de": "Aus England.",
+       "hinweis": "Mit England sollte Russland nicht handeln."
+      },
+      {
+       "ru": "Из Кита́я.",
+       "de": "Aus China.",
+       "hinweis": "Der Kaiser war Kaiser eines westlichen Landes."
+      }
+     ]
+    },
+    {
+     "ru": "Что сде́лала а́рмия в ию́не?",
+     "de": "Was tat die Armee im Juni?",
+     "richtig": {
+      "ru": "Перешла́ ре́ку Не́ман.",
+      "de": "Sie überschritt die Memel."
+     },
+     "falsch": [
+      {
+       "ru": "Постро́ила мост в Москве́.",
+       "de": "Sie baute eine Brücke in Moskau.",
+       "hinweis": "Moskau lag im Juni noch weit entfernt."
+      },
+      {
+       "ru": "Ушла́ домо́й.",
+       "de": "Sie ging nach Hause.",
+       "hinweis": "Das Gegenteil: Sie kam nach Russland."
+      }
+     ]
+    },
+    {
+     "ru": "Кто стал кома́ндовать в а́вгусте?",
+     "de": "Wer übernahm im August den Oberbefehl?",
+     "richtig": {
+      "ru": "Куту́зов.",
+      "de": "Kutusow."
+     },
+     "falsch": [
+      {
+       "ru": "Наполео́н.",
+       "de": "Napoleon.",
+       "hinweis": "Napoleon führte die andere Seite."
+      },
+      {
+       "ru": "Толсто́й.",
+       "de": "Tolstoi.",
+       "hinweis": "Tolstoi hat später darüber geschrieben."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    3,
+    7,
+    9,
+    11
+   ]
+  },
+  {
+   "id": "den",
+   "ru": "Оди́н день в Бородине́",
+   "de": "Der Tag von Borodino",
+   "zeichen": "🕯️",
+   "thema": "26. August (7. September) 1812, ruhig erzählt",
+   "quellen": [
+    [
+     "Бородинское сражение (Википедия)",
+     "https://ru.wikipedia.org/wiki/Бородинское_сражение"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Э́то бы́ло 26 а́вгуста по ста́рому сти́лю.",
+     "de": "Es war am 26. August nach dem alten Kalender.",
+     "wer": "gid",
+     "figuren": {
+      "gid": {
+       "x": 12.4,
+       "z": -9.7,
+       "ry": 0.6
+      },
+      "masha": {
+       "x": 11.9,
+       "z": -8.9,
+       "ry": 1.4
+      },
+      "papa": {
+       "x": 11.3,
+       "z": -10.3,
+       "ry": 1.0
+      }
+     },
+     "ort": {
+      "x": 13.7,
+      "z": -6.4,
+      "auf": {
+       "x": 12.3,
+       "y": 1.3,
+       "z": -10.0
+      }
+     }
+    },
+    {
+     "ru": "По но́вому сти́лю э́то 7 сентября́.",
+     "de": "Nach dem neuen Kalender ist das der 7. September.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Бой начался́ ра́но у́тром.",
+     "de": "Der Kampf begann früh am Morgen.",
+     "wer": "gid",
+     "blick": "pole",
+     "ort": 0
+    },
+    {
+     "ru": "Сле́ва бы́ли фле́ши Багратио́на.",
+     "de": "Links waren die Schanzen Bagrations.",
+     "wer": "gid",
+     "blick": "flesh"
+    },
+    {
+     "ru": "Там сража́лись мно́го часо́в.",
+     "de": "Dort kämpfte man viele Stunden.",
+     "wer": "gid",
+     "blick": "flesh"
+    },
+    {
+     "ru": "Генера́ла Багратио́на ра́нили в но́гу.",
+     "de": "General Bagration wurde am Bein verwundet.",
+     "wer": "gid",
+     "blick": "mogila",
+     "ort": 1
+    },
+    {
+     "ru": "В це́нтре стоя́ла батаре́я Рае́вского.",
+     "de": "In der Mitte stand die Rajewski-Batterie.",
+     "wer": "gid",
+     "blick": "kholm",
+     "ort": 1,
+     "figuren": {
+      "gid": {
+       "x": 12.6,
+       "z": -12.2,
+       "ry": 0.5
+      },
+      "masha": {
+       "x": 14.4,
+       "z": -11.0,
+       "ry": -2.4
+      },
+      "papa": {
+       "x": 15.6,
+       "z": -11.4,
+       "ry": -2.0
+      }
+     }
+    },
+    {
+     "ru": "Её взя́ли то́лько по́сле обе́да.",
+     "de": "Sie wurde erst am Nachmittag genommen.",
+     "wer": "gid",
+     "blick": "pushka",
+     "ort": 2,
+     "figuren": {
+      "gid": {
+       "x": 7.8,
+       "z": -10.8,
+       "ry": 0.4
+      },
+      "masha": {
+       "x": 9.2,
+       "z": -10.0,
+       "ry": -2.2
+      },
+      "papa": {
+       "x": 9.8,
+       "z": -11.2,
+       "ry": -1.8
+      }
+     }
+    },
+    {
+     "ru": "Ве́чером стреля́ть переста́ли.",
+     "de": "Am Abend hörte das Schießen auf.",
+     "wer": "gid",
+     "blick": "pole",
+     "ort": 0,
+     "figuren": {
+      "gid": {
+       "x": 12.4,
+       "z": -9.7,
+       "ry": 0.6
+      },
+      "masha": {
+       "x": 11.9,
+       "z": -8.9,
+       "ry": 1.4
+      },
+      "papa": {
+       "x": 11.3,
+       "z": -10.3,
+       "ry": 1.0
+      }
+     }
+    },
+    {
+     "ru": "Ско́лько люде́й поги́бло?",
+     "de": "Wie viele Menschen sind gefallen?",
+     "wer": "masha"
+    },
+    {
+     "ru": "Ру́сские потеря́ли о́коло со́рока пяти́ ты́сяч.",
+     "de": "Die Russen verloren etwa fünfundvierzigtausend.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Францу́зы – ме́ньше, но то́же о́чень мно́го.",
+     "de": "Die Franzosen weniger, aber auch sehr viele.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Дава́йте помолчи́м мину́ту.",
+     "de": "Lasst uns eine Minute schweigen.",
+     "wer": "papa",
+     "blick": "venok",
+     "ort": 1
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Где бы́ли фле́ши Багратио́на?",
+     "de": "Wo waren die Schanzen Bagrations?",
+     "richtig": {
+      "ru": "Сле́ва.",
+      "de": "Links."
+     },
+     "falsch": [
+      {
+       "ru": "Спра́ва.",
+       "de": "Rechts.",
+       "hinweis": "Die Führerin sagt die andere Seite."
+      },
+      {
+       "ru": "В лесу́.",
+       "de": "Im Wald.",
+       "hinweis": "Vom Wald ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Что случи́лось с Багратио́ном?",
+     "de": "Was geschah mit Bagration?",
+     "richtig": {
+      "ru": "Его́ ра́нили.",
+      "de": "Er wurde verwundet."
+     },
+     "falsch": [
+      {
+       "ru": "Он уе́хал домо́й.",
+       "de": "Er fuhr nach Hause.",
+       "hinweis": "Er blieb beim Kampf."
+      },
+      {
+       "ru": "Он стал импера́тором.",
+       "de": "Er wurde Kaiser.",
+       "hinweis": "Kaiser war Napoleon."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ взя́ли батаре́ю?",
+     "de": "Wann wurde die Batterie genommen?",
+     "richtig": {
+      "ru": "По́сле обе́да.",
+      "de": "Am Nachmittag."
+     },
+     "falsch": [
+      {
+       "ru": "Ра́но у́тром.",
+       "de": "Früh am Morgen.",
+       "hinweis": "Früh am Morgen begann der Kampf erst."
+      },
+      {
+       "ru": "Но́чью.",
+       "de": "In der Nacht.",
+       "hinweis": "Am Abend hörte man schon auf."
+      }
+     ]
+    },
+    {
+     "ru": "Кто потеря́л ме́ньше солда́т?",
+     "de": "Wer verlor weniger Soldaten?",
+     "richtig": {
+      "ru": "Францу́зы.",
+      "de": "Die Franzosen."
+     },
+     "falsch": [
+      {
+       "ru": "Ру́сские.",
+       "de": "Die Russen.",
+       "hinweis": "Die Russen verloren etwa fünfundvierzigtausend, die andere Seite weniger."
+      },
+      {
+       "ru": "Никто́.",
+       "de": "Niemand.",
+       "hinweis": "Beide Seiten verloren sehr viele."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    2,
+    3,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "fili",
+   "ru": "Сове́т в Филя́х и пожа́р",
+   "de": "Der Rat in Fili und der Brand",
+   "zeichen": "🔥",
+   "thema": "Wer hat gewonnen? Moskau wird aufgegeben",
+   "quellen": [
+    [
+     "Бородинское сражение (Википедия)",
+     "https://ru.wikipedia.org/wiki/Бородинское_сражение"
+    ],
+    [
+     "Совет в Филях (Российская газета)",
+     "https://rg.ru/post/sovet-v-filiah-pochemu-kutuzov-ostavil-moskvu.html"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Кто победи́л?",
+     "de": "Wer hat gewonnen?",
+     "wer": "masha",
+     "figuren": {
+      "gid": {
+       "x": 12.4,
+       "z": -9.7,
+       "ry": 0.6
+      },
+      "masha": {
+       "x": 11.9,
+       "z": -8.9,
+       "ry": 1.4
+      },
+      "papa": {
+       "x": 11.3,
+       "z": -10.3,
+       "ry": 1.0
+      }
+     },
+     "ort": {
+      "x": 13.7,
+      "z": -6.4,
+      "auf": {
+       "x": 12.3,
+       "y": 1.3,
+       "z": -10.0
+      }
+     }
+    },
+    {
+     "ru": "Э́то тру́дный вопро́с.",
+     "de": "Das ist eine schwere Frage.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Ка́ждая сторона́ говори́ла: мы победи́ли.",
+     "de": "Jede Seite sagte: Wir haben gesiegt.",
+     "wer": "gid"
+    },
+    {
+     "ru": "А пото́м Куту́зов отошёл к Москве́.",
+     "de": "Dann zog sich Kutusow nach Moskau zurück.",
+     "wer": "gid",
+     "blick": "karta",
+     "figuren": {
+      "gid": {
+       "x": 18.05,
+       "z": -6.3,
+       "ry": 0.5
+      },
+      "masha": {
+       "x": 21.0,
+       "z": -6.2,
+       "ry": -0.5
+      },
+      "papa": {
+       "x": 17.2,
+       "z": -5.7,
+       "ry": 0.7
+      }
+     },
+     "ort": {
+      "x": 19.5,
+      "z": -3.9,
+      "auf": {
+       "x": 19.5,
+       "y": 1.45,
+       "z": -7.2
+      }
+     }
+    },
+    {
+     "ru": "1 сентября́ был вое́нный сове́т в Филя́х.",
+     "de": "Am 1. September war ein Kriegsrat in Fili.",
+     "wer": "gid",
+     "blick": "karta",
+     "ort": {
+      "x": 19.5,
+      "z": -3.9,
+      "auf": {
+       "x": 19.5,
+       "y": 1.45,
+       "z": -7.2
+      }
+     }
+    },
+    {
+     "ru": "Куту́зов реши́л оста́вить Москву́.",
+     "de": "Kutusow beschloss, Moskau aufzugeben.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Без а́рмии нет Росси́и, поду́мал он.",
+     "de": "Ohne Armee gibt es kein Russland, dachte er.",
+     "wer": "papa"
+    },
+    {
+     "ru": "2 сентября́ Наполео́н вошёл в Москву́.",
+     "de": "Am 2. September zog Napoleon in Moskau ein.",
+     "wer": "gid",
+     "blick": "karta",
+     "ort": {
+      "x": 19.5,
+      "z": -3.9,
+      "auf": {
+       "x": 19.5,
+       "y": 1.45,
+       "z": -7.2
+      }
+     }
+    },
+    {
+     "ru": "Го́род почти́ опусте́л и на́чал горе́ть.",
+     "de": "Die Stadt war fast leer und begann zu brennen.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Наполео́н не получи́л ми́ра.",
+     "de": "Napoleon bekam keinen Frieden.",
+     "wer": "gid"
+    },
+    {
+     "ru": "В октябре́ францу́зы ушли́ из Москвы́.",
+     "de": "Im Oktober verließen die Franzosen Moskau.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Обра́тный путь был о́чень тяжёлым.",
+     "de": "Der Rückweg war sehr schwer.",
+     "wer": "papa",
+     "ort": {
+      "x": 8.5,
+      "z": -18.5,
+      "auf": {
+       "x": 1.0,
+       "y": 1.4,
+       "z": -33.0
+      }
+     },
+     "figuren": {
+      "gid": {
+       "x": 9.9,
+       "z": -19.6,
+       "ry": 0.5
+      },
+      "masha": {
+       "x": 9.9,
+       "z": -20.8,
+       "ry": 0.3
+      },
+      "papa": {
+       "x": 7.8,
+       "z": -20.9,
+       "ry": 0.3
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Что реши́л Куту́зов в Филя́х?",
+     "de": "Was beschloss Kutusow in Fili?",
+     "richtig": {
+      "ru": "Оста́вить Москву́.",
+      "de": "Moskau aufzugeben."
+     },
+     "falsch": [
+      {
+       "ru": "Взять Пари́ж.",
+       "de": "Paris zu nehmen.",
+       "hinweis": "Fili liegt bei Moskau, um Paris ging es nicht."
+      },
+      {
+       "ru": "Постро́ить монасты́рь.",
+       "de": "Ein Kloster zu bauen.",
+       "hinweis": "Das Kloster gehört zu einer anderen Geschichte."
+      }
+     ]
+    },
+    {
+     "ru": "Что случи́лось с Москво́й?",
+     "de": "Was geschah mit Moskau?",
+     "richtig": {
+      "ru": "Она́ горе́ла.",
+      "de": "Sie brannte."
+     },
+     "falsch": [
+      {
+       "ru": "Она́ стоя́ла по́лная люде́й.",
+       "de": "Sie stand voller Menschen da.",
+       "hinweis": "Die Stadt war fast leer."
+      },
+      {
+       "ru": "Она́ замёрзла.",
+       "de": "Sie ist erfroren.",
+       "hinweis": "Von Kälte ist hier nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Получи́л ли Наполео́н мир?",
+     "de": "Bekam Napoleon Frieden?",
+     "richtig": {
+      "ru": "Нет.",
+      "de": "Nein."
+     },
+     "falsch": [
+      {
+       "ru": "Да, сра́зу.",
+       "de": "Ja, sofort.",
+       "hinweis": "Der Satz mit ми́р sagt das Gegenteil."
+      },
+      {
+       "ru": "Да, в ию́не.",
+       "de": "Ja, im Juni.",
+       "hinweis": "Im Juni kam er erst nach Russland."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ францу́зы ушли́?",
+     "de": "Wann gingen die Franzosen?",
+     "richtig": {
+      "ru": "В октябре́.",
+      "de": "Im Oktober."
+     },
+     "falsch": [
+      {
+       "ru": "В ма́е.",
+       "de": "Im Mai.",
+       "hinweis": "Der Einzug war erst im September."
+      },
+      {
+       "ru": "В а́вгусте.",
+       "de": "Im August.",
+       "hinweis": "Im August war die Schlacht noch nicht geschlagen."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    3,
+    5,
+    7,
+    10
+   ]
+  },
+  {
+   "id": "tuchkova",
+   "ru": "Маргари́та Тучко́ва",
+   "de": "Margarita Tutschkowa",
+   "zeichen": "⛪",
+   "thema": "Eine Witwe gründet das Kloster",
+   "quellen": [
+    [
+     "Спасо-Бородинский монастырь (Википедия)",
+     "https://ru.wikipedia.org/wiki/Спасо-Бородинский_монастырь"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Что э́то там вдали́?",
+     "de": "Was ist das dort in der Ferne?",
+     "wer": "masha",
+     "blick": "monastyr",
+     "ort": 4,
+     "figuren": {
+      "gid": {
+       "x": 7.8,
+       "z": -10.8,
+       "ry": 0.4
+      },
+      "masha": {
+       "x": 9.2,
+       "z": -10.0,
+       "ry": -2.2
+      },
+      "papa": {
+       "x": 9.8,
+       "z": -11.2,
+       "ry": -1.8
+      }
+     }
+    },
+    {
+     "ru": "Э́то Спа́со-Бороди́нский монасты́рь.",
+     "de": "Das ist das Spaso-Borodinski-Kloster.",
+     "wer": "gid",
+     "blick": "monastyr",
+     "ort": 4
+    },
+    {
+     "ru": "Его́ основа́ла же́нщина.",
+     "de": "Eine Frau hat es gegründet.",
+     "wer": "gid",
+     "blick": "monastyr",
+     "ort": 4
+    },
+    {
+     "ru": "Её зва́ли Маргари́та Тучко́ва.",
+     "de": "Sie hieß Margarita Tutschkowa.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Её муж был генера́лом.",
+     "de": "Ihr Mann war General.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Он поги́б здесь, в 1812 году́.",
+     "de": "Er ist hier gefallen, im Jahr 1812.",
+     "wer": "gid",
+     "blick": "pole",
+     "ort": 0,
+     "figuren": {
+      "gid": {
+       "x": 12.4,
+       "z": -9.7,
+       "ry": 0.6
+      },
+      "masha": {
+       "x": 11.9,
+       "z": -8.9,
+       "ry": 1.4
+      },
+      "papa": {
+       "x": 11.3,
+       "z": -10.3,
+       "ry": 1.0
+      }
+     }
+    },
+    {
+     "ru": "Она́ до́лго иска́ла его́ на по́ле.",
+     "de": "Sie suchte ihn lange auf dem Feld.",
+     "wer": "gid",
+     "ort": {
+      "x": 8.5,
+      "z": -18.5,
+      "auf": {
+       "x": 1.0,
+       "y": 1.4,
+       "z": -33.0
+      }
+     },
+     "figuren": {
+      "gid": {
+       "x": 7.8,
+       "z": -20.9,
+       "ry": 0.3
+      },
+      "masha": {
+       "x": 9.9,
+       "z": -19.6,
+       "ry": 0.5
+      },
+      "papa": {
+       "x": 9.9,
+       "z": -20.8,
+       "ry": 0.3
+      }
+     }
+    },
+    {
+     "ru": "Пото́м постро́ила здесь це́рковь.",
+     "de": "Dann baute sie hier eine Kirche.",
+     "wer": "gid",
+     "blick": "monastyr",
+     "ort": 4,
+     "figuren": {
+      "gid": {
+       "x": 7.8,
+       "z": -10.8,
+       "ry": 0.4
+      },
+      "masha": {
+       "x": 9.2,
+       "z": -10.0,
+       "ry": -2.2
+      },
+      "papa": {
+       "x": 9.8,
+       "z": -11.2,
+       "ry": -1.8
+      }
+     }
+    },
+    {
+     "ru": "Ря́дом вы́рос монасты́рь.",
+     "de": "Daneben wuchs ein Kloster heran.",
+     "wer": "gid",
+     "blick": "monastyr",
+     "ort": 4
+    },
+    {
+     "ru": "Она́ ста́ла мона́хиней Мари́ей.",
+     "de": "Sie wurde Nonne und nahm den Namen Maria an.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Кака́я гру́стная и си́льная исто́рия.",
+     "de": "Was für eine traurige und starke Geschichte.",
+     "wer": "papa"
+    },
+    {
+     "ru": "Дава́йте принесём ей цветы́.",
+     "de": "Bringen wir ihr Blumen.",
+     "wer": "masha",
+     "ort": {
+      "x": 13.5,
+      "z": -1.5,
+      "auf": {
+       "x": 12.0,
+       "y": 0.65,
+       "z": -3.6
+      }
+     },
+     "figuren": {
+      "gid": {
+       "x": 10.2,
+       "z": -4.6,
+       "ry": 1.2
+      },
+      "masha": {
+       "x": 11.7,
+       "z": -3.7,
+       "ry": 0.8
+      },
+      "papa": {
+       "x": 10.0,
+       "z": -3.4,
+       "ry": 1.3
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кто основа́л монасты́рь?",
+     "de": "Wer hat das Kloster gegründet?",
+     "richtig": {
+      "ru": "Маргари́та Тучко́ва.",
+      "de": "Margarita Tutschkowa."
+     },
+     "falsch": [
+      {
+       "ru": "Куту́зов.",
+       "de": "Kutusow.",
+       "hinweis": "Kutusow war Heerführer, nicht der Gründer."
+      },
+      {
+       "ru": "Наполео́н.",
+       "de": "Napoleon.",
+       "hinweis": "Er kam von der anderen Seite."
+      }
+     ]
+    },
+    {
+     "ru": "Кем был её муж?",
+     "de": "Was war ihr Mann?",
+     "richtig": {
+      "ru": "Генера́лом.",
+      "de": "General."
+     },
+     "falsch": [
+      {
+       "ru": "Учи́телем.",
+       "de": "Lehrer.",
+       "hinweis": "Er war bei der Armee."
+      },
+      {
+       "ru": "Мона́хом.",
+       "de": "Mönch.",
+       "hinweis": "Ins Kloster ging später seine Frau."
+      }
+     ]
+    },
+    {
+     "ru": "Что она́ постро́ила снача́ла?",
+     "de": "Was baute sie zuerst?",
+     "richtig": {
+      "ru": "Це́рковь.",
+      "de": "Eine Kirche."
+     },
+     "falsch": [
+      {
+       "ru": "Музе́й.",
+       "de": "Ein Museum.",
+       "hinweis": "Das Museum entstand viel später."
+      },
+      {
+       "ru": "Мост.",
+       "de": "Eine Brücke.",
+       "hinweis": "Sie dachte an das Gedenken."
+      }
+     ]
+    },
+    {
+     "ru": "Кем она́ ста́ла?",
+     "de": "Was wurde sie?",
+     "richtig": {
+      "ru": "Мона́хиней.",
+      "de": "Nonne."
+     },
+     "falsch": [
+      {
+       "ru": "Генера́лом.",
+       "de": "General.",
+       "hinweis": "Das war ihr Mann."
+      },
+      {
+       "ru": "Худо́жницей.",
+       "de": "Malerin.",
+       "hinweis": "Sie ging ins Kloster."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    5,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "sorokpervyj",
+   "ru": "Бородино́ в 1941 году́",
+   "de": "Borodino 1941 und das Fest im September",
+   "zeichen": "🎗️",
+   "thema": "Dasselbe Feld, ein zweiter Krieg; heute Gedenktag",
+   "quellen": [
+    [
+     "Бородинское поле (Википедия)",
+     "https://ru.wikipedia.org/wiki/Бородинское_поле"
+    ]
+   ],
+   "szenen": [
+    {
+     "ru": "Почему́ здесь стои́т танк?",
+     "de": "Warum steht hier ein Panzer?",
+     "wer": "masha",
+     "blick": "tank",
+     "ort": 5,
+     "figuren": {
+      "gid": {
+       "x": 7.8,
+       "z": -10.8,
+       "ry": 0.4
+      },
+      "masha": {
+       "x": 9.2,
+       "z": -10.0,
+       "ry": -2.2
+      },
+      "papa": {
+       "x": 9.8,
+       "z": -11.2,
+       "ry": -1.8
+      }
+     }
+    },
+    {
+     "ru": "В 1941 году́ здесь сно́ва была́ война́.",
+     "de": "Im Jahr 1941 war hier wieder Krieg.",
+     "wer": "gid",
+     "blick": "tank",
+     "ort": 5
+    },
+    {
+     "ru": "Начала́сь она́ не здесь, а на за́паде.",
+     "de": "Er begann nicht hier, sondern im Westen.",
+     "wer": "gid",
+     "blick": "karta",
+     "ort": {
+      "x": 19.5,
+      "z": -3.9,
+      "auf": {
+       "x": 19.5,
+       "y": 1.45,
+       "z": -7.2
+      }
+     }
+    },
+    {
+     "ru": "В октябре́ фро́нт пришёл в Бородино́.",
+     "de": "Im Oktober kam die Front nach Borodino.",
+     "wer": "gid",
+     "blick": "pole",
+     "ort": 0
+    },
+    {
+     "ru": "Тогда́ здесь держа́лась 32-я диви́зия.",
+     "de": "Damals hielt sich hier die 32. Division.",
+     "wer": "gid",
+     "blick": "tank",
+     "ort": 5
+    },
+    {
+     "ru": "Е́ю кома́ндовал полко́вник Полосу́хин.",
+     "de": "Ihr Kommandeur war Oberst Polosuchin.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Они́ защища́ли доро́гу на Москву́.",
+     "de": "Sie verteidigten den Weg nach Moskau.",
+     "wer": "gid",
+     "blick": "tank",
+     "ort": 5
+    },
+    {
+     "ru": "Э́то о́чень серьёзное ме́сто.",
+     "de": "Das ist ein sehr ernster Ort.",
+     "wer": "papa",
+     "blick": "postament",
+     "ort": 5
+    },
+    {
+     "ru": "Ка́ждый сентя́брь здесь быва́ет День Бородина́.",
+     "de": "Jeden September gibt es hier den Tag von Borodino.",
+     "wer": "gid",
+     "blick": "pole",
+     "ort": 0,
+     "figuren": {
+      "gid": {
+       "x": 12.4,
+       "z": -9.7,
+       "ry": 0.6
+      },
+      "masha": {
+       "x": 11.9,
+       "z": -8.9,
+       "ry": 1.4
+      },
+      "papa": {
+       "x": 11.3,
+       "z": -10.3,
+       "ry": 1.0
+      }
+     }
+    },
+    {
+     "ru": "Лю́ди в стари́нных мунди́рах иду́т по по́лю.",
+     "de": "Menschen in alten Uniformen gehen über das Feld.",
+     "wer": "gid",
+     "blick": "pole"
+    },
+    {
+     "ru": "Мо́жно прие́хать и посмотре́ть.",
+     "de": "Man kann herkommen und zusehen.",
+     "wer": "gid"
+    },
+    {
+     "ru": "Я бу́ду по́мнить э́то по́ле.",
+     "de": "Ich werde dieses Feld in Erinnerung behalten.",
+     "wer": "masha",
+     "blick": "venok",
+     "ort": 1
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Когда́ здесь была́ втора́я би́тва?",
+     "de": "Wann war hier die zweite Schlacht?",
+     "richtig": {
+      "ru": "В 1941 году́.",
+      "de": "Im Jahr 1941."
+     },
+     "falsch": [
+      {
+       "ru": "В 1812 году́.",
+       "de": "Im Jahr 1812.",
+       "hinweis": "Das war die erste Schlacht."
+      },
+      {
+       "ru": "В 2000 году́.",
+       "de": "Im Jahr 2000.",
+       "hinweis": "Das ist viel zu spät."
+      }
+     ]
+    },
+    {
+     "ru": "Что стои́т здесь в па́мять о войне́?",
+     "de": "Was steht hier zur Erinnerung an diesen Krieg?",
+     "richtig": {
+      "ru": "Танк.",
+      "de": "Ein Panzer."
+     },
+     "falsch": [
+      {
+       "ru": "Самолёт.",
+       "de": "Ein Flugzeug.",
+       "hinweis": "Auf dem Sockel steht etwas mit Ketten."
+      },
+      {
+       "ru": "Кора́бль.",
+       "de": "Ein Schiff.",
+       "hinweis": "Hier ist nur Land."
+      }
+     ]
+    },
+    {
+     "ru": "Что быва́ет в сентябре́?",
+     "de": "Was findet im September statt?",
+     "richtig": {
+      "ru": "День Бородина́.",
+      "de": "Der Tag von Borodino."
+     },
+     "falsch": [
+      {
+       "ru": "Рождество́.",
+       "de": "Weihnachten.",
+       "hinweis": "Weihnachten ist im Winter."
+      },
+      {
+       "ru": "Ма́сленица.",
+       "de": "Die Butterwoche.",
+       "hinweis": "Die Butterwoche ist am Ende des Winters."
+      }
+     ]
+    },
+    {
+     "ru": "Кто говори́т, что бу́дет по́мнить по́ле?",
+     "de": "Wer sagt, dass er das Feld behalten wird?",
+     "richtig": {
+      "ru": "Ма́ша.",
+      "de": "Mascha."
+     },
+     "falsch": [
+      {
+       "ru": "Па́па.",
+       "de": "Papa.",
+       "hinweis": "Papa spricht vom ernsten Ort."
+      },
+      {
+       "ru": "Наполео́н.",
+       "de": "Napoleon.",
+       "hinweis": "Er kommt in diesem Gespräch nicht vor."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    6,
+    8
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-kholm": {
+    "ru": "холм",
+    "de": "der Hügel"
+   },
+   "ziel-u-pamyatnik": {
+    "ru": "па́мятник",
+    "de": "das Denkmal"
+   },
+   "ziel-u-mogila": {
+    "ru": "моги́ла",
+    "de": "das Grab"
+   },
+   "ziel-u-obelisk": {
+    "ru": "обели́ск",
+    "de": "der Obelisk"
+   },
+   "ziel-u-oryol": {
+    "ru": "орёл",
+    "de": "der Adler"
+   },
+   "ziel-u-venok": {
+    "ru": "вено́к",
+    "de": "der Kranz"
+   },
+   "ziel-u-pushka": {
+    "ru": "пу́шка",
+    "de": "die Kanone"
+   },
+   "ziel-u-yadro": {
+    "ru": "ядро́",
+    "de": "die Kanonenkugel"
+   },
+   "ziel-u-bereza": {
+    "ru": "берёза",
+    "de": "die Birke"
+   },
+   "ziel-u-monastyr": {
+    "ru": "монасты́рь",
+    "de": "das Kloster"
+   },
+   "ziel-u-derevnya": {
+    "ru": "дере́вня",
+    "de": "das Dorf"
+   },
+   "ziel-u-karta": {
+    "ru": "ка́рта",
+    "de": "die Karte"
+   },
+   "ziel-u-ukazatel": {
+    "ru": "указа́тель",
+    "de": "der Wegweiser"
+   },
+   "ziel-u-flesh": {
+    "ru": "фле́ши",
+    "de": "die Schanzen (Flèchen)"
+   },
+   "ziel-u-tank": {
+    "ru": "танк",
+    "de": "der Panzer"
+   },
+   "ziel-u-list": {
+    "ru": "ли́стья",
+    "de": "die Blätter"
+   },
+   "ziel-u-vorona": {
+    "ru": "воро́на",
+    "de": "die Krähe"
+   },
+   "ziel-u-koleso": {
+    "ru": "колесо́",
+    "de": "das Rad"
+   },
+   "ziel-u-postament": {
+    "ru": "постаме́нт",
+    "de": "der Sockel"
+   }
+  },
+  "zadaniya": {
+   "titel": "Spurensuche mit der Führerin",
+   "text": "Anna Pawlowna bittet dich, Dinge zu finden. Hör zu und tippe an, was sie meint.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "borodino01",
+     "ru": "Найди́ гла́вный па́мятник.",
+     "de": "Finde das Hauptdenkmal.",
+     "ziel": "ziel-u-pamyatnik",
+     "hinweis": "Die hohe schwarze Säule mit dem Kreuz auf dem Hügel.",
+     "falsch": {
+      "ziel-u-obelisk": "Das ist ein Denkmal für ein Regiment. Gesucht ist das größte auf dem Hügel."
+     },
+     "danach": {
+      "ru": "Да, э́то он.",
+      "de": "Ja, das ist es."
+     }
+    },
+    {
+     "id": "borodino02",
+     "ru": "Где похоро́нен Багратио́н?",
+     "de": "Wo ist Bagration begraben?",
+     "ziel": "ziel-u-mogila",
+     "hinweis": "Die dunkle Platte vor dem großen Denkmal.",
+     "falsch": {
+      "ziel-u-venok": "Der Kranz liegt nur am Grab."
+     },
+     "danach": {
+      "ru": "Да, здесь его́ моги́ла.",
+      "de": "Ja, hier ist sein Grab."
+     }
+    },
+    {
+     "id": "borodino03",
+     "ru": "Покажи́ вено́к.",
+     "de": "Zeig den Kranz.",
+     "ziel": "ziel-u-venok",
+     "hinweis": "Er steht am Grab, grün mit roten und weißen Blüten.",
+     "danach": {
+      "ru": "Вено́к лежи́т в па́мять о солда́тах.",
+      "de": "Der Kranz liegt zum Gedenken an die Soldaten."
+     }
+    },
+    {
+     "id": "borodino04",
+     "ru": "Найди́ пу́шку.",
+     "de": "Finde eine Kanone.",
+     "ziel": "ziel-u-pushka",
+     "hinweis": "Am Hügel, auf grünem Gestell mit Rädern.",
+     "falsch": {
+      "ziel-u-yadro": "Das sind die Kugeln.",
+      "ziel-u-koleso": "Das ist nur das Rad."
+     },
+     "danach": {
+      "ru": "Ста́рая пу́шка молчи́т.",
+      "de": "Die alte Kanone schweigt."
+     }
+    },
+    {
+     "id": "borodino05",
+     "ru": "Где лежа́т я́дра?",
+     "de": "Wo liegen die Kanonenkugeln?",
+     "ziel": "ziel-u-yadro",
+     "hinweis": "Kleine schwarze Haufen neben den Kanonen.",
+     "falsch": {
+      "ziel-u-pushka": "Das ist die Kanone selbst."
+     },
+     "danach": {
+      "ru": "Да, ста́рые я́дра.",
+      "de": "Ja, alte Kugeln."
+     }
+    },
+    {
+     "id": "borodino06",
+     "ru": "Покажи́ орла́.",
+     "de": "Zeig einen Adler.",
+     "ziel": "ziel-u-oryol",
+     "hinweis": "Oben auf einem Regimentsdenkmal.",
+     "falsch": {
+      "ziel-u-vorona": "Das ist eine Krähe, kein Adler."
+     },
+     "danach": {
+      "ru": "Орёл смо́трит на по́ле.",
+      "de": "Der Adler blickt aufs Feld."
+     }
+    },
+    {
+     "id": "borodino07",
+     "ru": "Где фле́ши?",
+     "de": "Wo sind die Schanzen?",
+     "ziel": "ziel-u-flesh",
+     "hinweis": "Die pfeilförmigen Erdwälle links.",
+     "falsch": {
+      "ziel-u-kholm": "Das ist der große Hügel in der Mitte."
+     },
+     "danach": {
+      "ru": "Да, э́то фле́ши.",
+      "de": "Ja, das sind die Flèchen."
+     }
+    },
+    {
+     "id": "borodino08",
+     "ru": "Найди́ монасты́рь.",
+     "de": "Finde das Kloster.",
+     "ziel": "ziel-u-monastyr",
+     "hinweis": "Weiße Mauern und goldene Kuppel in der Ferne links.",
+     "falsch": {
+      "ziel-u-derevnya": "Das sind Holzhäuser im Dorf."
+     },
+     "danach": {
+      "ru": "Вдали́ стои́т Спа́со-Бороди́нский монасты́рь.",
+      "de": "In der Ferne steht das Kloster."
+     }
+    },
+    {
+     "id": "borodino09",
+     "ru": "Где танк?",
+     "de": "Wo ist der Panzer?",
+     "ziel": "ziel-u-tank",
+     "hinweis": "Rechts hinten auf einem Sockel.",
+     "falsch": {
+      "ziel-u-postament": "Das ist nur der Sockel."
+     },
+     "danach": {
+      "ru": "Он напомина́ет о 1941 го́де.",
+      "de": "Er erinnert an das Jahr 1941."
+     }
+    },
+    {
+     "id": "borodino10",
+     "ru": "Покажи́ берёзу.",
+     "de": "Zeig eine Birke.",
+     "ziel": "ziel-u-bereza",
+     "hinweis": "Der weiße Stamm mit schwarzen Streifen.",
+     "falsch": {
+      "ziel-u-list": "Das sind die Blätter; tippe auf den Stamm."
+     },
+     "danach": {
+      "ru": "Берёзы тут везде́.",
+      "de": "Birken gibt es hier überall."
+     }
+    },
+    {
+     "id": "borodino11",
+     "ru": "Где указа́тель на ста́нцию?",
+     "de": "Wo ist der Wegweiser zum Bahnhof?",
+     "ziel": "ziel-u-ukazatel",
+     "hinweis": "Links vom Weg, mit zwei Schildern.",
+     "falsch": {
+      "ziel-u-karta": "Das ist die Karte."
+     },
+     "danach": {
+      "ru": "Ста́нция там.",
+      "de": "Der Bahnhof ist dort."
+     }
+    },
+    {
+     "id": "borodino12",
+     "ru": "Посмотри́ на ка́рту.",
+     "de": "Schau auf die Karte.",
+     "ziel": "ziel-u-karta",
+     "hinweis": "Die große Tafel rechts.",
+     "danach": {
+      "ru": "Здесь всё по́ле.",
+      "de": "Hier ist das ganze Feld."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "gde",
+   "titel": "Wo ist was?",
+   "zeichen": "🧭",
+   "art": "luecke",
+   "regel": "<p><b>Wo?</b> Nach <b>в</b> und <b>на</b> steht der <b>Präpositiv</b> (на холм<b>е́</b>, в по́л<b>е</b>).</p><table><tr><td>за (hinter), под (unter)</td><td>Instrumental: за реко́<b>й</b></td></tr><tr><td>у, во́зле, вокру́г</td><td>Genitiv: у моги́л<b>ы</b></td></tr><tr><td>к (zu)</td><td>Dativ: к холм<b>у́</b></td></tr></table>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "Па́мятник стои́т на ….",
+     "de": "Das Denkmal steht auf dem Hügel.",
+     "richtig": {
+      "text": "холме́",
+      "erkl": "на холме́ – Präpositiv, denn wo? Endung -е́.",
+      "de": "Das Denkmal steht auf dem Hügel."
+     },
+     "falsch": [
+      {
+       "text": "холм",
+       "de": "der Hügel",
+       "hinweis": "Das ist die Grundform. Nach на (wo?) steht der Präpositiv."
+      },
+      {
+       "text": "холму́",
+       "de": "dem Hügel (Dativ)",
+       "hinweis": "Der Dativ steht nach к."
+      }
+     ]
+    },
+    {
+     "text": "Мы идём к ….",
+     "de": "Wir gehen zum Hügel.",
+     "richtig": {
+      "text": "холму́",
+      "erkl": "к + Dativ: холм → холму́.",
+      "de": "Wir gehen zum Hügel."
+     },
+     "falsch": [
+      {
+       "text": "холме́",
+       "de": "auf dem Hügel",
+       "hinweis": "Das ist Präpositiv (wo?). Nach к steht der Dativ."
+      },
+      {
+       "text": "холм",
+       "de": "den Hügel",
+       "hinweis": "Nach к steht nicht der Akkusativ."
+      }
+     ]
+    },
+    {
+     "text": "За … дере́вня.",
+     "de": "Hinter dem Fluss ist ein Dorf.",
+     "richtig": {
+      "text": "реко́й",
+      "erkl": "за (wo?) – Instrumental: река́ → реко́й.",
+      "de": "Hinter dem Fluss ist ein Dorf."
+     },
+     "falsch": [
+      {
+       "text": "реке́",
+       "de": "im Fluss",
+       "hinweis": "Präpositiv passt nicht zu за bei „wo?“."
+      },
+      {
+       "text": "ре́ку",
+       "de": "den Fluss",
+       "hinweis": "Akkusativ nach за heißt „wohin?“."
+      }
+     ]
+    },
+    {
+     "text": "У … лежи́т вено́к.",
+     "de": "Am Grab liegt ein Kranz.",
+     "richtig": {
+      "text": "моги́лы",
+      "erkl": "у + Genitiv: моги́ла → моги́лы.",
+      "de": "Am Grab liegt ein Kranz."
+     },
+     "falsch": [
+      {
+       "text": "моги́ле",
+       "de": "im Grab",
+       "hinweis": "Nach у steht der Genitiv."
+      },
+      {
+       "text": "моги́лу",
+       "de": "das Grab",
+       "hinweis": "Akkusativ passt nicht nach у."
+      }
+     ]
+    },
+    {
+     "text": "Под … тень.",
+     "de": "Unter der Birke ist Schatten.",
+     "richtig": {
+      "text": "берёзой",
+      "erkl": "под (wo?) – Instrumental: берёза → берёзой.",
+      "de": "Unter der Birke ist Schatten."
+     },
+     "falsch": [
+      {
+       "text": "берёзу",
+       "de": "die Birke",
+       "hinweis": "Akkusativ nach под heißt „wohin?“."
+      },
+      {
+       "text": "берёзы",
+       "de": "der Birke",
+       "hinweis": "Genitiv passt nicht nach под."
+      }
+     ]
+    },
+    {
+     "text": "Танк стои́т на ….",
+     "de": "Der Panzer steht auf einem Sockel.",
+     "richtig": {
+      "text": "постаме́нте",
+      "erkl": "на + Präpositiv: постаме́нт → постаме́нте.",
+      "de": "Der Panzer steht auf einem Sockel."
+     },
+     "falsch": [
+      {
+       "text": "постаме́нт",
+       "de": "den Sockel",
+       "hinweis": "Das ist die Grundform bzw. „wohin?“."
+      },
+      {
+       "text": "постаме́нту",
+       "de": "dem Sockel",
+       "hinweis": "Dativ passt nach на hier nicht."
+      }
+     ]
+    },
+    {
+     "text": "Вокру́г … виси́т цепь.",
+     "de": "Um das Grab hängt eine Kette.",
+     "richtig": {
+      "text": "моги́лы",
+      "erkl": "вокру́г + Genitiv.",
+      "de": "Um das Grab hängt eine Kette."
+     },
+     "falsch": [
+      {
+       "text": "моги́ле",
+       "de": "im Grab",
+       "hinweis": "Nach вокру́г steht der Genitiv."
+      },
+      {
+       "text": "моги́ла",
+       "de": "das Grab",
+       "hinweis": "Das ist die Grundform."
+      }
+     ]
+    },
+    {
+     "text": "Орёл сиди́т на ….",
+     "de": "Der Adler sitzt auf dem Obelisken.",
+     "richtig": {
+      "text": "обели́ске",
+      "erkl": "на + Präpositiv: обели́ск → обели́ске.",
+      "de": "Der Adler sitzt auf dem Obelisken."
+     },
+     "falsch": [
+      {
+       "text": "обели́ск",
+       "de": "den Obelisken",
+       "hinweis": "Das ist die Grundform."
+      },
+      {
+       "text": "обели́ску",
+       "de": "dem Obelisken",
+       "hinweis": "Das ist der Dativ."
+      }
+     ]
+    },
+    {
+     "text": "Воро́на сиди́т на ….",
+     "de": "Die Krähe sitzt auf der Laterne.",
+     "richtig": {
+      "text": "фонаре́",
+      "erkl": "на + Präpositiv: фона́рь → фонаре́.",
+      "de": "Die Krähe sitzt auf der Laterne."
+     },
+     "falsch": [
+      {
+       "text": "фона́рь",
+       "de": "die Laterne",
+       "hinweis": "Grundform; nach на (wo?) steht der Präpositiv."
+      },
+      {
+       "text": "фонарю́",
+       "de": "der Laterne (Dativ)",
+       "hinweis": "Der Dativ passt nicht."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bylo",
+   "titel": "Es war einmal",
+   "zeichen": "🕰️",
+   "art": "luecke",
+   "regel": "<p><b>Vergangenheit:</b> Das Wort richtet sich nach dem Geschlecht: <b>был</b> (m), <b>была́</b> (f), <b>бы́ло</b> (n), <b>бы́ли</b> (Mehrzahl).</p>",
+   "runde": 8,
+   "aufgaben": [
+    {
+     "text": "В 1812 году́ здесь … би́тва.",
+     "de": "Im Jahr 1812 war hier eine Schlacht.",
+     "richtig": {
+      "text": "была́",
+      "erkl": "би́тва ist weiblich: была́.",
+      "de": "Im Jahr 1812 war hier eine Schlacht."
+     },
+     "falsch": [
+      {
+       "text": "был",
+       "de": "war (männlich)",
+       "hinweis": "Das passt zu бой."
+      },
+      {
+       "text": "бы́ло",
+       "de": "war (sächlich)",
+       "hinweis": "би́тва ist weiblich."
+      }
+     ]
+    },
+    {
+     "text": "Наполео́н … импера́тором.",
+     "de": "Napoleon war Kaiser.",
+     "richtig": {
+      "text": "был",
+      "erkl": "Napoleon ist männlich: был.",
+      "de": "Napoleon war Kaiser."
+     },
+     "falsch": [
+      {
+       "text": "была́",
+       "de": "war (weiblich)",
+       "hinweis": "Er ist ein Mann."
+      },
+      {
+       "text": "бы́ли",
+       "de": "waren",
+       "hinweis": "Es ist nur eine Person."
+      }
+     ]
+    },
+    {
+     "text": "А́рмии … о́чень больши́е.",
+     "de": "Die Armeen waren sehr groß.",
+     "richtig": {
+      "text": "бы́ли",
+      "erkl": "Mehrzahl: бы́ли.",
+      "de": "Die Armeen waren sehr groß."
+     },
+     "falsch": [
+      {
+       "text": "была́",
+       "de": "war (weiblich)",
+       "hinweis": "а́рмии ist Mehrzahl."
+      },
+      {
+       "text": "был",
+       "de": "war (männlich)",
+       "hinweis": "а́рмии ist Mehrzahl."
+      }
+     ]
+    },
+    {
+     "text": "Го́род … почти́ пусто́й.",
+     "de": "Die Stadt war fast leer.",
+     "richtig": {
+      "text": "был",
+      "erkl": "го́род ist männlich.",
+      "de": "Die Stadt war fast leer."
+     },
+     "falsch": [
+      {
+       "text": "была́",
+       "de": "war (weiblich)",
+       "hinweis": "Im Deutschen ist „Stadt“ weiblich, го́род aber männlich."
+      },
+      {
+       "text": "бы́ло",
+       "de": "war (sächlich)",
+       "hinweis": "го́род ist männlich."
+      }
+     ]
+    },
+    {
+     "text": "Моги́ла Багратио́на … ря́дом.",
+     "de": "Bagrations Grab war in der Nähe.",
+     "richtig": {
+      "text": "была́",
+      "erkl": "моги́ла ist weiblich.",
+      "de": "Bagrations Grab war in der Nähe."
+     },
+     "falsch": [
+      {
+       "text": "был",
+       "de": "war (männlich)",
+       "hinweis": "Das Grab ist im Russischen weiblich."
+      },
+      {
+       "text": "бы́ли",
+       "de": "waren",
+       "hinweis": "Es ist eines."
+      }
+     ]
+    },
+    {
+     "text": "Всё по́ле … в дыму́.",
+     "de": "Das ganze Feld war voll Rauch.",
+     "richtig": {
+      "text": "бы́ло",
+      "erkl": "по́ле ist sächlich: бы́ло.",
+      "de": "Das ganze Feld war voll Rauch."
+     },
+     "falsch": [
+      {
+       "text": "был",
+       "de": "war (männlich)",
+       "hinweis": "по́ле ist sächlich."
+      },
+      {
+       "text": "была́",
+       "de": "war (weiblich)",
+       "hinweis": "по́ле ist sächlich."
+      }
+     ]
+    },
+    {
+     "text": "Куту́зов … вое́нный сове́т.",
+     "de": "Kutusow hielt einen Kriegsrat.",
+     "richtig": {
+      "text": "провёл",
+      "erkl": "Er (männlich) hielt ihn: провёл.",
+      "de": "Kutusow hielt einen Kriegsrat."
+     },
+     "falsch": [
+      {
+       "text": "провела́",
+       "de": "sie hielt",
+       "hinweis": "Kutusow ist ein Mann."
+      },
+      {
+       "text": "провели́",
+       "de": "sie hielten",
+       "hinweis": "Es ist eine Person."
+      }
+     ]
+    },
+    {
+     "text": "Маргари́та … здесь це́рковь.",
+     "de": "Margarita baute hier eine Kirche.",
+     "richtig": {
+      "text": "постро́ила",
+      "erkl": "Sie ist eine Frau: постро́ила.",
+      "de": "Margarita baute hier eine Kirche."
+     },
+     "falsch": [
+      {
+       "text": "постро́ил",
+       "de": "er baute",
+       "hinweis": "Margarita ist eine Frau."
+      },
+      {
+       "text": "постро́или",
+       "de": "sie bauten",
+       "hinweis": "Es ist eine Person."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fraza",
+   "titel": "Sätze auf dem Feld",
+   "zeichen": "🧩",
+   "art": "bauen",
+   "runde": 7,
+   "regel": "<p>Lege den Satz aus den Wörtern. Achte auf Fall und Wortfolge.</p>",
+   "aufgaben": [
+    {
+     "ru": "Па́мятник стои́т на холме́.",
+     "de": "Das Denkmal steht auf dem Hügel.",
+     "dazu": [
+      "холм"
+     ],
+     "auch": [
+      "На холме́ стои́т па́мятник."
+     ],
+     "erkl": "на холме́ – Präpositiv, denn wo? Endung -е́."
+    },
+    {
+     "ru": "В 1812 году́ здесь была́ би́тва.",
+     "de": "Im Jahr 1812 war hier eine Schlacht.",
+     "dazu": [
+      "год"
+     ],
+     "auch": [
+      "Здесь в 1812 году́ была́ би́тва."
+     ],
+     "erkl": "в … году́ – Präpositiv mit Sonderendung -у́."
+    },
+    {
+     "ru": "Мы идём к па́мятнику.",
+     "de": "Wir gehen zum Denkmal.",
+     "dazu": [
+      "па́мятнике"
+     ],
+     "auch": [
+      "К па́мятнику мы идём."
+     ],
+     "erkl": "к + Dativ: па́мятник → па́мятнику."
+    },
+    {
+     "ru": "Вдали́ стои́т ста́рый монасты́рь.",
+     "de": "In der Ferne steht ein altes Kloster.",
+     "dazu": [
+      "ста́рая"
+     ],
+     "auch": [
+      "Ста́рый монасты́рь стои́т вдали́."
+     ],
+     "erkl": "монасты́рь ist männlich, deshalb ста́рый."
+    },
+    {
+     "ru": "Дава́йте помолчи́м мину́ту.",
+     "de": "Lasst uns eine Minute schweigen.",
+     "dazu": [
+      "мину́та"
+     ],
+     "auch": [],
+     "erkl": "мину́ту – Akkusativ, denn wie lange? дава́йте помолчи́м – Aufforderung an alle."
+    },
+    {
+     "ru": "Ста́рая пу́шка молчи́т.",
+     "de": "Die alte Kanone schweigt.",
+     "dazu": [
+      "ста́рый"
+     ],
+     "auch": [
+      "Пу́шка ста́рая молчи́т."
+     ],
+     "erkl": "пу́шка ist weiblich, deshalb ста́рая."
+    },
+    {
+     "ru": "Танк напомина́ет о войне́.",
+     "de": "Der Panzer erinnert an den Krieg.",
+     "dazu": [
+      "война́"
+     ],
+     "auch": [
+      "О войне́ напомина́ет танк."
+     ],
+     "erkl": "о + Präpositiv: война́ → войне́."
+    }
+   ]
+  }
+ ]
+}

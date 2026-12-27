@@ -7,6 +7,7 @@
   "satz_hin": "Я сажу́сь в по́езд.",
   "satz_hin_de": "Ich steige in den Zug.",
   "stufen": [
+    "poezdka",
     "entdecken",
     "hoeren",
     "platz",
@@ -19,6 +20,7 @@
     "durchsagen"
   ],
   "stufen_titel": {
+    "poezdka": "Zugreise",
     "entdecken": "Entdecken",
     "hoeren": "Hören & Zeigen",
     "platz": "Platz finden",
@@ -31,11 +33,6 @@
     "durchsagen": "Durchsagen"
   },
   "grafik": {
-    "klang": {
-      "datei": "klang/fahrt.ogg",
-      "laut": 0.35,
-      "titel": "Fahrgeräusch"
-    },
     "aussen": "grafik/aussen.svg",
     "innen": "grafik/innen.svg",
     "raum3d": "raum3d.js",

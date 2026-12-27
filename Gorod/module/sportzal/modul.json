@@ -1,0 +1,58 @@
+{
+  "titel": {
+    "ru": "Спортза́л",
+    "de": "Fitnessraum"
+  },
+  "praeposition": "в",
+  "satz_hin": "Я иду́ в спортза́л.",
+  "satz_hin_de": "Ich gehe in den Fitnessraum.",
+  "stufen": [
+    "entdecken",
+    "hoeren",
+    "istoriya",
+    "zadaniya",
+    "uprazhneniya"
+  ],
+  "stufen_titel": {
+    "zadaniya": "Sportstunde mit Opa"
+  },
+  "grafik": {
+    "aussen": "grafik/aussen.svg",
+    "innen": "grafik/innen.svg",
+    "raum3d": "raum3d.js",
+    "raum3d_laden": {
+      "zeichen": "🏋️",
+      "text": "Die Matten werden ausgerollt …"
+    }
+  },
+  "in_stadt": false,
+  "im_haus": true,
+  "nebenan": [
+    {
+      "id": "dom",
+      "zeichen": "🏠",
+      "ru": "В дом",
+      "de": "alle Zimmer"
+    },
+    {
+      "id": "zimniy_sad",
+      "zeichen": "🌴",
+      "ru": "В зи́мний сад",
+      "de": "Wintergarten"
+    },
+    {
+      "id": "masterskaya",
+      "zeichen": "🎨",
+      "ru": "В мастерску́ю",
+      "de": "Atelier"
+    },
+    {
+      "id": "cherdak",
+      "zeichen": "🧳",
+      "ru": "На черда́к",
+      "de": "Dachboden"
+    }
+  ],
+  "farbe": "#3f8a86",
+  "breite": 250
+}

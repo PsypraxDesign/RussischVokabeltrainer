@@ -32,10 +32,10 @@
                 const mitDe = !!ctx.stand.uebersetzung;
                 ctx.tafel.innerHTML = `
                   <header class="tafel-kopf">
-                    <h2>Bestellen</h2>
+                    <h2>${G.esc(d.titel || 'Bestellen')}</h2>
                     <label class="schalter" title="Alle Sätze immer auch auf Deutsch zeigen"><input type="checkbox" id="uebersetzung" ${mitDe ? 'checked' : ''}><span><span class="flagge" aria-hidden="true"></span>immer übersetzen</span></label>
                   </header>
-                  <div class="zettel"><span class="zettel-titel">Dein Zettel</span><span class="zettel-text">Bestelle ${G.esc(auftrag.de)}.${auftrag.zahlart ? ` Bezahle ${auftrag.zahlart === 'bar' ? 'bar' : 'mit Karte'}.` : ''}</span></div>
+                  <div class="zettel"><span class="zettel-titel">Dein Zettel</span><span class="zettel-text">${G.esc(d.zettel || 'Bestelle')} ${G.esc(auftrag.de)}.${auftrag.zahlart ? ` Bezahle ${auftrag.zahlart === 'bar' ? 'bar' : 'mit Karte'}.` : ''}</span></div>
                   ${speisekarte()}
                   <div class="gespraech ${mitDe ? 'mit-de' : ''}" id="gespraech"></div>
                   <div class="hinweis-karte" id="hinweis" hidden></div>
@@ -210,17 +210,16 @@
 
             function abschluss() {
                 const sterne = hinweise === 0 ? 3 : hinweise <= 2 ? 2 : 1;
-                ctx.stand.bestellungen = (ctx.stand.bestellungen || 0) + 1;
-                ctx.speichern();
+                if (!d.ergebnis) { ctx.stand.bestellungen = (ctx.stand.bestellungen || 0) + 1; ctx.speichern(); }
                 ctx.blaseWeg();
                 q('#antworten').innerHTML = `
                   <div class="ergebnis">
                     <div class="sterne">${G.sterne(sterne)}</div>
-                    <p><strong>Bestellung geschafft!</strong> Du hast ${G.esc(auftrag.de)} bestellt und ${summe()} ₽ ${zahlart === 'karte' ? 'mit Karte' : 'bar'} bezahlt.</p>
+                    <p>${d.ergebnis ? `<strong>${G.esc(d.ergebnis.replace('{auftrag}', auftrag.de))}</strong>` : `<strong>Bestellung geschafft!</strong> Du hast ${G.esc(auftrag.de)} bestellt und ${summe()} ₽ ${zahlart === 'karte' ? 'mit Karte' : 'bar'} bezahlt.`}</p>
                     <p class="klein">${hinweise === 0 ? 'Ganz ohne Hinweis – отли́чно!' : `${hinweise} Hinweis${hinweise > 1 ? 'e' : ''} gebraucht.`}</p>
                     <div class="knopf-reihe">
                       <button class="knopf-zweit" id="karte">Zur Karte</button>
-                      <button class="knopf-haupt" id="nochmal">↻ Noch einmal bestellen</button>
+                      <button class="knopf-haupt" id="nochmal">↻ ${G.esc(d.knopf || 'Noch einmal bestellen')}</button>
                     </div>
                   </div>`;
                 q('#nochmal').addEventListener('click', neu);

@@ -1,0 +1,2679 @@
+{
+ "entdecken_hinweis": "Du bist im Russischen Museum, im Michailowski-Palais. Alle Bilder sind eigene, vereinfachte Andeutungen – tippe sie an, auch Welle, Pferd und Stein!",
+ "woerter": [
+  {
+   "id": "kartina",
+   "ru": "карти́на",
+   "de": "das Gemälde",
+   "genus": "f",
+   "hotspot": "hs-kartina",
+   "satz": "На карти́не го́род и лю́ди.",
+   "satz_de": "Auf dem Gemälde sind eine Stadt und Menschen.",
+   "hinweis": "на карти́не – Präpositiv, denn wo?"
+  },
+  {
+   "id": "ikona",
+   "ru": "ико́на",
+   "de": "die Ikone",
+   "genus": "f",
+   "hotspot": "hs-ikona",
+   "satz": "Э́та ико́на о́чень дре́вняя.",
+   "satz_de": "Diese Ikone ist sehr alt.",
+   "hinweis": "дре́вняя – weiche Endung, weiblich."
+  },
+  {
+   "id": "angel",
+   "ru": "а́нгел",
+   "de": "der Engel",
+   "genus": "m",
+   "hotspot": "hs-angel",
+   "satz": "У а́нгела золоты́е во́лосы.",
+   "satz_de": "Der Engel hat goldenes Haar.",
+   "hinweis": "у а́нгела – Genitiv, denn у (bei). во́лосы ist Mehrzahl."
+  },
+  {
+   "id": "more",
+   "ru": "мо́ре",
+   "de": "das Meer",
+   "genus": "n",
+   "hotspot": "hs-more",
+   "satz": "Мо́ре зелёное и бу́рное.",
+   "satz_de": "Das Meer ist grün und stürmisch.",
+   "hinweis": "зелёное – sächlich wie мо́ре."
+  },
+  {
+   "id": "volna",
+   "ru": "волна́",
+   "de": "die Welle",
+   "genus": "f",
+   "hotspot": "hs-volna",
+   "satz": "Идёт больша́я волна́.",
+   "satz_de": "Eine große Welle kommt.",
+   "hinweis": "больша́я волна́ – Nominativ, denn was kommt?"
+  },
+  {
+   "id": "moryaki",
+   "ru": "моряки́",
+   "de": "die Seeleute",
+   "genus": "pl",
+   "hotspot": "hs-moryaki",
+   "satz": "Моряки́ де́ржатся за ма́чту.",
+   "satz_de": "Die Seeleute halten sich am Mast fest.",
+   "hinweis": "за ма́чту – Akkusativ, denn держа́ться за (sich festhalten an)."
+  },
+  {
+   "id": "solntse",
+   "ru": "со́лнце",
+   "de": "die Sonne",
+   "genus": "n",
+   "hotspot": "hs-solntse",
+   "satz": "Со́лнце встаёт над мо́рем.",
+   "satz_de": "Die Sonne geht über dem Meer auf.",
+   "hinweis": "над мо́рем – Instrumental, denn над (über)."
+  },
+  {
+   "id": "burlaki",
+   "ru": "бурлаки́",
+   "de": "die Treidler",
+   "genus": "pl",
+   "hotspot": "hs-burlaki",
+   "satz": "Бурлаки́ тя́нут ба́ржу.",
+   "satz_de": "Die Treidler ziehen den Lastkahn.",
+   "hinweis": "ба́ржу – Akkusativ, denn was ziehen sie? -а → -у."
+  },
+  {
+   "id": "barzha",
+   "ru": "ба́ржа",
+   "de": "der Lastkahn",
+   "genus": "f",
+   "hotspot": "hs-barzha",
+   "satz": "Ба́ржа больша́я и тяжёлая.",
+   "satz_de": "Der Lastkahn ist groß und schwer.",
+   "hinweis": "тяжёлая – weiblich wie ба́ржа."
+  },
+  {
+   "id": "reka",
+   "ru": "река́",
+   "de": "der Fluss",
+   "genus": "f",
+   "hotspot": "hs-reka",
+   "satz": "Э́то река́ Во́лга.",
+   "satz_de": "Das ist der Fluss Wolga.",
+   "hinweis": "река́ Во́лга – beide im Nominativ."
+  },
+  {
+   "id": "bereg",
+   "ru": "бе́рег",
+   "de": "das Ufer",
+   "genus": "m",
+   "hotspot": "hs-bereg",
+   "satz": "Они́ иду́т по бе́регу.",
+   "satz_de": "Sie gehen am Ufer entlang.",
+   "hinweis": "по бе́регу – по verlangt den Dativ."
+  },
+  {
+   "id": "vityaz",
+   "ru": "ви́тязь",
+   "de": "der Recke (Ritter)",
+   "genus": "m",
+   "hotspot": "hs-vityaz",
+   "satz": "Ви́тязь смо́трит на ка́мень.",
+   "satz_de": "Der Recke blickt auf den Stein.",
+   "hinweis": "на ка́мень – Akkusativ, denn смотре́ть на (ansehen)."
+  },
+  {
+   "id": "kon",
+   "ru": "конь",
+   "de": "das Ross",
+   "genus": "m",
+   "hotspot": "hs-kon",
+   "satz": "Под ви́тязем бе́лый конь.",
+   "satz_de": "Der Recke sitzt auf einem weißen Ross.",
+   "hinweis": "под ви́тязем – Instrumental, denn под bei „wo?“. конь ist das feierliche Wort für ло́шадь."
+  },
+  {
+   "id": "kamen",
+   "ru": "ка́мень",
+   "de": "der Stein",
+   "genus": "m",
+   "hotspot": "hs-kamen",
+   "satz": "На ка́мне на́дпись.",
+   "satz_de": "Auf dem Stein steht eine Inschrift.",
+   "hinweis": "на ка́мне – Präpositiv; das е fällt aus: ка́мень → на ка́мне."
+  },
+  {
+   "id": "kvadrat",
+   "ru": "квадра́т",
+   "de": "das Quadrat",
+   "genus": "m",
+   "hotspot": "hs-kvadrat",
+   "satz": "Квадра́т соверше́нно чёрный.",
+   "satz_de": "Das Quadrat ist völlig schwarz.",
+   "hinweis": "чёрный – männlich wie квадра́т."
+  },
+  {
+   "id": "molbert",
+   "ru": "мольбе́рт",
+   "de": "die Staffelei",
+   "genus": "m",
+   "hotspot": "hs-molbert",
+   "satz": "Карти́на стои́т на мольбе́рте.",
+   "satz_de": "Das Bild steht auf der Staffelei.",
+   "hinweis": "на мольбе́рте – Präpositiv, denn wo?"
+  },
+  {
+   "id": "kist",
+   "ru": "кисть",
+   "de": "der Pinsel",
+   "genus": "f",
+   "hotspot": "hs-kist",
+   "satz": "Она́ берёт кисть.",
+   "satz_de": "Sie nimmt den Pinsel.",
+   "hinweis": "кисть ist weiblich; der Akkusativ ist wie der Nominativ."
+  },
+  {
+   "id": "palitra",
+   "ru": "пали́тра",
+   "de": "die Palette",
+   "genus": "f",
+   "hotspot": "hs-palitra",
+   "satz": "На пали́тре пять цвето́в.",
+   "satz_de": "Auf der Palette sind fünf Farben.",
+   "hinweis": "пять цвето́в – nach пять der Genitiv Mehrzahl."
+  },
+  {
+   "id": "kraski",
+   "ru": "кра́ски",
+   "de": "die Farben (Tuben)",
+   "genus": "pl",
+   "hotspot": "hs-kraski",
+   "satz": "Кра́ски лежа́т на сту́ле.",
+   "satz_de": "Die Farben liegen auf dem Hocker.",
+   "hinweis": "на сту́ле – Präpositiv, denn wo?"
+  },
+  {
+   "id": "khudozhnitsa",
+   "ru": "худо́жница",
+   "de": "die Malerin",
+   "genus": "f",
+   "hotspot": "hs-khudozhnitsa",
+   "satz": "Худо́жница пи́шет мо́ре.",
+   "satz_de": "Die Malerin malt das Meer.",
+   "hinweis": "Bilder „schreibt“ man: писа́ть карти́ну."
+  },
+  {
+   "id": "ekskursovod",
+   "ru": "экскурсово́д",
+   "de": "die Museumsführerin",
+   "genus": "m",
+   "hotspot": "hs-ekskursovod",
+   "satz": "Экскурсово́д пока́зывает на карти́ну.",
+   "satz_de": "Die Führerin zeigt auf das Bild.",
+   "hinweis": "на карти́ну – Akkusativ, denn wohin? экскурсово́д ist grammatisch männlich."
+  }
+ ],
+ "umgebung": [
+  {
+   "id": "stena",
+   "ru": "стена́",
+   "de": "die Wand",
+   "genus": "f",
+   "satz": "Ико́ны вися́т на стене́.",
+   "satz_de": "Die Ikonen hängen an der Wand.",
+   "hinweis": "на стене́ – Präpositiv, denn wo?"
+  },
+  {
+   "id": "potolok",
+   "ru": "потоло́к",
+   "de": "die Decke (oben)",
+   "genus": "m",
+   "satz": "Потоло́к высо́кий и бе́лый.",
+   "satz_de": "Die Decke ist hoch und weiß.",
+   "hinweis": "männlich: высо́кий, бе́лый."
+  },
+  {
+   "id": "pol",
+   "ru": "парке́т",
+   "de": "das Parkett",
+   "genus": "m",
+   "satz": "Парке́т ста́рый и краси́вый.",
+   "satz_de": "Das Parkett ist alt und schön.",
+   "hinweis": "männlich."
+  },
+  {
+   "id": "dver",
+   "ru": "дверь",
+   "de": "die Tür",
+   "genus": "f",
+   "satz": "Дверь открыва́ется.",
+   "satz_de": "Die Tür geht auf.",
+   "hinweis": "открыва́ется – sie öffnet sich."
+  },
+  {
+   "id": "okno",
+   "ru": "окно́",
+   "de": "das Fenster",
+   "genus": "n",
+   "satz": "За окно́м сад.",
+   "satz_de": "Vor dem Fenster ist ein Garten.",
+   "hinweis": "за окно́м – Instrumental, denn за bei „wo?“."
+  },
+  {
+   "id": "podokonnik",
+   "ru": "подоко́нник",
+   "de": "die Fensterbank",
+   "genus": "m",
+   "satz": "Не сади́тесь на подоко́нник!",
+   "satz_de": "Setzen Sie sich nicht auf die Fensterbank!",
+   "hinweis": "на подоко́нник – Akkusativ, denn wohin?"
+  },
+  {
+   "id": "shtora",
+   "ru": "што́ра",
+   "de": "der Vorhang",
+   "genus": "f",
+   "satz": "Што́ры све́тлые.",
+   "satz_de": "Die Vorhänge sind hell.",
+   "hinweis": "све́тлые – Mehrzahl."
+  },
+  {
+   "id": "lyustra",
+   "ru": "лю́стра",
+   "de": "der Kronleuchter",
+   "genus": "f",
+   "satz": "Лю́стра о́чень краси́вая.",
+   "satz_de": "Der Kronleuchter ist sehr schön.",
+   "hinweis": "weiblich."
+  },
+  {
+   "id": "kolonna",
+   "ru": "коло́нна",
+   "de": "die Säule",
+   "genus": "f",
+   "satz": "В за́ле бе́лые коло́нны.",
+   "satz_de": "Im Saal stehen weiße Säulen.",
+   "hinweis": "в за́ле – Präpositiv, denn wo?"
+  },
+  {
+   "id": "rama",
+   "ru": "ра́ма",
+   "de": "der Bilderrahmen",
+   "genus": "f",
+   "satz": "Ра́ма золота́я.",
+   "satz_de": "Der Rahmen ist golden.",
+   "hinweis": "weiblich: золота́я."
+  },
+  {
+   "id": "tablichka",
+   "ru": "табли́чка",
+   "de": "das Schildchen",
+   "genus": "f",
+   "satz": "На табли́чке фами́лия худо́жника.",
+   "satz_de": "Auf dem Schildchen steht der Name des Malers.",
+   "hinweis": "худо́жника – Genitiv, denn wessen Name?"
+  },
+  {
+   "id": "skameyka",
+   "ru": "скаме́йка",
+   "de": "die Bank (zum Sitzen)",
+   "genus": "f",
+   "satz": "Мо́жно посиде́ть на скаме́йке.",
+   "satz_de": "Man kann sich auf die Bank setzen.",
+   "hinweis": "мо́жно + Grundform."
+  },
+  {
+   "id": "ograzhdenie",
+   "ru": "огражде́ние",
+   "de": "die Absperrung",
+   "genus": "n",
+   "satz": "За огражде́ние нельзя́.",
+   "satz_de": "Hinter die Absperrung darf man nicht.",
+   "hinweis": "нельзя́ – man darf nicht."
+  },
+  {
+   "id": "znak",
+   "ru": "знак «Не тро́гать!»",
+   "de": "das Verbotsschild „Nicht berühren“",
+   "genus": "m",
+   "satz": "Здесь напи́сано: «Не тро́гать!»",
+   "satz_de": "Hier steht: „Nicht berühren!“",
+   "hinweis": "не тро́гать – Grundform als Verbot."
+  },
+  {
+   "id": "stul",
+   "ru": "табуре́т",
+   "de": "der Hocker",
+   "genus": "m",
+   "satz": "Пали́тра на табуре́те.",
+   "satz_de": "Die Palette liegt auf dem Hocker.",
+   "hinweis": "на табуре́те – Präpositiv, denn wo?"
+  },
+  {
+   "id": "stoyka",
+   "ru": "сто́йка",
+   "de": "der Info-Tisch",
+   "genus": "f",
+   "satz": "Спроси́те у сто́йки.",
+   "satz_de": "Fragen Sie am Info-Tisch.",
+   "hinweis": "у сто́йки – Genitiv, denn у (bei)."
+  },
+  {
+   "id": "audiogid",
+   "ru": "аудиоги́д",
+   "de": "der Audioguide",
+   "genus": "m",
+   "satz": "Мо́жно взять аудиоги́д?",
+   "satz_de": "Kann ich einen Audioguide bekommen?",
+   "hinweis": "взять аудиоги́д – Akkusativ, unbelebt."
+  },
+  {
+   "id": "naushniki",
+   "ru": "нау́шники",
+   "de": "die Kopfhörer",
+   "genus": "pl",
+   "satz": "Наде́ньте нау́шники.",
+   "satz_de": "Setzen Sie die Kopfhörer auf.",
+   "hinweis": "нау́шники – nur in der Mehrzahl gebräuchlich."
+  },
+  {
+   "id": "buklet",
+   "ru": "букле́т",
+   "de": "das Faltblatt",
+   "genus": "m",
+   "satz": "Букле́т беспла́тный.",
+   "satz_de": "Das Faltblatt ist kostenlos.",
+   "hinweis": "männlich."
+  },
+  {
+   "id": "vyveska",
+   "ru": "вы́веска",
+   "de": "das große Schild",
+   "genus": "f",
+   "satz": "На вы́веске напи́сано «Ру́сский музе́й».",
+   "satz_de": "Auf dem Schild steht „Russisches Museum“.",
+   "hinweis": "на вы́веске – Präpositiv."
+  },
+  {
+   "id": "plan",
+   "ru": "план музе́я",
+   "de": "der Museumsplan",
+   "genus": "m",
+   "satz": "План музе́я стои́т у вхо́да.",
+   "satz_de": "Der Museumsplan steht am Eingang.",
+   "hinweis": "у вхо́да – Genitiv, denn у."
+  },
+  {
+   "id": "molniya",
+   "ru": "мо́лния",
+   "de": "der Blitz",
+   "genus": "f",
+   "satz": "В не́бе сверка́ет мо́лния.",
+   "satz_de": "Am Himmel zuckt ein Blitz.",
+   "hinweis": "в не́бе – Präpositiv, denn wo?"
+  },
+  {
+   "id": "lyudi",
+   "ru": "лю́ди",
+   "de": "die Menschen",
+   "genus": "pl",
+   "satz": "Лю́ди бегу́т из го́рода.",
+   "satz_de": "Die Menschen fliehen aus der Stadt.",
+   "hinweis": "из го́рода – Genitiv, denn из."
+  },
+  {
+   "id": "dom",
+   "ru": "дом",
+   "de": "das Haus",
+   "genus": "m",
+   "satz": "Дома́ па́дают.",
+   "satz_de": "Die Häuser stürzen ein.",
+   "hinweis": "Mehrzahl: дом → дома́."
+  },
+  {
+   "id": "nebo",
+   "ru": "не́бо",
+   "de": "der Himmel",
+   "genus": "n",
+   "satz": "Не́бо ро́зовое и жёлтое.",
+   "satz_de": "Der Himmel ist rosa und gelb.",
+   "hinweis": "sächlich: ро́зовое."
+  },
+  {
+   "id": "kopyo",
+   "ru": "копьё",
+   "de": "die Lanze",
+   "genus": "n",
+   "satz": "Ви́тязь де́ржит копьё.",
+   "satz_de": "Der Recke hält eine Lanze.",
+   "hinweis": "копьё – Akkusativ wie Nominativ (sächlich)."
+  },
+  {
+   "id": "voron",
+   "ru": "во́рон",
+   "de": "der Rabe",
+   "genus": "m",
+   "satz": "Над по́лем лета́ют во́роны.",
+   "satz_de": "Über dem Feld fliegen Raben.",
+   "hinweis": "над по́лем – Instrumental, denn над."
+  },
+  {
+   "id": "pole",
+   "ru": "по́ле",
+   "de": "das Feld",
+   "genus": "n",
+   "satz": "Вокру́г по́ле.",
+   "satz_de": "Ringsum ist Feld.",
+   "hinweis": "sächlich."
+  }
+ ],
+ "raum": {
+  "helligkeit": 1.5,
+  "start": {
+   "x": 5.5,
+   "z": -1.7,
+   "dreh": 0.02,
+   "neig": -0.01
+  },
+  "orte": [
+   {
+    "x": 5.5,
+    "z": -1.7,
+    "dreh": 0.02,
+    "neig": -0.01,
+    "ru": "Весь зал",
+    "de": "ganzer Saal"
+   },
+   {
+    "x": 2.2,
+    "z": -5.6,
+    "dreh": 0.0,
+    "neig": 0.02,
+    "ru": "Помпе́я",
+    "de": "Pompeji"
+   },
+   {
+    "x": 5.65,
+    "z": -5.4,
+    "dreh": 0.0,
+    "neig": 0.03,
+    "ru": "Девя́тый вал",
+    "de": "Die neunte Woge"
+   },
+   {
+    "x": 8.9,
+    "z": -6.3,
+    "dreh": -0.05,
+    "neig": 0.02,
+    "ru": "Бурлаки́",
+    "de": "Die Treidler"
+   },
+   {
+    "x": 3.0,
+    "z": -6.6,
+    "dreh": 1.5707963267948966,
+    "neig": 0.02,
+    "ru": "Ви́тязь",
+    "de": "Der Recke"
+   },
+   {
+    "x": 2.6,
+    "z": -3.3,
+    "dreh": 1.5707963267948966,
+    "neig": 0.0,
+    "ru": "Ико́ны",
+    "de": "Ikonen"
+   },
+   {
+    "x": 8.0,
+    "z": -3.5,
+    "dreh": -1.3707963267948966,
+    "neig": 0.03,
+    "ru": "Квадра́т",
+    "de": "Das Quadrat"
+   },
+   {
+    "x": 7.0,
+    "z": -3.0,
+    "dreh": -0.5,
+    "neig": -0.22,
+    "ru": "Мольбе́рт",
+    "de": "Staffelei"
+   }
+  ],
+  "figuren": {
+   "anna": {
+    "name": "А́нна Серге́евна",
+    "wort": "ekskursovod",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#8a8078",
+    "haube": "#8a8078",
+    "oben": "#2f5a5a",
+    "latz": "#2f5a5a",
+    "halstuch": "#e8b43a",
+    "hose": "#c9967a",
+    "x": 3.55,
+    "z": -7.0,
+    "ry": 0.35
+   },
+   "katya": {
+    "name": "Ка́тя",
+    "wort": "khudozhnitsa",
+    "stimme": "weiblich",
+    "frau": true,
+    "haar": "#a8582a",
+    "tuch": "#3a6ab0",
+    "oben": "#d8cfc0",
+    "latz": "#8a3a4a",
+    "hose": "#4a4a58",
+    "x": 8.45,
+    "z": -4.3,
+    "ry": -2.62,
+    "arme": "vor"
+   },
+   "petr": {
+    "name": "Пётр",
+    "stimme": "maennlich",
+    "haar": "#4a3020",
+    "oben": "#5a7a4a",
+    "hose": "#3a3a48",
+    "x": 5.2,
+    "z": -3.2,
+    "ry": 3.141592653589793,
+    "weg": true
+   }
+  },
+  "hindernisse": [
+   [
+    3.3,
+    -7.25,
+    3.8,
+    -6.75
+   ],
+   [
+    8.2,
+    -4.55,
+    8.7,
+    -4.05
+   ]
+  ]
+ },
+ "geschichten": [
+  {
+   "id": "dva",
+   "ru": "Два музе́я",
+   "de": "Zwei Museen",
+   "zeichen": "🏛️",
+   "thema": "Eremitage oder Russisches Museum? Jahreszahlen",
+   "szenen": [
+    {
+     "ru": "Пётр говори́т: «Я уже́ был в Эрмита́же».",
+     "de": "Pjotr sagt: „Ich war schon in der Eremitage.“",
+     "ort": {
+      "x": 5.5,
+      "z": -1.8,
+      "auf": {
+       "x": 5.5,
+       "y": 1.7,
+       "z": -9.0
+      }
+     },
+     "figuren": {
+      "petr": {
+       "x": 4.6,
+       "z": -4.0,
+       "ry": 3.141592653589793,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Ру́сский музе́й — э́то друго́й музе́й.",
+     "de": "Das Russische Museum ist ein anderes Museum.",
+     "ort": {
+      "x": 5.5,
+      "z": -1.8,
+      "auf": {
+       "x": 5.5,
+       "y": 1.7,
+       "z": -9.0
+      }
+     },
+     "wer": "anna"
+    },
+    {
+     "ru": "В Эрмита́же карти́ны из ра́зных стран.",
+     "de": "In der Eremitage hängen Bilder aus verschiedenen Ländern.",
+     "ort": {
+      "x": 5.5,
+      "z": -1.8,
+      "auf": {
+       "x": 5.5,
+       "y": 1.7,
+       "z": -9.0
+      }
+     },
+     "wer": "anna"
+    },
+    {
+     "ru": "А здесь — ру́сское иску́сство.",
+     "de": "Und hier ist russische Kunst.",
+     "ort": {
+      "x": 2.7,
+      "z": -3.3,
+      "auf": {
+       "x": 0.0,
+       "y": 1.65,
+       "z": -3.3
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 0.9,
+       "z": -1.9,
+       "ry": 2.0
+      }
+     }
+    },
+    {
+     "ru": "Мы в Миха́йловском дворце́.",
+     "de": "Wir sind im Michailowski-Palais.",
+     "ort": {
+      "x": 5.5,
+      "z": -1.8,
+      "auf": {
+       "x": 5.5,
+       "y": 1.7,
+       "z": -9.0
+      }
+     },
+     "wer": "anna"
+    },
+    {
+     "ru": "Его́ постро́ил архите́ктор Ка́рло Ро́сси.",
+     "de": "Gebaut hat es der Architekt Carlo Rossi.",
+     "ort": {
+      "x": 2.2,
+      "z": -5.6,
+      "auf": {
+       "x": 2.0,
+       "y": 1.8,
+       "z": -9.0
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 3.5,
+       "z": -7.4,
+       "ry": 0.2
+      }
+     }
+    },
+    {
+     "ru": "Музе́й основа́л Никола́й Второ́й в ты́сяча восемьсо́т девяно́сто пя́том году́.",
+     "de": "Nikolaus der Zweite gründete das Museum 1895.",
+     "ort": {
+      "x": 5.65,
+      "z": -5.3,
+      "auf": {
+       "x": 5.65,
+       "y": 1.9,
+       "z": -9.0
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 6.85,
+       "z": -7.55,
+       "ry": -0.4
+      }
+     }
+    },
+    {
+     "ru": "Откры́ли музе́й в ты́сяча восемьсо́т девяно́сто восьмо́м году́.",
+     "de": "Eröffnet wurde das Museum 1898.",
+     "ort": {
+      "x": 5.65,
+      "z": -5.3,
+      "auf": {
+       "x": 5.65,
+       "y": 1.9,
+       "z": -9.0
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 6.85,
+       "z": -7.55,
+       "ry": -0.4
+      }
+     }
+    },
+    {
+     "ru": "Сего́дня здесь бо́лее четырёхсо́т ты́сяч экспона́тов.",
+     "de": "Heute gibt es hier mehr als 400 000 Objekte.",
+     "ort": {
+      "x": 8.9,
+      "z": -6.2,
+      "auf": {
+       "x": 9.2,
+       "y": 1.75,
+       "z": -9.0
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 8.35,
+       "z": -7.9,
+       "ry": 0.3
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Где уже́ был Пётр?",
+     "de": "Wo war Pjotr schon?",
+     "richtig": {
+      "ru": "В Эрмита́же.",
+      "de": "In der Eremitage."
+     },
+     "falsch": [
+      {
+       "ru": "В Третьяко́вке.",
+       "de": "In der Tretjakow-Galerie.",
+       "hinweis": "Lies den ersten Satz."
+      },
+      {
+       "ru": "В Кремле́.",
+       "de": "Im Kreml.",
+       "hinweis": "Davon ist nicht die Rede."
+      }
+     ]
+    },
+    {
+     "ru": "Како́е иску́сство в э́том музе́е?",
+     "de": "Welche Kunst gibt es in diesem Museum?",
+     "richtig": {
+      "ru": "Ру́сское.",
+      "de": "Russische."
+     },
+     "falsch": [
+      {
+       "ru": "То́лько италья́нское.",
+       "de": "Nur italienische.",
+       "hinweis": "Der Name des Museums verrät es."
+      },
+      {
+       "ru": "Англи́йское.",
+       "de": "Englische.",
+       "hinweis": "Die Pfauenuhr aus England steht in der Eremitage."
+      }
+     ]
+    },
+    {
+     "ru": "Кто постро́ил дворе́ц?",
+     "de": "Wer hat den Palast gebaut?",
+     "richtig": {
+      "ru": "Ка́рло Ро́сси.",
+      "de": "Carlo Rossi."
+     },
+     "falsch": [
+      {
+       "ru": "Никола́й Второ́й.",
+       "de": "Nikolaus der Zweite.",
+       "hinweis": "Er hat das Museum gegründet, nicht den Palast gebaut."
+      },
+      {
+       "ru": "Ре́пин.",
+       "de": "Repin.",
+       "hinweis": "Repin war Maler."
+      }
+     ]
+    },
+    {
+     "ru": "Когда́ откры́ли музе́й?",
+     "de": "Wann wurde das Museum eröffnet?",
+     "richtig": {
+      "ru": "В ты́сяча восемьсо́т девяно́сто восьмо́м году́.",
+      "de": "1898."
+     },
+     "falsch": [
+      {
+       "ru": "В ты́сяча восемьсо́т девяно́сто пя́том году́.",
+       "de": "1895.",
+       "hinweis": "Das ist das Jahr der Gründung. Eröffnet wurde später."
+      },
+      {
+       "ru": "В про́шлом году́.",
+       "de": "Letztes Jahr.",
+       "hinweis": "Lies den achten Satz."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    2,
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "val",
+   "ru": "Девя́тый вал",
+   "de": "Die neunte Woge",
+   "zeichen": "🌊",
+   "thema": "Ein Bild beschreiben: на карти́не …",
+   "szenen": [
+    {
+     "ru": "Э́то Айвазо́вский, «Девя́тый вал».",
+     "de": "Das ist Aiwasowski, „Die neunte Woge“.",
+     "ort": {
+      "x": 5.65,
+      "z": -5.3,
+      "auf": {
+       "x": 5.65,
+       "y": 1.9,
+       "z": -9.0
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 6.85,
+       "z": -7.55,
+       "ry": -0.4
+      }
+     }
+    },
+    {
+     "ru": "Он написа́л э́ту карти́ну в ты́сяча восемьсо́т пятидеся́том году́.",
+     "de": "Er malte das Bild 1850.",
+     "ort": {
+      "x": 5.65,
+      "z": -5.3,
+      "auf": {
+       "x": 5.65,
+       "y": 1.9,
+       "z": -9.0
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 6.85,
+       "z": -7.55,
+       "ry": -0.4
+      }
+     }
+    },
+    {
+     "ru": "Что вы ви́дите на карти́не?",
+     "de": "Was sehen Sie auf dem Bild?",
+     "ort": {
+      "x": 5.65,
+      "z": -5.3,
+      "auf": {
+       "x": 5.65,
+       "y": 1.9,
+       "z": -9.0
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 6.85,
+       "z": -7.55,
+       "ry": -0.4
+      }
+     }
+    },
+    {
+     "ru": "Я ви́жу мо́ре и огро́мную волну́.",
+     "de": "Ich sehe das Meer und eine riesige Welle.",
+     "ort": {
+      "x": 5.65,
+      "z": -5.3,
+      "auf": {
+       "x": 5.65,
+       "y": 1.9,
+       "z": -9.0
+      }
+     },
+     "wer": "petr",
+     "figuren": {
+      "petr": {
+       "x": 4.5,
+       "z": -7.55,
+       "ry": 0.4,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Моряки́ де́ржатся за ма́чту.",
+     "de": "Die Seeleute halten sich am Mast fest.",
+     "ort": {
+      "x": 5.65,
+      "z": -5.3,
+      "auf": {
+       "x": 5.65,
+       "y": 1.9,
+       "z": -9.0
+      }
+     },
+     "wer": "petr"
+    },
+    {
+     "ru": "Им о́чень стра́шно.",
+     "de": "Sie haben große Angst.",
+     "ort": {
+      "x": 5.65,
+      "z": -5.3,
+      "auf": {
+       "x": 5.65,
+       "y": 1.9,
+       "z": -9.0
+      }
+     },
+     "wer": "petr"
+    },
+    {
+     "ru": "Но посмотри́те: встаёт со́лнце.",
+     "de": "Aber sehen Sie: Die Sonne geht auf.",
+     "ort": {
+      "x": 5.65,
+      "z": -5.3,
+      "auf": {
+       "x": 5.65,
+       "y": 1.9,
+       "z": -9.0
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 6.85,
+       "z": -7.55,
+       "ry": -0.4
+      }
+     }
+    },
+    {
+     "ru": "Э́то карти́на о наде́жде.",
+     "de": "Das ist ein Bild über die Hoffnung.",
+     "ort": {
+      "x": 5.65,
+      "z": -5.3,
+      "auf": {
+       "x": 5.65,
+       "y": 1.9,
+       "z": -9.0
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 6.85,
+       "z": -7.55,
+       "ry": -0.4
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Кто написа́л карти́ну?",
+     "de": "Wer hat das Bild gemalt?",
+     "richtig": {
+      "ru": "Айвазо́вский.",
+      "de": "Aiwasowski."
+     },
+     "falsch": [
+      {
+       "ru": "Ре́пин.",
+       "de": "Repin.",
+       "hinweis": "Repin malte die Treidler."
+      },
+      {
+       "ru": "Васнецо́в.",
+       "de": "Wasnezow.",
+       "hinweis": "Wasnezow malte den Recken."
+      }
+     ]
+    },
+    {
+     "ru": "Что де́лают моряки́?",
+     "de": "Was tun die Seeleute?",
+     "richtig": {
+      "ru": "Де́ржатся за ма́чту.",
+      "de": "Sie halten sich am Mast fest."
+     },
+     "falsch": [
+      {
+       "ru": "Ло́вят ры́бу.",
+       "de": "Sie fangen Fische.",
+       "hinweis": "Bei diesem Sturm fischt niemand."
+      },
+      {
+       "ru": "Спят.",
+       "de": "Sie schlafen.",
+       "hinweis": "Lies den fünften Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Что встаёт?",
+     "de": "Was geht auf?",
+     "richtig": {
+      "ru": "Со́лнце.",
+      "de": "Die Sonne."
+     },
+     "falsch": [
+      {
+       "ru": "Луна́.",
+       "de": "Der Mond.",
+       "hinweis": "Es wird Morgen."
+      },
+      {
+       "ru": "Ту́ча.",
+       "de": "Eine Wolke.",
+       "hinweis": "Lies den siebten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "О чём э́та карти́на?",
+     "de": "Wovon handelt das Bild?",
+     "richtig": {
+      "ru": "О наде́жде.",
+      "de": "Von der Hoffnung."
+     },
+     "falsch": [
+      {
+       "ru": "О войне́.",
+       "de": "Vom Krieg.",
+       "hinweis": "Es gibt keinen Kampf."
+      },
+      {
+       "ru": "О любви́.",
+       "de": "Von der Liebe.",
+       "hinweis": "Lies den letzten Satz."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    4,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "burlaki",
+   "ru": "Бурлаки́ на Во́лге",
+   "de": "Die Wolgatreidler",
+   "zeichen": "🚣",
+   "thema": "Mehrzahl: они́ тя́нут, они́ иду́т",
+   "szenen": [
+    {
+     "ru": "А э́то Илья́ Ре́пин, «Бурлаки́ на Во́лге».",
+     "de": "Und das ist Ilja Repin, „Die Wolgatreidler“.",
+     "ort": {
+      "x": 8.9,
+      "z": -6.2,
+      "auf": {
+       "x": 9.2,
+       "y": 1.75,
+       "z": -9.0
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 8.35,
+       "z": -7.9,
+       "ry": 0.3
+      }
+     }
+    },
+    {
+     "ru": "Ре́пин писа́л карти́ну не́сколько лет.",
+     "de": "Repin malte mehrere Jahre an dem Bild.",
+     "ort": {
+      "x": 8.9,
+      "z": -6.2,
+      "auf": {
+       "x": 9.2,
+       "y": 1.75,
+       "z": -9.0
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 8.35,
+       "z": -7.9,
+       "ry": 0.3
+      }
+     }
+    },
+    {
+     "ru": "Бурлаки́ иду́т по бе́регу.",
+     "de": "Die Treidler gehen am Ufer entlang.",
+     "ort": {
+      "x": 8.9,
+      "z": -6.2,
+      "auf": {
+       "x": 9.2,
+       "y": 1.75,
+       "z": -9.0
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 8.35,
+       "z": -7.9,
+       "ry": 0.3
+      }
+     }
+    },
+    {
+     "ru": "Они́ тя́нут тяжёлую ба́ржу.",
+     "de": "Sie ziehen einen schweren Lastkahn.",
+     "ort": {
+      "x": 8.9,
+      "z": -6.2,
+      "auf": {
+       "x": 9.2,
+       "y": 1.75,
+       "z": -9.0
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 8.35,
+       "z": -7.9,
+       "ry": 0.3
+      }
+     }
+    },
+    {
+     "ru": "Како́й тру́дный труд!",
+     "de": "Was für eine schwere Arbeit!",
+     "ort": {
+      "x": 8.9,
+      "z": -6.2,
+      "auf": {
+       "x": 9.2,
+       "y": 1.75,
+       "z": -9.0
+      }
+     },
+     "wer": "petr",
+     "figuren": {
+      "petr": {
+       "x": 9.8,
+       "z": -7.95,
+       "ry": -0.6,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Им жа́рко, и они́ о́чень уста́ли.",
+     "de": "Ihnen ist heiß, und sie sind sehr müde.",
+     "ort": {
+      "x": 8.9,
+      "z": -6.2,
+      "auf": {
+       "x": 9.2,
+       "y": 1.75,
+       "z": -9.0
+      }
+     },
+     "wer": "petr"
+    },
+    {
+     "ru": "Карти́ну купи́л вели́кий князь Влади́мир.",
+     "de": "Gekauft hat das Bild Großfürst Wladimir.",
+     "ort": {
+      "x": 8.9,
+      "z": -6.2,
+      "auf": {
+       "x": 9.2,
+       "y": 1.75,
+       "z": -9.0
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 8.35,
+       "z": -7.9,
+       "ry": 0.3
+      }
+     }
+    },
+    {
+     "ru": "С ты́сяча девятьсо́т восемна́дцатого го́да она́ здесь, в музе́е.",
+     "de": "Seit 1918 ist es hier im Museum.",
+     "ort": {
+      "x": 8.9,
+      "z": -6.2,
+      "auf": {
+       "x": 9.2,
+       "y": 1.75,
+       "z": -9.0
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 8.35,
+       "z": -7.9,
+       "ry": 0.3
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Где иду́т бурлаки́?",
+     "de": "Wo gehen die Treidler?",
+     "richtig": {
+      "ru": "По бе́регу.",
+      "de": "Am Ufer entlang."
+     },
+     "falsch": [
+      {
+       "ru": "По мосту́.",
+       "de": "Über eine Brücke.",
+       "hinweis": "Eine Brücke gibt es nicht."
+      },
+      {
+       "ru": "По у́лице.",
+       "de": "Auf der Straße.",
+       "hinweis": "Lies den dritten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Что они́ тя́нут?",
+     "de": "Was ziehen sie?",
+     "richtig": {
+      "ru": "Ба́ржу.",
+      "de": "Den Lastkahn."
+     },
+     "falsch": [
+      {
+       "ru": "Теле́гу.",
+       "de": "Einen Karren.",
+       "hinweis": "Sie ziehen etwas, das schwimmt."
+      },
+      {
+       "ru": "Ма́чту.",
+       "de": "Einen Mast.",
+       "hinweis": "Der Mast gehört zum Aiwasowski-Bild."
+      }
+     ]
+    },
+    {
+     "ru": "Кто купи́л карти́ну?",
+     "de": "Wer kaufte das Bild?",
+     "richtig": {
+      "ru": "Вели́кий князь Влади́мир.",
+      "de": "Großfürst Wladimir."
+     },
+     "falsch": [
+      {
+       "ru": "Никола́й Второ́й.",
+       "de": "Nikolaus der Zweite.",
+       "hinweis": "Er gründete das Museum."
+      },
+      {
+       "ru": "Екатери́на.",
+       "de": "Katharina.",
+       "hinweis": "Sie kaufte Bilder für die Eremitage."
+      }
+     ]
+    },
+    {
+     "ru": "С како́го го́да карти́на в музе́е?",
+     "de": "Seit welchem Jahr ist das Bild im Museum?",
+     "richtig": {
+      "ru": "С ты́сяча девятьсо́т восемна́дцатого.",
+      "de": "Seit 1918."
+     },
+     "falsch": [
+      {
+       "ru": "С ты́сяча восемьсо́т девяно́сто восьмо́го.",
+       "de": "Seit 1898.",
+       "hinweis": "Damals wurde das Museum eröffnet; das Bild kam später."
+      },
+      {
+       "ru": "С про́шлого го́да.",
+       "de": "Seit letztem Jahr.",
+       "hinweis": "Lies den letzten Satz."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    4,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "vityaz",
+   "ru": "Ви́тязь на распу́тье",
+   "de": "Der Recke am Scheideweg",
+   "zeichen": "🐎",
+   "thema": "Напра́во, нале́во, пря́мо – rechts, links, geradeaus",
+   "szenen": [
+    {
+     "ru": "Э́то Васнецо́в, «Ви́тязь на распу́тье».",
+     "de": "Das ist Wasnezow, „Der Recke am Scheideweg“.",
+     "ort": {
+      "x": 3.0,
+      "z": -6.6,
+      "auf": {
+       "x": 0.0,
+       "y": 1.75,
+       "z": -6.6
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 0.9,
+       "z": -5.2,
+       "ry": 1.9
+      }
+     }
+    },
+    {
+     "ru": "Э́та карти́на ты́сяча восемьсо́т во́семьдесят второ́го го́да.",
+     "de": "Dieses Bild stammt aus dem Jahr 1882.",
+     "ort": {
+      "x": 3.0,
+      "z": -6.6,
+      "auf": {
+       "x": 0.0,
+       "y": 1.75,
+       "z": -6.6
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 0.9,
+       "z": -5.2,
+       "ry": 1.9
+      }
+     }
+    },
+    {
+     "ru": "Ви́тязь на бе́лом коне́ стои́т у ка́мня.",
+     "de": "Der Recke auf dem weißen Ross steht am Stein.",
+     "ort": {
+      "x": 3.0,
+      "z": -6.6,
+      "auf": {
+       "x": 0.0,
+       "y": 1.75,
+       "z": -6.6
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 0.9,
+       "z": -5.2,
+       "ry": 1.9
+      }
+     }
+    },
+    {
+     "ru": "Куда́ ему́ е́хать?",
+     "de": "Wohin soll er reiten?",
+     "ort": {
+      "x": 3.0,
+      "z": -6.6,
+      "auf": {
+       "x": 0.0,
+       "y": 1.75,
+       "z": -6.6
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 0.9,
+       "z": -5.2,
+       "ry": 1.9
+      }
+     }
+    },
+    {
+     "ru": "Нале́во, напра́во и́ли пря́мо?",
+     "de": "Nach links, nach rechts oder geradeaus?",
+     "ort": {
+      "x": 3.0,
+      "z": -6.6,
+      "auf": {
+       "x": 0.0,
+       "y": 1.75,
+       "z": -6.6
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 0.9,
+       "z": -5.2,
+       "ry": 1.9
+      }
+     }
+    },
+    {
+     "ru": "Я бы пое́хал домо́й!",
+     "de": "Ich würde nach Hause reiten!",
+     "ort": {
+      "x": 3.0,
+      "z": -6.6,
+      "auf": {
+       "x": 0.0,
+       "y": 1.75,
+       "z": -6.6
+      }
+     },
+     "wer": "petr",
+     "figuren": {
+      "petr": {
+       "x": 1.0,
+       "z": -8.0,
+       "ry": 1.1,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Но ска́зочный ви́тязь так не де́лает.",
+     "de": "Aber ein Märchenheld tut so etwas nicht.",
+     "ort": {
+      "x": 3.0,
+      "z": -6.6,
+      "auf": {
+       "x": 0.0,
+       "y": 1.75,
+       "z": -6.6
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 0.9,
+       "z": -5.2,
+       "ry": 1.9
+      }
+     }
+    },
+    {
+     "ru": "Он до́лго ду́мает.",
+     "de": "Er denkt lange nach.",
+     "ort": {
+      "x": 3.0,
+      "z": -6.6,
+      "auf": {
+       "x": 0.0,
+       "y": 1.75,
+       "z": -6.6
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 0.9,
+       "z": -5.2,
+       "ry": 1.9
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Где стои́т ви́тязь?",
+     "de": "Wo steht der Recke?",
+     "richtig": {
+      "ru": "У ка́мня.",
+      "de": "Am Stein."
+     },
+     "falsch": [
+      {
+       "ru": "У реки́.",
+       "de": "Am Fluss.",
+       "hinweis": "Einen Fluss gibt es hier nicht."
+      },
+      {
+       "ru": "У две́ри.",
+       "de": "An der Tür.",
+       "hinweis": "Lies den dritten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Како́й у него́ конь?",
+     "de": "Wie sieht sein Ross aus?",
+     "richtig": {
+      "ru": "Бе́лый.",
+      "de": "Weiß."
+     },
+     "falsch": [
+      {
+       "ru": "Чёрный.",
+       "de": "Schwarz.",
+       "hinweis": "Schwarz sind die Raben."
+      },
+      {
+       "ru": "Ры́жий.",
+       "de": "Fuchsrot.",
+       "hinweis": "Schau auf das Bild."
+      }
+     ]
+    },
+    {
+     "ru": "Куда́ мо́жно е́хать?",
+     "de": "Wohin kann man reiten?",
+     "richtig": {
+      "ru": "Нале́во, напра́во и́ли пря́мо.",
+      "de": "Links, rechts oder geradeaus."
+     },
+     "falsch": [
+      {
+       "ru": "То́лько наза́д.",
+       "de": "Nur zurück.",
+       "hinweis": "Lies den fünften Satz."
+      },
+      {
+       "ru": "То́лько наве́рх.",
+       "de": "Nur nach oben.",
+       "hinweis": "Ein Pferd kann nicht fliegen."
+      }
+     ]
+    },
+    {
+     "ru": "Кто хо́чет домо́й?",
+     "de": "Wer will nach Hause?",
+     "richtig": {
+      "ru": "Пётр.",
+      "de": "Pjotr."
+     },
+     "falsch": [
+      {
+       "ru": "Ви́тязь.",
+       "de": "Der Recke.",
+       "hinweis": "Er überlegt noch."
+      },
+      {
+       "ru": "А́нна Серге́евна.",
+       "de": "Anna Sergejewna.",
+       "hinweis": "Sie erzählt nur."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    3,
+    4,
+    6,
+    8
+   ]
+  },
+  {
+   "id": "kvadrat",
+   "ru": "Ико́на и квадра́т",
+   "de": "Ikone und Quadrat",
+   "zeichen": "⬛",
+   "thema": "Alt und neu: века́",
+   "szenen": [
+    {
+     "ru": "Вот са́мая дре́вняя ико́на музе́я.",
+     "de": "Hier ist die älteste Ikone des Museums.",
+     "ort": {
+      "x": 2.7,
+      "z": -3.3,
+      "auf": {
+       "x": 0.0,
+       "y": 1.65,
+       "z": -3.3
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 0.9,
+       "z": -1.9,
+       "ry": 2.0
+      }
+     }
+    },
+    {
+     "ru": "Э́то «А́нгел Златы́е власы́», двена́дцатый век.",
+     "de": "Das ist der „Engel mit dem goldenen Haar“, 12. Jahrhundert.",
+     "ort": {
+      "x": 2.7,
+      "z": -3.3,
+      "auf": {
+       "x": 0.0,
+       "y": 1.65,
+       "z": -3.3
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 0.9,
+       "z": -1.9,
+       "ry": 2.0
+      }
+     }
+    },
+    {
+     "ru": "«Власы́» — э́то ста́рое сло́во: во́лосы.",
+     "de": "„Wlasy“ ist ein altes Wort für „wolosy“, Haare.",
+     "ort": {
+      "x": 2.7,
+      "z": -3.3,
+      "auf": {
+       "x": 0.0,
+       "y": 1.65,
+       "z": -3.3
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 0.9,
+       "z": -1.9,
+       "ry": 2.0
+      }
+     }
+    },
+    {
+     "ru": "А там — «Чёрный квадра́т» Мале́вича.",
+     "de": "Und dort ist das „Schwarze Quadrat“ von Malewitsch.",
+     "ort": {
+      "x": 8.7,
+      "z": -3.6,
+      "auf": {
+       "x": 11.0,
+       "y": 1.7,
+       "z": -4.3
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 10.45,
+       "z": -5.1,
+       "ry": -0.9
+      }
+     }
+    },
+    {
+     "ru": "Э́то всё? Про́сто квадра́т?",
+     "de": "Ist das alles? Einfach ein Quadrat?",
+     "ort": {
+      "x": 8.7,
+      "z": -3.6,
+      "auf": {
+       "x": 11.0,
+       "y": 1.7,
+       "z": -4.3
+      }
+     },
+     "wer": "petr",
+     "figuren": {
+      "petr": {
+       "x": 10.5,
+       "z": -3.2,
+       "ry": -1.7,
+       "weg": false
+      }
+     }
+    },
+    {
+     "ru": "Пе́рвый квадра́т худо́жник написа́л в ты́сяча девятьсо́т пятна́дцатом году́.",
+     "de": "Das erste Quadrat malte der Künstler 1915.",
+     "ort": {
+      "x": 8.7,
+      "z": -3.6,
+      "auf": {
+       "x": 11.0,
+       "y": 1.7,
+       "z": -4.3
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 10.45,
+       "z": -5.1,
+       "ry": -0.9
+      }
+     }
+    },
+    {
+     "ru": "Тот виси́т в Москве́, в Третьяко́вке.",
+     "de": "Jenes hängt in Moskau, in der Tretjakow-Galerie.",
+     "ort": {
+      "x": 8.7,
+      "z": -3.6,
+      "auf": {
+       "x": 11.0,
+       "y": 1.7,
+       "z": -4.3
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 10.45,
+       "z": -5.1,
+       "ry": -0.9
+      }
+     }
+    },
+    {
+     "ru": "Здесь — бо́лее по́здний вариа́нт.",
+     "de": "Hier ist eine spätere Fassung.",
+     "ort": {
+      "x": 8.7,
+      "z": -3.6,
+      "auf": {
+       "x": 11.0,
+       "y": 1.7,
+       "z": -4.3
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 10.45,
+       "z": -5.1,
+       "ry": -0.9
+      }
+     }
+    },
+    {
+     "ru": "Одни́м он нра́вится, други́м нет.",
+     "de": "Den einen gefällt es, den anderen nicht.",
+     "ort": {
+      "x": 8.7,
+      "z": -3.6,
+      "auf": {
+       "x": 11.0,
+       "y": 1.7,
+       "z": -4.3
+      }
+     },
+     "wer": "anna",
+     "figuren": {
+      "anna": {
+       "x": 10.45,
+       "z": -5.1,
+       "ry": -0.9
+      }
+     }
+    }
+   ],
+   "fragen": [
+    {
+     "ru": "Како́го ве́ка ико́на?",
+     "de": "Aus welchem Jahrhundert ist die Ikone?",
+     "richtig": {
+      "ru": "Двена́дцатого.",
+      "de": "Aus dem 12."
+     },
+     "falsch": [
+      {
+       "ru": "Двадца́того.",
+       "de": "Aus dem 20.",
+       "hinweis": "Aus dem 20. ist das Quadrat."
+      },
+      {
+       "ru": "Восемна́дцатого.",
+       "de": "Aus dem 18.",
+       "hinweis": "Lies den zweiten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Что зна́чит «власы́»?",
+     "de": "Was bedeutet „wlasy“?",
+     "richtig": {
+      "ru": "Во́лосы.",
+      "de": "Haare."
+     },
+     "falsch": [
+      {
+       "ru": "Глаза́.",
+       "de": "Augen.",
+       "hinweis": "Schau auf den dritten Satz."
+      },
+      {
+       "ru": "Кры́лья.",
+       "de": "Flügel.",
+       "hinweis": "Flügel heißen anders."
+      }
+     ]
+    },
+    {
+     "ru": "Где пе́рвый «Чёрный квадра́т»?",
+     "de": "Wo hängt das erste „Schwarze Quadrat“?",
+     "richtig": {
+      "ru": "В Третьяко́вке.",
+      "de": "In der Tretjakow-Galerie."
+     },
+     "falsch": [
+      {
+       "ru": "Здесь.",
+       "de": "Hier.",
+       "hinweis": "Hier hängt eine spätere Fassung."
+      },
+      {
+       "ru": "В Эрмита́же.",
+       "de": "In der Eremitage.",
+       "hinweis": "Lies den siebten Satz."
+      }
+     ]
+    },
+    {
+     "ru": "Всем нра́вится квадра́т?",
+     "de": "Gefällt das Quadrat allen?",
+     "richtig": {
+      "ru": "Нет, не всем.",
+      "de": "Nein, nicht allen."
+     },
+     "falsch": [
+      {
+       "ru": "Да, всем.",
+       "de": "Ja, allen.",
+       "hinweis": "Lies den letzten Satz."
+      },
+      {
+       "ru": "Никому́.",
+       "de": "Niemandem.",
+       "hinweis": "Einigen gefällt es doch."
+      }
+     ]
+    }
+   ],
+   "ordnen": [
+    1,
+    2,
+    4,
+    6,
+    8
+   ]
+  }
+ ],
+ "auftrag": {
+  "ziele": {
+   "ziel-u-kartina": {
+    "ru": "карти́на",
+    "de": "das Gemälde"
+   },
+   "ziel-u-ikona": {
+    "ru": "ико́на",
+    "de": "die Ikone"
+   },
+   "ziel-u-angel": {
+    "ru": "а́нгел",
+    "de": "der Engel"
+   },
+   "ziel-u-more": {
+    "ru": "мо́ре",
+    "de": "das Meer"
+   },
+   "ziel-u-volna": {
+    "ru": "волна́",
+    "de": "die Welle"
+   },
+   "ziel-u-moryaki": {
+    "ru": "моряки́",
+    "de": "die Seeleute"
+   },
+   "ziel-u-solntse": {
+    "ru": "со́лнце",
+    "de": "die Sonne"
+   },
+   "ziel-u-burlaki": {
+    "ru": "бурлаки́",
+    "de": "die Treidler"
+   },
+   "ziel-u-barzha": {
+    "ru": "ба́ржа",
+    "de": "der Lastkahn"
+   },
+   "ziel-u-bereg": {
+    "ru": "бе́рег",
+    "de": "das Ufer"
+   },
+   "ziel-u-vityaz": {
+    "ru": "ви́тязь",
+    "de": "der Recke (Ritter)"
+   },
+   "ziel-u-kon": {
+    "ru": "конь",
+    "de": "das Ross"
+   },
+   "ziel-u-kamen": {
+    "ru": "ка́мень",
+    "de": "der Stein"
+   },
+   "ziel-u-kvadrat": {
+    "ru": "квадра́т",
+    "de": "das Quadrat"
+   },
+   "ziel-u-molbert": {
+    "ru": "мольбе́рт",
+    "de": "die Staffelei"
+   },
+   "ziel-u-kist": {
+    "ru": "кисть",
+    "de": "der Pinsel"
+   },
+   "ziel-u-palitra": {
+    "ru": "пали́тра",
+    "de": "die Palette"
+   },
+   "ziel-u-kraski": {
+    "ru": "кра́ски",
+    "de": "die Farben (Tuben)"
+   },
+   "ziel-u-skameyka": {
+    "ru": "скаме́йка",
+    "de": "die Bank (zum Sitzen)"
+   },
+   "ziel-u-audiogid": {
+    "ru": "аудиоги́д",
+    "de": "der Audioguide"
+   },
+   "ziel-u-naushniki": {
+    "ru": "нау́шники",
+    "de": "die Kopfhörer"
+   },
+   "ziel-u-molniya": {
+    "ru": "мо́лния",
+    "de": "der Blitz"
+   }
+  },
+  "zadaniya": {
+   "titel": "Im Saal",
+   "text": "Anna Sergejewna fragt dich. Hör zu und tippe das Richtige an – auch mitten in den Bildern.",
+   "runde": 8,
+   "ziel_muster": "^ziel-u-",
+   "aufgaben": [
+    {
+     "id": "russkiy_muzey01",
+     "ru": "Покажи́ волну́.",
+     "de": "Zeig die Welle.",
+     "ziel": "ziel-u-volna",
+     "hinweis": "волну́ – Akkusativ, denn was? Links im mittleren Bild.",
+     "falsch": {
+      "ziel-u-more": "Das ist das Meer. Gesucht ist die große Welle links."
+     },
+     "danach": {
+      "ru": "Кака́я огро́мная!",
+      "de": "Wie riesig!"
+     }
+    },
+    {
+     "id": "russkiy_muzey02",
+     "ru": "Где моряки́?",
+     "de": "Wo sind die Seeleute?",
+     "ziel": "ziel-u-moryaki",
+     "hinweis": "моряки́: auf dem Mast im Meer, unten rechts.",
+     "danach": {
+      "ru": "Они́ де́ржатся.",
+      "de": "Sie halten sich fest."
+     }
+    },
+    {
+     "id": "russkiy_muzey03",
+     "ru": "Найди́ со́лнце.",
+     "de": "Finde die Sonne.",
+     "ziel": "ziel-u-solntse",
+     "hinweis": "со́лнце: über dem Meer.",
+     "danach": {
+      "ru": "Наступа́ет у́тро.",
+      "de": "Es wird Morgen."
+     }
+    },
+    {
+     "id": "russkiy_muzey04",
+     "ru": "Покажи́ ба́ржу.",
+     "de": "Zeig den Lastkahn.",
+     "ziel": "ziel-u-barzha",
+     "hinweis": "ба́ржу – Akkusativ: -а → -у. Rechts im Bild mit den Treidlern.",
+     "falsch": {
+      "ziel-u-burlaki": "Das sind die Treidler. Gesucht ist das Schiff, das sie ziehen."
+     },
+     "danach": {
+      "ru": "Она́ тяжёлая.",
+      "de": "Er ist schwer."
+     }
+    },
+    {
+     "id": "russkiy_muzey05",
+     "ru": "Где бурлаки́?",
+     "de": "Wo sind die Treidler?",
+     "ziel": "ziel-u-burlaki",
+     "hinweis": "бурлаки́: die Männer am Ufer.",
+     "falsch": {
+      "ziel-u-bereg": "Das ist das Ufer. Gesucht sind die Männer."
+     },
+     "danach": {
+      "ru": "Они́ уста́ли.",
+      "de": "Sie sind müde."
+     }
+    },
+    {
+     "id": "russkiy_muzey06",
+     "ru": "Найди́ коня́.",
+     "de": "Finde das Ross.",
+     "ziel": "ziel-u-kon",
+     "hinweis": "коня́ – Akkusativ, denn wen? Belebt wie Genitiv. Links an der Wand.",
+     "falsch": {
+      "ziel-u-vityaz": "Das ist der Reiter. Gesucht ist sein Pferd."
+     },
+     "danach": {
+      "ru": "Бе́лый конь!",
+      "de": "Ein weißes Ross!"
+     }
+    },
+    {
+     "id": "russkiy_muzey07",
+     "ru": "Покажи́ ка́мень.",
+     "de": "Zeig den Stein.",
+     "ziel": "ziel-u-kamen",
+     "hinweis": "ка́мень: der graue Stein vor dem Reiter.",
+     "danach": {
+      "ru": "На нём на́дпись.",
+      "de": "Darauf ist eine Inschrift."
+     }
+    },
+    {
+     "id": "russkiy_muzey08",
+     "ru": "Где а́нгел?",
+     "de": "Wo ist der Engel?",
+     "ziel": "ziel-u-angel",
+     "hinweis": "а́нгел: die große Ikone mit dem goldenen Haar.",
+     "falsch": {
+      "ziel-u-ikona": "Das ist eine andere Ikone. Gesucht ist der Engel mit dem goldenen Haar."
+     },
+     "danach": {
+      "ru": "Ему́ мно́го веко́в.",
+      "de": "Er ist viele Jahrhunderte alt."
+     }
+    },
+    {
+     "id": "russkiy_muzey09",
+     "ru": "Найди́ квадра́т.",
+     "de": "Finde das Quadrat.",
+     "ziel": "ziel-u-kvadrat",
+     "hinweis": "квадра́т: an der rechten Wand, zwischen den Fenstern.",
+     "danach": {
+      "ru": "Чёрный, как ночь.",
+      "de": "Schwarz wie die Nacht."
+     }
+    },
+    {
+     "id": "russkiy_muzey10",
+     "ru": "Покажи́ мо́лнию.",
+     "de": "Zeig den Blitz.",
+     "ziel": "ziel-u-molniya",
+     "hinweis": "мо́лнию – Akkusativ: -я → -ю. Auf dem dunklen Bild links.",
+     "danach": {
+      "ru": "Гроза́!",
+      "de": "Ein Gewitter!"
+     }
+    },
+    {
+     "id": "russkiy_muzey11",
+     "ru": "Возьми́ аудиоги́д.",
+     "de": "Nimm einen Audioguide.",
+     "ziel": "ziel-u-audiogid",
+     "hinweis": "аудиоги́д: auf dem Info-Tisch rechts vom Eingang.",
+     "falsch": {
+      "ziel-u-naushniki": "Das sind die Kopfhörer. Gesucht ist der Audioguide."
+     },
+     "danach": {
+      "ru": "Тепе́рь слу́шайте.",
+      "de": "Jetzt hören Sie zu."
+     }
+    },
+    {
+     "id": "russkiy_muzey12",
+     "ru": "Найди́ пали́тру.",
+     "de": "Finde die Palette.",
+     "ziel": "ziel-u-palitra",
+     "hinweis": "пали́тру – Akkusativ. Auf dem Hocker neben der Staffelei.",
+     "falsch": {
+      "ziel-u-kraski": "Das sind die Farbtuben. Gesucht ist die runde Palette."
+     },
+     "danach": {
+      "ru": "Ско́лько цвето́в!",
+      "de": "So viele Farben!"
+     }
+    },
+    {
+     "id": "russkiy_muzey13",
+     "ru": "Где кисть?",
+     "de": "Wo ist der Pinsel?",
+     "ziel": "ziel-u-kist",
+     "hinweis": "кисть: im Becher auf dem Hocker.",
+     "danach": {
+      "ru": "Ка́тя берёт кисть.",
+      "de": "Katja nimmt den Pinsel."
+     }
+    },
+    {
+     "id": "russkiy_muzey14",
+     "ru": "Посиди́ на скаме́йке.",
+     "de": "Setz dich auf die Bank.",
+     "ziel": "ziel-u-skameyka",
+     "hinweis": "на скаме́йке – Präpositiv, denn wo? Mitten im Saal.",
+     "danach": {
+      "ru": "Мо́жно отдохну́ть.",
+      "de": "Man kann sich ausruhen."
+     }
+    },
+    {
+     "id": "russkiy_muzey15",
+     "ru": "Найди́ мольбе́рт.",
+     "de": "Finde die Staffelei.",
+     "ziel": "ziel-u-molbert",
+     "hinweis": "мольбе́рт: das Holzgestell mit dem Bild der Studentin.",
+     "falsch": {
+      "ziel-u-kartina": "Das ist das Bild selbst. Gesucht ist das Gestell."
+     },
+     "danach": {
+      "ru": "Э́то Ка́тина рабо́та.",
+      "de": "Das ist Katjas Arbeit."
+     }
+    }
+   ]
+  }
+ },
+ "uebungen": [
+  {
+   "id": "na",
+   "titel": "Wo auf dem Bild?",
+   "zeichen": "🖼️",
+   "art": "luecke",
+   "regel": "<p><b>где?</b> на карти́не – auf dem Bild; на пере́днем пла́не – im Vordergrund; в мо́ре – im Meer; у ка́мня – am Stein.</p><p>на und в mit „wo?“ verlangen den Präpositiv (meist -е), у verlangt den Genitiv.</p>",
+   "runde": 6,
+   "aufgaben": [
+    {
+     "text": "На … стои́т ви́тязь на коне́.",
+     "de": "Auf dem Bild steht ein Recke auf einem Ross.",
+     "richtig": {
+      "text": "карти́не",
+      "erkl": "на + Präpositiv, denn wo?",
+      "de": "Auf dem Bild steht ein Recke auf einem Ross."
+     },
+     "falsch": [
+      {
+       "text": "карти́на",
+       "de": "Bild (Grundform)",
+       "hinweis": "Nach на (wo?) steht der Präpositiv."
+      },
+      {
+       "text": "карти́ну",
+       "de": "auf das Bild (wohin?)",
+       "hinweis": "Gefragt ist wo, nicht wohin."
+      }
+     ],
+     "blick": "vityaz"
+    },
+    {
+     "text": "Ви́тязь стои́т у …",
+     "de": "Der Recke steht am Stein.",
+     "richtig": {
+      "text": "ка́мня",
+      "erkl": "у + Genitiv: ка́мень → ка́мня.",
+      "de": "Der Recke steht am Stein."
+     },
+     "falsch": [
+      {
+       "text": "ка́мень",
+       "de": "Stein (Grundform)",
+       "hinweis": "Nach у steht der Genitiv."
+      },
+      {
+       "text": "ка́мне",
+       "de": "dem Stein (Präpositiv)",
+       "hinweis": "Der Präpositiv steht nach на und в, nicht nach у."
+      }
+     ],
+     "blick": "kamen"
+    },
+    {
+     "text": "Моряки́ в …",
+     "de": "Die Seeleute sind im Meer.",
+     "richtig": {
+      "text": "мо́ре",
+      "erkl": "в + Präpositiv: мо́ре bleibt мо́ре.",
+      "de": "Die Seeleute sind im Meer."
+     },
+     "falsch": [
+      {
+       "text": "мо́ря",
+       "de": "des Meeres",
+       "hinweis": "Das ist der Genitiv. в verlangt hier den Präpositiv."
+      },
+      {
+       "text": "мо́рем",
+       "de": "mit dem Meer",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ],
+     "blick": "moryaki"
+    },
+    {
+     "text": "Бурлаки́ иду́т по …",
+     "de": "Die Treidler gehen am Ufer entlang.",
+     "richtig": {
+      "text": "бе́регу",
+      "erkl": "по + Dativ: бе́рег → бе́регу.",
+      "de": "Die Treidler gehen am Ufer entlang."
+     },
+     "falsch": [
+      {
+       "text": "бе́рег",
+       "de": "Ufer (Grundform)",
+       "hinweis": "Nach по steht der Dativ."
+      },
+      {
+       "text": "бе́рега",
+       "de": "des Ufers",
+       "hinweis": "по verlangt den Dativ, nicht den Genitiv."
+      }
+     ],
+     "blick": "bereg"
+    },
+    {
+     "text": "Карти́на стои́т на …",
+     "de": "Das Bild steht auf der Staffelei.",
+     "richtig": {
+      "text": "мольбе́рте",
+      "erkl": "на + Präpositiv, denn wo?",
+      "de": "Das Bild steht auf der Staffelei."
+     },
+     "falsch": [
+      {
+       "text": "мольбе́рт",
+       "de": "Staffelei (Grundform)",
+       "hinweis": "Nach на (wo?) steht der Präpositiv."
+      },
+      {
+       "text": "мольбе́рту",
+       "de": "zur Staffelei",
+       "hinweis": "Das ist der Dativ."
+      }
+     ],
+     "blick": "molbert"
+    },
+    {
+     "text": "Пали́тра лежи́т на …",
+     "de": "Die Palette liegt auf dem Hocker.",
+     "richtig": {
+      "text": "табуре́те",
+      "erkl": "на + Präpositiv: табуре́т → на табуре́те.",
+      "de": "Die Palette liegt auf dem Hocker."
+     },
+     "falsch": [
+      {
+       "text": "табуре́т",
+       "de": "Hocker (Grundform)",
+       "hinweis": "Nach на (wo?) steht der Präpositiv."
+      },
+      {
+       "text": "табуре́та",
+       "de": "des Hockers",
+       "hinweis": "Das ist der Genitiv."
+      }
+     ],
+     "blick": "palitra"
+    }
+   ]
+  },
+  {
+   "id": "vizhu",
+   "titel": "Was siehst du?",
+   "zeichen": "👁️",
+   "art": "luecke",
+   "regel": "<p><b>Я ви́жу … (что? кого́?)</b> Akkusativ. Weiblich -а → <b>-у</b>, -я → <b>-ю</b>. Männlich belebt wie Genitiv (конь → коня́). Männlich unbelebt und sächlich bleiben gleich.</p>",
+   "runde": 6,
+   "aufgaben": [
+    {
+     "text": "Я ви́жу …",
+     "de": "Ich sehe eine Welle.",
+     "richtig": {
+      "text": "волну́",
+      "erkl": "weiblich: волна́ → волну́.",
+      "de": "Ich sehe eine Welle."
+     },
+     "falsch": [
+      {
+       "text": "волна́",
+       "de": "Welle (Nominativ)",
+       "hinweis": "Nach ви́жу: -а wird -у."
+      },
+      {
+       "text": "волны́",
+       "de": "der Welle (Genitiv)",
+       "hinweis": "ви́деть verlangt den Akkusativ."
+      }
+     ],
+     "blick": "volna"
+    },
+    {
+     "text": "Я ви́жу …",
+     "de": "Ich sehe ein Ross.",
+     "richtig": {
+      "text": "коня́",
+      "erkl": "belebt männlich: wie Genitiv.",
+      "de": "Ich sehe ein Ross."
+     },
+     "falsch": [
+      {
+       "text": "конь",
+       "de": "Ross (Nominativ)",
+       "hinweis": "Ein Pferd ist belebt: Akkusativ wie Genitiv."
+      },
+      {
+       "text": "коню́",
+       "de": "dem Ross (Dativ)",
+       "hinweis": "ви́деть verlangt den Akkusativ."
+      }
+     ],
+     "blick": "kon"
+    },
+    {
+     "text": "Я ви́жу …",
+     "de": "Ich sehe einen Stein.",
+     "richtig": {
+      "text": "ка́мень",
+      "erkl": "männlich unbelebt: wie Nominativ.",
+      "de": "Ich sehe einen Stein."
+     },
+     "falsch": [
+      {
+       "text": "ка́мня",
+       "de": "des Steines (Genitiv)",
+       "hinweis": "Ein Stein ist unbelebt."
+      },
+      {
+       "text": "ка́мнем",
+       "de": "mit dem Stein",
+       "hinweis": "Das ist der Instrumental."
+      }
+     ],
+     "blick": "kamen"
+    },
+    {
+     "text": "Я ви́жу …",
+     "de": "Ich sehe einen Engel.",
+     "richtig": {
+      "text": "а́нгела",
+      "erkl": "belebt männlich: wie Genitiv.",
+      "de": "Ich sehe einen Engel."
+     },
+     "falsch": [
+      {
+       "text": "а́нгел",
+       "de": "Engel (Nominativ)",
+       "hinweis": "Ein Engel gilt als belebt."
+      },
+      {
+       "text": "а́нгелу",
+       "de": "dem Engel (Dativ)",
+       "hinweis": "ви́деть verlangt den Akkusativ."
+      }
+     ],
+     "blick": "angel"
+    },
+    {
+     "text": "Я ви́жу …",
+     "de": "Ich sehe einen Blitz.",
+     "richtig": {
+      "text": "мо́лнию",
+      "erkl": "weiblich auf -я: -ю.",
+      "de": "Ich sehe einen Blitz."
+     },
+     "falsch": [
+      {
+       "text": "мо́лния",
+       "de": "Blitz (Nominativ)",
+       "hinweis": "Nach ви́жу: -я wird -ю."
+      },
+      {
+       "text": "мо́лнии",
+       "de": "des Blitzes (Genitiv)",
+       "hinweis": "ви́деть verlangt den Akkusativ."
+      }
+     ],
+     "blick": "molniya"
+    },
+    {
+     "text": "Я ви́жу …",
+     "de": "Ich sehe die Sonne.",
+     "richtig": {
+      "text": "со́лнце",
+      "erkl": "sächlich: wie Nominativ.",
+      "de": "Ich sehe die Sonne."
+     },
+     "falsch": [
+      {
+       "text": "со́лнца",
+       "de": "der Sonne (Genitiv)",
+       "hinweis": "Sächliche Wörter bleiben im Akkusativ gleich."
+      },
+      {
+       "text": "со́лнцу",
+       "de": "an die Sonne (Dativ)",
+       "hinweis": "ви́деть verlangt den Akkusativ."
+      }
+     ],
+     "blick": "solntse"
+    }
+   ]
+  },
+  {
+   "id": "kuda",
+   "titel": "Wohin reitet er?",
+   "zeichen": "🧭",
+   "art": "bauen",
+   "runde": 6,
+   "regel": "<p><b>куда́?</b> нале́во – nach links, напра́во – nach rechts, пря́мо – geradeaus, наза́д – zurück, домо́й – nach Hause.</p><p><b>где?</b> сле́ва – links, спра́ва – rechts. Wohin und wo sind verschiedene Wörter.</p>",
+   "aufgaben": [
+    {
+     "ru": "Ви́тязь е́дет нале́во.",
+     "de": "Der Recke reitet nach links.",
+     "dazu": [
+      "сле́ва"
+     ],
+     "namen": [],
+     "auch": [
+      "Нале́во е́дет ви́тязь."
+     ],
+     "erkl": "нале́во – wohin? (сле́ва wäre: wo?)"
+    },
+    {
+     "ru": "Ка́мень сле́ва.",
+     "de": "Der Stein ist links.",
+     "dazu": [
+      "нале́во"
+     ],
+     "namen": [],
+     "auch": [
+      "Сле́ва ка́мень."
+     ],
+     "erkl": "сле́ва – wo?"
+    },
+    {
+     "ru": "Иди́те пря́мо.",
+     "de": "Gehen Sie geradeaus.",
+     "dazu": [
+      "прямо́й"
+     ],
+     "namen": [],
+     "auch": [
+      "Пря́мо иди́те."
+     ],
+     "erkl": "пря́мо – geradeaus."
+    },
+    {
+     "ru": "Окно́ спра́ва.",
+     "de": "Das Fenster ist rechts.",
+     "dazu": [
+      "напра́во"
+     ],
+     "namen": [],
+     "auch": [
+      "Спра́ва окно́."
+     ],
+     "erkl": "спра́ва – wo?"
+    },
+    {
+     "ru": "Поверни́те напра́во.",
+     "de": "Biegen Sie rechts ab.",
+     "dazu": [
+      "спра́ва"
+     ],
+     "namen": [],
+     "auch": [
+      "Напра́во поверни́те."
+     ],
+     "erkl": "напра́во – wohin?"
+    },
+    {
+     "ru": "Я хочу́ домо́й.",
+     "de": "Ich will nach Hause.",
+     "dazu": [
+      "до́ма"
+     ],
+     "namen": [],
+     "auch": [
+      "Домо́й я хочу́."
+     ],
+     "erkl": "домо́й – wohin? (до́ма – wo?)"
+    }
+   ]
+  },
+  {
+   "id": "slova",
+   "titel": "Wörter im Museum",
+   "zeichen": "🎨",
+   "art": "paare",
+   "runde": 3,
+   "regel": "<p>Wörter rund um die Kunst. Tippe links eine russische Zeile und rechts die passende deutsche an.</p>",
+   "aufgaben": [
+    {
+     "titel": "Die Malerin",
+     "paare": [
+      [
+       "кисть",
+       "Pinsel"
+      ],
+      [
+       "кра́ски",
+       "Farben"
+      ],
+      [
+       "пали́тра",
+       "Palette"
+      ],
+      [
+       "мольбе́рт",
+       "Staffelei"
+      ],
+      [
+       "писа́ть карти́ну",
+       "ein Bild malen"
+      ]
+     ]
+    },
+    {
+     "titel": "Alt und neu",
+     "paare": [
+      [
+       "ико́на",
+       "Ikone"
+      ],
+      [
+       "век",
+       "Jahrhundert"
+      ],
+      [
+       "дре́вний",
+       "uralt"
+      ],
+      [
+       "по́здний",
+       "spät"
+      ],
+      [
+       "совреме́нный",
+       "modern"
+      ]
+     ]
+    },
+    {
+     "titel": "Meer",
+     "paare": [
+      [
+       "волна́",
+       "Welle"
+      ],
+      [
+       "моря́к",
+       "Seemann"
+      ],
+      [
+       "ма́чта",
+       "Mast"
+      ],
+      [
+       "бу́ря",
+       "Sturm"
+      ],
+      [
+       "наде́жда",
+       "Hoffnung"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}
